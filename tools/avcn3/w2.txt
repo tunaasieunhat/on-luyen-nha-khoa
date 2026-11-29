@@ -1,0 +1,147 @@
+# B5 | Methods – Đối tượng và phương pháp | Phần Methods trả lời "nghiên cứu được làm thế nào": chọn ai (participants, inclusion/exclusion criteria), bao nhiêu người (sample size), chia nhóm ra sao (randomize, control group), đo khi nào (baseline, follow-up), đo cái gì (outcome) và có được phép không (ethical approval, informed consent). Các từ lấy từ bảng "Vocabs thường gặp" của cô và phần Methods của các nhóm.
+@participant | /pɑːˈtɪsɪpənt/ | pa-TI-xi-pần-t | đối tượng tham gia | N-COUNT | L
++ participate = tham gia + -ant = người. Trong bài báo hay gặp "219 participants completed the study".
+= Each participant answered a questionnaire. => Mỗi đối tượng tham gia trả lời một bộ câu hỏi.
+~ A participant is = Đối tượng tham gia là | a person who takes part in a study = người tham gia vào một nghiên cứu
+! person who takes part
+@sample size | /ˈsɑːmpl saɪz/ | XAM-pồ xai-z | cỡ mẫu | N-COUNT | L
++ sample = mẫu (nhóm người đại diện được chọn), size = kích thước. Cỡ mẫu nhỏ là "limitation" hay gặp nhất.
+= The sample size was calculated before the study. => Cỡ mẫu được tính trước khi nghiên cứu.
+~ Sample size is = Cỡ mẫu là | the number of participants = số đối tượng | included in a study = được đưa vào nghiên cứu
+! number of participants
+@inclusion criteria | /ɪnˈkluːʒn kraɪˈtɪəriə/ | in-CLU-giừn crai-TIA-ri-ờ | tiêu chuẩn chọn vào | N-PLURAL | L
++ include = đưa vào. criteria là số nhiều của criterion (tiêu chuẩn). Slide nhóm chỉnh nha ghi nhầm "Intrusion criteria": intrusion là lún răng, KHÔNG phải tiêu chuẩn chọn.
+= Healthy maxillary central incisors met the inclusion criteria. => Răng cửa giữa hàm trên khỏe mạnh đáp ứng tiêu chuẩn chọn vào.
+~ Inclusion criteria are = Tiêu chuẩn chọn vào là | the conditions a person must meet = các điều kiện một người phải đáp ứng | to be included in a study = để được đưa vào nghiên cứu
+! conditions to be included
+@exclusion criteria | /ɪkˈskluːʒn kraɪˈtɪəriə/ | ích-XCLU-giừn crai-TIA-ri-ờ | tiêu chuẩn loại trừ | N-PLURAL | L
++ exclude = loại ra. Ví dụ bài Nepal: loại bệnh nhân đang đeo khí cụ chỉnh nha. Slide nhóm ghi nhầm "Extrusion criteria": extrusion là trồi răng.
+= Patients with orthodontic appliances were excluded according to the exclusion criteria. => Bệnh nhân đeo khí cụ chỉnh nha bị loại theo tiêu chuẩn loại trừ.
+~ Exclusion criteria are = Tiêu chuẩn loại trừ là | the conditions = các điều kiện | that stop a person from being included = khiến một người không được đưa vào nghiên cứu
+! stop a person from being included
+@intervention | /ˌɪntəˈvenʃn/ | in-tơ-VEN-sừn | can thiệp | N-COUNT | L
++ inter- (vào giữa) + vene (đến): "chen vào" để thay đổi kết quả: thuốc, khí cụ, hướng dẫn vệ sinh… Chữ I trong PICO.
+= The oral hygiene intervention did not reduce caries. => Can thiệp vệ sinh răng miệng không làm giảm sâu răng.
+~ An intervention is = Can thiệp là | a treatment or action = một điều trị hoặc hành động | given to participants to change an outcome = áp dụng cho đối tượng để thay đổi kết cục
+! treatment given to change an outcome
+@control group | /kənˈtrəʊl ɡruːp/ | cần-TRÂU-l grúp | nhóm chứng | N-COUNT | L
++ Nhóm KHÔNG nhận can thiệp (hoặc nhận điều trị chuẩn) để so sánh. Có nhóm chứng thì mới gọi là "controlled" trial.
+= The control group received no new treatment. => Nhóm chứng không nhận điều trị mới.
+~ A control group is = Nhóm chứng là | a group that does not receive the intervention = nhóm không nhận can thiệp | and is used for comparison = và được dùng để so sánh
+! does not receive the intervention · comparison
+@baseline | /ˈbeɪslaɪn/ | BÂY-x-lai-n | thời điểm ban đầu | N-UNCOUNT | L
++ base = nền + line = vạch: "vạch xuất phát". Mọi thay đổi được so với số đo ở baseline.
+= Caries scores were recorded at baseline and at the end of follow-up. => Điểm sâu răng được ghi ở thời điểm ban đầu và cuối thời gian theo dõi.
+~ Baseline is = Thời điểm ban đầu là | the starting point of a study = điểm khởi đầu của nghiên cứu | used to compare later changes = để so sánh thay đổi về sau
+! starting point · compare later changes
+@follow-up | /ˈfɒləʊ ʌp/ | PHO-lâu ắp | theo dõi, tái khám | N-COUNT | L
++ follow = đi theo + up. Danh từ có gạch nối (follow-up), động từ không gạch (follow up a patient). Ca bệnh nha chu: bệnh nhân được theo dõi trong 6 tháng.
+= The patient was seen at each follow-up visit for 6 months. => Bệnh nhân được khám ở mỗi lần tái khám theo dõi trong 6 tháng.
+~ Follow-up is = Theo dõi là | checking participants again = kiểm tra lại đối tượng | after a period of time = sau một khoảng thời gian
+! checking again after a period of time
+@outcome | /ˈaʊtkʌm/ | AO-t-cầm | kết cục | N-COUNT | L
++ out (ra) + come (đến): cái "đi ra" ở cuối. Chữ O trong PICO. Ví dụ: outcome = số mặt răng sâu mới (DMFS).
+= The primary outcome was new caries. => Kết cục chính là sâu răng mới.
+~ An outcome is = Kết cục là | the result that a study measures = kết quả mà nghiên cứu đo | to see the effect of an intervention = để thấy tác dụng của can thiệp
+! result that a study measures
+@randomize | /ˈrændəmaɪz/ | REN-đờ-mai-z | phân ngẫu nhiên | V-T | L
++ random = ngẫu nhiên. Như bốc thăm: ai vào nhóm nào là do may rủi, không do bác sĩ chọn. Tính từ: randomized; danh từ: randomization.
+= Patients were randomized into two groups. => Bệnh nhân được phân ngẫu nhiên vào hai nhóm.
+~ To randomize is = Phân ngẫu nhiên là | to put participants into groups by chance = xếp đối tượng vào các nhóm một cách ngẫu nhiên
+! into groups by chance
+@blinding | /ˈblaɪndɪŋ/ | BLAI-n-đinh | che giấu, làm mù | N-UNCOUNT | N3
++ blind = mù. Người tham gia hoặc người đánh giá không biết ai ở nhóm nào. Single-blind = mù đơn, double-blind = mù đôi. Bài tổng quan hệ thống đổi thang Jadad từ "double-blind" thành "single-blind" vì không thể làm mù việc tự chải răng.
+= Blinding of the examiners reduces bias. => Che giấu thông tin với người đánh giá giúp giảm sai lệch.
+~ Blinding is = Làm mù là | keeping participants or examiners unaware = giữ cho đối tượng hoặc người đánh giá không biết | of which group each person is in = mỗi người thuộc nhóm nào
+! unaware of which group
+@informed consent | /ɪnˈfɔːmd kənˈsent/ | in-PHOM-đ cần-XEN-t | sự đồng ý tự nguyện (có hiểu biết) | N-UNCOUNT | N1
++ informed = đã được thông tin đầy đủ, consent = đồng ý. Thường ký giấy (written informed consent). Bài Nepal: người không biết chữ thì người giám hộ hợp pháp (legal guardian) ký thay.
+= Written informed consent was obtained from all participants. => Đã lấy phiếu đồng ý bằng văn bản của tất cả đối tượng.
+~ Informed consent is = Đồng ý tự nguyện là | permission given by a person = sự cho phép của một người | after they understand the study = sau khi họ hiểu rõ nghiên cứu
+! permission after they understand
+@ethical approval | /ˈeθɪkl əˈpruːvl/ | É-thi-cồ ơ-PRU-vồ | chấp thuận đạo đức | N-UNCOUNT | L
++ ethics = đạo đức. Do hội đồng đạo đức (Institutional Review Committee/Board) cấp TRƯỚC khi làm. Bài Nepal gọi là "ethical clearance".
+= Ethical approval was obtained from the review committee. => Đã có chấp thuận đạo đức của hội đồng xét duyệt.
+~ Ethical approval is = Chấp thuận đạo đức là | permission from an ethics committee = sự cho phép của hội đồng đạo đức | to carry out a study = để tiến hành nghiên cứu
+! permission from an ethics committee
+@convenience sampling | /kənˈviːniəns ˈsɑːmplɪŋ/ | cần-VI-ni-ần-s XAM-plinh | chọn mẫu thuận tiện | N-UNCOUNT | N1
++ convenient = tiện. Ai có mặt, đồng ý là chọn, không ngẫu nhiên. Dễ làm nhưng mẫu có thể không đại diện. Bài Nepal dùng kỹ thuật này.
+= Participants were enrolled using convenience sampling. => Đối tượng được chọn bằng kỹ thuật chọn mẫu thuận tiện.
+~ Convenience sampling is = Chọn mẫu thuận tiện là | choosing people who are easy to reach = chọn những người dễ tiếp cận | instead of choosing them at random = thay vì chọn ngẫu nhiên
+! easy to reach · not at random
+@questionnaire | /ˌkwestʃəˈneə(r)/ | quét-sơ-NE | bộ câu hỏi | N-COUNT | N1
++ question + -naire. Bài Nepal: "pretested standardized, close-ended questionnaire" = bộ câu hỏi đóng, chuẩn hóa, đã thử trước.
+= A close-ended questionnaire was used. => Một bộ câu hỏi đóng đã được sử dụng.
+~ A questionnaire is = Bộ câu hỏi là | a set of written questions = tập hợp câu hỏi viết sẵn | used to collect information = dùng để thu thập thông tin
+! written questions · collect information
+@prospective study | /prəˈspektɪv ˈstʌdi/ | prơ-XPÉC-típ XTẮ-đi | nghiên cứu tiến cứu | N-COUNT | N4
++ pro- = phía trước: bắt đầu từ HÔM NAY và theo dõi về TƯƠNG LAI. Ngược với retrospective.
+= In a prospective study, data are collected as events happen. => Trong nghiên cứu tiến cứu, dữ liệu được thu thập khi sự việc diễn ra.
+~ A prospective study is = Nghiên cứu tiến cứu là | a study that follows participants forward in time = nghiên cứu theo dõi đối tượng về phía tương lai
+! forward in time
+@retrospective study | /ˌretrəˈspektɪv ˈstʌdi/ | rét-trơ-XPÉC-típ XTẮ-đi | nghiên cứu hồi cứu | N-COUNT | N4
++ retro- = phía sau: nhìn LẠI hồ sơ, dữ liệu đã có trong quá khứ. Bài tổng quan hệ thống loại các nghiên cứu hồi cứu.
+= A retrospective study was not considered in this review. => Nghiên cứu hồi cứu không được xem xét trong tổng quan này.
+~ A retrospective study is = Nghiên cứu hồi cứu là | a study that looks back at past records = nghiên cứu nhìn lại hồ sơ trong quá khứ
+! looks back at past records
+# B6 | Statistics and results – Thống kê và đọc kết quả | Phần Results và Discussion dùng nhiều con số: tỷ lệ hiện mắc (prevalence), trung bình (mean), tỷ số chênh (OR), khoảng tin cậy 95% (CI), giá trị p. Bài sâu răng ở Nepal và bài tổng quan hệ thống là hai ví dụ đọc số liệu rất tốt.
+@prevalence | /ˈprevələns/ | PRÉ-vơ-lần-s | tỷ lệ hiện mắc | N-UNCOUNT | N1
++ prevalent = phổ biến. Tỷ lệ người ĐANG mắc bệnh tại một thời điểm. Bài Nepal: prevalence of dental caries = 80,36%.
+= The prevalence of dental caries was 80.36%. => Tỷ lệ hiện mắc sâu răng là 80,36%.
+~ Prevalence is = Tỷ lệ hiện mắc là | the proportion of people who have a disease = tỷ lệ người đang mắc bệnh | at a particular time = tại một thời điểm
+! proportion who have a disease at a time
+@incidence | /ˈɪnsɪdəns/ | IN-xi-đần-s | tỷ lệ mới mắc | N-UNCOUNT | N3
++ Chỉ tính ca MỚI xuất hiện trong một khoảng thời gian. Mẹo: inCIdence = ca mới (new Cases), prevalence = tổng ca đang có.
+= Oral hygiene did not influence the incidence of dental caries. => Vệ sinh răng miệng không ảnh hưởng tỷ lệ mới mắc sâu răng.
+~ Incidence is = Tỷ lệ mới mắc là | the number of new cases of a disease = số ca bệnh mới | during a period of time = trong một khoảng thời gian
+! new cases · period of time
+@risk factor | /rɪsk ˈfæktə(r)/ | rít-x PHÉC-tờ | yếu tố nguy cơ | N-COUNT | N1
++ risk = nguy cơ. Thứ làm TĂNG khả năng mắc bệnh. Bài Nepal: không súc miệng sau khi ăn ngọt là yếu tố nguy cơ sâu răng.
+= Sugar intake is a major risk factor for caries. => Ăn đường là một yếu tố nguy cơ chính của sâu răng.
+~ A risk factor is = Yếu tố nguy cơ là | something that increases the chance = điều làm tăng khả năng | of developing a disease = mắc một bệnh
+! increases the chance of a disease
+@associated factor | /əˈsəʊʃieɪtɪd ˈfæktə(r)/ | ơ-XÂU-si-ây-tịt PHÉC-tờ | yếu tố liên quan | N-COUNT | N1
++ associate = liên kết. "Associated with" = có liên quan với, CHƯA chắc là nguyên nhân. Nghiên cứu cắt ngang chỉ cho biết liên quan, không chứng minh nhân quả.
+= Lack of insurance was an associated factor for caries. => Không có bảo hiểm là một yếu tố liên quan đến sâu răng.
+~ An associated factor is = Yếu tố liên quan là | a factor that is statistically linked to an outcome = yếu tố có liên hệ thống kê với một kết cục
+! statistically linked
+@mean | /miːn/ | min | giá trị trung bình | N-COUNT | L
++ Trong thống kê "mean" là trung bình (khác động từ mean = có nghĩa là). Viết kèm độ lệch chuẩn: mean age 31.73 ± 12.46.
+= The mean age of the participants was 31.73 years. => Tuổi trung bình của đối tượng là 31,73.
+~ The mean is = Giá trị trung bình là | the average value = giá trị trung bình cộng | calculated by adding all values and dividing by their number = tính bằng tổng các giá trị chia cho số giá trị
+! average value
+@odds ratio | /ɒdz ˈreɪʃiəʊ/ | ót-z RÂY-si-âu | tỷ số chênh (OR) | N-COUNT | N1
++ Viết tắt OR. OR > 1: nguy cơ cao hơn; OR < 1: thấp hơn; OR = 1: như nhau. Bài Nepal: không súc miệng sau khi ăn ngọt OR = 3,07.
+= Not rinsing the mouth had an odds ratio of 3.07. => Không súc miệng có tỷ số chênh là 3,07.
+~ An odds ratio is = Tỷ số chênh là | a number that compares the odds of an outcome = con số so sánh khả năng xảy ra một kết cục | between two groups = giữa hai nhóm
+! compares the odds between two groups
+@confidence interval | /ˈkɒnfɪdəns ˈɪntəvl/ | CON-phi-đần-s IN-tơ-vồ | khoảng tin cậy (CI) | N-COUNT | N1
++ Viết tắt CI, hay dùng 95% CI. Bài Nepal dịch "KTC 95%". Nếu khoảng tin cậy của OR chứa số 1 thì kết quả KHÔNG có ý nghĩa thống kê.
+= The 95% confidence interval was 1.31 to 7.18. => Khoảng tin cậy 95% là từ 1,31 đến 7,18.
+~ A confidence interval is = Khoảng tin cậy là | a range of values = một khoảng giá trị | that is likely to contain the true value = nhiều khả năng chứa giá trị thật
+! range likely to contain the true value
+@p-value | /ˈpiː ˌvæljuː/ | PI ve-liu | giá trị p | N-COUNT | N1
++ p = probability (xác suất). Thường lấy mốc p < 0.05 là có ý nghĩa thống kê. Bài tổng quan hệ thống: P = .60 → không có ý nghĩa.
+= A p-value below 0.05 was considered statistically significant. => Giá trị p dưới 0,05 được xem là có ý nghĩa thống kê.
+~ A p-value is = Giá trị p là | a number that shows how likely a result is due to chance = con số cho biết khả năng kết quả xảy ra do ngẫu nhiên
+! likely due to chance
+@statistically significant | /stəˈtɪstɪkli sɪɡˈnɪfɪkənt/ | xtơ-TÍT-xtích-li xíc-NI-phi-cần-t | có ý nghĩa thống kê | ADJ | N1
++ significant = đáng kể. Kết quả "thật", khó do ngẫu nhiên (thường p < 0,05). Có ý nghĩa thống kê chưa chắc đã quan trọng trên lâm sàng.
+= The difference was statistically significant. => Sự khác biệt có ý nghĩa thống kê.
+~ If a result is statistically significant, = Nếu kết quả có ý nghĩa thống kê, | it is unlikely to be due to chance = nó khó có thể do ngẫu nhiên
+! unlikely to be due to chance
+@heterogeneity | /ˌhetərədʒəˈniːəti/ | hét-tơ-rơ-chơ-NI-ơ-ti | tính không đồng nhất | N-UNCOUNT | N3
++ hetero- = khác + gen = loại: "khác loại". Trong phân tích gộp: các nghiên cứu cho kết quả khác nhau nhiều hay ít. Ngược nghĩa: homogeneity.
+= There was no heterogeneity between trials. => Không có sự không đồng nhất giữa các thử nghiệm.
+~ Heterogeneity is = Tính không đồng nhất là | the amount of difference = mức độ khác biệt | between the results of studies = giữa kết quả các nghiên cứu
+! difference between the results of studies
+@confounding | /kənˈfaʊndɪŋ/ | cần-PHAO-n-đinh | (yếu tố) gây nhiễu | ADJ | N3
++ confound = làm rối. Một yếu tố thứ ba làm sai lệch mối liên hệ. Bài tổng quan: fluoride là yếu tố gây nhiễu khi đánh giá việc chải răng.
+= Fluoride had a confounding effect on the results. => Fluoride có tác dụng gây nhiễu lên kết quả.
+~ A confounding factor is = Yếu tố gây nhiễu là | a third factor = một yếu tố thứ ba | that distorts the link between exposure and outcome = làm sai lệch mối liên hệ giữa phơi nhiễm và kết cục
+! third factor · distorts the link
+@bias | /ˈbaɪəs/ | BAI-ợt-s | sai lệch, thiên kiến | N-UNCOUNT | N3
++ Lỗi có hệ thống làm kết quả lệch về một phía. "Risk of bias" = nguy cơ sai lệch (dùng để đánh giá chất lượng RCT).
+= Blinding helps to reduce bias. => Làm mù giúp giảm sai lệch.
+~ Bias is = Sai lệch là | a systematic error = một lỗi có hệ thống | that makes results move away from the truth = làm kết quả lệch khỏi sự thật
+! systematic error

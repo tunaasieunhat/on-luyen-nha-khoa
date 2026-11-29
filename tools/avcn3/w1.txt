@@ -1,0 +1,274 @@
+# B1 | Research basics – Nghiên cứu khoa học là gì | Bài mở đầu của cô: nghiên cứu khoa học (scientific research) đi từ một vấn đề lâm sàng (clinical problem), tìm ra khoảng trống kiến thức (knowledge gap), đặt câu hỏi nghiên cứu (research question), mục tiêu (objective), giả thuyết (hypothesis) rồi chọn thiết kế nghiên cứu (study design). Kết quả được đăng thành bài báo (article) trên tạp chí (journal).
+@research | /rɪˈsɜːtʃ/ | ri-XƠ-ch | nghiên cứu | N-UNCOUNT | L
++ re- (lại) + search (tìm): "tìm đi tìm lại" cho tới khi ra câu trả lời. Không đếm được: nói "do research", "a research study", không nói "a research".
+= Research is important for evidence-based dentistry. => Nghiên cứu rất quan trọng cho nha khoa dựa trên bằng chứng.
+~ Research is = Nghiên cứu là | the careful study of a subject = việc tìm hiểu kỹ lưỡng một vấn đề | to discover new facts = để tìm ra dữ kiện mới
+! careful study · discover new facts
+@scientific research | /ˌsaɪənˈtɪfɪk rɪˈsɜːtʃ/ | xai-ần-TÍP-phích ri-XƠ-ch | nghiên cứu khoa học (NCKH) | N-UNCOUNT | L
++ scientific = thuộc về khoa học (science). Khác "tìm hiểu" thông thường ở chỗ có phương pháp rõ ràng, lặp lại được.
+= Scientific research starts from a clinical problem. => Nghiên cứu khoa học bắt đầu từ một vấn đề lâm sàng.
+~ Scientific research is = Nghiên cứu khoa học là | research that follows a systematic method = nghiên cứu theo một phương pháp có hệ thống | to answer a question = để trả lời một câu hỏi
+! systematic method · answer a question
+@evidence | /ˈevɪdəns/ | E-vi-đần-s | bằng chứng | N-UNCOUNT | L
++ Giống chữ "evident" (rõ ràng). "Evidence-based dentistry" = nha khoa dựa trên bằng chứng. Không đếm được: "strong evidence", không nói "an evidence".
+= There is strong evidence that fluoride prevents caries. => Có bằng chứng mạnh rằng fluoride phòng ngừa sâu răng.
+~ Evidence is = Bằng chứng là | facts or information = các dữ kiện hoặc thông tin | that show whether something is true = cho thấy một điều có đúng hay không
+! facts · show whether something is true
+@data | /ˈdeɪtə/ | ĐÂY-tờ | dữ liệu | N-UNCOUNT | L
++ Số nhiều của "datum" nhưng ngày nay dùng như danh từ không đếm được. "Collect data" = thu thập dữ liệu, "data collection" = việc thu thập dữ liệu.
+= The researchers collected data from 219 patients. => Các nhà nghiên cứu thu thập dữ liệu từ 219 bệnh nhân.
+~ Data is = Dữ liệu là | information such as numbers or facts = thông tin như con số hay dữ kiện | collected for analysis = được thu thập để phân tích
+! numbers or facts · collected for analysis
+@analysis | /əˈnæləsɪs/ | ơ-NE-lơ-xịt | sự phân tích | N-COUNT | L
++ Động từ: analyze (phân tích). Số nhiều: analyses /əˈnæləsiːz/. "Statistical analysis" = phân tích thống kê.
+= The analysis showed no difference between the two groups. => Phân tích cho thấy không có khác biệt giữa hai nhóm.
+~ An analysis is = Phân tích là | a careful examination of data = việc xem xét kỹ dữ liệu | to understand what it means = để hiểu ý nghĩa của nó
+! careful examination of data
+@clinical problem | /ˈklɪnɪkl ˈprɒbləm/ | CLI-ni-cồ PRO-blầm | vấn đề lâm sàng | N-COUNT | L
++ clinical = thuộc về lâm sàng (khám, chữa bệnh nhân thật). Theo cô: đề tài tốt luôn bắt đầu từ một vấn đề gặp trên ghế răng.
+= Dry socket after extraction is a common clinical problem. => Viêm ổ răng khô sau nhổ là một vấn đề lâm sàng thường gặp.
+~ A clinical problem is = Vấn đề lâm sàng là | a difficulty seen when treating patients = một khó khăn gặp khi điều trị bệnh nhân | that needs an answer = cần được giải đáp
+! difficulty seen when treating patients
+@knowledge gap | /ˈnɒlɪdʒ ɡæp/ | NO-lịch ghép | khoảng trống kiến thức | N-COUNT | L
++ gap = khoảng hở. "Identify the knowledge gap" = chỉ ra điều mà các nghiên cứu trước chưa trả lời. Phần Introduction phải nêu được khoảng trống này.
+= The authors identified a knowledge gap in the literature. => Các tác giả đã chỉ ra một khoảng trống kiến thức trong y văn.
+~ A knowledge gap is = Khoảng trống kiến thức là | something that is not yet known = điều chưa được biết | because no study has answered it = vì chưa nghiên cứu nào trả lời
+! not yet known · no study has answered it
+@research question | /rɪˈsɜːtʃ ˈkwestʃən/ | ri-XƠ-ch QUÉT-sừn | câu hỏi nghiên cứu | N-COUNT | L
++ "A good research project starts with a good question" (slide của cô). Câu hỏi phải cụ thể, trả lời được bằng dữ liệu.
+= Our research question was whether CAT is better than FAT. => Câu hỏi nghiên cứu của chúng tôi là liệu CAT có tốt hơn FAT không.
+~ A research question is = Câu hỏi nghiên cứu là | the specific question = câu hỏi cụ thể | that a study tries to answer = mà một nghiên cứu cố gắng trả lời
+! specific question · study tries to answer
+@objective | /əbˈdʒektɪv/ | ợp-CHÉC-típ | mục tiêu | N-COUNT | L
++ Gần nghĩa "aim". Trong bài báo hay gặp "The objective of this study was to…". Khác với "objective" là tính từ = khách quan.
+= The objective of this study was to assess the prevalence of caries. => Mục tiêu của nghiên cứu này là đánh giá tỷ lệ hiện mắc sâu răng.
+~ An objective is = Mục tiêu là | what a study plans to do or find out = điều nghiên cứu dự định làm hoặc tìm ra
+! what a study plans to do
+@hypothesis | /haɪˈpɒθəsɪs/ | hai-PO-thơ-xịt | giả thuyết | N-COUNT | L
++ hypo- (dưới) + thesis (luận điểm): một ý "đặt tạm" chờ kiểm chứng. Số nhiều: hypotheses. "Propose a hypothesis" = đề xuất giả thuyết.
+= The data did not support the hypothesis. => Dữ liệu không ủng hộ giả thuyết.
+~ A hypothesis is = Giả thuyết là | an idea that has not yet been proved = một ý chưa được chứng minh | and is tested in a study = và được kiểm tra trong nghiên cứu
+! idea not yet proved · tested
+@study design | /ˈstʌdi dɪˈzaɪn/ | XTẮ-đi đi-DAI-n | thiết kế nghiên cứu | N-COUNT | L
++ Trả lời câu "nghiên cứu được làm NHƯ THẾ NÀO": RCT, cohort, case-control, cross-sectional… Khác "article type" (loại bài báo).
+= The study design was an analytical cross-sectional study. => Thiết kế nghiên cứu là nghiên cứu cắt ngang phân tích.
+~ A study design is = Thiết kế nghiên cứu là | the plan of how a study is carried out = kế hoạch về cách tiến hành nghiên cứu
+! plan of how a study is carried out
+@journal | /ˈdʒɜːnl/ | CHƠ-nồ | tạp chí (khoa học) | N-COUNT | L
++ Gốc "jour" = ngày (tiếng Pháp): ra định kỳ. Ví dụ: Journal of Dentistry, International Journal of Applied Dental Sciences.
+= The article was published in a dental journal. => Bài báo được đăng trên một tạp chí nha khoa.
+~ A journal is = Tạp chí là | a magazine that publishes research articles = ấn phẩm đăng các bài báo nghiên cứu | in a specific field = trong một lĩnh vực cụ thể
+! magazine that publishes research articles
+@article | /ˈɑːtɪkl/ | A-ti-cồ | bài báo | N-COUNT | L
++ "Research article" = bài báo nghiên cứu, "review article" = bài tổng quan. Nhiều bài báo đăng trong một journal.
+= I read an article about clear aligners. => Tôi đọc một bài báo về khay chỉnh nha trong suốt.
+~ An article is = Bài báo là | a piece of writing = một bài viết | published in a journal = được đăng trên tạp chí
+! piece of writing · published in a journal
+@publication | /ˌpʌblɪˈkeɪʃn/ | pắp-bli-KÂY-sừn | bài báo, công bố (khoa học) | N-COUNT | L
++ Động từ: publish (xuất bản). "International publication" = công bố quốc tế, thứ mà giảng viên và nghiên cứu sinh cần có.
+= This is her first international publication. => Đây là công bố quốc tế đầu tiên của cô ấy.
+~ A publication is = Công bố là | a piece of research = một công trình nghiên cứu | that has been printed and made public = đã được in và công khai
+! printed and made public
+# B2 | Types of articles – Các loại bài báo và thiết kế nghiên cứu | Có bao nhiêu loại bài báo? Theo bài giảng: nhóm nghiên cứu (original research, clinical trial/RCT, observational study), nhóm dựa trên ca bệnh (case report, case series) và nhóm tổng quan (narrative, systematic, scoping review, meta-analysis). 5 bài báo các nhóm đã dịch rơi đúng vào các loại này.
+@original research | /əˈrɪdʒənl rɪˈsɜːtʃ/ | ơ-RÍ-chơ-nồ ri-XƠ-ch | bài nghiên cứu gốc | N-UNCOUNT | L
++ original = gốc, đầu tiên. Tác giả TỰ thu thập dữ liệu mới. Ví dụ: bài sâu răng ở Nepal, bài màu răng ở Bắc Ấn Độ.
+= The Nepal caries study is an original research article. => Nghiên cứu sâu răng ở Nepal là một bài nghiên cứu gốc.
+~ Original research is = Nghiên cứu gốc là | a study in which the authors = nghiên cứu mà tác giả | collect, generate, or analyze new data = tự thu thập, tạo ra hoặc phân tích dữ liệu mới
+! new data · authors collect
+@randomized controlled trial | /ˈrændəmaɪzd kənˈtrəʊld ˈtraɪəl/ | REN-đờ-mai-zd cần-TRÂU-đ TRAI-ồ | thử nghiệm đối chứng ngẫu nhiên (RCT) | N-COUNT | L
++ Viết tắt RCT. random = ngẫu nhiên (bốc thăm vào nhóm), controlled = có nhóm chứng, trial = thử nghiệm. Đứng cao trong tháp bằng chứng.
+= The new appliance was tested in a randomized controlled trial. => Khí cụ mới được kiểm tra trong một thử nghiệm đối chứng ngẫu nhiên.
+~ A randomized controlled trial is = Thử nghiệm đối chứng ngẫu nhiên là | a study that tests a treatment = nghiên cứu kiểm tra một điều trị | in which participants are randomly assigned = trong đó đối tượng được phân ngẫu nhiên | to groups = vào các nhóm
+! randomly assigned · tests a treatment
+@clinical trial | /ˈklɪnɪkl ˈtraɪəl/ | CLI-ni-cồ TRAI-ồ | thử nghiệm lâm sàng | N-COUNT | L
++ Nghiên cứu CAN THIỆP trên người (cho dùng thuốc, khí cụ…). Nếu có bốc thăm chia nhóm thì là RCT.
+= The clinical trial lasted two years. => Thử nghiệm lâm sàng kéo dài hai năm.
+~ A clinical trial is = Thử nghiệm lâm sàng là | a study that evaluates an intervention = nghiên cứu đánh giá một can thiệp | in human participants = trên người tham gia
+! evaluates an intervention · human participants
+@observational study | /ˌɒbzəˈveɪʃənl ˈstʌdi/ | óp-zơ-VÂY-sơ-nồ XTẮ-đi | nghiên cứu quan sát | N-COUNT | L
++ observe = quan sát. Nhà nghiên cứu chỉ NHÌN và GHI, không cho can thiệp. Gồm cắt ngang, bệnh chứng, đoàn hệ.
+= An observational study cannot prove cause and effect. => Nghiên cứu quan sát không chứng minh được quan hệ nhân quả.
+~ An observational study is = Nghiên cứu quan sát là | a study in which researchers observe = nghiên cứu mà nhà nghiên cứu quan sát | exposures and outcomes = phơi nhiễm và kết cục | without assigning an intervention = mà không phân bổ can thiệp
+! observe · without assigning an intervention
+@case report | /keɪs rɪˈpɔːt/ | kây-s ri-PO-t | báo cáo ca bệnh | N-COUNT | L
++ case = ca bệnh. MỘT bệnh nhân hoặc một ca đặc biệt. Ví dụ: bài "Management of localized aggressive periodontitis: A case report".
+= She wrote a case report about an impacted canine. => Cô ấy viết một báo cáo ca bệnh về răng nanh ngầm.
+~ A case report is = Báo cáo ca bệnh là | a detailed description = bản mô tả chi tiết | of one patient or one unusual clinical case = về một bệnh nhân hoặc một ca lâm sàng đặc biệt
+! one patient · detailed description
+@case series | /keɪs ˈsɪəriːz/ | kây-s XIA-ri-z | chuỗi ca bệnh | N-COUNT | L
++ series = chuỗi. NHIỀU bệnh nhân có cùng tình trạng. "series" số ít số nhiều viết giống nhau.
+= The case series included six patients with Class III malocclusion. => Chuỗi ca bệnh gồm sáu bệnh nhân sai khớp cắn loại III.
+~ A case series is = Chuỗi ca bệnh là | a description of several patients = bản mô tả nhiều bệnh nhân | with a similar condition = có tình trạng tương tự
+! several patients · similar condition
+@narrative review | /ˈnærətɪv rɪˈvjuː/ | NE-rơ-típ ri-VIU | tổng quan tường thuật | N-COUNT | L
++ narrative = kể lại. Giống bài viết học thuật, tóm tắt những gì đã biết. Cô tóm: Narrative = Understand (hiểu).
+= A narrative review summarizes complications after tooth extraction. => Một tổng quan tường thuật tóm tắt các biến chứng sau nhổ răng.
+~ A narrative review is = Tổng quan tường thuật là | a broad, descriptive summary = bản tóm tắt rộng, mang tính mô tả | of existing literature = về các tài liệu đã có
+! broad, descriptive summary · existing literature
+@systematic review | /ˌsɪstəˈmætɪk rɪˈvjuː/ | xít-xtơ-ME-tích ri-VIU | tổng quan hệ thống | N-COUNT | L
++ systematic = có hệ thống: tìm kiếm theo quy trình định trước, minh bạch, lặp lại được (theo PRISMA). Cô tóm: Systematic = Synthesize evidence (tổng hợp bằng chứng).
+= This systematic review followed the PRISMA guidelines. => Tổng quan hệ thống này tuân theo hướng dẫn PRISMA.
+~ A systematic review is = Tổng quan hệ thống là | a structured review = bài tổng quan có cấu trúc | using a predefined, transparent and reproducible search = dùng quy trình tìm kiếm định trước, minh bạch, lặp lại được
+! predefined, transparent, reproducible search
+@scoping review | /ˈskəʊpɪŋ rɪˈvjuː/ | XCÂU-pinh ri-VIU | tổng quan phạm vi | N-COUNT | L
++ scope = phạm vi. Trả lời: đã nghiên cứu gì, còn thiếu gì? Cô tóm: Scoping = Map the field (vẽ bản đồ lĩnh vực).
+= A scoping review mapped digital dentistry in orthodontics. => Một tổng quan phạm vi đã vẽ bản đồ nha khoa kỹ thuật số trong chỉnh nha.
+~ A scoping review is = Tổng quan phạm vi là | a review that maps evidence and knowledge gaps = bài tổng quan vẽ bản đồ bằng chứng và khoảng trống kiến thức | on a broad topic = về một chủ đề rộng
+! maps evidence · broad topic
+@meta-analysis | /ˌmetə əˈnæləsɪs/ | MÉ-tờ ơ-NE-lơ-xịt | phân tích gộp | N-COUNT | L
++ meta- = ở tầng trên: "phân tích của các phân tích". Dùng THỐNG KÊ gộp số liệu nhiều nghiên cứu. Số nhiều: meta-analyses.
+= A meta-analysis combined the results of twelve trials. => Một phân tích gộp đã kết hợp kết quả của mười hai thử nghiệm.
+~ A meta-analysis is = Phân tích gộp là | a statistical method = phương pháp thống kê | that combines results from multiple studies = kết hợp kết quả từ nhiều nghiên cứu
+! statistical method · combines results
+@cross-sectional study | /ˌkrɒs ˈsekʃənl ˈstʌdi/ | crot-XÉC-sơ-nồ XTẮ-đi | nghiên cứu cắt ngang | N-COUNT | L
++ cross-section = lát cắt: chụp một "lát cắt" tại MỘT thời điểm. Hay dùng để đo tỷ lệ hiện mắc (prevalence). Bài Nepal là "analytical cross-sectional study".
+= This cross-sectional study measured caries in dental students. => Nghiên cứu cắt ngang này đo sâu răng ở sinh viên nha khoa.
+~ A cross-sectional study is = Nghiên cứu cắt ngang là | a study that measures exposure and disease = nghiên cứu đo phơi nhiễm và bệnh | at one point in time = tại một thời điểm
+! one point in time
+@cohort study | /ˈkəʊhɔːt ˈstʌdi/ | CÂU-hot XTẮ-đi | nghiên cứu đoàn hệ | N-COUNT | L
++ cohort = một nhóm người đi cùng nhau. Theo dõi một nhóm theo THỜI GIAN để xem ai mắc bệnh.
+= The cohort study followed smokers for ten years. => Nghiên cứu đoàn hệ theo dõi người hút thuốc trong mười năm.
+~ A cohort study is = Nghiên cứu đoàn hệ là | a study that follows a group of people over time = nghiên cứu theo dõi một nhóm người theo thời gian | to see who develops a disease = để xem ai mắc bệnh
+! follows a group over time
+@case-control study | /ˌkeɪs kənˈtrəʊl ˈstʌdi/ | kây-s cần-TRÂU XTẮ-đi | nghiên cứu bệnh chứng | N-COUNT | L
++ Đi NGƯỢC: bắt đầu từ người ĐÃ bệnh (cases) và người không bệnh (controls), rồi hỏi lại quá khứ phơi nhiễm.
+= A case-control study compared patients with and without oral cancer. => Một nghiên cứu bệnh chứng so sánh bệnh nhân có và không có ung thư miệng.
+~ A case-control study is = Nghiên cứu bệnh chứng là | a study that compares people with a disease = nghiên cứu so sánh người có bệnh | to people without it = với người không có bệnh | and looks back at past exposures = và nhìn lại phơi nhiễm trong quá khứ
+! compares people with and without a disease · looks back
+# B3 | IMRaD – Cấu trúc bài báo quốc tế | Bài báo quốc tế có bộ khung IMRaD (Introduction – Methods – Results – and – Discussion), cộng thêm Title, Abstract, Conclusion, References. Cả 5 nhóm đều trình bày bài dịch theo đúng thứ tự này. Khi đọc, luôn tự hỏi 4 câu: Vì sao làm? Làm thế nào? Tìm thấy gì? Có ý nghĩa gì?
+@title | /ˈtaɪtl/ | TAI-tồ | tiêu đề | N-COUNT | L
++ Nhìn từ khóa cuối tiêu đề là biết loại bài: "…: A Case Report", "…: A Systematic Review", "…: A Cross-sectional Study".
+= The title tells you the study design. => Tiêu đề cho bạn biết thiết kế nghiên cứu.
+~ The title is = Tiêu đề là | a brief and informative description = phần mô tả ngắn gọn, nhiều thông tin | of the research study = về nghiên cứu
+! brief and informative description
+@abstract | /ˈæbstrækt/ | ÉP-xtréc-t | tóm tắt (bài báo) | N-COUNT | L
++ Thường chia 4 ý: Background – Methods – Results – Conclusion, kèm Keywords. Đọc abstract trước để biết có nên đọc cả bài.
+= Read the abstract before the full text. => Đọc phần tóm tắt trước khi đọc toàn văn.
+~ An abstract is = Tóm tắt là | a concise summary of a research article = bản tóm tắt cô đọng của bài báo | that presents the main information = trình bày thông tin chính
+! concise summary
+@keyword | /ˈkiːwɜːd/ | KI-uơ-đ | từ khóa | N-COUNT | L
++ key = chìa khóa + word = từ. Nằm cuối abstract, dùng để tìm bài trên PubMed. Ví dụ: "dental caries; epidemiology; oral hygiene".
+= Use keywords to search PubMed. => Dùng từ khóa để tìm kiếm trên PubMed.
+~ A keyword is = Từ khóa là | an important word = một từ quan trọng | that helps people find an article = giúp người khác tìm thấy bài báo
+! important word · find an article
+@background | /ˈbækɡraʊnd/ | BÉC-grao-n-đ | bối cảnh, đặt vấn đề | N-UNCOUNT | L
++ back (phía sau) + ground (nền): phần "nền" phía sau nghiên cứu. Là mục đầu của abstract.
+= The background explains why the study was needed. => Phần bối cảnh giải thích vì sao cần nghiên cứu này.
+~ Background is = Bối cảnh là | information about the problem = thông tin về vấn đề | that explains why a study was done = giải thích vì sao nghiên cứu được làm
+! explains why a study was done
+@introduction | /ˌɪntrəˈdʌkʃn/ | in-trơ-ĐẮC-sừn | đặt vấn đề, giới thiệu | N-COUNT | L
++ Chữ I trong IMRaD: "Why was the study done?" Nêu điều đã biết, khoảng trống kiến thức, lý do và mục tiêu.
+= The introduction ends with the aim of the study. => Phần đặt vấn đề kết thúc bằng mục tiêu nghiên cứu.
+~ The introduction is = Đặt vấn đề là | the section that gives the background = phần trình bày bối cảnh | identifies the research gap = chỉ ra khoảng trống nghiên cứu | and states the objective = và nêu mục tiêu
+! research gap · states the objective
+@methods | /ˈmeθədz/ | MÉ-thợt-z | đối tượng và phương pháp | N-PLURAL | L
++ Chữ M trong IMRaD: "How was the study done?" Còn gọi "Materials and Methods". Gồm thiết kế, đối tượng, quy trình, đo lường, thống kê.
+= The methods describe how participants were selected. => Phần phương pháp mô tả cách chọn đối tượng.
+~ The methods section = Phần phương pháp | describes in detail how the research was conducted = mô tả chi tiết cách nghiên cứu được tiến hành
+! how the research was conducted
+@results | /rɪˈzʌlts/ | ri-DẮL-t-s | kết quả | N-PLURAL | L
++ Chữ R trong IMRaD: "What did the researchers find?" Trình bày khách quan, có bảng (table) và hình (figure), CHƯA bàn luận.
+= The results are shown in Table 1. => Kết quả được trình bày ở Bảng 1.
+~ The results section = Phần kết quả | presents the findings = trình bày những phát hiện | in a clear and objective way = một cách rõ ràng và khách quan
+! findings · clear and objective
+@discussion | /dɪˈskʌʃn/ | đi-XCẮ-sừn | bàn luận | N-COUNT | L
++ Chữ D trong IMRaD: "What do the findings mean?" So sánh với nghiên cứu trước, nêu điểm mạnh và hạn chế (limitations).
+= In the discussion, the authors compared their results with previous studies. => Trong phần bàn luận, tác giả so sánh kết quả với các nghiên cứu trước.
+~ The discussion = Phần bàn luận | interprets the main findings = diễn giải các phát hiện chính | and compares them with previous studies = và so sánh với nghiên cứu trước
+! interprets the main findings · compares with previous studies
+@conclusion | /kənˈkluːʒn/ | cần-CLU-giừn | kết luận | N-COUNT | L
++ Động từ: conclude. Trả lời thẳng câu hỏi nghiên cứu, ngắn gọn. Đừng nhầm với "summary" của abstract.
+= The conclusion answers the research question. => Phần kết luận trả lời câu hỏi nghiên cứu.
+~ The conclusion is = Kết luận là | the final section = phần cuối cùng | that summarizes the main findings = tóm tắt các phát hiện chính | and answers the research question = và trả lời câu hỏi nghiên cứu
+! final section · answers the research question
+@references | /ˈrefrənsɪz/ | RÉP-phrần-xịt | tài liệu tham khảo | N-PLURAL | L
++ Danh sách mọi nguồn được trích dẫn (cite), có số [1], [2]… trong bài. Động từ: refer to (tham khảo).
+= Check the references to find the original study. => Kiểm tra tài liệu tham khảo để tìm nghiên cứu gốc.
+~ References are = Tài liệu tham khảo là | a list of all sources cited in the article = danh sách mọi nguồn được trích dẫn trong bài
+! list of all sources cited
+@limitation | /ˌlɪmɪˈteɪʃn/ | li-mi-TÂY-sừn | hạn chế (của nghiên cứu) | N-COUNT | N2
++ limit = giới hạn. Bài màu răng: "The limitation of study was its small sample size" (hạn chế là cỡ mẫu nhỏ). Hay nằm cuối phần Discussion.
+= The main limitation was the small sample size. => Hạn chế chính là cỡ mẫu nhỏ.
+~ A limitation is = Hạn chế là | a weakness of a study = điểm yếu của nghiên cứu | that may affect its results = có thể ảnh hưởng đến kết quả
+! weakness of a study
+# B4 | Research verbs – Động từ dùng trong nghiên cứu | Bảng "Essential research verbs" của cô đi theo đúng hành trình một nghiên cứu: xác định vấn đề → xây dựng câu hỏi → thiết kế → tiến hành → tuyển đối tượng → thu thập, đo lường, phân tích → diễn giải, báo cáo → nộp bài, sửa, được chấp nhận hoặc bị từ chối → xuất bản và được trích dẫn.
+@identify | /aɪˈdentɪfaɪ/ | ai-ĐEN-ti-phai | xác định | V-T | L
++ Giống "identity" (danh tính): nhận ra đúng cái đó là gì. Cụm hay gặp: identify a research problem, identify the knowledge gap.
+= First, identify a research problem. => Trước tiên, xác định một vấn đề nghiên cứu.
+~ To identify is = Xác định là | to recognize and name something = nhận ra và gọi tên một điều
+! recognize and name
+@formulate | /ˈfɔːmjuleɪt/ | PHO-miu-lây-t | xây dựng (câu hỏi, giả thuyết) | V-T | L
++ formula = công thức: viết ra cho rõ ràng, chặt chẽ. Cụm: formulate a research question.
+= We formulated a clear research question. => Chúng tôi xây dựng một câu hỏi nghiên cứu rõ ràng.
+~ To formulate is = Xây dựng là | to develop and express an idea clearly = phát triển và diễn đạt một ý cho rõ ràng
+! develop and express clearly
+@propose | /prəˈpəʊz/ | prơ-PÂU-z | đề xuất | V-T | L
++ pro- (về phía trước) + pose (đặt): đặt một ý ra trước mọi người. Cụm: propose a hypothesis.
+= The authors proposed a new hypothesis. => Các tác giả đề xuất một giả thuyết mới.
+~ To propose is = Đề xuất là | to suggest an idea or plan = đưa ra một ý tưởng hoặc kế hoạch | for others to consider = để người khác xem xét
+! suggest an idea or plan
+@conduct | /kənˈdʌkt/ | cần-ĐẮC-t | tiến hành | V-T | L
++ Động từ nhấn âm sau (con-DUCT). "Conduct a study" = tiến hành nghiên cứu; "the study was conducted from January to April 2022".
+= The study was conducted at a government hospital. => Nghiên cứu được tiến hành tại một bệnh viện công.
+~ To conduct is = Tiến hành là | to organize and carry out an activity = tổ chức và thực hiện một hoạt động
+! carry out
+@recruit | /rɪˈkruːt/ | ri-CRU-t | tuyển (đối tượng) | V-T | L
++ Nghĩa gốc là "tuyển quân". Trong nghiên cứu: recruit participants = mời và tuyển người tham gia.
+= We recruited 117 volunteers from North India. => Chúng tôi tuyển 117 tình nguyện viên từ miền Bắc Ấn Độ.
+~ To recruit is = Tuyển là | to find people and persuade them = tìm người và thuyết phục họ | to take part in a study = tham gia nghiên cứu
+! find people · take part
+@enroll | /ɪnˈrəʊl/ | in-RÂU | đưa vào nghiên cứu | V-T | L
++ Sau khi recruit và họ đồng ý (informed consent) thì enroll: chính thức ghi tên vào danh sách nghiên cứu. Anh Anh viết "enrol".
+= Patients who gave consent were enrolled in the study. => Bệnh nhân đồng ý tham gia được đưa vào nghiên cứu.
+~ To enroll is = Đưa vào là | to officially put someone on the list of a study = chính thức ghi tên một người vào danh sách nghiên cứu
+! officially put on the list
+@collect | /kəˈlekt/ | cơ-LÉC-t | thu thập | V-T | L
++ Danh từ: collection. "Collect data" = thu thập dữ liệu bằng bảng câu hỏi, khám lâm sàng, đo đạc…
+= A questionnaire was used to collect data. => Bộ câu hỏi được dùng để thu thập dữ liệu.
+~ To collect is = Thu thập là | to bring information together = gom thông tin lại | from different sources = từ nhiều nguồn
+! bring information together
+@measure | /ˈmeʒə(r)/ | MÉ-giơ | đo lường | V-T | L
++ Danh từ: measurement (phép đo). Ví dụ của cô: measure alveolar bone thickness (đo độ dày xương ổ răng).
+= Tooth shade was measured with a digital colorimeter. => Màu răng được đo bằng máy đo màu kỹ thuật số.
+~ To measure is = Đo lường là | to find the size, amount or degree of something = xác định kích thước, lượng hoặc mức độ của một thứ
+! size, amount or degree
+@analyze | /ˈænəlaɪz/ | E-nơ-lai-z | phân tích | V-T | L
++ Danh từ: analysis. Anh Anh viết "analyse". Cụm: analyze the data.
+= The data were analyzed with SPSS software. => Dữ liệu được phân tích bằng phần mềm SPSS.
+~ To analyze is = Phân tích là | to examine something in detail = xem xét kỹ lưỡng | to understand it = để hiểu nó
+! examine in detail
+@interpret | /ɪnˈtɜːprɪt/ | in-TƠ-prịt | diễn giải | V-T | L
++ Nghĩa thường gặp là "phiên dịch". Trong nghiên cứu: giải thích con số nói lên điều gì. Đây là việc của phần Discussion.
+= Interpret the results with caution. => Hãy diễn giải kết quả một cách thận trọng.
+~ To interpret is = Diễn giải là | to explain the meaning of results = giải thích ý nghĩa của kết quả
+! explain the meaning
+@compare | /kəmˈpeə(r)/ | cầm-PE | so sánh | V-T | L
++ Danh từ: comparison (chữ C trong PICO). Cụm: compare two groups, compared with previous studies.
+= We compared two groups of patients. => Chúng tôi so sánh hai nhóm bệnh nhân.
+~ To compare is = So sánh là | to look at how two things = xem hai thứ | are similar or different = giống hoặc khác nhau thế nào
+! similar or different
+@cite | /saɪt/ | xai-t | trích dẫn | V-T | L
++ Danh từ: citation. Đọc giống "site". Mỗi lần cite là có một số [ ] dẫn tới mục trong References.
+= Always cite previous studies correctly. => Luôn trích dẫn các nghiên cứu trước cho đúng.
+~ To cite is = Trích dẫn là | to mention a source = nêu một nguồn | as evidence for what you write = làm bằng chứng cho điều mình viết
+! mention a source
+@submit | /səbˈmɪt/ | xợp-MÍT | nộp (bài báo) | V-T | L
++ sub- (đưa lên) + mit (gửi). "Submit a manuscript" = nộp bản thảo cho tạp chí.
+= The authors submit the manuscript to a dental journal. => Các tác giả nộp bản thảo cho một tạp chí nha khoa.
+~ To submit is = Nộp là | to send work to a journal = gửi công trình đến tạp chí | so that it can be considered for publication = để được xem xét đăng
+! send to a journal
+@revise | /rɪˈvaɪz/ | ri-VAI-z | chỉnh sửa | V-T | L
++ re- (lại) + vise (nhìn): nhìn lại rồi sửa theo góp ý của phản biện (reviewers). Sau đó resubmit (nộp lại).
+= The authors revised the manuscript after peer review. => Các tác giả chỉnh sửa bản thảo sau phản biện.
+~ To revise is = Chỉnh sửa là | to change a piece of writing = thay đổi một bài viết | to improve it = để làm nó tốt hơn
+! change to improve
+@reject | /rɪˈdʒekt/ | ri-CHÉC-t | từ chối | V-T | L
++ Ngược nghĩa với accept (chấp nhận). "The paper is rejected" = bài báo bị từ chối đăng.
+= The journal rejected the paper. => Tạp chí đã từ chối bài báo.
+~ To reject is = Từ chối là | to refuse to accept something = không chấp nhận một thứ
+! refuse to accept
+@publish | /ˈpʌblɪʃ/ | PẮP-blít-s | xuất bản, đăng | V-T | L
++ public = công khai: đưa ra cho mọi người đọc. Danh từ: publication.
+= The study was published in 2023. => Nghiên cứu được đăng năm 2023.
+~ To publish is = Xuất bản là | to make a piece of writing available = đưa một bài viết ra | for the public to read = cho công chúng đọc
+! make available for the public

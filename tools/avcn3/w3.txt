@@ -1,0 +1,227 @@
+# B7 | Dental caries and oral hygiene – Sâu răng và vệ sinh răng miệng | Từ vựng từ 2 bài báo: "Dental caries, tobacco usage and associated risk factors… in Western Nepal" (nghiên cứu cắt ngang) và "Personal oral hygiene and dental caries: a systematic review of randomised controlled trials" (tổng quan hệ thống), cộng nhóm từ sâu răng trong bài giảng của cô.
+@dental caries | /ˈdentl ˈkeəriːz/ | ĐEN-tồ KE-ri-z | sâu răng | N-UNCOUNT | N1
++ caries (Latin) = mục, thối. Luôn có -s nhưng KHÔNG phải số nhiều: "dental caries is…". Định nghĩa trong bài Nepal: phá hủy khu trú mô cứng do acid từ vi khuẩn lên men carbohydrate.
+= Dental caries is the most prevalent non-communicable disease. => Sâu răng là bệnh không lây nhiễm phổ biến nhất.
+~ Dental caries is = Sâu răng là | the localized destruction of dental hard tissue = sự phá hủy khu trú mô cứng của răng | by acids from bacterial fermentation = bởi acid từ quá trình lên men của vi khuẩn
+! localized destruction · bacterial fermentation
+@coronal caries | /kəˈrəʊnl ˈkeəriːz/ | cơ-RÂU-nồ KE-ri-z | sâu thân răng | N-UNCOUNT | N1
++ corona = vương miện, thân răng (crown). Đối lập với root caries (sâu chân răng).
+= The review assessed coronal caries in children and adults. => Bài tổng quan đánh giá sâu thân răng ở trẻ em và người lớn.
+~ Coronal caries is = Sâu thân răng là | decay on the crown of a tooth = sâu ở phần thân răng
+! decay on the crown
+@root caries | /ruːt ˈkeəriːz/ | rút KE-ri-z | sâu chân răng | N-UNCOUNT | N1
++ root = chân răng. Hay gặp ở người lớn tuổi bị tụt nướu làm lộ chân răng.
+= Root caries is common in older adults. => Sâu chân răng hay gặp ở người lớn tuổi.
+~ Root caries is = Sâu chân răng là | decay on the root surface of a tooth = sâu ở bề mặt chân răng
+! decay on the root surface
+@DMFT index | /ˌdiː em ef ˈtiː ˈɪndeks/ | đi em ép TI IN-đéc-x | chỉ số DMFT (răng sâu – mất – trám) | N-COUNT | N1
++ D = Decayed (sâu), M = Missing (mất), F = Filled (trám), T = Teeth (răng). DMFS: S = Surfaces (mặt răng), chi tiết hơn. Bài Nepal khám theo tiêu chuẩn WHO.
+= Caries was recorded using the DMFT index. => Sâu răng được ghi nhận bằng chỉ số DMFT.
+~ The DMFT index is = Chỉ số DMFT là | the number of decayed, missing and filled teeth = số răng sâu, mất và trám | of a person = của một người
+! decayed, missing and filled teeth
+@dental plaque | /ˈdentl plæk/ | ĐEN-tồ pléc | mảng bám răng | N-UNCOUNT | N3
++ Lớp màng mềm chứa vi khuẩn bám trên răng. Cứng lại thành cao răng (calculus). Viên nhuộm (disclosing tablet) làm mảng bám hiện màu.
+= Brushing removes dental plaque. => Chải răng giúp loại bỏ mảng bám răng.
+~ Dental plaque is = Mảng bám răng là | a soft sticky layer of bacteria = lớp mềm, dính chứa vi khuẩn | that forms on the teeth = hình thành trên răng
+! soft sticky layer of bacteria
+@biofilm | /ˈbaɪəʊfɪlm/ | BAI-âu-phiu-m | màng sinh học | N-COUNT | N3
++ bio = sự sống + film = màng mỏng. Mảng bám chính là một biofilm. Bài tổng quan: biofilm ở khe nứt không loại được bằng làm sạch cơ học.
+= Biofilm in cracks and crevices is hard to remove. => Màng sinh học trong vết nứt và khe hở rất khó loại bỏ.
+~ A biofilm is = Màng sinh học là | a thin layer of microorganisms = lớp mỏng vi sinh vật | attached to a surface = bám trên một bề mặt
+! thin layer of microorganisms
+@oral hygiene | /ˈɔːrəl ˈhaɪdʒiːn/ | O-rồ HAI-chin | vệ sinh răng miệng | N-UNCOUNT | N3
++ AVCN2 đã học hygiene và oral. Bài tổng quan định nghĩa personal oral hygiene = chải răng, có hoặc không dùng dụng cụ làm sạch kẽ.
+= Personal oral hygiene alone did not prevent caries. => Riêng vệ sinh răng miệng cá nhân không ngăn được sâu răng.
+~ Oral hygiene is = Vệ sinh răng miệng là | keeping the mouth and teeth clean = giữ cho miệng và răng sạch sẽ
+! keeping the mouth and teeth clean
+@interproximal cleaning | /ˌɪntəˈprɒksɪml ˈkliːnɪŋ/ | in-tơ-PRÓC-xi-mồ CLI-ninh | làm sạch kẽ răng | N-UNCOUNT | N3
++ inter- = giữa + proximal = mặt bên (mặt tiếp giáp). Dùng chỉ nha khoa, bàn chải kẽ.
+= Floss is used for interproximal cleaning. => Chỉ nha khoa được dùng để làm sạch kẽ răng.
+~ Interproximal cleaning is = Làm sạch kẽ răng là | cleaning the spaces between the teeth = làm sạch khoảng giữa các răng
+! spaces between the teeth
+@disclosing tablet | /dɪsˈkləʊzɪŋ ˈtæblət/ | đít-XCLÂU-zinh TÉP-lợt | viên nhuộm mảng bám | N-COUNT | N3
++ disclose = để lộ ra. Nhai viên thuốc, mảng bám sót lại đổi màu nên dễ thấy chỗ chải chưa sạch.
+= Disclosing tablets show where plaque remains. => Viên nhuộm cho thấy chỗ mảng bám còn sót.
+~ A disclosing tablet is = Viên nhuộm mảng bám là | a tablet that colors plaque = viên làm mảng bám đổi màu | so that it can be seen = để có thể nhìn thấy
+! colors plaque
+@fluoride varnish | /ˈflɔːraɪd ˈvɑːnɪʃ/ | PHLO-rai-đ VA-nít-s | véc-ni fluor | N-UNCOUNT | N3
++ varnish = lớp sơn bóng. Chế phẩm fluor nồng độ cao bôi lên răng để phòng sâu. AVCN2 đã học fluoride.
+= The dentist applied fluoride varnish to the child's teeth. => Nha sĩ bôi véc-ni fluor lên răng của bé.
+~ Fluoride varnish is = Véc-ni fluor là | a fluoride coating = lớp phủ chứa fluor | painted on the teeth to prevent caries = bôi lên răng để phòng sâu răng
+! fluoride coating painted on the teeth
+@dental prophylaxis | /ˈdentl ˌprɒfɪˈlæksɪs/ | ĐEN-tồ prô-phi-LÉC-xịt | làm sạch dự phòng (chuyên nghiệp) | N-UNCOUNT | N3
++ pro- (trước) + phylaxis (bảo vệ): bảo vệ trước khi bệnh. Do nha sĩ làm tại phòng khám (lấy cao, đánh bóng). AVCN2 U15 có prophylaxis.
+= Trials of dental prophylaxis by a professional were excluded. => Các thử nghiệm về làm sạch răng dự phòng do nhân viên chuyên môn thực hiện bị loại.
+~ Dental prophylaxis is = Làm sạch dự phòng là | professional cleaning of the teeth = làm sạch răng chuyên nghiệp | to prevent disease = để phòng bệnh
+! professional cleaning
+@food impaction | /fuːd ɪmˈpækʃn/ | phút im-PÉC-sừn | giắt thức ăn | N-UNCOUNT | N3
++ impaction = sự nhồi, kẹt. Bài tổng quan: vệ sinh răng miệng giúp loại bỏ thức ăn giắt. Khác "impacted tooth" (răng ngầm) ở bài chỉnh nha.
+= Oral hygiene can remove food impactions. => Vệ sinh răng miệng có thể loại bỏ thức ăn giắt.
+~ Food impaction is = Giắt thức ăn là | food that is forced and trapped = thức ăn bị nhồi và kẹt lại | between the teeth = giữa các răng
+! trapped between the teeth
+@halitosis | /ˌhælɪˈtəʊsɪs/ | he-li-TÂU-xịt | hôi miệng | N-UNCOUNT | N1
++ halitus (Latin) = hơi thở + -osis = tình trạng bệnh. Bài Nepal: một trong các tác hại của thuốc lá.
+= Smoking can cause halitosis. => Hút thuốc có thể gây hôi miệng.
+~ Halitosis is = Hôi miệng là | unpleasant breath = hơi thở có mùi khó chịu
+! unpleasant breath
+@tooth discoloration | /tuːθ dɪsˌkʌləˈreɪʃn/ | tút-th đít-cắ-lơ-RÂY-sừn | nhiễm màu, đổi màu răng | N-UNCOUNT | N1
++ dis- (mất) + color (màu): răng mất màu bình thường. Bài Nepal liệt kê là tác hại của thuốc lá; bài màu răng loại răng bị nhiễm màu.
+= Tobacco causes tooth discoloration. => Thuốc lá gây nhiễm màu răng.
+~ Tooth discoloration is = Nhiễm màu răng là | a change in the normal color of a tooth = sự thay đổi màu bình thường của răng
+! change in the normal color
+@pit and fissure sealant | /pɪt ən ˈfɪʃə ˈsiːlənt/ | pít ần PHI-sờ XI-lần-t | chất trám bít hố rãnh | N-COUNT | N1
++ pit = hố, fissure = rãnh (mặt nhai), seal = bịt kín. Phòng sâu răng cho trẻ em.
+= Pit and fissure sealants protect children's molars. => Chất trám bít hố rãnh bảo vệ răng hàm của trẻ.
+~ A pit and fissure sealant is = Chất trám bít hố rãnh là | a coating placed in the grooves of back teeth = lớp phủ đặt vào rãnh của răng sau | to prevent caries = để phòng sâu răng
+! coating in the grooves · prevent caries
+@refined carbohydrates | /rɪˈfaɪnd ˌkɑːbəʊˈhaɪdreɪts/ | ri-PHAI-n-đ ca-bâu-HAI-đrây-t-s | carbohydrate tinh chế (đường tinh luyện, tinh bột trắng) | N-PLURAL | N1
++ refined = đã tinh luyện. Ăn thường xuyên là yếu tố nguy cơ sâu răng (bài Nepal).
+= Frequent intake of refined carbohydrates increases caries risk. => Ăn thường xuyên carbohydrate tinh chế làm tăng nguy cơ sâu răng.
+~ Refined carbohydrates are = Carbohydrate tinh chế là | sugars and starches = đường và tinh bột | that have been processed = đã qua chế biến
+! processed sugars and starches
+@non-communicable disease | /ˌnɒn kəˈmjuːnɪkəbl dɪˈziːz/ | non cơ-MIU-ni-cơ-bồ đi-ZI-z | bệnh không lây nhiễm (NCD) | N-COUNT | N1
++ non- (không) + communicable (truyền được). Viết tắt NCD. Sâu răng là NCD phổ biến nhất thế giới.
+= Caries is the most prevalent non-communicable disease. => Sâu răng là bệnh không lây nhiễm phổ biến nhất.
+~ A non-communicable disease is = Bệnh không lây nhiễm là | a disease that does not spread = bệnh không lây | from person to person = từ người sang người
+! does not spread from person to person
+@rinse | /rɪns/ | rin-s | súc (miệng) | V-T | N1
++ "Rinse the mouth with water" = súc miệng bằng nước. Bài Nepal: không súc miệng sau khi ăn đồ ngọt làm tăng tỷ số chênh sâu răng (OR 3,07). Danh từ: a fluoride rinse = nước súc miệng fluor.
+= Rinse your mouth with water after eating sweets. => Hãy súc miệng bằng nước sau khi ăn đồ ngọt.
+~ To rinse is = Súc là | to wash something quickly with water = rửa nhanh bằng nước | to remove dirt = để loại bỏ chất bẩn
+! wash quickly with water
+@abstain from | /əbˈsteɪn frəm/ | ợp-XTÂY-n phrầm | kiêng, không dùng | V-I | N1
++ Luôn đi với "from". Bài Nepal: abstaining from tobacco usage = không sử dụng thuốc lá. Slide nhóm ghi "Abstaining: Tránh sử dụng", nhớ đủ cụm "abstain from".
+= He abstains from tobacco. => Anh ấy không sử dụng thuốc lá.
+~ To abstain from something is = Kiêng một thứ là | to choose not to do or use it = chọn không làm hoặc không dùng nó
+! choose not to use
+# B8 | Orthodontics – Chỉnh nha | Từ vựng chỉnh nha trong bài giảng của cô và bài tổng quan hệ thống "Clear Aligner Treatment: Indications, Advantages, and Adverse Effects" (nhóm Orthodontics). Hai hướng điều trị: khay trong suốt (CAT) và mắc cài cố định (FAT).
+@malocclusion | /ˌmæləˈkluːʒn/ | me-lơ-CLU-giừn | sai khớp cắn | N-COUNT | L
++ mal- = xấu, sai + occlusion = khớp cắn. Bài tổng quan: CAT phù hợp sai khớp cắn nhẹ đến trung bình (mild to moderate malocclusion).
+= CAT is indicated for mild to moderate malocclusion. => CAT được chỉ định cho sai khớp cắn nhẹ đến trung bình.
+~ Malocclusion is = Sai khớp cắn là | an incorrect relationship = sự tương quan không đúng | between the upper and lower teeth = giữa răng trên và răng dưới
+! incorrect relationship · upper and lower teeth
+@crowding | /ˈkraʊdɪŋ/ | CRAO-đinh | chen chúc răng | N-UNCOUNT | L
++ crowd = đám đông. Răng thiếu chỗ nên mọc lệch, chồng lên nhau. Ngược với spacing.
+= The patient has severe crowding in the lower arch. => Bệnh nhân bị chen chúc răng nặng ở cung hàm dưới.
+~ Crowding is = Chen chúc răng là | when there is not enough space = khi không đủ chỗ | for the teeth to line up = để các răng xếp thẳng hàng
+! not enough space
+@spacing | /ˈspeɪsɪŋ/ | XPÂY-xinh | thưa răng | N-UNCOUNT | L
++ space = khoảng trống. Có khe hở giữa các răng. Bài nha chu: spacing là lý do bệnh nhân đi khám.
+= Spacing between the front teeth is common. => Thưa răng giữa các răng trước khá thường gặp.
+~ Spacing is = Thưa răng là | gaps between the teeth = những khe hở giữa các răng
+! gaps between the teeth
+@leveling and alignment | /ˈlevəlɪŋ ən əˈlaɪnmənt/ | LÉ-vơ-linh ần ơ-LAI-n-mần-t | làm phẳng và sắp xếp răng | N-UNCOUNT | L
++ level = mặt phẳng, align = xếp thẳng hàng. Giai đoạn đầu của chỉnh nha mắc cài.
+= Leveling and alignment is the first stage of treatment. => Làm phẳng và sắp xếp răng là giai đoạn đầu của điều trị.
+~ Leveling and alignment is = Làm phẳng và sắp xếp là | moving teeth = di chuyển răng | into a flat and straight line = về một đường phẳng và thẳng
+! flat and straight line
+@proclination | /ˌprəʊklɪˈneɪʃn/ | prâu-cli-NÂY-sừn | nghiêng răng ra trước | N-UNCOUNT | L
++ pro- = về phía trước + cline = nghiêng. Ngược nghĩa: retroclination (nghiêng ra sau).
+= Proclination of the incisors increases overjet. => Nghiêng răng cửa ra trước làm tăng độ cắn chìa.
+~ Proclination is = Nghiêng răng ra trước là | forward tipping of the teeth = sự nghiêng răng về phía trước
+! forward tipping
+@retroclination | /ˌretrəʊklɪˈneɪʃn/ | rét-trâu-cli-NÂY-sừn | nghiêng răng ra sau | N-UNCOUNT | L
++ retro- = về phía sau + cline = nghiêng.
+= Retroclination of the upper incisors is seen in Class II division 2. => Nghiêng răng cửa trên ra sau gặp ở loại II tiểu loại 2.
+~ Retroclination is = Nghiêng răng ra sau là | backward tipping of the teeth = sự nghiêng răng về phía sau
+! backward tipping
+@inclination | /ˌɪnklɪˈneɪʃn/ | in-cli-NÂY-sừn | độ nghiêng răng | N-COUNT | L
++ Bài chỉnh nha có buccolingual inclination = độ nghiêng ngoài – trong. Khác angulation (độ nghiêng gần – xa).
+= Aligners can control buccolingual inclination. => Khay có thể kiểm soát độ nghiêng ngoài – trong.
+~ Inclination is = Độ nghiêng là | the degree to which a tooth leans = mức độ một răng nghiêng
+! degree a tooth leans
+@angulation | /ˌæŋɡjuˈleɪʃn/ | en-ghiu-LÂY-sừn | độ nghiêng gần – xa | N-COUNT | L
++ angle = góc. Góc nghiêng của trục răng theo chiều gần – xa (mesiodistal).
+= The bracket corrects the angulation of the canine. => Mắc cài điều chỉnh độ nghiêng gần – xa của răng nanh.
+~ Angulation is = Độ nghiêng gần – xa là | the mesiodistal tilt of a tooth = độ nghiêng theo chiều gần – xa của răng
+! mesiodistal tilt
+@torque | /tɔːk/ | toóc | torque, độ nghiêng ngoài – trong của chân răng | N-UNCOUNT | L
++ Nghĩa vật lý: mô-men xoắn. Trong chỉnh nha: xoay chân răng theo chiều ngoài – trong. Bài tổng quan: CAT kiểm soát torque kém hơn mắc cài.
+= Torque control is difficult with aligners. => Kiểm soát torque khó khi dùng khay.
+~ Torque is = Torque là | the buccolingual inclination of a tooth root = độ nghiêng ngoài – trong của chân răng | produced by a twisting force = tạo ra bởi lực xoắn
+! twisting force · root inclination
+@tooth movement | /tuːθ ˈmuːvmənt/ | tút-th MU-v-mần-t | di chuyển răng | N-COUNT | L
++ "Orthodontic movement" = di chuyển răng trong chỉnh nha. "Complex movements" (xoay, trồi, lún nhiều) khó làm với khay.
+= Complex tooth movements are harder with clear aligners. => Các di chuyển răng phức tạp khó thực hiện hơn với khay trong suốt.
+~ Tooth movement is = Di chuyển răng là | the change of a tooth's position = sự thay đổi vị trí của răng | caused by orthodontic force = do lực chỉnh nha
+! change of position · orthodontic force
+@anchorage | /ˈæŋkərɪdʒ/ | EN-cơ-rịch | neo chặn | N-UNCOUNT | L
++ anchor = mỏ neo. Phần giữ không cho răng "neo" di chuyển ngược khi kéo răng khác. Ví dụ: minivis làm neo chặn.
+= Mini-screws provide absolute anchorage. => Vít nhỏ tạo neo chặn tuyệt đối.
+~ Anchorage is = Neo chặn là | resistance to unwanted tooth movement = sự chống lại di chuyển răng không mong muốn
+! resistance to unwanted movement
+@bracket | /ˈbrækɪt/ | BRÉ-kịt | mắc cài | N-COUNT | L
++ Nghĩa thường: cái giá đỡ, dấu ngoặc. Gắn lên mặt răng, dây cung đi qua. "Self-ligating bracket" = mắc cài tự buộc.
+= A bracket is bonded to each tooth. => Mỗi răng được gắn một mắc cài.
+~ A bracket is = Mắc cài là | a small attachment bonded to a tooth = một khối nhỏ gắn lên răng | that holds the archwire = để giữ dây cung
+! small attachment · holds the archwire
+@archwire | /ˈɑːtʃwaɪə(r)/ | A-ch-oai-ờ | dây cung | N-COUNT | L
++ arch = cung (hàm) + wire = dây. Đi qua các mắc cài, tạo lực di chuyển răng.
+= The archwire was changed every month. => Dây cung được thay mỗi tháng.
+~ An archwire is = Dây cung là | a wire that runs through the brackets = sợi dây chạy qua các mắc cài | and moves the teeth = và làm răng di chuyển
+! runs through the brackets
+@space closure | /speɪs ˈkləʊʒə(r)/ | xpây-s CLÂU-giờ | đóng khoảng | N-UNCOUNT | L
++ close = đóng. Đóng khe sau nhổ răng hoặc khe thưa.
+= Space closure took six months after extraction. => Đóng khoảng mất sáu tháng sau nhổ răng.
+~ Space closure is = Đóng khoảng là | closing gaps between teeth = đóng các khe giữa răng | by moving teeth together = bằng cách đưa răng lại gần nhau
+! closing gaps
+@retraction | /rɪˈtrækʃn/ | ri-TRÉC-sừn | kéo lùi | N-UNCOUNT | L
++ re- (lại) + tract (kéo). Hay gặp: canine retraction (kéo lùi răng nanh), en-masse retraction.
+= Canine retraction was done with elastic chains. => Kéo lùi răng nanh được thực hiện bằng chuỗi thun.
+~ Retraction is = Kéo lùi là | moving teeth backward = di chuyển răng ra phía sau
+! moving teeth backward
+@intrusion | /ɪnˈtruːʒn/ | in-TRU-giừn | lún răng (đánh lún) | N-UNCOUNT | L
++ in- = vào trong: đẩy răng lún vào xương ổ. Ngược với extrusion. Đừng nhầm "Inclusion" (chọn vào) như slide nhóm.
+= Intrusion of the incisors corrects a deep bite. => Đánh lún răng cửa giúp sửa cắn sâu.
+~ Intrusion is = Lún răng là | moving a tooth further into the bone = đưa răng vào sâu hơn trong xương
+! further into the bone
+@extrusion | /ɪkˈstruːʒn/ | ích-XTRU-giừn | trồi răng (đánh trồi) | N-UNCOUNT | L
++ ex- = ra ngoài: kéo răng trồi ra khỏi xương ổ. Bài tổng quan: CAT khó làm extrusion. Đừng nhầm "Exclusion" (loại trừ).
+= Extrusion is one of the hardest movements for aligners. => Trồi răng là một trong các di chuyển khó nhất với khay.
+~ Extrusion is = Trồi răng là | moving a tooth out of the bone = đưa răng ra khỏi xương | towards the occlusal plane = về phía mặt phẳng nhai
+! out of the bone
+@clear aligner treatment | /klɪə(r) əˈlaɪnə(r) ˈtriːtmənt/ | cli-ờ ơ-LAI-nờ TRÍT-mần-t | điều trị chỉnh nha bằng khay trong suốt (CAT) | N-UNCOUNT | N4
++ clear = trong suốt, aligner = khay sắp răng. Viết tắt CAT. Ưu điểm: thẩm mỹ, vệ sinh dễ; hạn chế: di chuyển phức tạp.
+= Clear aligner treatment has become popular among adults. => Điều trị bằng khay trong suốt ngày càng phổ biến ở người lớn.
+~ Clear aligner treatment is = Điều trị bằng khay trong suốt là | orthodontic treatment = điều trị chỉnh nha | using a series of removable transparent trays = dùng một loạt khay trong suốt tháo lắp được
+! removable transparent trays
+@fixed appliance treatment | /fɪkst əˈplaɪəns ˈtriːtmənt/ | phích-x-t ơ-PLAI-ần-s TRÍT-mần-t | điều trị chỉnh nha bằng mắc cài cố định (FAT) | N-UNCOUNT | N4
++ fixed = cố định (bệnh nhân không tự tháo), appliance = khí cụ. Viết tắt FAT, còn gọi "conventional orthodontic treatment".
+= Fixed appliance treatment is still preferred for complex cases. => Điều trị bằng khí cụ cố định vẫn được ưu tiên cho các ca phức tạp.
+~ Fixed appliance treatment is = Điều trị bằng mắc cài cố định là | orthodontic treatment = điều trị chỉnh nha | using brackets and wires = dùng mắc cài và dây | attached to the teeth = gắn trên răng
+! brackets and wires attached
+@impacted tooth | /ɪmˈpæktɪd tuːθ/ | im-PÉC-tịt tút-th | răng ngầm, răng mọc kẹt | N-COUNT | N4
++ impact = va, kẹt. Bài tổng quan: ca có răng ngầm (impactions) là chống chỉ định của CAT. Ví dụ cô nêu: impacted maxillary canine.
+= An impacted tooth such as a canine may need surgical exposure. => Một răng ngầm như răng nanh có thể cần phẫu thuật bộc lộ.
+~ An impacted tooth is = Răng ngầm là | a tooth that cannot erupt = răng không mọc lên được | because it is blocked = vì bị cản trở
+! cannot erupt · blocked
+@orthognathic surgery | /ˌɔːθəɡˈnæθɪk ˈsɜːdʒəri/ | o-thơg-NE-thích XƠ-chơ-ri | phẫu thuật chỉnh hình xương hàm | N-UNCOUNT | N4
++ ortho = thẳng + gnathic = xương hàm. "Surgery-first approach" = phẫu thuật trước, chỉnh nha sau.
+= Severe Class III cases may need orthognathic surgery. => Ca loại III nặng có thể cần phẫu thuật chỉnh hình xương hàm.
+~ Orthognathic surgery is = Phẫu thuật chỉnh hình xương hàm là | surgery to correct = phẫu thuật để sửa | the position of the jaws = vị trí của xương hàm
+! correct the position of the jaws
+@root resorption | /ruːt rɪˈzɔːpʃn/ | rút ri-ZOP-sừn | tiêu chân răng | N-UNCOUNT | N4
++ resorb = tiêu đi. OIEARR = Orthodontically Induced External Apical Root Resorption: tiêu chóp chân răng do chỉnh nha.
+= Root resorption is an adverse effect of orthodontic treatment. => Tiêu chân răng là một tác dụng phụ của chỉnh nha.
+~ Root resorption is = Tiêu chân răng là | the loss of tooth root structure = sự mất cấu trúc chân răng
+! loss of root structure
+@intercuspation | /ˌɪntəkʌsˈpeɪʃn/ | in-tơ-cắt-x-PÂY-sừn | sự lồng múi | N-UNCOUNT | N4
++ inter- (giữa) + cusp (múi răng): múi răng trên ăn khớp vào rãnh răng dưới. Bài tổng quan: CAT kém hơn FAT về lồng múi và tiếp xúc khớp cắn (occlusal contacts).
+= FAT achieved better intercuspation than CAT. => FAT đạt lồng múi tốt hơn CAT.
+~ Intercuspation is = Lồng múi là | the fitting together of the cusps = sự ăn khớp các múi | of upper and lower teeth = của răng trên và dưới
+! fitting together of the cusps
+@adverse effect | /ˈædvɜːs ɪˈfekt/ | ÉT-vơ-s i-PHÉC-t | tác dụng phụ, tác dụng bất lợi | N-COUNT | N4
++ adverse = bất lợi. Một mục lớn trong bài tổng quan CAT: đau, tiêu chân răng, vi nhựa (microplastics)…
+= The review reported few adverse effects of CAT. => Bài tổng quan ghi nhận ít tác dụng bất lợi của CAT.
+~ An adverse effect is = Tác dụng bất lợi là | an unwanted harmful result = một kết quả có hại không mong muốn | of a treatment = của một điều trị
+! unwanted harmful result
+@indication | /ˌɪndɪˈkeɪʃn/ | in-đi-KÂY-sừn | chỉ định | N-COUNT | N4
++ indicate = chỉ ra. Ngược nghĩa: contraindication (chống chỉ định). Bài tổng quan có hai phần "Indications for CAT" và "Contraindications for CAT".
+= Mild crowding is an indication for clear aligners. => Chen chúc nhẹ là một chỉ định của khay trong suốt.
+~ An indication is = Chỉ định là | a reason to use a particular treatment = lý do để dùng một điều trị cụ thể
+! reason to use a treatment
+@contraindication | /ˌkɒntrəˌɪndɪˈkeɪʃn/ | con-trơ-in-đi-KÂY-sừn | chống chỉ định | N-COUNT | N4
++ contra- = chống lại + indication. Bài tổng quan: sai khớp cắn nặng kèm răng ngầm hoặc lệch lạc xương sọ mặt là chống chỉ định của CAT.
+= Severe skeletal deviation is a contraindication for CAT. => Lệch lạc xương nặng là chống chỉ định của CAT.
+~ A contraindication is = Chống chỉ định là | a reason not to use a particular treatment = lý do không được dùng một điều trị
+! reason not to use a treatment

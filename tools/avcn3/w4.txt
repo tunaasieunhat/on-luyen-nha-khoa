@@ -1,0 +1,227 @@
+# B9 | Periodontics and implants – Nha chu và implant | Từ vựng nha chu, implant trong bài giảng của cô và báo cáo ca bệnh "Management of localized aggressive periodontitis: A case report": bệnh nhân nữ 16 tuổi, răng cửa dưới lung lay và thưa, điều trị không phẫu thuật kèm kháng sinh hỗ trợ, rồi phẫu thuật vạt, theo dõi 6 tháng.
+@periodontitis | /ˌperiədɒnˈtaɪtɪs/ | pe-ri-ô-đon-TAI-tịt | viêm nha chu | N-UNCOUNT | L
++ peri- (quanh) + odont (răng) + -itis (viêm): viêm mô quanh răng, có mất bám dính và tiêu xương. Nặng hơn gingivitis.
+= Periodontitis can lead to tooth loss. => Viêm nha chu có thể dẫn đến mất răng.
+~ Periodontitis is = Viêm nha chu là | inflammation of the tissues around the teeth = viêm các mô quanh răng | with loss of attachment and bone = kèm mất bám dính và mất xương
+! loss of attachment and bone
+@gingivitis | /ˌdʒɪndʒɪˈvaɪtɪs/ | chin-chi-VAI-tịt | viêm nướu | N-UNCOUNT | L
++ gingiva = nướu + -itis = viêm. Chỉ viêm ở nướu, chưa mất bám dính, hồi phục được. Bài tổng quan: chải răng có giám sát giảm viêm nướu nhưng không giảm sâu răng.
+= Daily supervised brushing reduced gingivitis. => Chải răng có giám sát hằng ngày làm giảm viêm nướu.
+~ Gingivitis is = Viêm nướu là | inflammation of the gums = tình trạng viêm của nướu | without loss of attachment = chưa mất bám dính
+! inflammation of the gums
+@aggressive periodontitis | /əˈɡresɪv ˌperiədɒnˈtaɪtɪs/ | ơ-GRÉT-xịp pe-ri-ô-đon-TAI-tịt | viêm nha chu tấn công (tiến triển nhanh) | N-UNCOUNT | N5
++ aggressive = hung hăng, tiến triển nhanh. Viết tắt AgP. Thể khu trú (localized) hay gặp ở răng cửa và răng hàm lớn thứ nhất, người trẻ, có yếu tố gia đình (familial aggregation).
+= Localized aggressive periodontitis affects young patients. => Viêm nha chu tấn công khu trú gặp ở bệnh nhân trẻ.
+~ Aggressive periodontitis is = Viêm nha chu tấn công là | a rapidly progressing form of periodontitis = một thể viêm nha chu tiến triển nhanh | in otherwise healthy young people = ở người trẻ vốn khỏe mạnh
+! rapidly progressing · young people
+@calculus | /ˈkælkjələs/ | KEL-kiu-lợt-s | cao răng (vôi răng) | N-UNCOUNT | L
++ Gốc Latin "hòn đá nhỏ". Mảng bám bị khoáng hóa cứng lại. AVCN2 đã có "tartar" (cùng nghĩa, từ thông dụng).
+= Calculus must be removed by scaling. => Cao răng phải được lấy bằng cạo vôi.
+~ Calculus is = Cao răng là | hardened dental plaque = mảng bám răng đã cứng lại | on the teeth = trên răng
+! hardened dental plaque
+@periodontal pocket | /ˌperiəˈdɒntl ˈpɒkɪt/ | pe-ri-ơ-ĐON-tồ PO-kịt | túi nha chu | N-COUNT | L
++ pocket = cái túi. Khe nướu sâu bất thường (thường > 3 mm). Ca bệnh: túi nha chu > 5 mm.
+= Periodontal pockets deeper than 5 mm were found. => Phát hiện túi nha chu sâu hơn 5 mm.
+~ A periodontal pocket is = Túi nha chu là | an abnormally deep space = khoảng sâu bất thường | between the gum and the tooth = giữa nướu và răng
+! abnormally deep space · gum and tooth
+@probing depth | /ˈprəʊbɪŋ depθ/ | PRÂU-binh đép-th | độ sâu túi khi thăm dò | N-COUNT | L
++ probe = cây thăm dò nha chu. Đo từ bờ nướu đến đáy túi (mm).
+= Probing depth was measured at six sites per tooth. => Độ sâu thăm dò được đo ở sáu vị trí mỗi răng.
+~ Probing depth is = Độ sâu thăm dò là | the distance from the gum margin = khoảng cách từ bờ nướu | to the bottom of the pocket = đến đáy túi
+! gum margin to bottom of the pocket
+@bleeding on probing | /ˈbliːdɪŋ ɒn ˈprəʊbɪŋ/ | BLI-đinh on PRÂU-binh | chảy máu khi thăm dò (BOP) | N-UNCOUNT | N5
++ Viết tắt BOP. Dấu hiệu nướu đang viêm. Sau 6 tháng ca bệnh hết chảy máu khi thăm dò.
+= Bleeding on probing was absent at six months. => Sau sáu tháng không còn chảy máu khi thăm dò.
+~ Bleeding on probing is = Chảy máu khi thăm dò là | bleeding from the gum = chảy máu từ nướu | when a probe is gently inserted = khi đưa nhẹ cây thăm dò vào
+! bleeding when a probe is inserted
+@gingival recession | /dʒɪnˈdʒaɪvl rɪˈseʃn/ | chin-CHAI-vồ ri-XÉT-sừn | tụt nướu | N-UNCOUNT | L
++ recede = lùi lại. Nướu tụt làm lộ chân răng (denuded root surfaces). Là từ khóa của ca bệnh nha chu.
+= Gingival recession exposed the root surfaces. => Tụt nướu làm lộ bề mặt chân răng.
+~ Gingival recession is = Tụt nướu là | the movement of the gum margin = sự di chuyển của bờ nướu | away from the crown = ra xa thân răng | exposing the root = làm lộ chân răng
+! gum margin moves · exposing the root
+@clinical attachment level | /ˈklɪnɪkl əˈtætʃmənt ˈlevl/ | CLI-ni-cồ ơ-TÉT-ch-mần-t LÉ-vồ | mức bám dính lâm sàng (CAL) | N-COUNT | L
++ Viết tắt CAL. Đo từ đường men – xê măng đến đáy túi. Mất bám dính (attachment loss) là dấu hiệu của viêm nha chu.
+= Clinical attachment level improved after treatment. => Mức bám dính lâm sàng cải thiện sau điều trị.
+~ The clinical attachment level is = Mức bám dính lâm sàng là | the distance from the cementoenamel junction = khoảng cách từ đường men – xê măng | to the bottom of the pocket = đến đáy túi
+! cementoenamel junction to bottom of the pocket
+@bone loss | /bəʊn lɒs/ | bâu-n lot-x | mất xương, tiêu xương | N-UNCOUNT | L
++ Ca bệnh: interdental bone loss = tiêu xương kẽ răng, thấy trên phim X-quang quanh răng cửa và răng hàm lớn thứ nhất.
+= Radiographs showed interdental bone loss. => Phim X-quang cho thấy tiêu xương kẽ răng.
+~ Bone loss is = Mất xương là | the destruction of the bone = sự phá hủy xương | that supports the teeth = nâng đỡ răng
+! destruction of supporting bone
+@mobility | /məʊˈbɪləti/ | mâu-BI-lơ-ti | độ lung lay | N-UNCOUNT | N5
++ mobile = di động. Lý do bệnh nhân đi khám (chief complaint) trong ca bệnh: răng cửa dưới lung lay và thưa.
+= The patient complained of increased mobility of the lower front teeth. => Bệnh nhân than răng cửa dưới lung lay nhiều hơn.
+~ Mobility is = Độ lung lay là | movement of a tooth in its socket = sự di động của răng trong ổ răng
+! movement of a tooth in its socket
+@chief complaint | /tʃiːf kəmˈpleɪnt/ | chíp cầm-PLÂY-n-t | lý do đến khám chính | N-COUNT | N5
++ chief = chính + complaint = lời than phiền. Ghi đầu tiên trong bệnh án. Slide nhóm màu răng ghi "chief complain" là sai: danh từ là complaint, động từ là complain.
+= Her chief complaint was spacing between the lower teeth. => Lý do đến khám chính của cô ấy là thưa kẽ răng dưới.
+~ The chief complaint is = Lý do đến khám chính là | the main problem = vấn đề chính | that makes a patient visit the dentist = khiến bệnh nhân đến gặp nha sĩ
+! main problem that makes a patient visit
+@antimicrobial therapy | /ˌæntimaɪˈkrəʊbiəl ˈθerəpi/ | en-ti-mai-CRÂU-bi-ồ THÉ-rơ-pi | liệu pháp kháng sinh (kháng khuẩn) | N-UNCOUNT | N5
++ anti- (chống) + microbial (vi sinh vật). Trong ca bệnh dùng như liệu pháp HỖ TRỢ (adjunct therapy) bên cạnh làm sạch cơ học, không thay thế.
+= Antimicrobial therapy was used as an adjunct therapy. => Liệu pháp kháng sinh được dùng như liệu pháp hỗ trợ.
+~ Antimicrobial therapy is = Liệu pháp kháng khuẩn là | treatment with drugs = điều trị bằng thuốc | that kill or stop microorganisms = diệt hoặc ức chế vi sinh vật
+! drugs that kill microorganisms
+@adjunct therapy | /ˈædʒʌŋkt ˈθerəpi/ | É-chăng-t THÉ-rơ-pi | liệu pháp hỗ trợ | N-UNCOUNT | N5
++ adjunct = phần thêm vào. Điều trị phụ đi kèm điều trị chính.
+= Antibiotics were given as an adjunct therapy to scaling. => Kháng sinh được dùng như liệu pháp hỗ trợ bên cạnh cạo vôi.
+~ Adjunct therapy is = Liệu pháp hỗ trợ là | a treatment used together with the main treatment = điều trị dùng kèm điều trị chính | to improve results = để cải thiện kết quả
+! used together with the main treatment
+@mechanical debridement | /məˈkænɪkl dɪˈbriːdmənt/ | mơ-KE-ni-cồ đi-BRID-mần-t | làm sạch cơ học | N-UNCOUNT | N5
++ debride = làm sạch mô hoại tử, chất bẩn. Cạo vôi, xử lý mặt gốc răng bằng dụng cụ. Bài bàn luận: vi khuẩn A.a xâm nhập mô nên làm sạch cơ học đơn thuần có thể chưa đủ.
+= Mechanical debridement alone may not eliminate the bacteria. => Riêng làm sạch cơ học có thể không loại hết vi khuẩn.
+~ Mechanical debridement is = Làm sạch cơ học là | removing plaque and calculus with instruments = lấy mảng bám và cao răng bằng dụng cụ
+! remove plaque and calculus with instruments
+@scaling and root planing | /ˈskeɪlɪŋ ən ruːt ˈpleɪnɪŋ/ | XCÂY-linh ần rút PLÂY-ninh | cạo vôi và xử lý mặt gốc răng | N-UNCOUNT | N5
++ scale = cạo lớp vảy (vôi), plane = làm nhẵn. Viết tắt SRP: điều trị nha chu không phẫu thuật cơ bản.
+= Scaling and root planing is the first step of periodontal therapy. => Cạo vôi và xử lý mặt gốc răng là bước đầu của điều trị nha chu.
+~ Scaling and root planing is = Cạo vôi và xử lý mặt gốc là | deep cleaning below the gum line = làm sạch sâu dưới đường viền nướu | to smooth the root surfaces = để làm nhẵn bề mặt chân răng
+! deep cleaning below the gum line
+@sulcular incision | /ˈsʌlkjələ(r) ɪnˈsɪʒn/ | XẮL-kiu-lờ in-XI-giừn | đường rạch trong khe nướu | N-COUNT | N5
++ sulcus = khe nướu, incision = đường rạch. Ca bệnh còn dùng "crevicular incision" (cùng nghĩa: crevice = khe).
+= A sulcular incision was made to raise the flap. => Một đường rạch trong khe nướu được thực hiện để lật vạt.
+~ A sulcular incision is = Đường rạch trong khe nướu là | a cut made in the gingival sulcus = đường rạch trong khe nướu | around the tooth = quanh răng
+! cut in the gingival sulcus
+@interrupted sutures | /ˌɪntəˈrʌptɪd ˈsuːtʃəz/ | in-tơ-RẮP-tịt XU-chờ-z | mũi khâu rời | N-PLURAL | N5
++ interrupted = ngắt quãng: mỗi mũi khâu buộc riêng. "Suture removal" = cắt chỉ.
+= The flap was closed with interrupted sutures. => Vạt được đóng bằng các mũi khâu rời.
+~ Interrupted sutures are = Mũi khâu rời là | separate stitches = những mũi khâu riêng | each tied on its own = mỗi mũi được buộc riêng
+! separate stitches
+@keratinized gingiva | /ˈkerətɪnaɪzd dʒɪnˈdʒaɪvə/ | KÉ-rơ-ti-nai-zd chin-CHAI-vờ | nướu sừng hóa | N-UNCOUNT | N5
++ keratin = chất sừng. Nướu dính chắc, chịu lực nhai. Ca bệnh đã có 2 mm tụt nướu mặt ngoài nên chỉ rạch trong khe nướu để giữ lại phần nướu sừng hóa.
+= Only a crevicular incision was made to preserve the keratinized gingiva. => Chỉ rạch trong khe nướu để giữ lại nướu sừng hóa.
+~ Keratinized gingiva is = Nướu sừng hóa là | the firm gum tissue = mô nướu chắc | covered by a protective keratin layer = được phủ lớp sừng bảo vệ
+! firm gum · keratin layer
+@compliance | /kəmˈplaɪəns/ | cầm-PLAI-ần-s | sự tuân thủ (điều trị) | N-UNCOUNT | N5
++ comply = làm theo. "Patient compliance" = bệnh nhân làm đúng dặn dò. Kết luận ca bệnh: giáo dục bệnh nhân và sự tuân thủ là then chốt.
+= Good patient compliance led to a successful result. => Bệnh nhân tuân thủ tốt dẫn đến kết quả thành công.
+~ Compliance is = Sự tuân thủ là | the extent to which a patient follows = mức độ bệnh nhân làm theo | the dentist's instructions = lời dặn của nha sĩ
+! follows instructions
+@osseointegration | /ˌɒsiəʊˌɪntɪˈɡreɪʃn/ | o-xi-âu-in-ti-GRÂY-sừn | tích hợp xương | N-UNCOUNT | L
++ osseo- = xương + integration = hòa nhập. Xương bám trực tiếp lên bề mặt implant: điều kiện để implant thành công.
+= Osseointegration takes about three months. => Tích hợp xương mất khoảng ba tháng.
+~ Osseointegration is = Tích hợp xương là | the direct connection = sự kết nối trực tiếp | between living bone and an implant surface = giữa xương sống và bề mặt implant
+! direct connection between bone and implant
+@implant stability | /ˈɪmplɑːnt stəˈbɪləti/ | IM-plan-t xtơ-BI-lơ-ti | độ ổn định implant | N-UNCOUNT | L
++ stable = vững. Ví dụ tiêu đề cô đưa: "Evaluation of Implant Stability Following Immediate Implant Placement".
+= Implant stability was measured after placement. => Độ ổn định implant được đo sau khi đặt.
+~ Implant stability is = Độ ổn định implant là | how firmly an implant is held in the bone = mức implant được giữ chắc trong xương
+! firmly held in the bone
+@implant failure | /ˈɪmplɑːnt ˈfeɪljə(r)/ | IM-plan-t PHÂY-liờ | thất bại implant | N-COUNT | L
++ fail = thất bại. Ngược nghĩa: implant success. Bài Nepal: hút thuốc là một nguyên nhân thất bại implant.
+= Smoking increases the risk of implant failure. => Hút thuốc làm tăng nguy cơ thất bại implant.
+~ Implant failure is = Thất bại implant là | when an implant becomes loose or must be removed = khi implant lỏng hoặc phải tháo bỏ
+! loose or must be removed
+@bone resorption | /bəʊn rɪˈzɔːpʃn/ | bâu-n ri-ZOP-sừn | tiêu xương | N-UNCOUNT | L
++ resorb = hấp thu lại, tiêu đi. Xương ổ răng tiêu sau nhổ răng hoặc quanh implant bị viêm.
+= Bone resorption occurs after tooth extraction. => Tiêu xương xảy ra sau nhổ răng.
+~ Bone resorption is = Tiêu xương là | the process in which bone is broken down = quá trình xương bị phá vỡ | and absorbed by the body = và được cơ thể hấp thu
+! bone is broken down
+# B10 | Endodontics, prosthodontics and esthetics – Nội nha, phục hình và thẩm mỹ | Nhóm từ "Nội nha, phục hình, sâu răng" trong bài giảng của cô và bài "The prevalence of natural tooth colors in the people of North India": đo màu răng cửa giữa hàm trên của 117 người 18–24 tuổi bằng máy VITA Easyshade Advance 4.0.
+@pulpitis | /pʌlˈpaɪtɪs/ | pắl-PAI-tịt | viêm tủy răng | N-UNCOUNT | L
++ pulp = tủy + -itis = viêm. Không hồi phục thì phải điều trị tủy.
+= Irreversible pulpitis needs root canal treatment. => Viêm tủy không hồi phục cần điều trị tủy.
+~ Pulpitis is = Viêm tủy là | inflammation of the dental pulp = viêm của tủy răng
+! inflammation of the pulp
+@pulp necrosis | /pʌlp neˈkrəʊsɪs/ | pắl-p ne-CRÂU-xịt | hoại tử tủy | N-UNCOUNT | L
++ necro- = chết + -osis. Tủy chết, thường sau viêm tủy không điều trị hoặc chấn thương.
+= Pulp necrosis can cause a periapical lesion. => Hoại tử tủy có thể gây tổn thương quanh chóp.
+~ Pulp necrosis is = Hoại tử tủy là | the death of the dental pulp = sự chết của tủy răng
+! death of the pulp
+@root canal treatment | /ruːt kəˈnæl ˈtriːtmənt/ | rút cơ-NEL TRÍT-mần-t | điều trị tủy | N-UNCOUNT | L
++ root canal = ống tủy. Lấy tủy bệnh, làm sạch, tạo hình và trám bít ống tủy (root canal filling).
+= She needs root canal treatment on her lower molar. => Cô ấy cần điều trị tủy răng hàm dưới.
+~ Root canal treatment is = Điều trị tủy là | removing infected pulp = lấy bỏ tủy bị nhiễm | and filling the root canals = và trám bít các ống tủy
+! removing infected pulp · filling the canals
+@root canal filling | /ruːt kəˈnæl ˈfɪlɪŋ/ | rút cơ-NEL PHI-linh | trám bít ống tủy | N-UNCOUNT | L
++ filling = vật liệu trám. Bước cuối của điều trị tủy, thường dùng gutta-percha (AVCN2 U5 có plugger để nén).
+= The root canal filling was checked on an X-ray. => Việc trám bít ống tủy được kiểm tra trên phim X-quang.
+~ Root canal filling is = Trám bít ống tủy là | sealing the cleaned root canals = bịt kín các ống tủy đã làm sạch | with filling material = bằng vật liệu trám
+! sealing the cleaned canals
+@periapical lesion | /ˌperiˈæpɪkl ˈliːʒn/ | pe-ri-E-pi-cồ LI-giừn | tổn thương quanh chóp | N-COUNT | L
++ peri- (quanh) + apex (chóp chân răng). lesion = tổn thương. Thấy là vùng thấu quang quanh chóp trên phim.
+= A periapical lesion was seen on the radiograph. => Thấy một tổn thương quanh chóp trên phim X-quang.
+~ A periapical lesion is = Tổn thương quanh chóp là | an area of disease = vùng bệnh lý | around the tip of a tooth root = quanh chóp chân răng
+! around the tip of the root
+@tooth extraction | /tuːθ ɪkˈstrækʃn/ | tút-th ích-XTRÉC-sừn | nhổ răng | N-COUNT | L
++ ex- (ra) + tract (kéo). Ví dụ của cô: "Post-operative complications following tooth extraction: a narrative review".
+= Dry socket is a complication after tooth extraction. => Viêm ổ răng khô là biến chứng sau nhổ răng.
+~ Tooth extraction is = Nhổ răng là | the removal of a tooth = việc lấy bỏ một chiếc răng | from its socket = ra khỏi ổ răng
+! removal of a tooth
+@restoration | /ˌrestəˈreɪʃn/ | rét-xtơ-RÂY-sừn | phục hồi răng (miếng trám, phục hình) | N-COUNT | N2
++ restore = khôi phục. Bài màu răng: răng có phục hồi (restorations) bị loại vì không còn là bề mặt răng tự nhiên.
+= Teeth with restorations were not included. => Răng có phục hồi không được đưa vào.
+~ A restoration is = Phục hồi là | a filling or crown = miếng trám hoặc mão răng | that replaces lost tooth structure = thay thế mô răng bị mất
+! filling or crown · replaces lost tooth structure
+@composite resin | /ˈkɒmpəzɪt ˈrezɪn/ | COM-pơ-zịt RÉ-zin | nhựa composite | N-UNCOUNT | L
++ composite = hỗn hợp (nhựa + hạt độn), resin = nhựa. Vật liệu trám màu răng (môn Vật liệu nha khoa).
+= The cavity was filled with composite resin. => Lỗ sâu được trám bằng nhựa composite.
+~ Composite resin is = Nhựa composite là | a tooth-colored filling material = vật liệu trám màu răng | made of resin and filler particles = gồm nhựa và hạt độn
+! tooth-colored filling material
+@crown | /kraʊn/ | crao-n | mão răng | N-COUNT | L
++ Nghĩa gốc: vương miện. Cũng là "thân răng" (phần nhìn thấy). Trong phục hình: mão chụp lên răng.
+= A crown was placed after root canal treatment. => Một mão răng được gắn sau điều trị tủy.
+~ A crown is = Mão răng là | a cap that covers a damaged tooth = cái chụp phủ lên răng bị hư | to restore its shape and strength = để phục hồi hình dạng và độ bền
+! cap that covers a tooth
+@fixed dental prosthesis | /fɪkst ˈdentl prɒsˈθiːsɪs/ | phích-x-t ĐEN-tồ prót-THI-xịt | phục hình cố định | N-COUNT | L
++ prosthesis = bộ phận giả (số nhiều: prostheses). Ví dụ: cầu răng. Ngược với removable (tháo lắp). AVCN2 có prosthodontics.
+= A fixed dental prosthesis replaced the missing tooth. => Một phục hình cố định đã thay thế chiếc răng bị mất.
+~ A fixed dental prosthesis is = Phục hình cố định là | an artificial replacement for teeth = bộ phận thay thế răng | that the patient cannot remove = mà bệnh nhân không tự tháo được
+! artificial replacement · cannot remove
+@edentulous | /iːˈdentjələs/ | i-ĐEN-tiu-lợt-s | mất răng (toàn bộ) | ADJ | N2
++ e- (không) + dent (răng). "Edentulous patient" = bệnh nhân mất răng toàn bộ. Bài màu răng: khó chọn màu cho người mất hết răng vì không còn răng tham chiếu.
+= Shade selection is difficult for edentulous patients. => Chọn màu răng khó với bệnh nhân mất răng toàn bộ.
+~ If a person is edentulous, = Nếu một người mất răng toàn bộ, | they have no natural teeth = họ không còn răng tự nhiên
+! no natural teeth
+@tooth shade | /tuːθ ʃeɪd/ | tút-th sây-đ | màu răng | N-COUNT | N2
++ shade = sắc độ màu. Ký hiệu hệ 3D-Master như 1M2: số đầu = độ sáng (value), chữ = sắc (hue), số sau = độ bão hòa (chroma).
+= The most common tooth shade in the cervical third was 1M2. => Màu răng phổ biến nhất ở 1/3 cổ răng là 1M2.
+~ Tooth shade is = Màu răng là | the exact color of a tooth = màu chính xác của một chiếc răng
+! exact color of a tooth
+@shade selection | /ʃeɪd sɪˈlekʃn/ | sây-đ xi-LÉC-sừn | chọn màu răng | N-UNCOUNT | N2
++ select = chọn. Chọn màu đúng giúp bệnh nhân chấp nhận phục hình. Cách chủ quan dùng bảng so màu bằng mắt; cách khách quan dùng máy đo màu.
+= Proper shade selection improves patient acceptance. => Chọn màu răng đúng giúp bệnh nhân dễ chấp nhận điều trị.
+~ Shade selection is = Chọn màu răng là | choosing the color of a restoration = chọn màu cho phục hồi | to match the natural teeth = khớp với răng tự nhiên
+! match the natural teeth
+@shade guide | /ʃeɪd ɡaɪd/ | sây-đ gai-đ | bảng so màu răng | N-COUNT | N2
++ guide = vật hướng dẫn. Gồm các mẫu răng có màu chuẩn để so bằng mắt (phương pháp chủ quan). Ví dụ: VITA 3D-Master.
+= The dentist compared the tooth with a shade guide. => Nha sĩ so răng với bảng so màu.
+~ A shade guide is = Bảng so màu là | a set of sample teeth in different colors = bộ răng mẫu nhiều màu | used to match tooth color = dùng để so màu răng
+! sample teeth · match tooth color
+@digital colorimeter | /ˈdɪdʒɪtl ˌkʌləˈrɪmɪtə(r)/ | ĐI-chi-tồ cắ-lơ-RI-mi-tờ | máy đo màu kỹ thuật số | N-COUNT | N2
++ color + -meter (máy đo). Phương pháp khách quan, chính xác, không bị ánh sáng phòng ảnh hưởng nhưng đắt. Bài dùng VITA Easyshade Advance 4.0.
+= Tooth shade was measured with a digital colorimeter. => Màu răng được đo bằng máy đo màu kỹ thuật số.
+~ A digital colorimeter is = Máy đo màu kỹ thuật số là | an electronic device = thiết bị điện tử | that measures the color of a tooth = đo màu của răng
+! electronic device that measures color
+@intrinsic stain | /ɪnˈtrɪnsɪk steɪn/ | in-TRIN-xích xtây-n | nhiễm màu nội sinh | N-COUNT | N2
++ intrinsic = bên trong. Màu nằm TRONG mô cứng của răng (ví dụ nhiễm tetracycline), không chải đi được.
+= Intrinsic stains cannot be removed by polishing. => Nhiễm màu nội sinh không thể loại bỏ bằng đánh bóng.
+~ An intrinsic stain is = Nhiễm màu nội sinh là | discoloration inside the hard tissues of a tooth = sự đổi màu nằm bên trong mô cứng của răng
+! inside the hard tissues
+@extrinsic stain | /eksˈtrɪnsɪk steɪn/ | éc-x-TRIN-xích xtây-n | nhiễm màu ngoại sinh | N-COUNT | N2
++ extrinsic = bên ngoài. Do màng, sắc tố, cao răng bám TRÊN bề mặt (trà, cà phê, thuốc lá). Đánh bóng có thể lấy đi.
+= Coffee and tea cause extrinsic stains. => Cà phê và trà gây nhiễm màu ngoại sinh.
+~ An extrinsic stain is = Nhiễm màu ngoại sinh là | a stain on the outer surface of a tooth = vết màu trên bề mặt ngoài của răng | caused by pigments or calculus = do sắc tố hoặc cao răng
+! outer surface · pigments
+@tooth whitening | /tuːθ ˈwaɪtnɪŋ/ | tút-th OAI-t-ninh | tẩy trắng răng | N-UNCOUNT | N2
++ white = trắng + -en (làm cho) + -ing. Cùng với smile design (thiết kế nụ cười) đang là xu hướng thẩm mỹ.
+= Tooth whitening is fashionable for esthetic purposes. => Tẩy trắng răng đang là xu hướng vì mục đích thẩm mỹ.
+~ Tooth whitening is = Tẩy trắng răng là | a treatment that makes teeth lighter in color = điều trị làm răng sáng màu hơn
+! makes teeth lighter
+@esthetic dentistry | /esˈθetɪk ˈdentɪstri/ | ét-THÉ-tích ĐEN-tịt-tri | nha khoa thẩm mỹ | N-UNCOUNT | N2
++ esthetic (Anh Mỹ; Anh Anh: aesthetic) = thẩm mỹ. Mục tiêu theo bài màu răng: nụ cười đẹp, màu răng hài hòa với nướu, môi và khuôn mặt.
+= The goal of esthetic dentistry is a beautiful smile. => Mục tiêu của nha khoa thẩm mỹ là một nụ cười đẹp.
+~ Esthetic dentistry is = Nha khoa thẩm mỹ là | dentistry that improves the appearance = nha khoa cải thiện vẻ ngoài | of the teeth and smile = của răng và nụ cười
+! improves the appearance
+@decalcification | /diːˌkælsɪfɪˈkeɪʃn/ | đi-keo-xi-phi-KÂY-sừn | sự mất khoáng | N-UNCOUNT | N2
++ de- (mất) + calcium. Giai đoạn đầu của sâu răng, tạo đốm trắng. Bài màu răng loại răng sâu vì sâu gây mất khoáng và đổi màu.
+= Caries results in decalcification and discoloration. => Sâu răng gây mất khoáng và đổi màu.
+~ Decalcification is = Mất khoáng là | the loss of calcium = sự mất canxi | from the tooth = khỏi răng
+! loss of calcium
+@incisal third | /ɪnˈsaɪzl θɜːd/ | in-XAI-zồ thơ-đ | 1/3 rìa cắn | N-COUNT | N2
++ incisal = thuộc rìa cắn răng cửa. Mặt ngoài răng chia ba vùng: cervical third (1/3 cổ), middle third (1/3 giữa), incisal third (1/3 rìa cắn). Kết quả: 1M2 – 1M1 – 2M1.
+= The most common shade in the incisal third was 2M1. => Màu phổ biến nhất ở 1/3 rìa cắn là 2M1.
+~ The incisal third is = 1/3 rìa cắn là | the part of the tooth surface = phần bề mặt răng | closest to the biting edge = gần rìa cắn nhất
+! closest to the biting edge
