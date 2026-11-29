@@ -4,7 +4,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 
 ## Cách làm việc
 
-- Bản đang phát hành: **2.7.0** (27/11/2026, gộp nhánh `rebuild`). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
+- Bản đang phát hành: **2.8.0** (29/11/2026, gộp nhánh `avcn3`). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
 
 ## Bảo mật (luôn áp dụng)
 
@@ -20,7 +20,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 3. **Trang Claude của app**: artifact `https://claude.ai/artifact/UegAPA9MscNfqxbB32A1nZ`, nội dung là `source/on-luyen-nha-khoa-offline.html` cộng các file đi kèm (PDF, ảnh slide…). Trang này không phục vụ `.pptx`, chặn ảnh/video tải từ trang khác, tối đa 511 file mỗi phiên bản. Chỉ cập nhật được từ nơi có công cụ đăng artifact của claude.ai.
 4. **Trang giới thiệu**: repo `tunaasieunhat/tunaasieunhat.github.io`, sửa `index.html` (số phiên bản, ngày, nhật ký thay đổi, dung lượng APK) – xem `tools/v262-video/promo263.py`.
 
-Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v29).
+Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v30).
 
 ## Cấu trúc app (bản 2.7.0)
 
@@ -29,6 +29,7 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 - Dữ liệu bài lý thuyết: `<script type="application/json" id="theory-data">` (lessons, books). Các môn cố định trong `FIXED`; bài thêm của Anh văn chuyên ngành 2 qua `TH_EXTRA`.
 - Slide: biến `SLIDES` (VLNK dùng ảnh `slides/vlnk/img/bN/NN.webp`; AVCN2 vẽ bằng HTML từ `AVS_DECKS`, file tải ở `slides/avcn2/`). Da Liễu vẽ bằng HTML từ `DLS_DECKS` (`@@DLS-JS`), file ở `slides/da-lieu/`.
 - **Bản 2.7.0**: thêm môn **Da Liễu** (`dl-bai-1…11`, sách `dl-gt`, slide HTML `@@DLS-JS`/`@@DLS-CSS`, file ở `slides/da-lieu/`, `pdf/DL-*`); **đã xoá Mô Phỏng Nha Khoa (kèm lồng tiếng nhân vật, thư mục `voice/`), Sơ đồ tư duy, Video bài giảng (thư mục `video/`)**; mã thay bằng khối nhỏ `@@RB-JS` (hàm rỗng cho chỗ còn gọi). **Flashcard tạm khoá** (`FLASH_LOCKED = true` trong `@@RB-JS`; mở lại thì đổi thành `false` và bỏ chữ "TẠM KHÓA" ở nút `#go-flash`). Da Liễu chưa có ngân hàng câu hỏi. Script: `tools/rebuild-da-lieu/` (`patchdl.py` rồi `patchrm.py`).
+- **Bản 2.8.0**: thêm môn **AVCN3** (`avcn3-b1…10`, Bài 0 `avcn3-b0` qua `TH_EXTRA.AVCN3`, sách `avcn3-gt`, `avcn3-bangtu`, 734 câu, 173 thẻ flashcard soạn sẵn; Luyện từ 5 bậc dùng `u = 300 + bài`, `vtPool(300)` = cả AVCN3, `u = 0` = cả AVCN2); khối `@@A3-CSS`; nút **Ôn Luyện OSCE** sắp ra mắt ở menu chính (`@@OSCE-MENU`, bấm hiện toast). Script: `tools/avcn3/` (`make.sh` rồi `patch.py`, `release280.py`).
 - Android (`android/.../MainActivity.kt`): WebView, cầu nối `AndroidApp` (đọc to `speak`, lưu file…), xem toàn màn hình.
 - Nhánh khác: `voice-gen`/`voice-out` (giọng đọc), `video-gen`/`lecture-out` (giọng giảng video), `release-262` (cũ).
 - Nguồn dựng nội dung: `avcn2-src/` (slide AVCN2), `tools/` (script các bản 2.6.1–2.6.3).

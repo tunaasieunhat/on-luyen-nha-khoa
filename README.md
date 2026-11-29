@@ -1,6 +1,6 @@
 # Ôn Luyện Nha Khoa
 
-Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc tóm tắt lý thuyết, xem slide bài giảng. **Version 2.7.0** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
+Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc tóm tắt lý thuyết, xem slide bài giảng. **Version 2.8.0** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
 
 | | Link |
 | --- | --- |
@@ -13,17 +13,20 @@ Phát hiện lỗi, sai đáp án hay câu hỏi có vấn đề: liên hệ tun
 
 ## Tính năng chung
 
-- **Câu hỏi hệ thống:** 5.500 câu của 5 môn, chia theo môn, theo bài và theo mức độ (Dễ, Vận dụng, Nâng cao).
+- **Câu hỏi hệ thống:** 6.234 câu của 6 môn, chia theo môn, theo bài và theo mức độ (Dễ, Vận dụng, Nâng cao).
   - Vật liệu nha khoa: 11 bài, mỗi bài 100 câu Dễ, 50 câu Vận dụng, 50 câu Nâng cao.
   - Anh văn chuyên ngành 2: 15 Unit, mỗi Unit 30 câu Dễ, 15 câu Vận dụng, 15 câu Nâng cao.
+  - Anh văn chuyên ngành 3: 10 bài, 734 câu (346 Dễ, 346 Vận dụng, 42 Nâng cao).
   - Nhi khoa: 9 bài, mỗi bài 60 câu Dễ, 30 câu Vận dụng, 30 câu Nâng cao.
   - Mắt: 5 bài, mỗi bài 60 câu Dễ, 30 câu Vận dụng, 30 câu Nâng cao.
   - Tai - Mũi - Họng: 6 bài, mỗi bài 60 câu Dễ, 30 câu Vận dụng, 30 câu Nâng cao.
 - **Chọn mức độ** khi làm Câu Hỏi: Tất cả, Dễ, Vận dụng hoặc Nâng cao.
 - **Phòng Thi:** thi thử có giờ theo từng môn, đề 60% Dễ, 30% Vận dụng, 10% Nâng cao; chọn 30/60/90 phút và 30/45/60/75/90/105/120 câu; chấm thang 10, xem lại câu sai, lưu lịch sử và làm tiếp bài đang dở. Mở cho cả 5 môn.
 - **Hình minh hoạ** cho từng câu hỏi, vẽ sẵn trong file nên không cần mạng.
-- **Ôn tập lý thuyết:** 67 bài, bài nào cũng tải về được dạng PDF. Môn Mắt (bản 2.1.1) được biên soạn lại theo lối giảng giải, kèm 30 hình minh hoạ từ bài giảng (nhãn tiếng Việt, chạm để phóng to); môn Nhi khoa (bản 2.1.2) cũng được biên soạn lại, có ví dụ tính toán và phần liên hệ Răng Hàm Mặt. Từ bản 2.3, Mắt và Nhi khoa có thêm **giáo trình trọn bộ**: 1 file PDF gồm bìa, mục lục có số trang (bấm để nhảy trang) và toàn bộ các bài. Bản 2.4 biên soạn lại 15 Unit Anh văn chuyên ngành 2 (phiên âm, cấu tạo từ, ví dụ, từ dễ nhầm, đọc hiểu tình huống) và thêm giáo trình trọn bộ cho môn này. Bản 2.5.7 biên soạn lại môn **Vật liệu nha khoa** theo giáo trình *Vật liệu nha khoa ứng dụng* (21 bài, thêm Bài 12–21, có hình minh hoạ) kèm giáo trình trọn bộ 216 trang. Bản 2.7.0 thêm môn **Da Liễu** (11 bài, 77 hình, giáo trình trọn bộ 91 trang).
-- **Tự soạn câu hỏi.** Flashcard đang **tạm khóa** để làm lại (từ bản 2.7.0).
+- **Ôn tập lý thuyết:** 78 bài, bài nào cũng tải về được dạng PDF. Môn Mắt (bản 2.1.1) được biên soạn lại theo lối giảng giải, kèm 30 hình minh hoạ từ bài giảng (nhãn tiếng Việt, chạm để phóng to); môn Nhi khoa (bản 2.1.2) cũng được biên soạn lại, có ví dụ tính toán và phần liên hệ Răng Hàm Mặt. Từ bản 2.3, Mắt và Nhi khoa có thêm **giáo trình trọn bộ**: 1 file PDF gồm bìa, mục lục có số trang (bấm để nhảy trang) và toàn bộ các bài. Bản 2.4 biên soạn lại 15 Unit Anh văn chuyên ngành 2 (phiên âm, cấu tạo từ, ví dụ, từ dễ nhầm, đọc hiểu tình huống) và thêm giáo trình trọn bộ cho môn này. Bản 2.5.7 biên soạn lại môn **Vật liệu nha khoa** theo giáo trình *Vật liệu nha khoa ứng dụng* (21 bài, thêm Bài 12–21, có hình minh hoạ) kèm giáo trình trọn bộ 216 trang. Bản 2.7.0 thêm môn **Da Liễu** (11 bài, 77 hình, giáo trình trọn bộ 91 trang).
+- **Tự soạn câu hỏi.** Flashcard đang **tạm khóa** để làm lại (từ bản 2.7.0); 173 thẻ AVCN3 đã soạn sẵn trong dữ liệu.
+- **Anh văn chuyên ngành 3 (từ bản 2.8.0):** 173 từ vựng nghiên cứu và chuyên khoa (bài giảng *Research in Dentistry* và các bài báo lớp đã dịch) trong 10 bài + Bài 0 · Bắt đầu từ đây; thẻ từ có loa đọc, mẹo nhớ, ví dụ, định nghĩa dịch từng cụm, đoạn trích đọc hiểu, mục sửa lỗi trong slide; Luyện từ 5 bậc; 734 câu hỏi; PDF từng bài, giáo trình trọn bộ 84 trang và bảng từ tóm tắt. Nguồn dựng ở `tools/avcn3/`.
+- **Ôn Luyện OSCE:** nút ở menu chính, **sắp ra mắt**.
 - **Da Liễu: giáo trình và slide (từ bản 2.7.0):** 11 bài biên soạn lại có hình, mẹo nhớ, liên hệ Răng Hàm Mặt; 11 bộ slide vẽ bằng HTML trong app có 66 câu trắc nghiệm; tải PowerPoint và bản in 4 slide/trang ở `slides/da-lieu/`, nguồn dựng ở `tools/rebuild-da-lieu/`.
 - **Slide Anh văn chuyên ngành 2, đủ 15 Unit (từ bản 2.6.3):** slide vẽ bằng HTML ngay trong app (chữ rõ trên điện thoại, nút loa, trắc nghiệm bấm chọn sau mỗi 4 từ và bài kiểm tra cuối Unit), mỗi từ có 3 câu ví dụ; tải PowerPoint và bản in 4 slide/trang ở `slides/avcn2/`, nguồn dựng ở `avcn2-src/`.
 - **Anh văn chuyên ngành 2 cho người mất gốc (từ bản 2.6.1):** thẻ từ có nút loa, đọc gần giống, nghĩa ngắn, mẹo nhớ, định nghĩa dịch từng cụm; bài U0 · Bắt đầu từ đây và bài Gốc từ; Luyện từ 5 bậc (nghe → nghĩa → keyword → định nghĩa → điền vào câu); bảng từ tóm tắt in được (`pdf/AVCN2-Bang-tu-tom-tat.pdf`).
