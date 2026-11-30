@@ -1,0 +1,28 @@
+D mirror | gương nha khoa // Đọc: MI-rờ
+D probe | cây thám trâm, cây đo túi nướu // Đọc: prâup
+D drill | máy khoan, tay khoan // Đọc: đriu
+D handpiece | tay khoan // Đọc: HÉN-pít
+D bur | mũi khoan // Đọc: bơ
+D excavator | cây nạo ngà // Đọc: ÉC-xcờ-vây-tờ
+D chisel | cái đục // Đọc: CHI-dồ
+D curette | cây nạo (nạo túi nha chu) // Đọc: kiu-RÉT
+D burnisher | cây miết bóng // Đọc: BƠ-ni-sờ
+D plugger | cây lèn (ống tủy) // Đọc: PLĂ-gờ
+D retractor | dụng cụ banh (môi, má) // Đọc: ri-TRÉC-tờ
+D elevator | cây bẩy răng // Đọc: E-li-vây-tờ
+D forceps | kìm nhổ răng // Đọc: PHO-xép
+D syringe | ống tiêm // Đọc: xi-RINCH
+T Gặp "fitted into a drill · cut into the tooth" trong đề | Chọn: bur
+T Gặp "end of a procedure · make surfaces smooth" trong đề | Chọn: burnisher
+T Gặp "long blade · sharp edge · trimming and shaping" trong đề | Chọn: chisel
+T Gặp "between the teeth · under the gum line" trong đề | Chọn: curette
+T Gặp "cutting holes into teeth" trong đề | Chọn: drill
+T Gặp "separating teeth from membranes · loosening teeth" trong đề | Chọn: elevator
+T Gặp "taking away soft, rotten decay" trong đề | Chọn: excavator
+T Gặp "grasping and extracting teeth" trong đề | Chọn: forceps
+T Gặp "another name for a drill" trong đề | Chọn: handpiece
+T Gặp "see into hard-to-see places" trong đề | Chọn: mirror
+T Gặp "root canals · plug the nerve" trong đề | Chọn: plugger
+T Gặp "measuring the depth of gum pockets" trong đề | Chọn: probe
+T Gặp "pull a portion of the mouth away" trong đề | Chọn: retractor
+T Gặp "fitted with a needle · injections" trong đề | Chọn: syringe

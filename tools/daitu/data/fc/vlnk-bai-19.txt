@@ -1,0 +1,12 @@
+D Sáp nha khoa | Hợp chất nhiệt dẻo (rắn ở nhiệt độ phòng, chảy khi đun, cứng lại khi lạnh, không phân hủy); hỗn hợp sáp tự nhiên, tổng hợp và phụ gia.
+D Khoảng nóng chảy | Sáp là hỗn hợp nên không có điểm nóng chảy mà có khoảng: thành phần chảy thấp mềm trước, rồi lần lượt các thành phần khác.
+D Tính chảy (flow) | Thay đổi hình dạng khi phân tử trượt qua nhau; phụ thuộc nhiệt độ và thời gian, tăng mạnh gần khoảng nóng chảy.
+D Ứng suất dư của sáp | Sáp dẫn nhiệt thấp: lớp ngoài cứng trước, lõi co sau bị ràng buộc → ứng suất mắc kẹt, giải phóng dần làm mẫu biến dạng.
+N Paraffin, sáp ong, carnauba | Paraffin: dầu mỏ, 50–70°C, mềm. // Sáp ong: côn trùng, giòn, giúp chảy ở nhiệt độ miệng. // Carnauba: cây cọ, 65–90°C, cứng, tăng độ cứng và khoảng chảy.
+N Sáp dính và sáp tiện ích | Sáp dính: nhão khi nóng, cứng giòn khi nguội; cố định tạm cầu trước hàn. // Sáp tiện ích: dễ uốn, dính bề mặt khô; chỉnh khay, đệm khay.
+N Sáp hiệu chỉnh và sáp ghi khớp cắn | Hiệu chỉnh: chảy 100% ở 37,5°C, lấy mô mềm chức năng, dễ biến dạng. // Ghi khớp cắn: phải cứng, giòn, không chảy ở nhiệt độ miệng.
+T Giãn nở nhiệt của sáp | Lớn nhất trong vật liệu nha khoa (323 × 10⁻⁶/°C, gấp ~20 lần sứ); không tuyến tính, không hồi phục đúng khi nguội.
+T Ba nhóm sáp theo ứng dụng | Tạo mẫu (inlay, đúc, bản nền); gia công (hộp, tiện ích, dính); lấy dấu (hiệu chỉnh, ghi khớp cắn).
+T Sáp bản nền 3 loại | Loại I mềm: tạo viền. Loại II trung bình: thời tiết bình thường. Loại III cứng: khí hậu nóng.
+T Xử lý mẫu sáp trước khi đúc | Để mẫu trên đai vài giờ cho ổn định rồi đúc càng sớm càng tốt; đúc chậm là nguyên nhân thường gặp làm phục hình không khít.
+T Lịch sử sáp nha khoa | 1756 Pfaff lấy dấu bằng sáp rồi đổ thạch cao; 1904–1907 Taggart và Ollendorf giới thiệu kỹ thuật đúc mất sáp.

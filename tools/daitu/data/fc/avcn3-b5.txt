@@ -1,0 +1,24 @@
+N inclusion criteria – intrusion | inclusion = chọn vào (phương pháp nghiên cứu); intrusion = lún răng (chỉnh nha). Rất dễ viết nhầm
+N exclusion criteria – extrusion | exclusion = loại trừ; extrusion = trồi răng
+N baseline – follow-up | baseline: thời điểm bắt đầu; follow-up: các lần kiểm tra sau đó
+N prospective – retrospective | prospective: theo dõi về tương lai; retrospective: nhìn lại hồ sơ quá khứ
+N informed consent – ethical approval | informed consent: TỪNG người tham gia đồng ý; ethical approval: HỘI ĐỒNG đạo đức cho phép làm nghiên cứu
+N Slide ghi ""Intrusion criteria / Extrusion criteria"" | Sửa lại: Slide tổng hợp từ của nhóm Chỉnh nha ghi "Intrusion criteria: tiêu chuẩn chọn >inclusion criteria và exclusion criteria; intrusion/extrusion là lún/trồi răng.
+N Slide ghi ""Preview protocol"" | Sửa lại: Cùng slide ghi "Preview protocol: quy trình tổng quan". Đúng là review protocol.
+T Gặp "starting point · compare later changes" trong đề | Chọn: baseline
+T Gặp "unaware of which group" trong đề | Chọn: blinding
+T Gặp "does not receive the intervention · comparison" trong đề | Chọn: control group
+T Gặp "easy to reach · not at random" trong đề | Chọn: convenience sampling
+T Gặp "permission from an ethics committee" trong đề | Chọn: ethical approval
+T Gặp "stop a person from being included" trong đề | Chọn: exclusion criteria
+T Gặp "checking again after a period of time" trong đề | Chọn: follow-up
+T Gặp "conditions to be included" trong đề | Chọn: inclusion criteria
+T Gặp "permission after they understand" trong đề | Chọn: informed consent
+T Gặp "treatment given to change an outcome" trong đề | Chọn: intervention
+T Gặp "result that a study measures" trong đề | Chọn: outcome
+T Gặp "person who takes part" trong đề | Chọn: participant
+T Gặp "forward in time" trong đề | Chọn: prospective study
+T Gặp "written questions · collect information" trong đề | Chọn: questionnaire
+T Gặp "into groups by chance" trong đề | Chọn: randomize
+T Gặp "looks back at past records" trong đề | Chọn: retrospective study
+T Gặp "number of participants" trong đề | Chọn: sample size

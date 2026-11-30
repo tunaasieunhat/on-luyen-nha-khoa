@@ -1,0 +1,12 @@
+D Lành thương sửa chữa | Bệnh được kiểm soát nhưng mô không trở lại cấu trúc ban đầu (biểu mô bám dính kéo dài).
+D Lành thương tái sinh | Mô được phục hồi cấu trúc, hình thái, chức năng như ban đầu (xương, xê măng, dây chằng mới).
+D Màng ngăn (GTR, GBR) | Màng chặn biểu mô và mô liên kết nướu, giữ không gian và thời gian cho tế bào dây chằng, tế bào xương vào trước.
+N GTR và GBR | GTR (Tissue): tái sinh mô nha chu, Newman 1982. // GBR (Bone): tái sinh xương, Dahlin 1988.
+N Màng không tiêu và tự tiêu | Không tiêu (ePTFE, dPTFE, gia cố titan): giữ khoảng tốt, phải mổ tháo. // Tự tiêu (collagen, PGA/PLA): không cần tháo, không giữ khoảng → kết hợp ghép xương.
+N Sinh, kích, dẫn tạo xương | Sinh xương: tế bào. Kích tạo xương: tín hiệu (BMP). Dẫn tạo xương: khung. Tự thân có cả ba; dị loại, tổng hợp chỉ có khung.
+N ePTFE và dPTFE | ePTFE: chuẩn vàng cũ, lộ màng là nhiễm trùng. // dPTFE: lộ màng vẫn lành trong 6–10 tuần.
+T Tế bào bám lên chân răng sau phẫu thuật | Biểu mô → bám dính kéo dài; mô liên kết nướu → sẹo, tiêu chân răng; xương → cứng khớp; tế bào gốc dây chằng → tái sinh thật (Melcher 1976).
+T Yêu cầu của màng | Tương hợp sinh học, ngăn tế bào, tích hợp mô, giữ khoảng, dễ thao tác, ít biến chứng (lộ màng).
+T Bốn nguồn xương ghép | Tự thân (chuẩn vàng); đồng loại (FDBA, DFDBA lộ BMP); dị loại (xương bò, gần như không tiêu); tổng hợp (HA không tiêu, β-TCP tiêu nhanh).
+T Vật liệu hỗ trợ tái sinh | EMD (amelogenin mầm răng lợn), PDGF, PRP/PRF (tự thân), BMP-2, BMP-7; tế bào gốc; khung in 3D.
+T Phối hợp ghép xương thường gặp | Xương bò dị loại (giữ khoảng lâu) phủ màng collagen Bio-Gide (tiêu 2–4 tuần, không mổ lần hai).

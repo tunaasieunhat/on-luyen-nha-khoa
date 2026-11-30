@@ -1,0 +1,31 @@
+D office | văn phòng, phòng khám // Đọc: O-phịt
+D waiting room | phòng chờ // Đọc: UÂY-tinh rum
+D receptionist desk | quầy lễ tân // Đọc: ri-XÉP-sơ-nịt đét
+D operatory | phòng điều trị (khu ghế nha) // Đọc: O-pờ-rờ-to-ri
+D treatment room | phòng điều trị // Đọc: TRÍT-mừnt rum
+D radiology room | phòng X-quang // Đọc: rây-đi-O-lờ-chi rum
+D sterilization room | phòng tiệt trùng // Đọc: xte-rồ-lai-DÂY-sừn rum
+D recovery room | phòng hồi sức // Đọc: ri-CA-vờ-ri rum
+D lab | phòng thí nghiệm, phòng lab // Đọc: láp
+D storage room | kho // Đọc: XTO-rịch rum
+D staff area | khu vực nhân viên // Đọc: xtáp E-ri-ờ
+D mechanical room | phòng kỹ thuật // Đọc: mờ-CA-ni-cồ rum
+D restroom | nhà vệ sinh // Đọc: RÉT-rum
+N operatory – treatment room | cùng là phòng điều trị; operatory = work space, treatment room = patient care unit
+N recovery room – treatment room | recovery = hồi sức sau gây mê; treatment = nơi đang điều trị
+N lab – radiology room | lab = thử nghiệm, phân tích; radiology room = phòng tối chụp hình
+N storage room – staff area | storage = cất đồ; staff area = nhân viên nghỉ giải lao
+N office – receptionist desk | office = cả nơi làm việc; receptionist desk = cái bàn của lễ tân
+T Gặp "laboratory · experimental study, testing and analysis" trong đề | Chọn: lab
+T Gặp "boiler room · basement · electrical and heating" trong đề | Chọn: mechanical room
+T Gặp "place where business is conducted" trong đề | Chọn: office
+T Gặp "medical professional's work space" trong đề | Chọn: operatory
+T Gặp "dark room · imaging technologies" trong đề | Chọn: radiology room
+T Gặp "greet visitors · answer phones · keep records" trong đề | Chọn: receptionist desk
+T Gặp "post-anesthesia care unit · recover from anesthesia" trong đề | Chọn: recovery room
+T Gặp "public bathroom · sinks, toilet stalls" trong đề | Chọn: restroom
+T Gặp "restricted to employees · rest, eat, drink at break" trong đề | Chọn: staff area
+T Gặp "instrument is cleaned · prevent infection" trong đề | Chọn: sterilization room
+T Gặp "supplies are kept until needed" trong đề | Chọn: storage room
+T Gặp "patient care unit · provide care to patients" trong đề | Chọn: treatment room
+T Gặp "near an entrance · wait until serviced" trong đề | Chọn: waiting room

@@ -1,0 +1,27 @@
+D hygiene | vệ sinh // Đọc: HAI-chin
+D daily | hằng ngày // Đọc: ĐÂY-li
+D toothbrush | bàn chải đánh răng // Đọc: TÚT-th-brắt-s
+D toothpaste | kem đánh răng // Đọc: TÚT-th-pây-xt
+D floss | chỉ nha khoa // Đọc: phlot-x
+D mouthwash | nước súc miệng // Đọc: MAO-th-quót-s
+D fluoride | fluor (chất làm chắc răng) // Đọc: PHLO-rai
+D bacteria | vi khuẩn // Đọc: bắc-TIA-ri-ờ
+D sugar | đường // Đọc: SÚ-gờ
+D acid | axit // Đọc: Á-xịt
+D accumulate | tích tụ // Đọc: ơ-KIU-miu-lây-t
+N toothbrush – floss | toothbrush là bàn chải nhựa; floss là sợi chỉ làm sạch kẽ răng
+N toothpaste – mouthwash | toothpaste là chất để trên bàn chải; mouthwash là chất lỏng súc miệng, diệt khuẩn, thơm miệng
+N sugar – acid | sugar là thức ăn của vi khuẩn; acid là chất vi khuẩn tạo ra, pH thấp
+N fluoride – acid | fluoride làm răng chắc hơn; acid làm hại men răng
+N hygiene – daily | hygiene là danh từ (sự vệ sinh); daily là trạng từ/tính từ (hằng ngày)
+T Gặp "slowly gathers together · gets larger" trong đề | Chọn: accumulate
+T Gặp "low pH · chemical reactions" trong đề | Chọn: acid
+T Gặp "very small organisms · cause disease" trong đề | Chọn: bacteria
+T Gặp "every day" trong đề | Chọn: daily
+T Gặp "thread · clean between teeth" trong đề | Chọn: floss
+T Gặp "chemical · makes teeth stronger" trong đề | Chọn: fluoride
+T Gặp "keeping clean and healthy" trong đề | Chọn: hygiene
+T Gặp "liquid · kill bacteria · freshen breath" trong đề | Chọn: mouthwash
+T Gặp "simple carbohydrate · dissolves in water" trong đề | Chọn: sugar
+T Gặp "tool of colored plastic · clean teeth" trong đề | Chọn: toothbrush
+T Gặp "substance placed on a toothbrush" trong đề | Chọn: toothpaste

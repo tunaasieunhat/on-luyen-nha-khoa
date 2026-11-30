@@ -1,0 +1,12 @@
+D Viêm nướu bong tróc | Nướu đỏ, bong biểu mô; gợi ý lichen phẳng trợt, pemphigoid niêm mạc, pemphigus vulgaris → sinh thiết + DIF.
+D Ly gai (acantholysis) | Mất liên kết giữa các tế bào biểu mô gai, tạo khe tách trên lớp đáy; đặc trưng pemphigus.
+D Tam giác nguy hiểm của mặt | Vùng quanh mũi – môi trên: nhọt có thể lan theo tĩnh mạch mặt vào xoang hang → huyết khối, viêm màng não; không nặn.
+N Pemphigus và pemphigoid | "PeMPHIGus = Mỏng, trong biểu mô" – bọng nhanh vỡ. // "PeMPHIGOID = Ở Dưới" biểu mô – bọng căng, bền hơn.
+N Lupus miệng và lichen phẳng | Cả hai có vân trắng; lupus thường không đối xứng, hay ở khẩu cái, vân tỏa tia quanh vùng đỏ trung tâm.
+N Nốt ruồi bọt biển trắng và bạch sản | Trắng đối xứng, có từ nhỏ, gia đình cũng bị → nghĩ bệnh di truyền, không phải bạch sản.
+N Viêm quầng, chốc, đinh râu | Viêm quầng: liên cầu, mảng đỏ rực bờ rõ, sốt. // Chốc: vảy vàng mật ong quanh miệng, mũi ở trẻ. // Đinh râu: tụ cầu vàng, nốt đỏ đau có mủ.
+T Mô bệnh học pemphigus | Khe tách trên lớp đáy, tế bào đáy còn bám như "hàng bia mộ", tế bào Tzanck; DIF: IgG ± C3 gian bào hình mắt lưới; ELISA kháng Dsg1/Dsg3.
+T Lichen phẳng miệng | Rối loạn có tiềm năng ác tính; theo dõi định kỳ, nhất là thể teo, trợt loét, mảng hoặc tổn thương thay đổi.
+T SJS/TEN | Cấp cứu: ngừng ngay thuốc nghi ngờ, chuyển hồi sức/khoa bỏng (dịch, điện giải, dinh dưỡng, chống nhiễm trùng); có thể IVIG, ciclosporin.
+T Vì sao bệnh da xuất hiện ở miệng | Da và niêm mạc cùng là biểu mô lát tầng với desmosome và hemidesmosome giống nhau; có khi miệng bị trước (pemphigus).
+T Điều trị chốc | Vệ sinh + mupirocin hoặc acid fusidic tại chỗ; lan rộng thì kháng sinh toàn thân.

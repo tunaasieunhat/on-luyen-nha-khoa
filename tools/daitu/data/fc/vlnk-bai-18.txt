@@ -1,0 +1,14 @@
+D Vật liệu lấy dấu hoàn nguyên | Mềm khi làm ấm, cứng khi nguội, không thay đổi hóa học: agar (đàn hồi), compound (không đàn hồi).
+D Dàn mỏng (shear thinning) | Độ nhớt giảm khi bị ép (bơm qua kim), phục hồi khi nằm yên → chảy vào chi tiết mà không trôi; nền tảng kỹ thuật monophase.
+D Kỹ thuật putty-wash | Lấy dấu putty trước làm "khay cá nhân", rồi bơm vật liệu nhẹ và lấy lần hai; phát triển cho silicone trùng ngưng.
+D Kỹ thuật laminate | Agar bơm quanh răng + alginate lạnh trong khay; chi tiết cao, thiết bị rẻ; liên kết hai lớp yếu, chỉ cho phục hình đơn lẻ.
+N Silicone trùng ngưng và cộng thêm | Trùng ngưng: octoate thiếc, nhả cồn → co nhiều, đổ mẫu trong 30 phút. // Cộng thêm (PVS): muối platin, không sản phẩm phụ, ổn định nhất, đổ sau 24 giờ – 1 tuần.
+N Chính xác kích thước và ổn định kích thước | Chính xác: không đổi khi trùng hợp và ngay sau gỡ. // Ổn định: không đổi theo thời gian.
+N Polysulfide: rách và biến dạng | Bền rách nhất nhưng biến dạng vĩnh viễn nhiều nhất. Rách thì nhìn thấy, biến dạng thì không → phục hình không khít.
+N Agar và alginate | Agar: hoàn nguyên, cần thiết bị 3 ngăn (100/65/45°C), chính xác nhất. // Alginate: không hoàn nguyên, rẻ, đơn giản, kém chính xác hơn.
+T Polyether | Ưa nước nhất (~49°), cứng nhất, hút nước → bảo quản khô, khử trùng < 10 phút; độc tế bào cao nhất; gây quá mẫn ở người thao tác.
+T Silicone cộng thêm (PVS) | Sinh khí hydro (chờ đổ mẫu hoặc có Pd); kỵ nước (thêm hoạt diện); bị lưu huỳnh trong găng latex ức chế đông.
+T Alginate | CaSO₄ cấp Ca²⁺ → alginate canxi; trisodium phosphate làm chậm; diatomit ~60%. Nước ấm đông nhanh; dày ≥ 3 mm; gỡ sau ≥ 3 phút gel hóa; đổ ngay, lưu độ ẩm 100%.
+T Gỡ dấu đàn hồi | Gỡ nhanh, dứt khoát, theo trục răng (mô hình Maxwell-Voigt: lực ngắn → ít biến dạng vĩnh viễn). Dấu rách: kiểm tra rãnh nướu ngay.
+T Khử trùng dấu | Alginate, polyether: ngâm < 10 phút (chlorine, iodophor). Polysulfide, silicone: ≤ 30 phút. ZOE: không dùng chlorine.
+T ZOE lấy dấu | Phản ứng tạo eugenolat kẽm; co < 0,1%, ổn định rất tốt; gây rát bỏng. Rút ngắn: thêm nước, acetate kẽm; kéo dài: kính trộn lạnh.

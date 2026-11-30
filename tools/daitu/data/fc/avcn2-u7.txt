@@ -1,0 +1,29 @@
+D crown | thân răng // Đọc: crao
+D root | chân răng // Đọc: rút
+D neck | cổ răng // Đọc: néc
+D enamel | men răng // Đọc: i-NA-mồ
+D dentin | ngà răng // Đọc: ĐEN-tin
+D pulp | tủy răng // Đọc: pănp
+D nerve | dây thần kinh // Đọc: nơv
+D blood vessel | mạch máu // Đọc: blất VÉT-xồ
+D bone | xương // Đọc: bâun
+D cementum | xê măng (chân răng) // Đọc: xi-MEN-tầm
+D periodontal ligament | dây chằng nha chu // Đọc: pe-ri-ồ-ĐON-tồ LI-gờ-mừnt
+D root canal | ống tủy, điều trị tủy // Đọc: rút cờ-NEN
+N crown – root | crown trên nướu, thấy được; root dưới nướu, không thấy, dài hơn
+N enamel – dentin | enamel ngoài cùng, cứng, trắng; dentin ngay dưới men, là mô sống
+N dentin – pulp | dentin là lớp giữa, cứng; pulp ở trong cùng, mềm, có mạch máu và thần kinh
+N cementum – periodontal ligament | cementum phủ chân răng; ligament nối cementum với xương hàm
+N blood vessel – nerve | vessel = ống dẫn máu (tube); nerve = sợi dẫn tín hiệu (thread, messages)
+T Gặp "tube that moves blood" trong đề | Chọn: blood vessel
+T Gặp "hard parts · frame inside the body" trong đề | Chọn: bone
+T Gặp "joins the roots to the gums and jawbone" trong đề | Chọn: cementum
+T Gặp "above the gumline · visible" trong đề | Chọn: crown
+T Gặp "underneath the enamel · living cells" trong đề | Chọn: dentin
+T Gặp "hard, white, exterior · calcium phosphate" trong đề | Chọn: enamel
+T Gặp "between the crown and root · narrower" trong đề | Chọn: neck
+T Gặp "looks like a thread · carries messages to the brain" trong đề | Chọn: nerve
+T Gặp "keeps teeth attached to the bone · cementum to jawbone" trong đề | Chọn: periodontal ligament
+T Gặp "soft, living tissue inside · blood vessels and nerves" trong đề | Chọn: pulp
+T Gặp "below the gumline · not visible · longer than the crown" trong đề | Chọn: root
+T Gặp "narrow spaces inside the root · can become infected" trong đề | Chọn: root canal

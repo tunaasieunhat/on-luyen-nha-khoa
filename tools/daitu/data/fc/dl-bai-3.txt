@@ -1,0 +1,12 @@
+D Vảy nến | Bệnh viêm mạn tính: mảng đỏ giới hạn rõ, vảy trắng bạc, hay ở khuỷu, gối, da đầu; liên quan HLA-Cw6 và trục IL-23/Th17/IL-17.
+D Nghiệm pháp Brocq | Cạo mảng vảy nến: "Sáp – Màng – Máu" (vết đèn cầy → màng bong → điểm xuất huyết Auspitz).
+D Vảy nến thể mủ | Mụn mủ vô khuẩn (bạch cầu trung tính do phản ứng viêm), kháng sinh không chữa được.
+N Vảy nến thể mảng và thể giọt | Thể mảng: 80–90%. // Thể giọt: khởi phát sau viêm họng liên cầu tan huyết β nhóm A, nhất là trẻ em.
+N Trục miễn dịch vảy nến và VDCĐ | Vảy nến: IL-23/Th17/IL-17. // Viêm da cơ địa: Th2 (IL-4, IL-13).
+N Vảy nến và chàm mạn, viêm da dầu | Nghiệm pháp Brocq giúp phân biệt vảy nến thể mảng với chàm mạn, viêm da dầu, lichen phẳng.
+T Mô học vảy nến | Tăng sản lớp gai, mất lớp hạt, á sừng, vi áp xe Munro.
+T Yếu tố khởi phát vảy nến | Nhiễm liên cầu, chấn thương (Koebner), thuốc (ngưng corticoid đột ngột, lithium, beta-blocker, sốt rét tổng hợp), stress, thuốc lá, rượu, béo phì.
+T Corticoid toàn thân trong vảy nến | Không dùng cho vảy nến thông thường: ngưng thuốc có thể bùng phát thể mủ hoặc đỏ da toàn thân.
+T Bậc điều trị vảy nến | Nhẹ: bôi; lan rộng, kháng thuốc bôi: quang trị liệu; vừa – nặng hoặc có khớp: toàn thân. Bệnh mạn tính, không khỏi hẳn.
+T Vảy nến nặng | BSA > 30% hoặc PASI ≥ 20. Trước thuốc toàn thân: xét nghiệm gan, thận, máu; tầm soát viêm gan, lao, HIV.
+T Liên hệ răng miệng | Methotrexate có thể gây loét miệng; acitretin gây khô môi.

@@ -1,0 +1,25 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  const errs = []; p.on('pageerror', e => errs.push(e.message));
+  await p.route(/fonts\.(googleapis|gstatic)\.com|onesignal|github/, r => r.abort());
+  await p.goto('http://localhost:8796/index.html'); await p.waitForTimeout(1500);
+  await p.evaluate(() => { const l = document.getElementById('app-lock'); if (l) l.remove(); });
+  await p.click('#intro-go'); await p.waitForTimeout(600); if (await p.isVisible('#v1-ok')) await p.click('#v1-ok');
+  await p.fill('#in-name', 'Lan'); await p.fill('#in-school', 'DNC'); await p.click('#start-form button[type=submit]'); await p.waitForTimeout(1500);
+  await p.evaluate(() => document.getElementById('go-learn').click()); await p.waitForTimeout(800);
+  await p.screenshot({ path: '/tmp/sh/learn.png' });
+  await p.evaluate(() => document.getElementById('go-flash').click()); await p.waitForTimeout(1500);
+  const opts = await p.$$eval('#deck-filter option', a => a.map(x => x.value + '=' + x.textContent.trim()));
+  console.log(opts.join(' | '));
+  console.log(await p.textContent('#f-count'));
+  await p.selectOption('#deck-filter', 'vat-lieu-nha-khoa'); await p.waitForTimeout(400); console.log((await p.$$eval('#deck-lesson option', a => a.map(x => x.textContent))).slice(0,4).join(' | ')); await p.selectOption('#deck-lesson', { index: 14 }); await p.waitForTimeout(500);
+  console.log(await p.textContent('#f-count'), '|', await p.textContent('#fc-subj'), '|', await p.textContent('#fc-front'));
+  await p.screenshot({ path: '/tmp/sh/flash.png' });
+  await p.click('#fcard'); await p.waitForTimeout(700);
+  console.log(await p.textContent('#fc-src'), '|', (await p.textContent('#fc-back')).slice(0, 120));
+  await p.screenshot({ path: '/tmp/sh/flash2.png' });
+  console.log('lỗi', errs);
+  await b.close();
+})();

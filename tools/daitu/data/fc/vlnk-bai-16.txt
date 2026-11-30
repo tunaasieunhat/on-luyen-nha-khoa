@@ -1,0 +1,13 @@
+D Độ bền yield | Ứng suất gây biến dạng dẻo 0,2%; khả năng chịu lực không biến dạng vĩnh viễn. > 300 MPa là đủ cho phục hình trong miệng.
+D Mô đun đàn hồi | Độ cứng chắc, kháng uốn. Quan trọng với cầu dài; hợp kim thường có mô đun gấp đôi hợp kim quý (trừ titan).
+D Tính dễ đúc (castability) | Khả năng hợp kim chảy vào mọi chi tiết khuôn, làm ướt khuôn mà không tạo rỗ xốp.
+D Nhiễm bạc | Sứ vùng cổ đổi màu xanh lá, vàng cam, nâu do bạc từ hợp kim (hoặc lò nhiễm bạc). Làm sạch lò bằng khối than hoạt tính.
+N Ăn mòn và xỉn màu | Ăn mòn: hòa tan vật liệu. // Xỉn màu: lắng đọng màng mỏng trên bề mặt.
+N Ứng suất thoáng qua và ứng suất dư | Thoáng qua: xuất hiện khi làm nguội. // Dư: còn tồn tại ở nhiệt độ phòng.
+N Làm mềm và làm cứng hợp kim vàng | Làm mềm: 700°C 10 phút rồi ngâm nước. // Làm cứng: 200–450°C 15–30 phút. Nên làm mềm trước rồi mới làm cứng.
+N Ni-Cr và Co-Cr | Ni-Cr: chủ yếu phục hình cố định (dễ hoàn thiện hơn). // Co-Cr: chủ yếu hàm khung.
+T Phân loại ISO 22674 | Loại 1 → 4: yield 80 → 360 MPa, kéo giãn 18 → 3%; dùng từ inlay → onlay → mão, cầu → hàm khung. Loại 5: hàm khung mỏng, móc.
+T Yêu cầu hợp kim sứ kim loại | Tạo oxit (Fe, In, Sn < 1%); CTE kim loại lớn hơn sứ một chút để sứ chịu nén; solidus đủ cao để không chảy rão khi nướng.
+T Titan trong phục hình | Tương hợp sinh học nhất; chảy 1.668°C, đúc hồ quang trong argon; lớp vỏ α ~150 µm rất cứng; nướng sứ phải < 882°C. Ti-6Al-7Nb thay V độc bằng Nb.
+T Vai trò nguyên tố hợp kim thường | Cr: oxit thụ động chống ăn mòn. Mo: chống ăn mòn, giảm giãn nở. Be: dễ đúc nhưng độc. C: carbua tăng cứng, giảm dẻo.
+T Co ngót khi đúc | Quý kim ~1,4–1,6%; hợp kim thường ~2,3% (chảy cao, nguội qua quãng dài). Bù bằng giãn nở khuôn đúc.

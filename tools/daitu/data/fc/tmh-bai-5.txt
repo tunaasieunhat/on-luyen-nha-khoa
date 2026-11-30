@@ -1,0 +1,12 @@
+D Vòng Waldeyer | Mô lympho vùng họng tham gia miễn dịch; amidan khẩu cái có khe sâu phân nhánh tăng bề mặt miễn dịch.
+D Bull-neck | Cổ bạnh do hạch cổ sưng to trong bạch hầu họng.
+D Herpangina | Viêm họng do Coxsackie A ở trẻ 3–10 tuổi, mùa hè: mụn nước nhỏ ở khẩu cái mềm, trụ trước amidan ("chuỗi hạt ngọc").
+N Viêm họng virus và vi khuẩn | Virus 40–80%. // Vi khuẩn: trẻ em 30–40%, người lớn 5–10%. Đồng nhất viêm với nhiễm khuẩn dẫn tới lạm dụng kháng sinh.
+N Bạch hầu và viêm amidan cấp | Bạch hầu: không tiêm chủng, khởi phát âm ỉ, sốt nhẹ, mạch nhanh không tương xứng, màng giả lan ra ngoài amidan, khó bóc, chảy máu, albumin niệu.
+N Viêm họng Vincent và bạch hầu | Vincent: màng giả một bên amidan, xám, mủn, dễ bong, đau họng dữ dội, thở hôi, sưng hạch một bên; điều trị penicillin + vệ sinh răng miệng.
+N Herpes họng và zona họng | Herpes (HSV-1): trẻ 2–5 tuổi, mụn nước vỡ loét nông, tự khỏi 1–2 tuần. // Zona: một bên theo thần kinh hàm trên, dừng ở đường giữa.
+T Kháng độc tố bạch hầu (ADS) | Càng sớm càng tốt: 20.000–40.000 đơn vị nếu < 48 giờ hoặc màng giả chỉ ở amidan; 80.000–120.000 đơn vị nếu > 48 giờ hoặc lan rộng. Kèm penicillin.
+T Tăng bạch cầu đơn nhân nhiễm trùng | EBV, lây qua nước bọt, thanh thiếu niên; màng giả hai bên, hạch cổ sau, lách to ~50%; Monospot; đa số tự khỏi.
+T Lậu họng | 50–84% không triệu chứng; ceftriaxone tiêm bắp 1 liều + azithromycin 1 liều.
+T Giang mai họng | I: săng không đau nền chắc. II: mảng nhầy, loét "dãy ốc sên". III: gôm. Penicillin 2,4 triệu UI.
+T Lao họng | Lao kê (hạt nhỏ như hạt kê) và lao loét bã đậu (nuốt đau lan lên tai, loét đáy xám bẩn, bờ nham nhở).

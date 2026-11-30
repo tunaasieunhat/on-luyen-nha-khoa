@@ -1,0 +1,26 @@
+N intrinsic stain – extrinsic stain | intrinsic: trong mô cứng, không đánh bóng được; extrinsic: trên bề mặt, đánh bóng được
+N pulpitis – pulp necrosis | pulpitis: tủy viêm (còn sống); pulp necrosis: tủy đã chết
+N shade guide – digital colorimeter | shade guide: so bằng mắt (chủ quan, rẻ); colorimeter: máy đo (khách quan, đắt)
+N restoration – crown | restoration là từ chung (trám, mão, cầu…); crown là một loại phục hồi
+N Slide ghi ""Chief complain"" | Sửa lại: Bảng từ ghi "Chief complain: lý do đến khám". Danh từ đúng là chief complaint; complain là động từ.
+T Gặp "tooth-colored filling material" trong đề | Chọn: composite resin
+T Gặp "cap that covers a tooth" trong đề | Chọn: crown
+T Gặp "loss of calcium" trong đề | Chọn: decalcification
+T Gặp "electronic device that measures color" trong đề | Chọn: digital colorimeter
+T Gặp "no natural teeth" trong đề | Chọn: edentulous
+T Gặp "improves the appearance" trong đề | Chọn: esthetic dentistry
+T Gặp "outer surface · pigments" trong đề | Chọn: extrinsic stain
+T Gặp "artificial replacement · cannot remove" trong đề | Chọn: fixed dental prosthesis
+T Gặp "closest to the biting edge" trong đề | Chọn: incisal third
+T Gặp "inside the hard tissues" trong đề | Chọn: intrinsic stain
+T Gặp "around the tip of the root" trong đề | Chọn: periapical lesion
+T Gặp "death of the pulp" trong đề | Chọn: pulp necrosis
+T Gặp "inflammation of the pulp" trong đề | Chọn: pulpitis
+T Gặp "filling or crown · replaces lost tooth structure" trong đề | Chọn: restoration
+T Gặp "sealing the cleaned canals" trong đề | Chọn: root canal filling
+T Gặp "removing infected pulp · filling the canals" trong đề | Chọn: root canal treatment
+T Gặp "sample teeth · match tooth color" trong đề | Chọn: shade guide
+T Gặp "match the natural teeth" trong đề | Chọn: shade selection
+T Gặp "removal of a tooth" trong đề | Chọn: tooth extraction
+T Gặp "exact color of a tooth" trong đề | Chọn: tooth shade
+T Gặp "makes teeth lighter" trong đề | Chọn: tooth whitening

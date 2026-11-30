@@ -1,0 +1,12 @@
+D Xi măng nha khoa | Hầu hết là hệ bột (bazơ: oxit kẽm, thủy tinh) + lỏng (axit), đông bằng phản ứng axit – bazơ; xi măng nhựa trùng hợp như composite.
+D Glass-ionomer (GIC) | Thủy tinh fluoroaluminosilicate + axit polyacrylic; chelat Ca²⁺ (dính hóa học) và nhả fluor; phải bảo vệ khỏi nước khi đông.
+D Compomer | Composite biến đổi polyacid: cần keo dán, nhả fluor ít; dùng xoang III, V ít chịu lực.
+N Phosphate kẽm và polycarboxylate | Phosphate kẽm: "bền – chua – không dính" (104 MPa, pH ~2). // Polycarboxylate: dính hóa học đầu tiên, hiền với tủy.
+N GIC và GIC tăng cường nhựa | GIC: nhạy ẩm khi đông. // GIC lai (thêm HEMA): ít nhạy ẩm nhưng giãn nở ~8% (có thể nứt sứ), gây dị ứng.
+N Xử lý sứ silica và zirconia trước gắn | Sứ silica (feldspar, lithium disilicate): HF + silane. // Zirconia: primer có MDP.
+T Độ dày màng xi măng gắn | ≤ 25 µm; cho xi măng ½ lòng mão; kiểm tra khớp cắn trước khi xi măng đông.
+T Trộn phosphate kẽm | Trộn từng phần nhỏ trên kính lạnh để kéo dài thời gian làm việc; độ quánh kéo sợi ½–¾ inch.
+T Ngà còn lại < 0,5 mm | Luôn đặt một lớp Ca(OH)₂ trước, bất kể xi măng phía trên.
+T Eugenol và composite | Eugenol tồn dư ức chế trùng hợp composite → trước trám composite hoặc gắn xi măng nhựa dùng xi măng tạm không eugenol.
+T ZOE | Làm dịu tủy, tạm thời, dễ tháo; yếu.
+T Xi măng nhựa | Gần như không tan, bền, thẩm mỹ nhất; dùng gắn phục hình sứ. Độ tan xi măng giảm khi hàm lượng nhựa tăng.

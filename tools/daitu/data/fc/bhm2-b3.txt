@@ -1,0 +1,12 @@
+D Loét | Mất toàn bộ lớp biểu mô, lộ mô liên kết bên dưới.
+D Trợt | Chỉ mất một phần lớp biểu mô.
+D Săng giang mai (kỳ I) | Ổ loét đáy đỏ – nâu, bờ nổi và cứng, thường không đau; hạch vùng to, chắc, không đau; tự lành sau 3–12 tuần nhưng vẫn còn nhiễm.
+N Loét cấp và loét mạn do chấn thương | Cấp: đau, có chấn thương rõ, lành 7–10 ngày. // Mạn: ít đau, bờ gồ dày sừng, nền chai, bệnh nhân có thể không nhớ chấn thương, dễ giống ung thư.
+N Loét dạng herpes và herpes thật | Dạng herpes: chỉ mô tả hình thái nhiều ổ nhỏ, không do virus. // Herpes thật: có mụn nước trước, ở niêm mạc sừng hóa, có thể sốt.
+N Niêm mạc sừng hóa và không sừng hóa | Sừng hóa: nướu dính, khẩu cái cứng. // Không sừng hóa: má, môi, bụng lưỡi, sàn miệng.
+T Bốn nhóm nguyên nhân loét | Chấn thương và phản ứng; nhiễm trùng; miễn dịch; tân sinh.
+T Mô tả một vết loét | Thời gian (cấp < 2 tuần hay mạn, tái phát), số lượng, vị trí, hình thái (bờ, đáy, quầng), sờ (mềm hay chai, hạch), triệu chứng toàn thân.
+T Dấu hiệu báo động của loét | Kéo dài > 2 tuần không rõ nguyên nhân, bờ/đáy chai cứng, hoại tử, phá hủy mô xương, hạch cứng dính, sụt cân → sinh thiết.
+T Hội chứng Reiter | "Không thể nhìn (kết mạc), không thể tiểu (niệu đạo), không thể leo cây (khớp)".
+T Bài học ca Histoplasma | Loét khóe miệng mạn, sụt cân, kháng sinh không đỡ → sinh thiết (nhuộm GMS) ra nấm Histoplasma; loét mạn không đáp ứng phải sinh thiết.
+T Loét cứng và ung thư | Bờ/đáy cứng làm tăng nghi ngờ nhưng không thay được sinh thiết; không trấn an chỉ vì tìm thấy một tác nhân khả dĩ.

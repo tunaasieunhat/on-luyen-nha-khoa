@@ -1,0 +1,13 @@
+D Polymer | Chuỗi rất dài nối từ các phân tử nhỏ (monome); monome lỏng, dễ tạo hình, sau trùng hợp rắn vĩnh viễn.
+D Liên kết ngang (cross-link) | Liên kết nối các chuỗi polymer thành mạng; càng nhiều thì vật liệu càng cứng, bền, khó tan, Tg cao.
+D Tg (nhiệt độ chuyển thủy tinh) | Nhiệt độ mà polymer vô định hình chuyển từ cứng giòn sang mềm dẻo; PMMA ~125°C.
+D Trùng hợp từng bước | Trùng hợp sinh sản phẩm phụ (ví dụ silicone ngưng tụ nhả cồn).
+N Nhựa nhiệt dẻo và nhiệt đông | Nhiệt dẻo: chuỗi thẳng/nhánh, mềm lại khi nung, tan trong dung môi. // Nhiệt đông: có liên kết ngang, không mềm lại, không tan, ổn định kích thước hơn.
+N Bis-GMA, TEGDMA, UDMA | "Bis-GMA đặc – TEGDMA loãng – UDMA vừa"; composite trộn bis-GMA với TEGDMA hoặc UDMA để vừa bền vừa dễ thao tác.
+N Chất khơi mào và chất ức chế | Khơi mào: BPO (nhiệt hoặc amin bậc ba), camphorquinone (ánh sáng 470 nm). // Ức chế: oxy, hydroquinone.
+T Bốn giai đoạn trùng hợp cộng thêm | Khởi tạo – lan truyền – chuyển chuỗi – kết thúc.
+T Polymer tinh thể và vô định hình | Polymer tinh thể bền hơn nhưng giòn hơn; vô định hình có Tg.
+T Mốc lịch sử polymer nha khoa | 1853 cao su lưu hóa → 1890 gutta-percha → 1936 PMMA → 1950s Bowen – bis-GMA – composite.
+T Lớp ức chế oxy | Oxy ức chế trùng hợp bề mặt; không xịt hơi mạnh lên keo đang trùng hợp; khuôn trám làm hàng rào oxy.
+T Chiếu đèn composite đúng | Đầu đèn sát, vuông góc, đủ thời gian; chiếu xa hoặc xiên → trùng hợp không hoàn toàn, mềm, đổi màu, kích ứng tủy.
+T Hàm nhựa và nước nóng | Không ngâm hàm nhựa nước nóng để tiệt trùng: nhựa mềm, giải phóng ứng suất, vênh, mất khít.

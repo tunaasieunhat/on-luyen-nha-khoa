@@ -1,0 +1,11 @@
+D Hội chứng | Tập hợp nhiều dấu hiệu xuất hiện cùng lúc và có chung nguồn gốc bệnh sinh.
+D Chuỗi Robin (Pierre Robin) | Hàm dưới nhỏ là lỗi đầu tiên → lưỡi không hạ được → khẩu cái không đóng (hình chữ U) và tắc đường thở sau sinh.
+D Hội chứng Van der Woude | Hai lõm nhỏ đối xứng ở môi dưới rỉ nhầy + khe hở môi – khẩu cái, có thể thiếu răng; di truyền trội.
+D Hội chứng Gardner | U xương hàm, răng dư, răng ngầm kèm đa polyp đại trực tràng (dễ hóa ác).
+N Dị tật, phá hủy, biến dạng, loạn sản | Dị tật: bất thường nội tại mầm phôi. // Phá hủy: tác nhân bên ngoài. // Biến dạng: lực cơ học. // Loạn sản: rối loạn một loại mô.
+N Apert, Pfeiffer, Crouzon | Phân biệt bằng bàn tay: Apert dính ngón; Pfeiffer ngón cái to; Crouzon bàn tay bình thường.
+N Chuỗi (sequence) và hội chứng | Chuỗi: một lỗi đầu tiên gây dây chuyền các bất thường (Robin). // Hội chứng: nhiều dấu hiệu chung nguồn gốc bệnh sinh.
+T Tác nhân gây quái thai sọ – mặt | Rượu (nhân trung phẳng, môi trên mỏng); retinoid (khe hở môi – khẩu cái); valproate, warfarin; rubella, CMV; giang mai bẩm sinh (răng Hutchinson, răng hình dâu).
+T Đường thở khó ở hội chứng sọ mặt | Hàm dưới nhỏ, hầu hẹp → thận trọng khi an thần, gây mê và cả điều trị nha khoa thường quy.
+T Vai trò nha sĩ trong hội chứng Gardner | Phát hiện u xương hàm, răng dư trên phim toàn cảnh → chuyển khám tiêu hóa trước khi polyp hóa ác; có thể cứu sống bệnh nhân.
+T Xử trí ưu tiên trẻ chuỗi Robin | Đường thở và nuôi ăn trước tiên.

@@ -1,0 +1,11 @@
+D Kháng sinh dự phòng | Kháng sinh dùng trước thủ thuật cho nhóm nguy cơ (viêm nội tâm mạc, suy giảm miễn dịch, bisphosphonate, xạ trị xương hàm…).
+D Viêm đại tràng giả mạc | Tác dụng phụ nặng của kháng sinh do Clostridioides difficile: tiêu chảy nặng, dai dẳng → ngưng thuốc ngay.
+D Phản ứng kiểu disulfiram | Metronidazole + rượu: đỏ mặt, buồn nôn, tim nhanh; tránh rượu trong và ít nhất 48 giờ sau dùng.
+N Penicillin G và penicillin V | Penicillin G: không bền acid, chỉ tiêm. // Penicillin V: bền acid, uống được, uống xa bữa ăn.
+N Kháng sinh điều trị và xử lý nguyên nhân | Nhiễm khuẩn răng miệng cần xử lý nguyên nhân tại chỗ trước (dẫn lưu, lấy tủy, nhổ răng); kháng sinh chỉ hỗ trợ khi lan rộng hoặc suy giảm miễn dịch.
+N Azithromycin và erythromycin | Azithromycin: bán thải dài, 1 lần/ngày. // Erythromycin, clarithromycin: tương tác nhiều thuốc (warfarin, statin, theophylline).
+T Dự phòng viêm nội tâm mạc (AHA) | Một liều 30–60 phút trước thủ thuật: amoxicillin 2 g (trẻ 50 mg/kg); dị ứng penicillin: azithromycin/clarithromycin 500 mg hoặc doxycycline 100 mg.
+T Dị ứng penicillin | Không thay bằng cephalosporin, nhất là khi có tiền sử phản vệ (phản ứng chéo).
+T Tetracycline | Gây nhiễm sắc răng vĩnh viễn → không dùng cho phụ nữ có thai, cho con bú, trẻ < 8 tuổi.
+T Thuốc kháng nấm azole | Ức chế CYP450 → tăng tác dụng warfarin; kể cả miconazole gel bôi miệng.
+T Metronidazole | Tránh rượu; tránh ở phụ nữ có thai (nhất là 3 tháng đầu); tăng tác dụng warfarin.

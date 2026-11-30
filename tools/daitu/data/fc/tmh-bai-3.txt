@@ -1,0 +1,12 @@
+D Cuốn mũi giữa | Mốc giải phẫu quan trọng để tiếp cận các xoang.
+D Biofilm | Cộng đồng vi khuẩn kết dính tạo chất nền polymer ngoại bào; tăng đề kháng kháng sinh > 1000 lần.
+D Superantigen | Ngoại độc tố vi khuẩn kích hoạt lympho T không qua receptor chuyên biệt; góp phần bệnh sinh viêm mũi xoang mạn.
+D FESS | Phẫu thuật nội soi chức năng mũi xoang; phổ biến nhất khi điều trị nội khoa viêm mũi xoang mạn thất bại.
+N Cảm thường, VMX cấp sau siêu vi, VMX cấp vi trùng (EPOS) | < 5 ngày hoặc cải thiện: cảm thường. // > 10 ngày hoặc nặng lên sau 5 ngày: sau siêu vi. // ≥ 3 dấu (mủ, đau nhiều, sốt, CRP tăng, nặng lên lần hai): vi trùng.
+N VMX mạn không polyp và có polyp | Hai thể; mỗi thể có thể viêm ưu thế eosinophil hoặc không. Steroid xịt cho thể eosinophil, polyp.
+T Bốn nhóm xoang | Hàm trên, trán, sàng, bướm; chức năng: cộng hưởng âm, làm ẩm, sưởi ấm khí, làm nhẹ khối xương mặt.
+T Tác nhân VMX cấp | Siêu vi chiếm đa số (Rhinovirus ½); vi trùng chỉ 0,5–2%: S. pneumoniae, H. influenzae, M. catarrhalis.
+T Kháng sinh VMX cấp vi trùng | Theo dõi chờ đợi; dùng khi không cải thiện sau 7 ngày hoặc nặng hơn; amoxicillin đầu tay; dị ứng penicillin: doxycycline, fluoroquinolone.
+T Dấu hiệu chuyển chuyên khoa ngay | Phù quanh ổ mắt, lệch nhãn cầu, nhìn đôi, giảm thị lực, nhức đầu dữ dội, sưng trán, dấu màng não, dấu thần kinh.
+T Macrolide trong VMX mạn | Kháng sinh duy nhất hiệu quả khi dùng kéo dài: kháng viêm, điều hòa miễn dịch, giảm biofilm.
+T Thuốc co mạch xịt mũi | Không dùng quá 3 ngày.

@@ -1,0 +1,12 @@
+D Sẩn phù | Sang thương nguyên phát gồ, phù, ngứa, mất trong vòng 24 giờ (mề đay).
+D Hiện tượng Koebner | Sang thương mới xuất hiện tại chỗ chấn thương da; gặp ở vảy nến, lichen phẳng.
+D Dấu Nikolsky dương tính | Chà nhẹ da trông bình thường làm lớp trên trượt đi do tế bào thượng bì mất liên kết (ly gai) – gặp trong pemphigus.
+D Lichen hóa | Sang thương thứ phát: da dày, nếp da sâu do gãi, chà xát kéo dài.
+N Dát và khoảng; sẩn và mảng | Mốc 1 cm: dát < 1 cm, khoảng ≥ 1 cm; sẩn < 1 cm, mảng > 1 cm.
+N Mụn nước và bóng nước | Mụn nước < 1 cm; bóng nước ≥ 1 cm.
+N Vết trợt và vết loét | Trợt: mất một phần hoặc toàn bộ thượng bì, lành không sẹo. // Loét: tới lớp bì, để lại sẹo.
+N Hồng ban và ban xuất huyết | Ấn kính: mất màu → hồng ban không tẩm nhuận (mạch giãn). // Không mất màu → ban xuất huyết (máu thoát mạch).
+N Sẹo lồi, sẹo quá phát, sẹo teo | Sẹo lồi: vượt ranh giới tổn thương cũ. // Quá phát: nổi cao nhưng trong giới hạn. // Teo: thấp hơn mặt da (sẹo rỗ).
+T 10 sang thương nguyên phát | Dát, sẩn – mảng, sẩn phù, cục, nang, mụn nước, bóng nước, mụn mủ, sùi, sừng.
+T 10 sang thương thứ phát | Mày, vảy, vết xước, vết trợt, vết loét, vết nứt, lichen hóa, teo da, sẹo, cứng da.
+T Phân bố theo dermatome | Zona (herpes zoster) phân bố theo khoanh da thần kinh, một bên.

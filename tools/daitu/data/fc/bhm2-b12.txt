@@ -1,0 +1,10 @@
+D Carpule thuốc tê | 1 ống 1,8 mL. Lidocaine 2% = 20 mg/mL → 36 mg/ống; articaine 4% = 40 mg/mL → 72 mg/ống.
+D HLA-B*15:02 | Gen gặp nhiều ở người châu Á (kể cả người Việt); dùng carbamazepine, phenytoin dễ bị Stevens–Johnson/TEN → nên xét nghiệm trước.
+N Vitamin tan trong nước và tan trong dầu | Tan trong nước: nhóm B, C. // Tan trong dầu: A, D, E, K.
+N Thiếu vitamin A, D, C | A: thiểu sản men, biểu mô kém phát triển. // D (lúc răng phát triển): sinh men, ngà bất toàn, còi xương. // C: scorbut (nướu sưng chảy máu).
+T Tính liều tối đa thuốc tê | Lidocaine 4,4 mg/kg: người 60 kg ≈ 264 mg ≈ 7 ống. Articaine 7 mg/kg: 60 kg ≈ 420 mg ≈ 5 ống.
+T Thiếu vitamin nhóm B ở miệng | Áp-tơ tái phát, viêm môi, viêm khóe, viêm lưỡi, teo gai lưỡi, hôi miệng, viêm nướu.
+T Vitamin B1 | Viêm nướu, viêm miệng, beriberi; uống cùng bữa ăn; hạn chế tiêm tĩnh mạch (nguy cơ phản vệ), nếu tiêm thì chậm 10 phút.
+T Thuốc chống trầm cảm ba vòng, IMAO | Kê số lượng hạn chế (nguy cơ tự sát); không lái xe; với thuốc tê có adrenaline liều nha khoa không tương tác đáng kể nhưng nên dùng liều tối thiểu.
+T Thuốc tăng tiết nước bọt | Chỉ hiệu quả khi tuyến còn mô chức năng; kèm uống nước, nước bọt nhân tạo, fluor, kiểm soát đường, khám định kỳ.
+T Vitamin A trong RHM | Khô mắt, quáng gà, bệnh da; bôi điều trị bạch sản; 1 µg retinol = 3,3 IU.

@@ -1,0 +1,11 @@
+D Viêm da cơ địa (VDCĐ) | Ngứa + da khô + chàm tái đi tái lại, khởi phát sớm, đi cùng hen, viêm mũi dị ứng (hành trình cơ địa).
+D Eczema herpeticum | Biến chứng nguy hiểm của VDCĐ: virus herpes lan nhanh trên vùng da chàm, mụn nước đau, sốt → kháng virus khẩn.
+D Xốp bào (spongiosis) | Phù gian bào trong thượng bì; dấu hiệu mô học của chàm cấp.
+N Chàm cấp và chàm mạn | Cấp (< 3 ngày): hồng ban, mụn nước, rịn dịch; xốp bào. // Mạn: dày da, lichen hóa, nứt nẻ; tăng sản thượng bì.
+N Vị trí VDCĐ theo tuổi | Nhũ nhi: má, chừa vùng tã. // Trẻ lớn: các nếp gấp.
+N Giai đoạn cấp và mạn về miễn dịch | Cấp: Th2 ưu thế (IL-4, IL-13, IL-31 gây ngứa), tăng IgE. // Mạn: thêm Th1, Th17, Th22, giảm filaggrin.
+T Gốc rễ VDCĐ | Đột biến filaggrin (hỏng hàng rào da) và trục Th2 (IL-4, IL-13, IL-31, IgE).
+T Tiêu chuẩn Hanifin & Rajka | ≥ 3 chính + ≥ 3 phụ. Chính: "Ngứa – Hình – Họ – Hay tái" (ngứa, hình thái điển hình, tiền sử dị ứng, tái phát).
+T Điều trị VDCĐ | Dưỡng ẩm là nền tảng; corticoid bôi; ức chế calcineurin bôi (TCI) cho mặt, nếp gấp; dupilumab cho thể nặng.
+T Dupilumab | Kháng IL-4Rα → ức chế IL-4 và IL-13, chặn trục Th2.
+T Liên hệ răng miệng VDCĐ | Bệnh nhân có mụn rộp môi đang hoạt động có thể lây herpes sang vùng da chàm.

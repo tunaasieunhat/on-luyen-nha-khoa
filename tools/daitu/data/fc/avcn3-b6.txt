@@ -1,0 +1,17 @@
+N prevalence – incidence | prevalence: tất cả ca ĐANG mắc tại một thời điểm; incidence: ca MỚI trong một khoảng thời gian
+N risk factor – associated factor | risk factor: làm tăng nguy cơ; associated factor: chỉ mới thấy có liên quan, chưa chứng minh nguyên nhân
+N confounding – bias | confounding: do một yếu tố thứ ba xen vào; bias: lỗi có hệ thống trong cách làm nghiên cứu
+N odds ratio – p-value | odds ratio cho biết mức liên quan mạnh hay yếu; p-value cho biết kết quả có thể do ngẫu nhiên không
+N Slide ghi ""Outomes", "Pose a potential"" | Sửa lại: Slide nhóm Chỉnh nha: "Outomes" phải là outcomes; "Pose a potential: nguy cơ tiềm ẩn" nên học đủ cụm pose a potential risk (gây ra một nguy cơ tiềm ẩn).
+T Gặp "statistically linked" trong đề | Chọn: associated factor
+T Gặp "systematic error" trong đề | Chọn: bias
+T Gặp "range likely to contain the true value" trong đề | Chọn: confidence interval
+T Gặp "third factor · distorts the link" trong đề | Chọn: confounding
+T Gặp "difference between the results of studies" trong đề | Chọn: heterogeneity
+T Gặp "new cases · period of time" trong đề | Chọn: incidence
+T Gặp "average value" trong đề | Chọn: mean
+T Gặp "compares the odds between two groups" trong đề | Chọn: odds ratio
+T Gặp "likely due to chance" trong đề | Chọn: p-value
+T Gặp "proportion who have a disease at a time" trong đề | Chọn: prevalence
+T Gặp "increases the chance of a disease" trong đề | Chọn: risk factor
+T Gặp "unlikely to be due to chance" trong đề | Chọn: statistically significant

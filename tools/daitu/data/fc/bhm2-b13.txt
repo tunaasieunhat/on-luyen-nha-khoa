@@ -1,0 +1,10 @@
+D Nguyên tắc ra toa bệnh niêm mạc miệng | Chẩn đoán đúng, tìm nguyên nhân và đánh giá thể trạng (gan, thận, thai, thuốc đang dùng) trước khi ghi toa.
+D Viêm môi do ánh nắng | Tổn thương có tiềm năng ác tính; tiếp tục phơi nắng có thể thành ung thư tế bào vảy môi; vùng loét, dày, cứng → sinh thiết.
+N Nystatin và fluconazole trong nấm miệng | Nystatin: tại chỗ (hỗn dịch 100.000 IU/mL, 2–5 mL × 4 lần, ngậm 2 phút), hợp trẻ em. // Fluconazole: toàn thân, ngày đầu 2 viên 100 mg rồi 1 viên/ngày.
+N Liếm môi và giữ ẩm môi | Liếm môi làm khóe miệng ẩm và nặng thêm; nên giữ ẩm bằng vaseline, sáp môi.
+T Ketoconazole, itraconazole uống | Hấp thu tốt hơn trong môi trường acid → uống trong bữa ăn hoặc với nước cam.
+T Corticosteroid bôi kéo dài | Gây teo niêm mạc; khi điều trị lichen bằng corticosteroid luôn phối hợp kháng nấm dự phòng (dễ bội nhiễm Candida).
+T Áp-tơ tái phát nhiều | Kiểm tra và điều chỉnh thiếu sắt, B12, folate.
+T Điều trị áp-tơ nhẹ | Nước súc miệng chlorhexidine, thuốc tê tại chỗ (benzocaine), gel bảo vệ, amlexanox bôi.
+T Nấm miệng ở người mang hàm giả | Thoa nystatin thuốc mỡ lên mặt trong nền hàm và tổn thương sau mỗi bữa ăn; vệ sinh hàm.
+T Vai trò nha sĩ trong SJS/TEN | Ngừng thuốc nghi ngờ và chuyển cấp cứu; corticosteroid toàn thân còn tranh cãi, do hồi sức/da liễu quyết định.

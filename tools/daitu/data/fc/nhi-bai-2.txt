@@ -1,0 +1,11 @@
+D MCT (triglycerid chuỗi trung bình) | Chất béo hấp thu không cần muối mật, vào thẳng tĩnh mạch cửa; dùng cho trẻ ứ mật, suy tụy, sinh non.
+D Bệnh Hirschsprung | Đoạn ruột cuối thiếu tế bào thần kinh (tế bào đi từ trên xuống dừng sớm) → không co bóp: chậm đi phân su, táo bón, chướng bụng.
+D Đa ối do thai | Thai không nuốt được nước ối (bất thường thần kinh) hoặc nuốt vào bị tắc (teo thực quản) → nước ối không được rút bớt.
+N Răng hàm sữa thứ nhất và răng tiền hàm sữa | Cùng một răng; hệ răng sữa không có răng tiền cối thật, răng tiền cối vĩnh viễn thay chỗ răng hàm sữa.
+N Răng sữa đầu tiên và răng vĩnh viễn đầu tiên | Răng sữa đầu tiên: răng cửa giữa hàm dưới (~6,5 tháng). // Răng vĩnh viễn đầu tiên: răng hàm thứ nhất (số 6) lúc 6–7 tuổi.
+N Hấp thu ở hỗng tràng đầu và hồi tràng cuối | "Sắt ở đầu, B12 – mật ở đuôi": cắt hồi tràng cuối → thiếu B12, kém hấp thu muối mật, chất béo.
+T Quy luật mọc răng | Răng hàm dưới thường mọc trước hàm trên.
+T Không cho trẻ nhỏ ăn bột sớm | Amylase tụy nhũ nhi còn rất ít; tinh bột xuống đại tràng bị lên men → đầy bụng, tiêu chảy.
+T Suy tụy ngoại tiết ở trẻ | Triệu chứng chính là tiêu chảy phân mỡ, nhiều, nhờn (kém hấp thu chất béo).
+T Hạ đường huyết sơ sinh | Glycogen dự trữ dùng gần hết trong vài giờ đầu, tân tạo đường còn kém → cần bú sớm.
+T Trẻ sinh non | Bất dung nạp tương đối tinh bột và chất béo.

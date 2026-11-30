@@ -1,0 +1,12 @@
+D Phản vệ | Phản ứng dị ứng toàn thân cấp, đe dọa tính mạng: khó thở, khàn tiếng, phù họng, tụt huyết áp.
+D Dị ứng tiếp xúc trong miệng | Tương đối hiếm vì nước bọt pha loãng, rửa trôi dị nguyên và niêm mạc nhiều mạch máu hấp thu nhanh.
+D Test áp da (patch test) | Xét nghiệm phát hiện quá mẫn muộn type IV (dị ứng tiếp xúc).
+N Quá mẫn type I và type IV | Type I: IgE, dưỡng bào, khởi phát vài phút (phù mạch, phản vệ, latex). // Type IV: lympho T, 24–72 giờ (viêm miệng tiếp xúc, phản ứng dạng lichen do amalgam).
+N Phù mạch qua histamine và qua bradykinin | Histamine: type I, IgE, kèm mề đay, đáp ứng kháng histamine. // Bradykinin: thuốc ức chế men chuyển, thiếu C1-INH; không đáp ứng kháng histamine.
+N Protein không bền nhiệt và bền nhiệt | Không bền nhiệt (PR-10, profilin): triệu chứng tại chỗ, ăn được khi nấu chín. // Bền nhiệt (protein chuyển lipid): có thể gây phản ứng nặng.
+N U hạt không hoại tử và có hoại tử bã đậu | Không hoại tử: sarcoidosis, Crohn, u hạt mặt – miệng. // Hoại tử bã đậu: lao.
+T Xử trí phản vệ | Epinephrine tiêm bắp mặt trước ngoài giữa đùi càng sớm càng tốt, 0,01 mg/kg, tối đa 0,5 mg (≥ 12 tuổi) hoặc 0,3 mg (< 12 tuổi); nhắc lại sau 5–15 phút; gọi cấp cứu, nằm, oxy, dịch.
+T Dấu hiệu đe dọa đường thở | Giọng trầm, khàn tiếng, mất tiếng, khó thở.
+T Phản ứng sau tiêm thuốc tê | Phần lớn không phải dị ứng; không ghi "dị ứng thuốc tê" khi chưa đủ bằng chứng.
+T Hội chứng dị ứng miệng 4 độ | I: chỉ ở miệng. II: kèm tiêu hóa. III: kèm mề đay, phù, mũi, hen. IV: phù thanh quản hoặc sốc.
+T Nguyên tắc xử trí dị ứng | Nhận diện mức độ nặng trước, xác định dị nguyên sau; không thay phục hồi hàng loạt khi mối liên hệ chưa rõ.

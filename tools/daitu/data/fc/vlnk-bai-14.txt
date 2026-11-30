@@ -1,0 +1,15 @@
+D Dính (adhesion) | Lực nối hai bề mặt khi tiếp xúc mật thiết (hiện tượng vật lý – hóa học).
+D Dán (bonding) | Quá trình gắn vật liệu vào răng qua chất trung gian (hành động của con người).
+D Bít kín (sealing) | Kết quả: rào chắn không thấm ở giao diện; có thể đạt hoặc không.
+D Lớp lai (hybrid layer) | Lớp nhựa xâm nhập vào mạng collagen ngà đã khử khoáng rồi trùng hợp (Nakabayashi, 1982–1984).
+D Lớp mùn (smear layer) | Mảnh vụn khoáng và hữu cơ do mài bằng dụng cụ quay; giảm thấm ngà nhưng dính rất yếu, cản trở dán.
+D Primer | Monome lưỡng chức trong dung môi: một đầu methacrylate kỵ nước nối keo, một đầu ưa nước gắn collagen. Phổ biến nhất: HEMA.
+N Gắn (luting) và dán (bonding) | Gắn: lấp đầy khe hở, hiệu quả đệm (như vữa lấp kẽ gạch). // Dán: nối vật liệu vào răng qua cơ chế trao đổi tạo đuôi nhựa, lớp lai.
+N Keo thế hệ 5 và thế hệ 6 (đều 2 bước) | Thế hệ 5 (xoi mòn – rửa): gộp primer + keo. // Thế hệ 6 (tự xoi mòn): gộp axit + primer (Clearfil SE Bond).
+N Ngà quá khô và quá ướt | Quá khô: collagen sụm, nhựa không vào được. // Quá ướt: nhựa không thay được nước → vi lậu. Khô quá thì làm ẩm lại.
+N Tự xoi mòn mạnh và nhẹ | Mạnh (pH < 1): giống xoi mòn – rửa. // Nhẹ (pH ≈ 2): còn hydroxyapatite để 10-MDP liên kết hóa học Ca²⁺; dán ngà tốt, xoi mòn men kém.
+T Phân loại keo dán (van Meerbeek) | "4-5 rửa, 6-7 không rửa". Thế hệ 4: 3 bước, chuẩn vàng; 5: primer + keo; 6: axit + primer; 7: tất cả một lọ.
+T Xoi mòn men | Axit phosphoric 37%, ~15 giây; lấy ~10 µm men, đuôi nhựa 10–20 µm. Men đạt yêu cầu có màu trắng đục, mờ; bị nhiễm bẩn thì rửa và xoi mòn lại 10 giây.
+T Dung môi primer | Acetone: đuổi nước tốt, rất nhạy độ ẩm. Ethanol: bay hơi nhanh. Nước: tái ngậm collagen nhưng khó loại trừ.
+T Độ bền và lão hóa dán | Mục tiêu ≥ 20 MPa. Keo 2 bước giảm bền sau 4–5 năm do MMPs thoái biến collagen; chlorhexidine ức chế MMPs. Men quanh bờ kín giúp dán ngà bền hơn.
+T Sealant hố rãnh | Độ nhớt thấp; bong ~5%/năm; sau 7 năm 78% răng không sâu (chứng 31%). PRR: sửa soạn tối thiểu + composite + sealant.

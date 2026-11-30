@@ -1,0 +1,27 @@
+D incisor | răng cửa // Đọc: in-XAI-dờ
+D canine | răng nanh // Đọc: CÂY-nai
+D premolar | răng cối nhỏ, răng tiền hàm // Đọc: pri-MÂU-lờ
+D molar | răng cối lớn, răng hàm // Đọc: MÂU-lờ
+D wisdom tooth | răng khôn // Đọc: UÍT-đầm tút-th
+D cut | cắt // Đọc: cắt
+D tear | xé // Đọc: te-ờ
+D crush | nghiền nát // Đọc: crắt-s
+D grind | nghiền (thành bột) // Đọc: grai-n
+D chew | nhai // Đọc: chu
+D chop | chặt, băm nhỏ // Đọc: chóp
+N incisor – canine | incisor phẳng, sắc, 8 cái, cắt; canine nhọn, 4 cái, xé
+N premolar – molar | premolar có gờ, cạnh răng nanh, crush and grind; molar to, rộng, ở sau, grind
+N cut – chop | cut chia thành 2 phần trở lên; chop thành nhiều mẩu nhỏ
+N tear – crush | tear kéo xé ra (pull apart); crush ép vỡ (press)
+N grind – chew | grind nghiền mịn bằng 2 bề mặt cứng; chew nhai nhiều lần để nuốt
+T Gặp "four sharp, pointed teeth · tear food" trong đề | Chọn: canine
+T Gặp "bite several times · small enough to swallow" trong đề | Chọn: chew
+T Gặp "cut into several smaller pieces" trong đề | Chọn: chop
+T Gặp "press so hard it breaks" trong đề | Chọn: crush
+T Gặp "divide into two or more pieces" trong đề | Chọn: cut
+T Gặp "two hard surfaces · tiny pieces or powder" trong đề | Chọn: grind
+T Gặp "eight flat, sharp teeth at the front · cutting and biting" trong đề | Chọn: incisor
+T Gặp "eight large, wide teeth at the back · grind food" trong đề | Chọn: molar
+T Gặp "teeth with ridges · next to the canines · crush and grind" trong đề | Chọn: premolar
+T Gặp "pull apart into separate pieces" trong đề | Chọn: tear
+T Gặp "four teeth · very back · adulthood" trong đề | Chọn: wisdom tooth

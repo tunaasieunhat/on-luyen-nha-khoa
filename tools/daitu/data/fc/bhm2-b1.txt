@@ -1,0 +1,12 @@
+D AIDS | Giai đoạn nhiễm HIV có CD4 < 200 tế bào/mm³ (hoặc < 14%) hoặc có bệnh lý chỉ điểm, nhiễm trùng cơ hội; không điều trị sống khoảng 3 năm.
+D Nhiễm HIV cấp tính | 2–4 tuần sau nhiễm, triệu chứng giống cúm (sốt, nhức đầu, phát ban); tải lượng virus cao nên rất dễ lây.
+D Nhiễm HIV mạn tính | Giai đoạn tiềm ẩn, thường không triệu chứng nhưng CD4 mất dần; không điều trị thường thành AIDS sau ~10 năm.
+N Candida giả mạc và bạch sản dạng lông | Lau bằng gạc: cạo được → nghĩ Candida. // Không cạo được, ở bờ lưỡi → nghĩ bạch sản dạng lông (EBV).
+N Khô miệng và giảm lưu lượng nước bọt | Cảm giác khô miệng và giảm lưu lượng nước bọt đo được không hoàn toàn đồng nghĩa.
+N Tổn thương miệng và chẩn đoán HIV | Không có tổn thương miệng nào tự nó đủ chẩn đoán HIV; cũng không quy mọi tổn thương cho HIV (thuốc lá, rượu, HPV gây nhiễu).
+T Nhóm 1 tổn thương liên quan chặt với HIV | "Nấm – Lông – Kaposi – Lympho – Nướu": Candida, bạch sản dạng lông, Kaposi, lymphoma không Hodgkin, bệnh nha chu liên quan HIV.
+T Cơ chế tổn thương miệng ở HIV | HIV phá lympho T CD4+ → vi sinh vật cư trú (Candida, EBV, HSV, HPV) tái hoạt, tăng tân sinh (Kaposi, lymphoma).
+T Lây HIV qua nước bọt | Rất hiếm nhờ yếu tố đề kháng trong nước bọt; phòng nha vẫn áp dụng phòng ngừa chuẩn với mọi bệnh nhân.
+T U = U | Người dùng ART đúng, tải lượng virus không phát hiện được thì không lây qua quan hệ tình dục. ART không thay thế khám răng định kỳ.
+T Candida không đáp ứng thuốc | Xem lại chẩn đoán, tuân thủ, tương tác thuốc, độ nhạy của nấm; không tự động tăng liều fluconazole.
+T Dấu hiệu đỏ cần sinh thiết, chuyển tuyến | Loét dai dẳng, khối tiến triển, phá hủy xương, xuất huyết bất thường; phì đại tuyến không điển hình phải loại trừ lymphoma.

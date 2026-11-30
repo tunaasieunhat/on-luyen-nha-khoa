@@ -1,0 +1,11 @@
+D Kết mạc | Màng trong suốt như chiếc túi bọc mặt trước nhãn cầu rồi lật lên lót mặt trong mi; nhu mô giàu mạch máu và tế bào miễn dịch.
+D Cùng đồ | Chỗ gấp của túi kết mạc, nơi dịch tiết và vi trùng dễ ứ lại.
+N Nang và nhú kết mạc | Nang → virus. // Nhú → vi khuẩn hoặc dị ứng.
+N Chất tiết nước, nhầy, mủ | Nước: virus, dị ứng. // Nhầy: khô mắt, dị ứng mạn. // Mủ: vi khuẩn.
+N Viêm kết mạc virus và dị ứng về hạch | Virus (Adenovirus): có hạch trước tai. // Dị ứng: không có hạch.
+N Viêm kết mạc đơn thuần và lan vào giác mạc | Viêm kết mạc đơn thuần không làm mờ mắt; đau, sợ sáng, nhìn mờ là đã lan vào giác mạc → khám chuyên khoa.
+T Vì sao kết mạc dễ viêm | Tiếp xúc trực tiếp môi trường (bụi, phấn hoa, vi trùng, tay dụi) và nhu mô giàu mạch máu, tế bào miễn dịch.
+T Điều trị viêm kết mạc vi khuẩn | Kháng sinh phổ rộng; thuốc mỡ dùng buổi tối (lưu lâu, làm mờ nên dùng khi ngủ).
+T Điều trị viêm kết mạc Adenovirus | Tự giới hạn; vệ sinh, điều trị triệu chứng, quan trọng nhất là không để lây; kháng sinh chỉ khi lo bội nhiễm.
+T Điều trị viêm kết mạc dị ứng | Tránh dị nguyên, kháng histamin.
+T Diễn tiến số mắt | Vi khuẩn: thường hai mắt cách nhau 1–2 ngày. Virus: bắt đầu một mắt rồi lan. Dị ứng: hai mắt.

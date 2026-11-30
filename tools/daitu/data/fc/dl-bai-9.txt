@@ -1,0 +1,10 @@
+D Chốc | Nhiễm trùng da nông do tụ cầu vàng, liên cầu; hay ở trẻ em, mùa hè; rất dễ lây.
+D Exfoliatin | Độc tố tụ cầu vàng týp 71 cắt desmoglein-1, tách thượng bì dưới lớp sừng → bọng nước nông; vào máu gây SSSS.
+D SSSS | Hội chứng bong vảy da do tụ cầu: độc tố exfoliatin lan khắp người gây bong da diện rộng.
+N Chốc không bóng nước và chốc bóng nước | Không bóng nước (~70%): mụn mủ, vảy tiết vàng mật ong, lây cao. // Bóng nước: tụ cầu týp 71, bọng nông nhăn nheo, vỡ để viền vảy.
+N Chốc và chốc loét | Chốc: thượng bì, không sẹo. // Chốc loét: xuống trung bì, loét đục lỗ, vảy xám bẩn, để sẹo; ở người suy giảm miễn dịch, già.
+N Chốc và herpes | Herpes: mụn nước xếp chùm trên nền hồng ban, có rốn lõm, quanh lỗ tự nhiên, hay tái phát.
+T Dấu hiệu kinh điển chốc không bóng nước | Vảy tiết màu vàng mật ong quanh mũi, miệng.
+T Điều trị chốc | Bôi mupirocin; uống beta-lactam khi lan rộng; MRSA: TMP/SMX, clindamycin.
+T Biến chứng chốc | SSSS và viêm cầu thận cấp hậu nhiễm liên cầu sau 2–4 tuần (phù mí, tiểu ít, nước tiểu màu nước rửa thịt).
+T Liên hệ răng hàm mặt | Trẻ có vảy vàng mật ong quanh môi nên điều trị chốc trước khi khám răng vì dễ lây qua tay, dụng cụ.

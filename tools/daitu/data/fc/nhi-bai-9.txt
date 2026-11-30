@@ -1,0 +1,10 @@
+D Công thức Schwartz | eGFR = k × chiều cao (cm) / creatinine (mg/dL); ví dụ 0,55 × 115 / 0,5 ≈ 126 mL/phút/1,73 m².
+D Vàng da nhân | Bilirubin tự do lên não gây di chứng thần kinh vĩnh viễn; sulfonamid, ceftriaxone đẩy bilirubin khỏi albumin.
+D Tiêm tủy xương | Đường truyền khi không lấy được ven ở trẻ sốc: xoang tủy trong vỏ xương cứng không xẹp, đổ thẳng về tĩnh mạch.
+N Chất ức chế và chất cảm ứng enzym | Ức chế: thuốc tích lũy, tăng độc. // Cảm ứng: thuốc bị phá nhanh, giảm tác dụng (phenobarbital làm midazolam kém tác dụng).
+N CYP2D6 và CYP1A2 | "2D6 sớm nhất – 1A2 muộn nhất" trưởng thành.
+N Liều tải và khoảng cách gentamicin ở sơ sinh | Liều tải mg/kg lớn hơn (nhiều nước, phân bố rộng). // Giãn khoảng cách 18–24 giờ (GFR thấp). "Liều to hơn nhưng thưa hơn."
+T Trẻ không phải người lớn thu nhỏ | Hấp thu, phân bố, chuyển hóa, thải trừ đều khác và thay đổi theo tuổi; không chia liều người lớn máy móc.
+T pH dạ dày sơ sinh | Gần trung tính → thuốc acid yếu hấp thu kém; beta-lactam bị acid phá lại hấp thu tốt hơn.
+T Tính liều theo diện tích da (BSA) | BSA = (4 × cân + 7)/(cân + 90); trẻ 10 kg ≈ 0,47 m² ≈ 27% liều người lớn (lớn hơn tỷ lệ cân nặng vì trẻ chuyển hóa nhanh).
+T Thuốc tránh ở sơ sinh vàng da | Sulfonamid, ceftriaxone.

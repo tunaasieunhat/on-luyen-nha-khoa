@@ -1,0 +1,31 @@
+D appointment | lịch hẹn // Đọc: ơ-POINT-mừnt
+D schedule | xếp lịch // Đọc: XKÉ-chun
+D reschedule | dời lịch // Đọc: ri-XKÉ-chun
+D cancel | hủy // Đọc: CAN-xồ
+D notice | sự báo trước, thông báo // Đọc: NÂU-tịt
+D no-show | người không đến hẹn // Đọc: nâu SÂU
+D walk-in | khách vãng lai (đến không hẹn) // Đọc: UÓC in
+D date | ngày (tháng) // Đọc: đây-t
+D time | thời điểm, giờ // Đọc: tai-m
+D weekday | ngày trong tuần (thứ Hai – thứ Sáu) // Đọc: UÍC-đây
+D weekend | cuối tuần // Đọc: uíc-EN
+D evening | buổi tối // Đọc: ÍV-ninh
+D business hours | giờ làm việc // Đọc: BÍT-nợt AO-ờ-z
+N schedule – reschedule | schedule = xếp lịch lần đầu; reschedule = đổi lịch đã xếp
+N reschedule – cancel | reschedule = đổi ngày giờ; cancel = hủy hẳn
+N no-show – walk-in | no-show có hẹn mà không đến; walk-in đến mà không có hẹn
+N weekday – weekend | weekday: thứ Hai–thứ Sáu; weekend: thứ Bảy, Chủ nhật
+N date – time | date = tên và số của ngày; time = thời điểm thuận tiện hay không
+T Gặp "arrangement for a meeting at a specific time" trong đề | Chọn: appointment
+T Gặp "hours a business is open" trong đề | Chọn: business hours
+T Gặp "not allow it to begin or finish" trong đề | Chọn: cancel
+T Gặp "name and number of a specific day" trong đề | Chọn: date
+T Gặp "after the afternoon · until bed" trong đề | Chọn: evening
+T Gặp "does not arrive where expected" trong đề | Chọn: no-show
+T Gặp "information or warning in advance" trong đề | Chọn: notice
+T Gặp "change the time or date" trong đề | Chọn: reschedule
+T Gặp "plan for something at a specific date or time" trong đề | Chọn: schedule
+T Gặp "specific occasion · convenient or not" trong đề | Chọn: time
+T Gặp "arrives without an appointment" trong đề | Chọn: walk-in
+T Gặp "Monday to Friday" trong đề | Chọn: weekday
+T Gặp "Saturday and Sunday" trong đề | Chọn: weekend

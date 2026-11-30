@@ -1,0 +1,11 @@
+D Đau | Tín hiệu cảnh báo tổn thương mô; đau răng phần lớn do viêm nên cần giải quyết nguyên nhân (lấy tủy, rạch áp-xe, nhổ răng).
+D Opioid | Thuốc chủ vận thụ thể opioid ở não và tủy sống; dùng cho đau trung bình – nặng; nguy cơ suy hô hấp, an thần, táo bón, lệ thuộc.
+N Giảm đau ngoại biên và opioid | Ngoại biên (NSAID, paracetamol): ức chế COX, đau nhẹ – trung bình. // Opioid: tác động thần kinh trung ương, đau nặng, nguy cơ nghiện.
+N NSAID và paracetamol | NSAID: có chống viêm; nguy cơ dạ dày, thận, tim, chảy máu. // Paracetamol: không chống viêm, tác dụng trung ương; nguy cơ gan.
+N Codeine và tramadol | Codeine: đau nhẹ – trung bình, gan chuyển thành morphine (hiệu quả không đều). // Tramadol: mạnh hơn, còn tăng serotonin, adrenalin.
+T Lựa chọn đầu tay cho đau răng | NSAID (± paracetamol) giảm đau răng tốt hơn opioid; opioid chỉ bổ sung khi đau nặng, ngắn ngày.
+T Bậc thang ibuprofen | Nhẹ: ibuprofen. Vừa: ibuprofen liều cao. Vừa – nặng: + paracetamol. Nặng: + opioid ngắn ngày.
+T Aspirin trong nha khoa | Không dùng giảm đau sau nhổ răng ở người nguy cơ chảy máu; không ngậm viên aspirin cạnh răng đau (bỏng hóa chất niêm mạc).
+T Liều paracetamol trẻ em | 10–15 mg/kg/lần, mỗi 4–6 giờ (trẻ 20 kg: 200–300 mg ≈ 6–9 mL hỗn dịch 160 mg/5 mL).
+T Morphine | Giá trị nhất cho đau dữ dội; lựa chọn đầu cho đau ung thư vừa – nặng; hay gây buồn nôn.
+T Dextropropoxyphene | Đã bị rút khỏi thị trường nhiều nước (kể cả Việt Nam) do độc tính tim; không nên kê.

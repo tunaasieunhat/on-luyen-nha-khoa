@@ -1,0 +1,11 @@
+D COX-1 | Enzym "giữ nhà" ở hầu hết mô: bảo vệ niêm mạc dạ dày, duy trì tưới máu thận, kết tập tiểu cầu.
+D COX-2 | Enzym chủ yếu xuất hiện khi có viêm, gây viêm, đau, sốt; ức chế COX-2 là tác dụng điều trị của NSAID.
+D Suy thượng thận cấp | Ngừng đột ngột corticosteroid toàn thân dùng kéo dài (tuyến thượng thận bị ức chế).
+N NSAID không chọn lọc và ức chế chọn lọc COX-2 | Không chọn lọc (aspirin, ibuprofen): dễ loét, chảy máu dạ dày. // Coxib (celecoxib): ít hại dạ dày nhưng tăng nguy cơ nhồi máu cơ tim, đột quỵ.
+N Corticosteroid và kháng sinh khi ngưng thuốc | Corticosteroid dùng > 5 ngày phải giảm liều dần. // Kháng sinh không giảm liều dần.
+N NSAID và corticosteroid trong nha khoa | NSAID: vừa giảm đau vừa giảm viêm (sau nhổ răng, viêm tủy). // Corticosteroid: viêm liên quan miễn dịch (áp-tơ, lichen, pemphigus, dị ứng), phù nề sau phẫu thuật lớn.
+T Các nhóm NSAID | Salicylate (aspirin); propionic (ibuprofen, naproxen); acetic (diclofenac, ketorolac); oxicam (piroxicam, meloxicam); fenamat (acid mefenamic); coxib (celecoxib).
+T Thận trọng hoặc tránh NSAID | Hen (nhất là hen do aspirin), loét dạ dày, chảy máu tiêu hóa, bệnh gan thận, tim mạch, tăng huyết áp, thuốc chống đông, có thai, > 50 tuổi; chống chỉ định sau bắc cầu mạch vành.
+T Cách dùng NSAID | Uống sau ăn; liều thấp nhất có hiệu quả, thời gian ngắn nhất.
+T Không dùng corticosteroid toàn thân (theo giáo trình) | Loét dạ dày – tá tràng, đái tháo đường, ung thư máu, viêm gan, có thai và cho con bú.
+T Liều ibuprofen giảm đau răng người lớn | 400 mg × 4 lần/ngày.

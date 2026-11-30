@@ -1,0 +1,10 @@
+D Ba lối tắt tuần hoàn thai | Ống tĩnh mạch, lỗ bầu dục, ống động mạch; tự đóng sau sinh khi phổi nở và nhau bị cắt.
+D Prostaglandin E trong tim bẩm sinh | Giữ ống động mạch mở chờ phẫu thuật ở bệnh tim phụ thuộc ống; ngược lại thuốc ức chế prostaglandin dùng để đóng ống ở trẻ sinh non.
+N Tĩnh mạch rốn và động mạch rốn | Tĩnh mạch rốn mang máu sạch về thai; động mạch rốn mang máu bẩn về nhau – tên gọi theo hướng chảy, không theo lượng oxy.
+N Đóng chức năng và đóng giải phẫu ống động mạch | Chức năng: ngừng cho máu qua trong ngày đầu. // Giải phẫu: thành dây chằng sau vài tuần đến ~3 tháng.
+N Chỉ số tim ngực trẻ sơ sinh và người lớn | Sơ sinh < 60% (tim tương đối to, nằm ngang, bóng tuyến ức); người lớn < 50%.
+T Cơ chế đóng các lối tắt | Phổi nở → áp lực phải giảm, trái tăng → lỗ bầu dục bị ép đóng; oxy tăng, prostaglandin giảm → ống động mạch co; cắt nhau → ống tĩnh mạch hết máu.
+T Vị trí mỏm tim theo tuổi | Trẻ càng lớn tim càng "tụt xuống và thu vào": KLS IV ngoài đường giữa đòn → KLS V, trên đường giữa đòn.
+T Vì sao tim trẻ đập nhanh | Cơ tim mỏng, thể tích nhát bóp gần cố định → tăng cung lượng chủ yếu bằng tăng nhịp.
+T Nhịp tim và sốc ở trẻ | Nhịp nhanh là dấu hiệu sớm của sốc, mất nước; nhịp chậm ở trẻ nhỏ bệnh nặng là dấu hiệu rất nguy hiểm.
+T Bệnh tim bẩm sinh | Phần lớn do một lối tắt không đóng hoặc cấu trúc tim hình thành sai.

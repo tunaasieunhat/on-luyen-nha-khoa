@@ -1,0 +1,12 @@
+D NaOCl trong nội nha | Chất bơm rửa chính: hòa tan mô hữu cơ và diệt khuẩn; chlorine hoạt tính mất hiệu lực sau ~2 phút nên phải thay liên tục.
+D EDTA 17% | Chất tạo phức lấy lớp mùn vô cơ, dùng < 1 phút; tự giới hạn; làm NaOCl mất khả năng hòa tan mô nên dùng riêng.
+D Ca(OH)₂ băng ống tủy | pH 12,4; OH⁻ phá màng, biến tính protein, phá ADN, bất hoạt LPS; kém với E. faecalis; dùng lâu làm ngà giòn.
+N NaOCl và CHX | NaOCl: hòa tan mô, diệt khuẩn. // CHX: điện tích dương, kháng khuẩn kéo dài, không hòa tan mô.
+N Kết tủa CHX + NaOCl và CHX + EDTA | CHX + NaOCl → kết tủa nâu đỏ PCA (bít ống ngà, nhuộm màu, có thể độc). // CHX + EDTA → kết tủa trắng. Thấm khô hoặc rửa nước muối giữa các dung dịch.
+N Sealer AH Plus và bioceramic | AH Plus: nhựa epoxy, không formaldehyd, dùng nhiều nhất. // Bioceramic: ưa nước, hơi nở, tạo hydroxyapatite; hợp kỹ thuật một côn.
+T Quy trình bơm rửa | "Na – E – Na – C": NaOCl khi tạo dạng → EDTA 17% ~1 phút → NaOCl → rửa trung gian → CHX 2% nếu cần.
+T Ba giai đoạn và vật liệu nội nha | Tạo dạng – làm sạch (bơm rửa), băng thuốc (Ca(OH)₂), trám bít (gutta-percha + sealer).
+T Yếu tố tăng hiệu quả NaOCl | Làm nóng (0,5% ở 45°C ≈ 5,25% ở 20°C), nồng độ cao (nhưng độc hơn), thay mới liên tục, kích hoạt siêu âm.
+T Tai biến NaOCl qua chóp | Đau dữ dội, sưng, bầm → gây tê, giảm đau, chườm lạnh rồi chườm nóng.
+T Côn gutta-percha | ~75% oxit kẽm, ~20% gutta-percha; độ thuôn 2, 4, 6% khớp trâm; không dính ngà nên cần sealer.
+T Thuốc không nên dùng | Phenolic, formocresol, paraformaldehyd: độc, không còn khuyến cáo.

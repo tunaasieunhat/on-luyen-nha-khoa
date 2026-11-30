@@ -1,0 +1,33 @@
+D cost | chi phí // Đọc: cot-x
+D fee | phí (trả cho người làm chuyên môn) // Đọc: phi
+D payment | khoản thanh toán // Đọc: PÂY-mừnt
+D cash | tiền mặt // Đọc: ket-s
+D credit card | thẻ tín dụng // Đọc: CRÉ-địt cát
+D personal check | séc cá nhân // Đọc: PƠ-xơ-nồ chéc
+D insurance | bảo hiểm // Đọc: in-SUA-rừns
+D cover | (bảo hiểm) chi trả // Đọc: CA-vờ
+D co-payment | khoản đồng chi trả // Đọc: câu PÂY-mừnt
+D authorization | sự cho phép chính thức // Đọc: o-thờ-rờ-DÂY-sừn
+D balance | số tiền còn nợ // Đọc: BA-lừns
+D financing | cho vay trả góp // Đọc: PHAI-nan-xinh
+D payment plan | kế hoạch trả góp // Đọc: PÂY-mừnt plen
+D patient responsibility | trách nhiệm (thanh toán) của bệnh nhân // Đọc: PÂY-sừnt ri-xpon-xờ-BI-lờ-ti
+N cost – fee | cost = giá chung của hàng, dịch vụ; fee = tiền công trả cho chuyên gia
+N payment – co-payment | payment = khoản tiền đưa/nhận nói chung; co-payment = phần người có bảo hiểm tự trả mỗi lần khám
+N balance – co-payment | balance = số còn nợ sau khi trả một phần; co-payment = số trả mỗi lần khám
+N financing – payment plan | financing = vay tiền, có lãi (interest); payment plan = lịch trả nợ cố định
+N insurance – cover | insurance là danh từ (thỏa thuận bảo hiểm); cover là động từ (chi trả)
+T Gặp "granting official permission" trong đề | Chọn: authorization
+T Gặp "money still owed after paying part" trong đề | Chọn: balance
+T Gặp "bills and coins" trong đề | Chọn: cash
+T Gặp "insured person pays each time" trong đề | Chọn: co-payment
+T Gặp "money paid in exchange for goods or services" trong đề | Chọn: cost
+T Gặp "insurance pays for a service" trong đề | Chọn: cover
+T Gặp "plastic card · buy now, pay later" trong đề | Chọn: credit card
+T Gặp "money paid to a professional for their work" trong đề | Chọn: fee
+T Gặp "lending a large sum · repay plus interest" trong đề | Chọn: financing
+T Gặp "pay a company regularly · they pay if you become ill" trong đề | Chọn: insurance
+T Gặp "patient's duty · medical bills" trong đề | Chọn: patient responsibility
+T Gặp "money to give or receive" trong đề | Chọn: payment
+T Gặp "fixed schedule for repaying debt" trong đề | Chọn: payment plan
+T Gặp "printed paper · write an amount and sign" trong đề | Chọn: personal check

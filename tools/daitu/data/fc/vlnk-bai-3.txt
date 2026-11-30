@@ -1,0 +1,13 @@
+D Liên kết sơ cấp | Liên kết mạnh: ion (cho – nhận electron), cộng hóa trị (chia sẻ), kim loại (đám mây electron tự do).
+D Liên kết thứ cấp | Liên kết yếu: van der Waals và liên kết hydro.
+D Vật liệu vô định hình | Không có mạng tinh thể trật tự (thủy tinh, resin, sáp); có nhiệt độ chuyển thủy tinh Tg thay vì điểm nóng chảy rõ.
+D Năng lượng bề mặt | Năng lượng tự do ở bề mặt; càng cao keo càng dễ lan. Men 92, ngà 87, teflon 20 mJ/m².
+N Ion, cộng hóa trị, kim loại | "Ion – cho nhận; Cộng hóa trị – chia sẻ; Kim loại – electron tự do."
+N Mạng tinh thể của sắt, đồng, titan | "Sắt – tâm Khối, Đồng – tâm Diện, Titan – Lục giác xếp chặt."
+N Góc tiếp xúc nhỏ và lớn | Nhỏ (< 90°): thấm ướt tốt. // Lớn (> 90°): kỵ nước, thấm ướt kém (silicone ngưng tụ 82–103°, teflon 110°).
+T Liên kết kim loại giải thích | Ba tính chất đặc trưng của kim loại: dẫn điện – nhiệt, cản quang, dẻo.
+T Liên kết mạnh và tính chất | Liên kết mạnh → giãn nở nhiệt thấp, nóng chảy cao, cứng (sứ). Liên kết yếu → giãn nở mạnh, mềm (sáp).
+T Nguyên lý đông cứng amalgam | Thủy ngân lỏng ở nhiệt độ phòng; nguyên tử hợp kim hòa tan, khuếch tán nhanh tạo hợp chất kim loại rắn mới.
+T Điều kiện dính tốt | Bề mặt sạch, năng lượng bề mặt cao, góc tiếp xúc nhỏ. Tạp chất làm giảm năng lượng bề mặt.
+T Xoi mòn men | Axit tạo vi ngàm cho lưu giữ vi cơ học, làm sạch và tăng diện tích, năng lượng bề mặt. Ngà ẩm nên keo dán phải ưa nước.
+T Silicone lấy dấu kỵ nước | Góc tiếp xúc lớn nên mẫu thạch cao dễ bọt; nhà sản xuất thêm chất hoạt diện để silicone "ưa nước".

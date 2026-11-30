@@ -1,0 +1,16 @@
+N abstract – conclusion | abstract tóm tắt CẢ bài ở đầu; conclusion là phần cuối, trả lời câu hỏi nghiên cứu
+N results – discussion | results chỉ trình bày số liệu, khách quan; discussion giải thích ý nghĩa, so sánh, nêu hạn chế
+N introduction – background | background là một ý (bối cảnh) trong abstract hoặc introduction; introduction là cả một phần của bài
+N references – keywords | references là danh sách tài liệu trích dẫn ở cuối; keywords là vài từ khóa ở cuối abstract
+N Slide ghi "Keywords của bài màu răng" | Sửa lại: Slide ghi từ khóa "Chief complaints, general awareness, periodontist, motivation factors, periodontal care, periodontitis" – các từ này không liên quan đến màu răng, nhiều khả năng chép nhầm từ bài khác. Khi đọc bài báo, luôn kiểm tra keywords khớp với tiêu đề.
+T Gặp "concise summary" trong đề | Chọn: abstract
+T Gặp "explains why a study was done" trong đề | Chọn: background
+T Gặp "final section · answers the research question" trong đề | Chọn: conclusion
+T Gặp "interprets the main findings · compares with previous studies" trong đề | Chọn: discussion
+T Gặp "research gap · states the objective" trong đề | Chọn: introduction
+T Gặp "important word · find an article" trong đề | Chọn: keyword
+T Gặp "weakness of a study" trong đề | Chọn: limitation
+T Gặp "how the research was conducted" trong đề | Chọn: methods
+T Gặp "list of all sources cited" trong đề | Chọn: references
+T Gặp "findings · clear and objective" trong đề | Chọn: results
+T Gặp "brief and informative description" trong đề | Chọn: title

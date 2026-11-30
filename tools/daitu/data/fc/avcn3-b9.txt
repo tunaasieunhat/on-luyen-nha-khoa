@@ -1,0 +1,29 @@
+N gingivitis – periodontitis | gingivitis: chỉ viêm nướu, hồi phục được; periodontitis: có mất bám dính và tiêu xương
+N probing depth – clinical attachment level | probing depth đo từ BỜ NƯỚU; CAL đo từ ĐƯỜNG MEN – XÊ MĂNG
+N chief complaint – provisional diagnosis | chief complaint: bệnh nhân than gì; provisional diagnosis: chẩn đoán sơ bộ của bác sĩ
+N osseointegration – bone resorption | osseointegration: xương bám vào implant (tốt); bone resorption: xương tiêu đi (xấu)
+N Slide ghi ""Aggressive periodontitis: viêm nha chu tiến triển"" | Sửa lại: Tiêu đề slide dịch "tiến triển nhanh", bảng từ dịch "tấn công". Cả hai đều dùng; thuật ngữ quen trong giáo trình Việt Nam là viêm nha chu tấn công. Từ 2017 bảng phân loại mới gọi chung là periodontitis giai đoạn/độ (stage/grade).
+T Gặp "used together with the main treatment" trong đề | Chọn: adjunct therapy
+T Gặp "rapidly progressing · young people" trong đề | Chọn: aggressive periodontitis
+T Gặp "drugs that kill microorganisms" trong đề | Chọn: antimicrobial therapy
+T Gặp "bleeding when a probe is inserted" trong đề | Chọn: bleeding on probing
+T Gặp "destruction of supporting bone" trong đề | Chọn: bone loss
+T Gặp "bone is broken down" trong đề | Chọn: bone resorption
+T Gặp "hardened dental plaque" trong đề | Chọn: calculus
+T Gặp "main problem that makes a patient visit" trong đề | Chọn: chief complaint
+T Gặp "cementoenamel junction to bottom of the pocket" trong đề | Chọn: clinical attachment level
+T Gặp "follows instructions" trong đề | Chọn: compliance
+T Gặp "gum margin moves · exposing the root" trong đề | Chọn: gingival recession
+T Gặp "inflammation of the gums" trong đề | Chọn: gingivitis
+T Gặp "loose or must be removed" trong đề | Chọn: implant failure
+T Gặp "firmly held in the bone" trong đề | Chọn: implant stability
+T Gặp "separate stitches" trong đề | Chọn: interrupted sutures
+T Gặp "firm gum · keratin layer" trong đề | Chọn: keratinized gingiva
+T Gặp "remove plaque and calculus with instruments" trong đề | Chọn: mechanical debridement
+T Gặp "movement of a tooth in its socket" trong đề | Chọn: mobility
+T Gặp "direct connection between bone and implant" trong đề | Chọn: osseointegration
+T Gặp "abnormally deep space · gum and tooth" trong đề | Chọn: periodontal pocket
+T Gặp "loss of attachment and bone" trong đề | Chọn: periodontitis
+T Gặp "gum margin to bottom of the pocket" trong đề | Chọn: probing depth
+T Gặp "deep cleaning below the gum line" trong đề | Chọn: scaling and root planing
+T Gặp "cut in the gingival sulcus" trong đề | Chọn: sulcular incision

@@ -1,0 +1,25 @@
+D dentist | nha sĩ, bác sĩ nha khoa // Đọc: ĐEN-tịt
+D dentistry | ngành nha khoa // Đọc: ĐEN-tịt-tri
+D professional | chuyên nghiệp, thuộc chuyên môn // Đọc: prơ-PHÉT-sơ-nồ
+D practice | phòng khám, cơ sở hành nghề // Đọc: PRÉC-tịt
+D license | giấy phép hành nghề // Đọc: LAI-sừns
+D diagnose | chẩn đoán // Đọc: đai-ợg-NÂUS
+D advice | lời khuyên // Đọc: ợd-VAIS
+D instruction | sự hướng dẫn, lời dặn // Đọc: in-XTRẮC-sừn
+D health | sức khỏe // Đọc: hen-th
+D oral | thuộc về miệng // Đọc: O-rồ
+N dentist – dentistry | dentist là người (someone whose job); dentistry là ngành (the medical study)
+N advice – instruction | advice = ý kiến "nên" làm; instruction = giải thích việc "cần" làm, từ người có thẩm quyền
+N practice – license | practice = nơi và việc hành nghề (business and work); license = tờ giấy cho phép hành nghề (official document)
+N health – oral | health là danh từ (tình trạng cơ thể); oral là tính từ (thuộc về miệng)
+N diagnose – diagnosis | diagnose là động từ (chẩn đoán); diagnosis là danh từ (lời chẩn đoán)
+T Gặp "opinion · what he or she should do" trong đề | Chọn: advice
+T Gặp "someone whose job · care for the health of teeth" trong đề | Chọn: dentist
+T Gặp "the medical study of the mouth and teeth" trong đề | Chọn: dentistry
+T Gặp "find out what health issues · examination or tests" trong đề | Chọn: diagnose
+T Gặp "condition of a person's body · sick or not" trong đề | Chọn: health
+T Gặp "explanation of what to do · position of authority" trong đề | Chọn: instruction
+T Gặp "official document · right or permission to work" trong đề | Chọn: license
+T Gặp "involving the mouth" trong đề | Chọn: oral
+T Gặp "business and work of a professional" trong đề | Chọn: practice
+T Gặp "special education and training · meets standards" trong đề | Chọn: professional

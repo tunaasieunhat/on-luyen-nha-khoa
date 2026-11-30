@@ -1,0 +1,27 @@
+D PPE | đồ bảo hộ cá nhân // Đọc: pi pi I
+D surgical gloves | găng tay phẫu thuật // Đọc: XƠ-chi-cồ glăv-z
+D surgical mask | khẩu trang y tế // Đọc: XƠ-chi-cồ mát-x
+D goggles | kính bảo hộ // Đọc: GO-gồ-z
+D face shield | tấm chắn mặt // Đọc: phây xin
+D blood | máu // Đọc: blất
+D saliva | nước bọt // Đọc: xơ-LAI-vờ
+D contaminant | chất gây nhiễm bẩn // Đọc: cần-TA-mi-nừnt
+D infectious | lây nhiễm, truyền nhiễm // Đọc: in-PHÉC-sợt
+D disposable | dùng một lần // Đọc: đi-XPÂU-dờ-bồ
+D reusable | dùng lại được // Đọc: ri-DIU-dờ-bồ
+N disposable – reusable | disposable = dùng rồi vứt (thrown away); reusable = dùng nhiều lần (more than once)
+N goggles – face shield | goggles là kính ôm sát mặt; face shield che cả mặt
+N surgical mask – surgical gloves | mask che mũi miệng; gloves đeo tay, bằng latex
+N contaminant – infectious | contaminant là danh từ (thứ gây nhiễm); infectious là tính từ (có thể gây nhiễm)
+N PPE – surgical gloves | PPE là tên chung cho cả bộ đồ bảo hộ; gloves chỉ là một món trong đó
+T Gặp "fluid through heart, arteries and veins · nutrients and oxygen" trong đề | Chọn: blood
+T Gặp "soils, stains or infects · contact" trong đề | Chọn: contaminant
+T Gặp "used and then thrown away" trong đề | Chọn: disposable
+T Gặp "protect the wearer's entire face · splashes" trong đề | Chọn: face shield
+T Gặp "protective glasses · fits securely against the face" trong đề | Chọn: goggles
+T Gặp "capable of causing infection" trong đề | Chọn: infectious
+T Gặp "specialized clothing and equipment for protection" trong đề | Chọn: PPE
+T Gặp "used more than once" trong đề | Chọn: reusable
+T Gặp "clear, thick fluid · salivary glands" trong đề | Chọn: saliva
+T Gặp "disposable latex gloves · prevent contamination" trong đề | Chọn: surgical gloves
+T Gặp "procedure mask · droplets from mouth and nose" trong đề | Chọn: surgical mask

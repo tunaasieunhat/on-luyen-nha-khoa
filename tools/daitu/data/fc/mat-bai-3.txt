@@ -1,0 +1,11 @@
+D Viêm loét giác mạc | Cấp cứu nhãn khoa: đau, đỏ, sợ sáng, nhìn mờ, ổ đục trên giác mạc; cần chuyển chuyên khoa xét nghiệm và điều trị đặc hiệu.
+D Sẹo giác mạc | Ổ loét ăn qua màng Bowman vào nhu mô sẽ lành bằng sẹo đục; ở trung tâm gây giảm thị lực vĩnh viễn.
+N Xước nông và loét qua Bowman | Xước biểu mô: tái tạo nhanh, lành không dấu vết. // Loét vào nhu mô: để lại sẹo đục.
+N Loét do nấm và do Pseudomonas | Nấm: chấn thương thực vật (lá lúa, cành cây), ổ trắng bờ tua tủa, đau về đêm. // Pseudomonas: người đeo kính tiếp xúc, lan nhanh, thủng trong 1–2 ngày.
+N Loét do HSV và loét vi khuẩn về cảm giác | HSV làm tổn thương thần kinh cảm giác giác mạc → ổ loét to mà ít đau.
+N Tụ cầu và liên cầu | Tụ cầu: Gram (+) hay gặp nhất, khi giác mạc đã có bệnh; MRSA sau laser. // Liên cầu: sau chấn thương, viêm túi lệ; nhiều mủ, dễ thủng.
+T 5 lớp giác mạc | "Bé Bơi Nhanh Dưới Nước": Biểu mô, Bowman, Nhu mô, Descemet, Nội mô.
+T Biểu mô giác mạc là bức tường | Hầu hết vi sinh vật cần vết xước để bám; chấn thương nhỏ và kính tiếp xúc sai cách là yếu tố nguy cơ hàng đầu.
+T Corticoid nhỏ mắt | Không tự ý dùng cho mắt đỏ chưa rõ nguyên nhân: nguy cơ loét nấm, làm loét HSV nặng thêm.
+T Người đeo kính tiếp xúc đau đỏ một mắt | Nghĩ Pseudomonas: tháo kính, chuyển chuyên khoa ngay.
+T Khi nào xét nghiệm bắt buộc | Ổ loét nặng, khó, không điển hình cần xác định tác nhân; ổ nhỏ ở rìa điển hình vi khuẩn có thể kháng sinh phổ rộng trước.

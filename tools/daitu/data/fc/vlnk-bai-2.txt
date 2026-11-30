@@ -1,0 +1,13 @@
+D Tương hợp sinh học | Khả năng vật liệu và cơ thể "sống chung hòa bình"; phụ thuộc thành phần, vị trí, thời gian tiếp xúc, bề mặt và chất phân giải.
+D Vi lậu (microleakage) | Khe vài micron giữa phục hồi và răng do nhựa bong, co trùng hợp; vi khuẩn lọt được → nhiễm trùng tủy.
+D Siêu lậu (nanoleakage) | Khe < 0,1 µm giữa khuôn ngà và lớp lai do nhựa không thấm hết collagen; vi khuẩn không lọt nhưng dịch trao đổi được.
+D Hapten | Ion kim loại quá nhỏ, phải gắn protein cơ thể mới thành kháng nguyên → dị ứng chậm loại IV.
+N Vi lậu và siêu lậu | "Vi lậu – vi khuẩn vào được"; "siêu lậu – siêu nhỏ, chỉ nước vào".
+N Dị ứng kim loại và dị ứng latex | Kim loại: quá mẫn muộn loại IV (qua tế bào T). // Latex: protein sẵn → quá mẫn tức thì loại I.
+N Thủy ngân amalgam và methyl thủy ngân | Amalgam phóng thích ~1–3 µg/ngày, ít hơn thức ăn (~20 µg), không có bằng chứng gây hại. // Methyl thủy ngân là dạng độc nhất.
+T Dị ứng niken | Hay gặp nhất (10–20%), dị ứng chéo palladium. Bệnh nhân dị ứng khuyên tai giả → tránh Ni-Cr, chọn toàn sứ, zirconia, titan, hợp kim quý cao.
+T Xử trí bỏng axit HF | Rửa ngay – bôi gel canxi gluconat (trừ mắt) – không đưa gel vào mắt – đi khám.
+T Bảy nguyên tắc chung tương hợp sinh học | Phản ứng độc hại; tại chỗ và toàn thân; thoái biến và bề mặt; tác động tủy, nha chu; vi lậu, siêu lậu; viêm và dị ứng; dị ứng vật liệu nha khoa.
+T Nguy cơ cho nhân viên nha khoa | Latex (dị ứng loại I), monome HEMA xuyên qua găng, bery gây viêm phổi ở kỹ thuật viên, HF gây bỏng.
+T Đánh bóng phục hồi | Không chỉ để đẹp: giảm ăn mòn, giảm phóng thích ion và giảm bám mảng bám → tăng tương hợp sinh học.
+T Sứ và APF | Sứ, zirconia tương hợp tốt nhất; tránh bôi fluor APF (có axit) lên sứ vì làm mờ bề mặt.

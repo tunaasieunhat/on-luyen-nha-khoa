@@ -1,0 +1,27 @@
+D computer | máy tính // Đọc: cầm-PIU-tờ
+D hardware | phần cứng // Đọc: HÁT-que
+D software | phần mềm // Đọc: XÓP-que
+D information technology | công nghệ thông tin // Đọc: in-phờ-MÂY-sừn tếch-NO-lờ-chi
+D clinical technology | công nghệ lâm sàng // Đọc: CLI-ni-cồ tếch-NO-lờ-chi
+D digital X-ray | X-quang kỹ thuật số // Đọc: ĐI-chi-tồ ÉC-xrây
+D intraoral camera | camera trong miệng // Đọc: in-trờ-O-rồ CA-mờ-rờ
+D laser | tia laser // Đọc: LÂY-dờ
+D air abrasion | thổi cát (mài mòn bằng khí) // Đọc: e ơ-BRÂY-dừn
+D CAD | thiết kế bằng máy tính // Đọc: ca-đ
+D CAM | sản xuất bằng máy tính // Đọc: cam
+N hardware – software | hardware = máy móc, dây, bo mạch; software = chương trình
+N CAD – CAM | CAD = design (thiết kế); CAM = manufacturing (điều khiển máy làm ra)
+N information technology – clinical technology | IT = máy tính, phần mềm, mạng; clinical = thiết bị chăm sóc răng
+N intraoral camera – digital X-ray | camera chụp hình bề mặt, phóng to trên màn hình; digital X-ray dùng sensor đặt lên răng
+N laser – air abrasion | laser = chùm sáng hẹp; air abrasion = thổi hạt nhỏ bằng khí nén
+T Gặp "tiny particles of aluminum dioxide · remove decay" trong đề | Chọn: air abrasion
+T Gặp "computer-aided design · technical drawings" trong đề | Chọn: CAD
+T Gặp "computer-aided manufacturing · control machine tools" trong đề | Chọn: CAM
+T Gặp "all electronic instruments used to provide dental care" trong đề | Chọn: clinical technology
+T Gặp "programmable electronic device · store and process data" trong đề | Chọn: computer
+T Gặp "digital radiography · sensor over a tooth" trong đề | Chọn: digital X-ray
+T Gặp "machinery and equipment · cables, circuit boards" trong đề | Chọn: hardware
+T Gặp "computers, software and networks · transmit data" trong đề | Chọn: information technology
+T Gặp "wand-like · magnified image on a screen" trong đề | Chọn: intraoral camera
+T Gặp "narrow, intense beam of light" trong đề | Chọn: laser
+T Gặp "programs, procedures and routines" trong đề | Chọn: software

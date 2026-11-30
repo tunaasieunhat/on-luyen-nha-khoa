@@ -1,0 +1,12 @@
+D Composite | Khuôn nhựa (bis-GMA, UDMA, TEGDMA) + hạt độn vô cơ (30–70% thể tích) + silane + chất khơi mào, chất ức chế, chất màu.
+D Silane | Chất nối hạt độn vô cơ với khuôn nhựa (như "chất dính sỏi vào xi măng"); Bowen 1962 đưa bis-GMA + silane làm nền composite hiện đại.
+D C-factor | Tỷ số mặt dán trên mặt tự do của xoang; càng cao thì ứng suất co ngót càng lớn, dễ vi kẽ.
+N Composite micro, hạt nhỏ, lai | "Micro bóng mà yếu, hạt nhỏ bền mà nhám, lai lấy cả hai." Micro cho xoang III, V; vùng chịu lực I, II, IV dùng lai, nanohybrid.
+N Composite lỏng và nén | Lỏng: lót, xoang V. // Nén: xoang I, II.
+N Quang trùng hợp và hóa trùng hợp | Quang: CQ + amin, 400–500 nm, lớp ≤ 2 mm. // Hóa: BPO + amin thơm, dễ bọt, đổi màu, nhưng ứng suất thấp hơn.
+T Vai trò hạt độn | Gia cố, giảm co ngót, giảm giãn nở nhiệt, kiểm soát độ nhớt, giảm hút nước, cản quang (Ba, Sr, Zr, Yb, Zn).
+T TEGDMA và co ngót | TEGDMA càng nhiều → composite càng loãng nhưng co ngót càng lớn; nhiều hạt độn thì co ít.
+T 4 lưu ý khi chiếu đèn | Bước sóng trùng phổ CQ; đầu đèn gần, giữ ≥ 20 giây; vuông góc bề mặt; kiểm tra cường độ (~16 J/cm² cho lớp 2 mm).
+T Giảm vi kẽ do co ngót | Đắp lớp ≤ 2 mm, khởi đầu chiếu mềm, inlay gián tiếp.
+T Composite so với amalgam răng sau | Composite mòn 10–20 µm/năm; tồn tại 7 năm 67% so với amalgam 94,5%.
+T Ánh sáng xanh và mắt | Có thể tổn thương võng mạc (nhất là laser); không nhìn thẳng, dùng kính bảo vệ cho nhân viên và bệnh nhân.

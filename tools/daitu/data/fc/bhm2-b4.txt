@@ -1,0 +1,12 @@
+D Tế bào hắc tố | Nằm ở lớp đáy biểu mô, sản xuất melanin; sắc tố tăng do tế bào làm nhiều melanin hơn hoặc do tăng số lượng tế bào hắc tố.
+D Nghiệm pháp ấn kính | Đè lam kính lên tổn thương: nhạt màu → máu còn trong lòng mạch (u máu, giãn mạch); không nhạt → xuất huyết, melanin hoặc sắc tố ngoại sinh.
+D Hình xăm amalgam | Sắc tố ngoại sinh xám xanh do mảnh amalgam lọt vào mô, hay ở nướu dính; có thể thấy cản quang trên X-quang.
+N Sắc tố lan tỏa đối xứng và khu trú | Lan tỏa, đối xứng: sinh lý, thuốc lá, thuốc, Addison, Peutz–Jeghers. // Khu trú: dát hắc tố, nốt ruồi, hình xăm amalgam, melanoma.
+N Tăng melanin và tăng số tế bào hắc tố | Tăng melanin, số tế bào bình thường: sinh lý, thuốc lá, Addison, dát hắc tố. // Tăng số tế bào: nốt ruồi, melanoma.
+N Không thấy cản quang và hình xăm amalgam | Không cản quang không loại trừ hình xăm amalgam; nhưng không có tiền sử amalgam hoặc không điển hình thì sinh thiết loại trừ melanoma.
+T ABCDE nghi melanoma | Asymmetry bất đối xứng, Border bờ không đều, Color nhiều màu, Diameter > 6 mm, Evolving thay đổi (lớn, gồ, loét, chảy máu).
+T Dát sắc tố đơn độc mới xuất hiện | Phải nghĩ tới melanoma cho tới khi loại trừ; phát hiện sớm có ý nghĩa quyết định.
+T Vị trí melanoma miệng | Khẩu cái và nướu là các vị trí thường gặp.
+T Trình tự chẩn đoán tổn thương sắc tố | Mô tả → phân loại → chẩn đoán phân biệt → quyết định; không chẩn đoán chỉ dựa vào màu.
+T Bốn nhóm tổn thương sắc tố | Melanin lan tỏa; melanin khu trú; máu và mạch máu (u máu, xuất huyết, Kaposi); ngoại sinh (amalgam, than chì, kim loại nặng).
+T Sắc tố do thuốc | Không tự ý ngừng thuốc; trao đổi với bác sĩ kê đơn.

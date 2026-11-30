@@ -1,0 +1,11 @@
+D Sốt | Phản ứng có lợi của cơ thể khi điểm điều nhiệt bị nâng lên; việc chính là tìm nguyên nhân và nhận ra trẻ nguy cơ bệnh nặng.
+D Tăng thân nhiệt do nhiễm nóng | Điểm điều nhiệt vẫn bình thường nhưng cơ thể không thải kịp nhiệt; thuốc hạ sốt không tác dụng → làm mát vật lý tích cực, cấp cứu.
+D PFAPA | Sốt chu kỳ + loét áp-tơ miệng + viêm họng + hạch cổ; trẻ đến khám vì loét miệng tái đi tái lại kèm sốt.
+N Nhiệt độ nách và hậu môn | Nách thấp hơn hậu môn khoảng 0,5 °C: nách 37,6 °C ≈ hậu môn 38,1 °C → có sốt.
+N Sốt và tăng thân nhiệt | Sốt: điểm điều nhiệt bị nâng, đáp ứng thuốc hạ sốt (ức chế PGE2). // Tăng thân nhiệt: điểm điều nhiệt bình thường, thuốc hạ sốt vô hiệu.
+N Giai đoạn lên cơn sốt | Trẻ lạnh tay chân, run, đòi đắp chăn vì cơ thể đang đẩy nhiệt lên; lúc này lau mát dễ làm trẻ khó chịu hơn.
+T Trẻ dưới 2–3 tháng sốt | Miễn dịch non, nhiễm khuẩn lan nhanh, ít biểu hiện khu trú → "dưới 2 tháng + sốt = nhập viện".
+T 4 dấu hiệu nguy hiểm toàn thân | Không uống được/bỏ bú, nôn tất cả, co giật, li bì khó đánh thức; thêm cổ gượng, thóp phồng, sốc, xuất huyết da niêm.
+T Cấy trước kháng sinh | Cấy máu, nước tiểu, dịch não tủy trước khi cho kháng sinh để tránh âm tính giả.
+T Nhiễm trùng tiểu ở trẻ sốt không rõ ổ | Ổ nhiễm khuẩn "ẩn" hay gặp nhất → nên thử nước tiểu.
+T Liều hạ sốt | Paracetamol 10–15 mg/kg/lần; ibuprofen 5–10 mg/kg/lần (trẻ 10 kg: 100–150 mg và 50–100 mg).

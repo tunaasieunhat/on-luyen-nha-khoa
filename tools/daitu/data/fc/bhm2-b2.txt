@@ -1,0 +1,12 @@
+D Miệng là "tấm gương" của cơ thể | Nhiều bệnh toàn thân biểu hiện ở miệng, có khi trước cả triệu chứng toàn thân (Crohn, bệnh bạch cầu, thiếu máu).
+D Scorbut | Thiếu vitamin C: chảy máu nướu, nướu sưng; "C – Chảy máu nướu".
+D Pellagra | Thiếu vitamin B3: "3D" – Dermatitis (viêm da), Diarrhea (tiêu chảy), Dementia (sa sút trí tuệ).
+N Giảm tiểu cầu và hemophilia | Giảm tiểu cầu: rối loạn cầm máu ban đầu, chấm bầm, chảy máu nướu tự phát. // Hemophilia: rối loạn đông máu, chảy máu kéo dài sau thủ thuật (có thể vài ngày sau).
+N Dấu hiệu miệng và chẩn đoán bệnh toàn thân | Dấu hiệu miệng chỉ gợi ý, hiếm khi đủ chẩn đoán; cần bệnh sử, khám toàn thân, xét nghiệm.
+N Thiếu B2 và thiếu B3 | B2: viêm khóe miệng ("B2 – 2 khóe miệng"). // B3: 3D (viêm da, tiêu chảy, sa sút trí tuệ).
+T Thuốc gây phì đại nướu | "P – N – C": Phenytoin, Nifedipine (chẹn kênh calci), Cyclosporine.
+T Dấu hiệu cảnh báo bệnh bạch cầu | Phì đại nướu không rõ nguyên nhân + xuất huyết + niêm mạc nhợt + loét tái diễn → công thức máu, chuyển huyết học.
+T Bệnh nhân đái tháo đường dùng insulin | Đánh giá kiểm soát đường huyết; dễ hạ đường huyết nếu bỏ bữa, hẹn lâu → hẹn sáng sau ăn, chuẩn bị đường uống.
+T Bệnh nhân chạy thận nhân tạo | Điều trị ngày không chạy thận (heparin); không đo huyết áp, lấy máu ở tay có fistula; chỉnh liều theo chức năng thận.
+T Bệnh nhân bệnh gan | Đánh giá đông máu, thận trọng cầm máu, giảm liều thuốc chuyển hóa qua gan (paracetamol, thuốc tê…).
+T Trước nhổ răng | Hỏi tiền sử chảy máu, tiền sử gia đình và thuốc chống đông; với bệnh máu đánh giá tiểu cầu, bạch cầu trung tính.

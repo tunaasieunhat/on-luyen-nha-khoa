@@ -1,0 +1,25 @@
+N coronal caries – root caries | coronal: sâu thân răng; root: sâu chân răng (hay ở người già, tụt nướu)
+N dental plaque – calculus | plaque mềm, chải được; calculus là plaque đã cứng, phải cạo
+N food impaction – impacted tooth | food impaction: giắt thức ăn; impacted tooth: răng ngầm
+N intrinsic – extrinsic | intrinsic: bên trong răng; extrinsic: bám bên ngoài (xem bài 10)
+N Slide ghi ""Comsunming sweet", "Abstaining"" | Sửa lại: Bảng từ nhóm Nepal: viết đúng là consuming sweets (ăn đồ ngọt) và học đủ cụm abstain from (kiêng, không dùng).
+N Slide ghi ""DMFS: bề mặt mục nát, thiếu hoặc đầy"" | Sửa lại: Slide dịch tóm tắt bài tổng quan dịch sai. DMFS = Decayed, Missing, Filled Surfaces = số mặt răng sâu, mất, trám.
+T Gặp "choose not to use" trong đề | Chọn: abstain from
+T Gặp "thin layer of microorganisms" trong đề | Chọn: biofilm
+T Gặp "decay on the crown" trong đề | Chọn: coronal caries
+T Gặp "localized destruction · bacterial fermentation" trong đề | Chọn: dental caries
+T Gặp "soft sticky layer of bacteria" trong đề | Chọn: dental plaque
+T Gặp "professional cleaning" trong đề | Chọn: dental prophylaxis
+T Gặp "colors plaque" trong đề | Chọn: disclosing tablet
+T Gặp "decayed, missing and filled teeth" trong đề | Chọn: DMFT index
+T Gặp "fluoride coating painted on the teeth" trong đề | Chọn: fluoride varnish
+T Gặp "trapped between the teeth" trong đề | Chọn: food impaction
+T Gặp "unpleasant breath" trong đề | Chọn: halitosis
+T Gặp "spaces between the teeth" trong đề | Chọn: interproximal cleaning
+T Gặp "does not spread from person to person" trong đề | Chọn: non-communicable disease
+T Gặp "keeping the mouth and teeth clean" trong đề | Chọn: oral hygiene
+T Gặp "coating in the grooves · prevent caries" trong đề | Chọn: pit and fissure sealant
+T Gặp "processed sugars and starches" trong đề | Chọn: refined carbohydrates
+T Gặp "wash quickly with water" trong đề | Chọn: rinse
+T Gặp "decay on the root surface" trong đề | Chọn: root caries
+T Gặp "change in the normal color" trong đề | Chọn: tooth discoloration

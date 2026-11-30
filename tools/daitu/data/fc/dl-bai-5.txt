@@ -1,0 +1,10 @@
+D Đỏ da toàn thân | Hội chứng đỏ và tróc vảy > 90% diện tích da; không phải một bệnh riêng; xử trí như "suy da" cấp.
+D Hội chứng Sézary | Lymphoma da tế bào T gây đỏ da toàn thân kéo dài, kháng trị, kèm hạch to, ngứa dai dẳng.
+N Đỏ da do vảy nến và do thuốc | Vảy nến: tróc vảy lớn, khô, đỏ tươi; thường do ngưng corticoid đột ngột. // Thuốc: khởi phát cấp vài ngày – vài tuần sau dùng thuốc.
+N Đỏ da do lymphoma và nguyên phát | Lymphoma: dai dẳng, rụng lông, hạch to, gan lách to. // Nguyên phát (10–20%): không tìm được nguyên nhân dù đủ xét nghiệm.
+T 5 nhóm nguyên nhân đỏ da toàn thân | "Da – Thuốc – Máu – Nhiễm – Không rõ": bệnh da mạn (vảy nến hay gặp nhất), thuốc (15–40%), máu ác tính, nhiễm trùng (ghẻ Na Uy), nguyên phát.
+T Thuốc hay gây đỏ da toàn thân | Penicillin, sulfonamide, allopurinol, phenytoin, carbamazepin, một số NSAID.
+T Vì sao đỏ da toàn thân nguy hiểm | Mất nước, protein, nhiệt và dễ nhiễm trùng vì da mất toàn bộ chức năng bảo vệ.
+T Xử trí đỏ da toàn thân | Hồi sức toàn thân + chăm sóc da + điều trị nguyên nhân; ngưng ngay thuốc nghi ngờ; không dùng corticoid toàn thân cho vảy nến.
+T Liên hệ răng hàm mặt | Carbamazepin (đau dây V) và penicillin đều hay gây đỏ da toàn thân; luôn hỏi tiền sử dị ứng thuốc trước khi kê.
+T Nguyên nhân nhiễm trùng, toàn thân khác | Ghẻ Na Uy (nhất là HIV), bệnh mảnh ghép chống chủ, cận ung thư (phổi, tiền liệt tuyến, thực quản).

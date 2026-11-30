@@ -1,0 +1,10 @@
+D Bệnh tay chân miệng (TCM) | Bệnh do enterovirus: loét miệng, phỏng nước ở lòng bàn tay, bàn chân, mông, gối; đa số tự khỏi, một số (EV71) viêm thân não.
+D Viêm thân não trong TCM | Virus tấn công trung tâm tim mạch – hô hấp ở thân não → tim nhanh, mạch co, huyết áp tăng, phù phổi cấp, sốc.
+D Giật mình trong TCM | Dấu hiệu viêm thân não, không phải giật mình bình thường khi ngủ; đếm số lần trong 30 phút và phân độ lại ngay.
+N TCM và thủy đậu | TCM: ban ở đầu chi, mông, loét phía sau miệng. // Thủy đậu: ban khắp người, nhiều lứa tuổi tổn thương cùng lúc, bắt đầu ở thân mình, đầu.
+N Milrinone và dobutamin ở TCM độ 3 | Milrinone: tăng co bóp + giãn mạch, dùng khi huyết áp cao. // Dobutamin: khi không tăng huyết áp.
+T Ngưỡng mạch phân độ TCM | Trẻ nằm yên, không sốt: 130 (2b nhóm 1, kèm giật mình) → 150 (2b nhóm 2) → 170 (độ 3).
+T Ngưỡng huyết áp độ 3 | 100 – 110 – 115 mmHg cho < 1 tuổi – 1–2 tuổi – > 2 tuổi.
+T Thời điểm biến chứng TCM | Ngày 2–5; trẻ độ 1 điều trị ở nhà cần tái khám dày, cha mẹ được dặn dấu hiệu nặng (giật mình, sốt cao, nôn nhiều, đi loạng choạng).
+T Liên hệ nha khoa TCM | Trẻ sốt + loét phía sau miệng → khám tay, chân, mông tìm phỏng nước; hoãn điều trị không cấp cứu, phòng lây (nước bọt nhiều virus).
+T Kỹ năng quan trọng nhất trong TCM | Phân độ đúng để phát hiện sớm trẻ sắp chuyển nặng.

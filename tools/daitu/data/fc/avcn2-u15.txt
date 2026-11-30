@@ -1,0 +1,29 @@
+D prophylaxis | làm sạch răng (dự phòng) // Đọc: pro-phờ-LÁC-xịt
+D plaque | mảng bám // Đọc: pléc
+D tartar | cao răng, vôi răng // Đọc: TÁT-tờ
+D deposit | lớp cặn // Đọc: đi-PO-dịt
+D build up | tích tụ // Đọc: biu ắp
+D scrape | cạo // Đọc: xcrây-p
+D remove | lấy đi, loại bỏ // Đọc: ri-MÚV
+D clean | làm sạch // Đọc: clin
+D apply | bôi, thoa // Đọc: ơ-PLAI
+D prophylaxis paste | kem đánh bóng răng // Đọc: pro-phờ-LÁC-xịt pây-xt
+D polish | đánh bóng // Đọc: PO-lịt-s
+D spit | nhổ (nước bọt) // Đọc: xpít
+N plaque – tartar | plaque mềm, chứa vi khuẩn; tartar cứng (hard substance)
+N deposit – plaque | deposit = lớp cặn nói chung (left behind); plaque = một loại cặn có vi khuẩn
+N scrape – polish | scrape cạo bằng vật sắc; polish làm bóng
+N prophylaxis – prophylaxis paste | prophylaxis = buổi làm sạch răng; paste = kem để đánh bóng
+N build up – remove | build up = tích tụ thêm; remove = lấy đi
+T Gặp "add it to something else" trong đề | Chọn: apply
+T Gặp "accumulates" trong đề | Chọn: build up
+T Gặp "free of dirt and debris" trong đề | Chọn: clean
+T Gặp "layer left behind" trong đề | Chọn: deposit
+T Gặp "substance containing bacteria · on the teeth" trong đề | Chọn: plaque
+T Gặp "make it shiny" trong đề | Chọn: polish
+T Gặp "formal term for dental cleaning" trong đề | Chọn: prophylaxis
+T Gặp "used by dentists to polish teeth" trong đề | Chọn: prophylaxis paste
+T Gặp "take it away" trong đề | Chọn: remove
+T Gặp "sharp object · remove small pieces" trong đề | Chọn: scrape
+T Gặp "forcefully blowing liquid out of the mouth" trong đề | Chọn: spit
+T Gặp "hard substance on the teeth" trong đề | Chọn: tartar

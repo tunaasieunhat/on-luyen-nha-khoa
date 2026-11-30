@@ -1,0 +1,11 @@
+D Thủy dịch | Sinh ra ở thể mi ("vòi nước"), thoát qua góc tiền phòng và lưới bè ("lỗ thoát"); nhãn áp tăng chủ yếu do tắc đường thoát.
+D Nhãn áp bình thường | 10–21 mmHg.
+D Tỷ lệ C/D | Tỷ lệ lõm gai thị trên đĩa thị; sợi thần kinh chết thì lõm rộng ra; C/D ≥ 0,5 gợi ý glôcôm.
+N Glôcôm góc đóng cấp và góc mở | Góc đóng: cấp, đau, đỏ, nôn, đồng tử giãn méo, cấp cứu. // Góc mở: âm thầm, không đau, mất thị trường từ ngoại vi, "kẻ trộm thị lực thầm lặng".
+N Glôcôm và đục TTT về hồi phục | Đục TTT mổ xong nhìn lại được. // Glôcôm phá hủy thần kinh thị: phần thị lực mất không lấy lại được.
+N Glôcôm trẻ nhỏ và người lớn | Trẻ nhỏ: vỏ nhãn cầu mềm nên nhãn áp cao làm mắt to ra như quả bóng. // Người lớn: củng mạc cứng, không giãn.
+T Yếu tố gây cơn góc đóng | Thuốc giãn đồng tử, bóng tối, stress: đồng tử giãn làm chân mống dày lên bít góc vốn hẹp → thận trọng nhỏ thuốc giãn đồng tử khi tiền phòng nông.
+T Quầng màu quanh bóng đèn | Nhãn áp cao làm giác mạc phù, ánh sáng tán xạ thành vòng màu; nhãn áp quá cao làm đồng tử giãn, méo, mất phản xạ.
+T Xử trí cơn góc đóng cấp | Cấp cứu: hạ nhãn áp ngay rồi chuyển chuyên khoa làm laser hoặc phẫu thuật.
+T Điều trị glôcôm góc mở | Nội khoa lâu dài, prostaglandin là thuốc đầu tay.
+T Sàng lọc glôcôm | Người lớn tuổi, có người thân mắc glôcôm nên đo nhãn áp và soi đáy mắt định kỳ.

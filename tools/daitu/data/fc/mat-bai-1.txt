@@ -1,0 +1,11 @@
+D Cương tụ kết mạc | Đỏ nhiều ở vùng cùng đồ, nhạt dần khi về gần giác mạc; gợi ý bệnh bề mặt (viêm kết mạc).
+D Cương tụ rìa | Vòng đỏ sẫm sát quanh rìa giác mạc; gợi ý bệnh ở sâu (loét giác mạc, viêm mống mắt – thể mi, glôcôm góc đóng cấp).
+D Xuất huyết dưới kết mạc | Mảng máu đỏ đột ngột ở lớp màng ngoài cùng, không đau, nhìn rõ; tự lành; cần lo huyết áp và đông máu.
+N Đỏ mắt không đau và có đau | Không đau, nhìn rõ → thường bệnh bề mặt, xử trí tuyến đầu. // Đau, nhìn mờ, cương tụ rìa → bệnh sâu, cấp cứu, chuyển chuyên khoa.
+N Viêm kết mạc vi khuẩn, virus, dị ứng | Vi khuẩn → mủ, dính mi. // Virus → nước trong + hạch trước tai, lây thành dịch. // Dị ứng → ngứa, hai mắt.
+N Glôcôm cấp và bệnh tiêu hóa, thần kinh | Glôcôm cấp hay nôn, đau đầu nên dễ nhầm; gặp đau đầu, nôn với một mắt đỏ, mờ → sờ nhãn áp, nhìn đồng tử.
+T Dấu hiệu chuyển chuyên khoa mắt ngay | Đau nhức, nhìn mờ, sợ sáng, cương tụ rìa, đồng tử méo/không co, mủ tiền phòng, nhãn cầu cứng, chấn thương, dị vật.
+T Đỏ mắt mạn hai mắt không đau | Co rút mi, lồi mắt, song thị → bệnh mắt nội tiết (Basedow).
+T Đỏ mắt cấp hai mắt sau hàn điện | Viêm giác mạc do tia.
+T Hở mi | Nhắm mắt không kín, mạn một mắt, không đau → chuyển khám chuyên khoa khẩn.
+T Mắt lồi đập theo mạch | Nghĩ dò động mạch cảnh – xoang hang → chuyển khẩn.

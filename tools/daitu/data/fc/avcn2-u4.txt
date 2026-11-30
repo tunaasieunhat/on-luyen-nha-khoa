@@ -1,0 +1,25 @@
+D staff | nhân viên, đội ngũ // Đọc: xtáp
+D receptionist | lễ tân // Đọc: ri-XÉP-sơ-nịt
+D dental assistant | trợ thủ nha khoa // Đọc: ĐEN-tồ ơ-XÍT-từnt
+D dental hygienist | chuyên viên vệ sinh răng miệng // Đọc: ĐEN-tồ hai-CHI-nịt
+D dental therapist | chuyên viên trị liệu nha khoa // Đọc: ĐEN-tồ THE-rờ-pịt
+D lab technician | kỹ thuật viên phòng lab // Đọc: láp tếch-NÍT-sừn
+D office manager | quản lý phòng khám // Đọc: O-phịt MA-ni-chờ
+D financial coordinator | điều phối viên tài chính // Đọc: phai-NAN-sồ câu-O-đi-nây-tờ
+D front office | bộ phận tiền sảnh // Đọc: phrăn O-phịt
+D back office | bộ phận hậu sảnh // Đọc: bác O-phịt
+N dental assistant – dental hygienist | assistant chuẩn bị và dọn phòng, chụp phim, lấy dấu; hygienist làm sạch răng, phòng bệnh
+N dental hygienist – dental therapist | hygienist = clean teeth, preventative care; therapist = làm việc nha nhưng chưa có license đầy đủ
+N receptionist – office manager | receptionist chào khách, đặt lịch; office manager giám sát nhân viên
+N financial coordinator – office manager | coordinator lo tiền (payments, debts); manager lo người (employees)
+N front office – back office | front gặp bệnh nhân; back không ai thấy
+T Gặp "not visible to patients" trong đề | Chọn: back office
+T Gặp "get an office ready · clean it afterwards · X-rays or molds" trong đề | Chọn: dental assistant
+T Gặp "clean patients' teeth · preventative care" trong đề | Chọn: dental hygienist
+T Gặp "does dental work · no license or full training" trong đề | Chọn: dental therapist
+T Gặp "keep the records · payments, debts, investments" trong đề | Chọn: financial coordinator
+T Gặp "direct contact with patients" trong đề | Chọn: front office
+T Gặp "lab samples · tests · clean lab equipment" trong đề | Chọn: lab technician
+T Gặp "oversee other employees · productive and efficient" trong đề | Chọn: office manager
+T Gặp "greet patients · making appointments · answering the phone" trong đề | Chọn: receptionist
+T Gặp "the people who work for a business" trong đề | Chọn: staff

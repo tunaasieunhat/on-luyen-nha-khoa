@@ -1,0 +1,12 @@
+D Mô đun đàn hồi | Độ cứng (stiffness) của vật liệu: tỷ số ứng suất / biến dạng trong vùng đàn hồi; men cao hơn ngà 3–7 lần.
+D Gãy mỏi | Gãy sau rất nhiều chu kỳ lực thấp: khiếm khuyết nhỏ lớn dần thành vết nứt rồi gãy đột ngột.
+D Giả dẻo và xúc biến | Vật liệu loãng ra khi chịu lực (bơm), đặc lại khi đứng yên – ví dụ chất lấy dấu nhẹ chảy vào rãnh nướu mà không chảy xuống họng.
+N Ba thuộc tính màu | Màu sắc (hue), giá trị (value – độ sáng), sắc độ (chroma). So màu chọn giá trị trước vì mắt nhạy với sáng – tối nhất.
+N Vickers, Knoop và Brinell | "Vickers và Knoop đo vi thể bằng kim cương"; "Brinell = bi thép".
+N Biến dạng đàn hồi và dẻo khi miết bờ mão | Chỉ phần biến dạng dẻo giữ lại; phần đàn hồi bật lại khi ngưng mài nên bờ hở trở lại một phần.
+N Cầu thường và cầu với | "Cầu thường căng dưới, cầu với căng trên" – chỗ chịu căng cần vật liệu dày, chắc nhất.
+T Bốn loại ứng suất | Căng, nén, xé, uốn. Vật liệu giòn sợ ứng suất căng và khiếm khuyết bề mặt → đánh bóng, bo tròn góc.
+T Mẹo so màu | So nhanh vài giây (tránh mỏi màu), dưới ánh sáng ban ngày, bệnh nhân không son, không áo sặc sỡ, chọn độ sáng trước.
+T Tính chất nhiệt và lót nền | Men, ngà cách nhiệt tốt; GIC, composite gần mô răng; kim loại dẫn nhiệt cao → ngà mỏng dưới trám kim loại cần lót cách nhiệt.
+T Ăn mòn điện hóa | "Dương cực – Dễ mòn": kim loại kém quý hơn (điện thế âm hơn) làm dương cực và bị ăn mòn.
+T Vật liệu phục hồi mới | Không nên là người dùng đầu tiên; thử nghiệm phòng thí nghiệm một lần không phản ánh gãy mỏi lâm sàng.

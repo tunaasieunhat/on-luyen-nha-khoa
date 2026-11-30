@@ -1,0 +1,11 @@
+D Toa thuốc | Mệnh lệnh điều trị có giá trị pháp lý; ghi sai đơn vị, thiếu số 0, viết tắt có thể làm bệnh nhân dùng gấp 10 lần liều.
+D Thải trừ thuốc | Gồm chuyển hóa (chủ yếu ở gan) và bài tiết (chủ yếu qua thận); bệnh gan, thận đều dễ tích lũy thuốc.
+D Hấp thu thuốc | Quá trình thuốc đi từ nơi dùng (miệng, cơ, da…) vào hệ tuần hoàn.
+N ",5 mL" và "0,5 mL"; "5,0 mg" và "5 mg" | Luôn có số 0 phía trước (0,5), không có số 0 phía sau (5 mg); ",5" dễ đọc thành 5, "5,0" dễ đọc thành 50.
+N Chuyển hóa và bài tiết | Chuyển hóa: biến đổi cấu trúc hóa học ở gan. // Bài tiết: loại thuốc ra qua thận, tiêu hóa, hô hấp, da, tuyến mồ hôi, nước bọt, sữa.
+N Tên chung quốc tế (INN) và tên biệt dược | Thuốc một hoạt chất ghi theo tên chung quốc tế (INN); có thể kèm tên biệt dược.
+T Tương tác thuốc nguy hiểm | NSAID + warfarin: tăng chảy máu. Metronidazole + rượu: phản ứng kiểu disulfiram. Macrolide + statin/warfarin: tăng độc tính. NSAID + thuốc hạ áp: giảm tác dụng, hại thận.
+T Phối hợp thuốc có lợi | Paracetamol + codeine; NSAID + paracetamol; spiramycin + metronidazole (Rodogyl); amoxicillin + acid clavulanic (ức chế β-lactamase).
+T Ba kiểu phân bố thuốc | Chỉ trong huyết tương; huyết tương + gian bào; huyết tương + gian bào + trong tế bào.
+T Ví dụ toa amoxicillin cho áp-xe quanh chóp | Amoxicillin 500 mg – 21 viên – uống 01 viên × 3 lần/ngày trong 07 ngày; dặn uống đủ liều, ngưng và quay lại nếu mẩn ngứa, khó thở.
+T Ghi toa đúng quy cách | Số lượng có số 0 phía trước (01, 07); gạch chéo phần giấy trống phía trên chữ ký; ghi rõ ngày, chữ ký, họ tên bác sĩ.

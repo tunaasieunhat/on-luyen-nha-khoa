@@ -1,0 +1,12 @@
+D Amalgam | Thủy ngân lỏng trộn với mạt hợp kim Ag (40–70%), Sn (12–30%), Cu, Zn (0–2%); đông cứng thành khối kim loại ngay trong xoang.
+D Pha γ₂ (Sn-Hg) | Pha yếu nhất, dễ ăn mòn nhất, gây creep cao trong amalgam đồng thấp; "gót chân Achilles của amalgam".
+D Giãn nở trì hoãn | Amalgam có kẽm bị nhiễm ẩm khi trộn, nhồi → kẽm tạo khí H₂ → giãn nở muộn, đau, lồi miếng trám.
+N Amalgam đồng thấp và đồng cao | Đồng thấp (< 6%): có γ₂, yếu, ăn mòn. // Đồng cao (12–30%): không có γ₂, bền nén cao, creep thấp – tiêu chuẩn hiện nay.
+N Mạt tiện, mạt cầu, mạt hỗn hợp | Tiện: nhồi mạnh, nhiều Hg. // Cầu: ít Hg, đông nhanh, khó tạo điểm tiếp xúc xoang II. // Hỗn hợp: ưa chuộng nhất.
+N Độ bền các pha amalgam | γ > γ₁ > γ₂.
+T Vai trò kim loại trong amalgam | "Bạc Bền – Thiếc Trộn – Đồng Diệt γ₂ – Kẽm Khử oxy."
+T Phản ứng đông amalgam | Đồng thấp: γ + Hg → γ₁ + γ₂ + γ. // Đồng cao: γ + Cu + Hg → γ₁ + η/ε + γ (không có γ₂).
+T Tiêu chuẩn amalgam | Thay đổi thể tích −0,1 → +0,2%; bền nén 50 MPa/1 giờ, 300 MPa/24 giờ; creep ≤ 3%.
+T Ý nghĩa bền nén cao, bền kéo thấp | Sửa soạn xoang hộp, không vát bờ; Hg tối ưu 44–48%; kiêng nhai mạnh 24 giờ.
+T An toàn thủy ngân | Phòng thông thoáng, dùng capsule, không đun nóng, chứa thừa trong bình kín có nước, không chạm tay trần.
+T Amalgam dẫn nhiệt cao | Cần lót nền ở xoang sâu; sản phẩm ăn mòn tự bít bờ theo thời gian.

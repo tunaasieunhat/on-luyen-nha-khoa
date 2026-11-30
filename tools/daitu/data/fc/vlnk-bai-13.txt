@@ -1,0 +1,16 @@
+D Hợp kim | Vật liệu có tính kim loại, gồm hai hay nhiều nguyên tố, ít nhất một nguyên tố là kim loại.
+D Hợp kim quý (ADA) | ≥ 40% vàng và ≥ 60% kim loại quý theo trọng lượng. // Bán quý: ≥ 25% kim loại quý; thường: < 25%.
+D Dung dịch rắn | Nguyên tử hai kim loại hòa tan hoàn toàn trong cùng một mạng tinh thể, tạo một pha duy nhất.
+D Tạo lõi (coring) | Thành phần không đồng nhất trong hạt do làm nguội nhanh, không đủ thời gian khuếch tán: lõi nhánh giàu kim loại chảy cao, gian nhánh giàu kim loại chảy thấp. // Khắc phục: xử lý nhiệt đồng nhất gần solidus nhiều giờ.
+D Eutectic | Thành phần có nhiệt độ nóng chảy thấp nhất trong hệ, đông ở một nhiệt độ: Lỏng → α + β. // Ví dụ Ag-Cu: 72% Ag – 28% Cu, 779°C.
+D Vết xé nóng (hot tear) | Nứt vi thể ở vùng mỏng của vật đúc khi không đủ dày chống ứng suất cứng hóa. // Phòng: đủ dày, giảm nhiệt độ đúc.
+N Eutectic và peritectic | Eutectic: Lỏng → α + β (khi làm mát). // Peritectic: Lỏng + β → α; dễ tạo lõi (Ag-Sn, Ag-Pt, Pd-Ru).
+N Dung dịch rắn thay thế và xen kẽ | Thay thế: nguyên tử chất tan thay chỗ dung môi (Ag trong Pd). // Xen kẽ: nguyên tử rất nhỏ nằm giữa các nguyên tử dung môi (C trong Fe; H, O, C, N trong Ti).
+N Liquidus và solidus | Liquidus: trên đường này hoàn toàn lỏng. // Solidus: dưới đường này hoàn toàn rắn. Hợp kim đông trong khoảng giữa hai đường.
+N % trọng lượng và % nguyên tử | Ni-Cr-Mo-Be có 1,8% Be theo trọng lượng nhưng ~11% theo số nguyên tử. // Nguyên tố nhẹ chiếm nhiều nguyên tử hơn con số % trọng lượng gợi ý.
+N Hợp kim Pd và hợp kim Ag-Pd | Hợp kim Pd (Pd-Cu-Ga, Pd-Co…) dùng tốt cho khung sứ. // Ag-Pd (bạc chiếm phần lớn) không dùng đúc khung sứ: dễ xanh sứ, xỉn màu.
+T Vai trò các nguyên tố trong hợp kim | Au cho dẻo; Pd cho trắng, cứng; Cu cho đỏ, bền; Ag bù màu, tăng giãn nở; Ir/Ru/Re mịn hạt; Sn/In/Fe tạo oxit dính sứ; Zn hút oxy giảm xốp.
+T Điều kiện tạo dung dịch rắn | Chênh kích thước nguyên tử < 15%, cùng hóa trị, ái lực hóa học thấp, cùng kiểu mạng tinh thể (Au-Cu, Pd-Ag đều FCC).
+T Làm mát nhanh và kích thước hạt | Làm mát nhanh → độ siêu mát lớn → bán kính tới hạn rc nhỏ → nhiều nhân → hạt mịn, bền hơn (Hall-Petch: yield tỷ lệ nghịch căn bậc hai kích thước hạt).
+T Xử lý nhiệt hợp kim vàng Au-Cu | Nhúng nước ngay → dung dịch rắn ngẫu nhiên, mềm (dễ chỉnh). // Nung ~700°C 10 phút rồi nguội chậm qua ~410°C → pha trật tự AuCu, cứng. Chỉ hiệu quả với loại III, IV.
+T Màu hợp kim vàng | Cần ~84% Au để có màu vàng đẹp; ~40% Au đã gần trắng. Cu kéo về đỏ, Ag kéo về trắng; hầu hết hợp kim Pd màu trắng.

@@ -1,0 +1,18 @@
+N case report – case series | case report: MỘT bệnh nhân; case series: NHIỀU bệnh nhân giống nhau
+N systematic review – meta-analysis | systematic review tìm và tổng hợp bằng chứng theo quy trình; meta-analysis dùng THỐNG KÊ gộp số liệu. Một bài có thể là cả hai
+N narrative review – scoping review | narrative = hiểu, tóm tắt mô tả; scoping = vẽ bản đồ: đã nghiên cứu gì, còn thiếu gì
+N clinical trial – observational study | clinical trial CÓ can thiệp; observational study chỉ quan sát, không can thiệp
+N cohort study – case-control study | cohort đi từ phơi nhiễm, theo dõi về sau; case-control đi từ bệnh, nhìn ngược về quá khứ
+T Gặp "one patient · detailed description" trong đề | Chọn: case report
+T Gặp "several patients · similar condition" trong đề | Chọn: case series
+T Gặp "compares people with and without a disease · looks back" trong đề | Chọn: case-control study
+T Gặp "evaluates an intervention · human participants" trong đề | Chọn: clinical trial
+T Gặp "follows a group over time" trong đề | Chọn: cohort study
+T Gặp "one point in time" trong đề | Chọn: cross-sectional study
+T Gặp "statistical method · combines results" trong đề | Chọn: meta-analysis
+T Gặp "broad, descriptive summary · existing literature" trong đề | Chọn: narrative review
+T Gặp "observe · without assigning an intervention" trong đề | Chọn: observational study
+T Gặp "new data · authors collect" trong đề | Chọn: original research
+T Gặp "randomly assigned · tests a treatment" trong đề | Chọn: randomized controlled trial
+T Gặp "maps evidence · broad topic" trong đề | Chọn: scoping review
+T Gặp "predefined, transparent, reproducible search" trong đề | Chọn: systematic review

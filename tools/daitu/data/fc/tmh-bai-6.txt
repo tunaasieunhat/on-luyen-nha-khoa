@@ -1,0 +1,12 @@
+D Thanh quản | Nằm từ C4 đến C6; giới hạn trên là bờ trên sụn giáp, dưới là bờ dưới sụn nhẫn.
+D Khó thở thanh quản | Khó thở chậm, thì hít vào, rít thì thở vào, thay đổi tiếng nói; co lõm hõm ức, liên sườn; 3 độ.
+D Chấn thương "dây phơi" (clothesline) | Chấn thương kín thanh quản do cổ va vào vật căng ngang khi đang di chuyển.
+N Chấn thương thanh quản hở và kín | Hở: khó thở, khàn tiếng, tràn khí dưới da ngay. // Kín: khó thở có thể đến muộn sau nhiều giờ; khàn tiếng là dấu gợi ý quan trọng.
+N Đường thở người lớn và trẻ em | Người lớn: mở khí quản dưới gây tê hoặc đặt ống qua nội soi phế quản ống cứng. // Trẻ em: đặt ống qua nội soi phế quản ống cứng rồi mở khí quản.
+N Bảo tồn và phẫu thuật | Bảo tồn: nhóm I, II, khung sụn vững trên CT (nghỉ nói, steroid, nằm đầu cao, khí ẩm, kháng sinh, chống trào ngược). // Phẫu thuật: gãy không vững, rách niêm mạc lớn.
+T Phân loại Schaefer – Fuhrman | I: tụ máu, rách nhỏ, không gãy. II: gãy không di lệch, không lộ sụn. III: lộ sụn, gãy di lệch, dây thanh bất động. IV: nặng hơn III. V: đứt rời thanh – khí quản.
+T Tổn thương phối hợp chấn thương thanh quản | Vết thương cổ hở 18%, gãy xương hàm mặt 18%, chấn thương nội sọ 17%, gãy cột sống cổ 13%.
+T Dấu hiệu chấn thương thanh quản | Khàn tiếng, đau, khó thở, khó nuốt; thở rít, ho ra máu, tràn khí dưới da, ấn đau thanh quản, mất gờ sụn giáp, dây thanh bất động.
+T Nội soi thực quản ống cứng | Chỉ làm sau khi loại trừ chấn thương tủy cổ.
+T Bỏng thanh quản nhiệt, hóa chất | Theo dõi đường thở sát ít nhất 24 giờ đầu; chống choáng, đau, khó thở (oxy, mở khí quản), chống sẹo hẹp (stent).
+T Mức độ tử vong | Chấn thương thanh quản có tỷ lệ tử vong cao, chỉ sau chấn thương sọ não.

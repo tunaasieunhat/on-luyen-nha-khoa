@@ -1,0 +1,12 @@
+D Vai trò tai, mũi, họng | Tai: cửa ngõ của hệ nghe và thăng bằng. Mũi: cơ quan đầu tiên của hệ hô hấp. Họng: cửa ngõ của đường ăn.
+D Hội chứng Kartagener | Viêm xoang polyp + dãn phế quản + đảo phủ tạng. (Hội chứng Kuhn: viêm xoang polyp + dãn phế quản.)
+D Hội chứng Costen | Đau khớp thái dương hàm liên quan TMH; lệch khớp cắn có thể gây nhức đầu, ù tai.
+N Chảy máu mũi do bệnh TMH và không do TMH | TMH: u máu, viêm mũi xoang, ung thư vòm, u xơ vòm. // Không TMH: tăng huyết áp, sốt xuất huyết, bệnh gan, giảm tiểu cầu.
+N Khạc ra máu do TMH và do phổi | TMH: chảy máu mũi sau, dãn tĩnh mạch đáy lưỡi, ung thư vòm. // Phổi: lao, dãn phế quản, ung thư phổi.
+N Đau dây V nguyên phát và thứ phát | Nguyên phát → bác sĩ thần kinh. // Thứ phát do xoang → bác sĩ TMH.
+N Lao phổi giả | Viêm xoang mạn (hay xoang sàng) cho triệu chứng giống lao nhưng BK đàm âm, IDR âm, phim phổi bình thường.
+T Liên quan răng hàm mặt – TMH | Sâu răng, u nang răng → viêm xoang; đau dây V; hội chứng Costen; lệch khớp cắn gây nhức đầu, ù tai.
+T Biến chứng mắt của viêm xoang | Mờ mắt, áp xe quanh ổ mắt, viêm tắc xoang tĩnh mạch hang.
+T Bệnh Horton | Viêm động mạch thái dương nông: đau thái dương, da đỏ nóng, đè động mạch thì đau; nặng có thể mù mắt.
+T Giang mai và điếc | Giang mai tấn công tai trong gây điếc; giang mai bẩm sinh là nguyên nhân thường gặp của điếc trẻ em.
+T Tiếng ồn nghề nghiệp | Tiếng ồn > 100 dB (máy nổ, dệt, nghiền đá) gây điếc nghề nghiệp; thay đổi áp lực đột ngột (thợ lặn, phi công) hại tai.

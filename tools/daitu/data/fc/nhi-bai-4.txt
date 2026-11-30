@@ -1,0 +1,11 @@
+D Hồng cầu lưới (HCL) | "Báo cáo của nhà máy" tủy: HCL tăng → tủy đang bù (chảy máu, tan máu); HCL thấp → tủy có vấn đề hoặc thiếu nguyên liệu.
+D Thiếu máu sinh lý 2–3 tháng | Sau sinh oxy dồi dào nên tạm ngưng tạo hồng cầu trong khi hồng cầu bào thai bị hủy → Hb thấp nhất; ngưỡng chẩn đoán tuổi này thấp (9,5 g/dL).
+D RDW | Độ phân bố kích thước hồng cầu; tăng khi có hai quần thể (vừa thiếu sắt vừa thiếu B12/folic) làm MCV "bình thường giả".
+N Thiếu sắt và thiếu B12/folic | Thiếu sắt: hồng cầu nhỏ, nhạt (thiếu nguyên liệu Hb). // Thiếu B12, folic: hồng cầu to (không nhân đôi ADN được).
+N Thiếu máu kèm vàng da và kèm xuất huyết, nhiễm trùng | Kèm vàng da → tan máu. // Ba dòng cùng giảm (xuất huyết, nhiễm trùng) → bệnh tủy (suy tủy, bạch cầu cấp).
+N Mất máu cấp và thiếu sắt | Mất máu cấp: hồng cầu còn lại bình thường, chỉ thiếu số lượng. // Thiếu sắt: hồng cầu nhỏ nhược sắc.
+T 3 câu hỏi tiếp cận thiếu máu trẻ em | Có thiếu máu không (Hb theo tuổi)? Hồng cầu to, nhỏ hay bình thường (MCV)? Tủy có bù không (hồng cầu lưới)?
+T 3 cơ chế thiếu máu | Như bể nước cạn: vòi chảy yếu (giảm sinh), bể thủng (chảy máu), nước bị phá trong bể (tan máu).
+T Liên hệ nha khoa – chảy máu | Trước nhổ răng hỏi tiền sử chảy máu bản thân và gia đình; chảy máu kéo dài sau nhổ có thể là lần đầu phát hiện hemophilia, giảm tiểu cầu.
+T Trẻ thiếu G6PD | Tránh một số thuốc và chất oxy hóa có thể gây tan máu.
+T Dấu hiệu miệng thiếu sắt | Viêm khóe miệng, lưỡi nhẵn.

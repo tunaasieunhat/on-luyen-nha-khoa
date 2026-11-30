@@ -1,0 +1,10 @@
+D Lậu | Bệnh do song cầu Gram (–) hình hạt cà phê Neisseria gonorrhoeae, sống ở niêm mạc trụ, ủ bệnh ngắn 3–5 ngày.
+D Nuôi cấy Thayer-Martin | Tiêu chuẩn vàng chẩn đoán lậu, cho kháng sinh đồ.
+N Lậu ở nam và nữ | Nam: mủ vàng xanh niệu đạo, đái buốt. // Nữ: ~50% không triệu chứng, viêm cổ tử cung; dễ lây hơn (70% so với 20%) nên thành nguồn lây âm thầm.
+N Nhuộm Gram, nuôi cấy, PCR | Gram: nhanh, tốt ở nam có triệu chứng. // Nuôi cấy: tiêu chuẩn vàng, có kháng sinh đồ. // PCR: nhạy nhất, kèm Chlamydia, không có kháng sinh đồ.
+N PCR và kháng sinh đồ | PCR chỉ cho biết có vi khuẩn; lậu kháng thuốc nhiều nên vẫn cần nuôi cấy và kháng sinh đồ.
+T Điều trị lậu | "Ceftriaxon 250 + Azithromycin 1 g": một mũi tiêm trị lậu, một liều uống trị Chlamydia đi kèm; điều trị bạn tình trong 60 ngày.
+T Biến chứng lậu ở nam | Viêm mào tinh hoàn (hay gặp nhất), áp xe quanh niệu đạo, chít hẹp niệu đạo, viêm tiền liệt tuyến.
+T Biến chứng lậu ở nữ | Viêm vùng chậu, viêm vòi trứng → thai ngoài tử cung, vô sinh; thai phụ: vỡ ối non, sinh non.
+T Lậu ngoài sinh dục | Họng (thường không triệu chứng), trực tràng, mắt sơ sinh → dự phòng mắt cho mọi trẻ sơ sinh.
+T Liên hệ răng hàm mặt | Viêm họng kéo dài, đỏ, tăng tiết không đáp ứng điều trị kèm tiền sử nguy cơ → nghĩ lậu hầu họng, chuyển khám; tuân thủ phòng hộ.

@@ -1,0 +1,11 @@
+D Suy dinh dưỡng (SDD) | Cơ thể thiếu nguyên liệu kéo dài nên hạ cấp mọi hoạt động: chậm lớn, giảm miễn dịch, tim yếu, chuyển hóa chậm.
+D Kwashiorkor | SDD thể phù do thiếu đạm: gan không tạo đủ albumin → nước thoát ra mô kẽ; trẻ trông bụ bẫm giả tạo, cân nặng không phản ánh đúng.
+D Hội chứng nuôi ăn lại | Biến chứng khi cho trẻ SDD nặng ăn ồ ạt; xét nghiệm có ý nghĩa nhất là giảm phospho máu (không phải hạ natri).
+N Thấp còi và gầy còm | Thấp còi (chiều cao theo tuổi thấp) = SDD mạn. // Gầy còm (cân theo chiều cao thấp) = SDD cấp. Có thể vừa cấp vừa mạn.
+N Nhẹ cân và gầy còm | Nhẹ cân (cân theo tuổi): chỉ số gộp, không cho biết bệnh mới hay cũ. // Gầy còm (WHZ): SDD cấp.
+N SAM và MAM theo MUAC | "115 – 125": MUAC < 115 mm = SDD nặng (SAM); 115 đến < 125 mm = SDD vừa (MAM), không phải nhẹ.
+T Đọc chỉ số Z | WHZ −2 đến −3: SDD cấp vừa; HAZ > −2: chưa thấp còi; WAZ < −3 có thể chủ yếu do gầy.
+T Điều trị SDD nặng | Cơ thể đã thích nghi với thiếu thốn → đi từ từ; ăn ồ ạt hay truyền dịch nhanh có thể gây tử vong.
+T Vòng xoắn SDD – nhiễm trùng | Phải vừa điều trị nhiễm trùng vừa nuôi dưỡng đúng; "kiêng ăn khi bệnh" là sai lầm nguy hiểm.
+T Dấu hiệu SDD phát hiện khi khám miệng | Men răng rỗ, chậm mọc răng, viêm khóe, viêm lưỡi, chảy máu nướu, nấm miệng → hỏi chế độ ăn, đo cân.
+T Sứt môi – chẻ vòm và SDD | Trẻ khó bú, sặc, dễ SDD → hướng dẫn cách cho ăn và phẫu thuật đúng thời điểm.

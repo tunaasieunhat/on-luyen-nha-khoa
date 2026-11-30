@@ -1,0 +1,13 @@
+D PMMA | Polymethyl methacrylate: nhựa trong suốt, dạng bột (polyme tiền trùng hợp) – lỏng (monome MMA); vật liệu nền hàm chủ yếu từ thập niên 1940.
+D Chất cách ly alginat | Dung dịch alginat tan trong nước tạo lớp alginat canxi mỏng: ngăn nước thạch cao vào nhựa và ngăn nhựa dính thạch cao.
+D Rạn nứt (crazing) | Vết nứt nhỏ, thẳng ở bề mặt nhựa do ứng suất căng (vuông góc ứng suất) hoặc dung môi như rượu (ngẫu nhiên).
+D Rão (creep) | Biến dạng dẻo tăng dần theo thời gian khi chịu tải liên tục (nhựa nhớt đàn hồi); tăng theo nhiệt độ, lực, monome dư.
+N Chất khơi mào, chất kích hoạt, chất ức chế | Khơi mào: benzoyl peroxide (BPO). // Kích hoạt: nhiệt (nhựa nấu) hoặc amin bậc 3 (tự cứng). // Ức chế: hydroquinone.
+N Nhựa nấu và nhựa tự cứng | Nấu: trùng hợp cao, monome dư 0,2–0,5%, bền, ổn định màu. // Tự cứng: monome dư 3–5%, đổi màu (amin), kém bền nhưng ít co, chính xác hơn.
+N Ba kiểu xốp | Do nhiệt: vùng dày trung tâm. // Do trộn sai: lỗ lớn. // Thiếu áp suất: lỗ không đều khắp nền, nền đục và nhẹ.
+N Co ngót thể tích và tuyến tính | Thể tích: 21% (MMA) còn ~7% khi bột/lỏng 3:1, phân bố đều. // Tuyến tính quyết định độ khít: thực tế < 1%.
+T 5 giai đoạn bột – lỏng | Cát – Sợi – Dẻo – Cao su – Cứng. Chỉ ép ở giai đoạn Dẻo (hết dính, chưa đàn hồi); thời gian làm việc ~5 phút.
+T Chu trình nấu | Nấu chậm: 74°C 8 giờ + 100°C 1 giờ. Nấu nhanh: 72°C ~2 giờ + 100°C 1 giờ. Tránh vượt 100,8°C (sôi monome). Làm nguội từ từ.
+T Hấp thụ nước của nền hàm | ADA ≤ 0,8 mg/cm²; bão hòa sau ~17 ngày. Giãn nở do hút nước gần bằng co nhiệt → bù trừ; hàm nên ngâm nước khi không dùng.
+T Vật liệu đệm mềm | Nhựa mềm: chất làm dẻo rò rỉ → cứng dần. Silicone: đàn hồi lâu nhưng kém bám nền, dễ nấm Candida. Không ngâm hypochlorite.
+T Răng nhựa và răng sứ | Răng nhựa: liên kết hóa học với nền, dễ mài; mòn nhanh. Răng sứ: đẹp, kháng mòn nhưng mòn răng đối diện, dễ vỡ, lưu giữ cơ học.

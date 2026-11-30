@@ -1,0 +1,27 @@
+D specialty | chuyên khoa // Đọc: XPÉT-sồ-ti
+D referral | sự chuyển tuyến, giấy giới thiệu // Đọc: ri-PHƠ-rồ
+D endodontics | nội nha // Đọc: en-đồ-ĐON-tịcs
+D orthodontics | chỉnh nha // Đọc: o-thờ-ĐON-tịcs
+D periodontics | nha chu // Đọc: pe-ri-ồ-ĐON-tịcs
+D prosthodontics | phục hình răng // Đọc: prot-thờ-ĐON-tịcs
+D pediatric dentistry | nha khoa trẻ em // Đọc: pi-đi-Á-trịc ĐEN-tịt-tri
+D pathology | bệnh học // Đọc: pờ-THO-lờ-chi
+D radiology | chẩn đoán hình ảnh, X-quang // Đọc: rây-đi-O-lờ-chi
+D surgery | phẫu thuật // Đọc: XƠ-chờ-ri
+D maxillofacial | thuộc hàm mặt // Đọc: mác-xi-lô-PHÂY-sồ
+N endodontics – periodontics | endo = bên trong răng (pulp, root); perio = quanh răng (gum)
+N orthodontics – prosthodontics | ortho = nắn răng lệch (braces); prostho = thay răng mất (missing teeth)
+N pathology – radiology | pathology = bản chất và nhận diện bệnh; radiology = hình ảnh, phim (images)
+N specialty – referral | specialty = chuyên khoa (ngành); referral = hành động chuyển bệnh nhân tới chuyên khoa
+N surgery – maxillofacial | surgery là danh từ (phẫu thuật); maxillofacial là tính từ (hàm mặt)
+T Gặp "dental pulp · area around the root" trong đề | Chọn: endodontics
+T Gặp "maxilla · upper jaw" trong đề | Chọn: maxillofacial
+T Gặp "irregularities of teeth · braces" trong đề | Chọn: orthodontics
+T Gặp "nature, identification and management of diseases" trong đề | Chọn: pathology
+T Gặp "infants, toddlers, children under thirteen" trong đề | Chọn: pediatric dentistry
+T Gặp "gum diseases · gum tissues" trong đề | Chọn: periodontics
+T Gặp "missing or deficient teeth · rehabilitation of oral function" trong đề | Chọn: prosthodontics
+T Gặp "images · interpretation of data · diagnose" trong đề | Chọn: radiology
+T Gặp "sending someone to a medical specialist" trong đề | Chọn: referral
+T Gặp "branch of medicine one specializes in" trong đề | Chọn: specialty
+T Gặp "repaired using manual and instrumental techniques" trong đề | Chọn: surgery

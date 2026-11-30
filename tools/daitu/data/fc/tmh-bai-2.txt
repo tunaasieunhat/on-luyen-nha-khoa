@@ -1,0 +1,12 @@
+D Đám rối Kisselbach (vùng Little) | Đám rối mao mạch dày đặc ở vùng trước dưới vách ngăn, cách cửa mũi trước 1,5 cm, trên sàn mũi 1 cm; nơi chảy máu mũi trước.
+D Đám rối Woodruff | Đám rối tĩnh mạch ở thành bên, phía sau đuôi cuốn mũi dưới, cách sàn mũi 1 cm (Woodruff 1949).
+D Nghiệm pháp Hippocrate | Bóp chặt hai lỗ mũi để ép điểm mạch khi đang chảy máu mũi.
+N Chảy máu mũi trước và sau | Trước: thường gặp, vùng Little, nhẹ, trẻ em, người trẻ. // Sau (~20%): vùng sau trên, nguy hiểm hơn, đa số > 40 tuổi.
+N Chảy máu mũi nguyên phát và thứ phát | Nguyên phát (80–90%): trẻ em, tự cầm, tái diễn, hết ở tuổi trưởng thành. // Thứ phát: chấn thương, u, thuốc chống đông, tăng huyết áp, bệnh máu.
+N Xét nghiệm rối loạn đông máu | TS tăng + tiểu cầu thấp: giảm tiểu cầu. TS tăng + tiểu cầu bình thường + aPTT tăng: Von Willebrand. aPTT tăng đơn độc: thiếu yếu tố VIII, IX, XI, XII.
+T Đốt nitrat bạc | Chỉ chấm đúng điểm chảy máu; bôi lan tỏa gây viêm, thủng vách ngăn; tránh đốt hai bên.
+T Nhét meche mũi trước | Merocel đặt ngang song song sàn khẩu cái; theo dõi 6 giờ đầu, để tối đa 48 giờ; kháng sinh amoxicillin suốt thời gian còn meche.
+T Nhét meche mũi sau (bóng 2 van) | Bóng 1 chèn cửa mũi sau, bóng 2 chèn hốc mũi trước; tháo sau 24 giờ vì để lâu gây viêm tai giữa.
+T Thắt động mạch cầm máu mũi | Bướm – khẩu cái: thành công > 95%. Hàm trong: ~90%. Không thắt động mạch cảnh trong để cầm máu mũi.
+T Thuyên tắc mạch | Khi không thể gây mê, phẫu thuật hoặc thất bại phương pháp khác; thành công 71–95%.
+T Chảy máu mũi ở người lớn | Điểm mạch thường ở phía sau trên vách ngăn, nơi nối nhánh động mạch cảnh trong và ngoài; chảy từ thành bên rất khó xử trí.

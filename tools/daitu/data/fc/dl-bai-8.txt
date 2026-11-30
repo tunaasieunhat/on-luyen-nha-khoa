@@ -1,0 +1,12 @@
+D Ghẻ | Do Sarcoptes scabiei hominis; ghẻ cái đào hang trong thượng bì (không quá lớp gai); ủ bệnh 4–6 tuần (tái nhiễm 24–72 giờ).
+D Ghẻ Na Uy (ghẻ vảy) | Ở người suy giảm miễn dịch: ít ngứa, mảng vảy dày lan tỏa cả đầu, cổ, chứa hàng triệu con ghẻ, rất dễ lây.
+D Hang ghẻ | Đường hầm ghẻ cái đào trong thượng bì; dấu hiệu đặc hiệu của ghẻ.
+N Ghẻ thông thường và ghẻ Na Uy | Thông thường: ngứa dữ dội về đêm, hàng chục con, ít ở mặt. // Na Uy: ít ngứa, hàng triệu con, vảy dày lan tỏa.
+N Ghẻ và tổ đỉa | Tổ đỉa: mụn nước sâu ở cạnh bên ngón, không vượt quá cổ tay, cổ chân.
+N Ghẻ và săng giang mai | Săng: vết lở đỏ như thịt tươi, nền cứng, không đau, kèm hạch, huyết thanh giang mai dương tính.
+T 3 dấu hiệu "vàng" của ghẻ | Ngứa về đêm; mụn nước rải rác ở kẽ ngón, vùng da mỏng; nhiều người trong nhà cùng ngứa.
+T Điều trị ghẻ | Permethrin 5% đầu tay (lưu 8–14 giờ), nhắc lại sau 7 ngày; ghẻ Na Uy thêm ivermectin 200 µg/kg; điều trị cả người tiếp xúc.
+T Vì sao phải bôi nhắc lại | Thuốc ít diệt trứng; trứng nở sau 3–7 ngày nên bôi lại sau ~1 tuần.
+T Xử lý đồ dùng | Cho vào túi kín 10 ngày hoặc luộc 80–90°C.
+T Biến chứng đáng sợ của ghẻ | Viêm cầu thận cấp sau bội nhiễm liên cầu.
+T Khám bệnh nhân nghi ghẻ Na Uy | Già, nằm lâu, HIV có vảy dày lan tỏa → mang găng, phòng lây cho nhân viên y tế.

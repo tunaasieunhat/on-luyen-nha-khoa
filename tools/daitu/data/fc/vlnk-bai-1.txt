@@ -1,0 +1,12 @@
+D Vật liệu nha khoa | Vật liệu dùng thay thế mô răng, mô nha chu và cấu trúc hệ thống nhai; phải bền, an toàn và hợp với mô sống trong môi trường miệng khắc nghiệt.
+D Vật liệu phụ trợ | Vật liệu dùng trong quá trình làm phục hình nhưng không ở lại trong miệng: vật liệu lấy dấu, thạch cao, sáp.
+D Vật liệu phục hồi | Vật liệu ở lại trong miệng thay thế mô bị mất: sứ, composite, amalgam, xi măng gắn…
+D Vật liệu phục hồi lý tưởng | Tương hợp sinh học, dính vĩnh viễn với mô, thẩm mỹ tự nhiên, tính chất giống mô thật, sửa chữa hoặc tái sinh được mô. Hiện chưa có vật liệu nào như vậy.
+N Phân loại theo thành phần và theo mục đích | Thành phần: kim loại, sứ, polymer, composite. // Mục đích: dự phòng – phục hồi – phụ trợ.
+N Fauchard, G.V. Black, Taggert | Fauchard: cha đẻ nha khoa hiện đại. // G.V. Black: cha đẻ nha khoa phục hồi (xoang amalgam 1895). // Taggert: đúc inlay (1907).
+N FDA và ADA | Sản phẩm đã được FDA chấp thuận thì không cần ADA đánh giá lại; ADA và ISO là tiêu chuẩn tham khảo đáng tin cậy.
+T Ba nhóm nguy cơ FDA | I: ít nguy cơ (găng, băng). II: cần kiểm soát đặc biệt (amalgam). III: cấy vào người (implant, xương ghép).
+T Tiêu chuẩn vật liệu nha khoa | Quốc tế: ISO TC 106; châu Âu: nhãn CE; Việt Nam: Bộ Y tế quản lý.
+T Ba nhóm tính chất vật liệu | Sinh học, vật lý (cơ, nhiệt, quang…), hóa học (ăn mòn, hấp thu nước…).
+T Vì sao phục hồi hỏng làm mất răng | Mỗi lần thay miếng trám phải mài rộng thêm mô răng; "trám – hỏng – trám lại" nhiều lần làm răng yếu đến mức phải bọc mão hoặc nhổ.
+T Xu hướng vật liệu nha khoa | Phòng ngừa, xâm lấn tối thiểu, thẩm mỹ, vật liệu thông minh, CAD/CAM; amalgam đang bị loại dần (kém thẩm mỹ, lo ngại thủy ngân).

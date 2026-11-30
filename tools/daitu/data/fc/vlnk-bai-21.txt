@@ -1,0 +1,13 @@
+D Sealant | Hệ thống vật liệu thâm nhập vào hố, rãnh giải phẫu, tạo rào cản vật lý trên mặt nhai (ADA).
+D Liều khả năng gây độc (PTD) của fluor | 5 mg/kg cân nặng. // < 5 mg/kg: cho sữa (Ca, Al, Mg); > 5: theo dõi tại viện; ≥ 15 mg/kg: cấp cứu, có thể tử vong.
+D Fluorhydroxyapatite | Dạng tái khoáng của men khi có fluor; bề mặt men kháng sâu tốt hơn hydroxyapatite.
+N Gel APF và vecni fluor | APF: 1,23% (12.300 ppm), pH ~3, máng 4 phút, kiêng 30 phút. // Vecni NaF 5%: 22.600 ppm, bám lâu, nuốt ít, khuyến cáo cho trẻ nhỏ.
+N Kali nitrate và thiếc florua (giảm ê buốt) | Kali nitrate: khử cực thần kinh. // SnF₂, strontium clorua: bít kín ống ngà. "Kali làm tê thần kinh, Thiếc – Stronti bít ống ngà."
+N Chất mài mòn carbonate và silicate | Carbonate: rẻ nhưng Ca²⁺ giới hạn fluor hòa tan. // Silicate: trơ hóa học, không phản ứng, phổ biến nhất.
+N Sealant quang và hóa trùng hợp | Quang: CQ, 400–500 nm, chủ động thời điểm, mịn hơn. // Hóa: BPO, không cần đèn, phải làm nhanh. Lưu giữ ngang nhau.
+T Nồng độ fluor kem đánh răng | Không kê toa 1.000–1.500 ppm (NaF 0,22%, MFP 0,76%, SnF₂ 0,4%); kê toa 5.000 ppm cho sâu chân răng.
+T Lượng kem cho trẻ | Răng đầu tiên → 3 tuổi: hạt gạo; 3 → 6 tuổi: hạt đậu Hà Lan. Chải 2 lần/ngày, 2 phút; phụ huynh giám sát nhổ.
+T Cơ chế tác dụng của fluor | Tái khoáng thành fluorhydroxyapatite; ức chế enzyme enolase (đường phân vi khuẩn); tích trong mảng bám, phân ly F⁻ khi pH giảm.
+T Bột đánh bóng | Đá bọt, thạch anh làm sạch tốt nhưng mài mạnh nhất; perlite càng mài càng bóng. Mài ngà gấp 5–6 lần men; cẩn thận với composite, nhựa.
+T Chỉ định và chống chỉ định sealant | Chỉ định: hố rãnh sâu, răng mọc hoàn toàn, tổn thương sớm, nguy cơ sâu cao. // Chống chỉ định: không cách ly được, sâu hở rõ, trám mặt nhai lớn.
+T Triệu chứng ngộ độc fluor | Buồn nôn, nôn (HF trong dạ dày), co cứng cơ (hạ canxi), tăng kali máu; nặng: "3C" hôn mê, co giật, loạn nhịp. Tử vong thường trong 4 giờ.

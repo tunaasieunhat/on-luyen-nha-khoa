@@ -1,0 +1,11 @@
+D Nấm sợi tơ (dermatophyte) | Nấm cạn gây nấm thân, nấm bẹn, nấm móng; tổn thương hình vòng, trung tâm lành, bờ hoạt động.
+D Lang ben | Do Malassezia: dát vảy cám, dấu vỏ bào; soi thấy hình "thịt trên nui"; đèn Wood vàng sáng.
+D Nấm "ẩn danh" | Nấm da bị bôi corticoid hoặc kem trộn: lan rộng, mất hình dạng điển hình, khó chẩn đoán.
+N Trichophyton, Microsporum, Epidermophyton | Trichophyton: cả da, lông, tóc, móng. // Microsporum: không gây bệnh móng. // Epidermophyton: không xâm nhập lông, tóc.
+N Nấm móng sợi tơ và nấm móng Candida | Sợi tơ: bắt đầu ở bờ tự do, có bột vụn, ít viêm quanh móng. // Candida: bắt đầu ở chân móng, viêm quanh móng, không bột vụn.
+N Candida miệng và bạch sản | Candida: mảng trắng cạo được, rớm máu. // Bạch sản: không cạo được.
+N Nấm ưa người, ưa động vật, ưa đất | Ưa người: viêm nhẹ, mạn. // Ưa động vật: viêm nặng, cấp (mụn mủ). // Ưa đất: viêm trung bình.
+T Soi tươi nấm | Nấm sợi tơ: sợi tơ phân nhánh có vách. Candida: bào tử men kèm giả sợi (KOH). Cấy Sabouraud.
+T Thời gian bôi thuốc kháng nấm | 2–4 tuần + thêm 2 tuần sau khi hết triệu chứng vì bào tử còn trong lớp sừng; uống khi lan rộng, nấm móng.
+T Candida ở phòng nha | Tưa miệng, viêm góc miệng; nghĩ tới ở người mang hàm giả, đái tháo đường, vừa dùng kháng sinh, corticoid xịt họng, người già, HIV.
+T Candida ở da | Có sang thương vệ tinh quanh mảng chính.

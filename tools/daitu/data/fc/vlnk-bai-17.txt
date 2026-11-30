@@ -1,0 +1,12 @@
+D Hợp kim mềm (wrought alloy) | Hợp kim được cán, kéo, uốn thành dây, tấm, ống; vi cấu trúc đổi khi biến dạng dẻo nên tính chất khác bản đúc.
+D Nhạy mòn (sensitization) | Nung thép không gỉ 400–900°C → carbua Fe-Cr kết tủa biên hạt, vùng lân cận thiếu crom → ăn mòn liên hạt. // Khắc phục: giảm C, thêm Ti, Ta.
+D Siêu đàn hồi | Ở Ni-Ti, lực gây chuyển austenit → martensit; ứng suất gần như không đổi khi tải và khi ngưng tải → lực nhẹ, ổn định lên răng.
+D Tính nhớ (shape memory) | Ni-Ti biến dạng ở pha martensit sẽ trở lại hình dạng ban đầu khi được làm ấm (về austenit), ví dụ ở nhiệt độ miệng.
+N Ferrit, austenit, martensit | Ferrit: BCC, rẻ, không làm cứng được. // Austenit: FCC, chống ăn mòn cao nhất, dây chỉnh nha (18-8). // Martensit: BCT, cứng giòn, dụng cụ cắt.
+N Hàn vảy mềm và cứng | Mềm: < 450°C, thiếc – chì, khí cụ lực thấp. // Cứng: > 450°C, vảy bạc, thuốc hàn borat.
+N Trâm Ni-Ti và trâm thép | Ni-Ti: theo ống tủy cong, nhưng gãy mỏi không báo trước. // Thép: xoắn, giãn rãnh thấy được trước khi gãy.
+N Elgiloy Blue và thép không gỉ | Elgiloy Blue: bẻ lúc mềm rồi xử lý nhiệt (480°C 7–12 phút) cho cứng. // Thép: cứng sẵn, có thể mềm đi khi hàn quá nóng (700–800°C).
+T So sánh dây chỉnh nha | Mô đun: Co-Cr-Ni 184 > thép 179 > β-Ti 72 > Ni-Ti 41 GPa. Ni-Ti lực nhẹ, khó bẻ, không hàn; β-Ti không có niken.
+T Dây β-titan (TMA) | 79% Ti, 11% Mo; mô đun trung gian, dễ bẻ; dây duy nhất không niken (dị ứng niken); hàn điện trở không cần gia cố; bề mặt nhám, ma sát cao.
+T Kỹ thuật hàn vảy | Lửa nhỏ, nền đen, không vượt màu đỏ xỉn, ít nhiệt và nhanh, làm nguội nước ngay; vảy càng mỏng càng chắc (liên kết cơ học).
+T Gia công nguội thép Austenit | Yield tăng 275 → ~1.100 MPa, mô đun giảm 200 → 150 GPa (một phần thành martensit). Phục hồi: 400–500°C trong 5–120 giây.

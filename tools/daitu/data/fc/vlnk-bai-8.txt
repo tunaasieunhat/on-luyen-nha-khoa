@@ -1,0 +1,12 @@
+D Sứ nha khoa | Oxit kim loại liên kết ion định hướng: cứng, bền hóa học, đẹp, bền nén nhưng giòn, bền căng thấp.
+D Gia cứng chuyển dạng (zirconia) | Y-TZP (3 mol% Y₂O₃) ở đầu vết nứt chuyển từ tứ giác sang đơn nghiêng, nở ~3%, ép vết nứt khép lại.
+D Leucite | Pha tinh thể trong sứ feldspar làm tăng hệ số giãn nở nhiệt (CTE); nướng nhiều lần làm tăng leucite.
+N Pha thủy tinh và pha tinh thể | "Càng nhiều thủy tinh càng đẹp, càng nhiều tinh thể càng bền." Feldspar → thủy tinh → tinh thể → thuần tinh thể: bền tăng, trong mờ giảm.
+N Sứ feldspar và zirconia | Feldspar: đẹp nhất, yếu nhất (70–90 MPa), làm veneer. // Zirconia: bền nhất (~900 MPa), rất đục, làm sườn, mão nguyên khối.
+N Mài sứ mặt nhai: sứ kim loại và toàn sứ | Sứ kim loại 1,5 mm; toàn sứ 2 mm.
+T Bốn loại sứ | Feldspar (veneer) → sứ thủy tinh (mão răng trước) → sứ tinh thể (lithium disilicate 350–400 MPa) → thuần tinh thể (zirconia).
+T Tương thích nhiệt sứ kim loại | CTE sườn lớn hơn veneer một chút (chênh 0,5–1,0 × 10⁻⁶/K) để sứ chịu nén.
+T Kỹ thuật chế tác sứ | Đắp (ngưng tụ, co ~10%), thấm thủy tinh (In-Ceram), ép nóng (e.max), CAD/CAM.
+T Cầu toàn sứ | Phần nối ≥ 4 mm, bán kính cong khoang kẽ rộng để giảm tập trung ứng suất.
+T Giảm mòn răng đối diện | Hướng dẫn nanh, hết vướng cộm, đánh bóng kỹ sau mài chỉnh; bệnh nhân nghiến răng nên dùng kim loại.
+T Thành phần phụ của sứ | Flux (Na₂O, K₂O) giảm nhiệt độ nướng; Al₂O₃ tăng cứng; tránh bôi APF lên sứ.
