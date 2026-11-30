@@ -1,0 +1,309 @@
+@cb
+? Chốc là nhiễm trùng da:
++ Nông, cấp tính, dễ lây, do vi khuẩn Gram dương
+- Sâu, mạn tính, do nấm
+- Do virus herpes
+- Do ký sinh trùng
+= Chốc.
+? Tác nhân chủ yếu gây chốc là:
++ Tụ cầu vàng và liên cầu S. pyogenes
+- Candida và Malassezia
+- HSV và VZV
+- Lậu cầu và giang mai
+= Tụ cầu, liên cầu.
+? Chốc không bóng nước chiếm khoảng:
++ 70%
+- 10%
+- 30%
+- 95%
+= ~70%, lây cao.
+? Chốc thường gặp ở:
++ Trẻ em, mùa hè nóng ẩm
+- Người già mùa đông
+- Phụ nữ có thai
+- Vận động viên
+= Trẻ em.
+? Tác nhân của chốc bóng nước là:
++ Tụ cầu vàng týp 71
+- Liên cầu nhóm A
+- Candida
+- HSV
+= Exfoliatin.
+? Độc tố exfoliatin cắt:
++ Desmoglein-1
+- Desmoglein-3
+- BP180
+- Collagen VII
+= Tách dưới lớp sừng.
+? Dấu hiệu kinh điển của chốc không bóng nước là:
++ Vảy tiết màu vàng mật ong
+- Vảy trắng bạc
+- Dát trắng vảy cám
+- Bóng nước căng
+= Vảy vàng mật ong.
+? Vị trí hay gặp của chốc không bóng nước là:
++ Quanh mũi, miệng, mắt và các chi
+- Lòng bàn chân
+- Da đầu
+- Nách
+= Quanh hốc tự nhiên.
+? Chốc không bóng nước thường kèm:
++ Hạch vùng to, không sốt
+- Sốt cao, mất nước
+- Viêm khớp
+- Rụng tóc
+= Hạch vùng.
+? Chốc bóng nước có đặc điểm:
++ Bọng nước nông, vỏ mỏng nhăn nheo, vỡ để lại viền vảy
+- Vảy vàng mật ong dày
+- Loét đục lỗ
+- Mụn nước thành chùm
+= Chốc bóng nước.
+? Chốc loét có đặc điểm:
++ Loét đục lỗ tới trung bì, bờ tím, để sẹo
+- Bọng nước nông không sẹo
+- Vảy vàng mật ong không sẹo
+- Mụn mủ nang lông
+= Chốc loét.
+? Chốc loét hay gặp ở:
++ Chi dưới, người suy giảm miễn dịch, người già
+- Mặt trẻ sơ sinh
+- Da đầu
+- Lòng bàn tay
+= Chốc loét.
+? Thể chốc để lại sẹo là:
++ Chốc loét
+- Chốc không bóng nước
+- Chốc bóng nước
+- Cả ba đều không sẹo
+= Loét sâu để sẹo.
+? Nhuộm Gram mủ chốc thấy:
++ Cầu khuẩn Gram dương xếp chuỗi hoặc đám
+- Trực khuẩn Gram âm
+- Sợi nấm
+- Xoắn khuẩn
+= Gram dương.
+? Chẩn đoán chốc chủ yếu dựa vào:
++ Lâm sàng
+- Sinh thiết
+- Cấy máu
+- PCR bắt buộc
+= Lâm sàng.
+? Chốc điều trị đúng thường khỏi sau:
++ 7–10 ngày
+- 1–2 ngày
+- 2–3 tháng
+- 1 năm
+= 7–10 ngày.
+? Kháng sinh bôi ưu tiên cho chốc là:
++ Mupirocin
+- Acid fusidic
+- Neomycin
+- Gentamicin
+= Mupirocin kháng thấp 5–10%.
+? Acid fusidic không được khuyến cáo cho chốc vì:
++ Tỷ lệ kháng rất cao (32–50%)
+- Quá đắt
+- Gây dị ứng nặng
+- Không có tác dụng Gram dương
+= Kháng cao.
+? Kháng sinh toàn thân được chỉ định khi:
++ Chốc bóng nước, chốc lan tỏa, ảnh hưởng toàn thân
+- Mọi trường hợp chốc nhỏ
+- Không bao giờ
+- Khi bệnh nhân ngứa
+= Chỉ định toàn thân.
+? Kháng sinh toàn thân ưu tiên cho chốc là:
++ Nhóm beta-lactam (amoxicillin, cloxacillin)
+- Fluconazole
+- Acyclovir
+- Metronidazole
+= Beta-lactam.
+? Liều amoxicillin trẻ em cho chốc là:
++ 50 mg/kg/ngày chia 3 lần
+- 5 mg/kg/ngày
+- 500 mg/kg/ngày
+- 1 g/kg/ngày
+= Amoxicillin.
+? Chốc do MRSA có thể dùng:
++ Trimethoprim/sulfamethoxazol, clindamycin
+- Amoxicillin
+- Cloxacillin
+- Penicillin V
+= MRSA.
+? Doxycyclin trị chốc MRSA chỉ dùng ở trẻ:
++ Trên 8 tuổi
+- Dưới 8 tuổi
+- Sơ sinh
+- Mọi lứa tuổi
+= Tránh nhiễm màu răng.
+? Hội chứng bong vảy da do tụ cầu (SSSS) do:
++ Độc tố exfoliatin lưu hành trong máu
+- Nhiễm liên cầu ở họng
+- Dị ứng thuốc
+- Virus
+= SSSS.
+? Viêm cầu thận cấp hậu nhiễm liên cầu xuất hiện sau chốc:
++ 2–4 tuần
+- 2–4 giờ
+- 2–4 năm
+- Ngay lập tức
+= 2–4 tuần.
+? Biện pháp phòng chốc quan trọng là:
++ Vệ sinh da, cắt móng tay, rửa tay, tránh côn trùng đốt
+- Dùng kháng sinh dự phòng hằng ngày
+- Tránh ăn đồ ngọt
+- Bôi corticoid
+= Phòng bệnh.
+@vd case
+? Bé 5 tuổi có mụn mủ vỡ đóng vảy vàng mật ong quanh mũi, miệng, lây sang em. Chẩn đoán:
++ Chốc không bóng nước
+- Herpes môi
+- Thủy đậu
+- Chàm
+= Vảy vàng mật ong, lây.
+? Bé chốc khu trú vài tổn thương quanh mũi, không sốt. Điều trị phù hợp:
++ Làm sạch vảy, bôi mupirocin
+- Kháng sinh tĩnh mạch
+- Corticoid bôi
+- Kháng nấm
+= Khu trú: bôi.
+? Trẻ có nhiều bọng nước nông, vỏ mỏng nhăn nheo ở thân, vỡ để lại viền vảy quanh dát đỏ. Chẩn đoán và thuốc:
++ Chốc bóng nước; kháng sinh toàn thân nhóm beta-lactam kháng men
+- Herpes; acyclovir
+- Pemphigus; corticoid
+- Chàm; dưỡng ẩm
+= Tụ cầu týp 71.
+? Bé chốc 3 tuần trước, nay phù mí mắt, tiểu ít, nước tiểu màu nước rửa thịt. Nghĩ đến:
++ Viêm cầu thận cấp hậu nhiễm liên cầu
+- Dị ứng mupirocin
+- Hội chứng thận hư nguyên phát
+- Nhiễm trùng tiểu
+= Biến chứng.
+? Trẻ sơ sinh sốt, đỏ da lan rộng, bong da từng mảng như bỏng, Nikolsky dương tính. Nghĩ đến:
++ Hội chứng bong vảy da do tụ cầu (SSSS)
+- Chốc không bóng nước
+- Thủy đậu
+- Chàm
+= SSSS.
+? Người già đái tháo đường có loét đục lỗ ở cẳng chân, vảy tiết xám bẩn, bờ tím. Chẩn đoán:
++ Chốc loét
+- Loét tĩnh mạch đơn thuần
+- Nấm da
+- Herpes
+= Chốc loét.
+? Trẻ có mụn nước xếp chùm trên nền đỏ ở môi, có rốn lõm, hay tái phát cùng chỗ. Nghĩ đến:
++ Herpes simplex
+- Chốc
+- Thủy đậu
+- Zona
+= Phân biệt herpes.
+? Trẻ sốt nhẹ, sổ mũi, sau đó mụn nước nhiều lứa tuổi khác nhau ở mặt và thân, đóng mày đen. Nghĩ đến:
++ Thủy đậu
+- Chốc
+- Herpes môi
+- Ghẻ
+= Thủy đậu.
+? Bé chốc đã bôi mupirocin đúng cách 2 tuần không đỡ. Bước tiếp theo:
++ Cấy mủ, làm kháng sinh đồ tìm vi khuẩn đề kháng
+- Tăng corticoid
+- Ngừng mọi điều trị
+- Dùng acid fusidic
+= Đáp ứng kém → cấy mủ.
+? Trẻ chốc lan rộng, cấy ra MRSA. Lựa chọn kháng sinh cho trẻ 6 tuổi:
++ Clindamycin hoặc trimethoprim/sulfamethoxazol
+- Doxycyclin
+- Amoxicillin
+- Cloxacillin
+= Không dùng doxycyclin < 8 tuổi.
+? Trẻ đến khám răng có vảy vàng mật ong quanh môi. Thái độ phù hợp của nha sĩ:
++ Điều trị chốc trước, hoãn thủ thuật không cấp vì bệnh rất dễ lây
+- Làm răng bình thường
+- Bôi corticoid quanh môi
+- Kê kháng nấm
+= Liên hệ RHM.
+? Trẻ chốc gãi nhiều, xuất hiện thêm mảng hồng ban mụn nước quanh tổn thương. Biến chứng:
++ Chàm hóa
+- Viêm cầu thận
+- SSSS
+- Nhiễm khuẩn huyết
+= Chàm hóa.
+? Trẻ bị chàm cơ địa có thêm vảy vàng mật ong trên tổn thương. Giải thích:
++ Bệnh da sẵn có là cửa ngõ cho vi khuẩn gây chốc
+- Chàm tự tạo vảy vàng
+- Do nấm
+- Do dị ứng thuốc
+= Cửa ngõ.
+? Trẻ 20 kg chốc lan rộng cần amoxicillin 50 mg/kg/ngày chia 3 lần. Mỗi lần uống:
++ Khoảng 333 mg
+- 1.000 mg
+- 50 mg
+- 3.000 mg
+= 1.000 mg/ngày ÷ 3.
+? Giáo viên mầm non hỏi cách phòng chốc lây lan trong lớp. Lời khuyên:
++ Rửa tay, cắt móng tay, không dùng chung khăn, điều trị sớm trẻ bệnh
+- Cho cả lớp uống kháng sinh
+- Bôi corticoid cho trẻ
+- Đóng cửa lớp vĩnh viễn
+= Phòng bệnh cộng đồng.
+@nc
+? Vì sao chốc bóng nước có bọng nước rất nông, dễ vỡ?
++ Exfoliatin cắt desmoglein-1 ở lớp nông thượng bì
+- Vì nằm dưới thượng bì
+- Vì do virus
+- Vì mủ quá nhiều
+= Desmoglein-1.
+? SSSS và pemphigus lá giống nhau ở:
++ Cùng tổn thương desmoglein-1, tách lớp nông thượng bì
+- Cùng do tự kháng thể
+- Cùng do virus
+- Cùng ở trẻ sơ sinh
+= Đích desmoglein-1.
+? Vì sao da nguyên vẹn đề kháng được tụ cầu, liên cầu?
++ Hàng rào lớp sừng và miễn dịch tại chỗ ngăn vi khuẩn xâm nhập
+- Vì da không có vi khuẩn
+- Vì nhiệt độ da cao
+- Vì da tiết kháng sinh tự nhiên đủ mạnh
+= Cần cửa ngõ.
+? Vì sao chốc có thể dai dẳng dù tự khỏi sau 2–3 tuần?
++ Tự lây truyền do gãi và vệ sinh kém
+- Vì vi khuẩn kháng mọi thuốc
+- Vì do virus tiềm ẩn
+- Vì do nấm
+= Tự lây.
+? Viêm cầu thận cấp sau chốc chủ yếu liên quan:
++ Liên cầu
+- Tụ cầu vàng
+- Candida
+- Herpes
+= Hậu nhiễm liên cầu.
+? Xét nghiệm nước tiểu trong viêm cầu thận cấp hậu nhiễm liên cầu thấy:
++ Protein niệu, hồng cầu niệu
+- Glucose niệu
+- Bạch cầu niệu đơn thuần
+- Bình thường
+= Hồng cầu niệu.
+? SSSS ở người lớn hiếm, chủ yếu ở người:
++ Suy giảm miễn dịch hoặc suy thận mạn
+- Khỏe mạnh
+- Phụ nữ có thai
+- Vận động viên
+= Thải độc tố kém.
+? Phân biệt chốc bóng nước và SSSS:
++ Chốc khu trú có vi khuẩn tại tổn thương; SSSS lan rộng, bóng nước vô trùng do độc tố trong máu
+- Cả hai đều vô trùng
+- SSSS khu trú
+- Không khác nhau
+= Khu trú vs toàn thân.
+? Chốc ở nước đang phát triển, khí hậu ấm có tác nhân phổ biến hơn là:
++ Liên cầu
+- Tụ cầu vàng
+- Candida
+- Pseudomonas
+= Liên cầu phổ biến hơn.
+? Procalcitonin tăng trong chốc gợi ý:
++ Nhiễm khuẩn có ảnh hưởng toàn thân
+- Nhiễm virus
+- Dị ứng
+- Không ý nghĩa
+= Đánh giá viêm.

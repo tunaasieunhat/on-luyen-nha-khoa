@@ -1,0 +1,309 @@
+@cb
+? Ba tác nhân thường gặp của bệnh vi nấm cạn là:
++ Nấm sợi tơ, Candida, Malassezia
+- Histoplasma, Aspergillus, Mucor
+- Liên cầu, tụ cầu, lậu cầu
+- HSV, HPV, EBV
+= 3 nhóm nấm cạn.
+? Nhiệt độ thuận lợi nhất cho vi nấm cạn phát triển là:
++ 25–27°C
+- 5–10°C
+- 40–45°C
+- 60°C
+= 25–27°C, ẩm, pH 5,8–6,8.
+? Cách diệt nấm trên quần áo bằng nhiệt là:
++ Luộc 80–100°C trong 5–7 phút
+- Ngâm nước lạnh 1 giờ
+- Giặt nước 30°C
+- Phơi trong bóng râm
+= Luộc hoặc phơi nắng 40–58°C 1–3 giờ.
+? Đường lây vi nấm cạn thường gặp nhất là:
++ Giữa người với người
+- Qua đường máu
+- Qua thức ăn
+- Qua muỗi đốt
+= Người sang người.
+? Chủng nấm sợi tơ gây bệnh ở cả da, lông, tóc và móng là:
++ Trichophyton
+- Microsporum
+- Epidermophyton
+- Malassezia
+= Trichophyton đa năng.
+? Chủng nấm sợi tơ không xâm nhập lông, tóc là:
++ Epidermophyton
+- Trichophyton
+- Microsporum
+- Candida
+= Epidermophyton.
+? Microsporum không gây bệnh ở:
++ Móng
+- Da
+- Tóc
+- Lông
+= Microsporum không gây nấm móng.
+? Nấm sợi tơ ưa động vật thường gây:
++ Viêm nặng, cấp tính
+- Viêm nhẹ, mạn tính
+- Không viêm
+- Viêm trung bình
+= Zoophilic: viêm nặng.
+? Nấm thân có đặc điểm:
++ Mảng hình vòng, trung tâm lành, bờ lan ra ngoại vi
+- Mụn nước thành chùm
+- Mảng vảy trắng bạc
+- Dát trắng vảy cám
+= Hình vòng nhẫn.
+? Bôi kem corticoid lên nấm da gây:
++ Bệnh lan rộng, mất hình dạng điển hình
+- Khỏi nhanh
+- Tạo sẹo lồi
+- Không ảnh hưởng
+= Nấm "ẩn danh".
+? Nấm bẹn có rìa tổn thương đặc trưng:
++ Có mụn nước, trung tâm lành
+- Có vảy trắng bạc
+- Có mụn mủ vô khuẩn
+- Có sẩn tím
+= Nấm bẹn.
+? Nấm móng do nấm sợi tơ thường bắt đầu ở:
++ Bờ tự do hoặc hai cạnh bên
+- Chân móng
+- Giữa móng
+- Da quanh móng
+= Sợi tơ: bờ tự do.
+? Đặc điểm có bột vụn dưới móng gợi ý:
++ Nấm móng do nấm sợi tơ
+- Nấm móng Candida
+- Vảy nến móng
+- Chấn thương móng
+= Bột vụn: sợi tơ.
+? Tỷ lệ Candida albicans trong nhiễm nấm men là:
++ 70–80%
+- 5–10%
+- 20–30%
+- 100%
+= C. albicans 70–80%.
+? Tưa miệng có đặc điểm:
++ Mảng trắng như sữa vón cục, cạo ra rớm máu
+- Mảng trắng không cạo được
+- Dát nâu
+- Mụn nước thành chùm
+= Candida niêm mạc.
+? Nhiễm Candida ở da có đặc điểm:
++ Mảng đỏ kèm mụn mủ nhỏ xung quanh (sang thương vệ tinh)
+- Mảng vòng trung tâm lành
+- Dát trắng vảy cám
+- Bóng nước căng
+= Sang thương vệ tinh.
+? Nấm móng Candida có đặc điểm:
++ Viêm quanh móng, hư từ chân móng, không bột vụn
+- Không viêm, bắt đầu bờ tự do, có bột vụn
+- Rỗ móng như vảy nến
+- Móng đổi màu xanh
+= Candida móng.
+? Lang ben do nấm:
++ Malassezia (M. furfur)
+- Candida albicans
+- Trichophyton rubrum
+- Microsporum canis
+= Lang ben.
+? Malassezia là nấm:
++ Ưa mỡ, bình thường trên da
+- Ưa đường, chỉ trong ruột
+- Ưa nước, sống trong đất
+- Gây bệnh ở móng
+= Ưa mỡ.
+? Lang ben hay gặp ở:
++ Thanh thiếu niên, vùng nhiệt đới
+- Trẻ sơ sinh
+- Người già trên 80
+- Vùng lạnh
+= Tuyến bã hoạt động mạnh.
+? Dấu hiệu vỏ bào trong lang ben là:
++ Cào nhẹ thấy vảy cám mịn bong rõ
+- Ấn kính không mất màu
+- Chà da lành gây trợt
+- Cạo vảy thấy chấm máu
+= Vỏ bào.
+? Hình ảnh soi lang ben "thịt trên nui" là:
++ Tế bào hạt men tròn xếp cụm xen sợi nấm ngắn cong
+- Sợi tơ phân nhánh có vách
+- Bào tử nấm men kèm giả sợi
+- Tế bào khổng lồ nhiều nhân
+= Meat on noodle.
+? Đèn Wood ở lang ben cho huỳnh quang:
++ Vàng sáng ở rìa tổn thương
+- Đỏ san hô
+- Xanh lục toàn bộ
+- Không phát quang
+= Vàng sáng.
+? Soi tươi nấm sợi tơ thấy:
++ Sợi tơ nấm phân nhánh, có vách ngăn
+- Bào tử nấm men kèm giả sợi
+- Hạt men xếp cụm
+- Vi khuẩn Gram dương
+= Sợi tơ phân nhánh.
+? Thời gian bôi thuốc kháng nấm tại chỗ là:
++ 2–4 tuần, thêm 2 tuần sau khi hết triệu chứng
+- 2–3 ngày
+- Chỉ đến khi hết ngứa
+- 6 tháng liên tục
+= Bôi đủ thời gian.
+? Liều terbinafin người lớn cho nấm sợi tơ là:
++ 250 mg/ngày × 2 tuần
+- 25 mg/ngày × 2 ngày
+- 2.500 mg/ngày
+- 250 mg/tuần × 1 năm
+= Terbinafin.
+@vd case
+? Nam 25 tuổi có mảng đỏ hình vòng ở thân, bờ có vảy, trung tâm lành, ngứa khi ra mồ hôi. Xét nghiệm và chẩn đoán:
++ Soi tươi KOH tìm sợi nấm; nấm thân
+- ASLO; vảy nến
+- Sinh thiết; lupus
+- Đèn Wood; bạch biến
+= Nấm thân.
+? Bệnh nhân bôi kem trộn corticoid lên mảng đỏ ngứa ở bẹn, nay lan rộng, mất bờ rõ. Nghĩ đến:
++ Nấm da bị biến đổi do corticoid
+- Vảy nến thể đảo ngược
+- Chàm
+- Lupus
+= Nấm ẩn danh.
+? Cụ bà mang hàm giả toàn hàm, đái tháo đường, có mảng trắng cạo được rớm máu ở khẩu cái và má. Chẩn đoán:
++ Tưa miệng do Candida
+- Bạch sản
+- Lichen phẳng
+- Lang ben
+= Candida niêm mạc.
+? Bệnh nhân dùng corticoid xịt họng điều trị hen, có tưa miệng. Lời khuyên dự phòng:
++ Súc miệng sau mỗi lần xịt
+- Ngừng thuốc hen
+- Uống kháng sinh
+- Bôi corticoid vào miệng
+= Corticoid xịt → Candida.
+? Người làm việc ngâm tay trong nước, quanh móng sưng đỏ đau, ấn ra mủ, móng hư từ chân. Nghĩ đến:
++ Nấm móng Candida kèm viêm quanh móng
+- Nấm móng do sợi tơ
+- Vảy nến móng
+- Chấn thương
+= Candida móng.
+? Bệnh nhân có móng chân dày, giòn, màu vàng đục, bột vụn dưới móng, không viêm quanh móng. Điều trị phù hợp:
++ Thuốc kháng nấm toàn thân (terbinafin, itraconazol)
+- Chỉ bôi corticoid
+- Kháng sinh
+- Không cần điều trị
+= Nấm móng cần thuốc toàn thân.
+? Trẻ có mảng đỏ vùng tã lót, kèm nhiều mụn mủ nhỏ xung quanh. Nghĩ đến:
++ Nhiễm Candida da
+- Viêm da cơ địa
+- Vảy nến
+- Chốc
+= Sang thương vệ tinh.
+? Thanh niên có nhiều dát trắng, hồng tròn 1–2 cm ở ngực lưng, vảy cám mịn, tái phát mỗi mùa hè. Chẩn đoán:
++ Lang ben
+- Bạch biến
+- Vảy phấn hồng
+- Nấm thân
+= Lang ben.
+? Bệnh nhân lang ben lan rộng, tái phát nhiều lần. Điều trị toàn thân:
++ Itraconazol 200 mg/ngày × 5–7 ngày
+- Terbinafin uống đơn thuần
+- Griseofulvin 6 tháng
+- Kháng sinh
+= Lang ben: itraconazol hoặc fluconazol.
+? Bé chơi với mèo con, nổi mảng đỏ viêm có mụn mủ ở tay, tiến triển nhanh. Nguồn và đặc điểm nấm:
++ Nấm ưa động vật, viêm nặng cấp tính
+- Nấm ưa người, viêm nhẹ mạn
+- Nấm ưa đất, viêm trung bình
+- Không phải nấm
+= Zoophilic.
+? Cả ký túc xá cùng bị nấm bẹn. Biện pháp quan trọng:
++ Điều trị đồng loạt và khử nấm đồ dùng chung
+- Chỉ điều trị người nặng nhất
+- Dùng chung khăn để tiết kiệm
+- Bôi corticoid cho tất cả
+= Điều trị đồng loạt.
+? Bệnh nhân bôi thuốc kháng nấm 10 ngày thấy hết ngứa, hết đỏ và muốn ngừng. Lời khuyên:
++ Bôi tiếp thêm 2 tuần vì bào tử nấm vẫn còn
+- Ngừng ngay
+- Chuyển sang corticoid
+- Bôi cách tuần
+= Tránh tái phát.
+? Trẻ 6 tuổi, 22 kg, nấm da lan rộng cần terbinafin uống. Liều:
++ 125 mg/ngày
+- 250 mg/ngày
+- 500 mg/ngày
+- 62,5 mg/tuần
+= < 25 kg: 125 mg/ngày.
+? Bệnh nhân có viêm góc miệng hai bên, mang hàm giả cũ. Nghĩ đến tác nhân nấm:
++ Candida
+- Malassezia
+- Trichophyton
+- Microsporum
+= Chốc mép do Candida.
+? Nha sĩ phân biệt tưa miệng với bạch sản tại ghế dựa vào:
++ Tưa cạo được và rớm máu; bạch sản không cạo được
+- Màu trắng
+- Vị trí
+- Tuổi bệnh nhân
+= Cạo bằng gạc.
+@nc
+? Vì sao bệnh nhân dùng kháng sinh phổ rộng dễ bị nhiễm Candida?
++ Kháng sinh làm mất cân bằng vi sinh, Candida phát triển
+- Vì kháng sinh nuôi nấm
+- Vì kháng sinh gây suy giảm miễn dịch tế bào T
+- Không liên quan
+= Mất cân bằng vi sinh.
+? Vì sao phải bôi thêm 2 tuần sau khi hết triệu chứng?
++ Bào tử nấm vẫn còn trong lớp sừng dù da trông đã lành
+- Để da trắng hơn
+- Vì thuốc tác dụng chậm
+- Để dùng hết thuốc
+= Tránh tái phát.
+? Corticoid bôi làm nấm da lan rộng vì:
++ Gây suy giảm miễn dịch tại chỗ
+- Corticoid là thức ăn của nấm
+- Corticoid làm dày lớp sừng
+- Corticoid tăng mồ hôi
+= Ức chế miễn dịch tại chỗ.
+? Nấm ưa người gây viêm nhẹ, mạn tính vì:
++ Đã thích nghi với vật chủ người nên ít kích hoạt phản ứng viêm
+- Vì độc lực mạnh hơn
+- Vì chỉ sống ở móng
+- Vì không lây
+= Thích nghi vật chủ.
+? Môi trường nuôi cấy Candida là:
++ Sabouraud
+- Thayer–Martin
+- Löwenstein–Jensen
+- Thạch máu
+= Sabouraud.
+? Thuốc kháng nấm nhóm allylamine là:
++ Terbinafin
+- Ketoconazole
+- Ciclopirox
+- Nystatin
+= Allylamine: terbinafin, naftifin.
+? Mỡ salicylic trong điều trị nấm có vai trò:
++ Bạt sừng, bong vảy, giúp thuốc ngấm tốt hơn
+- Diệt nấm trực tiếp mạnh
+- Chống viêm như corticoid
+- Kháng sinh
+= Hỗ trợ.
+? Điều kiện phát bệnh nấm do mồ hôi là:
++ Mồ hôi làm bở lớp sừng, tạo môi trường ẩm
+- Mồ hôi diệt nấm
+- Mồ hôi làm da khô
+- Mồ hôi không liên quan
+= Bở lớp sừng.
+? Thiếu vitamin là yếu tố thuận lợi nhiễm Candida gồm:
++ B (B6, B12), PP, C
+- A và D
+- K và E
+- Không có vitamin nào
+= Yếu tố thuận lợi.
+? Liều fluconazol cho lang ben là:
++ 300 mg × 1 lần/tuần × 2–3 tuần
+- 50 mg/ngày × 6 tháng
+- 3 g một lần
+- 30 mg/tuần × 1 năm
+= Lang ben fluconazol.

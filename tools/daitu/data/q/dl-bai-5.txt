@@ -1,0 +1,309 @@
+@cb
+? Đỏ da toàn thân được định nghĩa là:
++ Hồng ban lan tỏa và tróc vảy chiếm trên 90% diện tích da
+- Hồng ban chiếm trên 30% diện tích da
+- Mụn nước lan tỏa trên 50% diện tích
+- Dát đỏ khu trú ở mặt
+= > 90% diện tích.
+? Đỏ da toàn thân là:
++ Hội chứng, biểu hiện cuối của nhiều rối loạn
+- Một bệnh đơn lẻ do một nguyên nhân
+- Bệnh nhiễm nấm
+- Bệnh di truyền
+= Không phải bệnh đơn lẻ.
+? Đỏ da toàn thân gặp nhiều hơn ở:
++ Nam giới
+- Nữ giới
+- Trẻ sơ sinh
+- Phụ nữ có thai
+= Nam nhiều hơn.
+? Tần suất đỏ da toàn thân khoảng:
++ 1–2/100.000 dân/năm
+- 1–2/100 dân/năm
+- 10/1.000 dân/năm
+- 1/10 dân
+= Hiếm.
+? Cơ chế trung tâm của đỏ da toàn thân là:
++ Tăng hoạt động miễn dịch qua tế bào T
+- Nhiễm nấm sâu
+- Thiếu vitamin
+- Tắc mạch máu da
+= Tế bào T CD4+.
+? Trong vảy nến, chu trình biệt hóa tế bào sừng rút ngắn còn:
++ 3–4 ngày
+- 28 ngày
+- 60 ngày
+- 1 năm
+= 3–4 ngày thay vì 28 ngày.
+? Mất protein qua vảy bong gây:
++ Giảm albumin, phù
+- Tăng albumin
+- Tăng đường huyết
+- Tăng tiểu cầu
+= Giảm albumin.
+? Nhóm nguyên nhân thường gặp nhất của đỏ da toàn thân là:
++ Bệnh da mạn tính (vảy nến, chàm)
+- Ghẻ Na Uy
+- Lymphoma
+- Nguyên phát
+= Bệnh da mạn.
+? Tỷ lệ đỏ da toàn thân do thuốc là:
++ 15–40%
+- 1–2%
+- 80–90%
+- 100%
+= 15–40%.
+? Thuốc hay gây đỏ da toàn thân là:
++ Penicillin, sulfonamide, allopurinol, carbamazepin
+- Vitamin C, paracetamol liều thấp
+- Nước muối sinh lý
+- Kem dưỡng ẩm vaseline
+= Danh sách thuốc.
+? Bệnh huyết học ác tính gây đỏ da toàn thân là:
++ Mycosis fungoides, hội chứng Sézary
+- Thiếu máu thiếu sắt
+- Thalassemia nhẹ
+- Hemophilia
+= Lymphoma T da.
+? Tỷ lệ đỏ da toàn thân nguyên phát (không rõ nguyên nhân) là:
++ 10–20%
+- 1%
+- 50%
+- 90%
+= 10–20%.
+? Câu nhớ 5 nhóm nguyên nhân đỏ da toàn thân là:
++ Da – Thuốc – Máu – Nhiễm – Không rõ
+- Nóng – Lạnh – Ẩm – Khô – Gió
+- Vi khuẩn – Virus – Nấm – Ký sinh – Dị ứng
+- Gan – Thận – Tim – Phổi – Não
+= Da – Thuốc – Máu – Nhiễm – Không rõ.
+? Tróc vảy mịn như cám trong đỏ da toàn thân gợi ý:
++ Do thuốc hoặc lymphoma
+- Vảy nến
+- Vảy phấn đỏ nang lông
+- Pemphigus lá
+= Vảy mịn: thuốc, lymphoma.
+? Tróc vảy lớn, dày, dính gợi ý:
++ Vảy nến, vảy phấn đỏ nang lông
+- Do thuốc
+- Lymphoma
+- Ghẻ
+= Vảy lớn: vảy nến.
+? Đỏ da toàn thân có hạch to, gan lách to gợi ý:
++ Lymphoma da tế bào T
+- Vảy nến đơn thuần
+- Chàm
+- Viêm da tiếp xúc
+= Hạch to → lymphoma.
+? Thể đỏ da toàn thân thường gặp nhất là:
++ Tróc vảy khô
+- Tróc vảy ướt
+- Giống tinh hồng nhiệt
+- Ofuji
+= Thể khô.
+? Thể tróc vảy ướt gặp trong:
++ Chàm cấp lan tỏa, pemphigus
+- Vảy nến mảng ổn định
+- Sézary
+- Vảy phấn đỏ nang lông
+= Mụn nước, tiết dịch.
+? Thể Ofuji có đặc điểm:
++ Sẩn dày hợp thành mảng hình bản đồ, nam lớn tuổi, hiếm
+- Đỏ rực, sốt cao
+- Mụn nước rỉ dịch
+- Vảy cám ở trẻ em
+= PSE.
+? Thể giống tinh hồng nhiệt gặp trong:
++ Nhiễm trùng, phản ứng thuốc cấp (DRESS)
+- Vảy nến mạn
+- Pemphigus lá
+- Ghẻ Na Uy
+= Scarlatiniform.
+? Tế bào cần tìm trong máu khi nghi lymphoma da là:
++ Tế bào Sézary
+- Tế bào Reed-Sternberg
+- Tế bào Tzanck
+- Tế bào Langerhans
+= Tế bào Sézary.
+? Nhu cầu dinh dưỡng của bệnh nhân đỏ da toàn thân là:
++ ≥ 35 kcal/kg/ngày
+- 10 kcal/kg/ngày
+- 5 kcal/kg/ngày
+- Nhịn ăn để giảm viêm
+= Tăng nhu cầu chuyển hóa.
+? Kháng sinh trong đỏ da toàn thân chỉ dùng khi:
++ Có dấu hiệu nhiễm trùng
+- Mọi trường hợp ngay từ đầu
+- Không bao giờ
+- Khi bệnh nhân ngứa
+= Chỉ khi nhiễm trùng.
+? Bước điều trị đầu tiên khi đỏ da toàn thân do thuốc là:
++ Ngưng ngay thuốc nghi ngờ
+- Tăng liều thuốc
+- Thêm thuốc mới
+- Theo dõi không làm gì
+= Ngưng thuốc.
+? Tỷ lệ đỏ da toàn thân hồi phục hoàn toàn khoảng:
++ 30%
+- 90%
+- 5%
+- 100%
+= ~30% hồi phục; 50% mạn tính.
+? Nam giới đỏ da toàn thân kéo dài có thể có:
++ Vú to thứ phát
+- Rụng răng
+- Tăng chiều cao
+- Mọc thêm tóc
+= Vú to thứ phát.
+@vd case
+? Bệnh nhân vảy nến lâu năm tự ngưng corticoid uống, sau đó đỏ da > 90%, tróc vảy lớn, sốt. Chẩn đoán và nguyên nhân:
++ Đỏ da toàn thân do vảy nến, khởi phát vì ngưng corticoid đột ngột
+- Dị ứng thuốc mới
+- Lymphoma
+- Ghẻ Na Uy
+= Bệnh da mạn + ngưng corticoid.
+? Bệnh nhân dùng carbamazepin cho đau dây V được 2 tuần, đỏ da toàn thân lan nhanh, sốt. Xử trí đầu tiên:
++ Ngưng carbamazepin, nhập viện theo dõi
+- Tăng liều carbamazepin
+- Bôi kem dưỡng và cho về
+- Thêm kháng sinh rồi tiếp tục thuốc
+= Phản ứng thuốc.
+? Người 65 tuổi đỏ da kéo dài, kháng trị, rụng lông mày, ngứa dai dẳng, hạch to nhiều nơi. Cần làm:
++ Tìm tế bào Sézary, sinh thiết da và hạch
+- Chỉ bôi corticoid
+- Kháng nấm
+- Theo dõi tại nhà
+= Nghi Sézary.
+? Bệnh nhân HIV/AIDS đỏ da toàn thân, vảy dày, ngứa, nhiều người chăm sóc cũng ngứa. Nghĩ đến:
++ Ghẻ Na Uy
+- Vảy nến
+- Lymphoma
+- Chàm
+= Ghẻ Na Uy.
+? Bệnh nhân đỏ da toàn thân ớn lạnh dù da nóng, nhiệt độ 35,5°C về đêm. Biến chứng:
++ Hạ thân nhiệt do mất nhiệt qua da
+- Cơn sốt rét
+- Cường giáp
+- Sốc phản vệ
+= Mất nhiệt qua da.
+? Bệnh nhân đỏ da toàn thân có Na⁺ 128, K⁺ 3,1, albumin 25 g/L. Xử trí:
++ Bù dịch, điều chỉnh điện giải, dinh dưỡng tăng cường
+- Hạn chế dịch hoàn toàn
+- Chỉ bôi kem
+- Lợi tiểu liều cao
+= Hồi sức nội khoa.
+? Bệnh nhân đỏ da toàn thân sốt cao, da có loét mủ, bạch cầu 18 G/L. Bổ sung điều trị:
++ Kháng sinh phổ rộng (uống hoặc tĩnh mạch)
+- Ngưng mọi điều trị
+- Chỉ dưỡng ẩm
+- Corticoid liều cao đơn thuần
+= Có dấu hiệu nhiễm trùng.
+? Bệnh nhân đỏ da thể ướt, tiết dịch nhiều. Chăm sóc tại chỗ:
++ Băng ẩm hoặc dung dịch Burow, Castellani
+- Bôi mỡ dày lên vùng rỉ dịch
+- Tắm xà phòng mạnh
+- Phơi nắng
+= Thể ướt.
+? Người già đỏ da toàn thân nằm lâu, đột ngột khó thở, đau ngực. Nghĩ biến chứng:
++ Thuyên tắc phổi
+- Hạ đường huyết
+- Dị ứng nhẹ
+- Ngứa tăng
+= Thuyên tắc phổi.
+? Bệnh nhân đỏ da toàn thân do pemphigus lá. Điều trị đặc hiệu:
++ Prednisolon 0,5–1 mg/kg/ngày ± rituximab
+- Methotrexate cho vảy nến
+- Ngưng thuốc và chờ
+- Isotretinoin
+= Pemphigus lá.
+? Bệnh nhân đỏ da do vảy phấn đỏ nang lông. Thuốc đặc hiệu:
++ Isotretinoin hoặc methotrexate
+- Corticoid toàn thân liều cao kéo dài
+- Kháng sinh
+- Kháng virus
+= Vảy phấn đỏ nang lông.
+? Bác sĩ RHM định kê amoxicillin cho bệnh nhân từng đỏ da toàn thân sau dùng penicillin. Đúng nhất:
++ Không kê nhóm penicillin, chọn kháng sinh khác và ghi nhận dị ứng
+- Kê liều thấp thử
+- Kê kèm corticoid để phòng
+- Kê bình thường
+= Hỏi tiền sử dị ứng thuốc.
+? Bệnh nhân vảy nến đỏ da toàn thân cần thuốc toàn thân. Lựa chọn phù hợp:
++ Methotrexate, cyclosporin hoặc acitretin, thuốc sinh học
+- Corticoid toàn thân liều cao
+- Kháng sinh
+- Kháng nấm
+= Không dùng corticoid cho vảy nến.
+? Bệnh nhân đỏ da toàn thân đã làm đủ xét nghiệm mà không tìm ra nguyên nhân. Hướng xử trí:
++ Điều trị triệu chứng, theo dõi đáp ứng, tái đánh giá định kỳ
+- Dùng corticoid toàn thân liều cao kéo dài
+- Kháng sinh dài ngày
+- Hóa trị ngay
+= Nguyên phát.
+? Bệnh nhân đỏ da toàn thân than ngứa dữ dội, mất ngủ. Lựa chọn giảm ngứa phù hợp:
++ Kháng histamin H1 uống, hydroxyzine khi mất ngủ, tránh an thần kéo dài
+- Corticoid toàn thân liều cao kéo dài
+- Opioid
+- Không cần xử trí
+= Giảm ngứa.
+@nc
+? Vì sao đỏ da toàn thân được xử trí như "suy da" cấp?
++ Mất cùng lúc chức năng giữ nước, protein, nhiệt, hàng rào chống vi khuẩn
+- Vì da bị hoại tử hoàn toàn
+- Vì luôn do ung thư
+- Vì lây nhiễm cao
+= Suy cơ quan da.
+? Vì sao bệnh nhân đỏ da toàn thân có nguy cơ suy tim?
++ Tăng tưới máu da lan tỏa làm tăng cung lượng tim, nhất là ở người già có bệnh tim
+- Vì độc tố vi khuẩn
+- Vì thiếu vitamin
+- Vì thuốc bôi
+= Tăng gánh tim.
+? Vòng xoắn bệnh lý của đỏ da toàn thân là:
++ Viêm → rối loạn sừng hóa → mất hàng rào → mất điều hòa chuyển hóa
+- Nhiễm nấm → dị ứng → loét
+- Thiếu máu → hoại tử → sẹo
+- Tắc mạch → hoại tử → nhiễm trùng
+= Vòng xoắn.
+? Giảm desmosome và filaggrin trong đỏ da gây:
++ Mất liên kết tế bào sừng, bong vảy
+- Tăng sắc tố
+- Tăng tiết bã
+- Dày móng
+= Bong vảy.
+? Vì sao không dùng corticoid toàn thân cho đỏ da toàn thân do vảy nến?
++ Nguy cơ bùng phát vảy nến mủ hoặc đỏ da nặng hơn khi giảm liều
+- Vì corticoid không chống viêm
+- Vì gây nhiễm nấm ngay
+- Vì gây vú to
+= Tránh corticoid.
+? Đỏ da toàn thân nghi DRESS cần:
++ Ngưng thuốc, corticoid toàn thân ± IVIG
+- Tiếp tục thuốc
+- Chỉ kháng histamine
+- Kháng sinh đơn thuần
+= DRESS.
+? Tiên lượng đỏ da toàn thân dè dặt nhất khi do:
++ Lymphoma T hoặc phản ứng thuốc nặng (DRESS, TEN)
+- Chàm
+- Vảy phấn đỏ nhẹ
+- Phản ứng thuốc nhẹ
+= Tiên lượng dè dặt.
+? Phân loại lâm sàng 4 thể đỏ da có vai trò:
++ Định hướng nguyên nhân, cần kết hợp tiền sử, xét nghiệm, mô bệnh học
+- Chẩn đoán xác định
+- Thay thế sinh thiết
+- Quyết định kháng sinh
+= Chỉ định hướng.
+? Thể giống tinh hồng nhiệt ở trẻ nhỏ cần phân biệt với:
++ Hội chứng da phồng rộp do tụ cầu (SSSS)
+- Vảy nến thể giọt
+- Bạch biến
+- Lang ben
+= Phân biệt SSSS.
+? Đỏ da toàn thân có thể là biểu hiện cận ung thư của:
++ Ung thư phổi, tiền liệt tuyến, thực quản
+- Sâu răng
+- Viêm nướu
+- Đục thủy tinh thể
+= Cận ung thư.

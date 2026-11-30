@@ -1,0 +1,321 @@
+@cb
+? Da chiếm khoảng bao nhiêu phần trăm trọng lượng cơ thể?
++ 16%
+- 6%
+- 26%
+- 36%
+= Da là cơ quan lớn nhất, khoảng 16% trọng lượng, 1,5–2 m².
+? Diện tích da trung bình ở người trưởng thành là:
++ 1,5–2 m²
+- 0,5–1 m²
+- 3–4 m²
+- 5–6 m²
+= 1,5–2 m².
+? Ba lớp chính của da từ ngoài vào trong là:
++ Thượng bì, trung bì, hạ bì
+- Trung bì, thượng bì, hạ bì
+- Hạ bì, trung bì, thượng bì
+- Thượng bì, hạ bì, trung bì
+= Thượng bì – trung bì – hạ bì.
+? Thượng bì được nuôi dưỡng bằng cách nào?
++ Dịch mô khuếch tán từ trung bì
+- Mạch máu riêng trong thượng bì
+- Mạch bạch huyết trong lớp sừng
+- Dịch từ tuyến mồ hôi đổ vào
+= Thượng bì không có mạch máu.
+? Năm lớp thượng bì từ trong ra ngoài là:
++ Đáy – Gai – Hạt – Sáng – Sừng
+- Sừng – Sáng – Hạt – Gai – Đáy
+- Đáy – Hạt – Gai – Sáng – Sừng
+- Gai – Đáy – Hạt – Sừng – Sáng
+= Đáy – Gai – Hạt – Sáng – Sừng.
+? Lớp sáng của thượng bì chỉ có ở:
++ Lòng bàn tay, bàn chân
+- Mí mắt và môi
+- Da đầu và mặt
+- Nách và bẹn
+= Lớp sáng chỉ ở nơi da dày nhất.
+? Tế bào chiếm 90–95% tế bào thượng bì là:
++ Tế bào tạo sừng (keratinocyte)
+- Tế bào sắc tố (melanocyte)
+- Tế bào Langerhans
+- Tế bào Merkel
+= Keratinocyte 90–95%.
+? Chu kỳ thay mới của tế bào sừng khoảng:
++ 28 ngày
+- 7 ngày
+- 3 tháng
+- 1 năm
+= Khoảng 28 ngày.
+? Tế bào sắc tố (melanocyte) có nguồn gốc từ:
++ Mào thần kinh
+- Tủy xương
+- Trung bì cận trục
+- Nội bì
+= Melanocyte từ mào thần kinh.
+? Tế bào Langerhans có nguồn gốc từ:
++ Tủy xương
+- Mào thần kinh
+- Lớp đáy thượng bì
+- Mô mỡ hạ bì
+= Langerhans từ tủy xương.
+? Hạt Birbeck hình que, hình vợt tennis là đặc điểm của:
++ Tế bào Langerhans
+- Tế bào Merkel
+- Tế bào mast
+- Nguyên bào sợi
+= Hạt Birbeck ở Langerhans.
+? Tế bào Merkel có chức năng:
++ Cảm nhận xúc giác tinh tế
+- Trình diện kháng nguyên
+- Tổng hợp melanin
+- Tiết histamin
+= Phức hợp Merkel – thần kinh.
+? Enzyme khởi đầu tổng hợp melanin là:
++ Tyrosinase
+- Lipase
+- Collagenase
+- Hyaluronidase
+= Tyrosinase: tyrosine → DOPA → dopaquinone.
+? Màu da khác nhau giữa các chủng tộc chủ yếu do:
++ Số lượng, kích thước, phân bố melanosome
+- Số lượng melanocyte khác nhau
+- Độ dày lớp sừng khác nhau
+- Số lượng mạch máu trung bì
+= Không phải do số lượng melanocyte.
+? Trung bì nông (papillary dermis) có đặc điểm:
++ Có nhú bì giàu mao mạch, sợi collagen mảnh
+- Chứa bó collagen dày và tuyến mồ hôi lớn
+- Chỉ gồm tế bào mỡ
+- Không có đầu tận thần kinh
+= Trung bì nông có nhú bì.
+? Tế bào sản xuất collagen, elastin ở trung bì là:
++ Nguyên bào sợi
+- Tế bào mast
+- Tế bào mỡ
+- Tế bào Langerhans
+= Fibroblast.
+? Tế bào tiết histamin trong trung bì là:
++ Tế bào mast
+- Nguyên bào sợi
+- Tế bào Merkel
+- Tế bào sừng
+= Mast cell tiết histamin.
+? Tế bào mỡ hạ bì có đặc điểm nhân:
++ Bị đẩy lệch ra rìa
+- Nằm chính giữa
+- Không có nhân
+- Có nhiều nhân
+= Không bào mỡ lớn đẩy nhân ra rìa.
+? Tuyến mồ hôi eccrine đổ ra:
++ Trực tiếp bề mặt da
+- Vào nang lông
+- Vào tuyến bã
+- Vào mạch bạch huyết
+= Eccrine đổ trực tiếp ra da.
+? Tuyến mồ hôi apocrine tập trung ở:
++ Nách, quanh vú, hậu môn, sinh dục
+- Lòng bàn tay, bàn chân
+- Trán và mũi
+- Mí mắt
+= Apocrine: nách, quanh vú, hậu môn, sinh dục.
+? Tiểu thể cảm nhận rung động sâu, áp lực mạnh là:
++ Pacini
+- Meissner
+- Ruffini
+- Merkel
+= Pacini: rung, áp lực sâu.
+? Da tổng hợp vitamin D3 từ:
++ 7-dehydrocholesterol dưới tác dụng UVB
+- Tyrosine dưới tác dụng UVA
+- Keratin dưới tác dụng nhiệt
+- Collagen dưới tác dụng ánh sáng xanh
+= 7-dehydrocholesterol + UVB.
+? Á sừng (parakeratosis) là:
++ Tế bào sừng vẫn còn nhân khi lên lớp sừng
+- Tế bào sừng mất liên kết với nhau
+- Dịch tích tụ giữa tế bào gai
+- Thượng bì mỏng đi
+= Á sừng: còn nhân ở lớp sừng.
+? Xốp bào (spongiosis) là dấu hiệu mô học điển hình của:
++ Chàm, viêm da dị ứng
+- Vảy nến
+- Pemphigus
+- Lupus ban đỏ
+= Xốp bào: phù gian bào lớp gai → chàm.
+? Ly gai (acantholysis) gặp trong:
++ Pemphigus
+- Vảy nến
+- Chàm cấp
+- Lichen phẳng
+= Ly gai: pemphigus, Hailey-Hailey, Herpes.
+? Bọng nước dưới thượng bì điển hình gặp trong:
++ Bullous pemphigoid
+- Pemphigus vulgaris
+- Chốc
+- Chàm cấp
+= Subepidermal: bullous pemphigoid.
+? Bọng nước trên lớp đáy (suprabasal) gặp trong:
++ Pemphigus vulgaris
+- Bullous pemphigoid
+- Chốc
+- Pemphigus foliaceus
+= Suprabasal: pemphigus vulgaris, Darier.
+@vd case
+? Sinh thiết da thấy tăng sản biểu bì, mất lớp hạt, á sừng, vi áp xe Munro. Chẩn đoán phù hợp nhất:
++ Vảy nến
+- Chàm
+- Pemphigus
+- Lichen phẳng
+= Bộ dấu hiệu vảy nến.
+? Bệnh nhân có mụn nước nhỏ, dát hồng, rất ngứa; sinh thiết thấy phù gian bào lớp gai. Nghĩ đến:
++ Viêm da dạng xốp bào (chàm)
+- Vảy nến
+- Bullous pemphigoid
+- Lupus ban đỏ
+= Xốp bào → chàm.
+? Người già có bóng nước căng, khó vỡ, ngứa; sinh thiết thấy bọng dưới thượng bì nhiều bạch cầu ái toan. Chẩn đoán:
++ Bullous pemphigoid
+- Pemphigus vulgaris
+- Chốc
+- Herpes simplex
+= Bóng căng, ái toan, dưới thượng bì.
+? Bệnh nhân có sẩn dẹt màu tím, ngứa ở cổ tay; mô học thâm nhiễm lympho dải, mào răng cưa, tế bào Civatte. Chẩn đoán:
++ Lichen phẳng
+- Vảy nến
+- Chàm
+- Lupus
+= Lichen phẳng.
+? Bệnh nhân có mảng đỏ, teo da trung tâm ở vùng phơi sáng; mô học viêm mặt tiếp giáp, lắng đọng mucin. Nghĩ đến:
++ Lupus ban đỏ tại da
+- Vảy nến
+- Chàm
+- Bullous pemphigoid
+= Interface + mucin + teo → lupus.
+? Bé có mụn nước dễ vỡ thành vảy vàng quanh mũi, mô học bọng dưới lớp sừng. Nghĩ đến:
++ Chốc
+- Bullous pemphigoid
+- Pemphigus vulgaris
+- Viêm da dạng herpes
+= Bọng dưới lớp sừng: chốc.
+? Bệnh nhân có bọng nước mỏng vỡ nhanh, sinh thiết thấy ly gai trên lớp đáy. Chẩn đoán:
++ Pemphigus vulgaris
+- Bullous pemphigoid
+- Chàm cấp
+- Viêm da dạng herpes
+= Suprabasal acantholysis.
+? Người làm việc ngoài trời ít, sống ở nơi thiếu nắng, có nguy cơ thiếu vitamin nào do da không tổng hợp đủ?
++ Vitamin D
+- Vitamin C
+- Vitamin B12
+- Vitamin K
+= UVB cần cho tổng hợp vitamin D3.
+? Bệnh nhân bị dị ứng tiếp xúc, tế bào nào ở thượng bì bắt giữ và trình diện kháng nguyên?
++ Tế bào Langerhans
+- Tế bào Merkel
+- Tế bào sắc tố
+- Tế bào mỡ
+= Langerhans trình diện kháng nguyên.
+? Bệnh nhân mất cảm giác sờ nhẹ ở đầu ngón tay sau tổn thương thần kinh. Thụ thể liên quan:
++ Tiểu thể Meissner và phức hợp Merkel
+- Tiểu thể Pacini
+- Tiểu thể Ruffini
+- Tận cùng thần kinh tự do cảm nóng
+= Sờ nhẹ, nông: Meissner, Merkel.
+? Trẻ bị bỏng diện rộng mất lớp sừng. Chức năng bị ảnh hưởng nặng nhất ngay lập tức:
++ Hàng rào bảo vệ chống mất nước, vi khuẩn
+- Tổng hợp vitamin D
+- Tạo màu da
+- Cảm nhận rung động sâu
+= Lớp sừng chắn nước, vi khuẩn.
+? Một người tiếp xúc trời lạnh bị nổi da gà. Cơ chế:
++ Co cơ dựng lông
+- Giãn mạch dưới da
+- Tăng tiết mồ hôi eccrine
+- Tăng tiết bã nhờn
+= Nổi da gà do co cơ dựng lông.
+? Sinh thiết một bệnh nhân có từng tế bào sừng hóa bất thường, hoại tử riêng lẻ, ở bệnh có sẩn sừng vùng tiết bã. Thuật ngữ mô học:
++ Loạn sừng (dyskeratosis)
+- Á sừng
+- Xốp bào
+- Teo biểu bì
+= Loạn sừng: Darier, ung thư tế bào gai.
+? Người cao tuổi da mỏng, dễ rách; mô học thượng bì mỏng, mất sóng biểu bì. Thuật ngữ:
++ Teo biểu bì
+- Tăng sản biểu bì
+- Á sừng
+- Ly gai
+= Teo biểu bì: lão hóa, lupus.
+? Bệnh nhân có mùi cơ thể vùng nách tăng khi dậy thì. Tuyến liên quan:
++ Tuyến mồ hôi apocrine
+- Tuyến eccrine
+- Tuyến bã
+- Tuyến lệ
+= Apocrine tạo mùi khi vi khuẩn phân hủy.
+@nc
+? Vì sao á sừng là dấu hiệu kinh điển của bệnh tăng sinh nhanh như vảy nến?
++ Tế bào bị đẩy lên lớp sừng quá nhanh nên chưa kịp mất nhân
+- Tế bào bị tiêu hủy bởi kháng thể
+- Lớp đáy ngừng phân chia
+- Dịch phù tách các tế bào
+= Tăng sinh nhanh, chưa kịp "chín".
+? Vì sao bọng nước càng nông càng dễ vỡ?
++ Mái bọng chỉ gồm vài lớp tế bào mỏng
+- Vì dịch bọng có nhiều mủ
+- Vì không có collagen bên dưới
+- Vì nhiều mạch máu hơn
+= Bọng dưới sừng, trong biểu mô: mái mỏng.
+? Mất lớp hạt trong vảy nến có ý nghĩa:
++ Phản ánh quá trình biệt hóa sừng bị rút ngắn
+- Phản ánh nhiễm nấm
+- Phản ánh tăng melanin
+- Phản ánh xơ hóa trung bì
+= Biệt hóa bất thường.
+? Vì sao melanin quan trọng trong phòng ung thư da?
++ Hấp thu, phân tán tia UV, bảo vệ DNA trong nhân
+- Diệt vi khuẩn bề mặt
+- Tăng tổng hợp collagen
+- Làm dày lớp sừng
+= Melanin bảo vệ DNA.
+? Viêm da dạng herpes khác bullous pemphigoid trên mô học chủ yếu ở:
++ Loại bạch cầu ưu thế: đa nhân trung tính so với ái toan
+- Vị trí bọng: trong biểu mô so với dưới
+- Có ly gai hay không
+- Có á sừng hay không
+= DH: trung tính; BP: ái toan.
+? Vì sao tế bào Langerhans quan trọng trong viêm da tiếp xúc dị ứng?
++ Bắt giữ dị nguyên, di chuyển về hạch trình diện cho lympho T
+- Tiết histamin gây ngứa
+- Sản xuất collagen sửa chữa
+- Tổng hợp melanin
+= Khởi động đáp ứng miễn dịch.
+? Hạ bì được xem là cơ quan chức năng tích cực vì:
++ Tiết adipokine, tham gia chuyển hóa và miễn dịch
+- Chỉ dự trữ mỡ thụ động
+- Có lớp sừng riêng
+- Tổng hợp melanin
+= Hạ bì tiết leptin, adiponectin.
+? Đơn vị sắc tố biểu bì là:
++ Một melanocyte tiếp xúc nhiều keratinocyte qua tua gai
+- Một keratinocyte chứa nhiều melanocyte
+- Một nang lông với tuyến bã
+- Một tế bào Langerhans với lympho T
+= Melanocyte + nhiều keratinocyte.
+? Bọng nước trong lớp gai gặp trong:
++ Chàm cấp, Herpes simplex
+- Bullous pemphigoid
+- Pemphigus foliaceus
+- Porphyria cutanea tarda
+= Trong lớp gai: chàm cấp, HSV, Hailey-Hailey.
+? Pemphigus foliaceus có bọng nước ở vị trí:
++ Dưới lớp sừng
+- Trên lớp đáy
+- Dưới thượng bì
+- Trong trung bì
+= Pemphigus foliaceus: dưới lớp sừng.
+? Điều hòa thân nhiệt khi nóng chủ yếu nhờ:
++ Giãn mạch và tiết mồ hôi eccrine, điều khiển từ vùng dưới đồi
+- Co mạch và co cơ dựng lông
+- Tăng tiết bã nhờn
+- Tăng tổng hợp melanin
+= Nóng: giãn mạch, mồ hôi.

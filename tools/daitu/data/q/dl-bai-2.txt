@@ -1,0 +1,345 @@
+@cb
+? Sang thương nguyên phát là:
++ Thay đổi sớm nhất của da, chưa bị biến đổi bởi gãi hay nhiễm trùng
+- Thay đổi xuất hiện khi bệnh tiến triển do gãi
+- Sẹo sau khi tổn thương lành
+- Vết loét do nhiễm trùng thứ phát
+= Nguyên phát: biểu hiện đầu tiên.
+? Mốc kích thước chia phần lớn sang thương nguyên phát là:
++ 1 cm
+- 1 mm
+- 5 cm
+- 3 cm
+= Mốc 1 cm.
+? Dát (macule) có đặc điểm:
++ Thay đổi màu, bằng mặt da, không đổi cấu trúc
+- Nhô cao, chứa chất đặc
+- Lõm sâu tới trung bì
+- Chứa thanh dịch
+= Dát < 1 cm; > 1 cm là khoảng, đám.
+? Bạch biến là ví dụ của dát:
++ Giảm sắc tố
+- Tăng sắc tố
+- Hồng ban
+- Lắng đọng sắc tố bất thường
+= Bạch biến giảm melanin.
+? Nám, tàn nhang là ví dụ của dát:
++ Tăng sắc tố
+- Giảm sắc tố
+- Hồng ban
+- Xuất huyết
+= Tăng melanin.
+? Ấn kính đè lên dát đỏ mà không mất màu gợi ý:
++ Ban xuất huyết (hồng ban tẩm nhuận)
+- Hồng ban do giãn mạch
+- Dát giảm sắc tố
+- Sẩn phù
+= Máu đã thoát mạch.
+? Sẩn (papule) có đường kính:
++ Dưới 1 cm, chứa chất đặc
+- Trên 1 cm, chứa dịch
+- Dưới 1 cm, chứa mủ
+- Bằng mặt da
+= Sẩn < 1 cm; mảng > 1 cm.
+? Sẩn màu tím gợi ý bệnh:
++ Lichen phẳng
+- Mày đay
+- Vảy nến
+- Mụn trứng cá
+= Sẩn tím: lichen phẳng.
+? Sẩn phù (wheal) tồn tại đặc trưng trong:
++ Vài giờ, không quá 24 giờ
+- Vài tuần
+- Vài tháng
+- Suốt đời
+= Sẩn phù: mày đay, phù mạch.
+? Cục (nodule) có đặc điểm:
++ Đặc, nằm sâu ở bì – hạ bì, ≥ 1 cm
+- Chứa thanh dịch nông
+- Bằng mặt da
+- Chỉ ở lớp sừng
+= Cục phát hiện bằng sờ nắn.
+? "Gôm" là thuật ngữ dùng riêng cho:
++ Cục u hạt trong giang mai
+- Nang bã
+- Mụn cóc
+- Sẩn phù
+= Gôm giang mai.
+? Nang (cyst) khác cục ở chỗ:
++ Là túi có thành lợp biểu mô, chứa dịch hoặc chất sừng
+- Luôn nằm nông
+- Luôn chứa mủ
+- Không sờ thấy
+= Nang: nang bã.
+? Mụn nước (vesicle) có kích thước:
++ Dưới 1 cm, chứa thanh dịch
+- Trên 1 cm, chứa mủ
+- Trên 2 cm, chứa máu
+- Bằng mặt da
+= Mụn nước < 1 cm; bóng nước ≥ 1 cm.
+? Bóng nước (bulla) có kích thước:
++ Từ 1 cm trở lên
+- Dưới 1 mm
+- Dưới 5 mm
+- Không xác định
+= Bóng nước ≥ 1 cm.
+? Mụn mủ không do nhiễm trùng gặp trong:
++ Vảy nến mủ
+- Chốc
+- Nhọt
+- Viêm nang lông do tụ cầu
+= Vảy nến mủ.
+? Sùi (vegetation) điển hình gặp trong:
++ Sùi mào gà
+- Mày đay
+- Lang ben
+- Bạch biến
+= Bề mặt gai nhú.
+? Sang thương thứ phát xuất hiện do:
++ Bệnh tiến triển, gãi, nhiễm trùng
+- Biểu hiện đầu tiên của bệnh
+- Di truyền
+- Thay đổi màu đơn thuần
+= Thứ phát.
+? Mày (crust) hình thành do:
++ Dịch huyết thanh, mủ hoặc máu khô lại
+- Lớp sừng bong tróc
+- Mô xơ thay thế collagen
+- Tăng sinh mô tạo keo
+= Mày: chàm, chốc, thủy đậu.
+? Vảy (scale) là:
++ Phiến mỏng của lớp sừng bong tróc
+- Dịch khô lại
+- Mất thượng bì
+- Mô xơ
+= Vảy.
+? Vết xước khi lành:
++ Không để sẹo, có thể thay đổi sắc tố
+- Luôn để sẹo
+- Thành sẹo lồi
+- Thành teo da
+= Xước mất một phần thượng bì.
+? Vết loét khác vết trợt ở chỗ:
++ Mất tới lớp bì và để lại sẹo
+- Chỉ mất lớp sừng
+- Không bao giờ chảy máu
+- Lành không sẹo
+= Loét sâu tới bì, để sẹo.
+? Lichen hóa do:
++ Gãi nhiều trong thời gian dài
+- Nhiễm virus cấp
+- Dị ứng thuốc cấp
+- Thiếu vitamin
+= Lichen hóa: chàm mạn.
+? Sẹo lồi có đặc điểm:
++ Vượt quá ranh giới tổn thương cũ
+- Thấp hơn mặt da
+- Nổi cao trong giới hạn tổn thương
+- Không có mô xơ
+= Sẹo lồi vượt ranh giới.
+? Sẹo rỗ sau mụn trứng cá là:
++ Sẹo teo
+- Sẹo lồi
+- Sẹo quá phát
+- Lichen hóa
+= Sẹo teo thấp hơn mặt da.
+? Cứng da (sclerosis) gặp trong:
++ Xơ cứng bì
+- Mày đay
+- Chốc
+- Lang ben
+= Tăng sinh mô tạo keo.
+? Tổn thương hình bia gặp trong:
++ Hồng ban đa dạng
+- Mày đay
+- Vảy nến
+- Zona
+= Hình bia.
+? Thương tổn xếp thành chùm gặp trong:
++ Zona, herpes
+- Hiện tượng Koebner
+- Ấu trùng di chuyển ở da
+- Vảy nến mảng
+= Xếp chùm.
+? Thương tổn ngoằn ngoèo gợi ý:
++ Ấu trùng di chuyển ở da
+- Hồng ban đa dạng
+- Nấm thân
+- Chàm đồng tiền
+= Serpentiginous.
+? Phân bố theo dây thần kinh cảm giác (dermatome) gợi ý:
++ Zona
+- Lupus
+- Nấm Candida
+- Viêm nang lông
+= Zona theo dermatome.
+? Hiện tượng Koebner là:
++ Thương tổn đặc hiệu xuất hiện trên chỗ da bị chấn thương
+- Chà nhẹ da lành làm trợt da
+- Da dày có rãnh ngang dọc do gãi
+- Ban đỏ mất màu khi ấn kính
+= Phản ứng đồng dạng.
+? Dấu hiệu Nikolsky dương tính trong:
++ Pemphigus
+- Vảy nến
+- Mày đay
+- Lang ben
+= Nikolsky: pemphigus, ly thượng bì bóng nước.
+@vd case
+? Bệnh nhân có nhiều sẩn phù trung tâm nhạt, viền hồng, rất ngứa, mỗi sẩn biến mất trong vài giờ rồi mọc chỗ khác. Chẩn đoán:
++ Mày đay
+- Vảy nến
+- Lichen phẳng
+- Hồng ban đa dạng
+= Sẩn phù < 24 giờ.
+? Bệnh nhân có mảng đỏ, vảy trắng dày thành phiến lớn ở khuỷu, gối. Sang thương cơ bản:
++ Mảng có vảy
+- Mụn nước
+- Bóng nước
+- Dát giảm sắc tố
+= Vảy nến: mảng đỏ vảy trắng.
+? Trẻ có mày vàng mật ong quanh mũi, không còn thấy mụn nước. Suy ngược sang thương nguyên phát trước đó:
++ Mụn nước, bóng nước của chốc
+- Sẩn tím của lichen
+- Dát tăng sắc tố
+- Cục u hạt
+= Dùng thương tổn thứ phát suy ngược.
+? Bệnh nhân có dát đỏ ở cẳng chân, ấn kính không mất màu. Nghĩ đến:
++ Ban xuất huyết, cần tìm nguyên nhân (viêm mạch, giảm tiểu cầu)
+- Hồng ban do giãn mạch đơn thuần
+- Bạch biến
+- Lang ben
+= Hồng ban tẩm nhuận.
+? Bệnh nhân vảy nến có mảng mới xuất hiện đúng trên vết trầy xước ở đầu gối. Hiện tượng:
++ Koebner
+- Nikolsky
+- Lichen hóa
+- Auspitz
+= Koebner.
+? Bệnh nhân có mảng da dày, thẫm màu, rãnh hằn sâu ở cổ chân sau nhiều năm gãi. Thuật ngữ:
++ Lichen hóa
+- Cứng da
+- Teo da
+- Sẹo lồi
+= Lichen hóa.
+? Bệnh nhân có cụm mụn nước trên nền đỏ dọc theo một bên ngực, đau rát. Chẩn đoán:
++ Zona
+- Herpes simplex môi
+- Chàm
+- Chốc
+= Xếp chùm theo dermatome một bên.
+? Cô gái bấm lỗ tai, sau đó có khối sẹo cứng lan rộng ra ngoài vùng tổn thương. Loại sẹo:
++ Sẹo lồi
+- Sẹo quá phát
+- Sẹo teo
+- Lichen hóa
+= Vượt ranh giới.
+? Bệnh nhân có tổn thương ở nách, bẹn ẩm, đỏ, có sẩn vệ tinh. Phân bố gợi ý:
++ Nhiễm nấm Candida
+- Lupus
+- Zona
+- Viêm nang lông
+= Nếp gấp ẩm ấm.
+? Bệnh nhân có ban đỏ ở mặt, cổ, mu tay, nặng khi đi nắng. Phân bố gợi ý:
++ Lupus ban đỏ, porphyria
+- Nhiễm nấm Candida
+- Zona
+- Ghẻ
+= Vùng phơi sáng.
+? Bệnh nhân có bóng nước vỡ để lại vết trợt đỏ ẩm ở niêm mạc và da, khi lành không để sẹo. Thương tổn thứ phát là:
++ Vết trợt
+- Vết loét
+- Sẹo teo
+- Cứng da
+= Trợt lành không sẹo.
+? Người già nằm lâu có tổn thương mất da sâu tới mô dưới da ở xương cùng. Thương tổn:
++ Vết loét (loét do nằm)
+- Vết trợt
+- Vết xước
+- Vết nứt
+= Loét.
+? Bệnh nhân có nốt sâu dưới da 2 cm, sờ chắc, khó thấy bằng mắt. Sang thương:
++ Cục
+- Sẩn
+- Dát
+- Mụn nước
+= Cục ≥ 1 cm sâu.
+? Bệnh nhân có mảng hình vòng, bờ hoạt động, trung tâm lành ở thân mình, ngứa. Gợi ý:
++ Nấm thân
+- Hồng ban đa dạng
+- Zona
+- Bạch biến
+= Hình vòng: nấm thân.
+? Bệnh nhân có da cẳng tay cứng, véo da khó, mất nếp nhăn. Sang thương:
++ Cứng da
+- Teo da
+- Lichen hóa
+- Sẹo lồi
+= Xơ cứng bì.
+? Bệnh nhân có nứt dọc ở đầu ngón tay do chàm khô. Thương tổn:
++ Vết nứt
+- Vết loét
+- Vết trợt
+- Vết xước
+= Nứt do kéo căng.
+@nc
+? Vì sao tìm sang thương nguyên phát là việc quan trọng nhất khi khám da?
++ Phản ánh đúng bản chất bệnh, chưa bị biến đổi
+- Vì sang thương thứ phát không có giá trị
+- Vì nguyên phát luôn lớn hơn
+- Vì nguyên phát không bao giờ ngứa
+= Cốt lõi chẩn đoán.
+? Vì sao Nikolsky dương tính ở pemphigus?
++ Tế bào thượng bì mất liên kết ngay cả ở vùng da trông bình thường
+- Vì bóng nước dưới thượng bì
+- Vì da bị xơ cứng
+- Vì có vi áp xe Munro
+= Ly gai lan tỏa.
+? Phân biệt sẹo lồi và sẹo quá phát dựa vào:
++ Có vượt ranh giới tổn thương cũ hay không
+- Màu sắc sẹo
+- Độ ngứa
+- Thời gian xuất hiện
+= Vượt ranh giới: sẹo lồi.
+? Vì sao vết trợt không để sẹo còn vết loét để sẹo?
++ Trợt chỉ mất thượng bì có khả năng tái tạo; loét mất tới bì phải thay bằng mô xơ
+- Trợt nhỏ hơn loét
+- Trợt không nhiễm trùng
+- Loét luôn do ung thư
+= Độ sâu quyết định sẹo.
+? Teo thượng bì khác teo trung bì trên lâm sàng ở chỗ:
++ Teo thượng bì da bóng thấy mạch máu; teo trung bì bề mặt lõm xuống
+- Teo thượng bì lõm sâu
+- Teo trung bì bóng như giấy
+- Không khác
+= Phân biệt teo theo lớp.
+? Vảy có thể tiên phát hoặc thứ phát. Ví dụ vảy tiên phát là:
++ Da vảy cá
+- Chàm
+- Viêm da tiếp xúc
+- Chốc
+= Da vảy cá: vảy tiên phát.
+? Sẩn phù hình thành do cơ chế:
++ Phù khoảng kẽ do thoát huyết tương
+- Tăng sinh tế bào sừng
+- Lắng đọng melanin
+- Tăng sinh collagen
+= Phù khoảng kẽ.
+? Hiện tượng Koebner gặp trong bệnh nào?
++ Vảy nến, lichen phẳng
+- Pemphigus, pemphigoid
+- Mày đay, phù mạch
+- Lang ben, bạch biến
+= Koebner: vảy nến, lichen.
+? Phân bố theo đường Blaschko gợi ý:
++ Nevus thượng bì, incontinentia pigmenti
+- Zona
+- Lupus
+- Candida
+= Đường Blaschko.
+? Mụn nước và bóng nước khác nhau chủ yếu ở:
++ Kích thước (< 1 cm và ≥ 1 cm)
+- Loại dịch chứa
+- Vị trí trên cơ thể
+- Có ngứa hay không
+= Mốc 1 cm.

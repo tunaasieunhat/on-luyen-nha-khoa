@@ -1,0 +1,315 @@
+@cb
+? Tác nhân gây giang mai là:
++ Treponema pallidum
+- Neisseria gonorrhoeae
+- Chlamydia trachomatis
+- Haemophilus ducreyi
+= Xoắn khuẩn.
+? Thời gian sinh sản một lần của T. pallidum là:
++ 30–33 giờ
+- 30 phút
+- 3 phút
+- 3 tuần
+= Sinh sản rất chậm.
+? Ký chủ duy nhất của T. pallidum là:
++ Người
+- Chó
+- Muỗi
+- Chuột
+= Người.
+? Đặc điểm của xoắn khuẩn giang mai ngoài cơ thể là:
++ Rất yếu, sống vài giờ, xà phòng diệt trong vài phút
+- Sống nhiều năm trong đất
+- Kháng mọi chất sát khuẩn
+- Nuôi cấy dễ dàng
+= Không nuôi cấy được.
+? Giang mai sớm và lây gồm:
++ Thời kỳ I, II và tiềm ẩn sớm (trong 2 năm đầu)
+- Thời kỳ III
+- Tiềm ẩn muộn
+- Chỉ giang mai bẩm sinh muộn
+= Sớm ≤ 2 năm.
+? Thời gian ủ bệnh giang mai thời kỳ I khoảng:
++ 3–4 tuần
+- 3–4 ngày
+- 3–4 năm
+- 3–4 giờ
+= Ủ bệnh 3–4 tuần (9–90 ngày).
+? Săng giang mai có đặc điểm:
++ Vết trợt nông, đỏ thịt tươi, nền cứng, không đau
+- Loét sâu, rất đau, mủ nhiều
+- Mụn nước thành chùm
+- Sùi như súp lơ
+= Săng.
+? Vị trí săng giang mai hơn 90% là:
++ Bộ phận sinh dục
+- Môi
+- Hậu môn
+- Ngón tay
+= Sinh dục.
+? Săng giang mai "4 không" gồm:
++ Không ngứa, không đau, không mủ, không bờ gờ
+- Không đỏ, không cứng, không trợt, không hạch
+- Không lây, không sốt, không mệt, không ngứa
+- Không tự khỏi, không lan, không đau, không đỏ
+= 4 không.
+? Hạch trong giang mai thời kỳ I có đặc điểm:
++ Thành chùm, có hạch chúa, rắn, không đau, không hóa mủ
+- Đau, hóa mủ, dính
+- Toàn thân, mềm
+- Không bao giờ có hạch
+= Hạch chúa.
+? Săng giang mai tự khỏi sau:
++ 3–6 tuần, nhưng xoắn khuẩn vẫn còn
+- 1–2 ngày
+- 6 tháng
+- Không bao giờ
+= Vẫn còn nhiễm.
+? Giang mai thời kỳ II bắt đầu khoảng:
++ 6–8 tuần sau săng
+- 6–8 ngày sau săng
+- 6–8 năm sau săng
+- Ngay khi có săng
+= Thời kỳ II.
+? Đào ban giang mai có đặc điểm:
++ Dát đỏ ở lòng bàn tay, bàn chân, đối xứng, không ngứa
+- Mảng vảy trắng bạc ở khuỷu gối
+- Mụn nước rất ngứa
+- Dát trắng vảy cám
+= Đào ban.
+? Viền vảy quanh sẩn giang mai II gọi là:
++ Viền vảy Biett
+- Vân Wickham
+- Dấu Auspitz
+- Dấu Koebner
+= Biett.
+? Sẩn ướt (condylomata lata) gặp ở:
++ Vùng nóng ẩm như hậu môn, âm hộ
+- Lòng bàn chân
+- Da đầu
+- Mặt
+= Sẩn ướt.
+? Mảng niêm mạc trong giang mai II có đặc điểm:
++ Vết trợt màu trắng ở niêm mạc miệng, lưỡi, sinh dục
+- Mảng sắc tố đen
+- Loét sâu bờ tím
+- Mụn nước thành chùm
+= Mảng niêm mạc.
+? Giang mai tiềm ẩn sớm là:
++ Không triệu chứng, trong vòng 2 năm
+- Có săng
+- Có gôm
+- Có đào ban
+= Tiềm ẩn sớm.
+? Tỷ lệ giang mai không điều trị chuyển sang thời kỳ III khoảng:
++ 1/3
+- 100%
+- 1/100
+- 0%
+= Khoảng 1/3.
+? Tổn thương đặc trưng giang mai thời kỳ III ở da là:
++ Gôm giang mai
+- Săng
+- Đào ban
+- Sẩn ướt
+= Gôm.
+? Giang mai tim mạch gây:
++ Phình, hở van động mạch chủ
+- Hẹp van hai lá
+- Thông liên thất
+- Tăng huyết áp nguyên phát
+= Động mạch chủ.
+? Phương pháp trực tiếp có độ tin cậy cao nhất để thấy xoắn khuẩn là:
++ Kính hiển vi nền đen
+- Nhuộm Gram
+- Nuôi cấy
+- Soi KOH
+= Nền đen.
+? Xét nghiệm huyết thanh không đặc hiệu giang mai là:
++ RPR, VDRL
+- TPHA, TPPA
+- FTA-abs
+- Western Blot
+= Không đặc hiệu.
+? Xét nghiệm dùng để theo dõi điều trị giang mai là:
++ RPR định lượng
+- TPHA
+- FTA-abs
+- Kính hiển vi nền đen
+= RPR theo dõi.
+? TPHA sau điều trị giang mai thường:
++ Dương tính suốt đời
+- Âm tính ngay
+- Giảm hiệu giá rõ
+- Không thay đổi gì
+= Không dùng theo dõi.
+? Thuốc ưu tiên điều trị giang mai sớm là:
++ Benzathin penicillin G 2,4 triệu IU tiêm bắp liều duy nhất
+- Amoxicillin uống 7 ngày
+- Ciprofloxacin
+- Fluconazole
+= Bộ Y tế 2021.
+? Giang mai muộn dùng benzathin penicillin G:
++ 3 liều 2,4 triệu IU, cách nhau 1 tuần (tổng 7,2 triệu)
+- 1 liều 2,4 triệu
+- 10 liều mỗi ngày
+- 1 liều 7,2 triệu
+= Giang mai muộn.
+? Phụ nữ mang thai cần xét nghiệm giang mai:
++ Ngay lần khám thai đầu
+- Chỉ khi có săng
+- Sau sinh
+- Không cần
+= Ngăn giang mai bẩm sinh.
+@vd case
+? Nam 25 tuổi có vết trợt đỏ ở quy đầu, nền cứng, không đau, hạch bẹn một bên rắn không đau, 3 tuần sau quan hệ không an toàn. Chẩn đoán:
++ Giang mai thời kỳ I
+- Herpes sinh dục
+- Hạ cam mềm
+- Sùi mào gà
+= Săng + hạch chúa.
+? Bệnh nhân có dát đỏ không ngứa ở lòng bàn tay, bàn chân, rụng tóc, mảng trắng ở lưỡi. Nghĩ đến:
++ Giang mai thời kỳ II
+- Vảy nến
+- Dị ứng thuốc
+- Nấm
+= Đào ban + mảng niêm mạc.
+? Nha sĩ thấy vết trợt trắng không đau kéo dài ở lưỡi kèm ban lòng bàn tay. Thái độ đúng:
++ Mang găng, khám kỹ, chuyển xét nghiệm huyết thanh giang mai
+- Kê kháng nấm và cho về
+- Sinh thiết ngay không cần găng
+- Kết luận áp-tơ
+= Liên hệ RHM.
+? Kết quả RPR (+), TPHA (+). Kết luận:
++ Giang mai
+- Dương tính giả
+- Giang mai đã điều trị khỏi
+- Không có giang mai
+= Cả hai dương.
+? Kết quả RPR (–), TPHA (+). Kết luận:
++ Giang mai rất sớm hoặc giang mai đã điều trị
+- Dương tính giả chắc chắn
+- Giang mai thời kỳ II hoạt động
+- Lupus
+= Phối hợp kết quả.
+? Phụ nữ bị lupus có RPR (+) hiệu giá thấp, TPHA (–). Kết luận:
++ Dương tính giả, làm FTA-abs và tìm bệnh tự miễn
+- Giang mai thời kỳ II
+- Giang mai đã điều trị
+- Giang mai thần kinh
+= RPR dương giả.
+? Bệnh nhân giang mai II có RPR âm tính dù lâm sàng rất gợi ý. Nguyên nhân có thể và xử trí:
++ Hiện tượng prozone; làm lại sau 2–4 tuần hoặc pha loãng
+- Chắc chắn không phải giang mai
+- Lỗi do điều trị
+- Do dị ứng
+= Prozone.
+? Bệnh nhân giang mai sớm dị ứng penicillin. Phác đồ thay thế:
++ Doxycyclin 100 mg × 2 lần/ngày × 14 ngày
+- Amoxicillin 7 ngày
+- Benzathin penicillin
+- Không điều trị
+= Thay thế.
+? Bệnh nhân giang mai tiềm ẩn không rõ thời gian nhiễm. Phác đồ:
++ Benzathin penicillin 2,4 triệu IU × 3 mũi, cách nhau 1 tuần
+- 1 mũi 2,4 triệu
+- Azithromycin 2 g
+- Không cần điều trị
+= Không rõ thời gian = muộn.
+? Sau điều trị giang mai sớm, RPR định lượng giảm từ 1/32 xuống 1/4. Đánh giá:
++ Đáp ứng điều trị tốt
+- Thất bại
+- Tái nhiễm
+- Dương tính giả
+= Hiệu giá giảm.
+? Bệnh nhân giang mai đã điều trị, nay RPR tăng từ 1/2 lên 1/32. Nghĩ đến:
++ Thất bại điều trị hoặc tái nhiễm
+- Khỏi bệnh
+- Dương tính giả
+- Bình thường
+= Hiệu giá tăng.
+? Bệnh nhân điều trị giang mai thời kỳ I. Việc cần làm với bạn tình:
++ Khám, xét nghiệm và điều trị bạn tình hiện tại và trong vòng 1 năm
+- Không cần
+- Chỉ tư vấn
+- Chỉ điều trị nếu có triệu chứng
+= Quản lý bạn tình.
+? Người 60 tuổi có khối mềm vỡ ra chảy dịch dính như cao su ở cẳng chân, xét nghiệm giang mai dương tính. Nghĩ đến:
++ Gôm giang mai thời kỳ III
+- Áp xe vi khuẩn
+- Nấm sâu
+- Lao da
+= Gôm.
+? Bệnh nhân giang mai có nhìn mờ, thay đổi tâm thần. Nghĩ đến và cần làm:
++ Giang mai thần kinh; xét nghiệm dịch não tủy, nhập viện
+- Giang mai I; tiêm 1 mũi
+- Dị ứng; kháng histamin
+- Không liên quan
+= Thần kinh, nhập viện.
+? Bệnh nhân có sẩn trắng xám gồ cao, trợt ở hậu môn. Cần phân biệt sẩn ướt giang mai với:
++ Sùi mào gà
+- Vảy nến
+- Lang ben
+- Chốc
+= Phân biệt.
+@nc
+? Vì sao giang mai dùng benzathin penicillin tác dụng kéo dài?
++ Xoắn khuẩn sinh sản rất chậm, cần nồng độ thuốc duy trì nhiều ngày
+- Vì xoắn khuẩn kháng penicillin thường
+- Vì tiêm ít đau
+- Vì rẻ
+= Sinh sản chậm.
+? Vì sao RPR giảm khi chữa khỏi còn TPHA dương tính suốt đời?
++ RPR đo kháng thể do bệnh hoạt động; TPHA đo kháng thể nhớ xoắn khuẩn
+- RPR đặc hiệu hơn
+- TPHA đo virus
+- Không có lý do
+= Khẳng định vs theo dõi.
+? Giang mai thời kỳ II nguy hiểm cho xã hội hơn cho bản thân vì:
++ Rất nhiều xoắn khuẩn, lây nhiễm cao trong khi triệu chứng nhẹ
+- Vì tổn thương tim
+- Vì gây tử vong ngay
+- Vì không lây
+= Lây cao.
+? RPR âm tính 3 tháng sau khi có săng có ý nghĩa:
++ Loại trừ giang mai
+- Giang mai tiềm ẩn muộn
+- Giang mai thần kinh
+- Prozone
+= Loại trừ.
+? Giang mai tiềm ẩn muộn vẫn có thể lây qua đường:
++ Mẹ sang con
+- Tình dục là chủ yếu
+- Không khí
+- Muỗi
+= Lây dọc.
+? Giang mai thần kinh có thể xảy ra ở:
++ Bất kỳ giai đoạn nào
+- Chỉ thời kỳ III
+- Chỉ thời kỳ I
+- Chỉ bẩm sinh
+= Bất kỳ giai đoạn.
+? Chẩn đoán xác định giang mai theo huyết thanh cần:
++ Dương tính 1 xét nghiệm đặc hiệu và 1 không đặc hiệu
+- Chỉ 1 RPR dương
+- Chỉ lâm sàng
+- 2 RPR dương
+= Phối hợp.
+? Bốn giai đoạn của gôm giang mai theo thứ tự là:
++ Cục dưới da → to mềm → vỡ chảy dịch tạo loét → thành sẹo
+- Loét → cục → sẹo → mềm
+- Sẹo → loét → cục → mềm
+- Mềm → cục → sẹo → loét
+= Gôm.
+? Vì sao săng giang mai dễ bị bỏ qua?
++ Không đau, không ngứa, tự khỏi sau vài tuần
+- Vì ở vị trí khó thấy
+- Vì rất nhỏ
+- Vì không lây
+= "4 không".
+? Azithromycin 2 g liều duy nhất trong phác đồ thay thế dùng cho:
++ Giang mai sớm khi dị ứng penicillin hoặc không có procain penicillin
+- Giang mai muộn
+- Giang mai thần kinh
+- Giang mai bẩm sinh
+= Thay thế giang mai sớm.

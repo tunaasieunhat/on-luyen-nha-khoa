@@ -1,0 +1,309 @@
+@cb
+? Viêm da cơ địa có đặc điểm:
++ Viêm mạn tính, khởi phát sớm, tái đi tái lại
+- Cấp tính, chỉ gặp ở người già
+- Do nấm, lây qua tiếp xúc
+- Chỉ xuất hiện một lần trong đời
+= VDCĐ mạn tính, khởi phát sớm.
+? Tỷ lệ VDCĐ cao nhất ở lứa tuổi:
++ 3 tháng – 5 tuổi
+- 15–20 tuổi
+- 40–60 tuổi
+- Trên 70 tuổi
+= Cao nhất ở trẻ nhỏ.
+? "Hành trình cơ địa" là chuỗi bệnh gồm:
++ VDCĐ, hen suyễn, viêm mũi dị ứng
+- Vảy nến, viêm khớp, bệnh tim
+- Chốc, nhọt, viêm quầng
+- Lupus, xơ cứng bì, viêm cơ
+= Atopic march.
+? Tỷ lệ bệnh nhân VDCĐ có tiền sử gia đình dị ứng là khoảng:
++ 70%
+- 7%
+- 20%
+- 100%
+= ~70%.
+? Gen được nghiên cứu rõ nhất trong VDCĐ là:
++ Filaggrin (FLG)
+- HLA-Cw6
+- STK11
+- APC
+= Đột biến FLG.
+? Mất chức năng filaggrin gây:
++ Tăng mất nước qua biểu bì, giảm giữ ẩm
+- Tăng tổng hợp melanin
+- Tăng sinh tế bào sừng như vảy nến
+- Tăng tiết bã nhờn
+= Tăng TEWL.
+? Trục miễn dịch chính của VDCĐ là:
++ Th2 (IL-4, IL-13, IL-31)
+- Th17 (IL-17)
+- Th1 đơn thuần
+- IgA
+= Th2 ưu thế.
+? Cytokine gây ngứa trong VDCĐ là:
++ IL-31
+- IL-17
+- IL-2
+- TNF-α
+= IL-31 gây ngứa.
+? Triệu chứng nổi bật nhất của VDCĐ là:
++ Ngứa dai dẳng, nặng hơn về đêm
+- Đau rát không ngứa
+- Sốt cao
+- Rụng tóc
+= Ngứa.
+? VDCĐ giai đoạn cấp có biểu hiện:
++ Hồng ban, mụn nước nhỏ, rịn dịch
+- Da dày, lichen hóa
+- Mảng vảy trắng bạc
+- Sẩn tím đa giác
+= Cấp: mụn nước, rịn dịch.
+? Mô học VDCĐ cấp là:
++ Xốp bào
+- Vi áp xe Munro
+- Ly gai trên lớp đáy
+- Bọng dưới thượng bì
+= Xốp bào.
+? VDCĐ mạn tính có biểu hiện:
++ Dày da, lichen hóa, khô nứt
+- Mụn nước rịn dịch
+- Bọng nước căng
+- Dát trắng
+= Mạn: lichen hóa.
+? Vị trí VDCĐ ở nhũ nhi thường là:
++ Má, trán, da đầu, chừa vùng tã
+- Nếp khuỷu, khoeo
+- Bàn tay người lớn
+- Vùng tã là chủ yếu
+= Nhũ nhi: mặt, chừa vùng tã.
+? Vị trí VDCĐ ở trẻ 2–12 tuổi thường là:
++ Nếp gấp khuỷu, khoeo
+- Má và trán
+- Vùng tã
+- Lòng bàn chân
+= Trẻ em: nếp gấp.
+? Dấu Dennie-Morgan là:
++ Nếp gấp dưới mi mắt
+- Quầng thâm quanh mắt
+- Dày đường chỉ tay
+- Mảng giảm sắc tố
+= Nếp Dennie-Morgan.
+? Pityriasis alba là:
++ Mảng giảm sắc tố nhẹ sau viêm
+- Mảng vảy trắng bạc
+- Nếp gấp mi mắt
+- Sẩn nang lông
+= Pityriasis alba.
+? Chẩn đoán VDCĐ chủ yếu dựa vào:
++ Lâm sàng (hình thái, phân bố, tiền sử, diễn tiến)
+- Xét nghiệm IgE đặc hiệu
+- Sinh thiết bắt buộc
+- Cấy vi khuẩn
+= Chưa có xét nghiệm đặc hiệu.
+? Tiêu chuẩn Hanifin & Rajka yêu cầu:
++ ≥ 3 tiêu chuẩn chính và ≥ 3 tiêu chuẩn phụ
+- 1 chính và 1 phụ
+- 4 chính và 10 phụ
+- Chỉ cần IgE tăng
+= ≥ 3 chính + ≥ 3 phụ.
+? Câu nhớ 4 tiêu chuẩn chính "Ngứa – Hình – Họ – Hay tái" thì "Họ" là:
++ Tiền sử bản thân hoặc gia đình dị ứng
+- Họ tên bệnh nhân
+- Ho kéo dài
+- Họng viêm
+= Tiền sử dị ứng.
+? Bước trung tâm ở mọi giai đoạn điều trị VDCĐ là:
++ Dưỡng ẩm
+- Kháng sinh
+- Corticoid uống
+- Kháng nấm
+= Dưỡng ẩm.
+? Thời điểm bôi dưỡng ẩm tốt nhất là:
++ Trong 3 phút sau khi tắm
+- Trước khi tắm 1 giờ
+- Chỉ khi da ngứa
+- Một lần mỗi tuần
+= Sau tắm 3 phút.
+? Thời gian tắm phù hợp cho bệnh nhân VDCĐ:
++ Dưới 10 phút, nước ấm
+- Trên 30 phút, nước nóng
+- Không được tắm
+- Tắm bằng xà phòng kiềm
+= Tắm nhanh, nước ấm.
+? Thuốc thay corticoid ở vùng mặt, mí mắt, nếp gấp là:
++ Tacrolimus, pimecrolimus
+- Clobetasol
+- Methotrexate
+- Acitretin
+= Ức chế calcineurin không gây teo da.
+? Dupilumab có cơ chế:
++ Kháng IL-4Rα, ức chế IL-4 và IL-13
+- Kháng IL-17
+- Kháng TNF-α
+- Ức chế calcineurin
+= Dupilumab chặn trục Th2.
+? Biến chứng nhiễm virus nguy hiểm của VDCĐ là:
++ Eczema herpeticum
+- Zona thần kinh
+- Sởi
+- Quai bị
+= HSV lan tỏa.
+? Vi khuẩn thường bội nhiễm trong VDCĐ là:
++ Tụ cầu vàng (S. aureus)
+- Lậu cầu
+- Trực khuẩn lao
+- Xoắn khuẩn giang mai
+= S. aureus.
+@vd case
+? Bé 6 tháng có mảng đỏ, mụn nước rịn dịch ở má, trán, rất ngứa, vùng tã bình thường, mẹ bị hen. Chẩn đoán:
++ Viêm da cơ địa
+- Viêm da tã lót
+- Vảy nến
+- Ghẻ
+= Nhũ nhi, mặt, chừa tã.
+? Trẻ 7 tuổi ngứa, da dày lichen hóa ở nếp khuỷu, khoeo, da khô, có nếp Dennie-Morgan. Chẩn đoán:
++ Viêm da cơ địa
+- Vảy nến
+- Nấm da
+- Lupus
+= VDCĐ trẻ em.
+? Trẻ VDCĐ ngứa nhiều về đêm, mất ngủ. Thuốc hỗ trợ phù hợp buổi tối:
++ Kháng histamin H1 an thần (hydroxyzine)
+- Kháng sinh uống
+- Methotrexate
+- Kháng nấm
+= Kháng H1 an thần ban đêm.
+? Trẻ VDCĐ đột ngột nổi nhiều mụn nước lõm giữa, lan nhanh ở mặt, đau, sốt. Xử trí:
++ Nghĩ eczema herpeticum, chuyển điều trị kháng virus khẩn
+- Tăng corticoid bôi
+- Kháng histamine tại nhà
+- Theo dõi 1 tuần
+= Eczema herpeticum nguy hiểm.
+? Bệnh nhân VDCĐ có mảng rỉ dịch vàng, đóng mày vàng lan rộng, sốt nhẹ. Xử trí:
++ Kháng sinh uống (cephalexin, cloxacillin)
+- Chỉ dưỡng ẩm
+- Corticoid toàn thân liều cao
+- Kháng virus
+= Bội nhiễm lan rộng.
+? Phụ huynh bôi corticoid mạnh lên mặt trẻ VDCĐ nhiều tháng. Nguy cơ:
++ Teo da, giãn mạch, mất sắc tố
+- Tăng sinh tóc
+- Không có nguy cơ
+- Dày da
+= Tránh corticoid lâu ở mặt.
+? Bệnh nhân VDCĐ có tổn thương mí mắt kéo dài. Thuốc bôi phù hợp duy trì:
++ Tacrolimus/pimecrolimus
+- Clobetasol hằng ngày
+- Acid salicylic
+- Calcipotriol
+= Vùng nhạy cảm.
+? Bệnh nhân hỏi có nên tắm bằng xà phòng diệt khuẩn hằng ngày. Tư vấn:
++ Không dùng xà phòng kiềm; dùng sữa tắm dịu nhẹ pH trung tính, tắm nhanh
+- Nên dùng xà phòng kiềm mạnh
+- Tắm nước nóng lâu
+- Không tắm
+= Bảo vệ hàng rào da.
+? Người lớn VDCĐ nặng, không đáp ứng thuốc bôi. Lựa chọn hiện đại hiệu quả:
++ Dupilumab tiêm dưới da
+- Corticoid uống kéo dài
+- Kháng nấm
+- Chỉ dùng kháng histamine
+= Dupilumab.
+? Bệnh nhân có ngứa dữ dội về đêm, sẩn ở kẽ ngón tay, cổ tay, người nhà cũng ngứa. Cần phân biệt VDCĐ với:
++ Ghẻ
+- Vảy nến
+- Lupus
+- Lang ben
+= Ghẻ: hang ghẻ, lây.
+? Trẻ có tổn thương quanh miệng, hậu môn, đầu chi kèm tiêu chảy, không đáp ứng điều trị VDCĐ. Nghĩ đến:
++ Thiếu kẽm (acrodermatitis enteropathica)
+- Viêm da tiết bã
+- Vảy nến
+- Chàm đồng tiền
+= Thiếu kẽm.
+? Người lớn có mảng đỏ ngứa tiến triển chậm, không đáp ứng mọi điều trị chàm thông thường. Cần:
++ Sinh thiết loại trừ lymphoma tế bào T
+- Tăng corticoid mạnh
+- Dừng điều trị
+- Kháng nấm
+= Lymphoma da.
+? Bệnh nhân VDCĐ người lớn có chàm vùng đầu cổ nặng dần. Tác nhân nấm men có thể liên quan:
++ Malassezia
+- Candida bắt buộc
+- Aspergillus
+- Histoplasma
+= Malassezia.
+? Bệnh nhân VDCĐ đang điều trị cyclosporin. Cần theo dõi:
++ Chức năng thận và huyết áp
+- Thị lực
+- Đường huyết đơn thuần
+- Chức năng phổi
+= Cyclosporin.
+? Bác sĩ RHM khám trẻ VDCĐ thấy mụn rộp lan quanh môi kèm sốt. Hành động đúng:
++ Hoãn thủ thuật không cấp, chuyển điều trị kháng virus khẩn
+- Làm răng bình thường
+- Bôi corticoid
+- Kê kháng sinh rồi làm răng
+= Eczema herpeticum.
+@nc
+? Vì sao dưỡng ẩm là nền tảng điều trị VDCĐ?
++ Phục hồi hàng rào da bị khiếm khuyết, giảm mất nước và xâm nhập dị nguyên
+- Vì dưỡng ẩm diệt vi khuẩn
+- Vì dưỡng ẩm ức chế Th17
+- Vì dưỡng ẩm thay thế corticoid
+= "Trát lại bức tường".
+? Vì sao bệnh nhân VDCĐ dễ bị eczema herpeticum?
++ Đáp ứng interferon với virus yếu và hàng rào da tổn thương
+- Vì dùng kháng sinh nhiều
+- Vì thiếu vitamin C
+- Vì có nhiều melanin
+= Giảm interferon α/β.
+? VDCĐ khác vảy nến về trục miễn dịch chính:
++ VDCĐ Th2; vảy nến Th17
+- VDCĐ Th17; vảy nến Th2
+- Cả hai đều Th2
+- Cả hai đều Th1
+= Phân biệt trục miễn dịch.
+? Ở giai đoạn mạn VDCĐ, IL-17 và IL-22 góp phần:
++ Ức chế biệt hóa tế bào sừng, giảm filaggrin, da dày
+- Gây mụn nước cấp
+- Gây giảm IgE
+- Gây lành da
+= Th17, Th22 ở giai đoạn mạn.
+? Vì sao vùng tã thường không bị tổn thương ở nhũ nhi VDCĐ?
++ Vùng tã luôn ẩm, ít mất nước qua da
+- Vì không có tế bào miễn dịch
+- Vì được bôi thuốc thường xuyên
+- Vì da vùng tã dày hơn
+= Điểm phân biệt.
+? Cảm ứng dị ứng qua da (epicutaneous sensitization) giải thích:
++ Hàng rào da hỏng cho dị nguyên xâm nhập, góp phần hành trình cơ địa
+- Dị ứng chỉ qua đường tiêu hóa
+- Da không liên quan dị ứng
+- VDCĐ do nhiễm nấm
+= Mất hàng rào → mẫn cảm.
+? Đột biến SPINK5 ảnh hưởng hàng rào da qua:
++ Giảm chất ức chế protease LEKTI, tăng phân hủy lớp sừng
+- Tăng filaggrin
+- Tăng ceramide
+- Giảm protease
+= SPINK5 – LEKTI.
+? Tắm natri hypochlorite loãng (bleach bath) nhằm:
++ Giảm tụ cầu vàng trên da
+- Làm trắng da
+- Tăng IgE
+- Diệt nấm Malassezia chọn lọc
+= Giảm S. aureus.
+? Vì sao kháng histamin không an thần ít hiệu quả trong ngứa VDCĐ?
++ Ngứa VDCĐ chủ yếu do IL-31 và cơ chế khác, không chỉ histamine
+- Vì thuốc không hấp thu
+- Vì thuốc gây ngứa thêm
+- Vì liều quá thấp
+= Ngứa không chỉ do histamine.
+? Biến chứng mắt có thể gặp ở VDCĐ là:
++ Giác mạc hình chóp, đục thủy tinh thể dưới bao trước
+- Glaucoma góc mở bắt buộc
+- Bong võng mạc
+- Lồi mắt
+= Keratoconus, đục bao trước.

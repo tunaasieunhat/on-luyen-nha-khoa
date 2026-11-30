@@ -1,0 +1,321 @@
+@cb
+? Vảy nến là bệnh da có đặc điểm:
++ Mạn tính, viêm và tăng sinh thượng bì, hay tái phát
+- Cấp tính, tự khỏi hẳn sau 2 tuần
+- Do nấm, lây qua tiếp xúc
+- Do vi khuẩn, chữa khỏi bằng kháng sinh
+= Vảy nến mạn tính, tái phát theo đợt.
+? Tỷ lệ bệnh nhân vảy nến có người thân mắc bệnh là:
++ 30–50%
+- 1–2%
+- 80–90%
+- 5–10%
+= 30–50% có tiền sử gia đình.
+? Yếu tố di truyền nguy cơ mạnh nhất của vảy nến là:
++ HLA-Cw6
+- HLA-B27
+- HLA-B51
+- HLA-DR4
+= HLA-Cw6, vùng PSORS1 trên 6p21.
+? Trục miễn dịch trung tâm của vảy nến là:
++ IL-23 / Th17 / IL-17
+- IgE / dưỡng bào / histamine
+- IL-4 / Th2 / IgE
+- Bổ thể / IgG / màng đáy
+= Đích của thuốc sinh học.
+? Vảy nến thể giọt thường khởi phát sau:
++ Viêm họng do liên cầu tan huyết β nhóm A
+- Nhiễm nấm Candida
+- Nhiễm virus HPV
+- Dùng kháng sinh penicillin
+= Thể giọt sau nhiễm liên cầu.
+? Thuốc có thể khởi phát hoặc làm nặng vảy nến là:
++ Lithium, beta-blocker
+- Paracetamol, vitamin C
+- Penicillin, amoxicillin
+- Nystatin, clotrimazole
+= Lithium, chống sốt rét, beta-blocker, ngưng corticoid đột ngột.
+? Vì sao không dùng corticoid toàn thân cho vảy nến thông thường?
++ Ngưng thuốc có thể bùng phát nặng, chuyển thể mủ hoặc đỏ da toàn thân
+- Vì corticoid không có tác dụng chống viêm
+- Vì corticoid gây nhiễm nấm da
+- Vì corticoid quá rẻ
+= Nguy cơ bùng phát khi ngưng.
+? Sang thương cơ bản của vảy nến là:
++ Mảng hồng ban giới hạn rõ, phủ vảy trắng bạc
+- Mụn nước thành chùm
+- Sẩn tím đa giác
+- Dát giảm sắc tố
+= Mảng đỏ vảy trắng bạc.
+? Vị trí thường gặp của vảy nến thể mảng là:
++ Da đầu, khuỷu, gối, thắt lưng
+- Lòng bàn tay và mặt
+- Nách và bẹn
+- Môi và niêm mạc miệng
+= Vùng tỳ đè.
+? Thứ tự 3 dấu hiệu của nghiệm pháp Brocq là:
++ Vết đèn cầy → màng bong → dấu Auspitz
+- Dấu Auspitz → màng bong → vết đèn cầy
+- Màng bong → vết đèn cầy → dấu Auspitz
+- Vết đèn cầy → dấu Auspitz → màng bong
+= "Sáp – Màng – Máu".
+? Dấu Auspitz là:
++ Chấm xuất huyết nhỏ khi bóc màng do vỡ mao mạch nhú bì
+- Vảy bong như sáp nến
+- Lớp màng mỏng bóng ẩm
+- Mụn mủ vô khuẩn
+= Giọt sương máu.
+? Tổn thương móng thường gặp nhất trong vảy nến là:
++ Rỗ móng
+- Móng dày do nấm
+- Móng mất hoàn toàn
+- Móng đổi màu xanh
+= Rỗ móng (pitting).
+? Tỷ lệ tổn thương móng trong vảy nến là:
++ 30–50%
+- 1–5%
+- 80–90%
+- 100%
+= 30–50%.
+? Viêm khớp vảy nến điển hình là:
++ Viêm khớp ngoại biên không đối xứng
+- Viêm khớp đối xứng hai bàn tay luôn kèm RF dương
+- Chỉ viêm khớp gối
+- Không bao giờ ảnh hưởng ngón tay
+= Không đối xứng, ngón xúc xích.
+? "Ngón xúc xích" (dactylitis) là:
++ Viêm toàn bộ một ngón tay/chân
+- Biến dạng móng
+- Mụn mủ ở ngón
+- Nứt nẻ đầu ngón
+= Dactylitis.
+? Thể vảy nến thường gặp nhất là:
++ Thể mảng (80–90%)
+- Thể giọt
+- Thể mủ
+- Thể đỏ da toàn thân
+= Thể mảng.
+? Vảy nến thể đảo ngược có đặc điểm:
++ Ở nếp kẽ, đỏ da, ít vảy
+- Ở khuỷu gối, vảy dày
+- Bọng mủ toàn thân
+- Hình giọt nước rải rác
+= Inverse: nách, bẹn, dưới vú.
+? Vảy nến thể mủ toàn thân còn gọi là:
++ Von Zumbusch
+- Koebner
+- Auspitz
+- Brocq
+= Von Zumbusch: sốt, mất nước.
+? Vảy nến thể đỏ da toàn thân khi đỏ da trên:
++ 90% diện tích
+- 10% diện tích
+- 30% diện tích
+- 50% diện tích
+= > 90%.
+? Vảy nến mức độ nặng theo BSA là:
++ Trên 30% diện tích da
+- Dưới 10%
+- 10–20%
+- Dưới 5%
+= Nặng > 30% hoặc PASI ≥ 20.
+? Vảy nến mức độ nhẹ theo PASI là:
++ PASI dưới 10
+- PASI 10–20
+- PASI trên 20
+- PASI trên 50
+= Nhẹ: < 10.
+? Vi áp xe Munro là:
++ Bạch cầu đa nhân trung tính tập trung trong lớp sừng
+- Ổ lympho trong trung bì
+- Nang chứa chất sừng
+- Ổ bạch cầu ái toan dưới thượng bì
+= Vi áp xe Munro.
+? Liều calcipotriol tối đa mỗi tuần là:
++ 100 g/tuần
+- 10 g/tuần
+- 500 g/tuần
+- 1 kg/tuần
+= Quá liều gây tăng calci máu.
+? Tác dụng phụ của corticoid bôi kéo dài là:
++ Teo da, giãn mạch
+- Tăng sắc tố toàn thân
+- Rụng tóc toàn bộ
+- Sỏi thận
+= Teo da, giãn mạch.
+? Acid salicylic trong điều trị vảy nến có tác dụng:
++ Làm bong vảy, giúp thuốc khác thấm tốt hơn
+- Diệt nấm
+- Ức chế IL-17
+- Ức chế calcineurin
+= Bong vảy.
+? Liều methotrexate điều trị vảy nến là:
++ 7,5–25 mg/tuần, kèm acid folic
+- 7,5–25 mg/ngày
+- 1 g/tuần
+- 0,5 mg/tháng
+= Methotrexate mỗi tuần.
+? Cyclosporin A tác dụng qua:
++ Ức chế calcineurin, ức chế tế bào T
+- Ức chế tổng hợp DNA
+- Bình thường hóa biệt hóa tế bào sừng
+- Ức chế TNF-α trực tiếp
+= Cyclosporin.
+? Acitretin chống chỉ định tuyệt đối ở:
++ Phụ nữ có thai
+- Người cao tuổi
+- Nam giới
+- Người béo phì
+= Retinoid gây quái thai.
+@vd case
+? Thiếu niên 15 tuổi, 2 tuần sau viêm họng, đột ngột nổi nhiều sẩn đỏ nhỏ hình giọt nước có vảy rải rác thân mình. Chẩn đoán và xét nghiệm hữu ích:
++ Vảy nến thể giọt; ASLO
+- Giang mai thứ phát; chỉ cần quan sát
+- Lang ben; soi KOH
+- Thủy đậu; xét nghiệm virus
+= Thể giọt sau liên cầu.
+? Bệnh nhân có mảng đỏ vảy ở da đầu; cạo thấy vảy trắng như sáp, màng bóng ẩm rồi chấm máu. Chẩn đoán:
++ Vảy nến
+- Viêm da tiết bã
+- Nấm da đầu
+- Chàm
+= Brocq dương tính.
+? Bệnh nhân có mảng đỏ da đầu, vảy mềm, vàng, nhờn, không có dấu Auspitz. Nghĩ đến:
++ Viêm da tiết bã
+- Vảy nến
+- Lupus
+- Giang mai thứ phát
+= Vảy mềm vàng nhờn.
+? Bệnh nhân có mảng hình vòng cung, bờ viêm rõ, rất ngứa; soi KOH thấy sợi nấm. Chẩn đoán:
++ Nấm da
+- Vảy nến
+- Chàm mạn
+- Lupus
+= Nấm da.
+? Bệnh nhân có sẩn đỏ không ngứa ở lòng bàn tay, bàn chân, hạch to. Cần làm để phân biệt với vảy nến:
++ Test huyết thanh giang mai
+- Soi KOH
+- Nghiệm pháp Brocq
+- ASLO
+= Giang mai thứ phát.
+? Bệnh nhân vảy nến đang dùng corticoid uống do tự mua, tự ngưng, sau đó nổi nhiều mụn mủ trên nền đỏ khắp người, sốt. Nghĩ đến:
++ Vảy nến thể mủ do ngưng corticoid toàn thân
+- Chốc lan tỏa
+- Thủy đậu
+- Dị ứng thuốc nhẹ
+= Bùng phát thể mủ.
+? Bệnh nhân vảy nến thể mủ hỏi có cần kháng sinh không. Giải thích:
++ Mủ vô khuẩn do bạch cầu trung tính, kháng sinh không chữa được bệnh
+- Bắt buộc kháng sinh liều cao
+- Mủ do tụ cầu, cần cấy
+- Mủ do nấm
+= Mủ vô khuẩn.
+? Bệnh nhân có vảy nến mảng ở khuỷu, gối khoảng 5% diện tích. Điều trị phù hợp:
++ Thuốc bôi (corticoid, calcipotriol)
+- Thuốc sinh học ngay
+- Corticoid toàn thân
+- Kháng sinh
+= Nhẹ: thuốc bôi.
+? Bệnh nhân vảy nến lan rộng 40% diện tích kèm viêm khớp. Hướng điều trị:
++ Thuốc toàn thân (methotrexate, sinh học…)
+- Chỉ bôi acid salicylic
+- Kháng nấm
+- Không cần điều trị
+= Nặng, có khớp: toàn thân.
+? Phụ nữ 28 tuổi muốn có con, vảy nến nặng. Thuốc phải tránh:
++ Acitretin và methotrexate
+- Thuốc bôi dưỡng ẩm
+- Corticoid bôi ngắn ngày
+- Quang trị liệu UVB có kiểm soát
+= Thuốc gây quái thai.
+? Bệnh nhân dùng methotrexate cho vảy nến đến khám răng vì loét miệng. Nguyên nhân cần nghĩ:
++ Tác dụng phụ của methotrexate (thiếu folate, ức chế tủy)
+- Áp-tơ đơn thuần không liên quan
+- Nấm Candida chắc chắn
+- Sâu răng
+= Methotrexate gây loét miệng.
+? Bệnh nhân dùng acitretin than khô môi nứt nẻ. Giải thích:
++ Tác dụng phụ thường gặp của retinoid
+- Do thiếu vitamin C
+- Do nhiễm nấm
+- Do dị ứng kem đánh răng
+= Acitretin gây khô môi.
+? Bệnh nhân dùng cyclosporin cho vảy nến, đo huyết áp 160/95. Liên quan:
++ Tác dụng phụ tăng huyết áp của cyclosporin
+- Do vảy nến
+- Do methotrexate
+- Do calcipotriol
+= Cyclosporin: tăng huyết áp, độc thận.
+? Trước khi bắt đầu thuốc sinh học cho vảy nến, cần tầm soát:
++ Lao, viêm gan virus, HIV
+- Sâu răng
+- Dị ứng phấn hoa
+- Thị lực
+= Tăng nguy cơ nhiễm trùng.
+? Bệnh nhân vảy nến móng có tách móng từ rìa xa và đổi màu vàng. Cần làm để loại trừ:
++ Cấy nấm
+- ASLO
+- ANA
+- Test huyết thanh giang mai
+= Phân biệt nấm móng.
+@nc
+? Vì sao vảy nến tạo vảy trắng dày và á sừng?
++ Tế bào sừng tăng sinh quá nhanh, lên bề mặt khi chưa kịp chín
+- Do nấm phá hủy lớp sừng
+- Do mất melanin
+- Do lắng đọng mỡ
+= Tăng sinh nhanh.
+? Dấu Auspitz xuất hiện vì:
++ Mao mạch giãn trong nhú bì nằm sát bề mặt do thượng bì phía trên mỏng
+- Do giảm tiểu cầu
+- Do viêm mạch hoại tử
+- Do nhiễm khuẩn
+= Mao mạch nhú bì.
+? Thuốc sinh học secukinumab ức chế:
++ IL-17
+- TNF-α
+- IL-4
+- IgE
+= Secukinumab kháng IL-17.
+? Vì sao vảy nến thể đỏ da toàn thân nguy hiểm?
++ Mất nước, rối loạn điện giải, nhiễm trùng, rối loạn thân nhiệt
+- Vì gây ung thư ngay
+- Vì lây lan cho người khác
+- Vì gây mù
+= Mất chức năng hàng rào da.
+? Vì sao quang trị liệu cần giới hạn thời gian?
++ Dùng kéo dài tăng lão hóa và nguy cơ ung thư da
+- Vì không hiệu quả
+- Vì gây tăng huyết áp
+- Vì gây độc thận
+= Tác dụng phụ dài hạn.
+? Bệnh nhân vảy nến có hội chứng chuyển hóa đi kèm. Ý nghĩa:
++ Bệnh nặng hơn, đáp ứng điều trị kém hơn, tăng nguy cơ tim mạch
+- Bệnh nhẹ hơn
+- Không ảnh hưởng
+- Bệnh tự khỏi
+= Hội chứng chuyển hóa.
+? Acid folic dùng kèm methotrexate nhằm:
++ Giảm tác dụng phụ như loét miệng, ức chế tủy
+- Tăng tác dụng diệt khuẩn
+- Giảm calci máu
+- Tăng hấp thu calcipotriol
+= Acid folic giảm độc tính.
+? Bôi acid salicylic lan rộng có thể gây:
++ Ngộ độc salicylat
+- Tăng calci máu
+- Teo da toàn thân
+- Nhiễm nấm
+= Hấp thu toàn thân.
+? Phân biệt viêm khớp vảy nến với viêm cột sống dính khớp:
++ Viêm cột sống dính khớp thường HLA-B27 dương, tổn thương trục ưu thế
+- Viêm khớp vảy nến luôn RF dương
+- Viêm cột sống dính khớp có rỗ móng
+- Không phân biệt được
+= Phân biệt viêm khớp.
+? Lý do điều trị vảy nến hướng tới "kéo dài lui bệnh" thay vì "chữa khỏi":
++ Bệnh mạn tính có nền tảng di truyền – miễn dịch, chưa chữa khỏi hẳn
+- Vì thuốc quá đắt
+- Vì bệnh tự khỏi
+- Vì bệnh do nấm
+= Mạn tính.

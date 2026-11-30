@@ -1,0 +1,309 @@
+@cb
+? Tác nhân gây bệnh ghẻ là:
++ Sarcoptes scabiei hominis
+- Demodex folliculorum
+- Pediculus humanus
+- Trichophyton rubrum
+= Cái ghẻ.
+? Số ca ghẻ trên thế giới mỗi năm khoảng:
++ 300 triệu
+- 3 triệu
+- 30 nghìn
+- 3 tỷ
+= ~300 triệu ca/năm.
+? Cái ghẻ đào hang ở:
++ Thượng bì, không sâu quá lớp gai
+- Trung bì sâu
+- Hạ bì
+- Mạch máu
+= Hang trong thượng bì.
+? Kích thước cái ghẻ khoảng:
++ 0,3–0,35 mm
+- 3–5 mm
+- 1 cm
+- 0,01 mm
+= Mắt thường khó thấy.
+? Cái ghẻ trưởng thành có số chân là:
++ 8 chân
+- 6 chân
+- 10 chân
+- 4 chân
+= 8 chân; ấu trùng 6 chân.
+? Ghẻ cái sống trên da người khoảng:
++ 4–6 tuần
+- 4–6 ngày
+- 4–6 tháng
+- 1 năm
+= 4–6 tuần, đẻ 1–5 trứng/ngày.
+? Trứng ghẻ nở sau:
++ 3–7 ngày
+- 1 giờ
+- 30 ngày
+- 3 tháng
+= 3–7 ngày.
+? Rời khỏi người, cái ghẻ chết sau:
++ 3–5 ngày
+- 3–5 giờ
+- 1 tháng
+- 1 năm
+= 3–5 ngày.
+? Ngứa về đêm trong ghẻ do:
++ Ghẻ đào hang về đêm và phản ứng dị ứng với chất thải của ghẻ
+- Nấm phát triển ban đêm
+- Nhiệt độ giảm
+- Thiếu vitamin
+= Đào hang ban đêm.
+? Thời gian ủ bệnh ghẻ lần đầu là:
++ 4–6 tuần
+- 24–72 giờ
+- 1 năm
+- 1–2 ngày
+= Lần đầu 4–6 tuần; tái nhiễm 24–72 giờ.
+? Vị trí mụn nước ghẻ thường gặp là:
++ Kẽ ngón tay, cổ tay, quanh thắt lưng, sinh dục
+- Lòng bàn tay người lớn là chủ yếu
+- Mặt và da đầu người lớn
+- Lưng trên
+= Vùng da mỏng.
+? Ở trẻ sơ sinh, mụn nước ghẻ hay gặp ở:
++ Lòng bàn tay, bàn chân
+- Chỉ ở bẹn
+- Chỉ ở lưng
+- Chỉ ở mặt
+= Trẻ sơ sinh.
+? Săng ghẻ dễ nhầm với:
++ Săng giang mai
+- Lang ben
+- Nấm bẹn
+- Vảy nến
+= Săng ghẻ ở sinh dục.
+? Dấu hiệu đặc hiệu nhất của ghẻ là:
++ Đường hầm ghẻ
+- Ngứa về đêm
+- Mụn mủ
+- Vảy tiết
+= Hang ghẻ đặc hiệu.
+? Sẩn, cục ghẻ hay gặp ở:
++ Nách, bẹn, bìu
+- Mặt, mũi
+- Lưng trên
+- Bàn chân
+= Sẩn cục ghẻ.
+? Ghẻ Na Uy gặp ở người:
++ Suy giảm miễn dịch (HIV, người già, ghép tạng)
+- Khỏe mạnh trẻ tuổi
+- Vận động viên
+- Phụ nữ mang thai khỏe mạnh
+= Ghẻ vảy.
+? Đặc điểm ngứa trong ghẻ Na Uy là:
++ Ít hoặc không ngứa
+- Ngứa dữ dội về đêm
+- Đau rát
+- Tê bì
+= Ngứa ít.
+? Số lượng ghẻ trong ghẻ Na Uy có thể:
++ Hơn 1 triệu con
+- Vài con
+- Hàng chục con
+- Không có ghẻ
+= Rất dễ lây.
+? Tăng bạch cầu ái toan có thể gặp trong:
++ Ghẻ vảy
+- Lang ben
+- Nấm thân
+- Vảy nến
+= Ghẻ vảy.
+? Biến chứng nặng của ghẻ bội nhiễm liên cầu là:
++ Viêm cầu thận cấp
+- Suy gan
+- Ung thư da
+- Đột quỵ
+= Viêm cầu thận cấp.
+? Thuốc bôi đầu tay điều trị ghẻ là:
++ Kem permethrin 5%
+- Kem corticoid
+- Kem kháng nấm
+- Kháng sinh bôi
+= Permethrin 5%.
+? Thời gian lưu permethrin 5% trên da là:
++ 8–14 giờ
+- 5 phút
+- 3 ngày
+- 1 tuần
+= Lưu 8–14 giờ.
+? Thuốc ghẻ có tác dụng chống ngứa là:
++ Crotamiton 10%
+- Lindan 1%
+- Benzyl benzoat
+- Ivermectin
+= Crotamiton.
+? Thuốc ghẻ an toàn cho trẻ sơ sinh, phụ nữ có thai là:
++ Lưu huỳnh 5–10%
+- Lindan 1%
+- Ivermectin
+- Benzyl benzoat 25%
+= Lưu huỳnh.
+? Liều ivermectin điều trị ghẻ là:
++ 200 µg/kg
+- 20 mg/kg
+- 2 g/kg
+- 2 µg/kg
+= Ivermectin 200 µg/kg.
+? Ghẻ chết ở nhiệt độ:
++ 60°C
+- 30°C
+- 40°C
+- 20°C
+= Luộc 80–90°C 15 phút.
+@vd case
+? Cả nhà 4 người cùng ngứa dữ dội về đêm 3 tuần, có mụn nước rải rác ở kẽ ngón tay, cổ tay. Chẩn đoán:
++ Ghẻ
+- Chàm cơ địa
+- Nấm da
+- Mày đay
+= 3 dấu hiệu vàng.
+? Bệnh nhân ghẻ được điều trị permethrin. Kế hoạch đúng:
++ Bôi toàn thân từ cổ xuống buổi tối, nhắc lại sau 7 ngày, điều trị cả người sống chung
+- Bôi chỗ ngứa 1 lần
+- Bôi buổi sáng rồi rửa ngay
+- Chỉ điều trị người ngứa nhất
+= Nguyên tắc điều trị.
+? Bệnh nhân ghẻ đã bôi đủ thuốc, 1 tuần sau vẫn còn ngứa nhẹ. Giải thích:
++ Ngứa có thể kéo dài 1–2 tuần do phản ứng với xác ghẻ, không phải thất bại
+- Thuốc không hiệu quả, đổi thuốc ngay
+- Nhiễm nấm thêm
+- Cần corticoid toàn thân
+= Ngứa kéo dài.
+? Cụ ông 80 tuổi nằm viện dưỡng lão, có mảng đỏ phủ vảy xám dày ở tay, khuỷu, mông, ít ngứa; nhân viên chăm sóc lại ngứa nhiều. Nghĩ đến:
++ Ghẻ Na Uy
+- Vảy nến
+- Chàm
+- Nấm da
+= Ghẻ vảy lây mạnh.
+? Bệnh nhân ghẻ Na Uy. Điều trị phù hợp:
++ Mỡ salicylic bong sừng, thuốc bôi diệt ghẻ kèm ivermectin uống
+- Chỉ kháng histamine
+- Corticoid toàn thân
+- Kháng nấm
+= Ghẻ vảy.
+? Trẻ 3 tháng bị ghẻ. Thuốc bôi lựa chọn:
++ Permethrin 5% hoặc lưu huỳnh
+- Lindan 1%
+- Ivermectin uống
+- Benzyl benzoat 25%
+= An toàn cho trẻ > 2 tháng.
+? Phụ nữ có thai bị ghẻ. Thuốc cần tránh:
++ Lindan và ivermectin
+- Permethrin 5%
+- Lưu huỳnh
+- Kháng histamin phù hợp
+= Tránh lindan, ivermectin.
+? Bệnh nhân ghẻ có nhiều mụn mủ, sau đó phù mặt, tiểu ít, nước tiểu đỏ. Biến chứng:
++ Viêm cầu thận cấp sau bội nhiễm liên cầu
+- Dị ứng permethrin
+- Nhiễm nấm
+- Chàm hóa
+= Viêm cầu thận.
+? Nam thanh niên có tổn thương tròn 5 mm ở quy đầu, kèm mụn nước kẽ ngón tay, ngứa về đêm. Để phân biệt với giang mai cần:
++ Tìm ghẻ, làm huyết thanh giang mai
+- Chỉ dựa hình thái
+- Kháng nấm thử
+- Sinh thiết ngay
+= Săng ghẻ vs săng giang mai.
+? Bệnh nhân có mụn nước sâu ở cạnh bên ngón tay, không vượt quá cổ tay, không lây người nhà. Nghĩ đến:
++ Tổ đỉa
+- Ghẻ
+- Nấm
+- Herpes
+= Tổ đỉa.
+? Gia đình hỏi xử lý chăn gối của bệnh nhân ghẻ không giặt nóng được. Cách xử lý:
++ Cho vào túi nhựa kín 10 ngày
+- Phơi trong bóng râm 1 giờ
+- Ngâm nước lạnh
+- Không cần xử lý
+= Ghẻ chết khi rời ký chủ.
+? Bệnh nhân ghẻ có sẩn nâu ngứa ở bìu tồn tại sau khi đã điều trị hết ghẻ. Giải thích:
++ Sẩn cục ghẻ có thể tồn tại dai dẳng sau khi hết ghẻ
+- Thất bại điều trị chắc chắn
+- Ung thư da
+- Giang mai
+= Sẩn cục ghẻ.
+? Bệnh nhân ghẻ chàm hóa, có mảng hồng ban mụn nước. Thêm điều trị:
++ Xanh methylen hoặc hồ kẽm
+- Corticoid toàn thân liều cao
+- Kháng nấm
+- Ngừng điều trị ghẻ
+= Chàm hóa.
+? Trẻ 12 kg bị ghẻ nặng. Thuốc nào không được dùng?
++ Ivermectin uống
+- Permethrin 5%
+- Lưu huỳnh
+- Kháng histamin phù hợp tuổi
+= Ivermectin không dùng cho trẻ < 15 kg.
+? Nha sĩ khám bệnh nhân HIV có mảng vảy dày lan tỏa ở tay. Biện pháp bảo vệ:
++ Mang găng và nghĩ tới ghẻ Na Uy
+- Không cần găng
+- Bôi corticoid cho bệnh nhân
+- Từ chối khám
+= Phòng lây.
+@nc
+? Vì sao phải bôi thuốc ghẻ nhắc lại sau khoảng 1 tuần?
++ Thuốc ít tác dụng lên trứng; trứng nở sau 3–7 ngày cần diệt lứa ấu trùng mới
+- Vì thuốc mất tác dụng sau 1 ngày
+- Vì da hấp thu chậm
+- Không cần nhắc lại
+= Trứng nở.
+? Vì sao tái nhiễm ghẻ ngứa nhanh trong 24 giờ?
++ Cơ thể đã mẫn cảm, phản ứng dị ứng xuất hiện ngay
+- Vì ghẻ mạnh hơn
+- Vì da mỏng hơn
+- Vì có nhiều ghẻ hơn
+= Đã mẫn cảm.
+? Vì sao ghẻ Na Uy ít ngứa nhưng rất lây?
++ Suy giảm miễn dịch làm phản ứng viêm yếu, ghẻ sinh sôi hàng triệu con
+- Vì ghẻ chết nhanh
+- Vì ghẻ khác loài
+- Vì không có trứng
+= Miễn dịch yếu.
+? Ghẻ Na Uy khác ghẻ thường về vị trí ở chỗ:
++ Lan tỏa cả đầu, cổ, tai
+- Chỉ ở kẽ ngón tay
+- Chỉ ở sinh dục
+- Không bao giờ ở tay
+= Vị trí lan tỏa.
+? Khi không tìm được cái ghẻ, cách giúp xác định chẩn đoán là:
++ Điều trị thử
+- Sinh thiết hạch
+- Chụp X-quang
+- Cấy máu
+= Điều trị thử.
+? Bôi mỡ salicylic trước thuốc ghẻ trong ghẻ tăng sừng nhằm:
++ Bong lớp sừng dày để thuốc ghẻ ngấm tới ghẻ
+- Diệt ghẻ trực tiếp
+- Giảm ngứa
+- Kháng khuẩn
+= Bong sừng.
+? Viêm da dạng herpes phân biệt với ghẻ ở chỗ:
++ Mụn nước, bóng nước nhỏ xếp chùm đối xứng ở gáy, khuỷu, gối, mông
+- Có hang ghẻ
+- Lây cả nhà
+- Ở kẽ ngón tay
+= Duhring.
+? Lindan không dùng cho trẻ < 2 tuổi vì:
++ Độc tính thần kinh khi hấp thu qua da
+- Không hiệu quả
+- Gây nhuộm da
+- Gây sỏi thận
+= Độc thần kinh.
+? Ghẻ đực sau giao phối:
++ Chết và rơi khỏi da
+- Tiếp tục đào hầm
+- Đẻ trứng
+- Sống 1 năm
+= Ghẻ cái tiếp tục đào.
+? Nhóm đối tượng có nguy cơ lây ghẻ liên quan cơ sở y tế là:
++ Người già nằm liệt giường ở bệnh viện, nhà dưỡng lão
+- Học sinh đi học
+- Vận động viên
+- Người sống một mình khỏe mạnh
+= Liên quan cơ sở chăm sóc.

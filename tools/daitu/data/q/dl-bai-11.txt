@@ -1,0 +1,309 @@
+@cb
+? Tác nhân gây bệnh lậu là:
++ Neisseria gonorrhoeae
+- Treponema pallidum
+- Chlamydia trachomatis
+- Trichomonas vaginalis
+= Lậu cầu.
+? Người phát hiện vi khuẩn lậu năm 1879 là:
++ Albert Neisser
+- Galen
+- Thayer
+- Martin
+= Neisser.
+? Hình thái lậu cầu là:
++ Song cầu Gram âm hình hạt cà phê
+- Cầu khuẩn Gram dương xếp chuỗi
+- Trực khuẩn Gram âm
+- Xoắn khuẩn
+= Hạt cà phê.
+? Lậu cầu thường nằm ở:
++ Trong bạch cầu đa nhân
+- Trong hồng cầu
+- Trong tế bào thần kinh
+- Ngoài môi trường đất
+= Trong bạch cầu đa nhân.
+? Cấu trúc giúp lậu cầu bám vào tế bào vật chủ là:
++ Pili
+- Vỏ nang dày
+- Roi
+- Nha bào
+= Pili.
+? Lậu cầu sống ở niêm mạc loại:
++ Biểu mô trụ
+- Biểu mô lát tầng sừng hóa
+- Nội mô
+- Biểu mô chuyển tiếp
+= Niệu đạo, cổ tử cung, trực tràng, họng, kết mạc.
+? Tỷ lệ nữ bị lây sau 1 lần quan hệ âm đạo với người bệnh khoảng:
++ 70%
+- 20%
+- 5%
+- 100%
+= Nữ 70%, nam 20%.
+? Đồng nhiễm Chlamydia ở người bệnh lậu khoảng:
++ 10–40%
+- 1%
+- 80–90%
+- 0%
+= 10–40%.
+? Thời gian ủ bệnh lậu ở nam trung bình:
++ 3–5 ngày
+- 3–5 tuần
+- 3–5 tháng
+- 3–5 giờ
+= Ủ bệnh ngắn.
+? Biểu hiện lậu ở nam hay gặp nhất là:
++ Viêm niệu đạo trước cấp, mủ vàng xanh, đái buốt
+- Loét sinh dục không đau
+- Sùi mào gà
+- Mụn nước thành chùm
+= Viêm niệu đạo.
+? Tỷ lệ lậu ở nữ không triệu chứng khoảng:
++ 50%
+- 5%
+- 95%
+- 0%
+= ~50%.
+? Biểu hiện đầu tiên của lậu ở nữ là:
++ Viêm ống cổ tử cung
+- Viêm mào tinh hoàn
+- Viêm họng
+- Viêm khớp
+= Viêm cổ tử cung.
+? Lậu hầu họng thường:
++ Không triệu chứng hoặc như viêm họng thông thường
+- Luôn đau dữ dội
+- Gây loét sâu
+- Gây sùi
+= Dễ bỏ sót.
+? Lậu mắt sơ sinh có đặc điểm:
++ Đột ngột, chảy rất nhiều mủ, kết mạc đỏ phù
+- Không có mủ
+- Chỉ ngứa nhẹ
+- Xuất hiện sau 1 năm
+= Lậu mắt.
+? Nhiễm lậu cầu lan tỏa (DGI) xảy ra ở khoảng:
++ 1% người nhiễm lậu sinh dục
+- 50%
+- 10%
+- 100%
+= ~1%.
+? Biến chứng lậu ở nam hay gặp nhất là:
++ Viêm mào tinh hoàn
+- Viêm vùng chậu
+- Thai ngoài tử cung
+- Vỡ ối non
+= Mào tinh hoàn.
+? Biến chứng lậu ở nữ có thể gây:
++ Viêm vùng chậu, vô sinh, thai ngoài tử cung
+- Viêm mào tinh hoàn
+- Chít hẹp niệu đạo dạng saxophone
+- Ung thư da
+= Biến chứng nữ.
+? Môi trường nuôi cấy lậu cầu là:
++ Thayer-Martin
+- Sabouraud
+- Löwenstein-Jensen
+- Thạch máu thường
+= Thayer-Martin.
+? Tiêu chuẩn vàng chẩn đoán lậu là:
++ Nuôi cấy
+- Nhuộm Gram
+- Huyết thanh
+- Soi tươi KOH
+= Nuôi cấy, có kháng sinh đồ.
+? Xét nghiệm có độ nhạy cao nhất cho lậu là:
++ NAATs (PCR)
+- Nhuộm Gram
+- Nuôi cấy
+- Soi tươi
+= NAATs > 90%.
+? Nhuộm Gram rất có giá trị ở:
++ Nam có triệu chứng
+- Nữ không triệu chứng
+- Lậu họng
+- Lậu trực tràng
+= Nam có triệu chứng.
+? Phác đồ lậu sinh dục ưu tiên là:
++ Ceftriaxon 250 mg tiêm bắp liều duy nhất kèm azithromycin 1 g uống
+- Penicillin G liều cao
+- Ciprofloxacin 7 ngày
+- Tetracycline 14 ngày
+= Bộ Y tế 2021.
+? Azithromycin 1 g trong phác đồ lậu nhằm:
++ Điều trị đồng nhiễm Chlamydia
+- Diệt nấm
+- Giảm đau
+- Phòng giang mai
+= Chlamydia.
+? Bạn tình cần điều trị khi một người mắc lậu là:
++ Mọi bạn tình trong vòng 60 ngày
+- Chỉ bạn tình có triệu chứng
+- Không cần
+- Bạn tình trong 1 năm
+= 60 ngày.
+? Dự phòng lậu mắt cho trẻ sơ sinh bằng:
++ Mỡ tetracyclin 1% hoặc erythromycin 0,5% hai mắt
+- Kháng sinh uống
+- Không cần dự phòng
+- Corticoid nhỏ mắt
+= Dự phòng mọi trẻ sơ sinh.
+? Sau điều trị lậu, bệnh nhân không quan hệ tình dục trong:
++ 7 ngày sau khi kết thúc điều trị
+- 1 ngày
+- 6 tháng
+- Không cần kiêng
+= 7 ngày.
+@vd case
+? Nam 22 tuổi, 4 ngày sau quan hệ không an toàn, đái buốt, mủ vàng xanh niệu đạo, miệng sáo đỏ. Chẩn đoán và xét nghiệm nhanh:
++ Lậu; nhuộm Gram dịch niệu đạo
+- Giang mai; RPR
+- Herpes; Tzanck
+- Nấm; KOH
+= Lậu nam.
+? Nữ 25 tuổi khí hư nhiều, ra máu giữa kỳ kinh, cổ tử cung đỏ phù chạm dễ chảy máu, chồng vừa điều trị lậu. Nghĩ đến:
++ Viêm cổ tử cung do lậu
+- Nấm Candida
+- Trùng roi
+- Ung thư cổ tử cung chắc chắn
+= Lậu nữ.
+? Bệnh nhân nữ nghi lậu, nhuộm Gram cổ tử cung âm tính. Kết luận:
++ Chưa loại trừ; nên nuôi cấy hoặc làm NAATs
+- Chắc chắn không mắc lậu
+- Chắc chắn giang mai
+- Không cần xét nghiệm thêm
+= Gram kém nhạy ở nữ.
+? Bệnh nhân lậu sinh dục, không dị ứng. Phác đồ:
++ Ceftriaxon 250 mg tiêm bắp + azithromycin 1 g uống, liều duy nhất
+- Penicillin
+- Doxycyclin đơn thuần
+- Fluconazole
+= Cặp ceftriaxon + azithromycin.
+? Phụ nữ mang thai mắc lậu. Lựa chọn:
++ Ceftriaxon 250 mg + azithromycin 1 g, theo dõi chặt chẽ
+- Không điều trị đến khi sinh
+- Tetracycline
+- Ciprofloxacin
+= Dùng được khi có thai.
+? Trẻ sơ sinh 3 ngày tuổi chảy rất nhiều mủ hai mắt, mẹ nhiễm lậu. Điều trị:
++ Ceftriaxon 50 mg/kg tiêm bắp liều duy nhất (tối đa 150 mg)
+- Chỉ nhỏ nước muối
+- Kháng nấm
+- Corticoid nhỏ mắt
+= Lậu mắt sơ sinh.
+? Bệnh nhân có viêm họng kéo dài, đỏ, tăng tiết dịch, không đáp ứng thuốc thông thường, tiền sử quan hệ miệng – sinh dục không an toàn. Nha sĩ nên:
++ Nghĩ tới bệnh lây truyền qua đường tình dục, chuyển khám chuyên khoa
+- Kê thêm kháng sinh 1 tuần
+- Bôi corticoid họng
+- Bỏ qua
+= Lậu hầu họng.
+? Bệnh nhân lậu họng. Phác đồ:
++ Ceftriaxon 250 mg tiêm bắp + azithromycin 1 g uống
+- Spectinomycin đơn thuần
+- Kháng nấm
+- Súc miệng chlorhexidine
+= Lậu họng.
+? Nam có tiết dịch nhày ít, ủ bệnh 2 tuần, soi lậu âm tính. Nghĩ đến:
++ Chlamydia trachomatis
+- Lậu cấp
+- Giang mai I
+- Herpes
+= Chlamydia.
+? Nữ có khí hư vàng xanh, hôi, có bọt, cổ tử cung dâu tây. Nghĩ đến:
++ Trùng roi (Trichomonas)
+- Lậu
+- Candida
+- Chlamydia
+= Trùng roi.
+? Nữ có khí hư như váng sữa, ngứa, soi tươi thấy nấm men. Nghĩ đến:
++ Nấm Candida
+- Lậu
+- Trùng roi
+- Giang mai
+= Candida.
+? Bệnh nhân lậu có sốt nhẹ, mụn mủ ở lòng bàn tay, đau khớp di chuyển. Nghĩ đến:
++ Nhiễm lậu cầu lan tỏa (DGI)
+- Vảy nến thể mủ
+- Dị ứng thuốc
+- Giang mai II
+= DGI.
+? Bệnh nhân điều trị lậu. Xét nghiệm nên làm thêm trước và sau điều trị:
++ Giang mai và HIV
+- Đường huyết
+- Chức năng tuyến giáp
+- Không cần
+= Bệnh lây đi kèm.
+? Nam bị lậu tái đi tái lại, dương vật biến dạng, tiểu khó, dòng tiểu nhỏ. Biến chứng:
++ Chít hẹp niệu đạo
+- Viêm mào tinh hoàn cấp
+- Ung thư dương vật
+- Sỏi thận
+= Chít hẹp, "saxophone".
+? Bệnh nhân lậu muốn biết thuốc nào còn hiệu quả do từng thất bại điều trị. Xét nghiệm cần:
++ Nuôi cấy làm kháng sinh đồ
+- PCR đơn thuần
+- Nhuộm Gram
+- Huyết thanh
+= Kháng sinh đồ.
+@nc
+? Vì sao nữ dễ trở thành nguồn lây lậu âm thầm?
++ Dễ bị lây hơn nhưng khoảng 50% không triệu chứng
+- Vì nữ không bao giờ bị lậu
+- Vì lậu ở nữ tự khỏi ngay
+- Vì nữ có miễn dịch
+= Nguồn lây âm thầm.
+? Vì sao vẫn cần nuôi cấy dù PCR nhạy hơn?
++ PCR không cho kháng sinh đồ trong khi lậu kháng thuốc ngày càng nhiều
+- Vì PCR không phát hiện lậu
+- Vì nuôi cấy rẻ hơn
+- Vì PCR cần nhiều máu
+= Kháng sinh đồ.
+? Nhiễm lậu làm tăng nguy cơ lây:
++ HIV
+- Viêm gan A
+- Cúm
+- Lao
+= Tăng nguy cơ HIV.
+? Lây lậu qua đồ vật rất thấp vì:
++ Lậu cầu chết nhanh ngoài cơ thể
+- Lậu cầu không lây
+- Đồ vật có kháng sinh
+- Lậu cầu chỉ sống trong máu
+= Chết nhanh.
+? NAATs với bệnh phẩm hầu họng, trực tràng có hạn chế:
++ Độ nhạy thấp hơn bệnh phẩm sinh dục
+- Không dùng được
+- Luôn dương tính giả
+- Không phát hiện Chlamydia
+= Hạn chế.
+? Chlamydia khác lậu ở:
++ Ủ bệnh dài hơn (1–3 tuần), dịch nhày ít
+- Ủ bệnh 1 ngày
+- Mủ đặc vàng xanh nhiều
+- Song cầu Gram âm
+= Phân biệt.
+? Tên "gonorrhoea" xuất phát từ hiểu lầm của Galen rằng:
++ Dịch mủ là tinh dịch
+- Bệnh do hạt giống cây
+- Bệnh do ăn uống
+- Bệnh do nước
+= Gonos = hạt giống.
+? Nếu lần quan hệ gần nhất cách hơn 60 ngày, bạn tình cần điều trị là:
++ Bạn tình lần gần nhất
+- Không ai
+- Mọi người quen
+- Chỉ bạn tình có triệu chứng
+= Nguyên tắc.
+? Lậu ở trẻ em gái với viêm âm hộ cần nghĩ tới:
++ Lạm dụng tình dục hoặc dùng chung đồ
+- Dị ứng thức ăn
+- Nấm da
+- Bình thường
+= Cảnh giác lạm dụng.
+? Phụ nữ mang thai mắc lậu có nguy cơ:
++ Vỡ ối non, viêm màng ối, sinh non
+- Tiền sản giật chắc chắn
+- Đái tháo đường thai kỳ
+- Không có nguy cơ
+= Biến chứng thai.
