@@ -1,0 +1,747 @@
+@cb
+? NSAID có cơ chế tác dụng là:
++ Ức chế enzym cyclooxygenase (COX)
+- Ức chế phospholipase A2 qua lipocortin
+- Ức chế vách tế bào
+- Gắn thụ thể opioid
+= NSAID ức chế COX → giảm prostaglandin, thromboxan.
+? Prostaglandin và thromboxan được tổng hợp từ:
++ Acid arachidonic
+- Acid amin
+- Glucose
+- Cholesterol
+= Từ acid arachidonic do phospholipase A2 giải phóng.
+? Enzym giải phóng acid arachidonic từ màng tế bào là:
++ Phospholipase A2
+- COX-1
+- COX-2
+- Lipocortin
+= Phospholipase A2.
+? COX-1 có vai trò:
++ Bảo vệ niêm mạc dạ dày, duy trì tưới máu thận, kết tập tiểu cầu
+- Chủ yếu gây viêm, đau, sốt
+- Tổng hợp insulin
+- Chỉ có trong ổ viêm
+= COX-1 là enzym "giữ nhà".
+? COX-2 chủ yếu xuất hiện:
++ Khi có viêm
+- Ở mọi mô bình thường
+- Chỉ ở dạ dày
+- Chỉ ở tiểu cầu
+= COX-2 gây viêm, đau, sốt.
+? Ức chế COX-1 gây tác dụng phụ:
++ Loét, chảy máu dạ dày, hại thận
+- Giảm viêm
+- Tăng tiểu cầu
+- Tăng đường huyết
+= Ức chế COX-1 → loét dạ dày, chảy máu.
+? Thuốc ức chế chọn lọc COX-2 là:
++ Celecoxib
+- Aspirin
+- Ibuprofen
+- Naproxen
+= Celecoxib (coxib).
+? Nhược điểm của thuốc ức chế chọn lọc COX-2 là:
++ Tăng nguy cơ nhồi máu cơ tim, đột quỵ
+- Loét dạ dày nhiều hơn
+- Không giảm đau
+- Gây nhiễm sắc răng
+= Coxib lệch cân bằng về tạo huyết khối.
+? Bốn tác dụng của NSAID là:
++ Giảm đau, hạ sốt, chống viêm, chống kết tập tiểu cầu
+- Kháng khuẩn, kháng nấm, kháng virus, chống viêm
+- Ức chế miễn dịch, chống dị ứng, chống viêm, an thần
+- Gây tê, giảm đau, an thần, chống nôn
+= 4 tác dụng của NSAID.
+? NSAID duy nhất ức chế COX-1 không hồi phục là:
++ Aspirin
+- Ibuprofen
+- Diclofenac
+- Celecoxib
+= Aspirin ức chế không hồi phục.
+? Aspirin liều thấp dùng để:
++ Chống huyết khối, phòng biến cố tim mạch
+- Chống viêm khớp
+- Hạ sốt cho trẻ em
+- Chống nấm
+= Ức chế thromboxan A2.
+? Ibuprofen thuộc nhóm:
++ Dẫn xuất acid propionic
+- Salicylate
+- Oxicam
+- Fenamat
+= Ibuprofen, naproxen, ketoprofen: acid propionic.
+? Diclofenac thuộc nhóm:
++ Dẫn xuất acid acetic
+- Acid propionic
+- Oxicam
+- Coxib
+= Diclofenac, indomethacin, ketorolac: acid acetic.
+? Piroxicam, meloxicam thuộc nhóm:
++ Oxicam
+- Salicylate
+- Fenamat
+- Coxib
+= Oxicam (acid enolic).
+? Acid mefenamic thuộc nhóm:
++ Fenamat
+- Oxicam
+- Acid acetic
+- Salicylate
+= Fenamat (acid anthranilic).
+? Liều tối đa ibuprofen người lớn theo bài là:
++ 2.400 mg/ngày
+- 400 mg/ngày
+- 10 g/ngày
+- 800 mg/ngày
+= Tối đa 2.400 mg/ngày.
+? Liều ibuprofen điều trị đau răng thường dùng là:
++ 400 mg × 4 lần/ngày
+- 40 mg × 1 lần/ngày
+- 2 g × 4 lần/ngày
+- 100 mg mỗi tuần
+= 400 mg × 4 lần hoặc 600 mg × 3–4 lần/ngày.
+? Ibuprofen dùng được cho trẻ từ:
++ 6 tháng tuổi
+- Sơ sinh
+- 12 tuổi
+- 18 tuổi
+= Ibuprofen dùng được cho trẻ từ 6 tháng.
+? Naproxen có đặc điểm dược động học:
++ Bán thải dài 12–17 giờ, uống ít lần
+- Bán thải 30 phút
+- Không thải qua thận
+- Chỉ dùng tiêm
+= Naproxen bán thải dài.
+? Liều naproxen điều trị đau răng là:
++ 500 mg × 2 lần/ngày
+- 500 mg × 6 lần/ngày
+- 50 mg × 1 lần/ngày
+- 2 g × 3 lần/ngày
+= Naproxen 500 mg × 2 lần/ngày.
+? Liều celecoxib cho đau răng là:
++ 400 mg lúc đầu, sau đó 200 mg mỗi 12 giờ
+- 50 mg × 4 lần
+- 2 g × 1 lần
+- 10 mg mỗi ngày
+= Celecoxib 400 mg rồi 200 mg mỗi 12 giờ.
+? Celecoxib chống chỉ định ở bệnh nhân:
++ Dị ứng sulfonamid
+- Dị ứng penicillin
+- Dị ứng latex
+- Dị ứng quế
+= Celecoxib chống chỉ định khi dị ứng sulfonamid.
+? NSAID nên uống:
++ Sau ăn (bụng no)
+- Lúc đói
+- Với rượu
+- Trước khi ngủ lúc đói
+= Uống sau ăn để giảm kích ứng dạ dày.
+? Nguyên tắc dùng NSAID an toàn là:
++ Liều thấp nhất có hiệu quả, thời gian ngắn nhất
+- Liều cao nhất, kéo dài
+- Phối hợp hai NSAID
+- Dùng lúc đói cho hấp thu nhanh
+= Liều thấp nhất, thời gian ngắn nhất.
+? Thai kỳ nên tránh NSAID từ tuần:
++ 20
+- 2
+- 38
+- Không cần tránh
+= Từ tuần 20: thiểu ối; từ tuần 30: đóng sớm ống động mạch.
+? NSAID từ tuần 30 thai kỳ có nguy cơ:
++ Đóng sớm ống động mạch thai nhi
+- Hở hàm ếch
+- Thiếu răng
+- Nhiễm sắc răng
+= Đóng sớm ống động mạch.
+? NSAID có thể gây co thắt phế quản ở bệnh nhân:
++ Hen suyễn
+- Đái tháo đường
+- Thiếu máu
+- Cường giáp
+= Hen, nhất là hen do aspirin.
+? NSAID làm giảm tác dụng của thuốc:
++ Lợi tiểu và ức chế men chuyển
+- Kháng sinh
+- Kháng nấm
+- Thuốc tê
+= NSAID giảm tác dụng hạ áp.
+? NSAID phối hợp thuốc chống trầm cảm SSRI làm tăng nguy cơ:
++ Chảy máu
+- Hạ đường huyết
+- Co giật
+- Tăng huyết áp
+= NSAID + SSRI → chảy máu.
+? NSAID phối hợp quinolone làm tăng nguy cơ:
++ Co giật (tác dụng phụ thần kinh)
+- Chảy máu dạ dày đơn thuần
+- Hạ huyết áp
+- Nhiễm nấm
+= NSAID + quinolone → co giật.
+? Chống chỉ định NSAID sau:
++ Phẫu thuật bắc cầu động mạch vành
+- Nhổ răng
+- Cạo vôi
+- Trám răng
+= Chống chỉ định sau CABG.
+? Corticosteroid là hormone tiết từ:
++ Vỏ thượng thận
+- Tủy thượng thận
+- Tuyến giáp
+- Tuyến tụy
+= Vỏ thượng thận.
+? Corticosteroid ức chế phospholipase A2 thông qua:
++ Lipocortin-1
+- COX-2
+- Thromboxan
+- Histamine
+= Qua lipocortin-1.
+? Corticosteroid làm giảm cả:
++ Prostaglandin và leukotrien
+- Chỉ prostaglandin
+- Chỉ histamine
+- Chỉ bradykinin
+= Tác dụng "phía trên" NSAID.
+? Ba tác dụng điều trị của corticosteroid là:
++ Chống dị ứng, chống viêm, ức chế miễn dịch
+- Giảm đau, hạ sốt, chống kết tập tiểu cầu
+- Kháng khuẩn, kháng nấm, kháng virus
+- Gây tê, an thần, giãn cơ
+= Corticosteroid: chống dị ứng, chống viêm, ức chế miễn dịch.
+? Corticosteroid có tác dụng giảm đau trực tiếp không?
++ Không
+- Có, mạnh hơn morphin
+- Có, như paracetamol
+- Có, chỉ ở trẻ em
+= Corticosteroid không giảm đau trực tiếp.
+? Corticosteroid ức chế phiên mã IL-2 dẫn đến:
++ Giảm hoạt hóa và trí nhớ miễn dịch tế bào T
+- Tăng sản xuất kháng thể
+- Tăng tiểu cầu
+- Tăng viêm
+= Ức chế IL-2.
+? Tác dụng phụ chuyển hóa của corticosteroid là:
++ Tăng đường huyết
+- Hạ đường huyết
+- Hạ lipid máu
+- Giảm cân
+= Tăng đường huyết, béo phì.
+? Corticosteroid kéo dài gây biến chứng xương:
++ Loãng xương, hoại tử xương vô mạch
+- Tăng mật độ xương
+- Xương dày cứng
+- U xương
+= Loãng xương, hoại tử vô mạch.
+? Corticosteroid gây biến chứng mắt:
++ Tăng nhãn áp, đục thủy tinh thể
+- Cận thị
+- Viêm kết mạc
+- Lồi mắt
+= Glaucoma, đục thủy tinh thể.
+? Corticosteroid gây rối loạn điện giải:
++ Phù, hạ kali máu
+- Tăng kali máu
+- Hạ natri máu nặng
+- Tăng calci máu
+= Phù, hạ kali.
+? Ngừng đột ngột corticosteroid toàn thân dùng kéo dài gây:
++ Suy thượng thận cấp
+- Cường giáp
+- Hạ calci máu
+- Tăng huyết áp cấp
+= Ức chế trục → suy thượng thận cấp.
+? Dùng corticosteroid toàn thân quá bao nhiêu ngày phải giảm liều dần?
++ 5 ngày
+- 1 ngày
+- 30 ngày
+- 6 tháng
+= > 5 ngày phải giảm liều dần.
+? Corticosteroid tác dụng ngắn (8–12 giờ) là:
++ Cortisone, hydrocortisone
+- Prednisolone
+- Dexamethasone
+- Betamethasone
+= Ngắn: cortisone, hydrocortisone.
+? Corticosteroid tác dụng trung bình (18–36 giờ) là:
++ Prednisone, prednisolone, methylprednisolone
+- Hydrocortisone
+- Dexamethasone
+- Betamethasone
+= Trung bình: prednisone, prednisolone, methylprednisolone, triamcinolone.
+? Corticosteroid tác dụng dài (36–72 giờ) là:
++ Dexamethasone, betamethasone
+- Cortisone
+- Prednisolone
+- Hydrocortisone
+= Dài: dexamethasone, betamethasone.
+? Ví dụ liều prednisone trong bài là:
++ Viên 5 mg, mỗi lần 2 viên × 3 lần/ngày hoặc tổng liều buổi sáng
+- 50 mg × 6 lần/ngày
+- 1 viên mỗi tuần
+- 100 mg buổi tối
+= Prednisone 5 mg, 2 viên × 3 lần, lúc no.
+? Đợt corticosteroid kháng viêm trung bình kéo dài:
++ 5 ngày
+- 1 ngày
+- 3 tháng
+- 1 năm
+= Trung bình 5 ngày.
+? Corticosteroid toàn thân nên uống vào thời điểm:
++ Buổi sáng, lúc no
+- Buổi tối, lúc đói
+- Nửa đêm
+- Trước ăn 2 giờ
+= Uống buổi sáng, lúc no.
+? Corticosteroid tại chỗ cần tiếp xúc niêm mạc ít nhất:
++ 3 phút
+- 3 giây
+- 3 giờ
+- 30 phút
+= Ít nhất 3 phút.
+? Sau bôi corticosteroid tại chỗ không ăn uống trong:
++ 30 phút
+- 3 phút
+- 6 giờ
+- 1 ngày
+= Không ăn uống 30 phút.
+? Dùng corticosteroid tại chỗ hơn 1 tháng cần cân nhắc thêm:
++ Kháng nấm vì nguy cơ Candida
+- Kháng sinh
+- Kháng virus
+- Vitamin C
+= Nguy cơ nấm Candida.
+? Corticosteroid tại chỗ mức nhẹ là:
++ Hydrocortisone acetate 0,5%
+- Fluocinonide 0,05%
+- Clobetasol
+- Dexamethasone elixir
+= Nhẹ: hydrocortisone.
+? Corticosteroid tại chỗ mức vừa là:
++ Triamcinolone acetonide 0,1%
+- Hydrocortisone 0,5%
+- Fluocinonide gel 0,05%
+- Prednisone uống
+= Vừa: triamcinolone, betamethasone valerate.
+? Corticosteroid tại chỗ mức mạnh là:
++ Fluocinonide gel 0,05%
+- Hydrocortisone 0,5%
+- Triamcinolone 0,1%
+- Betamethasone valerate 0,1%
+= Mạnh: fluocinonide, dexamethasone elixir.
+? Cách dùng dexamethasone elixir 0,5 mg/5 mL là:
++ Súc 1 muỗng cà phê trong 1 phút, 4–5 lần/ngày
+- Uống 1 chai mỗi ngày
+- Tiêm vào tổn thương
+- Bôi 1 lần/tuần
+= Súc miệng cho tổn thương rộng.
+? Dạng corticosteroid tại chỗ dùng cho viêm nướu tróc vảy là:
++ Máng (khay) chứa thuốc đeo qua đêm
+- Viên uống
+- Thuốc tiêm tĩnh mạch
+- Thuốc nhỏ mắt
+= Máng chứa thuốc.
+? Thuốc tiêm trong tổn thương hay dùng là:
++ Triamcinolone acetonide 2–3 mg
+- Hydrocortisone 500 mg
+- Ibuprofen
+- Penicillin
+= Triamcinolone acetonide 2–3 mg.
+? Chỉ định corticosteroid trong RHM gồm:
++ Áp-tơ, lichen phẳng, pemphigus, phù nề sau phẫu thuật lớn
+- Sâu răng
+- Áp-xe răng chưa dẫn lưu
+- Nấm miệng
+= Loét miễn dịch, dị ứng, phù nề sau phẫu thuật, TMJ.
+? Trong phản vệ, thuốc chính là:
++ Epinephrine (corticosteroid chỉ hỗ trợ)
+- Corticosteroid là chính
+- NSAID
+- Kháng sinh
+= Phản vệ: epinephrine là chính.
+? Khác biệt về ngừng thuốc giữa NSAID và corticosteroid là:
++ NSAID ngừng ngay được; corticosteroid > 5 ngày phải giảm dần
+- Cả hai phải giảm dần
+- Cả hai ngừng ngay
+- NSAID phải giảm dần
+= So sánh ngừng thuốc.
+? Corticosteroid toàn thân kéo dài gây hội chứng:
++ Cushing
+- Addison
+- Sjögren
+- Reiter
+= Mặt tròn, bướu mỡ sau gáy.
+? Theo giáo trình, không dùng corticosteroid toàn thân cho bệnh nhân:
++ Loét dạ dày, đái tháo đường, viêm gan, có thai
+- Áp-tơ nhẹ dùng tại chỗ
+- Lichen phẳng thể lưới
+- Người khỏe mạnh
+= Chống chỉ định theo giáo trình.
+@vd case
+? Bệnh nhân sau nhổ răng khôn đau vừa, không bệnh nền, không dị ứng. Lựa chọn giảm đau – chống viêm hợp lý:
++ Ibuprofen 400 mg × 4 lần/ngày sau ăn, có thể phối hợp paracetamol
+- Prednisone 30 mg/ngày 10 ngày
+- Aspirin liều thấp
+- Ibuprofen 1.200 mg × 4 lần/ngày
+= NSAID cho đau sau thủ thuật.
+? Bệnh nhân hen do aspirin cần giảm đau sau nhổ răng. Lựa chọn an toàn hơn:
++ Paracetamol
+- Ibuprofen
+- Naproxen
+- Diclofenac
+= Tránh NSAID ở hen do aspirin.
+? Bệnh nhân có tiền sử loét dạ dày chảy máu cần giảm đau. Nhận định:
++ Tránh NSAID không chọn lọc, ưu tiên paracetamol
+- Dùng aspirin liều cao
+- Dùng indomethacin
+- Dùng ketoprofen kéo dài
+= Loét dạ dày: tránh NSAID.
+? Bệnh nhân đang dùng warfarin, đau sau nhổ răng. Thuốc nên tránh:
++ Ibuprofen
+- Paracetamol liều phù hợp
+- Chườm lạnh
+- Thuốc tê tại chỗ
+= NSAID + warfarin → chảy máu.
+? Bệnh nhân đau răng, đang dùng lisinopril và lợi tiểu, định uống ibuprofen dài ngày. Nguy cơ:
++ Giảm kiểm soát huyết áp và tổn thương thận
+- Hạ huyết áp quá mức
+- Không có nguy cơ
+- Tăng tác dụng kháng sinh
+= NSAID giảm tác dụng hạ áp, hại thận.
+? Thai phụ 32 tuần đau răng. Thuốc nên tránh:
++ NSAID (ibuprofen) vì nguy cơ đóng sớm ống động mạch
+- Paracetamol liều đúng
+- Súc miệng nước muối
+- Điều trị tủy tại chỗ
+= Tránh NSAID từ tuần 20.
+? Bệnh nhân dị ứng sulfonamid, bác sĩ định kê celecoxib. Nhận định:
++ Chống chỉ định, chọn NSAID khác hoặc paracetamol
+- An toàn
+- Giảm liều là được
+- Dùng kèm kháng histamine
+= Celecoxib chống chỉ định khi dị ứng sulfonamid.
+? Bệnh nhân từng nhồi máu cơ tim, có nguy cơ tim mạch cao. Nhận định về celecoxib:
++ Tránh vì tăng nguy cơ biến cố tim mạch
+- Lựa chọn tốt nhất vì ít hại dạ dày
+- An toàn tuyệt đối
+- Có tác dụng bảo vệ tim
+= Coxib tăng nguy cơ tim mạch.
+? Bệnh nhân trẻ 18 tháng đau do mọc răng, sốt. Nếu cần NSAID, lựa chọn:
++ Ibuprofen liều theo cân nặng
+- Aspirin
+- Celecoxib
+- Indomethacin
+= Ibuprofen dùng được từ 6 tháng.
+? Bệnh nhân hay quên uống thuốc, cần NSAID ít lần trong ngày. Lựa chọn:
++ Naproxen (bán thải dài, 2 lần/ngày)
+- Ibuprofen 6 lần/ngày
+- Ketoprofen 4 lần/ngày
+- Indomethacin 3 lần/ngày
+= Naproxen bán thải 12–17 giờ.
+? Bệnh nhân bị áp-tơ nhỏ tái phát, đau, không bệnh toàn thân. Điều trị chính:
++ Corticosteroid tại chỗ (triamcinolone 0,1%)
+- Prednisone toàn thân 1 tháng
+- Kháng sinh
+- NSAID liều cao
+= Corticosteroid tại chỗ là thuốc chính.
+? Bệnh nhân bôi triamcinolone cho áp-tơ, ngay sau đó ăn trưa. Nhận xét:
++ Sai cách dùng; cần không ăn uống 30 phút sau bôi
+- Đúng
+- Nên ăn trước khi bôi 1 phút
+- Không ảnh hưởng
+= Không ăn uống 30 phút.
+? Bệnh nhân lichen phẳng trợt dùng corticosteroid tại chỗ 2 tháng, nay có mảng trắng cạo được. Xử trí:
++ Nghĩ bội nhiễm Candida, thêm kháng nấm
+- Tăng corticosteroid
+- Ngừng mọi thuốc
+- Sinh thiết ngay
+= Dùng > 1 tháng coi chừng Candida.
+? Bệnh nhân viêm nướu tróc vảy do pemphigoid khu trú ở nướu. Dạng dùng corticosteroid hiệu quả:
++ Máng chứa thuốc đeo qua đêm
+- Súc miệng nước muối
+- Viên ngậm kháng nấm
+- Tiêm tĩnh mạch
+= Máng chứa thuốc.
+? Bệnh nhân hồng ban đa dạng có loét lan rộng khắp miệng. Dạng corticosteroid tại chỗ phù hợp:
++ Nước súc miệng (dexamethasone elixir)
+- Kem bôi 1 điểm
+- Tiêm nội tổn thương từng ổ
+- Không dùng
+= Tổn thương rộng: súc miệng.
+? Bệnh nhân lichen phẳng có một mảng loét dai dẳng không đáp ứng bôi. Lựa chọn:
++ Tiêm corticosteroid trong tổn thương (triamcinolone)
+- Kháng sinh
+- NSAID
+- Cắt bỏ niêm mạc má
+= Tiêm trong tổn thương cho tổn thương khó.
+? Bệnh nhân viêm môi u hạt. Biện pháp corticosteroid được nêu:
++ Tiêm trong tổn thương
+- Uống kéo dài suốt đời
+- Không dùng corticosteroid
+- Chỉ bôi hydrocortisone 0,5%
+= Bệnh u hạt hàm mặt: tiêm trong tổn thương.
+? Sau phẫu thuật răng khôn lệch phức tạp, bác sĩ muốn giảm phù nề, khít hàm. Thuốc có thể dùng ngắn ngày:
++ Corticosteroid (ví dụ dexamethasone) ngắn ngày
+- Kháng nấm
+- Kháng virus
+- Aspirin liều thấp
+= Corticosteroid giảm phù nề sau phẫu thuật.
+? Bệnh nhân dùng prednisolone 20 mg/ngày đã 3 tuần cho pemphigus, muốn tự ngừng vì đỡ. Lời khuyên:
++ Không ngừng đột ngột, giảm liều dần theo bác sĩ
+- Ngừng ngay
+- Tăng liều
+- Đổi sang NSAID
+= Tránh suy thượng thận cấp.
+? Bệnh nhân đái tháo đường type 2 cần corticosteroid toàn thân ngắn ngày. Lưu ý:
++ Theo dõi đường huyết vì corticosteroid làm tăng đường huyết
+- Không ảnh hưởng đường huyết
+- Ngừng thuốc đái tháo đường
+- Corticosteroid làm hạ đường huyết
+= Tăng đường huyết.
+? Bệnh nhân dùng corticosteroid toàn thân lâu năm, cần nhổ răng. Nguy cơ cần lưu ý:
++ Nhiễm trùng, chậm lành, suy thượng thận khi stress
+- Chảy máu do giảm tiểu cầu chắc chắn
+- Hạ đường huyết
+- Dị ứng thuốc tê
+= Ức chế miễn dịch, ức chế trục thượng thận.
+? Bệnh nhân bị loãng xương, dùng corticosteroid kéo dài. Nguy cơ hàm mặt khi điều trị:
++ Lành thương kém, nguy cơ biến chứng xương
+- Tăng mật độ xương hàm
+- Không ảnh hưởng
+- Răng mọc nhanh
+= Loãng xương do corticosteroid.
+? Bệnh nhân đau khớp thái dương hàm mạn, không nhiễm khuẩn, không đáp ứng điều trị bảo tồn. Corticosteroid có thể dùng:
++ Tiêm nội khớp
+- Uống kéo dài
+- Bôi lên da
+- Súc miệng
+= Tiêm nội khớp khi không do nhiễm khuẩn.
+? Bệnh nhân đang dùng aspirin 81 mg/ngày phòng nhồi máu cơ tim, đau răng muốn uống thêm ibuprofen. Nhận định:
++ Tăng nguy cơ chảy máu và có thể giảm tác dụng chống huyết khối của aspirin; ưu tiên paracetamol
+- Không có tương tác
+- Tăng tác dụng bảo vệ tim
+- Bắt ngừng aspirin
+= NSAID + aspirin.
+? Bệnh nhân suy thận mạn đau răng. Lựa chọn giảm đau:
++ Tránh NSAID, cân nhắc paracetamol
+- Ibuprofen liều cao
+- Naproxen kéo dài
+- Indomethacin
+= NSAID hại thận.
+? Bệnh nhân đang uống fluoxetine, đau sau phẫu thuật nha chu. Lưu ý với NSAID:
++ Tăng nguy cơ chảy máu
+- Gây hạ đường huyết
+- Gây co giật
+- Không tương tác
+= NSAID + SSRI.
+? Bệnh nhân viêm phổi đang dùng ciprofloxacin, đau răng muốn uống NSAID. Lưu ý:
++ Tăng nguy cơ co giật
+- Tăng tác dụng kháng sinh
+- Không tương tác
+- Gây chảy máu dạ dày đơn thuần
+= NSAID + quinolone.
+? Bệnh nhân 65 tuổi, tiền sử gia đình loét dạ dày, cần NSAID ngắn ngày. Biện pháp:
++ Liều thấp nhất, thời gian ngắn, uống sau ăn, cân nhắc bảo vệ dạ dày
+- Liều cao kéo dài
+- Uống lúc đói
+- Phối hợp hai NSAID
+= Người > 50 tuổi cần thận trọng.
+? Bệnh nhân bị dị ứng phù môi nhẹ sau ăn hải sản. Vai trò corticosteroid:
++ Hỗ trợ cùng kháng histamine
+- Thay thế epinephrine trong phản vệ
+- Không có vai trò
+- Gây nặng thêm
+= Chống dị ứng, phối hợp kháng histamine.
+? Bệnh nhân pemphigus vulgaris lan rộng. Corticosteroid dùng theo đường:
++ Toàn thân (nền tảng)
+- Chỉ bôi nhẹ
+- Không dùng
+- Chỉ tiêm nội khớp
+= Pemphigus: corticosteroid toàn thân.
+? Phụ nữ cho con bú bị áp-tơ đau. Lựa chọn corticosteroid:
++ Tại chỗ, tránh toàn thân theo giáo trình
+- Toàn thân liều cao
+- Tiêm tĩnh mạch
+- Không được dùng gì
+= Ưu tiên tại chỗ.
+? Bệnh nhân hỏi tại sao prednisone uống buổi sáng. Giải thích:
++ Phù hợp nhịp tiết cortisol tự nhiên, giảm ức chế trục thượng thận
+- Vì buổi tối thuốc không tác dụng
+- Vì buổi sáng ăn nhiều
+- Không có lý do
+= Nhịp sinh học cortisol.
+? Bệnh nhân viêm tủy cấp đau dữ dội. Vai trò NSAID:
++ Giảm đau – chống viêm hỗ trợ sau khi xử lý tủy
+- Thay thế điều trị tủy
+- Không có tác dụng
+- Chống chỉ định
+= NSAID hỗ trợ, xử lý nguyên nhân là chính.
+? Bệnh nhân bị loét chấn thương do răng sắc. Điều trị đúng thứ tự:
++ Loại bỏ tác nhân trước, có thể bôi corticosteroid nhẹ hỗ trợ
+- Corticosteroid toàn thân ngay
+- Kháng sinh
+- NSAID liều cao
+= Loại bỏ nguyên nhân.
+? Bệnh nhân lưỡi bản đồ có triệu chứng nóng rát. Có thể dùng:
++ Corticosteroid tại chỗ
+- Kháng sinh toàn thân
+- Kháng nấm toàn thân
+- Phẫu thuật
+= Lưỡi bản đồ có triệu chứng là chỉ định corticosteroid tại chỗ.
+? Bệnh nhân viêm khớp dạng thấp đang dùng corticosteroid lâu dài, đến nhổ răng. Bên cạnh nguy cơ nhiễm trùng, cần hỏi thêm:
++ Liều và thời gian dùng để đánh giá ức chế thượng thận, phối hợp bác sĩ
+- Màu thuốc
+- Giá thuốc
+- Không cần hỏi
+= Đánh giá ức chế trục thượng thận.
+? Bệnh nhân đau răng cấp đã dùng ibuprofen 2.400 mg/ngày nhưng vẫn đau. Xử trí hợp lý:
++ Không tăng thêm ibuprofen; xử lý nguyên nhân tại chỗ, phối hợp paracetamol
+- Tăng ibuprofen lên 4.000 mg/ngày
+- Thêm naproxen
+- Thêm aspirin
+= Không vượt liều tối đa, không phối hợp 2 NSAID.
+@nc
+? Vì sao corticosteroid chống viêm mạnh hơn NSAID?
++ Tác động phía trên (ức chế phospholipase A2), giảm cả prostaglandin và leukotrien, ức chế cytokine
+- Vì liều cao hơn
+- Vì ức chế COX mạnh hơn
+- Vì giảm đau trực tiếp
+= Tác động sớm hơn trong chuỗi viêm.
+? Vì sao aspirin liều thấp có tác dụng chống huyết khối kéo dài dù thuốc thải nhanh?
++ Ức chế không hồi phục COX-1 trong tiểu cầu (tiểu cầu không tổng hợp lại enzym)
+- Vì tích lũy trong máu
+- Vì tăng tiểu cầu
+- Vì ức chế COX-2
+= Tiểu cầu không có nhân, không tái tạo COX.
+? Vì sao NSAID có thể gây suy thận cấp?
++ Ức chế prostaglandin duy trì tưới máu thận
+- Vì độc trực tiếp ống thận như amphotericin
+- Vì gây sỏi thận
+- Vì giảm đường huyết
+= COX-1 duy trì tưới máu thận.
+? NSAID gây thiểu ối từ tuần 20 thai kỳ do:
++ Ảnh hưởng chức năng thận thai nhi
+- Gây chảy máu tử cung
+- Kích thích co tử cung
+- Tăng đường huyết mẹ
+= Thận thai giảm tạo nước tiểu.
+? Vì sao coxib tăng nguy cơ huyết khối?
++ Giảm prostacyclin (COX-2) mà không giảm thromboxan (COX-1), lệch về phía tạo huyết khối
+- Vì tăng số lượng tiểu cầu
+- Vì tăng cholesterol
+- Vì ức chế COX-1 mạnh
+= Lệch cân bằng prostacyclin/thromboxan.
+? Vì sao corticosteroid làm tăng nhiễm nấm Candida?
++ Ức chế miễn dịch, giảm thực bào và di chuyển tế bào viêm
+- Vì cung cấp đường cho nấm
+- Vì làm khô miệng
+- Vì là kháng sinh
+= Ức chế miễn dịch.
+? Ngừng đột ngột corticosteroid kéo dài gây suy thượng thận cấp vì:
++ Tuyến thượng thận bị ức chế lâu ngày không kịp tiết lại cortisol
+- Thuốc gây tổn thương tuyến yên vĩnh viễn
+- Vì thiếu kali
+- Vì tăng đường huyết
+= Ức chế trục hạ đồi – tuyến yên – thượng thận.
+? Chọn câu đúng về khác biệt ngừng thuốc giữa kháng sinh và corticosteroid:
++ Kháng sinh không giảm liều dần; corticosteroid > 5 ngày phải giảm dần
+- Cả hai đều giảm dần
+- Kháng sinh giảm dần, corticosteroid ngừng ngay
+- Không có quy tắc
+= Khác biệt quan trọng.
+? Vì sao NSAID làm giảm tác dụng thuốc hạ huyết áp?
++ Ức chế prostaglandin gây giữ muối nước, co mạch thận
+- Vì NSAID là thuốc tăng huyết áp trực tiếp
+- Vì tương tác hấp thu
+- Vì tăng chuyển hóa thuốc hạ áp
+= Giữ muối nước.
+? Dạng corticosteroid nào có thời gian tác dụng dài nhất trong các lựa chọn?
++ Dexamethasone
+- Hydrocortisone
+- Prednisolone
+- Methylprednisolone
+= Dexamethasone 36–72 giờ.
+? Ưu điểm của corticosteroid tại chỗ so với toàn thân trong bệnh niêm mạc là:
++ Hiệu quả tại chỗ, ít tác dụng phụ toàn thân
+- Mạnh hơn toàn thân trong mọi trường hợp
+- Không bao giờ gây nấm
+- Không cần hướng dẫn
+= Tại chỗ là chính khi không có bệnh toàn thân.
+? Vì sao corticosteroid làm chậm tăng trưởng ở trẻ?
++ Ức chế tạo xương và tác động lên trục tăng trưởng
+- Vì gây thiếu sắt
+- Vì gây nhiễm nấm
+- Vì làm giảm ăn
+= Corticosteroid kéo dài: chậm tăng trưởng.
+? Phối hợp NSAID + paracetamol có lợi vì:
++ Hai cơ chế khác nhau cho tác dụng giảm đau tốt hơn
+- Paracetamol là NSAID mạnh
+- Giảm hoàn toàn tác dụng phụ NSAID
+- Tăng kháng khuẩn
+= Phối hợp giảm đau.
+? Thời gian ibuprofen đạt đỉnh và bán thải là:
++ Đỉnh 1–2 giờ, bán thải ~2 giờ
+- Đỉnh 12 giờ, bán thải 24 giờ
+- Đỉnh 5 phút, bán thải 1 tuần
+- Không hấp thu
+= Ibuprofen phải dùng nhiều lần/ngày.
+? Naproxen thải chủ yếu qua:
++ Nước tiểu (~95%)
+- Phân
+- Phổi
+- Mồ hôi
+= Naproxen thải ~95% qua nước tiểu.
+? Vì sao NSAID gây thiếu máu khi dùng kéo dài?
++ Chảy máu tiêu hóa rỉ rả và giảm erythropoietin do hại thận
+- Phá hủy hồng cầu trực tiếp
+- Thiếu vitamin C
+- Ức chế tủy toàn bộ
+= Mất máu và giảm erythropoietin.
+? Corticosteroid gây hạ kali máu vì:
++ Tác dụng mineralocorticoid giữ natri, thải kali
+- Gây nôn
+- Gây tiêu chảy
+- Tăng hấp thu kali
+= Giữ natri, thải kali.
+? Triamcinolone hexacetonide tiêm tổn thương tối đa:
++ 5 mg
+- 500 mg
+- 50 mg
+- 0,05 mg
+= Tối đa 5 mg.
+? Tác dụng chống viêm của NSAID xuất hiện ở liều:
++ Cao hơn liều giảm đau, hạ sốt
+- Thấp hơn liều giảm đau
+- Bằng liều aspirin dự phòng tim
+- Không có tác dụng chống viêm
+= Chống viêm cần liều cao hơn.
+? Vì sao cần kiểm tra dị ứng sulfonamid trước khi kê celecoxib?
++ Celecoxib có cấu trúc sulfonamid, nguy cơ phản ứng chéo
+- Vì celecoxib là kháng sinh
+- Vì gây nhiễm sắc
+- Không cần
+= Chống chỉ định dị ứng sulfonamid.
+? Corticosteroid ức chế TNF-α và interleukin có ý nghĩa:
++ Giảm tín hiệu viêm và đáp ứng miễn dịch
+- Tăng viêm
+- Tăng kháng thể
+- Không ảnh hưởng
+= Ức chế cytokine viêm.
+? Methylprednisolone có các dạng viên:
++ 4 mg, 16 mg
+- 400 mg, 1.600 mg
+- 0,4 mg
+- Chỉ dạng tiêm
+= Viên 4 mg, 16 mg.
+? Trong bảng so sánh, tác dụng phụ chính của NSAID khác corticosteroid ở chỗ:
++ NSAID: dạ dày, thận, tim mạch, chảy máu; corticosteroid: đường huyết, xương, nhiễm trùng, thượng thận
+- NSAID gây Cushing
+- Corticosteroid gây chảy máu do ức chế tiểu cầu
+- Không khác
+= So sánh tác dụng phụ.
+? Vì sao không phối hợp hai NSAID cùng lúc?
++ Không tăng hiệu quả đáng kể mà cộng dồn tác dụng phụ dạ dày, thận, chảy máu
+- Vì hai NSAID đối kháng nhau
+- Vì gây nghiện
+- Vì làm mất tác dụng chống viêm
+= Không phối hợp hai NSAID.

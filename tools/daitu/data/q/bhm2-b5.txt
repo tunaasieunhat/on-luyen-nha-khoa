@@ -1,0 +1,747 @@
+@cb
+? Dị ứng khác kích ứng ở điểm:
++ Dị ứng qua cơ chế miễn dịch, cần mẫn cảm trước
+- Dị ứng là tổn thương hóa học trực tiếp
+- Kích ứng cần mẫn cảm trước
+- Kích ứng qua IgE
+= Dị ứng: quá mẫn miễn dịch, cần mẫn cảm; kích ứng: tổn thương trực tiếp.
+? Vì sao niêm mạc miệng ít bị dị ứng tiếp xúc hơn da?
++ Nước bọt pha loãng, rửa trôi dị nguyên và niêm mạc nhiều mạch máu
+- Niêm mạc miệng không có tế bào miễn dịch
+- Niêm mạc miệng sừng hóa dày hơn da
+- Miệng luôn có nhiệt độ thấp
+= Nước bọt pha loãng, rửa trôi; dị nguyên hấp thu và đi nhanh.
+? Quá mẫn type I được trung gian bởi:
++ IgE, dưỡng bào, histamine
+- Lympho T
+- IgG và bổ thể
+- Phức hợp miễn dịch
+= Type I: IgE, dưỡng bào, bạch cầu ái kiềm.
+? Quá mẫn type IV được trung gian bởi:
++ Tế bào lympho T
+- IgE
+- Dưỡng bào
+- Kháng thể IgM
+= Type IV: lympho T, khởi phát muộn.
+? Thời gian khởi phát của quá mẫn type IV là:
++ 24–72 giờ
+- Vài giây
+- Vài phút
+- Vài tháng
+= Type IV muộn 24–72 giờ.
+? Xét nghiệm phù hợp cho quá mẫn type IV là:
++ Test áp da (patch test)
+- Test lẩy da
+- IgE đặc hiệu
+- Western Blot
+= Type IV: test áp da.
+? Xét nghiệm phù hợp cho quá mẫn type I là:
++ Test lẩy da, IgE đặc hiệu
+- Test áp da
+- Sinh thiết
+- Nuôi cấy
+= Type I: test lẩy da, IgE đặc hiệu.
+? Bệnh nào là ví dụ của quá mẫn type IV?
++ Viêm miệng tiếp xúc
+- Phản vệ
+- Hội chứng dị ứng miệng
+- Dị ứng latex type I
+= Type IV: viêm miệng/môi tiếp xúc, dạng lichen do amalgam.
+? Chất tạo hương hay gây dị ứng trong nha khoa là:
++ Cinnamaldehyde (quế), menthol, eugenol
+- Đường saccharin
+- Nước cất
+- Natri clorid
+= Hương liệu: quế, menthol, eugenol.
+? Chất bảo quản adrenaline trong ống thuốc tê có thể gây phản ứng là:
++ Metabisulfite
+- Lidocaine
+- Natri clorid
+- Nước cất
+= Metabisulfite (chất bảo quản adrenaline), paraben.
+? Viêm gai lưỡi thoáng qua chủ yếu ảnh hưởng:
++ Nhú dạng nấm
+- Nhú đài
+- Nhú lá
+- Nhú chỉ
+= Viêm chủ yếu ở nhú dạng nấm.
+? Viêm gai lưỡi thoáng qua thể lan tỏa thường khỏi sau:
++ Khoảng 7 ngày
+- Vài giờ
+- 3 tháng
+- 1 năm
+= Thể lan tỏa khỏi khoảng 7 ngày, có thể tái phát.
+? Điều trị đa số trường hợp viêm gai lưỡi thoáng qua là:
++ Không cần điều trị đặc hiệu
+- Kháng sinh toàn thân
+- Kháng nấm
+- Phẫu thuật cắt nhú
+= Đa số không cần điều trị đặc hiệu.
+? Hội chứng dị ứng miệng còn gọi là:
++ Hội chứng dị ứng phấn hoa – thực phẩm
+- Hội chứng latex – trái cây
+- Hội chứng Heerfordt
+- Phù mạch di truyền
+= OAS = hội chứng dị ứng phấn hoa – thực phẩm.
+? Cơ chế của hội chứng dị ứng miệng là:
++ Phản ứng chéo giữa protein phấn hoa và protein thực phẩm sống, qua IgE
+- Quá mẫn type IV do kim loại
+- Bradykinin do ACE inhibitor
+- Kích ứng hóa học trực tiếp
+= OAS: type I, phản ứng chéo phấn hoa – thực phẩm.
+? Hội chứng dị ứng miệng hay gặp ở người:
++ Viêm mũi dị ứng do phấn hoa
+- Đái tháo đường
+- Suy thận
+- Thiếu máu
+= Hay ở người viêm mũi dị ứng phấn hoa, nữ nhiều hơn.
+? Protein PR-10 và profilin trong hội chứng dị ứng miệng có đặc điểm:
++ Không bền nhiệt, thực phẩm nấu chín thường ăn được
+- Bền nhiệt, gây phản ứng nặng
+- Chỉ có trong thịt
+- Không gây triệu chứng
+= Không bền nhiệt → nấu chín thường ăn được.
+? Protein chuyển lipid trong dị ứng thực phẩm có đặc điểm:
++ Bền nhiệt, bền tiêu hóa, có thể gây phản ứng nặng
+- Không bền nhiệt, chỉ gây ngứa nhẹ
+- Bị phá hủy khi nấu
+- Chỉ có trong phấn hoa
+= Protein chuyển lipid bền nhiệt, có thể phản ứng nặng.
+? Triệu chứng của hội chứng dị ứng miệng thường xuất hiện:
++ Vài phút sau ăn, tự hết trong vài phút đến 30 phút
+- 3 ngày sau ăn
+- Sau 1 tuần
+- Chỉ khi ngủ
+= Khởi phát vài phút, tự hết trong 30 phút.
+? Hội chứng dị ứng miệng độ IV là:
++ Phù thanh quản hoặc sốc
+- Chỉ ở khoang miệng
+- Miệng kèm tiêu hóa
+- Miệng kèm mề đay
+= Độ IV: phù thanh quản hoặc sốc.
+? Vị trí tiêm epinephrine trong phản vệ là:
++ Tiêm bắp mặt trước – ngoài giữa đùi
+- Tiêm dưới da cánh tay
+- Tiêm tĩnh mạch ngay lập tức
+- Tiêm trong da
+= Tiêm bắp mặt trước – ngoài giữa đùi.
+? Liều epinephrine tiêm bắp trong phản vệ là:
++ 0,01 mg/kg (dung dịch 1 mg/mL)
+- 1 mg/kg
+- 0,1 mg/kg
+- 10 mg cố định
+= 0,01 mg/kg, tối đa 0,5 mg (≥ 12 tuổi), 0,3 mg (< 12 tuổi).
+? Liều epinephrine tối đa mỗi lần cho người từ 12 tuổi là:
++ 0,5 mg
+- 5 mg
+- 0,05 mg
+- 1 mg
+= Tối đa 0,5 mg ở ≥ 12 tuổi.
+? Liều epinephrine tối đa mỗi lần cho trẻ dưới 12 tuổi là:
++ 0,3 mg
+- 0,5 mg
+- 1 mg
+- 0,03 mg
+= Trẻ < 12 tuổi tối đa 0,3 mg.
+? Epinephrine có thể nhắc lại sau bao lâu nếu chưa đáp ứng?
++ 5–15 phút
+- 1 giờ
+- 24 giờ
+- Không được nhắc lại
+= Nhắc lại sau 5–15 phút.
+? Phù mạch là sưng do:
++ Tăng tính thấm thành mạch ở mô dưới da/dưới niêm mạc
+- Tắc ống tuyến nước bọt
+- Áp-xe răng
+- U lành tính
+= Phù mạch: tăng tính thấm thành mạch.
+? Thuốc hạ áp liên quan phù mạch qua bradykinin là:
++ Thuốc ức chế men chuyển (captopril, enalapril)
+- Chẹn kênh calci
+- Lợi tiểu thiazide
+- Chẹn beta
+= ACE inhibitor gây phù mạch qua bradykinin.
+? Phù mạch qua bradykinin có đặc điểm:
++ Thường không có mề đay và không đáp ứng kháng histamine
+- Luôn kèm mề đay
+- Đáp ứng tốt kháng histamine
+- Qua IgE
+= Bradykinin: không mề đay, không đáp ứng kháng histamine.
+? Phù mạch di truyền liên quan thiếu hụt:
++ C1-INH (chất ức chế C1 esterase)
+- Yếu tố VIII
+- NADPH oxidase
+- IgA
+= Phù mạch di truyền: thiếu/rối loạn C1-INH.
+? Thuốc đặc hiệu cho phù mạch do bradykinin là:
++ C1-INH, ecallantide, icatibant
+- Kháng histamine H1
+- Penicillin
+- Fluconazole
+= C1-INH, ecallantide, icatibant.
+? Phù mạch thường giảm trong:
++ 24–72 giờ
+- Vài phút
+- 2 tuần
+- 3 tháng
+= Thường giảm trong 24–72 giờ.
+? Dấu hiệu đe dọa đường thở trong phù mạch là:
++ Giọng trầm, khàn tiếng, mất tiếng, khó thở
+- Sưng môi nhẹ
+- Ngứa da
+- Ban đỏ quanh miệng
+= Khàn tiếng, mất tiếng, khó thở = đe dọa đường thở.
+? Loại găng thay thế cho người dị ứng latex là:
++ Vinyl hoặc nitrile
+- Găng latex có bột
+- Găng latex không bột
+- Găng cao su tự nhiên
+= Dùng găng vinyl hoặc nitrile.
+? Dị ứng latex phản ứng chéo với trái cây nào?
++ Chuối, dứa, kiwi, bơ
+- Táo, lê, đào
+- Cam, chanh, bưởi
+- Nho, dâu
+= Hội chứng latex – trái cây: chuối, dứa, kiwi, bơ, hạt dẻ, xoài.
+? Đối tượng nguy cơ cao dị ứng latex là:
++ Trẻ tật nứt đốt sống, mổ nhiều lần trước 7 tuổi
+- Người ăn chay
+- Người cao tuổi khỏe mạnh
+- Vận động viên
+= Nhân viên y tế, công nhân cao su, nứt đốt sống, mổ nhiều lần trước 7 tuổi.
+? Nguồn latex trong phòng nha gồm:
++ Găng tay, đê cao su, cốc đánh bóng
+- Mũi khoan kim cương
+- Composite
+- Sứ
+= Găng, đê cao su, ống cao su, cốc đánh bóng, bát trộn alginate.
+? Biện pháp quan trọng nhất phòng dị ứng latex là:
++ Khai thác tiền sử và tránh tiếp xúc
+- Dùng thuốc dự phòng thay cho tránh tiếp xúc
+- Dùng găng latex không bột
+- Rửa tay sau điều trị
+= Khai thác tiền sử, tránh tiếp xúc là quan trọng nhất.
+? Bệnh nhân dị ứng latex nặng nên được xếp lịch hẹn:
++ Đầu ngày, môi trường hoàn toàn không latex
+- Cuối ngày
+- Giữa trưa
+- Bất kỳ lúc nào
+= Hẹn đầu ngày khi không khí chưa có bột latex.
+? Tỷ lệ dị ứng thật trong số người tự nói bị phản ứng với thuốc tê là:
++ Khoảng 1% hoặc ít hơn
+- Khoảng 50%
+- Khoảng 90%
+- 100%
+= Dị ứng thuốc tê thật rất hiếm (≤ 1%).
+? Nhóm thuốc tê dị ứng càng hiếm là:
++ Nhóm amid (lidocaine, articaine)
+- Nhóm ester
+- Thuốc tê bôi
+- Không nhóm nào
+= Nhóm amid càng hiếm dị ứng.
+? Phản ứng nào sau tiêm thuốc tê thường KHÔNG do dị ứng?
++ Ngất do phản xạ phế vị, lo âu
+- Mề đay ngứa
+- Sưng mặt
+- Hạ huyết áp kèm mề đay
+= Ngất, tim nhanh do adrenaline, ngộ độc do tiêm mạch không phải dị ứng.
+? Tim nhanh, hồi hộp ngay sau tiêm thuốc tê thường do:
++ Adrenaline trong thuốc tê
+- Dị ứng IgE
+- Methemoglobin
+- Thuốc tê nhóm amid
+= Tim nhanh do adrenaline.
+? Co giật sau tiêm thuốc tê gợi ý:
++ Ngộ độc do tiêm nhầm vào mạch máu
+- Dị ứng type IV
+- Ngất phế vị
+- Hội chứng dị ứng miệng
+= Tiêm nhầm mạch gây ngộ độc thuốc tê.
+? Nếu nghi dị ứng metabisulfite, nên chọn:
++ Thuốc tê không có adrenaline
+- Thuốc tê có adrenaline liều cao
+- Không gây tê
+- Gây mê toàn thân cho mọi thủ thuật
+= Metabisulfite là chất bảo quản adrenaline.
+? Viêm miệng tiếp xúc dị ứng là quá mẫn type:
++ IV
+- I
+- II
+- III
+= Viêm miệng tiếp xúc dị ứng: type IV.
+? Viêm miệng tiếp xúc do quế thường do:
++ Hương quế nhân tạo nồng độ cao trong kẹo, kem đánh răng
+- Ăn bánh quế nướng
+- Thuốc kháng sinh
+- Amalgam
+= Hương quế nhân tạo (cinnamaldehyde).
+? Viêm miệng do kẹo cao su vị quế thường khu trú ở:
++ Má và bờ bên lưỡi
+- Khẩu cái cứng
+- Nướu răng cửa
+- Môi trên
+= Kẹo/kẹo cao su → khu trú má, bờ lưỡi; kem đánh răng → lan tỏa.
+? Sau khi ngừng sản phẩm chứa quế, tổn thương thường hết trong:
++ Khoảng 1 tuần
+- 1 ngày
+- 3 tháng
+- 1 năm
+= Hết khoảng 1 tuần; dùng lại tái xuất hiện trong ~24 giờ.
+? Tỷ lệ viêm môi mạn có thể do tiếp xúc dị ứng là:
++ Khoảng 25%
+- Khoảng 2%
+- Khoảng 75%
+- 100%
+= ~25% viêm môi mạn do tiếp xúc dị ứng.
+? Dị nguyên điển hình gây viêm môi tiếp xúc là:
++ Nickel, balsam Peru, paraben
+- Fluor, calci
+- Vitamin C
+- Muối ăn
+= Nickel, balsam Peru, paraben.
+? Viêm da quanh miệng liên quan chặt với:
++ Lạm dụng corticosteroid bôi mặt
+- Thiếu vitamin C
+- Dị ứng thuốc tê
+- Amalgam
+= Viêm da quanh miệng liên quan lạm dụng corticosteroid bôi.
+? Đặc điểm phân bố của viêm da quanh miệng là:
++ Chừa một dải da lành sát viền môi
+- Chỉ ở viền môi đỏ
+- Lan vào niêm mạc miệng
+- Chỉ ở cằm
+= Sẩn đỏ quanh miệng, chừa dải da lành sát viền môi.
+? Điều trị tiêu chuẩn của viêm da quanh miệng là:
++ Ngừng corticosteroid bôi, tetracycline uống
+- Tăng liều corticosteroid bôi
+- Kháng histamine
+- Kháng nấm
+= Ngừng corticosteroid; tetracycline uống (tránh trẻ em, phụ nữ có thai).
+? Sarcoidosis là:
++ Tình trạng u hạt mạn tính không rõ nguyên nhân
+- Nhiễm lao
+- Dị ứng type I
+- Ung thư tuyến nước bọt
+= Sarcoidosis: u hạt mạn không rõ nguyên nhân.
+? Hội chứng Heerfordt gồm:
++ Sưng tuyến mang tai hai bên, viêm màng bồ đào, sốt, liệt dây VII
+- Loét miệng, loét sinh dục, viêm màng bồ đào
+- Khô mắt, khô miệng, viêm khớp
+- Viêm khớp, viêm niệu đạo, viêm kết mạc
+= Heerfordt trong sarcoidosis.
+? Xét nghiệm máu tăng ở khoảng 60% bệnh nhân sarcoidosis là:
++ Men chuyển (ACE) huyết thanh
+- Ferritin
+- c-ANCA
+- IgE toàn phần
+= ACE huyết thanh tăng ở ~60%.
+? Vị trí sinh thiết hỗ trợ chẩn đoán sarcoidosis vùng miệng là:
++ Tuyến nước bọt phụ
+- Tuyến mang tai
+- Lưỡi
+- Hạch dưới hàm
+= Sinh thiết tuyến phụ; tránh tuyến mang tai.
+? Phản ứng dạng lichen do vật liệu nha khoa thường liên quan nhất với:
++ Amalgam
+- Sứ
+- Glass ionomer
+- Gutta-percha
+= Thường liên quan amalgam.
+? Phản ứng dạng lichen do vật liệu khác lichen phẳng ở điểm:
++ Khu trú đúng chỗ tiếp xúc phục hồi
+- Đối xứng hai bên
+- Không liên quan vật liệu
+- Không bao giờ thoái triển
+= Khu trú, liên quan vật liệu, thoái triển khi thay.
+? Vật liệu thay thế ưu tiên khi phản ứng dạng lichen do amalgam là:
++ Glass ionomer, sứ
+- Amalgam mới
+- Hợp kim nickel
+- Hợp kim cobalt
+= Ưu tiên glass ionomer, sứ.
+? Câu "nhận diện mức độ nặng trước, xác định dị nguyên sau" nhấn mạnh:
++ Ưu tiên phát hiện phản vệ, phù thanh quản để cấp cứu
+- Ưu tiên test dị ứng trước mọi thứ
+- Không cần xác định dị nguyên
+- Chỉ điều trị khi biết dị nguyên
+= Khó thở, khàn tiếng, tụt huyết áp là cấp cứu.
+? Thuốc ban đầu trong điều trị sarcoidosis là:
++ Corticosteroid
+- Kháng sinh
+- Kháng histamine
+- Epinephrine
+= Corticosteroid là ban đầu.
+@vd case
+? Bệnh nhân bị viêm mũi dị ứng mùa phấn hoa, ăn táo sống thì ngứa rát môi, họng vài phút rồi hết; ăn táo nướng thì không sao. Chẩn đoán:
++ Hội chứng dị ứng miệng
+- Viêm miệng tiếp xúc
+- Phù mạch di truyền
+- Viêm gai lưỡi thoáng qua
+= OAS: phản ứng chéo phấn hoa – trái cây sống, protein không bền nhiệt.
+? Bệnh nhân hội chứng dị ứng miệng hỏi có phải kiêng tuyệt đối mọi trái cây không. Tư vấn đúng:
++ Tránh thực phẩm gây phản ứng một cách cá thể hóa; nhiều loại ăn được khi nấu chín
+- Kiêng tuyệt đối mọi trái cây suốt đời
+- Không cần kiêng gì
+- Ăn nhiều để giải mẫn cảm
+= Cá thể hóa, không kiêng quá mức.
+? Bệnh nhân từng sưng họng, khó thở khi ăn đào. Ngoài tránh thực phẩm, nên:
++ Mang bút tiêm epinephrine
+- Chỉ mang kháng histamine
+- Không cần chuẩn bị gì
+- Uống corticosteroid hằng ngày
+= Từng phản ứng nặng → mang bút epinephrine.
+? Bệnh nhân 30 tuổi, 60 kg, sau khi đeo găng latex khám miệng thì nổi mề đay toàn thân, khó thở, tụt huyết áp. Xử trí đầu tiên:
++ Tiêm bắp epinephrine 0,5 mg ở đùi, gọi cấp cứu
+- Cho uống kháng histamine rồi theo dõi
+- Tiêm tĩnh mạch 1 mg epinephrine không pha
+- Cho bệnh nhân ngồi dậy đi lại
+= Phản vệ: epinephrine tiêm bắp sớm (0,01 mg/kg, tối đa 0,5 mg).
+? Trẻ 20 kg bị phản vệ tại phòng nha. Liều epinephrine tiêm bắp phù hợp:
++ 0,2 mg
+- 2 mg
+- 0,5 mg
+- 0,02 mg
+= 0,01 mg/kg × 20 kg = 0,2 mg (dưới mức tối đa 0,3 mg).
+? Bệnh nhân tăng huyết áp dùng enalapril 2 năm, sáng nay sưng to môi và lưỡi, không ngứa, không mề đay, uống kháng histamine không đỡ. Nghĩ đến:
++ Phù mạch do bradykinin liên quan ACE inhibitor
+- Dị ứng type I với thức ăn
+- Viêm miệng tiếp xúc
+- Áp-xe sàn miệng
+= ACE inhibitor: phù mạch không mề đay, không đáp ứng kháng histamine.
+? Với bệnh nhân phù mạch do ACE inhibitor, sau khi qua cơn cần:
++ Ngừng và tránh dùng lại thuốc ức chế men chuyển
+- Tăng liều thuốc
+- Chuyển sang ACE inhibitor khác cùng nhóm
+- Không cần thay đổi gì
+= Ngừng và tránh ACE inhibitor.
+? Bệnh nhân phù mạch, nói giọng khàn, khó thở tăng dần. Ưu tiên:
++ Đánh giá và bảo đảm đường thở, chuẩn bị đặt nội khí quản/mở khí quản
+- Hỏi kỹ tiền sử dị nguyên trước
+- Làm test áp da
+- Cho về nhà theo dõi
+= Đánh giá đường thở trước khi tìm nguyên nhân.
+? Bệnh nhân có tiền sử nhiều đợt sưng mặt, đau bụng không rõ nguyên nhân, mẹ cũng vậy, cần nhổ răng khôn. Lưu ý:
++ Nghi phù mạch di truyền, phối hợp chuyên khoa dự phòng trước thủ thuật và theo dõi sau
+- Nhổ bình thường không cần lưu ý
+- Chống chỉ định tuyệt đối mọi thủ thuật
+- Chỉ cần cho kháng histamine
+= Thủ thuật nha khoa có thể khởi phát cơn phù mạch di truyền.
+? Điều dưỡng nha khoa bị ngứa đỏ, nứt da tay sau nhiều tháng đeo găng, xuất hiện sau 1–2 ngày tiếp xúc. Nghĩ đến:
++ Viêm da tiếp xúc type IV do hóa chất gia công cao su
+- Dị ứng latex type I
+- Phản vệ
+- Nấm da
+= Type IV: viêm da tiếp xúc muộn.
+? Trẻ 10 tuổi nứt đốt sống, mổ nhiều lần, cần trám răng. Chuẩn bị phù hợp:
++ Khai thác tiền sử latex, dùng găng nitrile, môi trường không latex, hẹn đầu ngày
+- Dùng găng latex có bột
+- Không cần lưu ý
+- Cho kháng histamine dự phòng là đủ
+= Nhóm nguy cơ cao dị ứng latex.
+? Bệnh nhân dị ứng latex kể hay ngứa miệng khi ăn chuối và kiwi. Hiện tượng này là:
++ Phản ứng chéo latex – trái cây
+- Hội chứng dị ứng miệng do phấn hoa
+- Viêm miệng tiếp xúc do quế
+- Ngộ độc thực phẩm
+= Hội chứng latex – trái cây.
+? Bệnh nhân ngất, da tái, mạch chậm ngay khi thấy kim tiêm và vừa tiêm thuốc tê, không mề đay. Nhận định:
++ Ngất phế vị do lo âu, không phải dị ứng
+- Phản vệ, tiêm epinephrine ngay
+- Dị ứng lidocaine, ghi vào hồ sơ
+- Ngộ độc thuốc tê
+= Ngất phế vị không phải dị ứng.
+? Bệnh nhân kể từng "dị ứng thuốc tê" vì tim đập nhanh khi nhổ răng. Thái độ đúng:
++ Khai thác kỹ; nhiều khả năng do adrenaline, chuyển test nếu cần, không ghi dị ứng khi chưa đủ bằng chứng
+- Từ chối gây tê vĩnh viễn
+- Ghi ngay "dị ứng thuốc tê" vào hồ sơ
+- Gây mê toàn thân cho mọi thủ thuật
+= Phần lớn phản ứng không phải dị ứng.
+? Bệnh nhân bị mề đay, sưng mặt sau tiêm articaine có adrenaline; test cho thấy dị ứng metabisulfite. Lựa chọn lần sau:
++ Thuốc tê nhóm amid không có adrenaline
+- Articaine có adrenaline liều thấp
+- Không gây tê
+- Thuốc tê ester có adrenaline
+= Metabisulfite là chất bảo quản adrenaline.
+? Bệnh nhân bị nóng rát, mảng trắng lởm chởm ở má và bờ lưỡi bên phải, hay nhai kẹo cao su vị quế bên đó. Bước xác nhận tốt nhất:
++ Ngừng kẹo và theo dõi; hết sau khoảng 1 tuần là xác nhận
+- Sinh thiết cắt rộng
+- Kê kháng nấm
+- Test lẩy da
+= Ngừng sản phẩm và theo dõi.
+? Bệnh nhân đổi kem đánh răng mới, sau đó toàn bộ niêm mạc miệng đỏ, rát lan tỏa. Nguyên nhân gợi ý:
++ Viêm miệng tiếp xúc do thành phần kem đánh răng
+- Nấm Candida
+- Lichen phẳng
+- Hội chứng dị ứng miệng
+= Kem đánh răng/nước súc miệng → tổn thương lan tỏa.
+? Phụ nữ hay dùng son môi mới, môi khô, bong vảy, đỏ sưng kéo dài 2 tháng. Xét nghiệm giúp tìm tác nhân:
++ Test áp da
+- Test lẩy da
+- Sinh thiết môi
+- Công thức máu
+= Viêm môi tiếp xúc: test áp da.
+? Phụ nữ 30 tuổi bôi kem corticosteroid lên mặt nhiều tháng, nay có sẩn đỏ, mụn mủ quanh miệng chừa viền môi. Xử trí:
++ Ngừng corticosteroid bôi, cân nhắc tetracycline uống
+- Tăng corticosteroid bôi mạnh hơn
+- Kháng nấm bôi
+- Kháng histamine
+= Viêm da quanh miệng.
+? Bệnh nhân viêm da quanh miệng sau khi ngừng corticosteroid thấy nặng lên trong tuần đầu. Giải thích:
++ Bệnh có thể nặng lên tạm thời sau ngừng, cần kiên trì
+- Phải dùng lại corticosteroid ngay
+- Chứng tỏ chẩn đoán sai
+- Do dị ứng tetracycline
+= Nặng lên tạm thời sau ngừng là thường gặp.
+? Phụ nữ mang thai bị viêm da quanh miệng. Thuốc nên tránh:
++ Tetracycline uống
+- Ngừng mỹ phẩm nghi ngờ
+- Ngừng corticosteroid bôi
+- Rửa mặt nhẹ nhàng
+= Tránh tetracycline ở trẻ em, phụ nữ có thai.
+? Bệnh nhân 35 tuổi sưng hai tuyến mang tai, sốt, đỏ mắt nhìn mờ, méo miệng. X-quang phổi có hạch rốn phổi. Nghĩ đến:
++ Hội chứng Heerfordt trong sarcoidosis
+- Quai bị
+- Sjögren
+- Lymphoma
+= Heerfordt: mang tai hai bên + màng bồ đào + sốt + liệt VII.
+? Bệnh nhân nghi sarcoidosis có sưng tuyến mang tai. Nên sinh thiết ở đâu?
++ Tuyến nước bọt phụ môi
+- Tuyến mang tai
+- Lưỡi
+- Nướu
+= Tránh sinh thiết tuyến mang tai vì nguy cơ rò, tổn thương VII.
+? Bệnh nhân có vệt trắng dạng lưới ở niêm mạc má trái phía sau, đúng chỗ tiếp xúc miếng trám amalgam lớn răng 37; bên phải bình thường. Hướng xử trí:
++ Đánh bóng miếng trám; không cải thiện và liên quan rõ thì thay bằng glass ionomer/sứ
+- Thay toàn bộ miếng trám amalgam trong miệng ngay
+- Kết luận lichen phẳng, corticosteroid toàn thân
+- Không cần làm gì
+= Phản ứng dạng lichen khu trú do amalgam.
+? Bệnh nhân vân trắng dạng lưới đối xứng hai bên má, không liên quan vị trí miếng trám. Bệnh nhân đòi thay hết amalgam. Thái độ đúng:
++ Giải thích nhiều khả năng lichen phẳng, không thay phục hồi hàng loạt khi chưa có liên hệ rõ
+- Thay hết amalgam theo yêu cầu
+- Nhổ các răng có amalgam
+- Kết luận dị ứng amalgam
+= Không thay phục hồi hàng loạt khi mối liên hệ chưa rõ.
+? Bệnh nhân nóng rát, phù môi, đỏ niêm mạc xuất hiện 20 phút sau khi làm răng. Việc cần rà soát:
++ Vật liệu, thuốc tê, găng đã dùng trong buổi điều trị
+- Thức ăn tuần trước
+- Thuốc đã dùng 5 năm trước
+- Không cần rà soát
+= Phản ứng trong 30 phút sau làm răng → rà soát vật liệu, thuốc tê, găng.
+? Trẻ 6 tuổi có vài sẩn đỏ đau ở đầu lưỡi xuất hiện 2 ngày, ăn uống bình thường. Xử trí phù hợp:
++ Trấn an, có thể là viêm gai lưỡi thoáng qua, tự khỏi
+- Sinh thiết ngay
+- Kê kháng sinh
+- Cắt bỏ nhú
+= Viêm gai lưỡi thoáng qua thể khu trú khỏi trong vài ngày.
+? Bệnh nhân ăn tôm thì ngứa miệng, nổi mề đay toàn thân và khò khè như hen. Mức độ theo phân độ hội chứng dị ứng miệng:
++ Độ III
+- Độ I
+- Độ II
+- Độ IV
+= Độ III: miệng + mề đay, phù, mũi hoặc hen.
+? Bệnh nhân ăn đậu phộng rang thì sưng môi, mề đay và khò khè. Theo protein phản ứng, nhận định đúng:
++ Có thể do protein bền nhiệt, nấu chín vẫn gây phản ứng nặng
+- Nấu chín sẽ hết phản ứng
+- Đây là dị ứng type IV
+- Không nguy hiểm
+= Protein bền nhiệt (chuyển lipid) vẫn gây phản ứng dù đã chế biến.
+? Trẻ có tiền sử phản vệ đến nhổ răng sữa. Chuẩn bị tại phòng nha cần có:
++ Epinephrine sẵn sàng, phác đồ cấp cứu phản vệ
+- Chỉ cần kháng histamine
+- Không cần chuẩn bị gì
+- Dùng găng latex có bột
+= Phòng nha luôn sẵn epinephrine và phác đồ phản vệ.
+? Bệnh nhân bị sưng môi nhẹ, ngứa, mề đay ở cổ sau ăn hải sản, không khó thở, không khàn tiếng, huyết áp ổn. Xử trí phù hợp:
++ Kháng histamine uống và theo dõi sát dấu hiệu đường thở
+- Đặt nội khí quản ngay
+- Không cần làm gì
+- Sinh thiết môi
+= Phù mạch qua histamine mức nhẹ: kháng histamine, theo dõi.
+? Nha sĩ bị mề đay, sổ mũi, khò khè mỗi khi đeo găng latex trong phòng. Biện pháp phù hợp:
++ Chuyển sang găng nitrile và môi trường làm việc không găng latex có bột
+- Đeo hai lớp găng latex
+- Uống kháng histamine trước ca làm
+- Tiếp tục bình thường
+= Dị ứng latex type I nghề nghiệp: tránh tiếp xúc.
+? Bệnh nhân bị co giật ngay sau khi tiêm thuốc tê vùng gai Spix, không hút ngược trước tiêm. Nguyên nhân nghĩ tới:
++ Ngộ độc thuốc tê do tiêm vào mạch máu
+- Dị ứng lidocaine type IV
+- Ngất phế vị
+- Hội chứng dị ứng miệng
+= Không hút ngược → tiêm mạch → ngộ độc.
+? Bệnh nhân có tổn thương trắng – đỏ ở má sau khi dùng nước súc miệng chứa quế, sinh thiết thấy thâm nhiễm lympho dày đặc quanh mạch. Bước tiếp theo:
++ Ngừng sản phẩm, theo dõi lành trong khoảng 1 tuần
+- Phẫu thuật cắt rộng như ung thư
+- Kháng nấm toàn thân
+- Hóa trị
+= Viêm miệng do quế có thể giống bạch sản; ngừng sản phẩm.
+? Thợ kim loại có viêm môi mạn, môi đỏ bong vảy, hay ngậm dụng cụ kim loại. Dị nguyên nghi ngờ hàng đầu:
++ Nickel
+- Latex
+- Quế
+- Phấn hoa
+= Nickel là dị nguyên điển hình gây viêm môi tiếp xúc.
+? Bệnh nhân hàm giả nhựa mới có niêm mạc dưới nền hàm đỏ rát, test áp da dương tính với methyl methacrylate. Xử trí:
++ Thay vật liệu nền hàm hoặc dùng nhựa trùng hợp hoàn toàn, tránh monomer dư
+- Tiếp tục dùng hàm và bôi corticosteroid suốt đời
+- Kê kháng nấm
+- Nhổ răng còn lại
+= Dị nguyên acrylic: monomer methyl methacrylate.
+? Bệnh nhân có ban đỏ quanh miệng, mũi, mắt, đang dùng kem đánh răng có fluor và kem dưỡng mới; không dùng corticosteroid. Hướng xử trí đầu tiên:
++ Ngừng mỹ phẩm, kem nghi ngờ; nếu không cải thiện cân nhắc tetracycline
+- Bắt đầu bôi corticosteroid
+- Kháng nấm toàn thân
+- Kháng virus
+= Viêm da quanh miệng có thể liên quan kem fluor, mỹ phẩm.
+? Bệnh nhân sarcoidosis có khô miệng nhiều. Hậu quả nha khoa cần dự phòng:
++ Sâu răng và nấm Candida
+- Phì đại nướu
+- Răng thừa
+- Mòn răng do acid
+= Khô miệng → sâu răng, Candida.
+@nc
+? Vì sao dị ứng cần "mẫn cảm trước"?
++ Lần tiếp xúc đầu tạo IgE/tế bào T nhớ, lần sau mới phát phản ứng
+- Vì dị nguyên cần thời gian tích lũy độc tính
+- Vì lần đầu dị nguyên không vào được cơ thể
+- Vì kích ứng chuyển thành dị ứng
+= Dị ứng cần mẫn cảm; lần tiếp xúc sau mới phát bệnh.
+? Cơ chế của hội chứng dị ứng miệng theo trình tự đúng:
++ Mẫn cảm qua hô hấp → Th2 → IgE gắn dưỡng bào → ăn thực phẩm tương tự → phóng histamine
+- Ăn thực phẩm → lympho T → viêm muộn 72 giờ
+- Tiếp xúc kim loại → ion gắn protein → type IV
+- ACE inhibitor → bradykinin → phù
+= Trình tự OAS qua Th2 (IL-4, IL-5, IL-13), IgE.
+? Vì sao thực phẩm chứa protein chuyển lipid nguy hiểm hơn PR-10?
++ Bền nhiệt và bền tiêu hóa nên vào được toàn thân, gây phản ứng nặng
+- Vì gây phản ứng type IV
+- Vì không gây triệu chứng ở miệng
+- Vì chỉ có trong thức ăn chín
+= Protein chuyển lipid không bị phá hủy khi chế biến, tiêu hóa.
+? Vì sao kháng histamine không hiệu quả với phù mạch do ACE inhibitor?
++ Trung gian là bradykinin, không phải histamine
+- Vì liều kháng histamine quá thấp
+- Vì phù do nhiễm trùng
+- Vì kháng histamine gây phù thêm
+= Phù mạch bradykinin không đáp ứng kháng histamine.
+? ACE inhibitor gây tích tụ bradykinin vì:
++ Men chuyển cũng phân hủy bradykinin; ức chế men làm bradykinin tăng
+- ACE inhibitor kích thích dưỡng bào
+- ACE inhibitor là dị nguyên IgE
+- ACE inhibitor gây thiếu C1-INH di truyền
+= Men chuyển phân hủy bradykinin.
+? Vì sao găng latex có bột nguy hiểm hơn găng không bột?
++ Bột mang protein latex phát tán vào không khí
+- Bột làm găng dày hơn
+- Bột chứa thuốc kháng sinh
+- Bột gây kích ứng type IV
+= Găng có bột phát tán protein latex vào không khí.
+? Nhận định đúng về thuốc dự phòng ở bệnh nhân dị ứng latex:
++ Kháng histamine/corticosteroid không ngăn hoàn toàn phản ứng
+- Thuốc dự phòng thay thế được việc tránh latex
+- Không cần thuốc vì latex vô hại
+- Epinephrine uống trước là đủ
+= Thuốc dự phòng không ngăn hoàn toàn; tránh tiếp xúc là chính.
+? Vì sao ghi nhầm "dị ứng thuốc tê" vào hồ sơ là có hại?
++ Bệnh nhân mất cơ hội được gây tê đúng cách ở các lần sau
+- Vì sẽ phải dùng thuốc tê mạnh hơn
+- Vì làm tăng nguy cơ ngất
+- Vì không có thuốc thay thế
+= Ghi nhầm làm bệnh nhân mất cơ hội gây tê đúng cách.
+? Dị ứng thật với cả nhóm ester và amid:
++ Cực hiếm, hầu như luôn tìm được thuốc tê phù hợp
+- Rất thường gặp
+- Chiếm 50% số người bị phản ứng
+- Bắt buộc gây mê toàn thân
+= Dị ứng cả hai nhóm cực hiếm.
+? Methemoglobin máu sau gây tê là phản ứng thuộc loại:
++ Không dị ứng (độc tính thuốc)
+- Type I
+- Type IV
+- Type III
+= Methemoglobin máu là phản ứng không dị ứng.
+? Mô học viêm miệng tiếp xúc do quế giống bệnh nào, dễ gây nhầm?
++ Thâm nhiễm lympho dày đặc, có thể viêm quanh mạch; lâm sàng giống bạch sản/ác tính
+- U hạt hoại tử bã đậu giống lao
+- Vi áp-xe ái toan
+- Tế bào nhân hạt cà phê
+= Dày sừng, thâm nhiễm lympho dày đặc, giống bạch sản.
+? Dùng lại sản phẩm chứa quế sau khi tổn thương đã hết thì tái xuất hiện trong khoảng:
++ 24 giờ
+- 5 phút
+- 1 tháng
+- 6 tháng
+= Dùng lại tái xuất hiện ~24 giờ.
+? Viêm da quanh miệng hiếm khi là dị ứng thật, cơ chế chủ yếu là:
++ Rối loạn liên quan lạm dụng corticosteroid bôi và kích thích tại chỗ
+- Quá mẫn type I với thực phẩm
+- Nhiễm virus herpes
+- Phản vệ
+= Liên quan corticosteroid bôi, mỹ phẩm, kem fluor, UV.
+? Vì sao tránh sinh thiết tuyến mang tai khi nghi sarcoidosis?
++ Nguy cơ rò nước bọt và tổn thương dây thần kinh VII
+- Vì tuyến mang tai không bị u hạt
+- Vì gây phản vệ
+- Vì kết quả luôn âm tính
+= Sinh thiết tuyến phụ an toàn hơn.
+? Sarcoidosis tổn thương tuyến nước bọt và tuyến lệ có thể nhầm với:
++ Hội chứng Sjögren
+- Hội chứng Reiter
+- Peutz–Jeghers
+- Phù mạch di truyền
+= Kèm tuyến lệ có thể giống Sjögren.
+? Cơ chế phản ứng dạng lichen do kim loại là:
++ Ion kim loại gắn protein biểu mô gây quá mẫn type IV
+- IgE gắn dưỡng bào
+- Bradykinin tăng
+- Nhiễm khuẩn
+= Phần lớn type IV: ion kim loại gắn protein biểu mô.
+? Test áp da âm tính ở bệnh nhân nghi phản ứng dạng lichen do amalgam có ý nghĩa:
++ Không loại trừ chẩn đoán
+- Loại trừ hoàn toàn
+- Khẳng định lichen phẳng
+- Khẳng định ung thư
+= Test áp da âm tính không loại trừ.
+? Bằng chứng xác nhận mạnh nhất cho phản ứng dạng lichen do vật liệu là:
++ Tổn thương thoái triển sau khi thay phục hồi
+- Test lẩy da dương tính
+- Tổn thương đối xứng
+- Bệnh nhân lo lắng
+= Thoái triển sau thay phục hồi là xác nhận.
+? Phân biệt u hạt sarcoidosis với lao trên mô học:
++ Sarcoidosis u hạt không hoại tử; lao có hoại tử bã đậu
+- Sarcoidosis có hoại tử bã đậu
+- Cả hai đều không có u hạt
+- Không phân biệt được
+= Sarcoidosis, Crohn: u hạt không hoại tử; lao: hoại tử bã đậu.
+? Vì sao phản ứng tiếp xúc kích ứng có thể xảy ra ở bất kỳ ai?
++ Vì là tổn thương trực tiếp do nồng độ cao/tiếp xúc lâu, không cần cơ chế miễn dịch
+- Vì mọi người đều có IgE với hóa chất
+- Vì do di truyền
+- Vì do virus
+= Kích ứng không qua miễn dịch.
+? Ở bệnh nhân phù mạch di truyền, cơn phù sau thủ thuật nha khoa có đặc điểm:
++ Có thể xuất hiện muộn, cần theo dõi sau điều trị
+- Luôn xuất hiện ngay trong 1 phút
+- Không bao giờ ảnh hưởng đường thở
+- Đáp ứng tốt kháng histamine
+= Cơn có thể xuất hiện muộn; theo dõi sau điều trị.
+? Phân độ hội chứng dị ứng miệng giúp xác định điều gì quan trọng nhất?
++ Mức độ nặng và nhu cầu chuẩn bị epinephrine
+- Loại trái cây gây dị ứng
+- Thời gian ủ bệnh
+- Loại phấn hoa
+= Độ cao (III, IV) cần chuẩn bị epinephrine.
+? Nhận định đúng về vai trò của test dị ứng trong phù mạch:
++ Làm khi đã thuyên giảm, sau khi bảo đảm đường thở
+- Làm ngay khi đang phù thanh quản
+- Không bao giờ cần
+- Thay thế cho xử trí cấp cứu
+= Test dị ứng khi đã thuyên giảm.
+? Phản ứng dạng lichen do vật liệu khác viêm miệng tiếp xúc cấp ở điểm:
++ Diễn tiến mạn, vân trắng dạng lưới tại vị trí tiếp xúc lâu dài với phục hồi
+- Xuất hiện trong vài phút
+- Qua IgE
+- Luôn có phù thanh quản
+= Dạng lichen: mạn tính, vân trắng dạng lưới khu trú.

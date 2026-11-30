@@ -1,0 +1,759 @@
+@cb
+? Vitamin có vai trò:
++ Chất xúc tác cho các phản ứng chuyển hóa
+- Nguồn năng lượng chính
+- Thành phần cấu trúc xương
+- Kháng sinh tự nhiên
+= Vitamin là chất xúc tác chuyển hóa.
+? Nhóm vitamin tan trong dầu gồm:
++ A, D, E, K
+- B1, B2, B6, B12
+- C và nhóm B
+- A, C, E
+= Tan trong dầu: A, D, E, K.
+? Vitamin C thuộc nhóm:
++ Tan trong nước
+- Tan trong dầu
+- Không tan
+- Tan trong rượu
+= Vitamin C tan trong nước (tài liệu gốc ghi nhầm).
+? Vitamin tan trong dầu dùng thừa có thể:
++ Tích lũy gây độc vì dự trữ ở gan, mô mỡ
+- Thải hết qua nước tiểu
+- Không bao giờ gây độc
+- Chuyển thành vitamin C
+= Dự trữ → tích lũy.
+? Vitamin tan trong nước dư thừa:
++ Bị đào thải qua nước tiểu
+- Dự trữ ở gan
+- Tích lũy ở mỡ
+- Gây sỏi mật
+= Nhóm B, C thải qua nước tiểu.
+? Thiếu vitamin A ảnh hưởng răng miệng:
++ Thiểu sản men, giảm phát triển biểu mô miệng
+- Chảy máu nướu kiểu scorbut
+- Viêm khóe miệng điển hình
+- Lưỡi to
+= Thiếu A: thiểu sản men, biểu mô.
+? Thiếu vitamin D khi răng đang phát triển gây:
++ Sinh men, sinh ngà bất toàn
+- Phì đại nướu
+- Răng dư
+- Nhiễm sắc xanh
+= Thiếu D: thiểu sản men – ngà.
+? Thiếu vitamin C gây:
++ Sưng, chảy máu nướu (scorbut)
+- Thiểu sản men
+- Quáng gà
+- Pellagra
+= Scorbut.
+? Thiếu vitamin nhóm B gây biểu hiện:
++ Viêm lưỡi, teo gai lưỡi, viêm khóe, áp-tơ tái phát
+- Phì đại nướu do thuốc
+- Răng Hutchinson
+- Lưỡi to
+= Nhóm B: viêm lưỡi, viêm khóe.
+? Vitamin B1 còn gọi là:
++ Thiamin
+- Riboflavin
+- Pyridoxin
+- Retinol
+= B1: thiamin.
+? Bệnh do thiếu vitamin B1 là:
++ Beriberi
+- Pellagra
+- Scorbut
+- Còi xương
+= Thiếu B1: beriberi.
+? Vitamin B1 nên hạn chế tiêm tĩnh mạch vì nguy cơ:
++ Sốc phản vệ
+- Độc gan
+- Sỏi thận
+- Đỏ bừng mặt
+= Hạn chế tiêm TM B1.
+? Vitamin B2 còn gọi là:
++ Riboflavin
+- Thiamin
+- Niacin
+- Pyridoxin
+= B2: riboflavin.
+? Thiếu B2 thường đi kèm:
++ Thiếu các vitamin B khác
+- Thừa vitamin A
+- Thiếu vitamin K
+- Thừa sắt
+= Thiếu B2 thường đi kèm thiếu B khác.
+? Vitamin A bôi được dùng điều trị:
++ Bạch sản
+- Sâu răng
+- Viêm tủy
+- Áp-xe
+= Vitamin A bôi điều trị bạch sản.
+? Quy đổi 1 µg retinol tương đương:
++ 3,3 IU
+- 33 IU
+- 0,33 IU
+- 330 IU
+= 1 µg retinol = 3,3 IU.
+? Vitamin B6 còn gọi là:
++ Pyridoxin
+- Riboflavin
+- Thiamin
+- Retinol
+= B6: pyridoxin.
+? Vitamin B6 được chỉ định cho viêm dây thần kinh do:
++ Isoniazid
+- Paracetamol
+- Penicillin
+- Fluconazole
+= B6 cho viêm dây thần kinh do isoniazid.
+? Vitamin B6 liều 200 mg/ngày kéo dài trên 2 tháng gây:
++ Viêm dây thần kinh ngoại biên
+- Sỏi thận
+- Đỏ bừng mặt
+- Huyết khối
+= B6 liều cao kéo dài → viêm dây thần kinh.
+? Vitamin PP (nicotinamid) liều điều trị pellagra người lớn là:
++ 300–500 mg/ngày chia nhiều lần
+- 1 mg/ngày
+- 5 g một lần
+- 10 mg/tuần
+= Pellagra: 300–500 mg/ngày.
+? Tác dụng phụ đặc trưng của vitamin PP liều cao là:
++ Đỏ bừng mặt
+- Viêm dây thần kinh
+- Sỏi oxalat
+- Quáng gà
+= PP liều cao: đỏ bừng, rát.
+? Chống chỉ định vitamin PP liều cao:
++ Bệnh gan nặng, loét dạ dày tiến triển
+- Viêm nướu
+- Viêm lưỡi
+- Thiếu máu nhẹ
+= PP: gan nặng, loét dạ dày.
+? Vitamin E còn gọi là:
++ Alpha tocopherol
+- Acid ascorbic
+- Retinol
+- Thiamin
+= Vitamin E: alpha tocopherol.
+? Liều vitamin C điều trị thiếu là:
++ 250–500 mg/ngày chia nhiều lần, ít nhất 2 tuần
+- 1 mg/ngày
+- 10 g một lần
+- 25 mg mỗi tuần
+= Vitamin C điều trị 250–500 mg/ngày ≥ 2 tuần.
+? Chống chỉ định vitamin C liều cao ở bệnh nhân:
++ Thiếu G6PD, sỏi thận, thalassemia
+- Viêm nướu
+- Cảm cúm
+- Thiếu máu thiếu sắt nhẹ
+= Vitamin C: G6PD (tan máu), sỏi thận, thalassemia.
+? Vitamin C liều cao kéo dài có thể gây:
++ Sỏi oxalat
+- Viêm dây thần kinh
+- Đỏ bừng
+- Quáng gà
+= Sỏi oxalat, huyết khối.
+? Vì sao tránh vitamin C liều cao ở bệnh nhân thalassemia?
++ Tăng hấp thu sắt, làm nặng quá tải sắt
+- Gây tan máu
+- Gây suy thận
+- Gây hạ đường huyết
+= Thalassemia: tăng hấp thu sắt.
+? Vitamin phối hợp B1 + B6 + B12 chỉ định trong RHM cho:
++ Đau dây thần kinh, viêm loét miệng
+- Nhiễm khuẩn
+- Nấm miệng
+- Chảy máu
+= B1 + B6 + B12: đau dây thần kinh.
+? Khi dùng B1 + B6 + B12, nước tiểu có thể:
++ Có màu hồng
+- Có màu xanh
+- Có mùi amoniac
+- Có máu
+= Nước tiểu màu hồng.
+? Thuốc chống trầm cảm làm tăng nồng độ chất nào ở synap?
++ Serotonin (± noradrenalin)
+- Dopamine đơn thuần
+- Histamine
+- Acetylcholine
+= Tăng serotonin.
+? Thuốc chống trầm cảm cần bao lâu để có tác dụng chống trầm cảm?
++ 3–4 tuần
+- 30 phút
+- 1 ngày
+- 6 tháng
+= 3–4 tuần mới có tác dụng.
+? Chỉ định thuốc chống trầm cảm trong RHM là:
++ Đau mạn tính vùng mặt, hội chứng rát miệng
+- Sâu răng
+- Áp-xe răng
+- Nấm miệng
+= Đau mạn, rát miệng, đau do tâm lý.
+? Thuốc chống trầm cảm ba vòng gây khô miệng do tác dụng:
++ Kháng cholinergic
+- Kháng histamine đơn thuần
+- Chẹn beta
+- Lợi tiểu
+= TCA kháng cholinergic.
+? Amitriptyline thuộc nhóm:
++ Chống trầm cảm ba vòng
+- SSRI
+- Benzodiazepine
+- Chống động kinh
+= Amitriptyline: TCA.
+? Fluoxetine thuộc nhóm:
++ SSRI
+- Ba vòng
+- Benzodiazepine
+- IMAO
+= Fluoxetine: SSRI.
+? Chống chỉ định amitriptyline:
++ Nhồi máu cơ tim gần đây, rối loạn nhịp, bệnh gan
+- Viêm nướu
+- Thiếu vitamin
+- Cảm cúm
+= TCA: tim, gan.
+? Vì sao chỉ kê số lượng hạn chế thuốc chống trầm cảm?
++ Nguy cơ dùng để tự sát
+- Vì thuốc đắt
+- Vì hết hạn nhanh
+- Vì gây nghiện nặng
+= Nguy cơ tự sát.
+? Thuốc chống lo âu hay dùng nhất trong nha khoa là:
++ Benzodiazepine
+- Opioid
+- Thuốc chống trầm cảm ba vòng
+- Kháng histamine
+= Benzodiazepine.
+? Liều diazepam thường dùng trước điều trị nha khoa:
++ 5 mg, 1 viên 2 giờ trước khi làm răng
+- 50 mg ngay trước khi làm
+- 0,5 mg sau khi làm
+- 100 mg buổi tối hôm trước
+= Diazepam 5 mg trước 2 giờ.
+? Bệnh nhân dùng benzodiazepine trước làm răng cần:
++ Có người đi cùng, không lái xe, tránh rượu
+- Tự lái xe về
+- Uống rượu cho thư giãn
+- Không cần lưu ý
+= Benzodiazepine: không lái xe.
+? Thuốc chống lo âu không phải benzodiazepine là:
++ Buspirone
+- Diazepam
+- Midazolam
+- Lorazepam
+= Buspirone không phải benzodiazepine.
+? Benzodiazepine nên tránh ở bệnh nhân:
++ Tăng nhãn áp
+- Viêm nướu
+- Sâu răng
+- Thiếu vitamin C
+= Tránh khi tăng nhãn áp.
+? Pilocarpine là thuốc:
++ Chủ vận cholinergic, tăng tiết nước bọt
+- Kháng cholinergic
+- Kháng sinh
+- Chống trầm cảm
+= Pilocarpine chủ vận cholinergic.
+? Liều pilocarpine cho khô miệng do xạ trị:
++ 5 mg × 3 lần/ngày, uống 1 giờ trước ăn
+- 50 mg × 3 lần/ngày
+- 0,5 mg mỗi tuần
+- 500 mg một lần
+= Pilocarpine 5 mg × 3 lần.
+? Liều pilocarpine cho Sjögren:
++ 5 mg × 4 lần/ngày
+- 5 mg × 1 lần/tuần
+- 50 mg × 4 lần/ngày
+- 500 mg/ngày
+= Sjögren: 5 mg × 4 lần.
+? Tác dụng phụ của pilocarpine là:
++ Vã mồ hôi, tiểu nhiều, đỏ mặt
+- Khô miệng nặng hơn
+- Táo bón
+- Bí tiểu
+= Tác dụng cholinergic.
+? Chống chỉ định pilocarpine:
++ Hen không kiểm soát, glaucoma góc đóng, viêm mống mắt cấp
+- Sjögren
+- Khô miệng do xạ trị
+- Đái tháo đường
+= Chống chỉ định pilocarpine.
+? Cevimeline dùng cho khô miệng do:
++ Sjögren
+- Thiếu vitamin C
+- Nấm miệng
+- Sâu răng
+= Cevimeline 30 mg × 3 lần cho Sjögren.
+? Thuốc tăng tiết nước bọt chỉ hiệu quả khi:
++ Tuyến còn mô chức năng
+- Tuyến đã xơ hóa hoàn toàn
+- Không có tuyến nước bọt
+- Luôn hiệu quả
+= Cần mô tuyến còn chức năng.
+? Thuốc trụ cột điều trị đau dây thần kinh sinh ba là:
++ Carbamazepine và oxcarbazepine
+- Paracetamol
+- Ibuprofen
+- Morphine
+= Carbamazepine, oxcarbazepine.
+? Cơ chế của carbamazepine là:
++ Chẹn kênh Na⁺ phụ thuộc điện thế, ổn định màng thần kinh
+- Ức chế COX
+- Chủ vận opioid
+- Tăng serotonin
+= Chẹn kênh Na⁺.
+? Liều carbamazepine tối đa theo bài là:
++ 1.200 mg/ngày
+- 120 mg/ngày
+- 12 g/ngày
+- 50 mg/ngày
+= Không quá 1.200 mg/ngày.
+? Carbamazepine cần theo dõi công thức máu trong 3 tháng đầu vì nguy cơ:
++ Suy tủy xương (giảm bạch cầu hạt)
+- Tăng tiểu cầu
+- Đa hồng cầu
+- Tăng đường huyết
+= Suy tủy.
+? Gen làm tăng nguy cơ SJS/TEN khi dùng carbamazepine ở người châu Á là:
++ HLA-B*15:02
+- HLA-B27
+- HLA-B51
+- HLA-DR4
+= HLA-B*15:02.
+? Tỷ lệ phì đại nướu khi dùng phenytoin khoảng:
++ 50%
+- 5%
+- 1%
+- 100%
+= ~50% phì đại nướu.
+? Carbamazepine chống chỉ định khi đang dùng:
++ IMAO (cách nhau 2 tuần)
+- Paracetamol
+- Vitamin C
+- Chlorhexidine
+= Carbamazepine + IMAO.
+? Liều tối đa lidocaine 2% có adrenaline là:
++ 4,4 mg/kg, tổng tối đa 300 mg
+- 7 mg/kg, 500 mg
+- 6 mg/kg, 400 mg
+- 1 mg/kg, 50 mg
+= Lidocaine 4,4 mg/kg (300 mg).
+? Liều tối đa articaine 4% là:
++ 7,0 mg/kg, tổng tối đa 500 mg
+- 4,4 mg/kg, 300 mg
+- 6 mg/kg, 400 mg
+- 2 mg/kg, 100 mg
+= Articaine 7 mg/kg (500 mg).
+? Articaine không dùng cho trẻ dưới:
++ 4 tuổi
+- 12 tuổi
+- 18 tuổi
+- 1 tuổi
+= Không dùng cho trẻ < 4 tuổi.
+? Thuốc tê có nguy cơ gây methemoglobin huyết là:
++ Prilocaine
+- Lidocaine
+- Articaine
+- Mepivacaine
+= Prilocaine: methemoglobin.
+? Liều tối đa prilocaine 4% là:
++ 6,0 mg/kg, tổng 400 mg
+- 4,4 mg/kg, 300 mg
+- 7 mg/kg, 500 mg
+- 10 mg/kg, 800 mg
+= Prilocaine 6 mg/kg (400 mg).
+? Mepivacaine 3% phù hợp người cần hạn chế adrenaline vì:
++ Không có thuốc co mạch
+- Có adrenaline liều cao
+- Là thuốc tê ester
+- Tác dụng rất dài
+= Mepivacaine 3% không co mạch.
+? Một ống thuốc tê (carpule) có thể tích:
++ 1,8 mL
+- 18 mL
+- 0,18 mL
+- 5 mL
+= 1 ống 1,8 mL.
+? Lidocaine 2% chứa bao nhiêu mg/mL?
++ 20 mg/mL
+- 2 mg/mL
+- 200 mg/mL
+- 0,2 mg/mL
+= 2% = 20 mg/mL.
+? Một ống lidocaine 2% (1,8 mL) chứa:
++ 36 mg
+- 3,6 mg
+- 360 mg
+- 18 mg
+= 20 × 1,8 = 36 mg.
+? Một ống articaine 4% (1,8 mL) chứa:
++ 72 mg
+- 7,2 mg
+- 36 mg
+- 720 mg
+= 40 × 1,8 = 72 mg.
+@vd case
+? Bệnh nhân nghiện rượu, ăn kém, viêm lưỡi, viêm khóe miệng, tê bì chân tay. Vitamin bổ sung hợp lý:
++ Phối hợp vitamin nhóm B (B1, B6, B12, B2)
+- Vitamin A liều cao
+- Vitamin K
+- Vitamin D đơn thuần
+= Nghiện rượu: thiếu nhóm B.
+? Bệnh nhân lao dùng isoniazid, tê bì chân tay, viêm miệng. Vitamin cần bổ sung:
++ B6 (pyridoxin)
+- Vitamin C
+- Vitamin A
+- Vitamin K
+= B6 phòng/trị viêm dây thần kinh do isoniazid.
+? Người già sống một mình ăn ít rau quả, nướu sưng tím chảy máu tự phát, chấm xuất huyết quanh nang lông. Điều trị:
++ Vitamin C 250–500 mg/ngày chia nhiều lần, ít nhất 2 tuần, cải thiện chế độ ăn
+- Kháng sinh
+- Vitamin A
+- Corticosteroid
+= Scorbut.
+? Bệnh nhân có tiền sử sỏi thận oxalat muốn uống vitamin C 2 g/ngày "tăng sức đề kháng". Tư vấn:
++ Không nên vì tăng nguy cơ sỏi oxalat
+- Nên uống nhiều hơn
+- Không ảnh hưởng
+- Uống cùng sữa là an toàn
+= Vitamin C liều cao → sỏi oxalat.
+? Bệnh nhân thiếu G6PD muốn dùng vitamin C liều cao. Nguy cơ:
++ Tan máu
+- Đỏ bừng mặt
+- Viêm dây thần kinh
+- Quáng gà
+= G6PD: tan máu.
+? Bệnh nhân viêm miệng, tiêu chảy, viêm da vùng phơi nắng, lú lẫn. Vitamin điều trị:
++ Vitamin PP (nicotinamid) liều điều trị pellagra
+- Vitamin B1
+- Vitamin C
+- Vitamin A
+= Pellagra (3D).
+? Bệnh nhân dùng nicotinamid liều cao bị đỏ bừng, rát mặt. Đây là:
++ Tác dụng phụ thường gặp của vitamin PP liều cao
+- Dị ứng nặng phải cấp cứu
+- Scorbut
+- Không liên quan thuốc
+= PP liều cao: đỏ bừng.
+? Bệnh nhân tự uống vitamin B6 200 mg/ngày 6 tháng, nay tê bì chân tay. Nguyên nhân:
++ Viêm dây thần kinh ngoại biên do B6 liều cao kéo dài
+- Thiếu B6
+- Thiếu vitamin C
+- Đái tháo đường
+= B6 quá liều.
+? Bệnh nhân lo âu nặng, sợ nha sĩ. Tiền mê đường uống phù hợp:
++ Diazepam 5 mg uống 2 giờ trước, có người đi cùng
+- Morphine
+- Amitriptyline 75 mg
+- Rượu
+= Benzodiazepine trước điều trị.
+? Bệnh nhân đã uống diazepam trước khi làm răng và định tự lái xe máy về. Lời khuyên:
++ Không được lái xe; cần người đưa về
+- Lái chậm là được
+- Uống cà phê là hết tác dụng
+- Không có vấn đề
+= Không lái xe.
+? Bệnh nhân hội chứng rát miệng kéo dài, khám không thấy tổn thương. Thuốc có thể dùng:
++ Thuốc chống trầm cảm liều thấp (ví dụ amitriptyline)
+- Kháng sinh
+- Kháng nấm toàn thân
+- Corticosteroid toàn thân
+= Rát miệng: chống trầm cảm liều thấp.
+? Bệnh nhân dùng amitriptyline bị khô miệng nhiều, sâu cổ răng. Hướng xử trí nha khoa:
++ Tăng dự phòng: fluor, nước bọt nhân tạo, khám định kỳ; trao đổi bác sĩ kê đơn
+- Tự ý bắt ngừng thuốc
+- Kê thêm thuốc kháng cholinergic
+- Không cần xử trí
+= TCA kháng cholinergic.
+? Bệnh nhân đang dùng amitriptyline cần gây tê có adrenaline. Nhận định:
++ Liều nha khoa thông thường không tương tác đáng kể; dùng liều adrenaline tối thiểu, hút ngược
+- Chống chỉ định tuyệt đối adrenaline
+- Phải ngừng amitriptyline 2 tuần
+- Dùng adrenaline liều gấp đôi
+= TCA + adrenaline liều nha khoa.
+? Bệnh nhân sau xạ trị vùng đầu cổ khô miệng nặng, tuyến còn chức năng một phần, không hen, không glaucoma. Thuốc phù hợp:
++ Pilocarpine 5 mg × 3 lần/ngày trước ăn 1 giờ
+- Atropine
+- Amitriptyline
+- Diazepam
+= Khô miệng sau xạ trị.
+? Bệnh nhân Sjögren có glaucoma góc đóng, muốn dùng pilocarpine. Nhận định:
++ Chống chỉ định, chọn biện pháp khác (nước bọt nhân tạo, fluor)
+- An toàn
+- Tăng liều
+- Phối hợp cevimeline
+= Pilocarpine chống chỉ định glaucoma góc đóng.
+? Bệnh nhân hen không kiểm soát bị khô miệng do Sjögren. Thận trọng với:
++ Pilocarpine và cevimeline (chủ vận cholinergic)
+- Nước bọt nhân tạo
+- Fluor
+- Uống nước
+= Cholinergic gây co thắt phế quản.
+? Bệnh nhân đau như điện giật nửa mặt khi chạm vào môi, chải răng, mỗi cơn vài giây. Thuốc đầu tay:
++ Carbamazepine
+- Paracetamol
+- Ibuprofen
+- Morphine
+= Đau dây V: carbamazepine.
+? Bệnh nhân người Việt sắp dùng carbamazepine cho đau dây V. Nếu có điều kiện nên:
++ Xét nghiệm HLA-B*15:02 trước dùng
+- Xét nghiệm HLA-B27
+- Không cần xét nghiệm
+- Xét nghiệm VDRL
+= Nguy cơ SJS/TEN.
+? Bệnh nhân dùng carbamazepine 2 tháng, sốt, đau họng, công thức máu giảm bạch cầu hạt. Xử trí:
++ Ngừng carbamazepine, chuyển chuyên khoa
+- Tăng liều
+- Thêm kháng sinh và tiếp tục
+- Không liên quan thuốc
+= Suy tủy do carbamazepine.
+? Bệnh nhân dùng phenytoin cho đau dây V, nướu phì đại. Nguyên nhân:
++ Tác dụng phụ của phenytoin (khoảng 50%)
+- Thiếu vitamin C
+- Bạch cầu cấp
+- Nấm
+= Phenytoin gây phì đại nướu.
+? Người 60 kg cần gây tê bằng lidocaine 2% có adrenaline. Số ống tối đa khoảng:
++ 7 ống
+- 2 ống
+- 15 ống
+- 30 ống
+= 4,4 × 60 = 264 mg ÷ 36 ≈ 7 ống.
+? Người 60 kg gây tê bằng articaine 4%. Số ống tối đa khoảng:
++ 5 ống
+- 10 ống
+- 2 ống
+- 15 ống
+= 7 × 60 = 420 mg ÷ 72 ≈ 5 ống.
+? Trẻ 20 kg cần gây tê lidocaine 2%. Liều tối đa:
++ 88 mg (khoảng 2,4 ống)
+- 300 mg
+- 500 mg
+- 20 mg
+= 4,4 × 20 = 88 mg.
+? Trẻ 3 tuổi cần nhổ răng sữa. Thuốc tê nên tránh:
++ Articaine
+- Lidocaine liều theo cân nặng
+- Thuốc tê bôi bề mặt
+- Mepivacaine liều phù hợp
+= Articaine không dùng cho trẻ < 4 tuổi.
+? Bệnh nhân thiếu máu hồng cầu hình liềm cần gây tê. Thuốc nên tránh:
++ Prilocaine
+- Lidocaine
+- Articaine
+- Mepivacaine
+= Prilocaine → methemoglobin.
+? Bệnh nhân bệnh tim nặng cần hạn chế adrenaline. Thuốc tê phù hợp:
++ Mepivacaine 3% không co mạch
+- Lidocaine 1:50.000
+- Articaine 1:100.000 liều cao
+- Prilocaine 1:200.000 nhiều ống
+= Mepivacaine 3%.
+? Bệnh nhân suy thận nặng cần gây tê nhiều lần. Thuốc cần thận trọng theo bảng:
++ Mepivacaine
+- Không cần thận trọng với thuốc nào
+- Thuốc tê bôi
+- Nước muối
+= Mepivacaine: thận trọng suy thận.
+? Bệnh nhân lo âu dùng benzodiazepine dài ngày xin nha sĩ kê thêm nhiều hộp. Thái độ đúng:
++ Chỉ kê số viên tối thiểu cho thủ thuật vì nguy cơ lệ thuộc, lạm dụng
+- Kê thật nhiều
+- Kê thêm opioid
+- Kê kèm rượu
+= Benzodiazepine gây nghiện.
+? Bệnh nhân hội chứng rát miệng dùng amitriptyline, buổi sáng ngầy ngật. Điều chỉnh:
++ Dùng liều thấp (viên 10 mg), uống trước khi ngủ, tăng chậm
+- Uống buổi sáng
+- Tăng liều gấp đôi
+- Thêm rượu
+= Viên 10 mg ít ngầy ngật.
+? Bệnh nhân rối loạn nhịp tim muốn dùng amitriptyline cho đau mặt mạn. Nhận định:
++ Thận trọng/chống chỉ định, cân nhắc thuốc khác và phối hợp chuyên khoa
+- An toàn tuyệt đối
+- Dùng liều cao
+- Phối hợp adrenaline liều cao
+= TCA chống chỉ định loạn nhịp.
+? Bệnh nhân động kinh có trầm cảm, bác sĩ cân nhắc fluoxetine. Lưu ý theo bảng:
++ Thận trọng ở bệnh nhân động kinh
+- Không cần lưu ý
+- Fluoxetine trị động kinh
+- Bắt buộc dùng liều cao
+= Fluoxetine thận trọng động kinh.
+? Bệnh nhân suy gan, khô miệng do Sjögren. Liều pilocarpine điều chỉnh:
++ 5 mg × 2 lần/ngày
+- 5 mg × 6 lần/ngày
+- 50 mg/ngày
+- Không cần chỉnh
+= Suy gan: 5 mg × 2 lần.
+? Bệnh nhân dùng pilocarpine kèm chẹn beta và có bệnh tim. Nếu đổi sang cevimeline cần:
++ Vẫn thận trọng vì cevimeline cũng cần lưu ý bệnh tim, hen, chẹn beta
+- Không cần lưu ý
+- Tăng liều gấp 3
+- Ngừng thuốc tim
+= Cevimeline thận trọng tim, hen, chẹn beta.
+? Bệnh nhân đau dây V không đáp ứng carbamazepine. Lựa chọn phối hợp/thay thế theo bài:
++ Oxcarbazepine, gabapentin, baclofen hoặc phối hợp phenytoin
+- Morphine kéo dài
+- Paracetamol liều cao
+- Kháng sinh
+= Các thuốc thay thế.
+? Bệnh nhân 70 kg cần gây tê articaine 4%. Liều tối đa:
++ 490 mg (khoảng 6 ống)
+- 700 mg
+- 300 mg
+- 70 mg
+= 7 × 70 = 490 mg (< 500 mg).
+? Bệnh nhân bị tê môi kéo dài sau gây tê, lo "dị ứng thuốc tê". Giải thích:
++ Tê kéo dài thường không phải dị ứng
+- Chắc chắn dị ứng
+- Do thiếu vitamin
+- Do pilocarpine
+= Tê kéo dài thường không do dị ứng (Bài 5).
+@nc
+? Vì sao vitamin A, D dùng thừa dễ ngộ độc hơn vitamin C?
++ Tan trong dầu, dự trữ ở gan và mô mỡ nên tích lũy
+- Vì liều thấp hơn
+- Vì thải nhanh qua thận
+- Vì không hấp thu
+= Tan trong dầu → tích lũy.
+? Vì sao thiếu vitamin C gây chảy máu nướu?
++ Giảm tổng hợp collagen làm thành mạch và mô liên kết yếu
+- Giảm tiểu cầu
+- Thiếu yếu tố đông máu
+- Tăng huyết áp
+= Thiếu tổng hợp collagen.
+? Vì sao vitamin B6 liều cao lại gây bệnh thần kinh dù thiếu B6 cũng gây viêm thần kinh?
++ Quá liều kéo dài gây độc thần kinh ngoại biên và lệ thuộc pyridoxin
+- Vì B6 tan trong dầu
+- Vì B6 chuyển thành B12
+- Không thể xảy ra
+= Liều cao > 2 tháng gây độc.
+? Vì sao thuốc chống trầm cảm cần 3–4 tuần mới có tác dụng chống trầm cảm dù nồng độ ổn định sau 4–5 ngày?
++ Cần thời gian để thụ thể thần kinh thích nghi
+- Vì hấp thu rất chậm
+- Vì thải nhanh
+- Vì phải phối hợp vitamin
+= Thích nghi thụ thể.
+? Khác biệt SSRI so với TCA là:
++ SSRI ít tác dụng phụ trên tim, cân nặng và kháng cholinergic hơn
+- SSRI gây khô miệng nhiều hơn
+- SSRI độc tim hơn
+- Không khác
+= SSRI ít tác dụng phụ hơn.
+? Vì sao pilocarpine gây vã mồ hôi, tiểu nhiều?
++ Kích thích hệ cholinergic toàn thân, không chỉ tuyến nước bọt
+- Vì tăng đường huyết
+- Vì gây dị ứng
+- Vì là thuốc lợi tiểu
+= Chủ vận cholinergic toàn thân.
+? Cevimeline ít tác dụng phụ hơn pilocarpine vì:
++ Đặc hiệu tuyến nước bọt hơn
+- Không phải chủ vận cholinergic
+- Liều thấp hơn 100 lần
+- Chỉ dùng tại chỗ
+= Đặc hiệu hơn.
+? Pilocarpine chống chỉ định glaucoma góc đóng vì:
++ Co đồng tử có thể làm nặng góc đóng
+- Gây khô mắt
+- Gây tăng huyết áp
+- Gây dị ứng
+= Tác dụng lên mắt.
+? Vì sao carbamazepine hiệu quả trong đau dây V?
++ Chẹn kênh Na⁺ giảm phóng điện bất thường của dây thần kinh
+- Giảm viêm tại dây thần kinh
+- Ức chế COX
+- Gắn thụ thể opioid
+= Ổn định màng thần kinh.
+? Vì sao người châu Á cần chú ý HLA-B*15:02 khi dùng carbamazepine?
++ Tần suất gen cao và liên quan mạnh với SJS/TEN
+- Vì người châu Á chuyển hóa nhanh
+- Vì gen làm giảm tác dụng thuốc
+- Vì gây phì đại nướu
+= Nguy cơ SJS/TEN.
+? Phenytoin cũng liên quan HLA-B*15:02 với nguy cơ:
++ SJS/TEN
+- Phì đại nướu
+- Suy tủy
+- Viêm gan
+= Phenytoin cũng có nguy cơ SJS/TEN.
+? Bảng liều carbamazepine trong tài liệu ghi tối đa 1.800 mg/ngày nhưng bài ghi 1.200 mg/ngày. Thái độ đúng khi kê:
++ Theo liều an toàn hơn và hướng dẫn chuyên khoa, phối hợp bác sĩ thần kinh
+- Luôn kê 1.800 mg
+- Kê tùy ý
+- Không dùng carbamazepine
+= Thận trọng liều.
+? Tại sao articaine có liều tối đa theo mg/kg cao hơn lidocaine?
++ Articaine được chuyển hóa nhanh trong huyết tương nên ít tích lũy
+- Vì articaine yếu hơn
+- Vì articaine không có adrenaline
+- Vì articaine là ester hoàn toàn
+= Chuyển hóa nhanh.
+? Cách tính đúng số ống thuốc tê tối đa là:
++ Liều tối đa (mg/kg × cân nặng, không vượt tổng tối đa) chia cho mg trong 1 ống
+- Cân nặng chia 10
+- Luôn tối đa 2 ống
+- Tuổi chia 2
+= Công thức tính.
+? Người 80 kg dùng lidocaine 2%. Liều tối đa là:
++ 300 mg (vì 4,4 × 80 = 352 vượt tổng tối đa)
+- 352 mg
+- 440 mg
+- 88 mg
+= Không vượt tổng tối đa 300 mg.
+? Người 80 kg dùng lidocaine 2%: số ống tối đa khoảng:
++ 8 ống
+- 10 ống
+- 4 ống
+- 15 ống
+= 300 ÷ 36 ≈ 8 ống.
+? Methemoglobin do prilocaine gây hậu quả:
++ Giảm khả năng vận chuyển oxy, tím tái
+- Chảy máu
+- Hạ đường huyết
+- Tăng huyết áp
+= Methemoglobin không vận chuyển oxy.
+? Vì sao benzodiazepine nguy hiểm khi dùng cùng rượu hoặc opioid?
++ Cộng hưởng ức chế thần kinh trung ương, suy hô hấp
+- Vì giảm tác dụng an thần
+- Vì gây kích thích
+- Không có tương tác
+= Ức chế TKTW.
+? Vì sao thuốc tê không ảnh hưởng ý thức?
++ Chỉ chặn dẫn truyền thần kinh ngoại vi tại vùng tiêm
+- Vì không vào máu
+- Vì tác dụng ngắn
+- Vì là thuốc an thần
+= Gây tê dẫn truyền ngoại vi.
+? Vitamin E liều cao ở trẻ sinh non < 1,5 kg có nguy cơ:
++ Huyết khối, viêm ruột hoại tử
+- Sỏi thận
+- Đỏ bừng mặt
+- Viêm dây thần kinh
+= Vitamin E liều cao ở trẻ sinh non.
+? Vitamin B1 tiêm tĩnh mạch nếu bắt buộc cần:
++ Tiêm chậm trong 10 phút
+- Tiêm nhanh trong 5 giây
+- Pha với rượu
+- Tiêm vào động mạch
+= Tiêm chậm, nguy cơ phản vệ.
+? Chống chỉ định B1 + B6 + B12 theo bài là:
++ Ung thư, dị ứng B12
+- Phụ nữ có thai
+- Cho con bú
+- Viêm loét miệng
+= Dùng được khi có thai, cho con bú; chống chỉ định ung thư, dị ứng B12.
+? Vì sao vitamin C tăng hấp thu sắt nguy hiểm ở thalassemia?
++ Bệnh nhân vốn quá tải sắt do truyền máu, thêm sắt làm nặng tổn thương cơ quan
+- Gây thiếu máu
+- Gây tan máu do G6PD
+- Không nguy hiểm
+= Quá tải sắt.
+? Vì sao prilocaine chống chỉ định tương đối ở thiếu máu hồng cầu hình liềm?
++ Methemoglobin làm giảm thêm khả năng vận chuyển oxy vốn đã kém
+- Vì gây chảy máu
+- Vì gây dị ứng
+- Vì tác dụng quá ngắn
+= Methemoglobin + thiếu máu.

@@ -1,0 +1,747 @@
+@cb
+? Loét khác trợt ở điểm:
++ Loét mất toàn bộ lớp biểu mô, trợt chỉ mất một phần
+- Loét chỉ mất lớp sừng
+- Trợt mất cả mô liên kết
+- Hai thuật ngữ giống nhau
+= Loét: mất toàn bộ biểu mô, lộ mô liên kết; trợt: mất một phần biểu mô.
+? Loét cấp tính được quy ước là loét kéo dài:
++ Dưới 2 tuần
+- Dưới 2 ngày
+- Dưới 2 tháng
+- Dưới 6 tháng
+= Cấp (< 2 tuần) hay mạn.
+? Niêm mạc sừng hóa trong miệng gồm:
++ Nướu dính và khẩu cái cứng
+- Niêm mạc má và môi
+- Bụng lưỡi và sàn miệng
+- Khẩu cái mềm và môi trong
+= Sừng hóa: nướu dính, khẩu cái cứng; không sừng hóa: má, môi, bụng lưỡi, sàn miệng.
+? Bốn nhóm nguyên nhân gây loét miệng là:
++ Chấn thương – phản ứng, nhiễm trùng, miễn dịch, tân sinh
+- Vi khuẩn, virus, nấm, ký sinh trùng
+- Thuốc, thức ăn, hóa chất, nhiệt
+- Bẩm sinh, di truyền, nội tiết, chuyển hóa
+= 4 nhóm: chấn thương – phản ứng, nhiễm trùng, miễn dịch, tân sinh.
+? Dấu hiệu báo động của một ổ loét miệng là:
++ Kéo dài trên 2 tuần, bờ/đáy chai cứng
+- Đau nhiều trong 3 ngày đầu
+- Có quầng đỏ xung quanh
+- Đáy phủ giả mạc vàng
+= Báo động: > 2 tuần không rõ nguyên nhân, chai cứng, hoại tử, phá hủy, hạch cứng, sụt cân.
+? Loét do chấn thương cấp tính thường lành sau khi loại bỏ nguyên nhân trong:
++ 7–10 ngày
+- 1–2 ngày
+- 6–10 tuần
+- 3–6 tháng
+= Loét chấn thương cấp lành 7–10 ngày sau loại bỏ nguyên nhân.
+? Đặc điểm của loét do chấn thương mạn tính là:
++ Bờ gồ cao, dày sừng, nền chai cứng, ít đau
+- Rất đau, lành trong 3 ngày
+- Nhiều mụn nước thành chùm
+- Luôn có tiền sử chấn thương rõ
+= Loét mạn: bờ gồ, dày sừng, chai cứng, ít/không đau, có thể giống ung thư.
+? Thời điểm tái khám để kiểm chứng loét nghi do chấn thương là:
++ Sau 2 tuần
+- Sau 2 ngày
+- Sau 6 tháng
+- Không cần tái khám
+= Hẹn tái khám sau 2 tuần; không lành thì sinh thiết.
+? Loét giả tạo là loét do:
++ Bệnh nhân tự gây chấn thương
+- Nấm Candida
+- Virus herpes
+- Ung thư
+= Loét giả tạo: bệnh nhân tự gây (cạy, cắn, chọc).
+? Loét tăng bạch cầu ái toan hay gặp ở vị trí nào?
++ Lưỡi
+- Nướu dính
+- Khẩu cái cứng
+- Sàn miệng
+= Loét tăng bạch cầu ái toan: ổ loét sâu đơn độc, thường ở lưỡi.
+? Mô học của loét tăng bạch cầu ái toan có thể có tế bào lympho lớn mang dấu ấn:
++ CD30+
+- CD4+
+- CD20+
+- CD8+
+= Có thể có tế bào lympho lớn CD30+ (dễ nhầm lymphoma).
+? Diễn tiến điển hình của loét tăng bạch cầu ái toan sau sinh thiết là:
++ Thường tự lành
+- Lan nhanh, di căn
+- Hóa ác
+- Tạo sẹo co rút lưỡi
+= Sau sinh thiết thường tự lành.
+? Tổn thương Riga–Fede ở trẻ sơ sinh do:
++ Răng cửa sơ sinh cọ xát mặt bụng lưỡi khi bú
+- Nấm Candida
+- Virus herpes
+- Thiếu vitamin
+= Riga–Fede: răng sơ sinh cọ mặt bụng lưỡi khi bú.
+? Viêm tuyến nước bọt hoại tử có cơ chế:
++ Thiếu máu cục bộ tuyến nước bọt phụ gây hoại tử
+- Nhiễm vi khuẩn lao
+- Tắc ống tuyến do sỏi
+- Tự miễn chống tuyến lệ
+= Thiếu máu cục bộ → nhồi máu, hoại tử → dị sản vảy → loét.
+? Vị trí điển hình của viêm tuyến nước bọt hoại tử là:
++ Vùng nối khẩu cái cứng – mềm
+- Sàn miệng
+- Môi dưới
+- Bờ lưỡi
+= Vị trí điển hình vùng nối khẩu cái cứng – mềm, nam trung niên.
+? Viêm tuyến nước bọt hoại tử thường tự lành sau:
++ 6–10 tuần
+- 3–5 ngày
+- 1 năm
+- Không tự lành
+= Tự lành sau 6–10 tuần (khoảng 2–12 tuần).
+? Tác nhân gây giang mai là:
++ Treponema pallidum
+- Neisseria gonorrhoeae
+- Mycobacterium leprae
+- Fusobacterium necrophorum
+= Giang mai do xoắn khuẩn Treponema pallidum.
+? Săng giang mai kỳ I có đặc điểm:
++ Loét bờ nổi cứng, thường không đau, hạch vùng to chắc không đau
+- Loét rất đau, mềm, nhiều ổ
+- Mụn nước thành chùm
+- Mảng trắng cạo được
+= Săng: bờ nổi cứng, không đau, hạch vùng to chắc không đau.
+? Biểu hiện miệng của giang mai kỳ II là:
++ Mảng nhầy phủ dịch xám
+- Săng đơn độc
+- Gôm hoại tử khẩu cái
+- Răng Hutchinson
+= Kỳ II: mảng nhầy phủ dịch xám, rất dễ lây.
+? Gôm giang mai kỳ III hay gây biến chứng nào?
++ Thủng khẩu cái
+- Phì đại nướu
+- Lưỡi to
+- Khô miệng
+= Gôm hay ở khẩu cái → thủng khẩu cái.
+? Răng cửa Hutchinson có hình:
++ Tuốc nơ vít, khuyết rìa cắn
+- Hình quả dâu
+- Hình nón nhỏ
+- Hình chữ T
+= Răng cửa Hutchinson: hình tuốc nơ vít, khuyết rìa cắn.
+? Bộ ba Hutchinson trong giang mai bẩm sinh gồm:
++ Viêm giác mạc kẽ, điếc, răng Hutchinson
+- Viêm khớp, viêm niệu đạo, viêm kết mạc
+- Loét miệng, loét sinh dục, viêm màng bồ đào
+- Tiêu xương, đái tháo nhạt, lồi mắt
+= Viêm giác mạc kẽ + điếc (dây VIII) + răng Hutchinson.
+? Xét nghiệm huyết thanh giang mai không đặc hiệu là:
++ VDRL/RPR
+- TPHA
+- FTA-ABS
+- Western Blot
+= VDRL/RPR không đặc hiệu; TPHA, FTA-ABS đặc hiệu.
+? Thuốc lựa chọn chính điều trị giang mai là:
++ Penicillin
+- Metronidazole
+- Fluconazole
+- Acyclovir
+= Penicillin là lựa chọn chính.
+? Tác nhân gây bệnh lậu là:
++ Neisseria gonorrhoeae
+- Treponema pallidum
+- Chlamydia trachomatis
+- Candida albicans
+= Lậu do Neisseria gonorrhoeae (song cầu Gram âm).
+? Môi trường nuôi cấy lậu cầu là:
++ Thayer–Martin
+- Sabouraud
+- Löwenstein–Jensen
+- Thạch máu thường
+= Nuôi cấy Thayer–Martin.
+? Lao miệng thường là:
++ Thứ phát sau lao phổi
+- Nguyên phát đơn độc phổ biến
+- Do nấm
+- Do virus
+= Lao miệng thường thứ phát sau lao phổi.
+? Mô học của lao gồm:
++ U hạt có hoại tử bã đậu, tế bào khổng lồ Langhans
+- U hạt không hoại tử bã đậu
+- Vi áp-xe bạch cầu ái toan
+- Tế bào nhân hạt cà phê
+= Lao: u hạt hoại tử bã đậu, Langhans; nhuộm Ziehl–Neelsen.
+? Nhuộm tìm trực khuẩn kháng acid trong lao là:
++ Ziehl–Neelsen
+- Gram
+- PAS
+- Đỏ Congo
+= Ziehl–Neelsen tìm trực khuẩn kháng acid.
+? Bệnh phong do tác nhân nào?
++ Mycobacterium leprae
+- Mycobacterium tuberculosis
+- Treponema pallidum
+- Sporothrix schenckii
+= Phong do Mycobacterium leprae.
+? Nhuộm dùng cho vi khuẩn phong thể u là:
++ Fite
+- Gram
+- GMS
+- Đỏ Congo
+= Thể u: nhiều đại thực bào bọt chứa vi khuẩn, nhuộm Fite.
+? Phác đồ đa hóa trị liệu bệnh phong gồm:
++ Rifampin, dapsone, clofazimine
+- Isoniazid, pyrazinamide, ethambutol
+- Penicillin, amoxicillin, metronidazole
+- Fluconazole, itraconazole, amphotericin B
+= Phong: rifampin, dapsone, clofazimine.
+? Noma (cam tẩu mã) thường gặp ở:
++ Trẻ suy dinh dưỡng, suy nhược nặng
+- Người lớn béo phì
+- Phụ nữ mang thai khỏe mạnh
+- Vận động viên
+= Noma: trẻ suy dinh dưỡng, vừa mắc sởi, sốt rét, vệ sinh kém.
+? Vi khuẩn kỵ khí quan trọng trong noma là:
++ Fusobacterium necrophorum
+- Streptococcus mutans
+- Staphylococcus aureus
+- Escherichia coli
+= Noma: nhiễm đa vi khuẩn kỵ khí, Fusobacterium necrophorum.
+? Kháng sinh điều trị noma là:
++ Amoxicillin + metronidazole
+- Fluconazole + nystatin
+- Acyclovir + valacyclovir
+- Isoniazid + rifampin
+= Noma: amoxicillin + metronidazole, bù dịch, dinh dưỡng.
+? Phẫu thuật tái tạo khuyết hổng do noma nên làm khi nào?
++ Sau 6–18 tháng khi ổn định
+- Ngay trong tuần đầu
+- Sau 10 năm
+- Không bao giờ
+= Tái tạo sau 6–18 tháng ổn định.
+? "Bệnh người làm vườn hoa hồng" do nấm nào?
++ Sporothrix schenckii
+- Histoplasma capsulatum
+- Aspergillus
+- Mucor
+= Sporotrichosis do Sporothrix schenckii.
+? Mucormycosis thường gặp ở bệnh nhân:
++ Đái tháo đường nhiễm toan ceton
+- Thiếu máu thiếu sắt
+- Cường giáp
+- GERD
+= Nấm cơ hội: đái tháo đường nhiễm toan ceton, suy giảm miễn dịch.
+? Nhuộm đặc biệt để tìm nấm trong mô là:
++ PAS và GMS
+- Ziehl–Neelsen
+- Fite
+- VDRL
+= Nhuộm PAS, GMS; nuôi cấy Sabouraud.
+? Bệnh loét miệng thường gặp nhất là:
++ Loét áp-tơ tái phát
+- Giang mai
+- Lao
+- Ung thư tế bào vảy
+= Áp-tơ tái phát là bệnh loét miệng thường gặp nhất.
+? Áp-tơ nhỏ chiếm tỷ lệ:
++ 80–90%
+- 10–20%
+- 50%
+- Dưới 5%
+= Áp-tơ nhỏ chiếm 80–90%.
+? Kích thước áp-tơ dạng herpes là:
++ 1–3 mm, nhiều ổ
+- Trên 1 cm
+- 1–5 cm
+- Trên 5 cm
+= Áp-tơ dạng herpes: nhiều ổ 1–3 mm, có thể hàng chục.
+? Áp-tơ lớn thường lành sau:
++ 2–6 tuần hoặc lâu hơn, có thể để sẹo
+- 7–14 ngày, không sẹo
+- 1–2 ngày
+- Không bao giờ lành
+= Áp-tơ lớn > 1 cm, lành 2–6 tuần, có thể để sẹo.
+? Thuốc chính điều trị áp-tơ là:
++ Corticosteroid tại chỗ
+- Penicillin
+- Acyclovir
+- Fluconazole
+= Corticosteroid tại chỗ, chlorhexidine, thuốc tê tại chỗ.
+? Áp-tơ dạng herpes có nguyên nhân:
++ Không do virus herpes, tên chỉ mô tả hình thái
+- Do HSV-1
+- Do HSV-2
+- Do virus zona
+= "Dạng herpes" chỉ mô tả hình thái, không do virus herpes.
+? Thuốc lựa chọn quan trọng cho viêm loét miệng mạn tính (CUS) là:
++ Hydroxychloroquine
+- Corticosteroid tại chỗ
+- Penicillin
+- Fluconazole
+= CUS đáp ứng kém corticosteroid; hydroxychloroquine quan trọng.
+? Bộ ba của hội chứng Behçet là:
++ Loét miệng tái phát, loét sinh dục, viêm màng bồ đào
+- Viêm khớp, viêm niệu đạo, viêm kết mạc
+- Viêm giác mạc kẽ, điếc, răng Hutchinson
+- Viêm da, tiêu chảy, mất trí
+= Behçet: loét miệng + loét sinh dục + viêm màng bồ đào.
+? Gen HLA liên quan hội chứng Behçet là:
++ HLA-B51
+- HLA-B27
+- HLA-B*15:02
+- HLA-DR4
+= Behçet liên quan HLA-B51.
+? Test hỗ trợ chẩn đoán Behçet là:
++ Test pathergy
+- Test NBT
+- Test Chvostek
+- Test Tzanck
+= Test pathergy dương tính hỗ trợ Behçet.
+? Bộ ba của hội chứng Reiter là:
++ Viêm khớp, viêm niệu đạo, viêm kết mạc
+- Loét miệng, loét sinh dục, viêm màng bồ đào
+- Viêm da, tiêu chảy, mất trí
+- Khô mắt, khô miệng, viêm khớp
+= Reiter: viêm khớp + viêm niệu đạo + viêm kết mạc.
+? Hội chứng Reiter liên quan gen:
++ HLA-B27
+- HLA-B51
+- HLA-DR4
+- HLA-A2
+= Reiter liên quan HLA-B27.
+? Chất tạo hương hay gây dị ứng tiếp xúc ở miệng là:
++ Quế
+- Bạc hà tự nhiên luôn an toàn
+- Muối
+- Đường
+= Dị ứng tiếp xúc: quế, kem đánh răng, nước súc miệng, vật liệu nha khoa.
+? Viêm nướu "dâu tây" gợi ý bệnh nào?
++ Bệnh u hạt kèm viêm mạch (Wegener)
+- Bệnh bạch cầu
+- Scorbut
+- Viêm nướu do mảng bám
+= GPA: viêm nướu dâu tây, c-ANCA (kháng PR3).
+? Xét nghiệm hỗ trợ chẩn đoán bệnh u hạt kèm viêm mạch là:
++ c-ANCA (kháng PR3)
+- VDRL
+- NBT
+- HLA-B27
+= GPA: c-ANCA.
+? U hạt độc đường giữa thực chất là:
++ U lympho tế bào NK/T ngoại hạch thể mũi
+- Lao mũi
+- Nấm Aspergillus
+- Giang mai kỳ III
+= U lympho NK/T thể mũi, liên quan EBV.
+? Bệnh u hạt mạn tính do khiếm khuyết:
++ NADPH oxidase của thực bào
+- Yếu tố VIII
+- Tiểu cầu
+- Tế bào CD4
+= Khiếm khuyết NADPH oxidase, xét nghiệm NBT.
+? Giảm bạch cầu trung tính theo chu kỳ có chu kỳ khoảng:
++ 3 tuần, mỗi đợt giảm 3–5 ngày
+- 3 ngày
+- 3 tháng
+- 1 năm
+= Đợt giảm 3–5 ngày mỗi khoảng 3 tuần; đột biến ELANE.
+? Điều trị giảm bạch cầu trung tính theo chu kỳ là:
++ G-CSF
+- Penicillin
+- Corticosteroid tại chỗ đơn thuần
+- Vitamin C
+= Điều trị G-CSF.
+? Vị trí nguy cơ cao của ung thư tế bào vảy khoang miệng là:
++ Bờ bên, mặt bụng lưỡi và sàn miệng
+- Lưng lưỡi và nướu dính
+- Khẩu cái cứng
+- Môi trên
+= Nguy cơ cao: bờ bên, mặt bụng lưỡi, sàn miệng.
+? Phương pháp chẩn đoán xác định ung thư tế bào vảy khoang miệng là:
++ Sinh thiết
+- Nhìn hình thái
+- Sờ thấy cứng
+- Chụp X-quang
+= Sinh thiết là phương pháp chẩn đoán.
+? Ung thư tế bào đáy của da có hình thái:
++ Sẩn bóng như ngọc trai, mạch máu giãn, loét trung tâm
+- Mảng nhầy xám
+- Mụn nước thành chùm
+- Dát nâu nhỏ quanh môi
+= BCC: sẩn bóng như ngọc trai, mạch máu giãn trên bề mặt.
+? Đặc điểm diễn tiến của ung thư tế bào đáy là:
++ Xâm lấn tại chỗ, hầu như không di căn
+- Di căn sớm lên phổi
+- Tự khỏi
+- Luôn ở niêm mạc miệng
+= BCC xâm lấn tại chỗ, hầu như không di căn.
+? Mô học của ung thư tế bào đáy có đặc điểm:
++ Tế bào ngoại vi xếp hàng rào
+- Tế bào nhân hạt cà phê
+- U hạt hoại tử bã đậu
+- Vi áp-xe bạch cầu ái toan
+= BCC: đám tế bào đáy, ngoại vi xếp hàng rào.
+? Ung thư tế bào vảy của da vùng mặt hay ở vị trí:
++ Môi dưới
+- Niêm mạc má
+- Sàn miệng
+- Khẩu cái cứng
+= SCC da: môi dưới, vành tai, trán, sống mũi.
+@vd case
+? Bệnh nhân có loét 6 mm ở bờ lưỡi phải đối diện răng 46 vỡ cạnh sắc, đau, đáy vàng quầng đỏ. Xử trí đúng:
++ Mài nhẵn cạnh răng, chăm sóc tại chỗ, hẹn tái khám sau 2 tuần
+- Sinh thiết ngay hôm nay
+- Kê kháng sinh và kháng nấm
+- Kết luận ung thư và chuyển mổ
+= Giả thuyết chấn thương → loại bỏ tác nhân → kiểm chứng 2 tuần.
+? Tái khám sau 2 tuần, ổ loét bờ lưỡi đã được loại bỏ cạnh sắc nhưng không nhỏ đi, bờ cứng. Bước tiếp theo:
++ Sinh thiết
+- Tiếp tục theo dõi thêm 6 tháng
+- Bôi corticosteroid lâu dài
+- Kê kháng sinh
+= Không lành sau loại bỏ tác nhân → mở lại chẩn đoán, sinh thiết.
+? Bệnh nhân 60 tuổi có loét mạn ở má, bờ gồ dày sừng, gần đó có hàm giả cũ cấn. Bệnh nhân không nhớ bị cấn đau. Thái độ đúng:
++ Chỉnh hàm giả, nhưng không trấn an chắc chắn; tái khám 2 tuần, không lành thì sinh thiết
+- Kết luận chắc chắn do hàm giả
+- Kết luận chắc chắn ung thư
+- Không cần làm gì
+= Không trấn an chỉ vì tìm thấy tác nhân khả dĩ.
+? Bé 3 tuần tuổi có 2 răng cửa hàm dưới từ lúc sinh, có loét ở mặt bụng lưỡi, bú khó. Xử trí ưu tiên:
++ Mài nhẵn hoặc che phủ răng, bảo tồn chức năng bú
+- Nhổ ngay cả hai răng
+- Kê kháng nấm
+- Sinh thiết loét lưỡi
+= Riga–Fede: mài nhẵn, che phủ răng, bảo tồn chức năng bú.
+? Nam 45 tuổi hút thuốc, sau gây tê khẩu cái 1 tuần xuất hiện ổ loét sâu 2 cm giới hạn rõ ở vùng nối khẩu cái cứng – mềm, ít đau. Nghĩ đến:
++ Viêm tuyến nước bọt hoại tử
+- Áp-tơ nhỏ
+- Herpes tái phát
+- Nấm Candida
+= Thiếu máu cục bộ sau gây tê → viêm tuyến nước bọt hoại tử.
+? Bệnh nhân được chẩn đoán viêm tuyến nước bọt hoại tử qua sinh thiết. Xử trí phù hợp:
++ Theo dõi, chăm sóc tại chỗ, chờ tự lành 6–10 tuần
+- Cắt rộng khẩu cái
+- Xạ trị
+- Hóa trị
+= Tự lành; không phẫu thuật triệt để vội vàng.
+? Nam 25 tuổi có ổ loét môi dưới bờ cứng, không đau, hạch dưới cằm to chắc không đau, xuất hiện 3 tuần sau quan hệ tình dục bằng miệng. Nghĩ đến:
++ Săng giang mai kỳ I
+- Herpes môi
+- Áp-tơ lớn
+- Loét do chấn thương
+= Loét cứng không đau + hạch chắc không đau sau quan hệ → săng.
+? Bệnh nhân có ban dát sẩn nâu đỏ ở lòng bàn tay, bàn chân, sốt nhẹ, miệng có mảng phủ dịch xám. Lưu ý về lây nhiễm:
++ Giang mai kỳ II, rất dễ lây, cần phòng ngừa chuẩn chặt chẽ
+- Không lây nên không cần đề phòng
+- Chỉ lây qua đường máu
+- Đây là bệnh tự miễn
+= Kỳ II: mảng nhầy rất dễ lây.
+? Bệnh nhân nghi giang mai có VDRL dương tính. Bước tiếp theo để khẳng định:
++ Làm xét nghiệm đặc hiệu TPHA hoặc FTA-ABS
+- Kết luận giang mai ngay
+- Làm Western Blot
+- Làm nhuộm Gram
+= VDRL không đặc hiệu, cần xét nghiệm đặc hiệu.
+? Trẻ 8 tuổi có răng cửa vĩnh viễn hình tuốc nơ vít, khuyết rìa cắn, kèm nghe kém và viêm giác mạc. Nghĩ đến:
++ Giang mai bẩm sinh
+- Thiểu sản men do sốt
+- Nhiễm fluor
+- Loạn sản ngà di truyền
+= Bộ ba Hutchinson.
+? Bệnh nhân viêm họng đỏ, đau, nhiều ổ loét không đặc hiệu ở miệng sau quan hệ miệng – sinh dục 5 ngày. Chẩn đoán dựa vào:
++ Nhuộm Gram, nuôi cấy Thayer–Martin hoặc PCR
+- Chỉ nhìn hình thái
+- VDRL
+- Sinh thiết nhuộm Fite
+= Nghi lậu; không chẩn đoán chỉ từ hình thái.
+? Bệnh nhân ho khạc đờm 2 tháng, sụt cân, có loét mạn hình dạng không đều ở lưng lưỡi. Xét nghiệm phù hợp:
++ Sinh thiết, nhuộm Ziehl–Neelsen, tìm lao phổi
+- Phết KOH
+- VDRL
+- c-ANCA
+= Nghi lao thứ phát.
+? Bệnh nhân lao miệng hỏi bao giờ vết loét lành. Trả lời đúng:
++ Loét lành khi bệnh lao toàn thân được điều trị và kiểm soát
+- Lành ngay sau bôi corticosteroid
+- Phải cắt bỏ mới lành
+- Không bao giờ lành
+= Loét miệng lành khi bệnh toàn thân được kiểm soát.
+? Bé 4 tuổi suy dinh dưỡng nặng, vừa mắc sởi, có loét đau ở nướu lan nhanh ra má, mùi hôi, da má xanh đen. Xử trí cấp:
++ Amoxicillin + metronidazole, bù dịch – dinh dưỡng, làm sạch mô hoại tử
+- Phẫu thuật tái tạo ngay
+- Corticosteroid tại chỗ
+- Chỉ súc nước muối
+= Noma: kháng sinh, bù dịch, dinh dưỡng, sàng lọc HIV.
+? Bệnh nhân đái tháo đường nhiễm toan ceton, sốt, đau mặt, có loét hoại tử đen ở khẩu cái lan từ mũi. Nghĩ đến:
++ Mucormycosis, cần phẫu thuật cắt mô hoại tử và amphotericin B
+- Áp-tơ lớn, bôi corticosteroid
+- Giang mai kỳ III, tiêm penicillin
+- Herpes, uống acyclovir
+= Nấm cơ hội tiến triển nhanh, có thể tử vong.
+? Ông 72 tuổi loét sâu hai khóe miệng 1 tháng, sụt 18 kg, kháng sinh không đỡ. Bước quyết định là:
++ Sinh thiết, nhuộm đặc biệt tìm nấm
+- Tăng liều kháng sinh
+- Bôi corticosteroid
+- Theo dõi thêm 3 tháng
+= Loét mạn không đáp ứng phải sinh thiết (ca Histoplasma).
+? Sinh thiết loét miệng của bệnh nhân lớn tuổi nhuộm GMS thấy nấm men Histoplasma capsulatum. Điều trị phù hợp:
++ Itraconazole toàn thân
+- Nystatin súc miệng
+- Penicillin
+- Acyclovir
+= Itraconazole 100 mg × 2 lần/ngày, lành sau 2 tháng.
+? Sinh viên 20 tuổi hay bị loét tròn 3–5 mm ở môi trong, má, có cảm giác châm chích trước khi loét, lành sau 10 ngày, không sẹo. Chẩn đoán:
++ Áp-tơ nhỏ
+- Áp-tơ lớn
+- Herpes tái phát
+- Săng giang mai
+= Áp-tơ nhỏ: < 1 cm, niêm mạc không sừng hóa, lành 7–14 ngày.
+? Bệnh nhân có ổ loét sâu 2 cm ở khẩu cái mềm, rất đau, kéo dài 5 tuần, đợt trước để lại sẹo. Nghĩ đến:
++ Áp-tơ lớn
+- Áp-tơ nhỏ
+- Áp-tơ dạng herpes
+- Herpes môi
+= Áp-tơ lớn: > 1 cm, 2–6 tuần, có thể để sẹo.
+? Bệnh nhân có hàng chục loét nhỏ 1–2 mm ở bụng lưỡi và sàn miệng, hợp thành mảng, không sốt, không mụn nước trước. Chẩn đoán:
++ Áp-tơ dạng herpes
+- Viêm miệng herpes nguyên phát
+- Zona
+- Tay chân miệng
+= Nhiều ổ 1–3 mm, không mụn nước trước, không sốt → áp-tơ dạng herpes.
+? Bệnh nhân áp-tơ tái phát nhiều đợt, kèm mệt và da xanh. Ngoài điều trị tại chỗ nên:
++ Xét nghiệm và điều chỉnh thiếu sắt, B12, folate
+- Dùng kháng sinh dự phòng
+- Dùng acyclovir dài hạn
+- Nhổ răng khôn
+= Tìm và điều chỉnh thiếu sắt, B12, folate.
+? Bệnh nhân có loét miệng tái phát, loét sinh dục để lại sẹo, đỏ mắt nhìn mờ. Cần phối hợp đa chuyên khoa vì:
++ Hội chứng Behçet, tiên lượng phụ thuộc mắt, thần kinh, mạch máu
+- Áp-tơ đơn thuần, chỉ cần bôi thuốc
+- Giang mai, chỉ cần penicillin
+- Herpes sinh dục, chỉ cần acyclovir
+= Behçet: viêm màng bồ đào có thể mù.
+? Nam 28 tuổi, 2 tuần sau tiêu chảy do Shigella, bị viêm khớp gối, tiểu buốt, đỏ mắt, có loét miệng ít đau. Nghĩ đến:
++ Hội chứng Reiter
+- Behçet
+- Lupus
+- Giang mai kỳ II
+= Viêm khớp + viêm niệu đạo + viêm kết mạc sau nhiễm khuẩn tiêu hóa.
+? Bệnh nhân dùng kem đánh răng vị quế mới 1 tuần, xuất hiện ban đỏ, trợt ở niêm mạc má và nướu. Xử trí:
++ Ngừng sản phẩm, theo dõi lành sau 1–2 tuần
+- Kê kháng nấm
+- Sinh thiết ngay
+- Dùng kháng sinh
+= Dị ứng tiếp xúc: loại bỏ tác nhân, lành 1–2 tuần.
+? Bệnh nhân vừa uống thuốc giảm đau mới, sưng môi, mặt và cổ nhanh, nói khàn. Ưu tiên hàng đầu:
++ Bảo đảm đường thở
+- Kê kháng histamine rồi cho về
+- Sinh thiết môi
+- Chụp X-quang hàm
+= Phù mạch vùng cổ → nguy cơ tắc đường thở.
+? Bệnh nhân viêm mũi xoang mạn, ho ra máu, tiểu đạm; nướu đỏ tăng sinh dạng hạt dễ chảy máu. Xét nghiệm nên làm:
++ c-ANCA (kháng PR3)
+- VDRL
+- NBT
+- HLA-B27
+= GPA (Wegener): viêm nướu dâu tây.
+? Bé trai 5 tuổi hay nhiễm trùng tái phát, loét miệng sâu dai dẳng. Xét nghiệm giúp chẩn đoán bệnh u hạt mạn tính:
++ NBT
+- c-ANCA
+- VDRL
+- Test pathergy
+= Bệnh u hạt mạn tính: khiếm khuyết NADPH oxidase, test NBT.
+? Bé 6 tuổi cứ khoảng 3 tuần lại sốt, đau họng, loét miệng đau vài ngày rồi tự hết. Xét nghiệm nên làm:
++ Công thức máu nhiều lần theo chu kỳ
+- Một lần công thức máu duy nhất
+- Sinh thiết loét
+- VDRL
+= Giảm bạch cầu trung tính theo chu kỳ: công thức máu nhiều lần.
+? Nam 58 tuổi hút thuốc, uống rượu, loét bờ lưỡi 6 tuần, bờ cuộn, đáy cứng, ít đau, hạn chế thè lưỡi. Xử trí:
++ Sinh thiết, đánh giá hạch cổ, chuyển chuyên khoa
+- Bôi corticosteroid 2 tuần
+- Kê kháng sinh
+- Theo dõi vì không đau
+= Nghi ung thư tế bào vảy; ít đau nên dễ bỏ sót.
+? Bệnh nhân 55 tuổi đau răng hàm trên sau mơ hồ, ổ nhổ răng 7 không lành sau 6 tuần, khớp cắn mới lệch. Nghĩ đến:
++ Ung thư xoang hàm, cần CT/MRI và sinh thiết
+- Viêm ổ răng khô
+- Viêm xoang thông thường
+- Áp-tơ lớn
+= Dấu báo động: sai khớp cắn mới, ổ nhổ không lành.
+? Ông 70 tuổi làm ruộng, có sẩn bóng như ngọc trai, mạch máu giãn, loét trung tâm ở cánh mũi. Tư vấn đúng:
++ Ung thư tế bào đáy, cắt bỏ cho tiên lượng rất tốt
+- Ung thư di căn sớm, tiên lượng xấu
+- Mụn cóc, không cần điều trị
+- Nấm da, bôi kháng nấm
+= BCC: xâm lấn tại chỗ, hầu như không di căn.
+? Bệnh nhân ngậm viên aspirin cạnh răng đau suốt đêm, sáng ra niêm mạc má cạnh đó trắng, bong để lại loét. Nguyên nhân:
++ Loét do hóa chất (bỏng aspirin)
+- Nấm Candida
+- Bạch sản
+- Áp-tơ nhỏ
+= Loét chấn thương do hóa chất: aspirin ngậm tại chỗ.
+? Cậu bé tự kỷ có loét nướu kéo dài, hình dạng lạ ở vùng răng cửa, mẹ thấy bé hay cạy nướu. Nghĩ đến:
++ Loét giả tạo (tự gây)
+- Viêm nướu hoại tử
+- Giang mai
+- Bạch cầu cấp
+= Loét giả tạo: tự gây, hình dạng lạ, vùng trước dễ với tới.
+? Bệnh nhân có ổ loét sâu 15 mm đơn độc ở lưng lưỡi, bờ gồ cứng, xuất hiện sau cắn lưỡi, 4 tuần chưa lành. Bước cần làm:
++ Sinh thiết loại trừ ung thư; có thể là loét tăng bạch cầu ái toan
+- Kết luận áp-tơ, bôi thuốc
+- Kê kháng sinh
+- Theo dõi thêm 6 tháng
+= Loét tăng bạch cầu ái toan giống khối u; sinh thiết, sau đó thường tự lành.
+? Người làm vườn bị gai hồng đâm tay, sau đó xuất hiện nốt rồi loét lan theo đường bạch huyết ở cẳng tay. Nghĩ đến:
++ Sporotrichosis
+- Lao da
+- Giang mai
+- Phong
+= Sporothrix schenckii từ đất, cây có gai.
+? Bệnh nhân sống ở vùng lưu hành phong có mặt sư tử, tiêu xương vùng trước hàm trên, răng cửa lung lay. Điều trị:
++ Đa hóa trị liệu rifampin, dapsone, clofazimine
+- Penicillin
+- Corticosteroid tại chỗ
+- Amphotericin B
+= Phong thể u: đa hóa trị liệu.
+@nc
+? Vì sao mô tả độ cứng (chai) của ổ loét quan trọng?
++ Chai cứng gợi ý xơ hóa mạn hoặc ác tính, tăng nghi ngờ nhưng không thay sinh thiết
+- Loét cứng luôn là ung thư
+- Loét mềm luôn lành tính
+- Độ cứng không có giá trị
+= Bờ/đáy cứng làm tăng nghi ngờ nhưng không thay được sinh thiết.
+? Vì sao loét do chấn thương mạn tính có thể giống ung thư?
++ Bờ gồ dày sừng, nền chai cứng do xơ hóa, ít đau
+- Luôn có hạch cổ cứng
+- Luôn có sụt cân
+- Luôn có mụn nước
+= Loét mạn: bờ gồ, chai cứng, ít đau → giống ung thư.
+? Điểm có thể gây nhầm loét tăng bạch cầu ái toan với lymphoma là:
++ Có tế bào lympho lớn CD30+
+- Có tế bào hình bia
+- Có hạt Birbeck
+- Có amyloid
+= Tế bào lympho lớn CD30+ dễ nhầm lymphoma.
+? Vì sao viêm tuyến nước bọt hoại tử dễ bị cắt rộng nhầm?
++ Lâm sàng và mô học dễ nhầm ung thư tế bào vảy hoặc nhầy – biểu bì
+- Vì luôn lan ra xương
+- Vì không bao giờ tự lành
+- Vì luôn có hạch cổ
+= Dị sản vảy ống tuyến dễ nhầm ung thư; cần phối hợp diễn tiến.
+? Vì sao săng giang mai tự lành nhưng vẫn phải điều trị?
++ Xoắn khuẩn vẫn còn trong cơ thể và bệnh tiến triển sang kỳ sau
+- Săng tự lành nghĩa là đã khỏi
+- Để tránh sẹo
+- Chỉ để giảm đau
+= Tự lành sau 3–12 tuần nhưng vẫn còn nhiễm.
+? Răng Hutchinson hình thành do giang mai bẩm sinh vì:
++ Xoắn khuẩn qua nhau thai ảnh hưởng mầm răng đang phát triển
+- Bệnh nhân bị giang mai kỳ III khi trưởng thành
+- Thiếu fluor
+- Chấn thương răng sữa
+= Lây qua nhau thai → bất thường mầm răng (Hutchinson, răng quả dâu).
+? Khác biệt mô học giữa lao và bệnh Crohn ở miệng là:
++ Lao có hoại tử bã đậu, Crohn không có
+- Crohn có hoại tử bã đậu, lao không có
+- Cả hai đều có hoại tử bã đậu
+- Cả hai đều không có u hạt
+= Lao: u hạt hoại tử bã đậu; Crohn: u hạt không hoại tử bã đậu.
+? Mucormycosis có thể gây tử vong nhanh vì:
++ Lan từ mũi – xoang qua khẩu cái tới hốc mắt, não
+- Gây chảy máu ồ ạt từ nướu
+- Gây suy thận cấp
+- Gây sốc phản vệ
+= Bắt đầu mũi – xoang → thủng khẩu cái, lan hốc mắt, não.
+? Vì sao nấm cơ hội như mucormycosis cần phẫu thuật cắt mô hoại tử chứ không chỉ dùng thuốc?
++ Mô hoại tử không được tưới máu nên thuốc toàn thân khó tới
+- Thuốc kháng nấm không có tác dụng với Mucor
+- Để lấy mẫu nuôi cấy
+- Vì thuốc quá đắt
+= Mô hoại tử ít tưới máu; cần cắt bỏ + amphotericin B.
+? Thay đổi miễn dịch trong áp-tơ tái phát theo thời gian là:
++ CD4+ ưu thế trước loét, CD8+ tăng khi thành loét
+- CD8+ ưu thế trước loét, CD4+ tăng khi loét
+- Chỉ có bạch cầu ái toan
+- Không có thâm nhiễm viêm
+= CD4+ trước loét, CD8+ khi thành loét.
+? Điểm giúp phân biệt herpes thật với áp-tơ dạng herpes là:
++ Herpes có mụn nước trước, ở niêm mạc sừng hóa, có thể sốt
+- Herpes chỉ ở niêm mạc không sừng hóa
+- Áp-tơ dạng herpes luôn có mụn nước
+- Hai bệnh không phân biệt được
+= Herpes thật: mụn nước, niêm mạc sừng hóa (nướu, khẩu cái cứng), có thể sốt.
+? Khi nào cần sinh thiết loét áp-tơ?
++ Khi không điển hình về hình thái, diễn tiến hoặc không đáp ứng
+- Mọi đợt loét
+- Không bao giờ
+- Chỉ ở trẻ em
+= Chẩn đoán dựa tiền sử + hình thái; sinh thiết khi không điển hình.
+? Viêm loét miệng mạn tính (CUS) cần phân biệt với bệnh nào vì hình ảnh tương tự?
++ Lichen phẳng trợt
+- Áp-tơ nhỏ
+- Herpes môi
+- Săng giang mai
+= CUS giống lichen phẳng; miễn dịch huỳnh quang IgG quanh nhân giúp phân biệt.
+? Đặc điểm miễn dịch huỳnh quang của viêm loét miệng mạn tính là:
++ IgG quanh nhân tế bào lớp đáy, tự kháng thể chống ΔNp63α
+- IgG gian bào hình lưới
+- IgG dạng dải ở màng đáy
+- Không có lắng đọng
+= CUS: IgG quanh nhân tế bào đáy.
+? Câu "không thể nhìn, không thể tiểu, không thể leo cây" mô tả:
++ Hội chứng Reiter
+- Behçet
+- Sjögren
+- Bộ ba Hutchinson
+= Kết mạc – niệu đạo – khớp.
+? Vì sao phản ứng thuốc ở miệng không nên tự ý thử dùng lại thuốc nghi ngờ?
++ Lần tái tiếp xúc có thể gây phản ứng nặng hơn, kể cả phù mạch
+- Vì thuốc hết hạn
+- Vì thuốc không còn tác dụng
+- Vì làm sai kết quả sinh thiết
+= Không tự ý thử dùng lại; nguy cơ phản ứng nặng.
+? U hạt độc đường giữa khác bệnh u hạt kèm viêm mạch ở chỗ:
++ Là u lympho NK/T liên quan EBV, điều trị bằng xạ trị ± hóa trị
+- Là bệnh tự miễn có c-ANCA dương tính
+- Là nhiễm lao
+- Là nhiễm nấm
+= U hạt độc đường giữa thực chất là lymphoma NK/T thể mũi.
+? Viêm nha chu tiến triển nhanh trong giảm bạch cầu trung tính theo chu kỳ do:
++ Lặp đi lặp lại các đợt thiếu bạch cầu trung tính bảo vệ mô nha chu
+- Thừa bạch cầu trung tính
+- Thiếu vitamin C
+- Thuốc G-CSF gây tiêu xương
+= Đợt giảm bạch cầu trung tính lặp lại → mất bảo vệ nha chu.
+? Ung thư tế bào vảy khoang miệng giai đoạn sớm dễ bị bỏ sót vì:
++ Ít đau
+- Luôn rất đau
+- Luôn ở vị trí khó nhìn
+- Luôn tự lành
+= Giai đoạn sớm ít đau nên dễ bỏ sót.
+? Dấu hiệu nào gợi ý ung thư lưỡi đã xâm lấn sâu?
++ Hạn chế vận động lưỡi
+- Đáy loét vàng
+- Quầng đỏ quanh loét
+- Đau khi ăn cay
+= Hạn chế vận động lưỡi, răng lung lay, hạch cổ cứng là dấu tiến triển.
+? Ung thư xoang hàm thường phát hiện muộn vì:
++ Giai đoạn đầu kín đáo, giống viêm xoang hoặc đau răng
+- Luôn không có triệu chứng suốt đời
+- Không thấy trên CT
+- Chỉ gặp ở trẻ em
+= Giai đoạn đầu kín đáo, giống viêm xoang.
+? So với BCC, ung thư tế bào vảy của da có tiên lượng xấu hơn vì:
++ Có thể di căn hạch vùng và xa
+- Không đáp ứng phẫu thuật
+- Luôn ở niêm mạc miệng
+- Luôn xuất hiện ở trẻ em
+= SCC da có thể di căn; BCC hầu như không di căn.
+? Thứ tự đúng của 4 nguyên tắc thực hành trước một ổ loét là:
++ Mô tả → kiểm chứng → xác nhận → an toàn
+- Sinh thiết → mô tả → điều trị → theo dõi
+- Điều trị thử → mô tả → xác nhận → chuyển tuyến
+- An toàn → điều trị → mô tả → kiểm chứng
+= Mô tả, kiểm chứng (2 tuần), xác nhận (xét nghiệm, sinh thiết), an toàn.
+? Sporotrichosis kinh điển được điều trị bằng:
++ Kali iodua bão hòa
+- Penicillin
+- Metronidazole
+- Acyclovir
+= Sporotrichosis kinh điển dùng kali iodua bão hòa.

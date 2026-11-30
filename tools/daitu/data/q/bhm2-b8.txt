@@ -1,0 +1,753 @@
+@cb
+? Toa thuốc có giá trị gì?
++ Là mệnh lệnh điều trị có giá trị pháp lý
+- Chỉ là lời khuyên tham khảo
+- Chỉ có giá trị khi có dấu đỏ
+- Không có giá trị pháp lý
+= Toa thuốc là mệnh lệnh điều trị có giá trị pháp lý.
+? Mục đích ghi toa trong nha khoa KHÔNG bao gồm:
++ Làm trắng răng toàn thân
+- Phòng ngừa hoặc điều trị nhiễm khuẩn
+- Kiểm soát đau
+- Giảm lo lắng
+= Mục đích: nhiễm khuẩn, bệnh lý hàm mặt, kiểm soát đau, giảm lo lắng.
+? Liều và cách dùng thuốc phụ thuộc vào:
++ Loại thuốc, tuổi, cân nặng, bệnh kèm theo
+- Chỉ màu da
+- Chỉ nghề nghiệp
+- Chỉ giới tính
+= Liều tùy thuốc, tuổi, cân nặng, bệnh kèm.
+? Hấp thu thuốc là quá trình:
++ Thuốc đi từ nơi dùng vào hệ tuần hoàn
+- Thuốc được gan biến đổi
+- Thuốc được thải qua thận
+- Thuốc từ máu đi vào mô
+= Hấp thu: từ nơi dùng vào tuần hoàn.
+? Phân bố thuốc từ máu tới các cơ quan nhờ:
++ Chênh lệch nồng độ giữa máu và mô
+- Enzym gan
+- Bài tiết qua thận
+- Nhu động ruột
+= Phân bố nhờ chênh lệch nồng độ.
+? Số kiểu phân bố thuốc được nêu trong bài là:
++ 3 kiểu
+- 1 kiểu
+- 2 kiểu
+- 5 kiểu
+= Huyết tương; huyết tương + gian bào; + trong tế bào.
+? Thải trừ thuốc gồm:
++ Chuyển hóa và bài tiết
+- Hấp thu và phân bố
+- Chỉ bài tiết qua thận
+- Chỉ chuyển hóa ở gan
+= Thải trừ = chuyển hóa + bài tiết.
+? Cơ quan chuyển hóa thuốc chủ yếu là:
++ Gan
+- Thận
+- Phổi
+- Da
+= Chuyển hóa chủ yếu ở gan.
+? Đường bài tiết thuốc chủ yếu là:
++ Thận (nước tiểu)
+- Tóc
+- Móng
+- Xương
+= Bài tiết chủ yếu qua thận; ngoài ra tiêu hóa, hô hấp, da, các tuyến.
+? Thuốc có thể bài tiết qua tuyến nào sau đây?
++ Sữa, mồ hôi, nước bọt
+- Tuyến giáp
+- Tuyến yên
+- Tuyến thượng thận
+= Bài tiết qua mồ hôi, nước bọt, sữa.
+? Vì sao bệnh nhân bệnh gan có nguy cơ tích lũy thuốc?
++ Giảm chuyển hóa thuốc
+- Tăng bài tiết thuốc
+- Tăng hấp thu qua da
+- Giảm phân bố
+= Gan giảm chuyển hóa → tích lũy.
+? Vì sao bệnh nhân bệnh thận có nguy cơ tích lũy thuốc?
++ Giảm bài tiết thuốc
+- Tăng chuyển hóa
+- Tăng phân bố
+- Giảm hấp thu
+= Thận giảm bài tiết → tích lũy.
+? Nhóm đối tượng cần đặc biệt thận trọng khi kê thuốc KHÔNG bao gồm:
++ Người trưởng thành khỏe mạnh không dùng thuốc khác
+- Trẻ em
+- Phụ nữ mang thai
+- Người cao tuổi
+= Thận trọng: trẻ em, thai, cho con bú, già, gan, thận, tim, dị ứng.
+? Ba điều cần tuân thủ khi dùng thuốc theo thứ tự là:
++ Chẩn đoán đúng → chọn thuốc phù hợp → ghi toa đúng chỉ định, rõ ràng
+- Ghi toa → chẩn đoán → chọn thuốc
+- Chọn thuốc rẻ → ghi toa → chẩn đoán
+- Hỏi bệnh nhân muốn thuốc gì → ghi toa
+= Chẩn đoán đúng → chọn thuốc → ghi toa.
+? Tương tác thuốc là:
++ Khả năng một thuốc làm thay đổi cường độ tác dụng của thuốc khác khi dùng đồng thời
+- Phản ứng dị ứng với một thuốc
+- Thuốc hết hạn sử dụng
+- Thuốc bị hấp thu chậm do ăn
+= Tương tác: thay đổi tác dụng khi dùng đồng thời.
+? Tương tác làm tăng tác dụng gọi là:
++ Hiệp lực
+- Đối kháng
+- Dung nạp
+- Lệ thuộc
+= Tăng: hiệp lực; giảm: đối kháng.
+? Tương tác làm giảm tác dụng gọi là:
++ Đối kháng
+- Hiệp lực
+- Cộng hưởng
+- Tích lũy
+= Giảm: đối kháng.
+? Tương tác thuốc nguy hiểm nhất ở thuốc có đặc điểm:
++ Độc tính cao hoặc chỉ số điều trị hẹp
+- Chỉ số điều trị rộng
+- Dùng ngoài da
+- Liều rất nhỏ an toàn
+= Thuốc độc tính cao, chỉ số điều trị hẹp.
+? Khi xuất hiện tác dụng không mong muốn, cần nghĩ tới:
++ Tương tác thuốc, đánh giá toàn bộ tiền sử dùng thuốc
+- Bệnh nhân giả vờ
+- Thuốc giả
+- Không cần quan tâm
+= Nghĩ tới tương tác, đánh giá toàn bộ thuốc đang dùng.
+? Ý nghĩa của phối hợp thuốc có lợi là:
++ Tăng hiệu quả, giảm tác dụng phụ, giải độc thuốc
+- Tăng độc tính
+- Tăng giá thành
+- Kéo dài thời gian điều trị
+= Phối hợp có lợi: tăng hiệu quả, giảm tác dụng phụ, giải độc.
+? Phối hợp paracetamol + codeine nhằm:
++ Tăng tác dụng giảm đau qua 2 cơ chế
+- Tăng tác dụng kháng khuẩn
+- Giảm đông máu
+- Chống nấm
+= Paracetamol + codeine: tăng giảm đau.
+? Rodogyl là phối hợp của:
++ Spiramycin và metronidazole
+- Amoxicillin và acid clavulanic
+- Paracetamol và codeine
+- Ibuprofen và paracetamol
+= Rodogyl: spiramycin + metronidazole.
+? Phối hợp spiramycin + metronidazole nhằm:
++ Mở rộng phổ trên vi khuẩn ái khí và kỵ khí vùng miệng
+- Giảm đau
+- Chống viêm
+- Chống nấm
+= Phổ rộng ái khí + kỵ khí.
+? Vai trò của acid clavulanic trong Augmentin là:
++ Ức chế β-lactamase giúp amoxicillin không bị phá hủy
+- Giảm đau
+- Tăng hấp thu amoxicillin
+- Diệt nấm
+= Clavulanic ức chế β-lactamase.
+? NSAID phối hợp warfarin gây nguy cơ:
++ Tăng chảy máu
+- Tăng đông máu
+- Hạ đường huyết
+- Phản ứng disulfiram
+= NSAID + warfarin → tăng chảy máu.
+? Metronidazole uống cùng rượu gây:
++ Phản ứng kiểu disulfiram
+- Tăng tác dụng kháng khuẩn
+- Hạ huyết áp có lợi
+- Không có tương tác
+= Metronidazole + rượu → phản ứng kiểu disulfiram.
+? Macrolide như clarithromycin phối hợp statin có thể gây:
++ Tăng độc tính của statin
+- Giảm tác dụng kháng khuẩn
+- Hạ đường huyết
+- Tăng tiết nước bọt
+= Macrolide + statin/warfarin → tăng độc tính.
+? NSAID dùng cùng thuốc hạ huyết áp, lợi tiểu gây:
++ Giảm tác dụng hạ áp và hại thận
+- Tăng tác dụng hạ áp mạnh
+- Giảm đau kém
+- Không ảnh hưởng
+= NSAID làm giảm tác dụng hạ áp, hại thận.
+? Ngậm viên aspirin cạnh răng đau gây tổn thương miệng theo cơ chế:
++ Kích thích hóa học tại chỗ gây bỏng niêm mạc
+- Phản ứng dị ứng type I
+- Nhiễm nấm
+- Tăng sản nướu
+= Tổn thương tại chỗ do kích thích hóa học.
+? Phản ứng thuốc toàn thân có thể gây ở miệng:
++ Lichen phẳng, hồng ban đa dạng, hoại tử thượng bì nhiễm độc
+- Sâu răng
+- Răng khôn mọc lệch
+- Răng dư
+= Phản ứng toàn thân: lichen, hồng ban đa dạng, TEN.
+? Đơn thuốc phải viết bằng:
++ Mực không thể tẩy xóa
+- Bút chì
+- Mực có thể xóa
+- Bất kỳ loại bút nào
+= Mực không tẩy xóa (kể cả in máy).
+? Tên bệnh nhân trên đơn thuốc được viết:
++ IN HOA
+- Chữ thường
+- Viết tắt
+- Chỉ ghi tên, không họ
+= Tên bệnh nhân viết IN HOA.
+? Bệnh nhân dưới 12 tuổi, đơn thuốc phải ghi:
++ Rõ tuổi hoặc ngày sinh
+- Chỉ ghi "trẻ em"
+- Cân nặng của bố mẹ
+- Không cần ghi tuổi
+= < 12 tuổi ghi rõ tuổi hoặc ngày sinh.
+? Bệnh nhân dưới 5 tuổi, đơn thuốc phải ghi tuổi bằng:
++ Tháng
+- Năm
+- Ngày
+- Tuần
+= < 5 tuổi ghi tháng tuổi.
+? Phần giấy trống trên đơn thuốc cần:
++ Gạch chéo từ dưới nội dung kê đơn đến trên chữ ký
+- Để trống
+- Viết thêm lời khuyên tùy ý
+- Đóng dấu đỏ lên
+= Gạch chéo phần trống.
+? Nếu phải sửa đơn thuốc, cần:
++ Sửa rõ ràng và có chữ ký xác nhận của người kê
+- Tẩy xóa sạch rồi viết lại
+- Bệnh nhân tự sửa
+- Dược sĩ tự sửa
+= Hạn chế sửa; nếu sửa phải có chữ ký xác nhận.
+? Thuốc một hoạt chất được ghi theo:
++ Tên chung quốc tế (INN, tên gốc) và hàm lượng
+- Chỉ tên thương mại
+- Tên viết tắt
+- Màu viên thuốc
+= Một hoạt chất: tên INN + hàm lượng.
+? Thuốc nhiều hoạt chất được ghi theo:
++ Tên thương mại
+- Tên từng hoạt chất viết tắt
+- Màu viên
+- Tên nhà thuốc
+= Nhiều hoạt chất, sinh phẩm: tên thương mại.
+? Cách ghi đúng cho số lượng 5 viên là:
++ 05 viên
+- 5 viên
+- năm viên tắt "5v"
+- 5,0 viên
+= Số < 10 viết số 0 phía trước.
+? Cách ghi đúng cho liều 0,5 g là:
++ 500 mg
+- 0,5 g
+- ,5 g
+- 0,50 g
+= Lượng < 1 g viết bằng mg.
+? Cách ghi đúng cho 3 gam là:
++ 3 g
+- 3,0 g
+- 3,00 g
+- 03,0 g
+= Tránh dấu thập phân không cần thiết.
+? Khi bắt buộc dùng số thập phân, cách ghi đúng là:
++ 0,5 mL
+- ,5 mL
+- 0,50 mL
+- .5 mL
+= Có số 0 trước dấu phẩy, không có số 0 thừa sau.
+? Lỗi ghi ",5 mL" nguy hiểm vì:
++ Dễ đọc thành 5 mL (gấp 10 lần)
+- Dễ đọc thành 0,05 mL
+- Không ai đọc được
+- Không nguy hiểm
+= Thiếu số 0 phía trước → đọc nhầm gấp 10 lần.
+? Lỗi ghi "5,0 mg" nguy hiểm vì:
++ Dễ đọc thành 50 mg
+- Dễ đọc thành 0,5 mg
+- Dễ đọc thành 5 g
+- Không nguy hiểm
+= Số 0 thừa phía sau → đọc nhầm 50 mg.
+? Quy tắc nhớ khi ghi số thập phân là:
++ Luôn có số 0 phía trước, không có số 0 phía sau
+- Luôn có số 0 phía sau
+- Không bao giờ dùng số 0
+- Viết số bằng chữ La Mã
+= Số 0 phía trước, không số 0 phía sau.
+? Trên đơn thuốc, việc viết tắt tên thuốc:
++ Không được phép
+- Được phép nếu quen
+- Bắt buộc
+- Chỉ được với thuốc kháng sinh
+= Viết rõ ràng, không viết tắt.
+? Thông tin bắt buộc cho mỗi thuốc trên đơn là:
++ Tên thuốc, hàm lượng, số lượng, đường dùng, liều, thời gian điều trị
+- Chỉ tên thuốc
+- Chỉ giá tiền
+- Chỉ số lượng
+= Đủ 6 thông tin.
+? Trước khi kê đơn cần kiểm tra:
++ Tiền sử dị ứng, liều, chống chỉ định, thuốc đang dùng
+- Chỉ màu thuốc
+- Chỉ giá thuốc
+- Chỉ nhãn hiệu
+= Dị ứng, liều, chống chỉ định, tác dụng phụ, thuốc đang dùng.
+? Thuốc bệnh nhân đang dùng cần hỏi bao gồm cả:
++ Thuốc không kê đơn và thực phẩm chức năng
+- Chỉ thuốc kê đơn bệnh viện
+- Chỉ thuốc nha khoa
+- Không cần hỏi
+= Kể cả không kê đơn, thực phẩm chức năng.
+? Lời dặn quan trọng với kháng sinh là:
++ Uống đủ liều kể cả khi đã hết đau
+- Hết đau thì ngưng ngay
+- Uống gấp đôi khi đau
+- Uống khi nhớ
+= Uống đủ liều kháng sinh.
+? Lời dặn khi dùng NSAID là:
++ Uống sau ăn
+- Uống lúc đói
+- Uống với rượu
+- Uống trước khi ngủ lúc đói
+= NSAID uống sau ăn.
+? Trong đơn thuốc ví dụ, amoxicillin 500 mg dùng 3 lần/ngày trong 7 ngày cần số viên:
++ 21 viên
+- 14 viên
+- 10 viên
+- 30 viên
+= 1 viên × 3 lần × 7 ngày = 21 viên.
+? Trong đơn ví dụ, paracetamol 500 mg không được quá bao nhiêu viên/ngày?
++ 08 viên
+- 04 viên
+- 12 viên
+- 20 viên
+= Không quá 08 viên/ngày (4 g).
+? Khoảng cách tối thiểu giữa các lần uống paracetamol trong đơn ví dụ là:
++ 4–6 giờ
+- 30 phút
+- 1 giờ
+- 24 giờ
+= Cách nhau ít nhất 4–6 giờ.
+? Khi bệnh nhân nổi mẩn, ngứa, khó thở sau dùng thuốc, lời dặn là:
++ Ngưng thuốc và quay lại ngay
+- Uống tiếp cho hết liều
+- Tăng liều
+- Chờ tái khám định kỳ
+= Ngưng thuốc và quay lại ngay.
+? Đơn thuốc ghi ngày tái khám trong ví dụ là sau:
++ 07 ngày
+- 01 ngày
+- 30 ngày
+- 6 tháng
+= Tái khám sau 07 ngày.
+? Thông tin người kê đơn cần ghi gồm:
++ Họ tên, trình độ chuyên môn, chữ ký
+- Chỉ chữ ký
+- Chỉ tên phòng khám
+- Không cần
+= Họ tên, trình độ, chữ ký.
+? Vì sao cần kiểm tra lại liều sau khi viết đơn?
++ Để tránh nhầm đơn vị, thiếu số 0 gây quá liều
+- Để tăng giá trị pháp lý
+- Vì quy định của nhà thuốc
+- Không cần kiểm tra
+= Tránh sai sót đơn vị, số 0.
+? Tư vấn bệnh nhân sau kê đơn nhằm:
++ Bệnh nhân biết tác dụng phụ có thể gặp và báo lại khi có vấn đề
+- Bán thêm thuốc
+- Kéo dài thời gian khám
+- Không có mục đích
+= Tư vấn tác dụng phụ, khuyến khích báo lại.
+? Khi có tác dụng phụ, bác sĩ cần:
++ Xử trí kịp thời: giảm liều hoặc ngừng thuốc
+- Tiếp tục y nguyên
+- Tăng liều
+- Đổi sang thuốc cùng nhóm ngay không đánh giá
+= Giảm liều, ngừng thuốc kịp thời.
+? Thuốc gây tăng sản nướu, nhiễm sắc, khô miệng được xếp vào nhóm tổn thương:
++ Khác (do thuốc ảnh hưởng mô miệng)
+- Tại chỗ do bỏng hóa chất
+- Dị ứng type I
+- Nhiễm trùng
+= Tăng sản nướu, nhiễm sắc, khô miệng.
+? Đơn thuốc in bằng máy:
++ Vẫn phải tuân thủ không tẩy xóa và có chữ ký
+- Không cần chữ ký
+- Được sửa tùy ý
+- Không có giá trị
+= Kể cả đơn in máy.
+? Thời gian điều trị 7 ngày trên đơn được viết là:
++ 07 ngày
+- 7 ngày
+- bảy ng.
+- 7,0 ngày
+= Số < 10 viết 0 phía trước.
+@vd case
+? Nha sĩ viết "Amoxicillin 0,5 g – 15 v". Lỗi trong cách viết là:
++ Phải viết 500 mg và viết đầy đủ "viên"
+- Không có lỗi
+- Phải viết 0,50 g
+- Phải viết ,5 g
+= < 1 g viết mg; không viết tắt.
+? Đơn thuốc cho bé 3 tuổi ghi "Bé Lan, 3 tuổi". Cách ghi đúng phải là:
++ Họ tên IN HOA và tuổi bằng tháng (36 tháng)
+- Giữ nguyên
+- Chỉ ghi "trẻ em"
+- Ghi cân nặng thay tuổi
+= < 5 tuổi ghi tháng tuổi; tên IN HOA.
+? Bé 8 tuổi cần kê kháng sinh. Thông tin về tuổi trên đơn:
++ Ghi rõ tuổi hoặc ngày sinh
+- Ghi tháng tuổi bắt buộc
+- Không cần ghi
+- Ghi "thiếu nhi"
+= < 12 tuổi: tuổi hoặc ngày sinh.
+? Nha sĩ kê "Paracetamol (Panadol) 500 mg". Cách ghi này:
++ Đúng, tên chung kèm tên thương mại trong ngoặc
+- Sai, phải chỉ ghi Panadol
+- Sai, phải ghi PCM
+- Sai, phải ghi 0,5 g
+= Tên chung + (tên thương mại).
+? Nha sĩ muốn kê thuốc phối hợp spiramycin + metronidazole. Cách ghi tên phù hợp:
++ Ghi theo tên thương mại (Rodogyl) kèm hàm lượng
+- Viết tắt SPM + MTZ
+- Chỉ ghi "kháng sinh"
+- Ghi tên một hoạt chất
+= Thuốc nhiều hoạt chất ghi tên thương mại.
+? Bệnh nhân đang dùng warfarin, đau sau nhổ răng. Thuốc giảm đau nên tránh:
++ NSAID như ibuprofen
+- Paracetamol liều phù hợp
+- Chườm lạnh
+- Nghỉ ngơi
+= NSAID + warfarin tăng chảy máu.
+? Bệnh nhân được kê metronidazole, hay uống rượu bia cuối tuần. Lời dặn cần thiết:
++ Không uống rượu trong thời gian dùng thuốc và vài ngày sau
+- Uống rượu bình thường
+- Uống rượu giúp thuốc hấp thu tốt
+- Chỉ tránh rượu mạnh
+= Metronidazole + rượu → phản ứng disulfiram.
+? Bệnh nhân đang dùng simvastatin, nha sĩ muốn kê clarithromycin. Nhận định:
++ Có tương tác làm tăng độc tính statin, nên chọn kháng sinh khác hoặc phối hợp bác sĩ
+- Không có tương tác
+- Tăng hiệu quả statin có lợi
+- Chỉ cần uống cách nhau 1 giờ
+= Macrolide + statin.
+? Bệnh nhân tăng huyết áp dùng lợi tiểu, đau răng kéo dài, muốn dùng ibuprofen nhiều ngày. Lời khuyên:
++ Hạn chế NSAID kéo dài vì giảm tác dụng hạ áp và hại thận; cân nhắc paracetamol
+- Dùng NSAID liều cao kéo dài
+- Ngừng thuốc huyết áp
+- Không có vấn đề gì
+= NSAID + hạ áp/lợi tiểu.
+? Bệnh nhân xơ gan cần giảm đau sau nhổ răng. Nguyên tắc kê thuốc:
++ Chọn thuốc phù hợp, giảm liều thuốc chuyển hóa qua gan
+- Dùng liều chuẩn như người thường
+- Dùng liều gấp đôi vì gan yếu
+- Không cần quan tâm gan
+= Gan giảm chuyển hóa → tích lũy.
+? Bệnh nhân suy thận mạn cần kháng sinh. Nguyên tắc:
++ Chỉnh liều theo chức năng thận
+- Dùng liều cao để chắc chắn
+- Không cần chỉnh
+- Chỉ dùng thuốc tiêm
+= Thận giảm bài tiết → chỉnh liều.
+? Phụ nữ cho con bú cần kê thuốc. Lý do thận trọng:
++ Thuốc có thể bài tiết qua sữa sang trẻ
+- Thuốc làm tăng tiết sữa
+- Không có lý do
+- Vì phụ nữ chuyển hóa nhanh
+= Thuốc bài tiết qua sữa.
+? Bệnh nhân bị đau dữ dội sau phẫu thuật răng khôn, paracetamol đơn thuần không đủ. Phối hợp hợp lý:
++ Paracetamol + codeine hoặc NSAID + paracetamol
+- Hai loại NSAID cùng lúc
+- Paracetamol liều gấp 3
+- Kháng sinh thay giảm đau
+= Phối hợp giảm đau có lợi.
+? Bệnh nhân có áp-xe răng, vi khuẩn tiết β-lactamase. Lựa chọn hợp lý trong nhóm penicillin:
++ Amoxicillin + acid clavulanic
+- Amoxicillin đơn thuần liều cao
+- Penicillin G bôi
+- Không dùng kháng sinh
+= Clavulanic ức chế β-lactamase.
+? Nha sĩ kê xong đơn, phần dưới còn trống nhiều. Việc cần làm:
++ Gạch chéo phần trống đến trên chữ ký rồi ký
+- Để trống
+- Ghi thêm thuốc bổ
+- Cắt phần giấy trống
+= Gạch chéo để không bị ghi thêm.
+? Nha sĩ ghi nhầm liều trên đơn và cần sửa. Cách làm đúng:
++ Sửa rõ ràng và ký xác nhận bên cạnh chỗ sửa
+- Dùng bút xóa rồi viết đè
+- Để dược sĩ tự sửa
+- Bỏ qua không sửa
+= Sửa phải có chữ ký xác nhận.
+? Bệnh nhân hỏi vì sao đơn ghi "05 viên" mà không ghi "5 viên". Giải thích:
++ Quy định ghi số < 10 có số 0 phía trước để tránh bị sửa, đọc nhầm
+- Do thói quen bác sĩ
+- Vì 05 viên nhiều hơn 5 viên
+- Không có lý do
+= Số < 10 có số 0 phía trước.
+? Nha sĩ cần kê chlorhexidine súc miệng 15 mL × 2 lần/ngày trong 7 ngày. Ghi thời gian đúng là:
++ 07 ngày
+- 7 ng
+- bảy (7) ngày tắt
+- 7,0 ngày
+= Số < 10 có 0 phía trước, không viết tắt.
+? Bệnh nhân bị nổi mẩn ngứa ngày thứ 2 dùng amoxicillin. Xử trí của bác sĩ:
++ Ngừng thuốc, đánh giá dị ứng, đổi kháng sinh khác nhóm nếu cần, ghi nhận vào hồ sơ
+- Tiếp tục cho hết liều
+- Tăng liều để diệt khuẩn nhanh
+- Đổi sang ampicillin
+= Ngừng thuốc nghi ngờ, ghi nhận dị ứng.
+? Bệnh nhân hết đau sau 3 ngày uống kháng sinh và muốn ngừng. Lời khuyên:
++ Uống đủ liệu trình theo đơn
+- Ngừng ngay để tránh tác dụng phụ
+- Uống cách ngày
+- Uống nửa liều
+= Uống đủ liều kể cả khi hết đau.
+? Bệnh nhân 75 tuổi đang dùng 6 loại thuốc tim mạch, cần kê thuốc nha khoa. Điều cần làm trước tiên:
++ Rà soát toàn bộ thuốc đang dùng để tránh tương tác
+- Kê thuốc như người trẻ
+- Bảo bệnh nhân ngừng hết thuốc tim mạch
+- Không cần hỏi
+= Người cao tuổi, đa thuốc → nguy cơ tương tác.
+? Bệnh nhân đang dùng thực phẩm chức năng nhân sâm, bạch quả. Khi kê thuốc nha khoa, nha sĩ cần:
++ Hỏi và ghi nhận vì có thể tương tác (ví dụ tăng nguy cơ chảy máu)
+- Bỏ qua vì không phải thuốc
+- Bắt ngừng ngay
+- Kê thêm cùng loại
+= Hỏi cả thực phẩm chức năng.
+? Bệnh nhân có tiền sử dị ứng penicillin, nha sĩ định kê amoxicillin. Nhận định:
++ Không kê vì amoxicillin thuộc nhóm penicillin; chọn kháng sinh khác nhóm
+- Kê bình thường
+- Kê liều thấp
+- Kê kèm kháng histamine là đủ
+= Kiểm tra tiền sử dị ứng trước kê đơn.
+? Toa thuốc ghi "Ibuprofen 400 mg, uống 1 viên/lần" nhưng không ghi số lần/ngày và số ngày. Thiếu sót này:
++ Thiếu liều/ngày và thời gian điều trị, có thể gây dùng sai
+- Không sao
+- Chỉ thiếu tên thương mại
+- Chỉ thiếu chữ ký
+= Ghi đủ liều và thời gian điều trị.
+? Nha sĩ viết tay chữ khó đọc tên thuốc. Nguy cơ:
++ Dược sĩ phát nhầm thuốc
+- Không nguy cơ
+- Tăng giá trị pháp lý
+- Bệnh nhân hiểu nhanh hơn
+= Viết rõ ràng để tránh nhầm thuốc.
+? Bệnh nhân bị khô miệng do thuốc chống trầm cảm đang dùng. Ý nghĩa đối với nha sĩ khi kê đơn:
++ Tránh kê thêm thuốc gây khô miệng, tăng dự phòng sâu răng
+- Kê thêm thuốc kháng cholinergic
+- Bỏ qua
+- Bắt ngừng thuốc chống trầm cảm
+= Lưu ý tác dụng phụ cộng dồn.
+? Bệnh nhân đang dùng aspirin liều thấp phòng đột quỵ, cần nhổ răng. Thái độ đúng về thuốc:
++ Không tự ý ngừng; đánh giá nguy cơ chảy máu, cầm máu tại chỗ, phối hợp bác sĩ
+- Bắt ngừng aspirin 2 tuần
+- Tăng liều aspirin
+- Từ chối nhổ
+= Thận trọng tương tác, không tự ý ngừng thuốc nền.
+? Trẻ 20 kg cần paracetamol. Vì sao phải ghi cân nặng/tuổi?
++ Liều trẻ em tính theo cân nặng, tuổi
+- Để làm hồ sơ đẹp
+- Vì quy định của nhà thuốc
+- Không cần
+= Liều tùy tuổi, cân nặng.
+? Bệnh nhân phản ánh bị buồn nôn khi uống kháng sinh lúc đói. Hướng xử trí:
++ Tư vấn uống trong/sau bữa ăn nếu thuốc cho phép, theo dõi
+- Ngừng kháng sinh ngay
+- Tăng liều
+- Thêm NSAID
+= Xử trí tác dụng phụ hợp lý.
+? Đơn thuốc không có ngày tháng năm kê đơn. Hậu quả:
++ Đơn không hợp lệ về hình thức
+- Không ảnh hưởng
+- Được dùng mãi mãi
+- Chỉ ảnh hưởng thẩm mỹ
+= Bắt buộc ghi ngày tháng năm.
+? Bệnh nhân được kê thuốc tại phòng nha nhưng đang uống thuốc chống động kinh. Thuốc chống động kinh như carbamazepine có thể:
++ Tương tác làm thay đổi nồng độ nhiều thuốc khác do cảm ứng enzym gan
+- Không tương tác với thuốc nào
+- Làm mất tác dụng chlorhexidine
+- Chỉ ảnh hưởng da
+= Hỏi thuốc đang dùng để phát hiện tương tác.
+? Nha sĩ kê "Clindamycin 300mg x 3" mà không ghi đường dùng. Cần bổ sung:
++ Đường dùng (uống) và thời gian điều trị
+- Chỉ cần tên thương mại
+- Màu viên
+- Giá tiền
+= Ghi đủ đường dùng, liều, thời gian.
+? Bệnh nhân uống paracetamol theo đơn và tự mua thêm thuốc cảm có paracetamol. Nguy cơ:
++ Quá liều paracetamol gây độc gan
+- Tăng hiệu quả có lợi
+- Không có nguy cơ
+- Hạ đường huyết
+= Cần dặn tránh trùng hoạt chất.
+? Thai phụ 3 tháng đau răng. Nguyên tắc dùng thuốc:
++ Chỉ dùng khi cần, chọn thuốc an toàn cho thai, liều thấp nhất hiệu quả
+- Dùng như người thường
+- Tránh hoàn toàn mọi thuốc kể cả khi nhiễm trùng nặng
+- Dùng NSAID liều cao
+= Thận trọng ở phụ nữ mang thai.
+? Bệnh nhân bị đau dạ dày khi dùng NSAID dài ngày. Biện pháp phù hợp:
++ Uống sau ăn, dùng ngắn ngày, cân nhắc thay paracetamol
+- Uống lúc đói
+- Tăng liều
+- Phối hợp hai NSAID
+= Giảm tác dụng phụ tiêu hóa.
+? Dược sĩ gọi hỏi vì đơn ghi "Diclofenac 50 mg – 5 viên". Lỗi dễ bị sửa thành 15 hoặc 50 viên vì:
++ Không có số 0 phía trước (phải ghi 05 viên)
+- Thiếu tên thương mại
+- Thiếu dấu thập phân
+- Không có lỗi
+= Số < 10 viết 05.
+? Bệnh nhân hỏi tại sao bác sĩ hỏi thuốc huyết áp khi chỉ đi nhổ răng. Giải thích:
++ Thuốc điều trị bệnh toàn thân có thể tương tác với thuốc nha khoa và ảnh hưởng thủ thuật
+- Để thu thêm phí
+- Không có lý do
+- Vì quy định hành chính
+= Thuốc toàn thân tương tác thuốc nha khoa.
+@nc
+? Vì sao thuốc chỉ số điều trị hẹp nguy hiểm khi có tương tác?
++ Thay đổi nồng độ nhỏ đã có thể gây độc hoặc mất tác dụng
+- Vì liều quá lớn
+- Vì thuốc rẻ
+- Vì không hấp thu
+= Chỉ số điều trị hẹp: khoảng an toàn nhỏ.
+? Kiểu phân bố "huyết tương + gian bào + trong tế bào" có ý nghĩa:
++ Thuốc vào được bên trong tế bào, phân bố rộng
+- Thuốc chỉ ở trong lòng mạch
+- Thuốc không vào mô
+- Thuốc không thải trừ được
+= Kiểu phân bố rộng nhất.
+? Một thuốc chủ yếu thải nguyên dạng qua thận. Ở bệnh nhân suy gan nhẹ, thận bình thường, nguy cơ tích lũy:
++ Ít hơn so với thuốc chuyển hóa nhiều qua gan
+- Rất cao
+- Không bao giờ thải được
+- Bằng thuốc chuyển hóa gan
+= Phụ thuộc đường thải trừ chính.
+? Phản ứng kiểu disulfiram khi dùng metronidazole với rượu do:
++ Tích tụ acetaldehyde gây đỏ bừng, buồn nôn, tim nhanh
+- Tăng hấp thu metronidazole
+- Dị ứng type I
+- Tăng đường huyết
+= Ức chế chuyển hóa rượu → acetaldehyde.
+? Macrolide làm tăng độc tính warfarin/statin chủ yếu do:
++ Ức chế enzym chuyển hóa ở gan (CYP3A4)
+- Tăng bài tiết qua thận
+- Tạo phức với thuốc trong ruột
+- Tăng hấp thu qua da
+= Ức chế CYP gan → tăng nồng độ thuốc kia.
+? Phối hợp NSAID + paracetamol có thể giảm liều từng thuốc nhờ:
++ Tác dụng giảm đau hiệp lực qua cơ chế khác nhau
+- Paracetamol làm tăng hấp thu NSAID
+- NSAID giải độc paracetamol
+- Hai thuốc giống nhau
+= Hiệp lực giảm đau.
+? Vì sao gạch chéo phần trống của đơn thuốc?
++ Ngăn người khác ghi thêm thuốc vào đơn
+- Để đơn đẹp hơn
+- Để tiết kiệm giấy
+- Theo thói quen
+= Ngăn ghi thêm.
+? Lý do quy định ghi tên gốc (INN) cho thuốc một hoạt chất là:
++ Tránh nhầm lẫn giữa các tên thương mại và giúp dược sĩ thay thế tương đương
+- Vì tên gốc rẻ hơn
+- Vì tên thương mại bị cấm
+- Không có lý do
+= Tên INN thống nhất, tránh nhầm.
+? Vì sao không ghi "0,50 mL"?
++ Số 0 thừa phía sau có thể làm dấu phẩy bị bỏ sót, đọc thành 50 mL
+- Vì làm đơn dài
+- Vì sai chính tả
+- Vì không có đơn vị mL
+= Không có số 0 thừa phía sau.
+? Phối hợp có lợi dạng "giải độc thuốc" nghĩa là:
++ Dùng thuốc thứ hai để trung hòa, giảm độc tính của thuốc thứ nhất
+- Hai thuốc cùng tăng độc tính
+- Dùng thuốc giả
+- Ngừng mọi thuốc
+= Giải độc thuốc là một ý nghĩa của phối hợp có lợi.
+? Một bệnh nhân xuất hiện tác dụng phụ mới sau khi bác sĩ khác thêm thuốc. Cách tiếp cận đúng:
++ Nghĩ đến tương tác, đối chiếu toàn bộ thuốc, ngưng thuốc không cần thiết
+- Thêm thuốc chữa tác dụng phụ
+- Bỏ qua
+- Tăng liều tất cả
+= Nghĩ tới tương tác thuốc.
+? Vì sao người cao tuổi dễ gặp tác dụng phụ thuốc?
++ Giảm chức năng gan thận, dùng nhiều thuốc cùng lúc
+- Hấp thu thuốc kém hơn nên an toàn
+- Không bao giờ có tác dụng phụ
+- Vì uống ít nước
+= Giảm chuyển hóa, bài tiết, đa thuốc.
+? Ý nghĩa của việc bài tiết thuốc qua nước bọt với nha sĩ là:
++ Một số thuốc có thể gây tác dụng tại miệng (vị lạ, khô, nhiễm sắc)
+- Nước bọt là đường thải chính
+- Không có ý nghĩa
+- Thuốc không vào nước bọt
+= Bài tiết qua tuyến nước bọt.
+? Trên đơn, liều "uống 1 viên khi đau" cần ghi thêm điều kiện an toàn nào?
++ Khoảng cách tối thiểu giữa các lần và liều tối đa/ngày
+- Màu viên
+- Tên nhà sản xuất
+- Giá tiền
+= Như ví dụ: cách 4–6 giờ, ≤ 08 viên/ngày.
+? Paracetamol tối đa 08 viên 500 mg/ngày tương đương:
++ 4 g/ngày
+- 8 g/ngày
+- 2 g/ngày
+- 400 mg/ngày
+= 8 × 500 mg = 4 g.
+? Nếu kê amoxicillin 500 mg × 3 lần/ngày trong 5 ngày, số lượng ghi trên đơn là:
++ 15 viên
+- 05 viên
+- 10 viên
+- 21 viên
+= 3 × 5 = 15 viên.
+? Liều paracetamol "01 viên/lần" có số 0 phía trước vì:
++ Số < 10 phải có số 0 phía trước, tránh bị sửa thêm số
+- Vì 01 lớn hơn 1
+- Vì là quy định của nhà sản xuất
+- Không cần thiết
+= Quy tắc số < 10.
+? Chọn câu đúng về hiệp lực và đối kháng:
++ Hiệp lực làm tăng tác dụng, đối kháng làm giảm tác dụng
+- Hiệp lực làm giảm tác dụng
+- Đối kháng làm tăng tác dụng
+- Cả hai đều xuất hiện tác dụng mới
+= Định nghĩa.
+? Vì sao phản ứng toàn thân do thuốc như TEN được nhắc trong bài ghi toa?
++ Nhắc rằng thuốc nào cũng có nguy cơ, phải cân nhắc lợi ích – nguy cơ khi kê
+- Vì TEN do ghi sai đơn
+- Vì TEN luôn do kháng sinh nha khoa
+- Không liên quan
+= Cân nhắc lợi ích – nguy cơ.
+? Thuốc có chỉ số điều trị hẹp hay gặp ở bệnh nhân đến phòng nha là:
++ Warfarin
+- Vitamin C
+- Paracetamol liều thường
+- Chlorhexidine súc miệng
+= Warfarin có chỉ số điều trị hẹp.
+? Nguyên tắc "chỉ kê thuốc khi cần thiết" giúp:
++ Giảm tác dụng phụ, tương tác và kháng thuốc
+- Tăng doanh thu
+- Bệnh nhân hài lòng hơn
+- Rút ngắn thời gian khám
+= Hạn chế kê không cần thiết.
+? Vì sao với bệnh nhân < 5 tuổi phải ghi tuổi bằng tháng?
++ Liều thay đổi nhanh theo tháng tuổi và cân nặng ở trẻ nhỏ
+- Vì trẻ chưa có năm sinh
+- Vì quy định thẩm mỹ
+- Không có lý do
+= Liều trẻ nhỏ thay đổi nhanh.
+? Thứ tự đúng trong dược động học là:
++ Hấp thu → phân bố → thải trừ
+- Thải trừ → hấp thu → phân bố
+- Phân bố → hấp thu → thải trừ
+- Hấp thu → thải trừ → phân bố
+= Hấp thu → phân bố → thải trừ.
+? Tương tác thuốc có thể tạo ra:
++ Tác dụng mới không có ở từng thuốc riêng lẻ
+- Chỉ tăng tác dụng
+- Chỉ giảm tác dụng
+- Không bao giờ thay đổi gì
+= Tăng, giảm hoặc xuất hiện tác dụng mới.
+? Ghi "Rodogyl" mà không ghi hàm lượng/số lượng là:
++ Thiếu thông tin bắt buộc
+- Đúng quy định
+- Chỉ thiếu tên gốc
+- Không cần hàm lượng với thuốc phối hợp
+= Vẫn phải ghi hàm lượng, số lượng, liều, thời gian.

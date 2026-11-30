@@ -1,0 +1,741 @@
+@cb
+? HIV thuộc họ virus nào?
++ Lentivirus, nhóm retrovirus
+- Herpesvirus, nhóm virus ADN
+- Papillomavirus, nhóm virus ADN
+- Enterovirus, nhóm virus ARN không vỏ
+= HIV thuộc họ lentivirus, nhóm retrovirus: virus ARN có enzym sao chép ngược.
+? Enzym đặc trưng giúp HIV chuyển ARN thành ADN là gì?
++ Enzym sao chép ngược
+- ADN polymerase của tế bào chủ
+- Neuraminidase
+- Protease của vi khuẩn
+= Retrovirus có enzym sao chép ngược (ARN → ADN).
+? Loại HIV chủ yếu gặp ở Tây Phi, ít lây và tiến triển chậm hơn là:
++ HIV-2
+- HIV-1
+- HHV-8
+- HTLV-1
+= HIV-1 phổ biến toàn thế giới; HIV-2 chủ yếu ở Tây Phi, ít lây hơn và tiến triển chậm hơn.
+? Tế bào bị HIV phá hủy, được ví như "nhạc trưởng" của hệ miễn dịch là:
++ Lympho T CD4+
+- Lympho B
+- Bạch cầu đa nhân trung tính
+- Tiểu cầu
+= HIV phá hủy lympho T CD4+, làm vi sinh vật cơ hội tái hoạt.
+? Ba đường lây truyền chính của HIV là:
++ Máu, tình dục, mẹ truyền sang con
+- Máu, nước bọt, hô hấp
+- Tình dục, tiêu hóa, côn trùng đốt
+- Hô hấp, tiếp xúc da, mẹ truyền sang con
+= 3 đường lây chính: máu, tình dục, mẹ sang con.
+? Vì sao HIV rất hiếm lây qua nước bọt?
++ Nước bọt có các yếu tố đề kháng tự nhiên
+- Nước bọt không bao giờ chứa virus
+- Virus bị acid dạ dày tiêu diệt trước khi vào miệng
+- Niêm mạc miệng không có tế bào CD4
+= Lây qua nước bọt rất hiếm nhờ các yếu tố đề kháng tự nhiên trong nước bọt; vẫn áp dụng phòng ngừa chuẩn.
+? Giai đoạn nhiễm HIV cấp tính thường xuất hiện sau khi nhiễm bao lâu?
++ 2–4 tuần
+- 2–4 ngày
+- 6–12 tháng
+- Khoảng 10 năm
+= Nhiễm cấp tính 2–4 tuần sau nhiễm, triệu chứng giống cúm.
+? Đặc điểm của giai đoạn nhiễm HIV cấp tính là:
++ Triệu chứng giống cúm, tải lượng virus cao nên dễ lây
+- Không có virus trong máu nên không lây
+- CD4 dưới 200 tế bào/mm³
+- Xuất hiện Sarcoma Kaposi lan tỏa
+= Giai đoạn cấp: sốt, nhức đầu, phát ban; virus nhân lên nhanh, tải lượng cao → dễ lây.
+? Không điều trị, nhiễm HIV mạn tính thường chuyển thành AIDS sau khoảng:
++ 10 năm
+- 6 tháng
+- 2 năm
+- 30 năm
+= Không điều trị, giai đoạn mạn tính thường thành AIDS sau khoảng 10 năm.
+? Tiêu chuẩn số lượng CD4 để chẩn đoán AIDS là:
++ CD4 < 200 tế bào/mm³
+- CD4 < 500 tế bào/mm³
+- CD4 < 1000 tế bào/mm³
+- CD4 < 50 tế bào/mm³
+= AIDS: CD4 < 200 tế bào/mm³ (hoặc < 14%) hoặc có bệnh lý chỉ điểm.
+? Tỷ lệ CD4 dùng làm tiêu chuẩn AIDS là:
++ Dưới 14%
+- Dưới 40%
+- Dưới 25%
+- Dưới 5%
+= AIDS khi CD4 < 200 tế bào/mm³ hoặc CD4 < 14%.
+? Ở giai đoạn AIDS không điều trị, người bệnh thường sống khoảng:
++ 3 năm
+- 3 tháng
+- 10 năm
+- 20 năm
+= Giai đoạn AIDS không điều trị thường sống khoảng 3 năm.
+? Câu "Không phát hiện = Không lây truyền" nói về điều gì?
++ Người dùng ART giữ tải lượng virus không phát hiện được thì không lây HIV qua tình dục
+- Người có xét nghiệm âm tính thì chắc chắn chưa nhiễm
+- Người không có tổn thương miệng thì không lây HIV
+- Người có CD4 bình thường thì không cần ART
+= Dùng ART đúng, tải lượng virus không phát hiện được → không lây HIV qua quan hệ tình dục.
+? Xét nghiệm sàng lọc HIV kinh điển theo phương pháp gián tiếp là:
++ ELISA
+- Western Blot
+- PCR
+- Phân lập virus
+= Sàng lọc gián tiếp bằng ELISA (miễn dịch enzym), nay hay dùng xét nghiệm kết hợp kháng nguyên/kháng thể.
+? Xét nghiệm dùng để khẳng định nhiễm HIV theo cách tìm kháng thể là:
++ Western Blot
+- ELISA thế hệ đầu
+- Nuôi cấy vi khuẩn
+- Phết KOH
+= Khẳng định bằng Western Blot hoặc xét nghiệm phân biệt kháng thể HIV-1/HIV-2.
+? Xét nghiệm nào thuộc nhóm tìm virus trực tiếp?
++ PCR tìm vật liệu di truyền của virus
+- ELISA tìm kháng thể
+- Western Blot
+- Xét nghiệm phân biệt kháng thể HIV-1/HIV-2
+= Trực tiếp: phân lập virus, PCR (NAT), tìm kháng nguyên.
+? Thời gian chuyển đổi huyết thanh sau nhiễm HIV là khoảng:
++ 3–12 tuần
+- 1–3 ngày
+- 6–12 tháng
+- 2–3 năm
+= Chuyển đổi huyết thanh mất 3–12 tuần; âm tính sớm chưa loại trừ.
+? Nguyên tắc bắt buộc khi xét nghiệm HIV là:
++ Tư vấn, đồng thuận và bảo mật
+- Xét nghiệm không cần hỏi ý bệnh nhân
+- Thông báo kết quả cho người nhà trước
+- Chỉ xét nghiệm khi có tổn thương miệng
+= Tư vấn, đồng thuận và bảo mật là nguyên tắc bắt buộc.
+? IRIS là viết tắt của hiện tượng nào?
++ Hội chứng phục hồi miễn dịch sau khởi trị ART
+- Hội chứng kháng thuốc kháng nấm
+- Hội chứng suy giảm miễn dịch cấp
+- Hội chứng tiêu xương nhanh
+= IRIS: hội chứng phục hồi miễn dịch; một số biểu hiện HPV, zona có thể tăng sau khởi trị.
+? Theo phân loại EC-Clearinghouse, nhóm 1 là:
++ Nhóm tổn thương liên quan chặt chẽ với HIV
+- Nhóm tổn thương ít liên quan
+- Nhóm tổn thương có thể gặp
+- Nhóm tổn thương không liên quan
+= Nhóm 1: liên quan chặt chẽ; nhóm 2: ít liên quan hơn; nhóm 3: có thể gặp.
+? Bệnh nào KHÔNG thuộc nhóm 1 (liên quan chặt chẽ) của EC-Clearinghouse?
++ Loét áp-tơ tái phát
+- Nấm Candida miệng
+- Bạch sản dạng lông
+- Sarcoma Kaposi
+= Áp-tơ tái phát thuộc nhóm 3; nhóm 1: Nấm – Lông – Kaposi – Lympho – Nướu.
+? Câu nhớ nhóm 1 EC-Clearinghouse "Nấm – Lông – Kaposi – Lympho – Nướu" thì "Lông" là:
++ Bạch sản dạng lông
+- Lưỡi lông đen
+- Viêm nang lông
+- U nhú dạng lông
+= "Lông" = bạch sản dạng lông (oral hairy leukoplakia).
+? Nhiễm Mycobacterium (lao, M. avium) thuộc nhóm nào của EC-Clearinghouse?
++ Nhóm 2
+- Nhóm 1
+- Nhóm 3
+- Không có trong phân loại
+= Nhóm 2 gồm Mycobacterium, tăng sắc tố, bệnh tuyến nước bọt, giảm tiểu cầu, HSV, HPV, VZV…
+? Bệnh mèo cào, u mạch biểu bì do Bartonella henselae thuộc nhóm nào?
++ Nhóm 3
+- Nhóm 1
+- Nhóm 2
+- Nhóm liên quan chặt chẽ nhất
+= Bartonella henselae nằm trong nhóm 3 (có thể gặp).
+? Biểu hiện miệng phổ biến nhất của nhiễm HIV là:
++ Nấm Candida miệng
+- Sarcoma Kaposi
+- U lympho không Hodgkin
+- Lao miệng
+= Nấm Candida là biểu hiện miệng phổ biến nhất, thường dẫn tới chẩn đoán ban đầu.
+? Tác nhân chính gây nấm miệng ở người nhiễm HIV là:
++ Candida albicans
+- Histoplasma capsulatum
+- Aspergillus fumigatus
+- Cryptococcus neoformans
+= Tác nhân chính: Candida albicans.
+? Tỷ lệ bệnh nhân AIDS bị nấm Candida miệng trong quá trình bệnh là:
++ Hơn 90%
+- Khoảng 10%
+- Khoảng 30%
+- Dưới 5%
+= Hơn 90% bệnh nhân AIDS bị nấm Candida miệng.
+? Thể nấm Candida nào cạo được và để lại nền đỏ?
++ Thể giả mạc
+- Thể ban đỏ
+- Thể tăng sản
+- Viêm khóe miệng
+= Giả mạc: mảng trắng kem cạo được, để lại nền đỏ có thể rướm máu.
+? Thể nấm Candida biểu hiện niêm mạc đỏ, teo, nóng rát, hay ở lưng lưỡi và khẩu cái là:
++ Thể ban đỏ (teo)
+- Thể giả mạc
+- Thể tăng sản
+- Bạch sản dạng lông
+= Thể ban đỏ (teo): đỏ, teo, nóng rát, lưng lưỡi và khẩu cái.
+? Thể nấm Candida cần phân biệt với bạch sản vì không cạo được là:
++ Thể tăng sản
+- Thể giả mạc
+- Thể ban đỏ
+- Viêm khóe miệng
+= Thể tăng sản: mảng trắng dày, bám chặt, không cạo được.
+? Viêm khóe miệng (chốc mép) do nấm có biểu hiện:
++ Đỏ, nứt, đau ở một hoặc hai bên khóe miệng
+- Mảng trắng cạo được ở lưng lưỡi
+- Dải đỏ dọc viền nướu
+- Dát tím ở khẩu cái
+= Viêm khóe miệng: đỏ, nứt, đau ở khóe miệng.
+? Xét nghiệm đơn giản tại chỗ giúp xác định nấm Candida là:
++ Phết tế bào nhuộm KOH
+- Western Blot
+- Sinh thiết hạch
+- X-quang toàn cảnh
+= Chẩn đoán thường dựa lâm sàng; phết KOH, nuôi cấy hoặc sinh thiết khi không rõ.
+? Thuốc điều trị tại chỗ cho nấm miệng nhẹ là:
++ Nystatin hoặc Clotrimazole trong 7–14 ngày
+- Fluconazole tĩnh mạch
+- Acyclovir uống
+- Metronidazole uống
+= Nhẹ: Nystatin hoặc Clotrimazole tại chỗ 7–14 ngày.
+? Thuốc kháng nấm toàn thân chọn đầu tiên cho nấm miệng vừa – nặng ở người nhiễm HIV là:
++ Fluconazole
+- Nystatin
+- Acyclovir
+- Vinblastine
+= Vừa – nặng: Fluconazole toàn thân.
+? Dải đỏ 2–3 mm dọc viền nướu tự do, dễ chảy máu dù mảng bám ít là đặc điểm của:
++ Ban đỏ nướu dạng đường
+- Viêm nướu hoại tử
+- Viêm nha chu hoại tử
+- Viêm nướu do mảng bám thông thường
+= Ban đỏ nướu dạng đường (linear gingival erythema).
+? Ban đỏ nướu dạng đường khác viêm nướu thông thường ở điểm:
++ Không đáp ứng hoàn toàn với kiểm soát mảng bám
+- Luôn kèm loét gai nướu
+- Luôn kèm mất bám dính
+- Đau dữ dội
+= Ban đỏ nướu dạng đường không đáp ứng hoàn toàn với kiểm soát mảng bám.
+? Viêm nướu hoại tử (NUG) có đặc điểm:
++ Loét hoại tử gai nướu kẽ răng, chưa mất bám dính
+- Mất bám dính và tiêu xương nhanh
+- Dải đỏ dọc viền nướu, không đau
+- Mảng trắng gợn sóng ở bờ lưỡi
+= NUG: hoại tử gai nướu ("miệng núi lửa"), đau, hôi miệng, chưa mất bám dính.
+? Viêm nha chu hoại tử (NUP) khác NUG ở chỗ:
++ Có mất bám dính và tiêu xương nhanh
+- Không đau
+- Không chảy máu
+- Chỉ gặp ở người không nhiễm HIV
+= NUP: như NUG kèm mất bám dính và tiêu xương nhanh (> 6 mm trong 6 tháng).
+? Hình ảnh "miệng núi lửa" ở gai nướu gợi ý bệnh nào?
++ Viêm nướu hoại tử
+- Ban đỏ nướu dạng đường
+- Bạch sản dạng lông
+- Sarcoma Kaposi
+= Loét hoại tử gai nướu kẽ răng tạo hình "miệng núi lửa".
+? Bạch sản dạng lông liên quan đến virus nào?
++ Epstein–Barr (EBV)
+- HHV-8
+- HPV
+- Cytomegalovirus
+= Bạch sản dạng lông liên quan EBV.
+? Vị trí điển hình của bạch sản dạng lông là:
++ Bờ bên lưỡi
+- Khẩu cái cứng
+- Môi dưới
+- Nướu hàm trên trước
+= Vị trí điển hình: bờ bên lưỡi, một hoặc hai bên.
+? Bạch sản dạng lông có phải tổn thương tiền ung thư không?
++ Không
+- Có, luôn hóa ác
+- Có, nếu ở hai bên lưỡi
+- Có, nếu không cạo được
+= Bạch sản dạng lông không phải tổn thương tiền ung thư.
+? Sarcoma Kaposi là ung thư của loại tế bào nào?
++ Tế bào nội mô mạch máu
+- Tế bào biểu mô vảy
+- Tế bào lympho B
+- Tế bào hắc tố
+= Kaposi là ung thư tế bào nội mô mạch máu.
+? Virus gây Sarcoma Kaposi là:
++ HHV-8 (KSHV)
+- EBV
+- HSV-1
+- HPV 16
+= Kaposi do Human Herpesvirus 8 (KSHV).
+? Vị trí hay gặp nhất của Sarcoma Kaposi trong miệng là:
++ Khẩu cái cứng
+- Môi dưới
+- Sàn miệng
+- Niêm mạc má
+= Hay gặp: khẩu cái cứng (vùng nối cứng – mềm), nướu hàm trên trước, lưỡi.
+? Tổn thương sớm của Sarcoma Kaposi có đặc điểm:
++ Dát/sẩn đỏ, xanh tím hoặc nâu, không mất màu khi ấn
+- Mảng trắng cạo được
+- Mụn nước thành chùm
+- Dát trắng gợn sóng
+= Sớm: dát/sẩn đỏ, tím, nâu, không mất màu khi ấn, thường không triệu chứng.
+? Chẩn đoán xác định Sarcoma Kaposi dựa vào:
++ Sinh thiết
+- Phết KOH
+- Nghiệm pháp ấn kính đơn thuần
+- Đếm CD4
+= Chẩn đoán xác định Kaposi bằng sinh thiết.
+? Thuốc tiêm tại chỗ hay dùng cho Sarcoma Kaposi ở miệng là:
++ Vinblastine
+- Fluconazole
+- Acyclovir
+- Triamcinolone
+= Tại chỗ: vinblastine, vincristine, bleomycin, interferon-α.
+? Hạch lan tỏa dai dẳng được định nghĩa là hạch:
++ Kéo dài trên 3 tháng, ở ít nhất 2 vị trí ngoài bẹn
+- Kéo dài trên 1 tuần ở vùng bẹn
+- Một hạch dưới hàm to trên 1 cm
+- Hạch cổ đau, có mủ
+= Hạch > 3 tháng, ≥ 2 vị trí ngoài bẹn.
+? U lympho không Hodgkin ở bệnh nhân AIDS đa số là:
++ U tế bào B biệt hóa kém
+- U tế bào T biệt hóa tốt
+- U tế bào nội mô
+- U tế bào biểu mô
+= Đa số là u tế bào B biệt hóa kém.
+? Dấu hiệu X-quang của u lympho không Hodgkin vùng hàm là:
++ Mất lá cứng, giãn khoảng dây chằng nha chu
+- Cản quang hình nan hoa
+- Bóng mờ hình kính mờ
+- Tăng mật độ xương lan tỏa
+= X-quang: mất lá cứng, giãn khoảng dây chằng nha chu, phá hủy xương.
+? Bệnh tuyến nước bọt liên quan HIV hay gặp ở đối tượng nào?
++ Trẻ em
+- Người cao tuổi
+- Phụ nữ mang thai
+- Người hút thuốc lá
+= Gặp ở 5–10% người nhiễm HIV, hay ở trẻ em.
+? Bệnh tuyến nước bọt liên quan HIV thường biểu hiện:
++ Phì đại tuyến mang tai, khoảng 60% hai bên
+- Sỏi tuyến dưới hàm một bên
+- Áp xe tuyến mang tai
+- Teo tuyến nước bọt phụ
+= Phì đại tuyến mang tai (60% hai bên), kèm hạch cổ và khô miệng.
+? Kích thước áp-tơ nhỏ là:
++ 2–5 mm
+- 1–5 cm
+- Dưới 1 mm
+- Trên 5 cm
+= Áp-tơ nhỏ 2–5 mm; áp-tơ lớn 1–5 cm.
+? Áp-tơ lớn khác áp-tơ nhỏ ở chỗ:
++ Lành sau nhiều tuần và có thể để sẹo
+- Lành sau 7–10 ngày, không sẹo
+- Không đau
+- Chỉ ở nướu dính
+= Áp-tơ lớn: 1–5 cm, rất đau, lành nhiều tuần, có thể để sẹo.
+? Thuốc chính điều trị loét áp-tơ ở người nhiễm HIV là:
++ Corticosteroid tại chỗ
+- Corticosteroid toàn thân liều cao
+- Fluconazole
+- Vinblastine
+= Corticosteroid tại chỗ là lựa chọn chính; hạn chế corticosteroid toàn thân.
+? Dấu hiệu nhiễm HSV chuyển sang giai đoạn AIDS là:
++ HSV hoạt động kéo dài trên 1 tháng
+- Một đợt mụn nước môi lành sau 7 ngày
+- HSV xuất hiện ở trẻ nhỏ
+- HSV tái phát khi sốt
+= HSV hoạt động > 1 tháng là dấu hiệu chuyển sang AIDS.
+? Zona (Herpes zoster) có đặc điểm phân bố:
++ Theo một nhánh thần kinh, một bên
+- Hai bên đối xứng
+- Rải rác toàn miệng
+- Chỉ ở nướu
+= Zona theo một nhánh thần kinh, một bên, đau dữ dội.
+? Tổn thương dạng nhú, súp lơ ở môi, lưỡi, nướu ở người nhiễm HIV gợi ý nhiễm:
++ HPV
+- HSV
+- EBV
+- HHV-8
+= HPV: sẩn/nốt dạng nhú, súp lơ.
+? Thuốc nào có thể gây tăng sắc tố niêm mạc miệng ở người nhiễm HIV?
++ Zidovudine
+- Nystatin
+- Chlorhexidine
+- Acyclovir
+= Tăng sắc tố do thuốc: zidovudine, emtricitabine, ketoconazole, clofazimine…
+? Giảm tiểu cầu gặp ở khoảng bao nhiêu người nhiễm HIV?
++ 40%
+- 4%
+- 90%
+- 1%
+= Giảm tiểu cầu gặp ở khoảng 40% người nhiễm HIV.
+? Vị trí hay gặp nhất của lao miệng là:
++ Lưỡi
+- Môi trên
+- Nướu hàm dưới
+- Sàn miệng
+= Lao miệng: loét mạn, lưỡi hay gặp nhất.
+? U mềm lây có hình thái:
++ Sẩn bóng hình vòm, lõm ở giữa
+- Mảng trắng gợn sóng
+- Mụn nước thành chùm
+- Dát tím không mất màu khi ấn
+= U mềm lây: sẩn bóng hình vòm, lõm ở giữa.
+@vd case
+? Bệnh nhân nam 32 tuổi có mảng trắng kem rải rác ở niêm mạc má, lau bằng gạc thì bong ra để lại nền đỏ rướm máu. Chẩn đoán phù hợp nhất là:
++ Nấm Candida thể giả mạc
+- Bạch sản dạng lông
+- Bạch sản thông thường
+- Lichen phẳng
+= Mảng trắng cạo được để lại nền đỏ là Candida giả mạc.
+? Bệnh nhân nhiễm HIV có mảng trắng gợn sóng ở bờ bên lưỡi hai bên, lau gạc không bong. Nghĩ đến:
++ Bạch sản dạng lông
+- Nấm Candida giả mạc
+- Áp-tơ lớn
+- Sarcoma Kaposi
+= Không cạo được, gợn sóng ở bờ bên lưỡi → bạch sản dạng lông (EBV).
+? Bệnh nhân nhiễm HIV có dát tím ở vùng nối khẩu cái cứng – mềm, ấn không mất màu. Bước tiếp theo để chẩn đoán xác định là:
++ Sinh thiết
+- Phết KOH
+- Cho fluconazole thử
+- Chờ 6 tháng tái khám
+= Nghi Kaposi; chẩn đoán xác định bằng sinh thiết.
+? Bệnh nhân nhiễm HIV đang dùng ART, CD4 = 350, có nấm miệng giả mạc nhẹ, nuốt không đau. Lựa chọn phù hợp là:
++ Clotrimazole tại chỗ 7–14 ngày
+- Fluconazole tĩnh mạch
+- Amphotericin B
+- Chỉ súc miệng nước muối
+= Nhẹ, đang dùng ART, CD4 > 50, không tổn thương thực quản → clotrimazole tại chỗ.
+? Bệnh nhân AIDS chưa dùng ART, CD4 = 30, nấm miệng lan rộng và nuốt đau. Xử trí phù hợp là:
++ Fluconazole toàn thân và đánh giá nấm thực quản
+- Nystatin súc miệng đơn thuần
+- Corticosteroid tại chỗ
+- Acyclovir uống
+= Chưa ART, CD4 < 50, nuốt đau → fluconazole toàn thân, đánh giá nấm thực quản.
+? Bệnh nhân nhiễm HIV có dải đỏ 2–3 mm dọc viền nướu, chảy máu khi chải dù mảng bám ít, không loét. Điều trị phù hợp là:
++ Làm sạch mảng bám, bơm rửa povidone-iodine, súc chlorhexidine
+- Kháng sinh toàn thân liều cao
+- Phẫu thuật cắt nướu
+- Không cần điều trị
+= Ban đỏ nướu dạng đường: làm sạch, povidone-iodine, chlorhexidine.
+? Bệnh nhân nhiễm HIV, CD4 = 120, đau nướu dữ dội, gai nướu hoại tử, hôi miệng, đo túi thấy mất bám dính 7 mm phát hiện trong 5 tháng. Chẩn đoán:
++ Viêm nha chu hoại tử
+- Viêm nướu hoại tử
+- Ban đỏ nướu dạng đường
+- Viêm nha chu mạn thông thường
+= Hoại tử kèm mất bám dính và tiêu xương nhanh → viêm nha chu hoại tử.
+? Bệnh nhân viêm nướu hoại tử, có sốt và hạch dưới hàm sưng đau. Thuốc nên phối hợp là:
++ Metronidazole
+- Fluconazole
+- Acyclovir
+- Corticosteroid toàn thân
+= Kháng sinh (metronidazole) khi có biểu hiện toàn thân, lan rộng hoặc miễn dịch kém.
+? Bệnh nhân nhiễm HIV đến cấp cứu vì viêm nha chu hoại tử. Thời điểm nên làm sạch mô hoại tử là:
++ Trong 24 giờ đầu, nhẹ nhàng
+- Chờ CD4 tăng trên 500 rồi mới làm
+- Sau khi dùng kháng sinh đủ 4 tuần
+- Không làm vì nguy cơ lây nhiễm
+= Làm sạch nhẹ nhàng trong 24 giờ đầu; không trì hoãn chỉ vì nhiễm HIV.
+? Bệnh nhân viêm nha chu hoại tử đã ổn định sau điều trị cấp. Lịch tái khám phù hợp là:
++ Hằng tháng đến khi ổn định rồi 3 tháng/lần
+- Mỗi năm một lần
+- Chỉ tái khám khi đau
+- Hằng ngày trong 3 tháng
+= Tái khám hằng tháng đến khi ổn định rồi 3 tháng/lần.
+? Người đàn ông nghi phơi nhiễm HIV 2 tuần trước, xét nghiệm kháng thể âm tính. Kết luận đúng là:
++ Chưa loại trừ, cần xét nghiệm lại sau giai đoạn cửa sổ
+- Chắc chắn không nhiễm HIV
+- Đã nhiễm HIV-2
+- Cần sinh thiết hạch ngay
+= Chuyển đổi huyết thanh 3–12 tuần; âm tính sớm chưa loại trừ.
+? Bệnh nhân nhiễm HIV có nhiều hạch cổ, dưới hàm, chẩm, nách kéo dài 4 tháng. Một hạch cổ phải lớn nhanh bất đối xứng. Cần:
++ Sinh thiết hạch đó để loại trừ lymphoma
+- Theo dõi thêm 1 năm
+- Chỉ cho kháng sinh
+- Chọc hút mủ
+= Hạch khu trú, lớn nhanh, bất đối xứng → sinh thiết, nghi lymphoma.
+? Bệnh nhân AIDS có khối ở nướu, răng lung lay như viêm nha chu, X-quang mất lá cứng và giãn khoảng dây chằng. Cần nghĩ đến:
++ U lympho không Hodgkin
+- Viêm nha chu mạn thông thường
+- Nấm Candida tăng sản
+- Bạch sản dạng lông
+= Lymphoma có thể giả viêm nha chu; X-quang mất lá cứng, giãn khoảng dây chằng.
+? Trẻ 8 tuổi nhiễm HIV có sưng hai tuyến mang tai, khô miệng, kèm hạch cổ. Nghĩ đến:
++ Bệnh tuyến nước bọt liên quan HIV
+- Quai bị cấp
+- Sỏi tuyến dưới hàm
+- Áp xe tuyến mang tai
+= Phì đại tuyến mang tai hai bên, khô miệng, hạch cổ ở trẻ nhiễm HIV.
+? Bệnh nhân nhiễm HIV khô miệng nhiều, sâu răng tăng nhanh. Biện pháp dự phòng sâu răng quan trọng là:
++ Tăng cường fluor và kiểm soát đường
+- Súc miệng nước muối đơn thuần
+- Dùng kháng sinh định kỳ
+- Nhổ răng dự phòng
+= Khô miệng: tăng fluor, kiểm soát đường, kích thích tiết nước bọt.
+? Bệnh nhân nhiễm HIV có vết loét tròn 2 cm ở niêm mạc má, rất đau, đã 5 tuần chưa lành. Trước khi dùng corticosteroid, cần:
++ Sinh thiết loại trừ lao, nấm sâu, lymphoma, ung thư
+- Tiêm corticosteroid ngay
+- Cho fluconazole thử 2 tuần
+- Không cần làm gì thêm
+= Loét mạn, không điển hình phải sinh thiết trước khi dùng corticosteroid.
+? Bệnh nhân nhiễm HIV có áp-tơ lớn tái phát nhiều lần, ảnh hưởng ăn uống. Lựa chọn đầu tiên là:
++ Corticosteroid tại chỗ
+- Corticosteroid toàn thân kéo dài
+- Thalidomide ngay từ đầu
+- Fluconazole
+= Corticosteroid tại chỗ là chính; thalidomide chỉ cho ca kháng trị.
+? Bệnh nhân AIDS có cụm loét đau ở khẩu cái cứng và nướu kéo dài 6 tuần. Xử trí phù hợp là:
++ Kháng virus (acyclovir) và chỉnh liều theo chức năng thận
+- Corticosteroid tại chỗ
+- Fluconazole
+- Phẫu thuật cắt bỏ
+= HSV kéo dài ở AIDS: acyclovir/valacyclovir/famciclovir, chỉnh theo thận.
+? Bệnh nhân nhiễm HIV có mụn nước, loét đau theo nhánh hàm trên một bên mặt và khẩu cái cùng bên. Chẩn đoán:
++ Zona (Herpes zoster)
+- Herpes simplex tái phát
+- Áp-tơ lớn
+- Nấm Candida
+= Phân bố theo một nhánh thần kinh, một bên → zona.
+? Bệnh nhân AIDS bị zona lan tỏa nhiều nhánh, sốt cao. Đường dùng acyclovir phù hợp là:
++ Tĩnh mạch
+- Bôi tại chỗ
+- Uống liều thấp
+- Không cần kháng virus
+= Zona lan tỏa/nặng cần acyclovir tĩnh mạch.
+? Bệnh nhân vừa khởi trị ART 6 tuần, CD4 tăng, nay xuất hiện zona. Hiện tượng này có thể là:
++ Hội chứng phục hồi miễn dịch (IRIS)
+- Thất bại điều trị ART
+- Kháng thuốc ART
+- Tác dụng phụ của fluconazole
+= Zona có thể xuất hiện cùng IRIS sau khởi trị ART.
+? Bệnh nhân nhiễm HIV có nhiều sẩn dạng súp lơ ở môi và nướu. Điều trị phù hợp là:
++ Cắt bỏ, áp lạnh, đốt điện hoặc laser, theo dõi loạn sản
+- Fluconazole uống
+- Acyclovir uống
+- Corticosteroid tại chỗ
+= Tổn thương HPV: cắt bỏ, áp lạnh, đốt điện, laser.
+? Bệnh nhân nhiễm HIV đang dùng zidovudine, xuất hiện nhiều dát nâu ở niêm mạc má hai bên. Nguyên nhân phù hợp nhất là:
++ Tăng sắc tố do thuốc
+- Melanoma
+- Sarcoma Kaposi
+- Nấm Candida
+= Zidovudine gây tăng sắc tố niêm mạc.
+? Bệnh nhân nhiễm HIV có một dát đen khu trú, bờ không đều, lớn dần ở khẩu cái. Cần:
++ Sinh thiết loại trừ melanoma
+- Kết luận tăng sắc tố do thuốc
+- Theo dõi không cần xét nghiệm
+- Bôi corticosteroid
+= Tổn thương khu trú không điển hình phải loại trừ melanoma.
+? Bệnh nhân nhiễm HIV có chấm xuất huyết ở khẩu cái, chảy máu nướu tự phát. Cần nghĩ đến và kiểm tra:
++ Giảm tiểu cầu, làm công thức máu
+- Nấm Candida, làm KOH
+- Kaposi, sinh thiết ngay
+- Viêm nướu hoại tử, cho kháng sinh
+= Giảm tiểu cầu gặp ~40% người nhiễm HIV; biểu hiện chấm xuất huyết, chảy máu nướu.
+? Bệnh nhân nhiễm HIV có loét mạn ở lưng lưỡi dạng hạt, ho kéo dài. Xét nghiệm hữu ích là:
++ Nuôi cấy và PCR tìm lao
+- Phết KOH
+- Western Blot
+- Test áp da
+= Lao miệng: loét mạn, lưỡi; chẩn đoán bằng nuôi cấy, PCR.
+? Bệnh nhân nhiễm HIV đang điều trị lao bằng rifampicin. Khi kê đơn cần lưu ý điều gì?
++ Tương tác giữa rifamycin và thuốc ART
+- Rifampicin làm tăng CD4
+- Không được dùng chlorhexidine
+- Không được nhổ răng
+= Lưu ý tương tác rifamycin – ART.
+? Bệnh nhân AIDS sốt, sụt cân, gan lách to, có loét mạn bờ gồ cứng ở khẩu cái. Nghĩ đến:
++ Histoplasmosis
+- Nấm Candida giả mạc
+- Áp-tơ nhỏ
+- Bạch sản dạng lông
+= Histoplasmosis lan tỏa: sốt, sụt cân, gan lách to, loét mạn bờ gồ cứng.
+? Bệnh nhân nhiễm HIV dùng fluconazole 2 tuần nhưng nấm miệng không cải thiện. Hướng đúng là:
++ Xem lại chẩn đoán, tuân thủ, tương tác thuốc, độ nhạy nấm
+- Tự động tăng gấp đôi liều fluconazole
+- Ngưng mọi thuốc kháng nấm
+- Chuyển sang corticosteroid tại chỗ
+= Không đáp ứng: xem lại chẩn đoán, tuân thủ, tương tác, độ nhạy; không tự tăng liều.
+? Bệnh nhân nhiễm HIV đến nhổ răng. Thông tin quan trọng nhất cần khai thác thêm là:
++ Phác đồ ART, tuân thủ, CD4 và tải lượng virus gần nhất
+- Nhóm máu và chiều cao
+- Tiền sử tiêm chủng lúc nhỏ
+- Nghề nghiệp của bố mẹ
+= Khai thác: tình trạng HIV, ART, tuân thủ, CD4, tải lượng virus, thuốc khác.
+? Bệnh nhân hút thuốc nhiều năm, nhiễm HIV, có mảng trắng đỏ cứng ở sàn miệng 2 tháng. Thái độ đúng là:
++ Sinh thiết, không quy mọi tổn thương cho HIV
+- Kết luận nấm Candida do HIV
+- Cho fluconazole rồi theo dõi
+- Kết luận bạch sản dạng lông
+= Thuốc lá vẫn là yếu tố gây ung thư; khối/loét dai dẳng cần sinh thiết.
+? Bệnh nhân AIDS có Kaposi ở khẩu cái lan rộng. Biện pháp nên hạn chế là:
++ Xạ trị tổn thương miệng
+- cART
+- Tiêm vinblastine tại chỗ
+- Laser
+= Hạn chế xạ trị tổn thương miệng vì gây viêm niêm mạc nặng.
+? Nha sĩ phát hiện bệnh nhân chưa biết tình trạng HIV có nấm miệng tái phát, bạch sản dạng lông. Việc nên làm là:
++ Tư vấn và giới thiệu xét nghiệm HIV có đồng thuận
+- Kết luận nhiễm HIV và ghi vào hồ sơ
+- Báo cho gia đình bệnh nhân
+- Từ chối điều trị
+= Tổn thương gợi ý nhưng không chẩn đoán; tư vấn, đồng thuận, bảo mật.
+? Bệnh nhân AIDS có khô miệng, nói nuốt khó. Biện pháp nào KHÔNG phù hợp?
++ Dùng nước súc miệng chứa cồn nhiều lần/ngày
+- Uống nước thường xuyên
+- Kích thích tiết nước bọt
+- Dùng sản phẩm thay thế nước bọt
+= Khô miệng: uống nước, kích thích tiết, thay thế nước bọt; cồn làm khô thêm.
+? Bệnh nhân nhiễm HIV có loét ở bờ lưỡi dạng hạt, bờ gồ, đã 2 tháng, kèm sốt về chiều và ho. Không nên làm gì đầu tiên?
++ Tiêm corticosteroid nội tổn thương ngay
+- Sinh thiết tổn thương
+- Làm PCR, nuôi cấy tìm lao
+- Chụp phim phổi, phối hợp bác sĩ điều trị
+= Loét mạn không điển hình phải sinh thiết, tìm lao trước khi dùng corticosteroid.
+? Bệnh nhân nhiễm HIV có nhiều sẩn nhỏ bóng, hình vòm, lõm ở giữa ở mặt và môi. Chẩn đoán phù hợp:
++ U mềm lây
+- Herpes simplex
+- Sarcoma Kaposi
+- Áp-tơ nhỏ
+= U mềm lây: sẩn bóng hình vòm, lõm ở giữa.
+@nc
+? Vì sao tổn thương miệng trong HIV thường tăng tần suất và mức độ khi CD4 giảm?
++ CD4 giảm làm vi sinh vật cơ hội trong miệng tái hoạt và gây bệnh
+- CD4 giảm làm tăng tiết nước bọt
+- CD4 giảm làm niêm mạc dày sừng bảo vệ hơn
+- CD4 giảm làm virus mất khả năng nhân lên
+= Mất CD4 → Candida, EBV, HSV, HPV tái hoạt và tăng tân sinh.
+? Thể nấm Candida nào thường xuất hiện ở mức CD4 cao hơn?
++ Thể ban đỏ, thường khi CD4 < 400
+- Thể giả mạc, thường khi CD4 < 50
+- Thể tăng sản, chỉ khi CD4 < 20
+- Các thể xuất hiện ở cùng mức CD4
+= Ban đỏ khi CD4 < 400; giả mạc khi CD4 < 200.
+? Ở người nhiễm HIV chưa điều trị, nấm miệng có ý nghĩa tiên lượng gì?
++ Dự báo AIDS toàn phát trong vòng 2 năm
+- Cho thấy HIV đã được kiểm soát
+- Cho thấy bệnh nhân nhiễm HIV-2
+- Không có ý nghĩa tiên lượng
+= Ở người chưa điều trị, nấm miệng dự báo AIDS toàn phát trong vòng 2 năm.
+? Giáo trình chọn clotrimazole tại chỗ thay vì fluconazole khi nào?
++ Đang dùng ART, CD4 > 50, không tổn thương thực quản
+- Chưa dùng ART, CD4 < 50
+- Có nuốt đau
+- Tải lượng virus cao
+= Clotrimazole khi đang ART, CD4 > 50, không tổn thương thực quản.
+? Nhận định nào về điều trị nấm miệng tại chỗ so với toàn thân là đúng?
++ Điều trị tại chỗ hay tái phát hơn
+- Điều trị tại chỗ luôn hiệu quả hơn
+- Điều trị toàn thân không cần khi CD4 < 50
+- Hai cách có tỷ lệ tái phát như nhau
+= Điều trị tại chỗ hay tái phát hơn điều trị toàn thân.
+? Ý nghĩa lâm sàng của bạch sản dạng lông ở người nhiễm HIV là:
++ Dấu hiệu suy giảm miễn dịch nặng, bệnh đang tiến triển
+- Dấu hiệu sắp hóa ung thư lưỡi
+- Dấu hiệu nhiễm HIV-2
+- Dấu hiệu ART đang hiệu quả
+= Bạch sản dạng lông là dấu hiệu suy giảm miễn dịch nặng, bệnh tiến triển.
+? Vì sao điều trị acyclovir cho bạch sản dạng lông thường không cho kết quả bền?
++ Dễ tái phát khi ngưng thuốc vì EBV vẫn tiềm ẩn
+- Acyclovir không có tác dụng với EBV
+- Bạch sản dạng lông do nấm, không do virus
+- Thuốc làm tổn thương hóa ác
+= Acyclovir toàn thân có tác dụng nhưng dễ tái phát khi ngưng.
+? Phân biệt Candida giả mạc và bạch sản dạng lông, đặc điểm nào có giá trị nhất tại ghế nha?
++ Khả năng cạo được bằng gạc
+- Màu trắng của tổn thương
+- Tuổi bệnh nhân
+- Mức CD4
+= Cạo được → Candida; không cạo được ở bờ lưỡi → bạch sản dạng lông.
+? Dấu hiệu "không mất màu khi ấn" giúp phân biệt Kaposi sớm với:
++ Tổn thương mạch máu đơn thuần (u máu) mất màu khi ấn
+- Nấm Candida ban đỏ
+- Bạch sản dạng lông
+- Áp-tơ nhỏ
+= Kaposi không mất màu khi ấn, khác tổn thương mạch máu đơn thuần.
+? Kaposi giai đoạn muộn có thể gây lung lay răng vì:
++ Khối u xâm lấn xương
+- Thuốc ART làm tiêu xương
+- Nấm Candida phá hủy dây chằng
+- Thiếu vitamin C
+= Muộn: mảng, nốt, khối có thể loét, hoại tử, xâm lấn xương.
+? Vì sao NUP có nguy cơ cao ở bệnh nhân có CD4 < 200?
++ Miễn dịch suy giảm làm nhiễm khuẩn hoại tử lan nhanh tới xương
+- CD4 thấp làm tăng tiết nước bọt
+- CD4 thấp làm giảm mảng bám
+- CD4 thấp chỉ ảnh hưởng da
+= Miễn dịch kém → hoại tử lan nhanh, mất bám dính và tiêu xương.
+? Kháng sinh trong bệnh nha chu hoại tử chỉ nên cân nhắc khi:
++ Có biểu hiện toàn thân, lan rộng hoặc miễn dịch kém
+- Mọi trường hợp, kể cả nhẹ khu trú
+- Thay thế cho làm sạch tại chỗ
+- Chỉ khi bệnh nhân yêu cầu
+= Kháng sinh khi có biểu hiện toàn thân, lan rộng hoặc miễn dịch kém; làm sạch tại chỗ là nền tảng.
+? Lý do hạn chế corticosteroid toàn thân khi điều trị áp-tơ ở người nhiễm HIV là:
++ Tăng nguy cơ nhiễm trùng cơ hội và Candida
+- Corticosteroid làm tăng CD4 quá nhanh
+- Corticosteroid tương tác làm mất tác dụng của mọi thuốc ART
+- Corticosteroid gây Kaposi
+= Corticosteroid toàn thân tăng nguy cơ nhiễm trùng cơ hội, Candida.
+? Phát biểu đúng về khô miệng ở người nhiễm HIV là:
++ Cảm giác khô miệng và giảm lưu lượng nước bọt không hoàn toàn đồng nghĩa
+- Khô miệng luôn do HIV, không do thuốc
+- Giảm lưu lượng nước bọt luôn gây cảm giác khô
+- Khô miệng làm giảm nguy cơ sâu răng
+= Cảm giác khô và giảm lưu lượng không hoàn toàn đồng nghĩa; cần rà soát thuốc, bệnh toàn thân.
+? Phì đại tuyến mang tai không điển hình ở người nhiễm HIV cần được loại trừ bệnh gì?
++ U lympho
+- Quai bị
+- Sỏi tuyến
+- Nấm Candida
+= Phì đại tuyến không điển hình phải loại trừ lymphoma.
+? Điều nào giải thích hiện tượng tổn thương HPV có thể tăng sau khi dùng cART?
++ Phục hồi miễn dịch không làm giảm tổn thương HPV, đôi khi tăng theo thời gian dùng cART
+- cART kích thích trực tiếp virus HPV nhân lên
+- cART gây suy giảm CD4
+- HPV là tác dụng phụ của zidovudine
+= Một số biểu hiện HPV vẫn gặp, có thể tăng theo thời gian dùng cART (IRIS).
+? Vì sao liều acyclovir ở người nhiễm HIV cần chỉnh theo chức năng thận?
++ Acyclovir thải qua thận, suy thận dễ tích lũy gây độc
+- Acyclovir thải qua phân
+- Acyclovir làm tăng CD4
+- Acyclovir chỉ dùng tại chỗ
+= Liều kháng virus chỉnh theo chức năng thận và tương tác thuốc.
+? Tăng sắc tố niêm mạc ở người nhiễm HIV có thể do suy thượng thận vì:
++ Nhiễm trùng cơ hội phá hủy tuyến thượng thận, tăng ACTH kích thích hắc tố
+- Thượng thận tiết melanin trực tiếp
+- HIV xâm nhập tế bào hắc tố
+- Suy thượng thận làm giảm tiểu cầu
+= Suy thượng thận do nhiễm trùng cơ hội → tăng sắc tố.
+? Cơ chế nào KHÔNG được nêu là nguyên nhân giảm tiểu cầu trong HIV?
++ HIV tiết độc tố phá hủy trực tiếp mạch máu
+- Virus tấn công tế bào tiền thân tiểu cầu
+- Kháng thể phản ứng chéo
+- Phức hợp miễn dịch
+= Cơ chế: tấn công tiền thân tiểu cầu, kháng thể phản ứng chéo, phức hợp miễn dịch; hoặc do thuốc, nhiễm trùng, ung thư.
+? Sâu răng ở người nhiễm HIV thường là sâu thân và chân răng nhiều mặt vì:
++ Khô miệng, giảm khả năng đệm, ăn nhiều đường, vệ sinh kém
+- HIV tấn công trực tiếp men răng
+- ART làm tăng độ cứng men
+- Nấm Candida tiết acid mạnh hơn vi khuẩn
+= Khô miệng, giảm đệm, nhiều đường, vệ sinh kém → sâu nhiều mặt.
+? Trong phân tích tổn thương miệng ở người nhiễm HIV, bộ bốn yếu tố định hướng chẩn đoán là:
++ Hình thái, vị trí, thời gian tồn tại, khả năng cạo bỏ
+- Tuổi, giới, nghề nghiệp, nơi ở
+- CD4, tải lượng, nhóm máu, cân nặng
+- Màu, mùi, nhiệt độ, độ ẩm
+= Hình thái + vị trí + thời gian + khả năng cạo bỏ định hướng chẩn đoán.
+? Dấu hiệu nào KHÔNG thuộc nhóm "dấu hiệu đỏ" cần sinh thiết/chuyển tuyến?
++ Mảng trắng cạo được, hết sau điều trị kháng nấm
+- Loét dai dẳng
+- Khối tiến triển
+- Phá hủy xương
+= Dấu hiệu đỏ: loét dai dẳng, khối tiến triển, phá hủy xương, xuất huyết bất thường.
+? Nhận định nào ĐÚNG về vai trò của tổn thương miệng trong chẩn đoán HIV?
++ Gợi ý suy giảm miễn dịch nhưng không tự đủ để chẩn đoán HIV
+- Đủ để chẩn đoán HIV mà không cần xét nghiệm
+- Chỉ xuất hiện khi CD4 < 50
+- Không liên quan đến diễn tiến bệnh
+= Không có tổn thương miệng nào tự nó đủ để chẩn đoán HIV.
+? Khi kê thuốc kháng nấm nhóm azole cho bệnh nhân đang dùng ART, điều cần lưu ý nhất là:
++ Tương tác thuốc với ART và chức năng gan thận
+- Azole làm mất tác dụng chlorhexidine
+- Azole gây tăng CD4
+- Azole chỉ dùng được cho trẻ em
+= Kê thuốc chú ý tương tác với ART, chức năng gan thận.

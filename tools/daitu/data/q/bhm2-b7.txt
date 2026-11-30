@@ -1,0 +1,735 @@
+@cb
+? Hội chứng được định nghĩa là:
++ Tập hợp nhiều dấu hiệu xuất hiện cùng lúc, có chung nguồn gốc bệnh sinh
+- Một dấu hiệu đơn lẻ
+- Các bất thường đi cùng nhau chưa rõ cơ chế
+- Một chuỗi bất thường từ một lỗi đầu tiên
+= Hội chứng: tập hợp dấu hiệu có liên quan bệnh sinh.
+? Mục tiêu thực hành của nha sĩ với bệnh nhân nghi hội chứng là:
++ Nhận diện – đánh giá nguy cơ – phối hợp điều trị
+- Chẩn đoán gen tại phòng nha
+- Phẫu thuật sọ mặt
+- Chỉ điều trị răng, không quan tâm toàn thân
+= Nhận diện, đánh giá nguy cơ, phối hợp đa chuyên khoa.
+? Phát triển sọ – mặt diễn ra chủ yếu trong:
++ Tuần 3–8 của thai kỳ
+- Tháng 6–9
+- Sau sinh
+- Tuần 12–20
+= Chủ yếu tuần 3–8, từ tuần 4.
+? Tế bào tạo xương, sụn, mô liên kết vùng mặt có nguồn gốc từ:
++ Mào thần kinh
+- Nội bì
+- Trung bì cận trục
+- Ngoại bì da
+= Tế bào mào thần kinh.
+? Khẩu cái hợp nhất chủ yếu vào:
++ Tuần 7–9
+- Tuần 2–3
+- Tuần 20
+- Sau sinh
+= Khẩu cái bắt đầu tuần 6, hợp nhất tuần 7–9.
+? Phân loại khe hở mặt hiếm được đánh số 0–14 quanh ổ mắt là phân loại của:
++ Tessier
+- Angle
+- Kennedy
+- Black
+= Phân loại Tessier, số 30 ở đường giữa hàm dưới.
+? Bất thường nội tại của mầm phôi được gọi là:
++ Dị tật (malformation)
+- Phá hủy (disruption)
+- Biến dạng (deformation)
+- Loạn sản (dysplasia)
+= Dị tật: bất thường nội tại.
+? Lực cơ học làm đổi hình dạng cấu trúc bình thường gọi là:
++ Biến dạng (deformation)
+- Dị tật
+- Phá hủy
+- Loạn sản
+= Biến dạng: lực cơ học.
+? Cấu trúc đang phát triển bị tác nhân bên ngoài làm tổn thương gọi là:
++ Phá hủy (disruption)
+- Dị tật
+- Biến dạng
+- Liên hợp
+= Phá hủy: tác nhân bên ngoài.
+? Rối loạn tổ chức/chức năng của một loại mô gọi là:
++ Loạn sản (dysplasia)
+- Dị tật
+- Chuỗi
+- Biến dạng
+= Loạn sản.
+? Robin là ví dụ của:
++ Chuỗi bất thường (sequence)
+- Liên hợp (association)
+- Biến dạng đơn thuần
+- Loạn sản
+= Robin là chuỗi: một khiếm khuyết kéo theo bất thường thứ phát.
+? Nhiều bất thường hay đi cùng nhau nhưng chưa rõ cơ chế chung gọi là:
++ Liên hợp (association)
+- Hội chứng
+- Chuỗi
+- Dị tật
+= Liên hợp: chưa rõ cơ chế chung.
+? Phơi nhiễm tác nhân gây quái thai trong 2 tuần đầu thường cho kết quả:
++ "Tất cả hoặc không" (chết phôi hoặc bình thường)
+- Dị tật hình thái nặng nhất
+- Chỉ rối loạn chức năng
+- Không ảnh hưởng gì
+= 2 tuần đầu: tất cả hoặc không.
+? Giai đoạn nguy cơ dị tật hình thái cao nhất là:
++ Tuần 3–8 (tạo cơ quan)
+- 2 tuần đầu
+- Tháng thứ 7
+- Sau sinh
+= Tuần 3–8: tạo cơ quan.
+? Rượu trong thai kỳ gây biểu hiện mặt:
++ Nhân trung phẳng, môi trên mỏng, thiểu sản tầng giữa mặt
+- Lõm môi dưới
+- Răng Hutchinson
+- Dính ngón
+= Hội chứng rượu bào thai.
+? Thuốc gây khe hở môi – khẩu cái, bất thường tai – mắt khi dùng trong thai kỳ là:
++ Retinoid / vitamin A liều cao
+- Paracetamol
+- Penicillin
+- Vitamin C
+= Retinoid gây khe hở môi – khẩu cái.
+? Giang mai bẩm sinh gây bất thường răng:
++ Răng Hutchinson, răng hình dâu
+- Răng hình nón
+- Thiếu răng cối nhỏ
+- Răng dư
+= Răng Hutchinson, răng hình dâu.
+? Gen gây hội chứng Van der Woude là:
++ IRF6
+- FGFR2
+- APC
+- GNAS
+= Van der Woude: IRF6, di truyền trội.
+? Dấu hiệu gợi ý đặc trưng của Van der Woude là:
++ Lõm (hố) môi dưới bẩm sinh, thường hai bên
+- Dính ngón tay
+- Khe mi xếch xuống
+- U xương hàm
+= Lõm môi dưới hai bên.
+? Răng hay thiếu trong hội chứng Van der Woude là:
++ Răng cối nhỏ thứ hai
+- Răng cửa giữa
+- Răng nanh
+- Răng cối lớn thứ nhất
+= Hay thiếu răng cối nhỏ thứ hai.
+? Hội chứng vòm – tim – mặt liên quan mất đoạn:
++ 22q11
+- 5q
+- 13q
+- 21q
+= Velocardiofacial: mất đoạn 22q11.
+? Hội chứng vòm – tim – mặt có biểu hiện toàn thân cần hỏi kỹ là:
++ Bệnh tim bẩm sinh, hạ calci máu
+- Polyp đại tràng
+- Dậy thì sớm
+- Dính ngón
+= Bệnh tim bẩm sinh, hạ calci, khó khăn học tập.
+? Bộ ba của hội chứng EEC là:
++ Dị tật chi, loạn sản ngoại bì, khe hở
+- Hẹp sọ, dính ngón, lồi mắt
+- U xương, răng dư, polyp
+- Loạn sản xơ, dậy thì sớm, dát cà phê sữa
+= EEC: Ectrodactyly + Ectodermal dysplasia + Cleft.
+? Khe hở khẩu cái trong chuỗi Pierre Robin có hình:
++ Chữ U, rộng
+- Chữ V hẹp
+- Chỉ ở môi
+- Không có khe hở
+= ~90% có khe hở khẩu cái rộng hình chữ U.
+? Lỗi đầu tiên trong chuỗi Robin là:
++ Hàm dưới nhỏ (thiểu sản hàm dưới)
+- Khe hở khẩu cái
+- Lưỡi to
+- Hẹp sọ
+= Hàm dưới nhỏ → lưỡi tụt → khẩu cái không đóng, tắc đường thở.
+? Ưu tiên xử trí đầu tiên ở trẻ chuỗi Robin là:
++ Đường thở và nuôi ăn
+- Phẫu thuật khe hở ngay ngày đầu
+- Chỉnh nha
+- Nhổ răng
+= Xử trí đường thở và nuôi ăn trước tiên.
+? Dính khớp dọc sớm tạo hình đầu:
++ Hình thuyền
+- Hình tam giác
+- Ngắn
+- Lá chẻ ba
+= Khớp dọc → đầu hình thuyền.
+? Dính khớp trán sớm tạo hình đầu:
++ Tam giác
+- Thuyền
+- Lá chẻ ba
+- Ngắn
+= Khớp trán → đầu tam giác.
+? Các hội chứng Apert, Crouzon, Pfeiffer đều liên quan đột biến gen:
++ FGFR
+- APC
+- IRF6
+- GNAS
+= Hẹp sọ hội chứng: FGFR.
+? Đặc điểm chi phân biệt hội chứng Apert là:
++ Dính ngón tay, ngón chân đối xứng (bàn tay găng tay)
+- Ngón cái to, lệch
+- Bàn tay bình thường
+- Bàn tay tôm hùm
+= Apert: dính ngón.
+? Đặc điểm chi của hội chứng Pfeiffer là:
++ Ngón tay cái và ngón chân cái to, lệch
+- Dính ngón đối xứng
+- Bàn tay bình thường
+- Thiếu ngón
+= Pfeiffer: ngón cái to.
+? Hội chứng hẹp sọ có bàn tay bình thường là:
++ Crouzon
+- Apert
+- Pfeiffer
+- EEC
+= Crouzon: không dị tật chi.
+? Mũi mỏ chim là đặc điểm của:
++ Hội chứng Crouzon
+- Hội chứng Gardner
+- Van der Woude
+- Treacher Collins
+= Crouzon: mũi mỏ chim, lồi mắt.
+? Sai khớp cắn thường gặp trong hội chứng Crouzon và Apert là:
++ Hạng III do thiểu sản tầng giữa mặt
+- Hạng II chi 1
+- Cắn sâu
+- Khớp cắn bình thường
+= Hàm trên ngắn/lùi → hạng III.
+? Hội chứng hẹp sọ có thể kèm chậm phát triển trí tuệ là:
++ Apert
+- Crouzon (trí tuệ thường bình thường)
+- Pfeiffer (trí tuệ thường bình thường)
+- Không hội chứng nào
+= Apert có thể chậm phát triển trí tuệ.
+? Hội chứng Treacher Collins di truyền theo kiểu:
++ Trội NST thường
+- Lặn liên kết X
+- Khảm sau hợp tử
+- Ty thể
+= Treacher Collins: trội NST thường, ~60% đột biến mới.
+? Đặc điểm mắt của Treacher Collins là:
++ Khe mi xếch xuống, khuyết mi dưới
+- Lồi mắt
+- Hai mắt xa nhau
+- U bì ở mắt
+= Khe mi xếch xuống, khuyết mi dưới.
+? Loại giảm thính lực trong Treacher Collins là:
++ Dẫn truyền
+- Tiếp nhận
+- Hỗn hợp do thần kinh
+- Không giảm thính lực
+= Tai ngoài/tai giữa dị dạng → giảm thính lực dẫn truyền.
+? Tỷ lệ khe hở khẩu cái trong Treacher Collins khoảng:
++ 1/3
+- 90%
+- 100%
+- 1%
+= Khe hở khẩu cái khoảng 1/3.
+? Phổ mắt – tai – đốt sống (Goldenhar) có đặc điểm:
++ Bất đối xứng sọ – mặt thường một bên, dị dạng tai, bất thường cột sống cổ
+- Đối xứng hai bên hoàn toàn
+- Hẹp sọ và dính ngón
+- U xương hàm
+= Goldenhar, vi thể nửa mặt.
+? Hội chứng Parry–Romberg là:
++ Teo tiến triển một bên mặt
+- Phì đại một bên mặt
+- Hẹp sọ
+- Khe hở môi
+= Teo nửa mặt tiến triển.
+? Trong Parry–Romberg, mô KHÔNG bị teo là:
++ Thần kinh
+- Da
+- Mỡ dưới da
+- Xương
+= Teo da, mỡ, cơ, xương; thần kinh không bị.
+? Parry–Romberg khởi phát thường trong:
++ 20 năm đầu đời
+- Sau 60 tuổi
+- Ngay khi sinh
+- Trong thai kỳ
+= Khởi phát trong 20 năm đầu, nữ nhiều hơn.
+? Parry–Romberg liên quan bệnh:
++ Xơ cứng bì khu trú
+- Lupus hệ thống
+- Pemphigus
+- Đái tháo đường
+= Liên quan xơ cứng bì khu trú.
+? Loạn sản trán – mũi có đặc điểm:
++ Hai mắt xa nhau, gốc mũi rộng, có thể khe đường giữa
+- Lồi mắt, mũi mỏ chim
+- Khe mi xếch xuống
+- Teo nửa mặt
+= Hai mắt xa nhau, gốc mũi rộng.
+? Hội chứng Gardner liên quan gen:
++ APC
+- FGFR2
+- GNAS
+- IRF6
+= Gardner thuộc đa polyp tuyến gia đình, gen APC.
+? Nguy cơ hóa ác của polyp đại trực tràng trong Gardner nếu không điều trị:
++ Gần như 100%
+- Khoảng 5%
+- Khoảng 30%
+- Không hóa ác
+= Gần như 100%.
+? Biểu hiện hàm mặt của hội chứng Gardner là:
++ U xương, răng dư, răng ngầm
+- Lõm môi dưới
+- Dính ngón
+- Khe mi xếch xuống
+= U xương, răng dư, răng ngầm, u răng.
+? Đột biến trong McCune–Albright là:
++ GNAS dạng khảm sau hợp tử
+- APC di truyền trội
+- FGFR2
+- IRF6
+= GNAS khảm, không di truyền gia đình điển hình.
+? Bộ ba của McCune–Albright là:
++ Loạn sản xơ đa xương, dậy thì sớm, dát cà phê sữa
+- U xương, răng dư, polyp
+- Khe hở, lõm môi, thiếu răng
+- Hẹp sọ, dính ngón, lồi mắt
+= McCune–Albright.
+? Hình ảnh X-quang của loạn sản xơ xương hàm là:
++ Kính mờ
+- Tiêu xương đục lỗ
+- Răng nổi
+- Tóc dựng đứng
+= Loạn sản xơ: kính mờ.
+? Dát cà phê sữa trong McCune–Albright có đặc điểm:
++ Một bên, bờ không đều ("bờ biển Maine")
+- Hai bên, bờ đều
+- Rất nhiều (> 20 dát)
+- Chỉ ở niêm mạc miệng
+= Một bên, bờ không đều.
+? Biểu hiện răng của hội chứng loạn sản ngoại bì là:
++ Thiếu nhiều răng, răng hình nón
+- Răng dư, u xương
+- Lõm môi dưới
+- Răng Hutchinson
+= Thiếu nhiều răng, răng hình nón.
+? Khe qua sống hàm ảnh hưởng răng cạnh khe như thế nào?
++ Có thể thiếu, dư, xoay, thiểu sản men
+- Luôn bình thường
+- Luôn to hơn
+- Luôn không mọc
+= Răng cạnh khe có thể bất thường.
+? Khe hở đường giữa thường gây:
++ Khe thưa hoặc cắn hở trước
+- Cắn sâu
+- Răng dư nhiều
+- U xương
+= Khe đường giữa → khe thưa, cắn hở trước.
+? Nhóm hội chứng có nguy cơ đường thở khó cần lưu ý trước gây mê là:
++ Chuỗi Robin, Treacher Collins
+- Gardner, McCune–Albright
+- Van der Woude
+- Loạn sản ngoại bì
+= Đường thở: Robin, Treacher Collins.
+? Hội chứng cần hỏi kỹ tim mạch trước điều trị nha khoa là:
++ Vòm – tim – mặt (22q11)
+- Gardner
+- Parry–Romberg
+- Loạn sản trán – mũi
+= Vòm – tim – mặt: bệnh tim bẩm sinh.
+? Bước 1 trong tiếp cận bệnh nhân nghi hội chứng là:
++ Khai thác bệnh sử, lập gia hệ
+- Phẫu thuật
+- Xét nghiệm gen ngay
+- Chỉnh nha
+= Bệnh sử, gia hệ → khám hình thái → cận lâm sàng → tái đánh giá → chẩn đoán, tư vấn.
+? Đái tháo đường ở mẹ có thể gây:
++ Dị tật tim, ống thần kinh, mặt
+- Răng Hutchinson
+- Lõm môi dưới
+- Polyp đại tràng
+= Đái tháo đường mẹ: dị tật tim, ống thần kinh, mặt.
+? Rubella, CMV, varicella trong thai kỳ gây bất thường ở:
++ Mắt, tim, thính giác, thần kinh
+- Chỉ răng
+- Chỉ da
+- Chỉ xương dài
+= Nhiễm virus: mắt, tim, thính giác, thần kinh.
+? Mức tổn thương của tác nhân quái thai KHÔNG phụ thuộc yếu tố nào?
++ Màu da của mẹ
+- Thời điểm phơi nhiễm
+- Liều
+- Kiểu gen mẹ và thai
+= Phụ thuộc thời điểm, liều, cơ chế, kiểu gen.
+@vd case
+? Nam 12 tuổi sau phẫu thuật khe hở môi – khẩu cái, môi dưới có hai lõm nhỏ đối xứng rỉ nhầy, cha cũng có; phim thiếu hai răng cối nhỏ thứ hai hàm trên. Chẩn đoán:
++ Hội chứng Van der Woude
+- Hội chứng vòm – tim – mặt
+- Hội chứng EEC
+- Chuỗi Pierre Robin
+= Lõm môi dưới + khe hở + thiếu răng, di truyền trội.
+? Nữ 8 tuổi đã mổ dính khớp sọ, trán cao, lồi mắt, thiểu sản tầng giữa mặt, dính ngón tay chân đối xứng, ngón cái không to. Chẩn đoán:
++ Hội chứng Apert
+- Crouzon
+- Pfeiffer
+- Treacher Collins
+= Hẹp sọ + dính ngón → Apert.
+? Nam 27 tuổi chụp phim trước chỉnh nha thấy nhiều khối cản quang giới hạn rõ ở hàm dưới, răng dư, răng ngầm; mẹ từng mổ đại tràng. Việc cần làm:
++ Nghĩ Gardner, chuyển nội soi đại tràng
+- Chỉ nhổ răng dư và chỉnh nha
+- Cắt bỏ u xương rồi theo dõi
+- Không cần làm gì
+= U xương + răng dư + tiền sử gia đình → Gardner.
+? Trẻ sơ sinh hàm dưới rất nhỏ, khe hở khẩu cái chữ U, thở rít, tím khi nằm ngửa. Tư thế/biện pháp trước tiên:
++ Nằm sấp hoặc nghiêng, bảo đảm đường thở, hỗ trợ nuôi ăn
+- Phẫu thuật đóng khe hở ngay
+- Lắp hàm giả
+- Chỉnh nha
+= Chuỗi Robin: lưỡi tụt gây tắc đường thở.
+? Trẻ 10 tuổi có lồi mắt, mũi mỏ chim, thiểu sản tầng giữa mặt, hạng III, bàn tay bình thường, trí tuệ bình thường. Chẩn đoán:
++ Hội chứng Crouzon
+- Apert
+- Pfeiffer
+- Treacher Collins
+= Hẹp sọ + lồi mắt, bàn tay bình thường.
+? Trẻ bị hẹp sọ, ngón cái và ngón chân cái to, lệch. Chẩn đoán:
++ Hội chứng Pfeiffer
+- Apert
+- Crouzon
+- EEC
+= Hẹp sọ + ngón cái to.
+? Trẻ có khe mi xếch xuống, khuyết mi dưới, má hóp, cằm lẹm, tai nhỏ dị dạng, nghe kém. Lưu ý khi làm răng:
++ Đường thở khó, thận trọng khi an thần/gây mê, cân nhắc thính lực khi giao tiếp
+- Không cần lưu ý gì
+- Ưu tiên chỉnh nha ngay
+- Luôn dùng gây mê toàn thân
+= Treacher Collins.
+? Trẻ có bất đối xứng mặt một bên, tai một bên dị dạng, u bì ở mắt, cổ hạn chế xoay. Lưu ý khi đặt tư thế ghế:
++ Cẩn thận vì có thể bất thường cột sống cổ
+- Ngửa cổ tối đa
+- Không cần lưu ý
+- Luôn để bệnh nhân đứng
+= Goldenhar: bất thường cột sống cổ.
+? Nữ 14 tuổi một bên mặt teo dần 3 năm nay, da sạm, miệng mũi lệch về bên đó, cắn hở một bên. Nghĩ đến:
++ Parry–Romberg
+- Goldenhar bẩm sinh
+- McCune–Albright
+- Liệt mặt
+= Teo nửa mặt tiến triển.
+? Bé gái 6 tuổi có kinh nguyệt, dát cà phê sữa lớn một bên bờ không đều, hàm trên phình to bất đối xứng, X-quang kính mờ. Chẩn đoán:
++ McCune–Albright
+- U sợi thần kinh type 1
+- Gardner
+- Apert
+= Loạn sản xơ + dậy thì sớm + dát cà phê sữa.
+? Bệnh nhân McCune–Albright có loạn sản xơ xương sọ – mặt lan rộng. Cần theo dõi định kỳ vì nguy cơ:
++ Chèn ép thần kinh thị giác
+- Hóa ác thành melanoma
+- Polyp đại tràng
+- Đái tháo đường
+= Theo dõi chèn ép thần kinh thị giác.
+? Trẻ có bàn tay tôm hùm, tóc thưa, da khô, khe hở môi – khẩu cái, khô miệng, thiếu nhiều răng. Biện pháp nha khoa ưu tiên:
++ Dự phòng sâu răng, phục hồi sớm do nguy cơ sâu cao
+- Nhổ hết răng
+- Chỉ theo dõi
+- Kháng sinh dài ngày
+= EEC: khô miệng → sâu răng cao.
+? Trẻ có khe hở khẩu cái, giọng mũi, từng mổ tim bẩm sinh, hay co giật do hạ calci. Nghĩ đến:
++ Hội chứng vòm – tim – mặt (mất đoạn 22q11)
+- Van der Woude
+- Treacher Collins
+- Apert
+= Khe hở/suy hầu – khẩu cái + tim + hạ calci.
+? Trẻ có nhân trung phẳng, môi trên mỏng, chậm phát triển, mẹ uống rượu nhiều khi mang thai. Nghĩ đến:
++ Hội chứng rượu bào thai
+- Van der Woude
+- Crouzon
+- Loạn sản ngoại bì
+= Rượu: nhân trung phẳng, môi trên mỏng.
+? Phụ nữ đang dùng isotretinoin trị mụn hỏi về việc mang thai. Tư vấn đúng:
++ Retinoid gây dị tật (khe hở, tai – mắt), cần tránh thai khi dùng thuốc
+- Hoàn toàn an toàn
+- Chỉ ảnh hưởng da của mẹ
+- Có lợi cho thai
+= Retinoid là tác nhân quái thai.
+? Bé trai 7 tuổi không chịu nóng, hay sốt, tóc thưa, chỉ có 4 răng hình nón. Kế hoạch điều trị răng:
++ Tư vấn di truyền, phục hình tháo lắp phù hợp tuổi, cân nhắc cấy ghép sau
+- Chờ răng mọc thêm
+- Nhổ 4 răng còn lại
+- Chỉnh nha kéo răng
+= Loạn sản ngoại bì: phục hình.
+? Bệnh nhân hội chứng Apert dính ngón khó cầm bàn chải. Hướng dẫn phù hợp:
++ Điều chỉnh dụng cụ vệ sinh phù hợp khả năng (bàn chải điện, cán to), fluor
+- Không cần vệ sinh
+- Chỉ súc miệng nước muối
+- Nhổ răng để tránh sâu
+= Vệ sinh phù hợp khả năng.
+? Bệnh nhân có khe hở qua sống hàm trên, răng cửa bên cạnh khe bị xoay và thiểu sản men. Kế hoạch điều trị toàn diện cần:
++ Phối hợp nha khoa – chỉnh nha – phẫu thuật sọ mặt – TMH – ngôn ngữ trị liệu
+- Chỉ nhổ răng cạnh khe
+- Chỉ phục hồi men
+- Chờ đến 30 tuổi
+= Ca khe hở cần đa chuyên khoa.
+? Nha sĩ thấy một trẻ có lõm môi dưới nhưng chưa có khe hở. Ý nghĩa:
++ Gợi ý Van der Woude; hỏi gia đình, theo dõi và tư vấn di truyền
+- Không có ý nghĩa
+- Cần phẫu thuật ngay
+- Là dấu hiệu Gardner
+= Lõm môi dưới là dấu hiệu nhỏ quan trọng.
+? Bệnh nhân được phát hiện 4 u xương ở góc hàm và sọ, có nang thượng bì ở da, nhưng chưa có triệu chứng tiêu hóa. Nhận định:
++ Bất thường hàm mặt có thể xuất hiện trước triệu chứng tiêu hóa; cần tầm soát đại tràng
+- Không có triệu chứng ruột nên loại trừ Gardner
+- Chỉ cần theo dõi xương
+- Đây là McCune–Albright
+= Gardner: u xương có thể có trước polyp gây triệu chứng.
+? Bệnh nhân Crouzon cần chỉnh nha. Nhận định đúng:
++ Thường cần phối hợp phẫu thuật để giải quyết thiểu sản tầng giữa mặt
+- Chỉnh nha đơn thuần luôn đủ
+- Không bao giờ điều trị được
+- Chỉ cần nhổ răng
+= Hạng III do thiểu sản xương → phối hợp phẫu thuật.
+? Trẻ có đầu dài hẹp hình thuyền, không có dị tật khác. Khớp sọ đóng sớm là:
++ Khớp dọc
+- Khớp vành hai bên
+- Khớp trán
+- Nhiều khớp
+= Đầu hình thuyền: khớp dọc.
+? Trẻ hẹp sọ có dấu hiệu nôn, đau đầu, phù gai thị. Ý nghĩa và xử trí:
++ Tăng áp lực nội sọ, cần phẫu thuật sớm
+- Bình thường, theo dõi
+- Do sâu răng
+- Do viêm xoang
+= Phẫu thuật sớm giảm áp lực nội sọ.
+? Trẻ Treacher Collins cần nhổ răng có an thần. Chuẩn bị quan trọng:
++ Đánh giá đường thở, có phương tiện hỗ trợ đường thở
+- Không cần chuẩn bị
+- An thần sâu tại phòng nha thường
+- Chỉ cần đo huyết áp
+= Đường thở khó.
+? Phụ nữ đang mang thai 6 tuần, động kinh dùng valproate. Nguy cơ cho thai là:
++ Dị tật ống thần kinh, bất thường sọ – mặt
+- Răng Hutchinson
+- Polyp đại tràng
+- Dậy thì sớm
+= Valproate: dị tật ống thần kinh, sọ – mặt.
+? Trẻ có hai mắt xa nhau, gốc mũi rộng, rãnh giữa mũi. Nghĩ đến:
++ Loạn sản trán – mũi
+- Crouzon
+- Treacher Collins
+- Goldenhar
+= Loạn sản trán – mũi.
+? Trẻ sau mổ khe hở khẩu cái vẫn nói giọng mũi. Cần phối hợp chuyên khoa nào?
++ Ngôn ngữ trị liệu và tai mũi họng
+- Da liễu
+- Tim mạch
+- Thận
+= Giọng mũi do suy chức năng hầu – khẩu cái.
+? Nha sĩ nghi bệnh nhân có hội chứng hiếm. Bước cuối cùng của tiếp cận là:
++ Chẩn đoán và tư vấn di truyền
+- Nhổ răng
+- Kê kháng sinh
+- Không cần làm gì
+= Chẩn đoán và tư vấn di truyền.
+? Trẻ sơ sinh được phát hiện tim bẩm sinh, khe hở khẩu cái, mặt dài, mũi to. Xét nghiệm di truyền phù hợp:
++ Tìm mất đoạn 22q11
+- Tìm đột biến APC
+- Tìm đột biến GNAS
+- Tìm đột biến FGFR2
+= Vòm – tim – mặt: mất đoạn 22q11.
+? Trẻ có khe hở môi đơn thuần, bố mẹ hỏi nguy cơ con sau. Nha sĩ nên:
++ Giới thiệu tư vấn di truyền, khai thác gia hệ, tìm dấu hiệu nhỏ như lõm môi dưới
+- Khẳng định không bao giờ tái phát
+- Khẳng định 100% con sau bị
+- Không cần tư vấn
+= Tư vấn di truyền, tìm dấu hiệu gợi ý hội chứng.
+? Trẻ có đầu ngắn, trán cao rộng do dính khớp vành hai bên, kèm dính ngón. Kiểu đầu và hội chứng:
++ Đầu ngắn, Apert
+- Đầu thuyền, Crouzon
+- Đầu tam giác, Pfeiffer
+- Đầu lá chẻ ba, Gardner
+= Khớp vành hai bên → đầu ngắn; dính ngón → Apert.
+? Bệnh nhân Gardner cần nhổ răng ngầm cạnh u xương. Bên cạnh điều trị răng, việc bắt buộc là:
++ Đảm bảo bệnh nhân đã được tầm soát, theo dõi đại tràng
+- Cắt bỏ tất cả u xương
+- Chụp CT não
+- Không cần thêm gì
+= Ưu tiên tầm soát polyp.
+? Bệnh nhân McCune–Albright có xương hàm phình gây bất đối xứng, đau. Hướng xử trí:
++ Giảm đau NSAID, phẫu thuật tạo hình khi cần, theo dõi định kỳ
+- Xạ trị
+- Hóa trị
+- Cắt bỏ toàn bộ xương hàm
+= McCune–Albright: điều trị triệu chứng, tạo hình.
+? Trẻ chuỗi Robin lớn lên thiếu răng cối nhỏ thứ hai hàm dưới, hàm dưới vẫn nhỏ, cắn sâu. Kế hoạch:
++ Phối hợp chỉnh nha – phẫu thuật, theo dõi đường thở khi ngủ
+- Nhổ thêm răng
+- Không cần điều trị
+- Chỉ phục hình
+= Robin cần theo dõi đường thở và phối hợp.
+? Thai phụ bị nhiễm rubella ở tuần 7. Nguy cơ cho thai:
++ Bất thường mắt, tim, thính giác, thần kinh
+- Răng Hutchinson
+- Polyp ruột
+- Lõm môi dưới
+= Rubella giai đoạn tạo cơ quan.
+? Bệnh nhân Parry–Romberg đã ổn định 3 năm, muốn cải thiện thẩm mỹ. Lựa chọn:
++ Phẫu thuật thẩm mỹ tái tạo và chỉnh nha
+- Chờ tự hồi phục
+- Hóa trị
+- Kháng sinh
+= Sau khi ổn định: phẫu thuật thẩm mỹ, chỉnh nha.
+@nc
+? Vì sao chuỗi Robin gây khe hở khẩu cái hình chữ U chứ không phải chữ V?
++ Lưỡi tụt lên cao chặn giữa hai mảnh khẩu cái, cản trở hợp nhất trên một vùng rộng
+- Do đột biến IRF6
+- Do thiếu răng
+- Do mẹ dùng retinoid
+= Hàm nhỏ → lưỡi không hạ xuống → khẩu cái không đóng (rộng chữ U).
+? Robin có thể đi kèm những hội chứng nào?
++ Stickler, Treacher Collins
+- Gardner, McCune–Albright
+- Apert, Pfeiffer
+- Peutz–Jeghers
+= Robin có thể kèm Stickler, Treacher Collins.
+? Sống hàm trên phì đại trong Apert tạo hình ảnh:
++ Giả khe hở khẩu cái
+- Khe hở thật
+- U xương
+- Kính mờ
+= Sống hàm trên phì đại (giả khe hở).
+? Bệnh nhân Pfeiffer vệ sinh răng miệng dễ hơn Apert vì:
++ Ít dính ngón, bàn tay cầm nắm tốt hơn
+- Vòm miệng rộng hơn
+- Không có chen chúc
+- Răng ít hơn
+= Pfeiffer ít dính ngón hơn.
+? Vì sao Treacher Collins giảm thính lực dẫn truyền chứ không phải tiếp nhận?
++ Dị dạng tai ngoài và tai giữa cản trở truyền âm
+- Thần kinh thính giác bị teo
+- Do nhiễm virus
+- Do thuốc
+= Tai ngoài/tai giữa dị dạng.
+? Khoảng 60% ca Treacher Collins là đột biến mới, ý nghĩa tư vấn là:
++ Bố mẹ có thể bình thường, nhưng người bệnh truyền cho con với nguy cơ 50%
+- Không bao giờ truyền cho con
+- Chỉ truyền cho con gái
+- Nguy cơ cho con là 100%
+= Trội NST thường: nguy cơ 50% cho con.
+? Bệnh nhân McCune–Albright không có tiền sử gia đình vì:
++ Đột biến GNAS khảm sau hợp tử, xảy ra sau thụ tinh
+- Di truyền lặn
+- Do mẹ dùng thuốc
+- Do nhiễm virus
+= Khảm sau hợp tử.
+? Vì sao nha sĩ có thể "cứu sống" bệnh nhân Gardner?
++ Phát hiện u xương, răng dư trên phim trước khi polyp hóa ác, chuyển nội soi kịp thời
+- Nhổ răng dư làm hết polyp
+- Cắt u xương chữa khỏi bệnh
+- Phát hiện ung thư miệng
+= Phát hiện sớm qua phim toàn cảnh.
+? Số u xương trên phim gợi ý Gardner là:
++ Từ 3 u xương trở lên
+- 1 u xương
+- Không cần u xương
+- Trên 20 u
+= ≥ 3 u xương + răng dư/ngầm.
+? Nguyên tắc nhận diện hội chứng quan trọng nhất là:
++ Nhìn tập hợp dấu hiệu, không chỉ một bất thường đơn lẻ
+- Chỉ nhìn răng
+- Chỉ nhìn chi
+- Chỉ dựa xét nghiệm gen
+= Nhìn tập hợp dấu hiệu.
+? Vì sao dấu hiệu nhỏ (lõm môi, tai, ngón tay) có giá trị trong chẩn đoán hội chứng?
++ Giúp phân biệt các hội chứng có dấu hiệu lớn giống nhau
+- Vì dấu hiệu lớn không quan trọng
+- Vì dễ điều trị
+- Vì luôn ác tính
+= Dấu hiệu nhỏ giúp phân biệt.
+? Phân biệt dị tật và biến dạng có ý nghĩa tiên lượng vì:
++ Biến dạng do lực cơ học có thể cải thiện khi hết lực, dị tật là bất thường nội tại
+- Dị tật luôn tự khỏi
+- Biến dạng luôn di truyền
+- Không có ý nghĩa
+= Biến dạng do lực bên ngoài, dị tật nội tại.
+? Khe hở khẩu cái do lưỡi chặn ở Robin được xếp vào cơ chế nào trong chuỗi?
++ Bất thường thứ phát do khiếm khuyết nguyên phát (hàm nhỏ)
+- Dị tật nguyên phát độc lập
+- Phá hủy do thuốc
+- Loạn sản mô
+= Chuỗi: lỗi đầu → bất thường thứ phát.
+? Hiện tượng "tất cả hoặc không" trong 2 tuần đầu nghĩa là:
++ Phôi chết hoặc phát triển bình thường vì tế bào chưa biệt hóa có thể thay thế
+- Phôi luôn dị tật nặng
+- Phôi chỉ bị dị tật nhẹ
+- Không có ảnh hưởng gì
+= Tế bào toàn năng thay thế được hoặc phôi chết.
+? Bất thường răng trong vòm – tim – mặt gồm:
++ Đốm đục men, bất thường múi trong răng cối nhỏ hàm dưới
+- Răng Hutchinson
+- Răng hình nón toàn bộ
+- U xương
+= Đốm đục men, bất thường múi trong.
+? Phân biệt Parry–Romberg với Goldenhar quan trọng nhất là:
++ Parry–Romberg teo tiến triển mắc phải; Goldenhar bất đối xứng bẩm sinh
+- Cả hai đều bẩm sinh
+- Parry–Romberg có dị dạng tai
+- Goldenhar teo tiến triển
+= Tiến triển mắc phải vs bẩm sinh.
+? Parry–Romberg có thể gây tiêu chân răng bên bệnh vì:
++ Teo mô và xương ảnh hưởng phát triển chân răng
+- Do vi khuẩn
+- Do chấn thương nhai
+- Do thuốc
+= Teo mô → chân răng kém phát triển, tiêu chân.
+? Giai đoạn teo tiến triển của Parry–Romberg kéo dài:
++ 2–20 năm rồi ổn định
+- Suốt đời không ngừng
+- Vài tuần
+- 6 tháng
+= Teo 2–20 năm rồi ổn định.
+? Dát cà phê sữa của NF1 khác McCune–Albright ở chỗ:
++ NF1 nhiều dát (≥ 6), bờ đều; McCune–Albright ít dát, một bên, bờ không đều
+- NF1 một bên, bờ không đều
+- McCune–Albright luôn ≥ 6 dát
+- Không khác
+= Bờ biển California (NF1) vs bờ biển Maine (McCune–Albright).
+? Vì sao bệnh nhân EEC có nguy cơ sâu răng cao?
++ Khô miệng do loạn sản tuyến (ngoại bì) và men thiểu sản
+- Do răng dư nhiều
+- Do ăn nhiều đường
+- Do dính ngón
+= Khô miệng, thiểu sản men.
+? Bệnh nhân khe hở có bất thường răng phụ thuộc vào:
++ Đường và mức độ của khe
+- Màu da
+- Nhóm máu
+- Giới tính
+= Phụ thuộc đường và mức độ khe.
+? Hội chứng Apert có nguy cơ ngưng thở khi ngủ vì:
++ Thiểu sản tầng giữa mặt làm hẹp đường thở trên
+- Lưỡi to do amyloid
+- Hen phế quản
+- Thiếu máu
+= Thiểu sản tầng giữa mặt.
+? Thuốc warfarin dùng trong thai kỳ có thể gây:
++ Bất thường sọ – mặt (thiểu sản mũi), xương
+- Răng Hutchinson
+- Polyp ruột
+- Dậy thì sớm
+= Warfarin: bất thường sọ – mặt, xương.
+? Khác biệt giữa hội chứng và liên hợp là:
++ Hội chứng có liên quan bệnh sinh chung; liên hợp chưa rõ cơ chế chung
+- Hội chứng không có nguyên nhân
+- Liên hợp luôn do gen
+- Không khác biệt
+= Hội chứng vs liên hợp.
+? Trong bảng tóm tắt, "khe mi xếch xuống + thiểu sản gò má, hàm dưới + tai dị dạng" là:
++ Treacher Collins
+- Goldenhar
+- Crouzon
+- Apert
+= Treacher Collins.

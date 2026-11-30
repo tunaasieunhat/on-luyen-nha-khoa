@@ -1,0 +1,765 @@
+@cb
+? Bốn bước tiếp cận tổn thương miệng trong bệnh toàn thân theo thứ tự là:
++ Dấu hiệu miệng → bệnh sử → khám toàn thân → xét nghiệm/phối hợp
+- Xét nghiệm → dấu hiệu miệng → điều trị → bệnh sử
+- Bệnh sử → điều trị thử → xét nghiệm → khám miệng
+- Khám toàn thân → sinh thiết → dấu hiệu miệng → bệnh sử
+= 4 bước: dấu hiệu miệng → bệnh sử → khám toàn thân → xét nghiệm/phối hợp.
+? Vai trò của dấu hiệu miệng trong chẩn đoán bệnh toàn thân là:
++ Chỉ gợi ý, hiếm khi đủ để chẩn đoán
+- Luôn đủ để chẩn đoán xác định
+- Không có giá trị gì
+- Thay thế được xét nghiệm máu
+= Dấu hiệu miệng chỉ gợi ý, hiếm khi đủ để chẩn đoán bệnh toàn thân.
+? Vị trí mòn răng điển hình trong trào ngược dạ dày – thực quản (GERD) là:
++ Mặt khẩu cái răng hàm trên
+- Mặt ngoài răng cửa hàm dưới
+- Cổ răng mặt ngoài răng nanh
+- Mặt gần răng khôn
+= GERD gây mòn mặt khẩu cái răng hàm trên (răng trước, tiền hàm).
+? Bề mặt răng mòn do acid trong GERD có đặc điểm:
++ Nhẵn, bóng, lõm, có thể lộ ngà vàng
+- Thô ráp, có vạch song song
+- Có lỗ sâu đen
+- Có vết nứt hình chữ V ở cổ răng
+= Mòn acid: nhẵn, bóng, lõm, lộ ngà vàng, ê buốt.
+? Thuốc điều trị GERD được nêu trong bài là:
++ Thuốc ức chế bơm proton (PPI), kháng H2
+- Kháng sinh nhóm beta-lactam
+- Corticosteroid toàn thân
+- Thuốc chống đông
+= Điều trị GERD bằng PPI, kháng H2 và hạn chế đồ uống acid.
+? Bệnh Crohn là viêm ruột có đặc điểm:
++ Viêm xuyên thành, có thể từ miệng đến hậu môn
+- Chỉ viêm niêm mạc đại tràng
+- Chỉ ở dạ dày
+- Do vi khuẩn H. pylori
+= Crohn: viêm xuyên thành từ miệng đến hậu môn.
+? Hình ảnh "đá lát" ở niêm mạc má – môi gợi ý bệnh nào?
++ Bệnh Crohn
+- Viêm loét đại tràng
+- Đái tháo đường
+- Suy thận mạn
+= Crohn: niêm mạc dày, phù, rãnh sâu tạo hình "đá lát".
+? Mô học đặc trưng của tổn thương miệng trong bệnh Crohn là:
++ U hạt không hoại tử bã đậu
+- U hạt có hoại tử bã đậu
+- Vi áp-xe chứa bạch cầu ái toan
+- Tế bào nhân hạt cà phê
+= Crohn: u hạt không hoại tử bã đậu dưới niêm mạc.
+? Viêm miệng mủ dạng sùi liên quan nhiều nhất với bệnh nào?
++ Viêm loét đại tràng
+- Bệnh Crohn
+- Đái tháo đường
+- Bệnh Addison
+= Viêm miệng mủ dạng sùi liên quan viêm loét đại tràng hơn Crohn.
+? Hình ảnh "vết ốc sên" trong viêm miệng mủ dạng sùi là:
++ Mụn mủ vàng – trắng xếp ngoằn ngoèo trên nền đỏ
+- Mảng trắng gợn sóng ở bờ lưỡi
+- Dát nâu nhỏ quanh môi
+- Loét sâu dạng khe ở ngách tiền đình
+= Mụn mủ xếp ngoằn ngoèo như "vết ốc sên" trên nền đỏ.
+? Mô học của viêm miệng mủ dạng sùi cho thấy:
++ Vi áp-xe trong biểu mô chứa nhiều bạch cầu ái toan
+- U hạt không hoại tử bã đậu
+- Tế bào khổng lồ nhiều nhân
+- Lắng đọng amyloid
+= Vi áp-xe trong biểu mô chứa nhiều bạch cầu ái toan.
+? Hội chứng Peutz–Jeghers do đột biến gen nào?
++ STK11/LKB1
+- BRCA1
+- TP53
+- APC
+= Peutz–Jeghers: di truyền trội, đột biến STK11/LKB1.
+? Biểu hiện miệng của hội chứng Peutz–Jeghers là:
++ Nhiều dát nâu nhỏ ở môi, quanh miệng, niêm mạc miệng
+- Phì đại nướu toàn bộ
+- Lưỡi to
+- Loét sâu dạng khe
+= Nhiều dát nâu nhỏ ở môi, quanh miệng, niêm mạc từ nhỏ.
+? Peutz–Jeghers có nguy cơ toàn thân quan trọng là:
++ Polyp đường tiêu hóa và tăng nguy cơ ung thư
+- Suy thận mạn
+- Đái tháo đường type 1
+- Xơ gan
+= Polyp ruột non và tăng nguy cơ ung thư suốt đời.
+? Vàng da do tăng bilirubin rõ nhất ở vị trí nào trong miệng?
++ Dưới lưỡi và khẩu cái mềm
+- Nướu dính
+- Lưng lưỡi
+- Môi trên
+= Vàng da rõ ở dưới lưỡi, khẩu cái mềm.
+? Bệnh gan mạn có thể gây biểu hiện tuyến nước bọt nào?
++ Phì đại tuyến mang tai hai bên, không đau
+- Áp-xe tuyến dưới hàm
+- Sỏi tuyến mang tai
+- Teo tuyến dưới lưỡi
+= Xơ gan: phì đại tuyến mang tai hai bên không đau.
+? Lichen phẳng miệng được ghi nhận liên quan với:
++ Viêm gan C
+- Viêm gan A
+- GERD
+- Thalassemia
+= Lichen phẳng miệng ghi nhận với viêm gan C.
+? Dạng thiếu máu phổ biến nhất là:
++ Thiếu máu thiếu sắt
+- Thiếu máu ác tính
+- Thalassemia
+- Thiếu máu bất sản
+= Thiếu máu thiếu sắt (hồng cầu nhỏ, nhược sắc) phổ biến nhất.
+? Biểu hiện lưỡi trong thiếu máu thiếu sắt là:
++ Lưỡi đỏ, nhẵn, bóng do mất gai
+- Lưỡi to, có dấu răng
+- Lưỡi có mảng trắng cạo được
+- Lưỡi lông đen
+= Viêm teo lưỡi: đỏ, nhẵn, bóng, mất gai.
+? Điểm phân biệt viêm teo lưỡi do thiếu sắt với lưỡi bản đồ là:
++ Thiếu sắt: vùng mất gai cố định; lưỡi bản đồ: vị trí thay đổi
+- Thiếu sắt: vị trí thay đổi; lưỡi bản đồ: cố định
+- Cả hai đều cố định
+- Cả hai đều do nấm
+= Thiếu sắt mất gai cố định; lưỡi bản đồ thay đổi vị trí theo thời gian.
+? Tam chứng của hội chứng Plummer–Vinson là:
++ Thiếu máu thiếu sắt, khó nuốt, màng niêm mạc hầu – thực quản
+- Viêm da, tiêu chảy, mất trí
+- Tiêu xương, đái tháo nhạt, lồi mắt
+- Khô mắt, khô miệng, viêm khớp
+= Plummer–Vinson: thiếu máu thiếu sắt + khó nuốt + màng hầu – thực quản.
+? Plummer–Vinson tăng nguy cơ bệnh nào?
++ Ung thư tế bào vảy miệng và vùng sau sụn nhẫn
+- Lymphoma tuyến nước bọt
+- Sarcoma Kaposi
+- Ung thư tuyến giáp
+= Tăng nguy cơ ung thư tế bào vảy miệng và sau sụn nhẫn.
+? Viêm lưỡi Hunter gặp trong bệnh nào?
++ Thiếu máu ác tính (thiếu B12)
+- Thiếu máu thiếu sắt
+- Thalassemia
+- Bệnh bạch cầu
+= Thiếu B12: lưỡi đỏ, nhẵn, bóng, đau rát (viêm lưỡi Hunter).
+? Nguyên nhân của thiếu máu ác tính là:
++ Thiếu yếu tố nội tại
+- Mất máu kinh nguyệt
+- Rối loạn tổng hợp globin
+- Tủy không tạo đủ 3 dòng
+= Thiếu máu ác tính do thiếu yếu tố nội tại → thiếu B12.
+? Thalassemia là bệnh do:
++ Rối loạn tổng hợp globin
+- Thiếu sắt trong chế độ ăn
+- Thiếu yếu tố nội tại
+- Tăng sinh tương bào
+= Thalassemia: tan máu bẩm sinh do rối loạn tổng hợp globin.
+? Hình ảnh X-quang sọ "tóc dựng đứng" gặp trong:
++ Thalassemia
+- U đa tủy
+- Cường cận giáp
+- Bệnh mô bào Langerhans
+= Thalassemia: sọ "tóc dựng đứng" (hair-on-end).
+? "Mặt sóc" trong thalassemia gồm:
++ Nhô hàm trên, răng thưa
+- Hàm dưới nhô, cắn hở trước
+- Mặt tròn như mặt trăng
+- Lùn, hàm nhỏ
+= Phì đại khoang tủy → nhô hàm trên, răng thưa.
+? Thiếu máu bất sản gây loét miệng chủ yếu do:
++ Giảm bạch cầu trung tính
+- Thiếu vitamin C
+- Thừa sắt
+- Tăng tiểu cầu
+= Tủy không tạo đủ 3 dòng → loét do giảm bạch cầu trung tính.
+? Giảm tiểu cầu là rối loạn của giai đoạn nào?
++ Cầm máu ban đầu
+- Hình thành cục máu đông
+- Tiêu sợi huyết
+- Tạo hồng cầu
+= Giảm tiểu cầu rối loạn cầm máu ban đầu; hemophilia rối loạn hình thành cục máu đông.
+? Chấm xuất huyết do giảm tiểu cầu có đặc điểm:
++ Chấm đỏ nhỏ không mất màu khi ấn
+- Mất màu khi ấn
+- Mảng trắng cạo được
+- Dát nâu sẫm cố định từ nhỏ
+= Chấm đỏ không mất màu khi ấn, hay ở khẩu cái mềm.
+? Manh mối hay gặp nhất để phát hiện hemophilia ở phòng nha là:
++ Chảy máu nhiều sau nhổ răng
+- Lưỡi to
+- Mòn răng mặt khẩu cái
+- Phì đại tuyến mang tai
+= Hemophilia: manh mối hay gặp là chảy máu nhiều sau nhổ răng.
+? Biểu hiện trực tiếp của bệnh bạch cầu ở nướu là:
++ Nướu phì đại, mềm, phù, đỏ tím, dễ chảy máu
+- Nướu teo, trắng
+- Nướu có dải đỏ 2–3 mm
+- Nướu xơ chắc, màu hồng nhạt
+= Thâm nhiễm: nướu phì đại, mềm, phù, đỏ – tím, dễ chảy máu.
+? Dấu miệng của bệnh bạch cầu gặp nhiều nhất ở thể nào?
++ Bạch cầu cấp, nhất là dòng tủy
+- Bạch cầu mạn dòng lympho
+- Bạch cầu mạn dòng tủy
+- Các thể như nhau
+= Dấu miệng gặp nhiều ở bạch cầu cấp, nhất là dòng tủy.
+? U đa tủy là tăng sinh ác tính của:
++ Tương bào đơn dòng
+- Tế bào Langerhans
+- Tế bào nội mô
+- Lympho T
+= U đa tủy: tăng sinh tương bào đơn dòng.
+? Hình ảnh X-quang điển hình của u đa tủy là:
++ Nhiều ổ tiêu xương "đục lỗ"
+- Xương dạng kính mờ
+- Răng nổi
+- Sọ tóc dựng đứng
+= U đa tủy: nhiều ổ tiêu xương "đục lỗ" (punched-out).
+? Hình ảnh "răng nổi" trên X-quang gợi ý bệnh nào?
++ Bệnh mô bào tế bào Langerhans
+- U đa tủy
+- Thalassemia
+- Cường cận giáp
+= Langerhans: rụng răng sữa sớm, mất xương nhanh, "răng nổi".
+? Bộ ba của thể Hand–Schüller–Christian là:
++ Tiêu xương, đái tháo nhạt, lồi mắt
+- Thiếu máu, khó nuốt, màng thực quản
+- Viêm da, tiêu chảy, mất trí
+- Khô mắt, khô miệng, viêm khớp
+= Hand–Schüller–Christian: tiêu xương + đái tháo nhạt + lồi mắt.
+? Nhuộm đặc hiệu để chẩn đoán thoái hóa tinh bột (amyloidosis) là:
++ Đỏ Congo, lưỡng chiết xanh lục dưới ánh sáng phân cực
+- PAS dương tính
+- Nhuộm Ziehl–Neelsen
+- Nhuộm Gram
+= Amyloid: đỏ Congo, lưỡng chiết xanh lục.
+? Biểu hiện miệng điển hình của thoái hóa tinh bột là:
++ Lưỡi to, giảm vận động lưỡi
+- Lưỡi mất gai
+- Nướu phì đại do thuốc
+- Dát nâu quanh môi
+= Amyloidosis: lưỡi to, giảm vận động, niêm mạc dày.
+? Vì sao bệnh nha chu tiến triển nhanh hơn ở người đái tháo đường?
++ Suy chức năng bạch cầu trung tính
+- Tăng tiết nước bọt
+- Tăng tiểu cầu
+- Men răng dày hơn
+= Đái tháo đường: suy chức năng bạch cầu trung tính, chậm lành.
+? Đái tháo đường có thể gây biểu hiện tuyến nước bọt nào?
++ Phì đại tuyến mang tai hai bên không đau (sialosis)
+- Sỏi tuyến dưới hàm
+- Áp-xe tuyến mang tai
+- U tuyến đa hình
+= Sialosis: phì đại tuyến mang tai hai bên không đau.
+? Lưỡi to trong suy giáp do:
++ Tích tụ glycosaminoglycan
+- Lắng đọng amyloid
+- Phì đại cơ do GH
+- Phù do suy thận
+= Suy giáp: tích glycosaminoglycan → môi dày, lưỡi to.
+? Nguyên nhân hay gặp nhất của cường giáp là:
++ Bệnh Graves
+- U tuyến yên
+- Viêm tuyến giáp Hashimoto
+- Thiếu iod
+= 60–90% cường giáp do Graves.
+? Biến chứng nguy hiểm của cường giáp có thể khởi phát do stress, nhiễm trùng, chấn thương là:
++ Cơn bão giáp
+- Hạ đường huyết
+- Cơn tăng huyết áp do thận
+- Cơn hen
+= Stress, nhiễm trùng có thể gây cơn bão giáp → hoãn điều trị không cấp thiết.
+? "U nâu" trong xương hàm gặp ở bệnh nào?
++ Cường cận giáp
+- Suy giáp
+- Đái tháo đường
+- Bệnh Addison
+= Cường cận giáp: u nâu thấu quang nhiều tế bào khổng lồ, hay ở hàm dưới.
+? Dấu Chvostek (gõ dây VII làm co môi trên) gặp trong:
++ Suy cận giáp (hạ calci)
+- Cường giáp
+- Bệnh Addison
+- Cushing
+= Suy cận giáp: dấu Chvostek; hay sau phẫu thuật tuyến giáp.
+? Bệnh Addison có dấu hiệu miệng quan trọng là:
++ Tăng sắc tố da – niêm mạc
+- Lưỡi to
+- Phì đại nướu
+- Mòn răng
+= Addison: tăng sắc tố da – niêm mạc (nướu, má).
+? Nguyên nhân thường gặp của hội chứng Cushing là:
++ Dùng corticosteroid kéo dài
+- Thiếu iod
+- Thiếu vitamin D
+- Đột biến STK11
+= Cushing thường do corticosteroid kéo dài.
+? Tăng GH sau khi đóng sụn tiếp hợp gây bệnh:
++ To đầu chi
+- Khổng lồ
+- Lùn tuyến yên
+- Suy giáp bẩm sinh
+= Tăng GH sau đóng sụn: to đầu chi (hàm dưới nhô, răng thưa, lưỡi to).
+? Răng to toàn bộ thực sự gặp trong:
++ Bệnh khổng lồ
+- To đầu chi
+- Lùn tuyến yên
+- Suy giáp
+= Khổng lồ (tăng GH trước đóng sụn): răng to toàn bộ thực sự.
+? Mùi hơi thở amoniac (urê) gợi ý bệnh nào?
++ Suy thận mạn
+- Đái tháo đường
+- Xơ gan
+- GERD
+= Suy thận mạn: hơi thở, nước bọt mùi amoniac.
+? Thuốc dùng sau ghép thận có thể gây phì đại nướu là:
++ Cyclosporine
+- Paracetamol
+- Amoxicillin
+- Vitamin C
+= Cyclosporine có thể gây loét miệng, phì đại nướu.
+? Đau hàm cấp không giải thích được bằng nguyên nhân tại chỗ cần nghĩ tới:
++ Thiếu máu cơ tim, nhồi máu cơ tim
+- Viêm tủy răng
+- Sâu răng
+- Viêm khớp thái dương hàm
+= Đau hàm cấp không rõ nguyên nhân tại chỗ → nghĩ thiếu máu cơ tim.
+? Thuốc hạ áp gây phì đại nướu là nhóm:
++ Chẹn kênh calci (nifedipine)
+- Lợi tiểu thiazide
+- Ức chế men chuyển
+- Chẹn beta
+= Chẹn kênh calci (nifedipine) gây phì đại nướu.
+? Hội chứng Sjögren tổn thương chủ yếu:
++ Tuyến nước bọt và tuyến lệ
+- Tuyến giáp và cận giáp
+- Tuyến thượng thận
+- Tuyến tụy
+= Sjögren: tự miễn thâm nhiễm tuyến nước bọt và tuyến lệ.
+? Đối tượng hay gặp hội chứng Sjögren là:
++ Nữ 50–60 tuổi
+- Nam 20–30 tuổi
+- Trẻ em dưới 5 tuổi
+- Nam cao tuổi hút thuốc
+= Sjögren: nữ 50–60 tuổi.
+? Vị trí sinh thiết để chẩn đoán Sjögren là:
++ Tuyến nước bọt phụ môi dưới
+- Tuyến mang tai
+- Lưỡi
+- Nướu
+= Sinh thiết tuyến nước bọt phụ môi dưới.
+? Biến chứng ác tính tăng nguy cơ trong hội chứng Sjögren là:
++ Lymphoma (vùng rìa MALT)
+- Ung thư tế bào vảy lưỡi
+- Melanoma
+- Sarcoma Kaposi
+= Sjögren tăng nguy cơ lymphoma vùng rìa MALT.
+? Khớp thái dương hàm trong viêm khớp dạng thấp thường bị:
++ Hai bên, có thể gây cắn hở trước tiến triển
+- Một bên, gây cắn chéo
+- Không bao giờ bị
+- Chỉ bị ở trẻ em
+= Viêm khớp dạng thấp: TMJ hai bên, nặng phá hủy lồi cầu → cắn hở trước.
+? Bộ ba "3D" của pellagra do thiếu vitamin nào?
++ B3 (niacin)
+- B2
+- B12
+- C
+= Pellagra (thiếu B3): viêm da – tiêu chảy – mất trí.
+? Scorbut do thiếu vitamin nào?
++ Vitamin C
+- Vitamin D
+- Vitamin K
+- Vitamin A
+= Scorbut: thiếu vitamin C, sưng nướu, chảy máu tự phát.
+? Thiếu vitamin D khi răng đang phát triển có thể gây:
++ Thiểu sản men
+- Phì đại nướu
+- Lưỡi to
+- Mòn răng mặt khẩu cái
+= Thiếu D trong giai đoạn răng phát triển: thiểu sản men.
+? "Meth mouth" là biểu hiện do chất nào?
++ Methamphetamine
+- Methadone
+- Methotrexate
+- Methyldopa
+= Methamphetamine: sâu lan rộng, đổi màu, gãy răng.
+? Ba thuốc gây phì đại nướu theo câu nhớ "P – N – C" là:
++ Phenytoin, nifedipine, cyclosporine
+- Paracetamol, naproxen, codeine
+- Penicillin, nystatin, clotrimazole
+- Prednisolone, nifedipine, captopril
+= P – N – C: phenytoin, nifedipine, cyclosporine.
+? Phì đại nướu do thuốc thường bắt đầu ở:
++ Nhú kẽ răng vùng trước, sau 1–3 tháng dùng thuốc
+- Nướu răng hàm sau, ngay ngày đầu
+- Khẩu cái cứng
+- Lưng lưỡi
+= Bắt đầu ở nhú kẽ răng vùng trước, sau 1–3 tháng.
+@vd case
+? Bệnh nhân nữ 35 tuổi ợ nóng thường xuyên, ê buốt răng; mặt khẩu cái răng cửa hàm trên mòn nhẵn bóng, lộ ngà vàng. Nghĩ tới nguyên nhân:
++ Trào ngược dạ dày – thực quản
+- Chải răng sai cách
+- Nghiến răng
+- Sâu răng lan rộng
+= Mòn mặt khẩu cái hàm trên + ợ nóng → GERD.
+? Bệnh nhân mòn răng do GERD hỏi liệu mô răng mòn có tự hồi phục khi hết trào ngược không. Trả lời đúng:
++ Không, mô răng đã mất không tự hồi phục; cần theo dõi và phục hồi khi cần
+- Có, men sẽ mọc lại sau 6 tháng
+- Có, nếu dùng PPI đủ liều
+- Có, nếu bôi fluor hằng ngày
+= Mô răng đã mất không tự hồi phục.
+? Bệnh nhân 22 tuổi sưng môi dai dẳng, niêm mạc má dạng "đá lát", loét dạng khe ở ngách tiền đình, gần đây đau bụng và tiêu chảy. Nghĩ đến:
++ Bệnh Crohn
+- Viêm miệng áp-tơ đơn thuần
+- Nấm Candida
+- Pemphigus
+= Sưng môi, đá lát, loét khe + triệu chứng ruột → Crohn.
+? Bệnh nhân có mụn mủ vàng xếp ngoằn ngoèo trên nền đỏ ở niêm mạc má, chưa từng được khám tiêu hóa. Việc nên làm là:
++ Giới thiệu khám tiêu hóa để tìm bệnh viêm ruột
+- Chỉ cho kháng sinh
+- Cắt bỏ tổn thương
+- Kết luận nhiễm nấm
+= Viêm miệng mủ dạng sùi gợi ý bệnh viêm ruột (nhất là viêm loét đại tràng).
+? Trẻ 10 tuổi có nhiều dát nâu nhỏ ở môi và niêm mạc má từ nhỏ, mẹ từng bị polyp ruột non. Cần nghĩ đến và tư vấn:
++ Hội chứng Peutz–Jeghers, theo dõi polyp và nguy cơ ung thư tiêu hóa
+- Bệnh Addison, điều trị corticosteroid
+- Tăng sắc tố sinh lý, không cần làm gì
+- Melanoma, cắt bỏ ngay
+= Dát nâu quanh miệng từ nhỏ + tiền sử gia đình polyp → Peutz–Jeghers.
+? Bệnh nhân xơ gan cần nhổ răng. Việc quan trọng trước thủ thuật là:
++ Đánh giá đông máu và chọn/giảm liều thuốc chuyển hóa qua gan
+- Không cần xét nghiệm gì
+- Dùng paracetamol liều cao để giảm đau
+- Nhổ nhiều răng cùng lúc để đỡ hẹn
+= Bệnh gan: đánh giá đông máu, thận trọng cầm máu, chỉnh thuốc qua gan.
+? Phụ nữ 30 tuổi rong kinh, da xanh, mệt; lưỡi đỏ nhẵn bóng, viêm khóe miệng. Xét nghiệm nên làm là:
++ Công thức máu, sắt huyết thanh, ferritin
+- Western Blot
+- Sinh thiết lưỡi
+- Phết KOH đơn thuần
+= Nghi thiếu máu thiếu sắt: công thức máu, sắt, ferritin; tìm nguyên nhân.
+? Phụ nữ trung niên thiếu máu thiếu sắt kéo dài, khó nuốt. Cần theo dõi niêm mạc miệng định kỳ vì:
++ Hội chứng Plummer–Vinson tăng nguy cơ ung thư tế bào vảy
+- Có nguy cơ Kaposi
+- Có nguy cơ lymphoma tuyến nước bọt
+- Có nguy cơ u nâu
+= Plummer–Vinson tăng nguy cơ ung thư tế bào vảy miệng và sau sụn nhẫn.
+? Bệnh nhân sau cắt dạ dày nhiều năm, lưỡi đỏ nhẵn đau rát, tê bì chân tay. Thiếu chất nào nhiều khả năng nhất?
++ Vitamin B12
+- Vitamin C
+- Vitamin K
+- Vitamin A
+= Cắt dạ dày → thiếu yếu tố nội tại → thiếu B12, viêm lưỡi Hunter.
+? Trẻ 12 tuổi thalassemia, nhô hàm trên, răng cửa thưa. X-quang hàm có thể thấy:
++ Xương dạng "muối tiêu", vỏ xương mỏng, lá cứng mờ
+- Nhiều ổ tiêu xương đục lỗ
+- Răng nổi
+- U nâu nhiều tế bào khổng lồ
+= Thalassemia: xương hàm "muối tiêu", vỏ mỏng, lá cứng mờ.
+? Bệnh nhân có chấm xuất huyết khẩu cái mềm, bọng máu ở má, chảy máu nướu không tương xứng mức viêm. Xét nghiệm đầu tiên là:
++ Đếm số lượng tiểu cầu
+- Đo đường huyết
+- Xét nghiệm chức năng tuyến giáp
+- Phết KOH
+= Gợi ý giảm tiểu cầu → đếm tiểu cầu và tìm nguyên nhân.
+? Nam 25 tuổi chảy máu kéo dài 3 ngày sau nhổ răng khôn, cậu ruột cũng hay chảy máu lâu. Nghĩ đến:
++ Hemophilia
+- Giảm tiểu cầu do thuốc
+- Thiếu vitamin C
+- Bệnh bạch cầu cấp
+= Chảy máu kéo dài sau nhổ + tiền sử gia đình (nam bên ngoại) → hemophilia.
+? Bệnh nhân hemophilia cần nhổ răng. Kế hoạch phù hợp:
++ Phối hợp huyết học bù yếu tố đông máu và cầm máu tại chỗ
+- Nhổ bình thường, dặn cắn gòn
+- Cho aspirin giảm đau sau nhổ
+- Từ chối điều trị vĩnh viễn
+= Hemophilia: kế hoạch bù yếu tố đông máu + cầm máu tại chỗ.
+? Thanh niên 19 tuổi nướu phì đại, mềm, đỏ tím, chảy máu tự phát, niêm mạc nhợt, sốt, loét miệng tái diễn. Xử trí đúng:
++ Làm công thức máu và chuyển huyết học ngay
+- Cạo vôi và hẹn 3 tháng sau
+- Phẫu thuật cắt nướu
+- Kê kháng sinh rồi theo dõi
+= Tổ hợp phì đại nướu + xuất huyết + nhợt + loét → nghi bệnh bạch cầu.
+? Bệnh nhân bạch cầu cấp đang hóa trị cần chữa răng. Trước thủ thuật cần đánh giá:
++ Số lượng tiểu cầu và bạch cầu trung tính
+- Chỉ huyết áp
+- Chỉ đường huyết
+- Không cần đánh giá gì
+= Trước thủ thuật: đánh giá tiểu cầu, bạch cầu trung tính.
+? Nam 62 tuổi đau hàm dưới vùng sau, tê môi cằm, X-quang sọ và hàm có nhiều ổ tiêu xương đục lỗ, kèm suy thận. Nghĩ đến:
++ U đa tủy
+- Thalassemia
+- Bệnh mô bào Langerhans
+- Cường giáp
+= ≥ 45 tuổi, tiêu xương đục lỗ, tê môi cằm, suy thận → u đa tủy.
+? Bệnh nhân tê môi cằm một bên không có nguyên nhân răng. Ý nghĩa lâm sàng là:
++ Dấu hiệu cảnh báo có thể do tổn thương ác tính xâm lấn xương/thần kinh, cần chẩn đoán hình ảnh
+- Luôn do viêm tủy răng
+- Không có ý nghĩa
+- Do thiếu vitamin C
+= Tê môi cằm gặp trong u đa tủy, lymphoma → cần tìm nguyên nhân.
+? Trẻ 4 tuổi rụng răng sữa sớm không do sâu hay viêm nha chu, X-quang "răng nổi". Sinh thiết có thể thấy:
++ Tế bào nhân hạt cà phê, hạt Birbeck
+- U hạt không hoại tử bã đậu
+- Amyloid bắt màu đỏ Congo
+- Tương bào đơn dòng
+= Bệnh mô bào Langerhans.
+? Bệnh nhân u đa tủy có lưỡi to, cứng, giảm cử động. Sinh thiết cần nhuộm gì?
++ Đỏ Congo
+- PAS
+- Ziehl–Neelsen
+- Giemsa
+= Lưỡi to trong amyloidosis (liên quan đa u tủy); nhuộm đỏ Congo.
+? Bệnh nhân đái tháo đường dùng insulin hẹn nhổ răng buổi chiều, chưa ăn trưa, đang vã mồ hôi, run tay. Xử trí:
++ Nghĩ hạ đường huyết, cho uống đường ngay
+- Tiêm thêm insulin
+- Tiếp tục nhổ răng
+- Cho thuốc an thần
+= Dùng insulin, bỏ bữa → hạ đường huyết; cho đường uống.
+? Bệnh nhân đái tháo đường dùng insulin. Lịch hẹn phù hợp:
++ Buổi sáng sau khi ăn, chuẩn bị sẵn đường uống
+- Buổi tối khi đói
+- Bắt bệnh nhân nhịn ăn trước hẹn
+- Hẹn kéo dài nhiều giờ một lần
+= Hẹn buổi sáng sau ăn, chuẩn bị đường uống.
+? Bệnh nhân đái tháo đường HbA1c rất cao, viêm nha chu nặng. Điều cần lưu ý khi điều trị là:
++ Chậm lành, tăng nhiễm trùng; phối hợp kiểm soát đường huyết
+- Lành thương nhanh hơn người bình thường
+- Không cần quan tâm đường huyết
+- Không được cạo vôi
+= Kiểm soát kém → chậm lành, nhiễm trùng; cần phối hợp.
+? Bệnh nhân lồi mắt, sụt cân, run tay, tim nhanh 130 lần/phút, đến xin nhổ răng không đau. Xử trí:
++ Hoãn điều trị không cấp thiết, chuyển khám nội tiết
+- Nhổ ngay với thuốc tê có adrenalin
+- Cho kháng sinh rồi nhổ
+- Nhổ nhiều răng một lần
+= Cường giáp chưa kiểm soát: nguy cơ cơn bão giáp, hoãn điều trị không cấp thiết.
+? Bệnh nhân bệnh thận mạn có tổn thương thấu quang hàm dưới, sinh thiết nhiều tế bào khổng lồ, X-quang mất lá cứng. Nghĩ đến:
++ U nâu do cường cận giáp thứ phát
+- U đa tủy
+- Thalassemia
+- Bệnh Paget
+= Cường cận giáp thứ phát do bệnh thận mạn: u nâu, mất lá cứng.
+? Bệnh nhân sau mổ tuyến giáp, men răng con rỗ, gõ dây VII thấy co môi trên. Nghĩ đến:
++ Suy cận giáp
+- Cường giáp
+- Suy giáp
+- Bệnh Addison
+= Suy cận giáp sau mổ tuyến giáp; dấu Chvostek.
+? Bệnh nhân mệt mỏi, huyết áp thấp, sạm da và có dát nâu ở nướu, má. Cần nghĩ tới bệnh nào và làm gì?
++ Bệnh Addison, chuyển nội tiết; không kết luận chỉ từ sắc tố
+- Peutz–Jeghers, nội soi ruột
+- Melanoma, cắt rộng
+- Hút thuốc, không cần làm gì
+= Addison: tăng sắc tố da – niêm mạc; cần xác nhận nội tiết.
+? Nam 45 tuổi đổi số giày, hàm dưới nhô, cắn hở trước, răng thưa, lưỡi to. Xét nghiệm hình ảnh cần làm:
++ MRI tuyến yên
+- X-quang phổi
+- Siêu âm tuyến mang tai
+- Nội soi dạ dày
+= To đầu chi: GH không bị ức chế khi dung nạp glucose, MRI tuyến yên.
+? Bệnh nhân chạy thận nhân tạo thứ 2, 4, 6 cần nhổ răng. Ngày hẹn phù hợp:
++ Thứ 3, 5 hoặc 7 (ngày không chạy thận)
+- Ngay sau buổi chạy thận
+- Trước buổi chạy thận 1 giờ
+- Ngày nào cũng được
+= Điều trị ngày không chạy thận để tránh ảnh hưởng heparin.
+? Khi đo huyết áp cho bệnh nhân chạy thận có fistula ở tay trái, cần:
++ Đo ở tay phải, không đo ở tay có fistula
+- Đo ở tay trái để chính xác
+- Không cần đo huyết áp
+- Đo ở cả hai tay
+= Không đo huyết áp, lấy máu, truyền ở tay có fistula/shunt.
+? Bệnh nhân suy thận mạn chờ ghép thận. Việc nha khoa cần làm trước ghép là:
++ Xử lý các ổ nhiễm trùng răng miệng
+- Hoãn mọi điều trị đến sau ghép 5 năm
+- Nhổ toàn bộ răng
+- Không cần khám
+= Xử lý ổ nhiễm trước ghép thận (sau ghép dùng ức chế miễn dịch).
+? Nam 60 tuổi đột ngột đau hàm dưới hai bên khi leo cầu thang, vã mồ hôi, răng không có tổn thương. Xử trí:
++ Nghĩ đến thiếu máu cơ tim, đánh giá cấp cứu
+- Cho thuốc giảm đau răng rồi về
+- Chụp phim quanh chóp và hẹn tuần sau
+- Mở tủy răng hàm dưới
+= Đau hàm cấp không giải thích tại chỗ → nghĩ nhồi máu cơ tim.
+? Bệnh nhân tăng huyết áp dùng nifedipine 3 tháng, nướu kẽ răng trước phì đại. Xử trí ban đầu:
++ Kiểm soát mảng bám, phối hợp bác sĩ để đổi thuốc nếu được
+- Cắt nướu ngay và giữ thuốc
+- Kê kháng nấm
+- Ngưng thuốc tự ý
+= Phì đại nướu do thuốc: kiểm soát mảng bám, đổi thuốc; cắt nướu dễ tái phát nếu vẫn dùng thuốc.
+? Phụ nữ 55 tuổi khô miệng, khô mắt, sâu cổ răng nhiều, lưỡi nứt. Xét nghiệm giúp chẩn đoán:
++ Sinh thiết tuyến nước bọt phụ môi dưới và tìm kháng thể
+- Sinh thiết lưỡi
+- Phết KOH
+- Chụp X-quang khớp
+= Nghi Sjögren: kháng thể, đo chức năng tuyến, sinh thiết tuyến phụ môi dưới.
+? Bệnh nhân Sjögren có tuyến mang tai sưng to dần một bên, cứng. Cần nghĩ đến:
++ Lymphoma, cần chẩn đoán mô học
+- Biểu hiện bình thường của Sjögren
+- Sỏi tuyến, chỉ cần massage
+- Quai bị
+= Sjögren tăng nguy cơ lymphoma MALT.
+? Người nghiện methamphetamine có sâu răng lan rộng nhiều mặt, gãy răng. Thái độ đúng của nha sĩ là:
++ Không phán xét, điều trị và phối hợp chương trình cai nghiện
+- Từ chối điều trị
+- Báo công an ngay
+- Nhổ toàn bộ răng
+= Thái độ không phán xét, phối hợp điều trị cai nghiện.
+? Bệnh nhân động kinh dùng phenytoin lâu năm, nướu phì đại che 1/3 thân răng. Bệnh nhân hỏi cắt nướu có hết hẳn không. Trả lời:
++ Dễ tái phát nếu vẫn dùng thuốc; cần kiểm soát mảng bám và hỏi bác sĩ về đổi thuốc
+- Hết hẳn vĩnh viễn sau cắt
+- Không thể cắt nướu
+- Chỉ cần súc nước muối
+= Phẫu thuật cắt nướu dễ tái phát nếu vẫn dùng thuốc.
+? Bệnh nhân dùng kháng sinh kéo dài và kém hấp thu, chảy máu nướu và chảy máu sau nhổ răng. Thiếu vitamin nào?
++ Vitamin K
+- Vitamin D
+- Vitamin B2
+- Vitamin A
+= Thiếu vitamin K do kém hấp thu, kháng sinh kéo dài → chảy máu.
+@nc
+? Vì sao tổn thương miệng trong Crohn có giá trị đặc biệt với nha sĩ?
++ Có thể xuất hiện trước triệu chứng ruột, giúp chẩn đoán sớm
+- Luôn xuất hiện sau khi đã chẩn đoán bệnh ruột
+- Không bao giờ cần sinh thiết
+- Chỉ gặp ở người già
+= Tổn thương miệng Crohn có thể xuất hiện trước triệu chứng ruột.
+? Viêm khóe miệng, viêm lưỡi trong bệnh Crohn chủ yếu do cơ chế nào?
++ Kém hấp thu gây thiếu sắt, B12, folate
+- Nấm Candida nguyên phát
+- Dị ứng thức ăn
+- Tác dụng phụ của thuốc kháng acid
+= Crohn kém hấp thu → thiếu sắt, B12, folate.
+? Điều trị chính của viêm miệng mủ dạng sùi là:
++ Kiểm soát bệnh ruột, corticosteroid tại chỗ khi có triệu chứng
+- Kháng sinh dài ngày
+- Cắt bỏ toàn bộ tổn thương
+- Kháng nấm toàn thân
+= Kiểm soát bệnh ruột là chính (5-ASA, corticosteroid, sulfasalazine).
+? So sánh sắc tố của Peutz–Jeghers theo thời gian, phát biểu đúng:
++ Sắc tố miệng tồn tại lâu, sắc tố da có thể nhạt dần
+- Sắc tố miệng mất dần, sắc tố da tồn tại
+- Cả hai đều mất ở tuổi trưởng thành
+- Cả hai chỉ xuất hiện sau 40 tuổi
+= Sắc tố miệng tồn tại lâu; sắc tố da có thể nhạt dần.
+? Vì sao dấu vàng niêm mạc miệng không đủ để chẩn đoán nguyên nhân vàng da?
++ Không phân biệt được nguyên nhân trước gan, tại gan hay sau gan
+- Vì vàng niêm mạc chỉ do ăn nhiều carotene
+- Vì vàng da không thấy ở miệng
+- Vì chỉ gặp ở trẻ sơ sinh
+= Dấu miệng không cho biết nguyên nhân trước, tại hay sau gan.
+? Chảy máu nướu trong xơ gan có cơ chế:
++ Rối loạn đông máu và giảm tiểu cầu
+- Thiếu vitamin C đơn thuần
+- Tăng tiểu cầu
+- Phì đại nướu do thuốc
+= Xơ gan: giảm tổng hợp yếu tố đông máu, giảm tiểu cầu.
+? Phân biệt giảm tiểu cầu với hemophilia, nhận định đúng:
++ Giảm tiểu cầu thường có chấm xuất huyết tự phát; hemophilia có thể không có dấu hiệu cho đến khi chấn thương
+- Hemophilia luôn có chấm xuất huyết tự phát
+- Cả hai đều rối loạn cầm máu ban đầu
+- Giảm tiểu cầu chảy máu muộn vài ngày sau nhổ
+= Giảm tiểu cầu: rối loạn cầm máu ban đầu, chấm tự phát; hemophilia: chảy máu kéo dài sau thủ thuật.
+? Chảy máu kéo dài trên 24 giờ sau nhổ răng thường do nguyên nhân nào?
++ Nguyên nhân tại chỗ hoặc rối loạn đông máu nhẹ
+- Luôn do bệnh bạch cầu
+- Luôn do thiếu vitamin C
+- Do thuốc tê
+= > 24 giờ thường do tại chỗ hoặc rối loạn đông máu nhẹ (hemophilia A, von Willebrand, thiếu K, thuốc).
+? Phì đại xương hàm trên trong thalassemia có cơ chế:
++ Tủy tăng sinh làm phì đại khoang tủy
+- Lắng đọng amyloid
+- Tăng GH
+- U nâu
+= Thalassemia: tủy tăng sinh → phì đại khoang tủy.
+? Thalassemia truyền máu nhiều có thể gây giảm tiết nước bọt vì:
++ Quá tải sắt
+- Thiếu sắt
+- Thiếu B12
+- Tăng calci
+= Truyền máu nhiều → quá tải sắt, sạm da, có thể giảm tiết nước bọt.
+? Bệnh bạch cầu cấp gây loét miệng và nhiễm nấm chủ yếu vì:
++ Tủy bị thay thế làm giảm bạch cầu chức năng
+- Thâm nhiễm làm tăng tiết nước bọt
+- Tiểu cầu tăng gây tắc mạch
+- Thiếu vitamin D
+= Tủy bị thay thế → thiếu máu, giảm tiểu cầu, suy giảm miễn dịch.
+? Mức tiểu cầu nào thường kèm chảy máu nướu tự phát ở bệnh nhân bạch cầu?
++ Dưới 10.000–20.000/mm³
+- Dưới 300.000/mm³
+- Trên 150.000/mm³
+- Dưới 500.000/mm³
+= Chảy máu tự phát nhất là khi tiểu cầu < 10.000–20.000/mm³.
+? Điểm phân biệt bệnh khổng lồ và to đầu chi là:
++ Thời điểm tăng GH so với lúc đóng sụn tiếp hợp
+- Loại hormone bị tăng
+- Tuyến bị bệnh
+- Giới tính bệnh nhân
+= Khổng lồ: tăng GH trước đóng sụn; to đầu chi: sau đóng sụn.
+? Vì sao răng thưa trong to đầu chi?
++ Xương hàm dưới phì đại trong khi răng không lớn thêm
+- Răng bị tiêu chân
+- Mất răng do nha chu
+- Lưỡi to đẩy răng ra
+= To đầu chi: hàm dưới phì đại, nhô → răng thưa, cắn hở trước.
+? Vì sao điều trị nha khoa cho người chạy thận nên vào ngày không chạy thận?
++ Tránh tác dụng của heparin dùng khi lọc máu
+- Vì ngày chạy thận huyết áp cao hơn
+- Vì ngày chạy thận không được ăn
+- Vì thuốc tê bị lọc mất
+= Tránh ảnh hưởng heparin.
+? Viêm miệng do urê huyết xuất hiện khi:
++ Suy thận nặng, urê máu tăng cao
+- Đường huyết tăng
+- Thiếu vitamin C
+- Dùng chẹn kênh calci
+= Suy thận nặng: viêm miệng do urê huyết (mảng trắng, nóng rát, loét).
+? Ở bệnh nhân tim bẩm sinh có tiền sử viêm nội tâm mạc nhiễm trùng, điều quan trọng khi lập kế hoạch thủ thuật là:
++ Đánh giá chỉ định kháng sinh dự phòng theo hướng dẫn hiện hành
+- Không làm thủ thuật nào
+- Dùng kháng sinh 2 tuần trước mọi thủ thuật
+- Chỉ dùng thuốc tê không adrenalin
+= Tiền sử viêm nội tâm mạc nhiễm trùng → đánh giá kháng sinh dự phòng theo hướng dẫn hiện hành.
+? Loét lưỡi mạn tính, không đau ở bệnh nhân ho kéo dài gợi ý bệnh nào?
++ Lao thứ phát
+- Áp-tơ nhỏ
+- Herpes tái phát
+- Viêm lưỡi Hunter
+= Loét lưỡi mạn không đau → lao thứ phát.
+? Sâu cổ răng tăng trong hội chứng Sjögren chủ yếu vì:
++ Giảm tiết nước bọt làm mất khả năng rửa trôi và đệm
+- Tăng tiết nước bọt acid
+- Thuốc điều trị làm mềm men
+- Nấm Candida phá men
+= Khô miệng → mất rửa trôi, đệm, tăng sâu và Candida.
+? Bệnh nhân viêm khớp dạng thấp nặng có thể khó vệ sinh răng miệng vì:
++ Khớp bàn tay bị bệnh làm khó cầm bàn chải
+- Lưỡi to
+- Mất cảm giác miệng
+- Tăng tiết nước bọt
+= Khớp bàn tay bị bệnh làm khó chải răng; có thể kèm Sjögren thứ phát.
+? Câu nhớ nào đúng về thiếu vitamin?
++ "B2 – 2 khóe miệng" là viêm khóe do thiếu B2
+- "C – Cứng xương" là thiếu vitamin C
+- "B3 – 3 răng" là thiếu B3 gây mất 3 răng
+- "K – Khô miệng" là thiếu vitamin K
+= C – Chảy máu nướu; B3 – 3D; B2 – 2 khóe miệng.
+? Thừa vitamin nào dễ gây sỏi thận?
++ Vitamin C và D
+- Vitamin A và B1
+- Vitamin K và E
+- Vitamin B2 và B6
+= Thừa C, D dễ gây sỏi thận; thừa A gây đau đầu, nôn.
+? Thiếu vitamin B6 hay gặp trong bối cảnh nào?
++ Dùng thuốc như isoniazid
+- Ăn chay trường
+- Phơi nắng ít
+- Dùng kháng sinh kéo dài
+= Thiếu B6 hiếm, thường do thuốc (isoniazid).
+? Nhóm thuốc nào KHÔNG được nêu là gây khô miệng?
++ Kháng sinh nhóm penicillin
+- Thuốc chống trầm cảm
+- Thuốc lợi tiểu
+- Opioid
+= Khô miệng do thuốc: chống trầm cảm/loạn thần, kháng cholinergic, hạ áp, chống Parkinson, lợi tiểu, opioid, interferon-α.
+? Nhóm bệnh nhân nào có nguy cơ cả chảy máu lẫn nhiễm trùng khi làm thủ thuật nha khoa?
++ Bệnh bạch cầu cấp
+- GERD
+- Peutz–Jeghers
+- Suy giáp nhẹ đã điều trị
+= Bạch cầu: giảm tiểu cầu (chảy máu) và giảm bạch cầu (nhiễm trùng).

@@ -1,0 +1,729 @@
+@cb
+? Vì sao NSAID là lựa chọn đầu tay cho đau răng?
++ Đau răng chủ yếu do viêm, NSAID vừa giảm đau vừa chống viêm
+- NSAID gây nghiện mạnh
+- NSAID không có tác dụng phụ
+- Opioid không giảm đau
+= Bằng chứng: NSAID giảm đau răng tốt hơn opioid.
+? Thuốc giảm đau ngoại biên gồm:
++ NSAID và paracetamol
+- Codeine và morphine
+- Tramadol và fentanyl
+- Methadone và oxycodone
+= Non-opioid: NSAID, paracetamol.
+? Paracetamol tác dụng chủ yếu ở:
++ Thần kinh trung ương
+- Mô viêm ngoại biên
+- Tiểu cầu
+- Dạ dày
+= Paracetamol chặn tín hiệu đau ở trung ương.
+? Paracetamol có tác dụng chống viêm không?
++ Không
+- Có, mạnh hơn ibuprofen
+- Có, như corticosteroid
+- Chỉ ở liều cao
+= Paracetamol giảm đau, hạ sốt, không chống viêm.
+? Opioid có cơ chế:
++ Chủ vận thụ thể opioid ở não và tủy sống
+- Ức chế COX
+- Ức chế phospholipase A2
+- Chặn kênh natri tại chỗ
+= Opioid gắn thụ thể opioid trung ương.
+? Opioid có tác dụng chống viêm không?
++ Không
+- Có
+- Chỉ codeine có
+- Chỉ morphine có
+= Opioid không chống viêm.
+? Nguy cơ chính của opioid là:
++ Suy hô hấp, an thần, táo bón, nghiện
+- Loét dạ dày
+- Độc gan
+- Chảy máu
+= Opioid: suy hô hấp, lệ thuộc, nghiện.
+? Nguy cơ chính của paracetamol là:
++ Độc gan
+- Loét dạ dày
+- Suy hô hấp
+- Ức chế tiểu cầu
+= Paracetamol: độc gan.
+? Morphine và codeine có nguồn gốc từ:
++ Thuốc phiện (cây anh túc)
+- Nấm Penicillium
+- Vỏ cây liễu
+- Tổng hợp hoàn toàn
+= Alkaloid tự nhiên trong thuốc phiện.
+? Opioid tổng hợp hoàn toàn là:
++ Meperidine, fentanyl, methadone
+- Morphine, codeine
+- Hydrocodone, oxycodone
+- Paracetamol
+= Tổng hợp: meperidine, fentanyl, methadone.
+? Opioid bán tổng hợp từ morphine gồm:
++ Hydrocodone, oxycodone
+- Fentanyl, methadone
+- Codeine tự nhiên
+- Tramadol
+= Bán tổng hợp: hydromorphone, oxymorphone, hydrocodone, oxycodone.
+? Chống chỉ định chung của opioid là:
++ Suy hô hấp cấp, hôn mê, chấn thương đầu, tăng áp lực nội sọ
+- Đau răng
+- Viêm khớp
+- Sốt
+= Chống chỉ định opioid.
+? Tác dụng phụ thường gặp của opioid là:
++ Buồn nôn, táo bón, buồn ngủ
+- Tiêu chảy
+- Tăng huyết áp
+- Mất ngủ
+= An thần, buồn nôn, táo bón, khô miệng.
+? Opioid dùng cùng benzodiazepine, rượu nguy hiểm vì:
++ Cộng hưởng ức chế thần kinh trung ương, suy hô hấp
+- Giảm tác dụng giảm đau
+- Gây tiêu chảy
+- Gây chảy máu
+= Ức chế TKTW cộng hưởng.
+? Codeine được gan chuyển thành:
++ Morphine
+- Paracetamol
+- Tramadol
+- Heroin
+= Codeine → morphine ở gan.
+? Hiệu quả codeine không đều giữa các người vì:
++ Tốc độ chuyển codeine thành morphine khác nhau
+- Codeine không hấp thu
+- Codeine bị acid dạ dày phá hủy
+- Codeine là NSAID
+= Chuyển hóa khác nhau.
+? Tramadol ngoài tác dụng opioid còn tác động lên:
++ Đường serotonin và adrenalin
+- COX
+- Histamine
+- Dopamine đơn thuần
+= Tramadol tăng serotonin, adrenalin.
+? Opioid lựa chọn đầu cho đau ung thư vừa – nặng là:
++ Morphine
+- Codeine
+- Tramadol
+- Paracetamol
+= Morphine.
+? Methadone dễ tích lũy vì:
++ Bán thải dài
+- Bán thải ngắn
+- Không chuyển hóa
+- Thải qua phổi
+= Methadone bán thải dài, 1 lần/ngày.
+? Buprenorphine có thể gây hội chứng cai ở người lệ thuộc opioid khác vì:
++ Là chủ vận – đối kháng hỗn hợp
+- Là chủ vận toàn phần mạnh
+- Là NSAID
+- Gây độc gan
+= Chủ vận – đối kháng.
+? Opioid hay dùng đường uống trong nha khoa là:
++ Codeine, hydrocodone, oxycodone
+- Fentanyl, meperidine
+- Morphine tiêm
+- Heroin
+= Uống: codeine, hydrocodone, oxycodone.
+? Opioid trong nha khoa thường được phối hợp với:
++ Paracetamol, aspirin hoặc ibuprofen
+- Kháng sinh
+- Corticosteroid
+- Kháng nấm
+= Phối hợp trung ương + ngoại biên.
+? Thủ thuật gây đau mức nhẹ là:
++ Điều trị nội nha, nhổ răng đơn giản
+- Ghép xương
+- Nâng xoang
+- Phẫu thuật nha chu
+= Nhẹ: cắt nướu, nội nha, nhổ đơn giản.
+? Thủ thuật gây đau mức trung bình là:
++ Phẫu thuật implant, nhổ răng tiểu phẫu
+- Nhổ răng đơn giản
+- Cắt thắng môi
+- Phục hồi dưới nướu
+= Trung bình: implant, tiểu phẫu, phẫu thuật nội nha.
+? Thủ thuật gây đau mức nặng là:
++ Nâng xoang, ghép xương, phẫu thuật nha chu
+- Điều trị nội nha
+- Cắt nướu
+- Nhổ răng đơn giản
+= Nặng: implant phức tạp, nâng xoang, ghép xương.
+? Paracetamol không gây hại dạ dày và không ảnh hưởng tiểu cầu vì:
++ Không ức chế COX ở ngoại biên đáng kể
+- Vì bao phim
+- Vì thải nhanh
+- Vì là opioid
+= Paracetamol tác dụng trung ương.
+? Liều paracetamol cho đau răng người lớn là:
++ 650 mg mỗi 6 giờ
+- 6.500 mg mỗi 6 giờ
+- 65 mg mỗi ngày
+- 650 mg mỗi tuần
+= 650 mg (2 × 325 mg) mỗi 6 giờ.
+? Liều tối đa paracetamol người lớn là:
++ 4.000 mg/ngày
+- 400 mg/ngày
+- 10.000 mg/ngày
+- 1.000 mg/ngày
+= Tối đa 4 g/ngày.
+? Chống chỉ định paracetamol là:
++ Bệnh gan nặng, suy gan
+- Loét dạ dày
+- Hen suyễn
+- Có thai
+= Paracetamol chống chỉ định bệnh gan nặng.
+? Paracetamol tương tác với isoniazid gây:
++ Tăng độc gan
+- Tăng chảy máu
+- Co giật
+- Suy hô hấp
+= Paracetamol + isoniazid → độc gan.
+? Thuốc giảm đau an toàn nhất khi có thai là:
++ Paracetamol
+- Ibuprofen
+- Aspirin
+- Codeine
+= Paracetamol dùng được khi có thai, cho con bú.
+? Thời gian paracetamol đạt đỉnh là:
++ 0,5–1 giờ
+- 6–8 giờ
+- 24 giờ
+- 5 phút
+= Đỉnh 0,5–1 giờ, bán thải 2–3 giờ.
+? Liều aspirin giảm đau răng là:
++ 325–650 mg mỗi 4–6 giờ
+- 81 mg mỗi ngày
+- 3 g mỗi giờ
+- 10 mg mỗi 6 giờ
+= Aspirin 325–650 mg mỗi 4–6 giờ.
+? Chống chỉ định aspirin ở bệnh nhân:
++ Hen suyễn, viêm mũi kèm polyp mũi
+- Đau đầu
+- Sốt nhẹ
+- Viêm khớp
+= Quá mẫn NSAID: hen, polyp mũi.
+? Aspirin không dùng cho trẻ < 18 tuổi đang mắc thủy đậu, cúm vì nguy cơ:
++ Hội chứng Reye
+- Hội chứng Cushing
+- Hội chứng Reiter
+- Hội chứng Sjögren
+= Hội chứng Reye.
+? Aspirin nên tránh quanh phẫu thuật vì:
++ Ức chế tiểu cầu không hồi phục gây chảy máu
+- Gây nghiện
+- Gây độc gan
+- Gây suy hô hấp
+= Chảy máu.
+? Ngậm viên aspirin cạnh răng đau gây:
++ Bỏng hóa chất niêm mạc
+- Giảm đau hiệu quả hơn
+- Diệt vi khuẩn
+- Làm trắng răng
+= Không ngậm aspirin tại chỗ.
+? Aspirin nên tránh ở giai đoạn nào của thai kỳ?
++ 3 tháng cuối
+- 3 tháng đầu duy nhất
+- Không cần tránh
+- Chỉ tuần đầu
+= Tránh 3 tháng cuối thai kỳ.
+? Theo ADA, đau nhẹ dùng:
++ Ibuprofen 200–400 mg
+- Ibuprofen + hydrocodone
+- Morphine
+- Codeine liều cao
+= Đau nhẹ: ibuprofen 200–400 mg.
+? Theo ADA, đau trung bình – nặng dùng:
++ Ibuprofen 400–600 mg + paracetamol 500 mg mỗi 6 giờ
+- Paracetamol 100 mg
+- Aspirin 81 mg
+- Opioid đơn thuần
+= Vừa – nặng: ibuprofen + paracetamol.
+? Theo ADA, đau nặng dùng:
++ Ibuprofen + paracetamol + hydrocodone ngắn ngày
+- Chỉ paracetamol
+- Chỉ aspirin
+- Morphine kéo dài
+= Nặng: thêm opioid ngắn ngày.
+? Bậc thang ibuprofen theo mức đau là:
++ Ibuprofen → ibuprofen liều cao → + paracetamol → + opioid
+- Opioid → paracetamol → ibuprofen
+- Aspirin → codeine → morphine
+- Paracetamol → aspirin → ibuprofen
+= Bậc thang.
+? Theo giáo trình, paracetamol 325 mg cho đau vừa dùng:
++ 2 viên mỗi 4 giờ, không quá 12 viên/ngày
+- 10 viên mỗi giờ
+- 1 viên mỗi tuần
+- 20 viên/ngày
+= Không quá 12 viên 325 mg/ngày.
+? Theo giáo trình, đau nhiều dùng:
++ Paracetamol 300 mg + codeine 30 mg, 2 viên mỗi 4 giờ
+- Aspirin 81 mg
+- Ibuprofen 50 mg
+- Morphine tiêm
+= Đau nhiều: paracetamol + codeine.
+? Tác dụng phụ đáng lưu ý của phối hợp paracetamol + codeine là:
++ Buồn ngủ
+- Tiêu chảy
+- Tăng huyết áp
+- Tăng tiết nước bọt
+= Gây buồn ngủ.
+? Thuốc dùng cho đau mạn tính, đau do tâm lý theo giáo trình là:
++ Amitriptyline liều thấp
+- Morphine
+- Aspirin liều cao
+- Kháng sinh
+= Chống trầm cảm liều thấp.
+? Hoạt chất trong giáo trình đã bị rút khỏi thị trường do độc tính tim là:
++ Dextropropoxyphene
+- Paracetamol
+- Ibuprofen
+- Codeine
+= Dextropropoxyphene đã bị rút.
+? Thuốc giảm đau thường dùng ở trẻ em là:
++ Paracetamol hoặc ibuprofen theo cân nặng
+- Codeine
+- Morphine
+- Aspirin
+= Trẻ em: paracetamol, ibuprofen.
+? Liều paracetamol trẻ em là:
++ 10–15 mg/kg/liều, cách 4–6 giờ
+- 100 mg/kg/liều
+- 1 mg/kg/ngày
+- 50 mg/kg mỗi giờ
+= 10–15 mg/kg/liều.
+? Liều ibuprofen trẻ em là:
++ 4–10 mg/kg/liều, cách 6–8 giờ
+- 40 mg/kg/liều
+- 1 mg/kg/ngày
+- 100 mg/kg/liều
+= 4–10 mg/kg/liều.
+? Không khuyến khích opioid ở trẻ em, đặc biệt codeine vì:
++ Chuyển hóa thành morphine không đều, nguy cơ suy hô hấp
+- Codeine không có tác dụng
+- Codeine gây loét dạ dày
+- Codeine độc thận
+= Codeine không an toàn ở trẻ.
+? Đau trung bình – nặng ở trẻ có thể:
++ Luân phiên paracetamol và ibuprofen mỗi 3 giờ
+- Dùng morphine
+- Dùng aspirin
+- Dùng codeine liều cao
+= Luân phiên.
+? Hỗn dịch paracetamol trẻ em có nồng độ:
++ 160 mg/5 mL
+- 1.600 mg/5 mL
+- 16 mg/5 mL
+- 500 mg/mL
+= 160 mg/5 mL.
+? Hỗn dịch ibuprofen trẻ em có nồng độ:
++ 100 mg/5 mL
+- 1.000 mg/5 mL
+- 10 mg/5 mL
+- 500 mg/5 mL
+= 100 mg/5 mL.
+? Uống rượu khi dùng paracetamol làm tăng nguy cơ:
++ Độc gan
+- Suy hô hấp
+- Chảy máu dạ dày đơn thuần
+- Hạ đường huyết
+= Rượu + paracetamol → độc gan.
+? Ibuprofen theo giáo trình cho đau vừa uống:
++ 400 mg mỗi 4 giờ lúc no
+- 400 mg lúc đói
+- 4 g một lần
+- 40 mg mỗi giờ
+= Ibuprofen 400 mg lúc no.
+? Acid mefenamic 250 mg theo giáo trình dùng:
++ 1 viên mỗi 4 giờ, lúc no
+- 10 viên một lần
+- 1 viên mỗi tuần
+- Lúc đói
+= Acid mefenamic 250 mg.
+? Thuốc phối hợp với meperidine trong đau dữ dội theo giáo trình là:
++ Promethazine
+- Paracetamol 3 g
+- Aspirin
+- Ibuprofen
+= Meperidine 50 mg + promethazine 25 mg.
+? Thuốc giảm đau gây nghiện dùng cho đau mức:
++ Trung bình – nặng, đau nội tạng, đau ung thư
+- Nhẹ
+- Không đau
+- Chỉ đau đầu nhẹ
+= Opioid: trung bình – nặng.
+? Viên nhai paracetamol trẻ em có hàm lượng:
++ 80 mg, 160 mg
+- 800 mg, 1.600 mg
+- 8 mg
+- 2 g
+= Viên nhai 80, 160 mg.
+? Codeine được chỉ định cho đau mức:
++ Nhẹ – trung bình
+- Dữ dội do ung thư
+- Không đau
+- Chỉ dùng gây mê
+= Codeine: đau nhẹ – trung bình.
+@vd case
+? Bệnh nhân đau răng do viêm tủy cấp, đã được mở tủy. Thuốc giảm đau hợp lý tiếp theo:
++ Ibuprofen (± paracetamol)
+- Morphine
+- Codeine đơn thuần
+- Kháng sinh thay giảm đau
+= Đau do viêm: NSAID đầu tay.
+? Bệnh nhân sau ghép xương, nâng xoang, đau nặng, không bệnh nền. Phác đồ theo ADA:
++ Ibuprofen 400–600 mg + paracetamol 650 mg + hydrocodone 10 mg ngắn ngày
+- Paracetamol 325 mg khi đau
+- Aspirin 81 mg
+- Không cần giảm đau
+= Đau nặng: thêm opioid ngắn ngày.
+? Bệnh nhân sau nhổ răng tiểu phẫu, đau trung bình – nặng, dạ dày khỏe. Phác đồ:
++ Ibuprofen 400–600 mg + paracetamol 500 mg mỗi 6 giờ
+- Morphine tiêm
+- Aspirin 1 g
+- Chỉ chườm lạnh
+= Vừa – nặng: ibuprofen + paracetamol.
+? Thai phụ 7 tháng đau răng. Thuốc giảm đau an toàn:
++ Paracetamol liều đúng
+- Ibuprofen
+- Aspirin
+- Naproxen
+= Paracetamol an toàn khi có thai.
+? Bệnh nhân nghiện rượu nặng, xơ gan, đau răng. Nhận định về paracetamol:
++ Thận trọng hoặc tránh vì tăng độc gan
+- Dùng liều 4 g/ngày bình thường
+- Dùng liều gấp đôi
+- An toàn tuyệt đối
+= Bệnh gan, rượu: tránh paracetamol liều thường.
+? Bệnh nhân đang uống isoniazid điều trị lao, đau răng. Thuốc cần thận trọng:
++ Paracetamol (tăng độc gan)
+- Ibuprofen liều thấp
+- Chườm lạnh
+- Thuốc tê tại chỗ
+= Paracetamol + isoniazid.
+? Bé 10 tuổi đang bị thủy đậu, đau răng. Thuốc phải tránh:
++ Aspirin
+- Paracetamol
+- Ibuprofen
+- Chườm lạnh
+= Aspirin → hội chứng Reye.
+? Bệnh nhân hen phế quản và polyp mũi đau răng. Thuốc nên tránh:
++ Aspirin và NSAID
+- Paracetamol
+- Thuốc tê tại chỗ
+- Xử lý nguyên nhân
+= Quá mẫn NSAID.
+? Bệnh nhân sắp nhổ răng khôn, đang tự dùng aspirin để giảm đau đầu. Lời khuyên:
++ Tránh dùng aspirin để giảm đau quanh phẫu thuật vì tăng chảy máu
+- Tiếp tục dùng aspirin liều cao
+- Ngậm aspirin cạnh răng
+- Tăng liều trước nhổ
+= Aspirin tránh trước, sau phẫu thuật.
+? Bệnh nhân bị bỏng trắng niêm mạc má cạnh răng đau. Hỏi ra hay ngậm thuốc giảm đau tại chỗ. Thuốc nghi ngờ:
++ Aspirin
+- Paracetamol
+- Ibuprofen gel
+- Kháng sinh
+= Bỏng hóa chất do aspirin.
+? Bệnh nhân chấn thương sọ não kèm gãy xương hàm, đau nhiều. Thuốc cần tránh:
++ Opioid (nguy cơ tăng áp lực nội sọ, che lấp tri giác)
+- Paracetamol
+- Chườm lạnh
+- Bất động hàm
+= Chống chỉ định opioid khi chấn thương đầu.
+? Bệnh nhân đang dùng diazepam an thần, được kê codeine. Nguy cơ:
++ Suy hô hấp do cộng hưởng ức chế thần kinh trung ương
+- Giảm tác dụng codeine
+- Tiêu chảy
+- Chảy máu
+= Opioid + benzodiazepine.
+? Người 80 tuổi được kê paracetamol + codeine, sau đó lú lẫn, táo bón, buồn ngủ. Nguyên nhân:
++ Tác dụng phụ opioid ở người cao tuổi, cần giảm liều/ngừng
+- Bệnh mới không liên quan
+- Thiếu paracetamol
+- Do kháng sinh
+= Thận trọng opioid ở người già.
+? Trẻ 20 kg đau răng. Liều paracetamol mỗi lần:
++ 200–300 mg
+- 20–30 mg
+- 2.000 mg
+- 1.000 mg
+= 10–15 mg/kg × 20 kg.
+? Trẻ 20 kg dùng hỗn dịch paracetamol 160 mg/5 mL, liều 240 mg. Thể tích mỗi lần:
++ 7,5 mL
+- 2,5 mL
+- 15 mL
+- 75 mL
+= 240 ÷ 32 mg/mL = 7,5 mL.
+? Trẻ 15 kg dùng ibuprofen 10 mg/kg/liều với hỗn dịch 100 mg/5 mL. Thể tích mỗi lần:
++ 7,5 mL
+- 1,5 mL
+- 15 mL
+- 30 mL
+= 150 mg ÷ 20 mg/mL = 7,5 mL.
+? Trẻ 6 tuổi sau nhổ răng đau nhiều, phụ huynh xin codeine. Tư vấn:
++ Không khuyến khích codeine ở trẻ; dùng paracetamol/ibuprofen, có thể luân phiên
+- Cho codeine liều người lớn
+- Cho morphine
+- Cho aspirin
+= Opioid không khuyến khích ở trẻ.
+? Bệnh nhân đau mặt mạn tính, không tìm thấy nguyên nhân răng, có yếu tố tâm lý. Thuốc giáo trình gợi ý:
++ Amitriptyline liều thấp tăng dần
+- Morphine kéo dài
+- Kháng sinh
+- Aspirin liều cao
+= Đau mạn, tâm lý: amitriptyline.
+? Bệnh nhân có tiền sử nhồi máu cơ tim, loạn nhịp, đau mặt mạn. Khi dùng amitriptyline cần:
++ Thận trọng vì ảnh hưởng tim mạch
+- Dùng liều cao ngay
+- Không có lưu ý
+- Kết hợp aspirin liều cao
+= Thận trọng nhồi máu cơ tim, loạn nhịp.
+? Đồng nghiệp muốn kê viên phối hợp paracetamol + dextropropoxyphene theo giáo trình cũ. Góp ý:
++ Không kê vì hoạt chất đã bị rút khỏi thị trường do độc tính tim
+- Kê bình thường
+- Kê liều gấp đôi
+- Kê cho trẻ em
+= Lưu ý cập nhật.
+? Bệnh nhân dùng paracetamol theo đơn 4 g/ngày và tự mua thêm thuốc cảm chứa paracetamol. Nguy cơ:
++ Quá liều gây độc gan
+- Tăng hiệu quả an toàn
+- Không có vấn đề
+- Gây chảy máu dạ dày
+= Vượt 4 g/ngày.
+? Bệnh nhân viêm loét dạ dày đang điều trị, đau sau cắt nướu nhẹ. Lựa chọn:
++ Paracetamol
+- Ibuprofen liều cao
+- Aspirin
+- Naproxen
+= Paracetamol không hại dạ dày.
+? Bệnh nhân dùng warfarin, đau sau nhổ răng, cần dùng giảm đau vài ngày. Lựa chọn hợp lý:
++ Paracetamol liều đúng, theo dõi chảy máu
+- Aspirin
+- Ibuprofen kéo dài
+- Naproxen
+= NSAID, aspirin tăng chảy máu với warfarin.
+? Bệnh nhân suy hô hấp mạn (COPD nặng) đau sau phẫu thuật. Thuốc cần thận trọng nhất:
++ Opioid
+- Paracetamol
+- Chườm lạnh
+- Thuốc tê
+= Opioid gây suy hô hấp.
+? Bệnh nhân hỏi vì sao nha sĩ kê ibuprofen chứ không phải thuốc "giảm đau mạnh" như codeine. Giải thích:
++ Đau răng do viêm, NSAID hiệu quả hơn opioid và ít nguy cơ nghiện
+- Vì codeine không có bán
+- Vì ibuprofen gây nghiện mạnh hơn
+- Vì codeine độc gan
+= NSAID đầu tay.
+? Bệnh nhân suy thận mạn, đau sau điều trị nội nha nhẹ. Thuốc phù hợp:
++ Paracetamol liều thích hợp
+- Ibuprofen liều cao
+- Naproxen
+- Aspirin liều cao
+= NSAID hại thận.
+? Bệnh nhân đang dùng thuốc ức chế CYP3A4 (clarithromycin) được kê oxycodone. Nguy cơ:
++ Tăng nồng độ opioid, nguy cơ suy hô hấp
+- Giảm tác dụng opioid
+- Không tương tác
+- Tăng độc gan paracetamol đơn thuần
+= Tương tác với thuốc ức chế CYP3A4.
+? Mẹ dùng opioid kéo dài khi mang thai, trẻ sinh ra quấy khóc, run, bú kém. Nghĩ đến:
++ Hội chứng cai ở trẻ sơ sinh
+- Hội chứng Reye
+- Hạ đường huyết do insulin
+- Dị ứng sữa
+= Hội chứng cai sơ sinh.
+? Bệnh nhân đau dữ dội sau chấn thương hàm mặt, tỉnh, không chấn thương đầu. Phối hợp trong giáo trình:
++ Hydrocodone/oxycodone + paracetamol, 1 viên mỗi 6 giờ
+- Aspirin 81 mg
+- Chỉ paracetamol 325 mg
+- Codeine cho trẻ
+= Đau dữ dội.
+? Bệnh nhân lo lắng về "nghiện" khi được kê paracetamol + codeine 3 ngày. Tư vấn:
++ Dùng ngắn ngày đúng liều nguy cơ thấp; tránh rượu, tránh lái xe nếu buồn ngủ
+- Chắc chắn sẽ nghiện
+- Không bao giờ có tác dụng phụ
+- Có thể uống thêm liều tùy ý
+= Opioid ngắn ngày.
+? Bệnh nhân sau cắt thắng môi đau nhẹ, không bệnh nền. Lựa chọn phù hợp:
++ Ibuprofen 200–400 mg khi đau
+- Hydrocodone + paracetamol
+- Morphine
+- Không cần dặn gì
+= Đau nhẹ: ibuprofen liều thấp.
+? Bệnh nhân sau phẫu thuật implant đơn giản, đau trung bình, có tiền sử loét dạ dày đã lành. Lựa chọn thận trọng:
++ Paracetamol, có thể phối hợp NSAID ngắn ngày kèm bảo vệ dạ dày theo chỉ định
+- Aspirin liều cao
+- Hai NSAID cùng lúc
+- Morphine kéo dài
+= Cân nhắc nguy cơ dạ dày.
+? Bệnh nhân nghiện opioid đang điều trị methadone cần nhổ răng. Lưu ý giảm đau:
++ Ưu tiên NSAID/paracetamol, phối hợp bác sĩ điều trị, tránh buprenorphine gây hội chứng cai
+- Cho thêm buprenorphine
+- Ngừng methadone
+- Cho morphine liều cao
+= Lưu ý lệ thuộc opioid.
+? Bệnh nhân đang dùng IMAO hoặc SSRI muốn dùng tramadol giảm đau răng. Nguy cơ:
++ Hội chứng serotonin
+- Chảy máu dạ dày
+- Hạ đường huyết
+- Không có nguy cơ
+= Tramadol tăng serotonin.
+? Bé 3 tuổi sốt và đau do áp-xe răng sữa. Thuốc hạ sốt giảm đau phù hợp:
++ Paracetamol hoặc ibuprofen theo cân nặng
+- Aspirin
+- Codeine
+- Tramadol
+= Trẻ em: paracetamol, ibuprofen.
+? Người lái xe tải được kê paracetamol + codeine. Lời dặn quan trọng:
++ Không lái xe khi buồn ngủ do thuốc
+- Uống thêm rượu để ngủ ngon
+- Uống gấp đôi khi đau
+- Không có lưu ý
+= Opioid gây buồn ngủ.
+@nc
+? Vì sao phối hợp NSAID + paracetamol hiệu quả cao?
++ Hai cơ chế khác nhau: ngoại biên (COX) và trung ương
+- Vì cả hai đều là opioid
+- Vì paracetamol tăng hấp thu NSAID
+- Vì giảm hoàn toàn tác dụng phụ
+= Phối hợp hai cơ chế.
+? Vì sao phối hợp opioid với paracetamol/ibuprofen?
++ Tác dụng trung ương + ngoại biên bổ sung, giảm liều opioid
+- Vì opioid chống viêm
+- Vì paracetamol giải độc opioid
+- Vì tăng nghiện có lợi
+= Bổ sung cơ chế.
+? Chủ vận – đối kháng hỗn hợp có ý nghĩa lâm sàng là:
++ Có thể gây hội chứng cai ở người đang lệ thuộc chủ vận toàn phần
+- Mạnh nhất trong các opioid
+- Không gây suy hô hấp chút nào
+- Là NSAID
+= Buprenorphine.
+? Vì sao paracetamol quá liều gây độc gan?
++ Chất chuyển hóa độc tích tụ khi đường chuyển hóa bình thường bão hòa
+- Vì paracetamol ức chế COX ở gan
+- Vì gây xuất huyết gan
+- Vì là opioid
+= Chất chuyển hóa độc khi quá liều.
+? Rượu làm tăng độc gan của paracetamol vì:
++ Cảm ứng enzym tạo chất chuyển hóa độc và giảm dự trữ chất bảo vệ gan
+- Rượu làm tăng hấp thu paracetamol gấp 10
+- Rượu chứa paracetamol
+- Không liên quan
+= Rượu + paracetamol.
+? Vì sao paracetamol dùng kéo dài có thể tăng chảy máu khi dùng cùng warfarin?
++ Có thể làm tăng tác dụng chống đông của warfarin
+- Vì ức chế tiểu cầu không hồi phục
+- Vì gây loét dạ dày
+- Không bao giờ
+= Tương tác paracetamol – warfarin khi dùng kéo dài.
+? Opioid chống chỉ định khi chấn thương đầu vì:
++ Ức chế hô hấp làm tăng CO₂, tăng áp lực nội sọ và che lấp tri giác
+- Vì gây chảy máu
+- Vì gây loét
+- Vì hại thận
+= Chống chỉ định chấn thương đầu.
+? Đau mạn tính khác đau cấp ở cách tiếp cận vì:
++ Cơ chế thần kinh trung ương và tâm lý đóng vai trò lớn, cần thuốc như chống trầm cảm liều thấp
+- Chỉ cần opioid
+- Chỉ cần kháng sinh
+- Không cần điều trị
+= Đau mạn: amitriptyline.
+? Vì sao aspirin vẫn được dùng chống huyết khối dù là "thuốc giảm đau"?
++ Liều thấp ức chế thromboxan A2 tiểu cầu không hồi phục
+- Vì liều thấp giảm đau mạnh
+- Vì chống viêm mạnh ở liều thấp
+- Vì là opioid
+= Ức chế COX-1 tiểu cầu không hồi phục.
+? Tại sao opioid gây táo bón?
++ Gắn thụ thể opioid ở ruột làm giảm nhu động
+- Gây mất nước
+- Gây loét ruột
+- Gây nhiễm khuẩn ruột
+= Thụ thể opioid ở ruột.
+? Trẻ 30 kg cần ibuprofen, liều tối đa mỗi lần theo bảng là:
++ 300 mg
+- 30 mg
+- 3.000 mg
+- 120 mg
+= 10 mg/kg × 30 = 300 mg.
+? Trẻ 12 kg cần paracetamol tối đa mỗi liều:
++ 180 mg
+- 18 mg
+- 1.200 mg
+- 500 mg
+= 15 mg/kg × 12 = 180 mg.
+? Vì sao luân phiên paracetamol và ibuprofen ở trẻ an toàn hơn tăng liều một thuốc?
++ Mỗi thuốc vẫn trong liều an toàn, tận dụng hai cơ chế
+- Vì hai thuốc giống nhau
+- Vì giảm số lần uống
+- Vì tránh nghiện
+= Luân phiên mỗi 3 giờ.
+? Trong bảng so sánh, điểm KHÔNG đúng về giảm đau ngoại biên là:
++ Gây nghiện mạnh
+- Dùng cho đau nhẹ – trung bình
+- NSAID có chống viêm
+- Paracetamol độc gan khi quá liều
+= Non-opioid không gây nghiện.
+? Vì sao morphine hay gây buồn nôn?
++ Kích thích vùng nhận cảm hóa học gây nôn ở thân não
+- Gây loét dạ dày
+- Gây tăng acid
+- Gây tiêu chảy
+= Tác dụng trung ương.
+? Hiệu quả giảm đau của codeine phụ thuộc vào:
++ Khả năng chuyển hóa ở gan thành morphine của từng người
+- Liều aspirin kèm theo
+- Thức ăn
+- Giờ uống
+= Chuyển hóa khác nhau giữa người.
+? Viên phối hợp hydrocodone 5 mg/paracetamol 300 mg có ưu điểm:
++ Giảm liều opioid nhờ tác dụng bổ sung của paracetamol
+- Không gây buồn ngủ
+- Chống viêm mạnh
+- Không cần giới hạn liều paracetamol
+= Phối hợp; vẫn phải giới hạn tổng paracetamol.
+? Khi dùng viên phối hợp có paracetamol nhiều lần/ngày, cần tính:
++ Tổng lượng paracetamol không vượt 4 g/ngày
+- Chỉ lượng opioid
+- Chỉ số viên
+- Không cần tính
+= Tránh quá liều paracetamol ẩn.
+? Mục tiêu điều trị đau răng ngoài thuốc là:
++ Giải quyết nguyên nhân: lấy tủy, rạch áp-xe, nhổ răng
+- Chỉ cắt cơn đau
+- Dùng opioid lâu dài
+- Kháng sinh mọi trường hợp
+= Điều trị nguyên nhân.
+? Vì sao tramadol có thể gây hội chứng serotonin khi dùng với thuốc chống trầm cảm?
++ Tramadol tăng đường serotonin
+- Tramadol là NSAID
+- Tramadol giảm serotonin
+- Không liên quan
+= Tramadol tăng serotonin.
+? Giới hạn 12 viên paracetamol 325 mg/ngày tương đương:
++ 3.900 mg
+- 1.200 mg
+- 6.500 mg
+- 325 mg
+= 12 × 325 = 3.900 mg (< 4 g).
+? Nhận định đúng về phác đồ ADA cho đau nặng:
++ Opioid chỉ dùng 24–48 giờ, sau đó quay lại ibuprofen + paracetamol khi cần
+- Opioid dùng kéo dài 1 tháng
+- Bỏ ibuprofen khi dùng opioid
+- Không dùng paracetamol
+= Opioid ngắn ngày.
+? So với codeine, tramadol:
++ Mạnh hơn
+- Yếu hơn
+- Không phải opioid
+- Không gây buồn nôn
+= Tramadol mạnh hơn codeine.
+? Opioid gây bí tiểu cần thận trọng ở bệnh nhân:
++ Phì đại tiền liệt tuyến
+- Viêm nướu
+- Sâu răng
+- Viêm khớp
+= Thận trọng phì đại tiền liệt tuyến.
