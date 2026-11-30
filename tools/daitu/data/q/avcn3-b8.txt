@@ -1,0 +1,43 @@
+@nc
+? "Clear aligner treatment is less effective than fixed appliance treatment for torque control." Câu này cho biết:
++ Khay trong suốt kiểm soát torque kém hơn mắc cài cố định
+- Khay trong suốt luôn hiệu quả hơn
+- Mắc cài không kiểm soát được torque
+- Hai phương pháp không liên quan torque
+= Đọc hiểu so sánh CAT và FAT.
+? Bệnh nhân có răng cửa nghiêng quá ra trước. Thuật ngữ mô tả là:
++ Proclination
+- Retroclination
+- Intrusion
+- Space closure
+= Nghiêng ra trước = proclination.
+? Muốn đánh lún răng cửa trong điều trị cắn sâu, động tác cần là:
++ Intrusion
+- Extrusion
+- Spacing
+- Crowding
+= Intrusion = đánh lún.
+? "Root resorption was reported as an adverse effect of orthodontic treatment." Nghĩa là:
++ Tiêu chân răng là tác dụng phụ của điều trị chỉnh nha
+- Tiêu chân răng là chỉ định chỉnh nha
+- Chỉnh nha làm chân răng dài ra
+- Không có tác dụng phụ
+= Adverse effect = tác dụng bất lợi.
+? Bệnh nhân có xương hàm dưới quá lớn gây hạng III nặng, chỉnh nha đơn thuần không đủ. Thuật ngữ điều trị phối hợp là:
++ Orthognathic surgery
+- Clear aligner only
+- Tooth whitening
+- Fluoride varnish
+= Phẫu thuật chỉnh hình xương hàm.
+? Trong chỉnh nha, "anchorage" quan trọng vì:
++ Giữ cho các răng neo không di chuyển ngoài ý muốn khi kéo răng khác
+- Làm trắng răng
+- Gây tê
+- Đo màu răng
+= Neo chặn.
+? Phân biệt "contraindication" và "indication":
++ Indication là chỉ định nên làm; contraindication là chống chỉ định không nên làm
+- Hai từ cùng nghĩa
+- Contraindication là tác dụng phụ
+- Indication là phẫu thuật
+= Chỉ định vs chống chỉ định.

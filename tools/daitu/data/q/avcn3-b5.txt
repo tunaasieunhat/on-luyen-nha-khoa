@@ -1,0 +1,37 @@
+@nc
+? Câu "Patients with diabetes or smoking were excluded." mô tả:
++ Exclusion criteria
+- Inclusion criteria
+- Outcome
+- Baseline
+= Excluded → tiêu chuẩn loại trừ.
+? Nghiên cứu trong đó bệnh nhân và người đánh giá đều không biết ai dùng thuốc thật dùng kỹ thuật:
++ Blinding
+- Randomization only
+- Convenience sampling
+- Retrospective design
+= Blinding = làm mù (mù đôi).
+? Nghiên cứu lấy hồ sơ bệnh án từ 2015–2020 để phân tích là:
++ Retrospective study
+- Prospective study
+- Randomized controlled trial
+- Clinical trial with follow-up
+= Dùng dữ liệu quá khứ = hồi cứu.
+? Câu "Plaque index was recorded at baseline, 3 months and 6 months." Từ "baseline" chỉ:
++ Thời điểm ban đầu trước can thiệp
+- Kết cục cuối cùng
+- Nhóm chứng
+- Cỡ mẫu
+= Baseline = thời điểm ban đầu.
+? Chọn mẫu bằng cách mời bất kỳ sinh viên nào có mặt ở thư viện hôm đó là:
++ Convenience sampling
+- Randomization
+- Blinding
+- Ethical approval
+= Chọn mẫu thuận tiện.
+? Trước khi thu thập dữ liệu, nghiên cứu trên người bắt buộc phải có:
++ Ethical approval và informed consent
+- Publication và citation
+- Meta-analysis
+- Bias
+= Chấp thuận đạo đức và đồng ý tự nguyện.

@@ -1,0 +1,753 @@
+@cb
+? Kỹ thuật đúc mất sáp (lost-wax) cho inlay vàng do ai giới thiệu năm 1907?
++ Taggart
+- Buonocore
+- Bowen
+- Fusayama
+= Lost-wax.
+? Năm 1932, hợp kim vàng được phân loại theo:
++ Độ cứng Vickers (loại I–IV)
+- Màu sắc
+- Tỷ trọng
+- Giá thành
+= VHN.
+? Co-Cr và Ni-Cr ra đời năm 1933 thay hợp kim vàng làm hàm khung vì:
++ Nhẹ, cứng, bền và rẻ
+- Đẹp hơn vàng
+- Dễ đánh bóng hơn vàng
+- Dẻo hơn vàng
+= Hợp kim thường.
+? Phục hình sứ kim loại ra đời năm:
++ 1959
+- 1907
+- 1933
+- 1996
+= PFM.
+? Theo ADA 1984, hợp kim quý có:
++ ≥ 40% Au và ≥ 60% kim loại quý
+- ≥ 25% kim loại quý
+- ≤ 25% kim loại quý
+- ≥ 90% Au
+= Quý.
+? Hợp kim bán quý chứa kim loại quý:
++ ≥ 25%
+- ≥ 60%
+- ≤ 10%
+- 0%
+= Bán quý.
+? Ba kim loại quý quan trọng nhất trong hợp kim nha khoa là:
++ Au, Pd, Pt
+- Ag, Cu, Zn
+- Ni, Cr, Co
+- Ti, Al, V
+= Nhiệt độ chảy đủ thấp.
+? Bạc không được xem là kim loại quý vì:
++ Bị oxy hóa trong miệng
+- Quá đắt
+- Quá cứng
+- Không dẫn điện
+= Bạc.
+? Năm 2003, hợp kim nha khoa được mở rộng thành mấy nhóm?
++ 5 nhóm (quý, bán quý, titan, coban, thường)
+- 3 nhóm
+- 2 nhóm
+- 10 nhóm
+= 2003.
+? Hợp kim Ni-Cr-Be được gọi theo Be dù Mo nhiều hơn vì:
++ Be ảnh hưởng lớn tới độ dẻo, oxy hóa bề mặt và có độc tính
+- Be nhiều nhất
+- Be rẻ nhất
+- Be quyết định màu
+= Ngoại lệ đặt tên.
+? Theo ISO 22674, hợp kim loại 4 có độ bền yield khoảng:
++ 360 MPa
+- 80 MPa
+- 180 MPa
+- 1.000 MPa
+= Loại 4.
+? Theo ISO 22674, hợp kim loại 1 có độ kéo giãn khoảng:
++ 18%
+- 3%
+- 50%
+- 0%
+= Loại 1.
+? Theo ISO 22674, số loại càng lớn thì:
++ Càng cứng, càng ít dẻo, dùng cho phục hình càng chịu lực
+- Càng mềm, càng dẻo
+- Càng rẻ
+- Càng đẹp
+= Mẹo nhớ.
+? Hợp kim ISO loại 5 dùng cho:
++ Hàm khung mỏng, móc, thanh nối
+- Veneer
+- Inlay nhỏ
+- Không dùng
+= Loại 5.
+? Hợp kim dùng cho phục hình kim loại không dùng được cho sứ kim loại vì:
++ Không tạo oxit ổn định, khoảng chảy thấp, CTE không tương thích
+- Quá đắt
+- Quá cứng
+- Không đúc được
+= Không có chiều ngược lại.
+? Ăn mòn là:
++ Sự hòa tan vật liệu
+- Sự lắng đọng màng mỏng trên bề mặt
+- Sự giãn nở nhiệt
+- Sự biến dạng dẻo
+= Xỉn màu là lắng đọng màng.
+? Hợp kim thường kháng ăn mòn nhờ:
++ Lớp màng thụ động của crom hoặc titan
+- Kim loại quý
+- Bạc
+- Đồng
+= Thụ động hóa.
+? Sơn lót cùi răng (die spacer) khi làm sáp nhằm:
++ Bù co hợp kim và tạo khoảng cho xi măng
+- Tạo màu
+- Làm cứng mẫu
+- Chống dính sáp
+= Die spacer.
+? Tính dễ đúc (castability) là:
++ Khả năng hợp kim chảy vào mọi chi tiết khuôn mà không rỗ xốp
+- Khả năng đánh bóng
+- Khả năng liên kết sứ
+- Độ cứng
+= Castability.
+? Mô đun đàn hồi phản ánh:
++ Độ cứng chắc, kháng uốn của phục hình
+- Khả năng kéo giãn
+- Khả năng đánh bóng
+- Màu sắc
+= Quan trọng cho cầu dài.
+? Hợp kim thường có mô đun đàn hồi so với hợp kim quý:
++ Khoảng gấp đôi (trừ titan)
+- Bằng một nửa
+- Bằng nhau
+- Gấp 10 lần
+= Mô đun.
+? Độ bền yield là ứng suất gây biến dạng dẻo:
++ 0,2%
+- 20%
+- 2%
+- 0%
+= Yield.
+? Yield bao nhiêu được xem là đủ cho phục hình trong miệng?
++ > 300 MPa
+- > 30 MPa
+- > 3.000 MPa
+- > 3 MPa
+= Yield.
+? Tính dẻo (độ kéo giãn) cần cho:
++ Móc hàm khung và chỉnh, đánh bóng bờ mão
+- Cầu dài cứng chắc
+- Chống mòn
+- Liên kết sứ
+= Dẻo.
+? Thứ tự độ kháng mỏi giảm dần:
++ Co-Cr > vàng loại 4 > Ti-6Al-4V > CP Ti
+- CP Ti > Co-Cr > vàng
+- Vàng > Co-Cr > Ti
+- Ti-6Al-4V > CP Ti > Co-Cr
+= Mỏi.
+? Ưu điểm chính của hợp kim quý so với hợp kim thường là:
++ Độ cứng thấp và độ dẻo cao, dễ chỉnh và đánh bóng
+- Mô đun cao hơn
+- Rẻ hơn
+- Nhẹ hơn
+= Hợp kim quý.
+? Bạch kim trong hợp kim vàng có vai trò:
++ Tăng độ cứng, độ dẻo và nhiệt độ nóng chảy
+- Làm đỏ hợp kim
+- Khử oxy
+- Giảm nhiệt độ chảy
+= Pt.
+? Lượng Pd khoảng bao nhiêu cải thiện chống xỉn màu mà không mất màu vàng?
++ ~1,5%
+- ~50%
+- ~25%
+- ~0,01%
+= Pd.
+? Đồng trong hợp kim vàng giúp:
++ Hợp kim xử lý nhiệt được
+- Khử oxy
+- Mịn hạt
+- Làm trắng
+= Cu.
+? Kẽm trong hợp kim vàng có vai trò:
++ Chất khử oxy khi đúc
+- Làm cứng
+- Tạo màu đỏ
+- Liên kết sứ
+= Zn.
+? Hợp kim vàng loại 2 dùng chủ yếu cho:
++ Inlay
+- Cầu răng dài
+- Hàm khung
+- Trụ implant
+= Loại 2.
+? Hợp kim vàng loại 4 dùng cho:
++ Cầu răng, hàm khung (chịu ứng suất cao)
+- Inlay không chịu lực
+- Veneer
+- Chỉ trám tạm
+= Loại 4.
+? Xử lý nhiệt làm mềm hợp kim vàng – đồng là:
++ Nung 700°C trong 10 phút rồi ngâm nước
+- Nung 200–450°C trong 15–30 phút
+- Nung 1.500°C
+- Để nguội chậm trong lò
+= Làm mềm.
+? Xử lý nhiệt làm cứng (age hardening) hợp kim vàng là:
++ Nung 200–450°C trong 15–30 phút
+- Nung 700°C rồi ngâm nước
+- Nung 1.668°C
+- Không xử lý
+= Làm cứng.
+? Hợp kim Ag-Pd cần tối thiểu bao nhiêu Pd để đạt chuẩn bán quý và chống xỉn màu?
++ ≥ 25%
+- ≥ 5%
+- ≥ 80%
+- 0%
+= Ag-Pd.
+? Hạn chế lớn nhất của hợp kim Ag-Pd là:
++ Dễ ăn mòn, xỉn màu
+- Quá cứng
+- Quá nặng
+- Không đúc được
+= Ag-Pd.
+? Ni-Cr chủ yếu dùng đúc:
++ Phục hình cố định
+- Hàm khung
+- Trụ implant
+- Veneer
+= Ni-Cr.
+? Co-Cr chủ yếu dùng đúc:
++ Hàm khung
+- Inlay
+- Veneer
+- Mão vàng
+= Co-Cr.
+? Molybden trong hợp kim thường có vai trò:
++ Tăng chống ăn mòn, bền và giảm giãn nở nhiệt
+- Gây độc
+- Tạo màu vàng
+- Giảm mô đun
+= Mo.
+? Bery trong hợp kim Ni-Cr giúp:
++ Giảm nhiệt độ chảy, dễ đúc, mịn hạt nhưng độc
+- Tăng màu vàng
+- Tăng nhiệt độ chảy
+- Tăng tương hợp sinh học
+= Be.
+? Carbon trong hợp kim thường tạo carbua làm:
++ Tăng cứng, tăng yield nhưng giảm dẻo
+- Giảm cứng
+- Tăng dẻo
+- Tăng màu
+= Carbua.
+? Titan được dùng trong phục hình từ năm:
++ 1977
+- 1907
+- 1933
+- 2003
+= Ti.
+? Nhiệt độ nóng chảy của titan là:
++ 1.668°C
+- 1.063°C
+- 882°C
+- 450°C
+= Ti.
+? Titan khó đúc cần:
++ Máy đúc hồ quang trong khí argon, bột đúc MgO, ZrO₂ hoặc Y₂O₃
+- Lò gas thông thường
+- Bột đúc thạch cao
+- Đúc ngoài không khí
+= Đúc Ti.
+? Lớp vỏ α của titan đúc dày khoảng:
++ 150 µm
+- 1 mm
+- 1 nm
+- 5 mm
+= Alpha case.
+? CP Ti có mấy loại theo tạp chất?
++ 4
+- 2
+- 6
+- 10
+= ASTM F-67.
+? CP Ti chuyển từ pha α sang pha β ở:
++ 882°C
+- 1.668°C
+- 450°C
+- 37°C
+= Chuyển pha.
+? Hợp kim titan dùng nhiều nhất là:
++ Ti-6Al-4V
+- Ti-6Al-7Nb
+- Ti-Ni
+- Ti-Cu
+= α-β.
+? Ti-6Al-7Nb được kỳ vọng vì:
++ Thay V độc bằng niobi không độc
+- Rẻ hơn
+- Mềm hơn
+- Nặng hơn
+= Nb.
+? Ba yêu cầu chung của hợp kim sứ kim loại:
++ Liên kết sứ, CTE tương thích, solidus đủ cao
+- Màu vàng, rẻ, nhẹ
+- Dẻo, mềm, chảy thấp
+- Từ tính, dẫn điện, trong suốt
+= PFM.
+? Nguyên tố tạo oxit thêm < 1% để liên kết sứ:
++ Fe, In, Sn
+- Au, Pt
+- Ag, Cu
+- Ni, Co
+= Oxit.
+? Nguyên tắc tương hợp nhiệt sứ kim loại là:
++ CTE kim loại lớn hơn sứ một chút để sứ chịu nén
+- CTE sứ lớn hơn kim loại nhiều
+- Bằng nhau tuyệt đối
+- Không cần quan tâm
+= Sứ chịu nén.
+? Nhiễm bạc làm sứ vùng cổ đổi màu:
++ Xanh lá, vàng cam, nâu
+- Trắng đục
+- Đen tuyền
+- Đỏ
+= Ag.
+? Lò nung nhiễm bạc được làm sạch bằng:
++ Khối than hoạt tính (graphite) và chạy một chu trình nướng
+- Nước
+- Axit HF
+- Cồn
+= Làm sạch lò.
+? Hợp kim sứ kim loại đầu tiên thành công là:
++ Au-Pt-Pd
+- Pd-Ag
+- Pd-Cu-Ga
+- Ni-Cr
+= Au-Pt-Pd.
+? Hợp kim bán quý không vàng đầu tiên cho sứ kim loại là:
++ Pd-Ag
+- Au-Pd
+- Au-Pt-Pd
+- CP Ti
+= Pd-Ag.
+? Hợp kim Pd-Cu-Ga có nhược điểm:
++ Oxit nâu sẫm, đen khó che
+- Nhiễm bạc nặng
+- Yield thấp
+- Không đúc được
+= Pd-Cu-Ga.
+? Khung sườn hợp kim thường cho sứ kim loại có thể mỏng:
++ 0,1–0,2 mm
+- 2 mm
+- 5 mm
+- 0,01 mm
+= Mô đun cao.
+? Bất lợi lớn nhất của hợp kim niken là:
++ Chất lượng mối hàn kém
+- Mô đun thấp
+- Quá nặng
+- Màu vàng
+= Hàn.
+? Mật độ của CP Ti khoảng:
++ 4,5 g/cm³
+- 14 g/cm³
+- 8,7 g/cm³
+- 19 g/cm³
+= Nhẹ nhất.
+? Móc hàm khung cần:
++ Mô đun thấp, kháng biến dạng dẻo, đủ dẻo để chỉnh
+- Mô đun rất cao, không dẻo
+- Giòn
+- Mềm như sáp
+= Móc.
+? Crom trên 30% trong Co-Cr gây:
++ Khó đúc, tạo pha giòn σ
+- Mềm hơn
+- Dễ đúc hơn
+- Màu vàng
+= Pha σ.
+? Độ co đúc của hợp kim thường (Ni-Cr, Co-Cr) khoảng:
++ 2,30%
+- 1,37%
+- 0,1%
+- 10%
+= Co nhiều hơn quý kim.
+? Phương pháp in 3D kim loại thiêu kết laser trực tiếp viết tắt là:
++ DLMS
+- EBM
+- CAD
+- PFM
+= DLMS.
+? Với cầu Co-Cr 3 đơn vị, độ chính xác cao nhất thuộc về:
++ In 3D (DLMS)
+- Cắt CAD/CAM
+- Đúc truyền thống
+- Copy milling
+= Độ chính xác.
+@vd case
+? Bệnh nhân cần cầu răng dài 5 đơn vị sứ kim loại. Tính chất hợp kim cần ưu tiên:
++ Mô đun đàn hồi cao để giảm uốn, tránh nứt sứ
+- Độ dẻo cao nhất
+- Mô đun thấp
+- Màu vàng đậm
+= Cầu dài.
+? Nhịp cầu bằng hợp kim vàng cần cứng bằng nhịp Ni-Cr. Kỹ thuật viên nên:
++ Tăng độ dày mối nối (khoảng 26%)
+- Giảm độ dày
+- Đổi sang loại 1
+- Không thay đổi
+= Độ võng ~ 1/t³E.
+? Bệnh nhân dị ứng niken cần sứ kim loại. Lựa chọn hợp kim:
++ Hợp kim quý (Au-Pd) hoặc titan, Co-Cr
+- Ni-Cr-Be
+- Ni-Cr-Mo
+- Thép không gỉ nhiều Ni
+= Dị ứng.
+? Labo đúc Ni-Cr-Be và kỹ thuật viên mài khung không hút bụi. Lo ngại:
++ Bụi Be và kim loại độc khi hít
+- Không có nguy cơ
+- Bụi làm đẹp sứ
+- Chỉ ảnh hưởng màu
+= Độc tính bụi.
+? Mão sứ kim loại sau nướng có sứ vùng cổ ngả xanh vàng. Hợp kim là Pd-Ag. Nguyên nhân:
++ Nhiễm bạc từ hợp kim
+- Pd tạo oxit đen
+- Do CTE quá thấp
+- Do Ti
+= Nhiễm bạc.
+? Labo không dùng hợp kim có bạc nhưng sứ vẫn ngả xanh. Nguyên nhân và xử lý:
++ Lò nhiễm bạc; làm sạch lò bằng than hoạt tính
+- Do sứ quá dày
+- Do bệnh nhân
+- Không giải thích được
+= Lò nhiễm bạc.
+? Khung Pd-Cu-Ga có oxit sẫm màu ảnh hưởng thẩm mỹ. Xử lý:
++ Dùng lớp sứ che màu dày hơn hoặc thổi cát giảm oxit
+- Bỏ sứ che màu
+- Nướng thêm nhiều lần
+- Dùng sứ trong suốt
+= Oxit sẫm.
+? Mão sứ kim loại bị nứt sứ ngay khi nguội. Nghi ngờ CTE:
++ CTE sứ lớn hơn kim loại, sứ chịu ứng suất kéo
+- CTE kim loại lớn hơn sứ một chút
+- CTE bằng nhau
+- Không liên quan CTE
+= Không tương thích nhiệt.
+? Kỹ thuật viên nướng sứ quá nhiều lần cho một mão. Nguy cơ:
++ Tăng leucite, tăng CTE sứ, nứt sứ và nhiễm bạc nặng hơn
+- Sứ bền hơn
+- Không ảnh hưởng
+- Giảm CTE kim loại
+= Nướng nhiều lần.
+? Cầu dài 4 đơn vị sứ kim loại sau nướng bị hở đường hoàn tất. Nguyên nhân thường gặp:
++ Sườn chảy rão do solidus hợp kim không đủ cao
+- Do xi măng
+- Do màu sứ
+- Do bệnh nhân
+= Creep.
+? Khung sườn có góc nhọn và sứ bị nứt tại đó. Bài học:
++ Thiết kế khung bo tròn để tránh tập trung ứng suất
+- Thêm góc nhọn để lưu giữ
+- Sứ dày hơn ở góc nhọn
+- Không liên quan
+= Góc nhọn.
+? Sứ trên khung Ni-Cr bị mẻ, bác sĩ muốn sửa trong miệng. Nhận định:
++ Rất khó sửa; với hợp kim quý dễ sửa hơn bằng chốt ngà hoặc onlay
+- Dễ sửa như hợp kim quý
+- Không bao giờ mẻ
+- Chỉ cần đánh bóng
+= Sửa sứ.
+? Mão Ni-Cr cao khớp, bác sĩ mài chỉnh khó và bệnh nhân bị mòn răng đối diện. Giải thích:
++ Hợp kim thường quá cứng, khó chỉnh khớp, mòn răng đối diện
+- Hợp kim quá mềm
+- Do xi măng
+- Do màu
+= Độ cứng cao.
+? Móc Co-Cr ban đầu ôm chặt, sau vài tháng lỏng dần. Nguyên nhân:
++ Biến dạng dẻo dần khi tháo lắp
+- Do ăn mòn
+- Do răng dài ra
+- Do xi măng
+= Mất lưu giữ.
+? Kỹ thuật viên định xử lý nhiệt móc Co-Cr để tăng lưu giữ. Nhận định:
++ Xử lý nhiệt không hiệu quả với hợp kim này
+- Rất hiệu quả
+- Bắt buộc
+- Làm móc bằng vàng
+= Co-Cr.
+? Bệnh nhân hàm khung titan ngâm hàm trong chất tẩy rửa kiềm mạnh, khung đổi màu. Giải thích:
++ Titan đổi màu khi tiếp xúc chất tẩy pH > 11
+- Do nhiễm bạc
+- Do mòn
+- Do nấm
+= Khung Ti.
+? Hàm khung titan bị gãy móc sau ít tháng. Nguyên nhân hay gặp:
++ Độ rỗng bên trong móc khi đúc
+- Mô đun quá cao
+- Quá nhiều Be
+- Do sứ
+= Rỗng.
+? Kỹ thuật viên nướng sứ trên khung titan ở 950°C. Vấn đề:
++ Vượt 882°C gây chuyển pha và lớp oxit dày, liên kết sứ kém
+- Nhiệt độ lý tưởng
+- Làm titan mềm có lợi
+- Không ảnh hưởng
+= Sứ nóng chảy thấp.
+? Hoàn thiện mão titan đúc rất khó do bề mặt quá cứng. Giải thích:
++ Lớp vỏ α cứng tới ~650 VHN do phản ứng với bột đúc
+- Ti mềm hơn vàng
+- Do oxit bạc
+- Do quá nhiều đồng
+= Alpha case.
+? Bệnh nhân lo ngại Ti-6Al-4V phóng thích vanadi. Lựa chọn thay thế:
++ Ti-6Al-7Nb hoặc CP Ti
+- Ni-Cr-Be
+- Ag-Pd
+- Pd-Cu-Ga
+= Nb thay V.
+? Labo đúc Co-Cr nhưng mão bị ngắn, thiếu bờ. Liên quan đến mật độ hợp kim:
++ Mật độ thấp, lực đẩy kém; cần ti dẫn lớn và lỗ thông
+- Mật độ quá cao
+- Do màu
+- Do giãn nở quá mức
+= Đúc hợp kim thường.
+? Mão hợp kim thường bị chật khi thử. Nguyên nhân có thể:
++ Co đúc lớn (2,3%) chưa được bù đủ bởi giãn nở khuôn
+- Hợp kim co ít quá
+- Do xi măng dày
+- Do màu
+= Bù co.
+? Bác sĩ hỏi labo về hệ thống sứ kim loại mới. Thông tin cần hỏi:
++ Tên hợp kim, sứ, chuẩn ADA/ISO/CE và kinh nghiệm ≥ 3 năm
+- Màu xe giao hàng
+- Chỉ giá rẻ
+- Không cần hỏi
+= 3 thông tin.
+? Inlay vàng cần dễ miết bờ, không chịu lực nhai lớn. Chọn:
++ Vàng loại 2
+- Vàng loại 4 đã làm cứng
+- Co-Cr
+- Ni-Cr-Be
+= Inlay.
+? Cầu răng vàng loại 4 cần tăng độ cứng sau khi chỉnh. Cách làm:
++ Làm mềm trước rồi làm cứng ở 200–450°C
+- Nung 1.500°C
+- Không xử lý được
+- Ngâm nước đá
+= Age hardening.
+? Kỹ thuật viên thổi cát khung quá lâu, áp lực cao để loại oxit. Nguy cơ:
++ Biến dạng kim loại, nhiễm bẩn bề mặt
+- Liên kết sứ tốt hơn
+- Không ảnh hưởng
+- Tăng màu
+= Thổi cát.
+? Bệnh nhân cần mão sau, chịu lực, muốn rẻ, không ngại màu kim loại. Lựa chọn hợp lý:
++ Co-Cr hoặc Ni-Cr không Be
+- Vàng loại 1
+- Au-Pt-Pd
+- Latex
+= Chi phí.
+? Bác sĩ làm hàm khung hàm trên cho bệnh nhân, muốn hàm nhẹ. Hợp kim nhẹ nhất:
++ Titan (4,5 g/cm³)
+- Hợp kim vàng (14 g/cm³)
+- Ni-Cr-Be
+- Ag-Pd
+= Mật độ.
+? Labo cần mão gắn ngay trong cùng lần hẹn. Công nghệ phù hợp:
++ CAD/CAM mài khối
+- Đúc mất sáp truyền thống
+- Đúc điện
+- Đúc ly tâm vàng
+= Chairside.
+? Labo muốn mài khung CP Ti mà tránh lớp vỏ α. Công nghệ:
++ CAD/CAM mài từ khối
+- Đúc trong bột thạch cao
+- Đúc ngoài không khí
+- Mạ điện
+= CAD/CAM Ti.
+? Bác sĩ dùng hợp kim Ag-Pd có Cu cho mão, sau 1 năm mão xỉn màu. Giải thích:
++ Ag-Pd-Cu dễ ăn mòn, xỉn màu, nhất là khi Pd thấp
+- Pd gây xỉn
+- Do nướng sứ
+- Không liên quan hợp kim
+= Ag-Pd-Cu.
+? Kỹ thuật viên đúc khung Co-Cr có Cr 35%. Dự đoán:
++ Khó đúc, giòn do pha σ
+- Dễ đúc, dẻo
+- Màu vàng
+- Không ảnh hưởng
+= Cr > 30%.
+? Mão sứ kim loại nứt sau vài năm dù ban đầu tốt. Một nguyên nhân:
++ Nứt chậm do ẩm kết hợp ứng suất kéo dư (ứng suất ăn mòn)
+- Do kim loại quá cứng
+- Do vàng
+- Do xi măng
+= Nứt muộn.
+? Bác sĩ cần chọn hợp kim cho mão đơn răng cửa sứ kim loại, ưu tiên thẩm mỹ, tránh đổi màu cổ răng. Lựa chọn:
++ Au-Pd không bạc
+- Pd-Ag nhiều bạc
+- Pd-Cu-Ga oxit đen
+- Ni-Cr-Be
+= Thẩm mỹ.
+? Bệnh nhân làm hàm khung Co-Cr, cần chỉnh móc chật. Lưu ý khi chỉnh:
++ Chỉnh nhẹ, cẩn thận vì Co-Cr ít dẻo, dễ gãy
+- Uốn mạnh nhiều lần
+- Nung đỏ rồi uốn
+- Không cần lưu ý
+= Chỉnh móc.
+? Labo đổi sang hệ hợp kim và sứ mới, sau 6 tháng nhiều ca bong sứ. Bác sĩ nên:
++ Yêu cầu bằng chứng thành công, cân nhắc đổi labo hoặc sản phẩm
+- Tiếp tục dùng
+- Tăng nướng sứ
+- Đổi xi măng
+= Kinh nghiệm labo.
+@nc
+? Ví dụ ứng suất: α kim loại > α sứ cho ứng suất dư −40 MPa, lực nhai +20 MPa. Kết quả:
++ Tổng −20 MPa, sứ vẫn nén, an toàn
+- Tổng +60 MPa, nứt sứ
+- Tổng 0
+- Tổng +20 MPa
+= Tương thích.
+? Nếu α kim loại < α sứ, ứng suất dư +40 MPa cộng lực nhai +20 MPa thì:
++ Tổng +60 MPa kéo, nứt sứ
+- Tổng −20 MPa an toàn
+- Tổng 0
+- Không ảnh hưởng
+= Không tương thích.
+? Vì sao hợp kim thường co đúc nhiều hơn hợp kim quý?
++ Nóng chảy cao hơn nên nguội qua quãng nhiệt dài hơn
+- Vì nhẹ hơn
+- Vì mềm hơn
+- Vì có bạc
+= Co tỷ lệ khoảng nhiệt.
+? Trong 3 giai đoạn co đúc, giai đoạn không ảnh hưởng độ chính xác là:
++ Co nhiệt của kim loại lỏng (được bù từ bể chứa)
+- Co khi chuyển lỏng sang rắn
+- Co nhiệt kim loại rắn
+- Cả ba đều không ảnh hưởng
+= Bể chứa.
+? Độ võng nhịp cầu tỷ lệ nghịch với t³E. Hệ quả:
++ Tăng nhẹ độ dày bù được mô đun thấp hơn
+- Độ dày không quan trọng
+- Mô đun không quan trọng
+- Tăng độ dày làm võng nhiều hơn
+= Thiết kế nhịp cầu.
+? Mô đun gấp đôi cho phép giảm độ dày vùng nối khoảng:
++ 20,4%
+- 50%
+- 2%
+- 100%
+= Hợp kim thường.
+? Sắt trong hợp kim sứ kim loại quý còn tăng độ bền nhờ:
++ Tạo kết tủa FePt₃ với platin
+- Khử oxy
+- Mịn hạt như Ir
+- Tạo màu vàng
+= FePt₃.
+? Oxit chìm (internal oxidation) ở hợp kim Pd-Ag giúp lưu giữ sứ nhờ:
++ Tạo hạt gồ bề mặt, lưu giữ cơ học
+- Tạo lớp oxit dày bên ngoài
+- Không có vai trò
+- Tạo liên kết kim loại với sứ
+= Hình 4.
+? Vì sao hầu hết hợp kim quý cho sứ kim loại chứa Pd?
++ Pd nóng chảy cao, giãn nở thấp, chống biến dạng khi nướng
+- Pd làm hợp kim đỏ
+- Pd rẻ nhất
+- Pd giảm nhiệt độ chảy mạnh
+= Pd.
+? Pd-Ga-Ag ít nhiễm bạc đáng kể vì:
++ Bạc dưới 5%
+- Không có Pd
+- Có nhiều đồng
+- Ga hấp thụ bạc
+= Pd-Ga-Ag.
+? Au-Pt-Pd chỉ dùng cho mão đơn lẻ hoặc cầu 3 đơn vị vì:
++ Độ bền thấp
+- Quá cứng
+- Quá nặng
+- Không liên kết sứ
+= Au-Pt-Pd.
+? Au-Pd không bạc lý tưởng với:
++ Sứ giãn nở thấp, thẩm mỹ tốt vì không nhiễm bạc
+- Sứ giãn nở cao
+- Hàm khung
+- Implant
+= Au-Pd.
+? Chất ổn định pha β của titan gồm:
++ Mo, Nb, V, Pd, Ta
+- Al, C, N, Ga
+- O, H
+- Không có
+= Ổn định β.
+? Chất ổn định pha α của titan gồm:
++ Al, C, N, Ga
+- Mo, V, Nb
+- Pd, Cu
+- Co, Ni
+= Ổn định α.
+? Vì sao oxit titan dính mảng bám nhiều hơn?
++ Oxit titan tích điện
+- Vì titan nặng
+- Vì titan nhiều bạc
+- Vì titan quá nhẵn
+= Mảng bám.
+? Vì sao Co-Cr hàm khung có thể mòn men răng tiếp xúc?
++ Độ cứng rất cao
+- Mô đun thấp
+- Dẻo
+- Có bạc
+= Mòn men.
+? Kháng mỏi giảm do:
++ Rỗ xốp và carbua
+- Đánh bóng tốt
+- Mịn hạt
+- Đúc chính xác
+= Mỏi.
+? Tăng oxy trong CP Ti làm:
++ Tăng độ bền uốn và bền mỏi
+- Giảm độ bền
+- Làm Ti thành vàng
+- Hạ nhiệt độ nóng chảy
+= Tạp chất O.
+? Vì sao móc vàng loại 4 hàn vào khung hợp kim thường ít dùng?
++ Dễ ăn mòn tại mối hàn
+- Vàng quá cứng
+- Không hàn được
+- Quá rẻ
+= Thực tế đúc nguyên mảnh.
+? Trong đúc nguyên mảnh hàm khung, mô đun móc được điều chỉnh bằng:
++ Độ dày móc
+- Màu móc
+- Xử lý nhiệt
+- Mạ vàng
+= Thiết kế móc.
+? Ứng suất thoáng qua và ứng suất dư khác nhau:
++ Thoáng qua khi làm nguội, dư tồn tại ở nhiệt độ phòng
+- Giống hệt nhau
+- Dư chỉ có khi nhai
+- Thoáng qua tồn tại mãi
+= Tương hợp nhiệt.
+? Đúc điện (electroforming) tạo phục hình bằng cách:
++ Mạ kim loại lắng đọng lên mẫu đã phủ lớp dẫn điện
+- Đúc ly tâm
+- Mài khối
+- In laser
+= Electroforming.
+? Vì sao Ni-Cr-Be khó hàn hơn Ni-Cr không Be?
++ Be làm mối hàn dễ rỗ, giòn
+- Be làm hợp kim mềm
+- Be tăng nhiệt độ chảy
+- Không có khác biệt
+= Hàn Ni-Cr-Be.
+? Pd-Cu-Ga có yield rất cao (520 đến > 1.200 MPa) nên:
++ Bền nhưng khó chỉnh, mài
+- Mềm dễ uốn
+- Không dùng được
+- Rất dẻo
+= Yield cao.

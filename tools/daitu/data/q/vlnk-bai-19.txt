@@ -1,0 +1,747 @@
+@cb
+? Sáp nha khoa được xếp vào nhóm vật liệu:
++ Phụ trợ, không nằm lại trong miệng bệnh nhân
+- Phục hồi vĩnh viễn
+- Cấy ghép
+- Trám bít ống tủy
+= Vật liệu phụ trợ.
+? Năm 1756, Pfaff mô tả:
++ Lấy dấu bằng sáp rồi đổ mẫu thạch cao
+- Kỹ thuật mất sáp
+- Xoi mòn men
+- Đúc titan
+= Pfaff.
+? Phương pháp đúc thay thế sáp (lost-wax) được giới thiệu bởi:
++ Taggart và Ollendorf (1904, 1907)
+- Pfaff
+- Buonocore
+- Nakabayashi
+= Lost-wax.
+? Thành phần hóa học chính của sáp tự nhiên là:
++ Hydrocarbon và ester
+- Protein và đường
+- Silicat và oxit
+- Kim loại và oxit
+= Sáp tự nhiên.
+? Sáp paraffin có nguồn gốc từ:
++ Chưng cất dầu mỏ
+- Cây cọ
+- Tổ ong
+- Mỡ cừu
+= Paraffin.
+? Khoảng nóng chảy của paraffin khoảng:
++ 50–70°C
+- 65–90°C
+- 100–120°C
+- 20–30°C
+= Thấp.
+? Sáp carnauba có nguồn gốc từ:
++ Cây cọ carnauba (thực vật)
+- Dầu mỏ
+- Côn trùng
+- Động vật
+= Carnauba.
+? Sáp carnauba có đặc điểm:
++ Cứng, dễ bẻ, khoảng nóng chảy cao
+- Mềm nhất
+- Chảy ở nhiệt độ miệng
+- Lỏng ở nhiệt độ phòng
+= Carnauba.
+? Vai trò của carnauba khi trộn với paraffin là:
++ Tăng độ cứng và khoảng nóng chảy
+- Làm mềm sáp
+- Giảm khoảng nóng chảy
+- Tạo màu
+= Carnauba.
+? Sáp ong có nguồn gốc từ:
++ Côn trùng (tổ ong)
+- Dầu mỏ
+- Thực vật
+- Tổng hợp
+= Sáp ong.
+? Sáp ong có đặc điểm:
++ Khá giòn, giúp sáp chảy ở nhiệt độ miệng
+- Rất cứng, chảy 90°C
+- Không chảy
+- Lỏng ở nhiệt độ phòng
+= Sáp ong.
+? Sáp vi tinh thể (microcrystalline) có ưu điểm:
++ Ít thay đổi thể tích khi hóa rắn hơn paraffin
+- Giãn nở nhiều hơn paraffin
+- Mềm nhất
+- Từ thực vật
+= Vi tinh thể.
+? Sáp vi tinh thể có nguồn gốc:
++ Khoáng (dầu mỏ)
+- Thực vật
+- Côn trùng
+- Động vật
+= Vi tinh thể.
+? Sáp có nguồn gốc động vật là:
++ Lanolin, spermaceti
+- Carnauba
+- Paraffin
+- Ceresin
+= Sáp động vật.
+? Ceresin thuộc nhóm:
++ Sáp khoáng
+- Sáp thực vật
+- Sáp côn trùng
+- Sáp động vật
+= Ceresin.
+? Sáp nha khoa là hợp chất nhiệt dẻo nghĩa là:
++ Chảy khi đun, cứng khi làm lạnh mà không phân hủy
+- Cứng khi đun, mềm khi lạnh
+- Đông bằng phản ứng hóa học
+- Không thay đổi khi đun
+= Nhiệt dẻo.
+? Sáp nha khoa là:
++ Hỗn hợp sáp tự nhiên, tổng hợp, nhựa, dầu, chất béo và phụ gia
+- Một chất tinh khiết
+- Kim loại
+- Sứ
+= Hỗn hợp.
+? Nhà sản xuất tạo sáp cho từng mục đích bằng cách:
++ Thay đổi tỷ lệ thành phần
+- Thay đổi màu
+- Thay đổi kích thước que
+- Thêm kim loại quý
+= Tỷ lệ.
+? Lưu ý an toàn khi dùng sáp trong miệng là:
++ Độ nóng khi làm mềm sáp
+- Độc tính sinh học cao
+- Mùi khó chịu
+- Phóng xạ
+= Không độc.
+? Phân tử sáp nha khoa chủ yếu là:
++ Phân tử hữu cơ trọng lượng phân tử lớn
+- Ion kim loại
+- Phân tử nước
+- Tinh thể vô cơ
+= Thành phần.
+? Rosin, copal, shellac trong sáp thuộc nhóm phụ gia:
++ Nhựa tự nhiên
+- Nhựa tổng hợp
+- Chất béo
+- Dầu
+= Phụ gia.
+? Polyethylene, polystyrene trong sáp thuộc nhóm:
++ Nhựa tổng hợp
+- Nhựa tự nhiên
+- Sáp động vật
+- Sáp côn trùng
+= Phụ gia.
+? Stearic acid trong sáp thuộc nhóm phụ gia:
++ Chất béo
+- Dầu
+- Nhựa
+- Màu
+= Chất béo.
+? Bốn tính chất quan trọng của sáp nha khoa là:
++ Khoảng nóng chảy, giãn nở nhiệt, tính chảy, ứng suất dư
+- Độ cứng, màu, mùi, vị
+- Dẫn điện, từ tính, cản quang, độ bóng
+- Hút nước, tan, độc tính, giá
+= 4 tính chất.
+? Sáp không có điểm nóng chảy mà có khoảng nóng chảy vì:
++ Là hỗn hợp nhiều thành phần chảy ở nhiệt độ khác nhau
+- Là chất tinh khiết
+- Không bao giờ chảy
+- Phân hủy khi đun
+= Khoảng nóng chảy.
+? Kiểm soát nhiệt độ khi làm sáp cho phép kiểm soát:
++ Độ nhớt và tính chảy
+- Màu sắc
+- Mùi
+- Độ cản quang
+= Nhiệt độ.
+? Khoảng nóng chảy của sáp phải:
++ Cao hơn nhiệt độ môi trường
+- Thấp hơn nhiệt độ phòng
+- Bằng 0°C
+- Không quan trọng
+= Khí hậu nóng.
+? Hệ số giãn nở nhiệt của sáp tạo mẫu khoảng:
++ 323 × 10⁻⁶/°C
+- 14 × 10⁻⁶/°C
+- 1 × 10⁻⁶/°C
+- 81 × 10⁻⁶/°C
+= Lớn nhất.
+? Giãn nở nhiệt của sáp so với sứ khoảng:
++ Gấp 20 lần
+- Bằng nhau
+- Bằng một nửa
+- Gấp 2 lần
+= 323/14.
+? Vật liệu nha khoa có giãn nở nhiệt lớn nhất là:
++ Sáp
+- Sứ
+- Hợp kim vàng
+- Composite
+= Sáp.
+? Giãn nở nhiệt của sáp có đặc điểm:
++ Không tuyến tính, làm lạnh không hồi phục đúng thể tích
+- Tuyến tính hoàn toàn
+- Bằng 0
+- Hồi phục hoàn toàn
+= Hình 1.
+? Tính chảy của sáp là:
++ Thay đổi hình dạng khi phân tử trượt qua nhau
+- Phản ứng hóa học
+- Hút nước
+- Phân hủy
+= Flow.
+? Tính chảy của sáp phụ thuộc:
++ Nhiệt độ và thời gian
+- Chỉ màu sắc
+- Chỉ áp suất không khí
+- Chỉ độ ẩm
+= Tính chảy.
+? Sáp chảy ở nhiệt độ miệng là không mong muốn với:
++ Sáp ghi tương quan khớp cắn
+- Sáp hiệu chỉnh
+- Sáp ong
+- Sáp hộp
+= Khớp cắn.
+? Ứng suất dư trong mẫu sáp hình thành do:
++ Lớp ngoài nguội cứng trước, lõi co sau bị ràng buộc
+- Sáp quá cứng
+- Sáp hút nước
+- Phản ứng hóa học
+= Dẫn nhiệt thấp.
+? Sáp dẫn nhiệt:
++ Thấp
+- Rất cao như kim loại
+- Không dẫn nhiệt
+- Như bạc
+= Dẫn nhiệt.
+? Mẫu sáp không lưu giữ trên đai sẽ:
++ Thay đổi hình dạng theo thời gian do giải phóng ứng suất
+- Ổn định mãi
+- Cứng hơn
+- Nở to
+= Ứng suất dư.
+? Nguyên nhân thường gặp làm phục hình đúc không khít liên quan sáp là:
++ Đúc chậm trễ sau khi hoàn tất mẫu sáp
+- Đúc ngay
+- Dùng sáp inlay
+- Dùng sáp màu xanh
+= Đúc sớm.
+? Theo ứng dụng, sáp nha khoa chia thành:
++ Sáp tạo mẫu, sáp gia công, sáp lấy dấu
+- Sáp đỏ, sáp xanh, sáp vàng
+- Sáp mềm, sáp cứng
+- Sáp tự nhiên, sáp nhân tạo
+= 3 nhóm.
+? Sáp inlay thuộc nhóm:
++ Sáp tạo mẫu
+- Sáp gia công
+- Sáp lấy dấu
+- Sáp tiện ích
+= Inlay.
+? Sáp inlay thường có dạng:
++ Que tròn nhiều màu
+- Tấm hồng lớn
+- Bột
+- Lỏng
+= Que 7,5 cm × 6 mm.
+? Sáp inlay dùng làm mẫu sáp cho:
++ Mão, inlay, cầu
+- Nền hàm tạm
+- Hộp đổ mẫu
+- Ghi khớp cắn
+= Inlay.
+? Sáp đúc (casting wax) dùng làm mẫu sáp:
++ Khung hàm tháo lắp từng phần
+- Inlay nhỏ
+- Hộp đổ mẫu
+- Ghi khớp cắn
+= Sáp đúc.
+? Sáp bản nền có dạng:
++ Tấm hồng hoặc đỏ
+- Que tròn xanh
+- Lỏng
+- Viên
+= Sáp bản nền.
+? Sáp bản nền dùng để:
++ Làm nền hàm tạm, tạo viền, lên răng
+- Đúc mão
+- Cố định cầu trước hàn
+- Lấy dấu mô mềm chức năng
+= Bản nền.
+? Sáp hộp (boxing wax) dùng để:
++ Làm hộp quanh dấu khi đổ mẫu
+- Làm mão
+- Ghi khớp cắn
+- Làm nền hàm
+= Sáp hộp.
+? Sáp tiện ích (utility wax) dùng để:
++ Điều chỉnh khay, đệm khay bảo vệ niêm mạc
+- Làm mão
+- Đúc khung
+- Lấy dấu mô mềm
+= Sáp tiện ích.
+? Sáp dính (sticky wax) có đặc điểm:
++ Nhão khi nóng, cứng giòn khi nguội
+- Mềm dẻo ở nhiệt độ phòng
+- Chảy ở nhiệt độ miệng
+- Không dính
+= Sáp dính.
+? Sáp dính dùng để:
++ Cố định tạm các phần cầu trước khi hàn, gắn mảnh hàm gãy
+- Làm mẫu inlay
+- Lấy dấu khớp cắn
+- Làm hộp
+= Sáp dính.
+? Sáp lấy dấu hiệu chỉnh chảy hoàn toàn ở:
++ 37,5°C
+- 100°C
+- 20°C
+- 60°C
+= 100% ở 37,5°C.
+? Sáp lấy dấu hiệu chỉnh thường chứa dầu thầu dầu nhằm:
++ Đủ tính chảy ở nhiệt độ miệng
+- Tăng độ cứng
+- Tạo màu
+- Chống dính
+= Hiệu chỉnh.
+? Sáp ghi dấu khớp cắn có thể chứa:
++ Hạt nhôm hoặc đồng
+- Hạt vàng
+- Bột thạch cao
+- Sứ
+= Khớp cắn.
+? Sáp ghi dấu khớp cắn hiện nay có thể được thay bằng:
++ Silicone và polyether
+- Alginate
+- Thạch cao
+- Agar
+= Thay thế.
+? Sáp ghi dấu khớp cắn cần tính chất:
++ Cứng và giòn để không biến dạng sau khi lấy ra
+- Mềm dẻo, chảy ở nhiệt độ miệng
+- Dính
+- Lỏng
+= Khớp cắn.
+? Sáp bản nền loại I (mềm) dùng để:
++ Tạo dạng viền
+- Làm bản nền khí hậu nóng
+- Đúc mão
+- Ghi khớp cắn
+= Loại I.
+? Sáp bản nền loại II dùng trong:
++ Thời tiết bình thường
+- Khí hậu nóng
+- Khí hậu lạnh cực
+- Labo đúc
+= Loại II.
+? Sáp bản nền loại III (cứng) dùng ở:
++ Vùng khí hậu nóng, nhiệt đới
+- Vùng lạnh
+- Chỉ trong labo
+- Không dùng
+= Loại III.
+? Sáp inlay gồm các thành phần như:
++ Paraffin, ceresin, carnauba, sáp ong
+- Alginate, agar
+- PMMA, MMA
+- Oxit kẽm, eugenol
+= Sáp inlay.
+? Sáp tiện ích chứa:
++ Sáp ong, mỡ từ dầu mỏ và các sáp mềm
+- Carnauba nguyên chất
+- Bột kim loại
+- Thạch cao
+= Sáp tiện ích.
+? Sáp đúc có độ dính giúp:
++ Giữ cố định trên mẫu thạch cao
+- Dính vào răng bệnh nhân
+- Chảy ở 37°C
+- Tạo màu
+= Sáp đúc.
+? Sáp tạo mẫu sau đó được thay bằng:
++ Vật liệu bền hơn như hợp kim đúc, sứ ép, nhựa
+- Sáp khác
+- Alginate
+- Không thay
+= Tạo mẫu.
+? Mẫu sáp có thể được chế tác bằng các cách sau, TRỪ:
++ Trùng hợp hóa học với BPO
+- Tiện
+- Đúc
+- In 3D
+= Chế tác.
+? Sáp vi tinh thể dùng trong sáp nha khoa nhằm:
++ Điều chỉnh độ dẻo và khoảng nóng chảy
+- Tạo màu đỏ
+- Làm sáp giòn tuyệt đối
+- Tăng giãn nở
+= Vi tinh thể.
+? Dầu turpentine trong sáp là phụ gia nhóm:
++ Dầu
+- Chất béo
+- Nhựa tổng hợp
+- Màu
+= Phụ gia.
+@vd case
+? Kỹ thuật viên hoàn tất mẫu sáp mão chiều thứ Sáu, thứ Hai mới vô khuôn đúc. Mão đúc không khít. Nguyên nhân:
++ Giải phóng ứng suất dư làm mẫu sáp biến dạng theo thời gian
+- Sáp co do hút nước
+- Do hợp kim
+- Do bệnh nhân
+= Đúc sớm.
+? Kỹ thuật viên tháo mẫu sáp khỏi đai ngay sau khi tạo xong và để ngoài. Khuyến cáo:
++ Để mẫu trên đai vài giờ cho ổn định rồi đúc sớm
+- Tháo ngay, để vài ngày
+- Ngâm nước nóng
+- Hơ lửa thêm
+= Liên hệ lâm sàng.
+? Labo ở vùng nhiệt đới, nền hàm sáp bị chảy xệ khi để ngoài. Chọn sáp bản nền:
++ Loại III (cứng)
+- Loại I (mềm)
+- Sáp hiệu chỉnh
+- Sáp tiện ích
+= Khí hậu nóng.
+? Bác sĩ cần tạo viền khay mềm dẻo. Sáp bản nền phù hợp:
++ Loại I (mềm)
+- Loại III
+- Sáp dính
+- Sáp inlay cứng
+= Tạo viền.
+? Kỹ thuật viên cần giữ hai phần cầu cố định trước khi hàn. Dùng:
++ Sáp dính
+- Sáp tiện ích
+- Sáp hộp
+- Sáp hiệu chỉnh
+= Sticky wax.
+? Hàm nhựa bị gãy đôi, cần gắn tạm hai mảnh để đổ mẫu sửa. Dùng:
++ Sáp dính
+- Sáp ong nguyên chất
+- Sáp hiệu chỉnh
+- Alginate
+= Sáp dính.
+? Bác sĩ cần đắp thêm vào bờ khay đục lỗ quá ngắn và đệm khay tránh tổn thương niêm mạc. Dùng:
++ Sáp tiện ích
+- Sáp inlay
+- Sáp dính
+- Sáp đúc
+= Utility wax.
+? Đổ mẫu từ dấu hàm toàn bộ, cần tạo thành quanh dấu để thạch cao không tràn. Dùng:
++ Sáp hộp
+- Sáp dính
+- Sáp ghi khớp cắn
+- Sáp inlay
+= Boxing.
+? Kỹ thuật viên làm mẫu sáp khung hàm tháo lắp từng phần. Dùng:
++ Sáp đúc thiết kế sẵn
+- Sáp bản nền
+- Sáp hộp
+- Sáp hiệu chỉnh
+= Casting wax.
+? Lấy dấu ghi khớp cắn bằng sáp mềm, mẫu sau khi lấy ra bị cong. Nguyên nhân:
++ Sáp chảy ở nhiệt độ miệng, quá mềm, biến dạng khi lấy ra
+- Sáp quá cứng
+- Do thạch cao
+- Do bệnh nhân há miệng
+= Cần sáp cứng giòn.
+? Bác sĩ làm mềm sáp ghi khớp cắn bằng ngọn lửa, chỗ nóng chỗ nguội. Khuyến cáo:
++ Làm nóng đồng nhất trong nồi cách thủy có kiểm soát nhiệt
+- Hơ lửa mạnh hơn
+- Ngâm nước sôi lâu
+- Không cần làm mềm
+= Làm nóng đều.
+? Bệnh nhân hàm toàn bộ, bác sĩ muốn ghi thêm chi tiết mô mềm ở trạng thái chức năng. Dùng:
++ Sáp lấy dấu hiệu chỉnh
+- Sáp dính
+- Sáp hộp
+- Sáp inlay
+= Corrective wax.
+? Dấu sáp hiệu chỉnh bị biến dạng khi gửi labo. Nguyên nhân:
++ Sáp chảy 100% ở 37,5°C, dễ biến dạng khi lấy ra và vận chuyển
+- Sáp quá cứng
+- Hút nước
+- Do hạt nhôm
+= Hiệu chỉnh.
+? Mẫu sáp được hơ nóng, nguội nhiều lần trong khi điêu khắc. Hậu quả:
++ Thay đổi kích thước vì giãn nở không hồi phục đúng
+- Ổn định hơn
+- Không ảnh hưởng
+- Cứng hơn
+= Giãn nở nhiệt.
+? Kỹ thuật viên đổ sáp nóng chảy dày một lần vào khuôn rồi làm nguội nhanh. Nguy cơ:
++ Ứng suất dư lớn do lớp ngoài cứng trước lõi
+- Không có ứng suất
+- Sáp giòn tuyệt đối
+- Sáp đổi màu
+= Ứng suất.
+? Mẫu sáp có bọt khí bên trong. Ảnh hưởng:
++ Có thể biến dạng mẫu và khiếm khuyết vật đúc
+- Mẫu bền hơn
+- Không ảnh hưởng
+- Mẫu nhẹ nên tốt
+= Bọt khí.
+? Labo không theo hướng dẫn nhiệt độ thao tác của nhà sản xuất sáp. Nguy cơ:
++ Sai số kích thước khi đúc mất sáp
+- Không ảnh hưởng
+- Sáp rẻ hơn
+- Sáp đẹp hơn
+= Hướng dẫn nhiệt độ.
+? Sinh viên hỏi vì sao sáp khó giữ kích thước chính xác. Câu trả lời đúng:
++ Giãn nở nhiệt rất lớn và có ứng suất dư
+- Sáp hút nước mạnh
+- Sáp phản ứng hóa học
+- Sáp quá cứng
+= Bản chất sáp.
+? Cần sáp tạo mẫu cứng hơn, khoảng nóng chảy cao hơn cho mùa hè. Có thể tăng tỷ lệ:
++ Carnauba
+- Paraffin
+- Dầu
+- Sáp ong
+= Carnauba.
+? Cần sáp mềm hơn, chảy được ở nhiệt độ miệng. Thành phần phù hợp tăng:
++ Sáp ong
+- Carnauba
+- Nhựa tổng hợp cứng
+- Hạt kim loại
+= Sáp ong.
+? Bệnh nhân lo sáp nha khoa có độc. Giải thích:
++ Sáp không độc, không nguy cơ sinh học; chỉ lưu ý độ nóng
+- Sáp rất độc
+- Sáp gây dị ứng thường xuyên
+- Sáp phóng xạ
+= An toàn.
+? Kỹ thuật viên dùng sáp bản nền làm mẫu inlay. Nhận định:
++ Không phù hợp, nên dùng sáp inlay
+- Phù hợp nhất
+- Bắt buộc
+- Không khác biệt
+= Chọn đúng loại sáp.
+? Kỹ thuật viên dùng sáp tiện ích làm mẫu sáp mão. Nhận định:
++ Không phù hợp, sáp tiện ích quá mềm dính, dùng cho gia công
+- Tốt nhất
+- Bắt buộc
+- Không khác biệt
+= Sáp gia công.
+? Bác sĩ muốn ghi tương quan khớp cắn chính xác, ổn định khi gửi labo. Lựa chọn hiện đại:
++ Silicone hoặc polyether ghi khớp cắn
+- Sáp tiện ích
+- Sáp hiệu chỉnh
+- Sáp hộp
+= Thay thế sáp.
+? Mẫu sáp đặt ở nơi gần nguồn nhiệt trong labo. Nguy cơ:
++ Sáp chảy, biến dạng do gần khoảng nóng chảy
+- Sáp cứng hơn
+- Không ảnh hưởng
+- Đổi màu đẹp
+= Tính chảy.
+? Một khối sáp chịu vật nặng nhỏ ở nhiệt độ gần khoảng nóng chảy sẽ:
++ Biến dạng rất nhanh
+- Không thay đổi
+- Cứng lại
+- Nứt
+= Hình 2.
+? Ở nhiệt độ thấp, khối sáp chịu vật nặng nhỏ:
++ Hầu như không thay đổi
+- Chảy rất nhanh
+- Bốc hơi
+- Gãy ngay
+= Hình 2.
+? Kỹ thuật viên bảo quản mẫu sáp hoàn tất trong tủ 1 tuần. Hậu quả:
++ Biến dạng do bảo quản quá lâu, giải phóng ứng suất
+- Mẫu ổn định hơn
+- Mẫu cứng như kim loại
+- Không ảnh hưởng
+= Bảo quản.
+? Kỹ thuật viên làm mẫu inlay phức tạp, chọn sáp inlay có nhiều độ cứng. Lý do:
++ Mỗi độ cứng phù hợp kỹ thuật và ứng dụng đúc khác nhau
+- Chỉ để màu đẹp
+- Không có lý do
+- Sáp cứng hơn rẻ hơn
+= Sáp inlay.
+? Nền hàm tạm bằng sáp bản nền loại I bị biến dạng khi thử trong miệng ngày nóng. Thay bằng:
++ Sáp bản nền loại II hoặc III
+- Sáp hiệu chỉnh
+- Sáp ong nguyên chất
+- Sáp tiện ích
+= Chọn loại.
+? Sửa một khiếm khuyết nhỏ của mẫu sáp trước khi vô khuôn. Dùng:
++ Sáp tiện ích
+- Sáp hộp
+- Sáp dính giòn
+- Thạch cao
+= Sửa khiếm khuyết nhỏ.
+? Bác sĩ cầm sáp vừa hơ đưa ngay vào miệng bệnh nhân. Nguy cơ:
++ Bỏng niêm mạc
+- Dị ứng
+- Ngộ độc
+- Nhiễm trùng
+= Độ nóng.
+? Kỹ thuật viên cần biết sáp inlay đổi kích thước khi nguội từ nhiệt độ miệng xuống nhiệt độ phòng trong kỹ thuật trực tiếp. Hệ quả:
++ Mẫu co đáng kể, cần bù bằng giãn nở khuôn đúc
+- Mẫu nở ra
+- Không thay đổi
+- Mẫu cứng như sứ
+= Bù co.
+? Sinh viên nhầm sáp dính với sáp tiện ích. Phân biệt đúng:
++ Sáp dính cứng giòn khi nguội; sáp tiện ích dễ uốn, dính bề mặt khô
+- Hai loại giống nhau
+- Sáp dính mềm dẻo ở nhiệt độ phòng
+- Sáp tiện ích giòn
+= Phân biệt.
+? Kỹ thuật viên dùng paraffin nguyên chất làm mẫu sáp, mẫu quá mềm khó điêu khắc chi tiết. Cách cải thiện:
++ Dùng sáp inlay có thêm carnauba để cứng hơn
+- Thêm sáp ong để mềm hơn
+- Thêm dầu
+- Hơ nóng nhiều hơn
+= Phối hợp sáp.
+? Labo nhận mẫu sáp gửi qua bưu điện trong ngày nắng nóng. Lo ngại:
++ Mẫu sáp chảy, biến dạng do nhiệt độ cao
+- Mẫu cứng hơn
+- Không ảnh hưởng
+- Mẫu nhỏ đi do khô
+= Vận chuyển.
+@nc
+? Vì sao mẫu sáp đặt lâu trên đai vài giờ lại ổn định hơn nhưng để quá lâu lại không tốt?
++ Vài giờ đầu giải phóng bớt ứng suất trên đai; để lâu sau khi tháo thì biến dạng tiếp
+- Vì sáp hút nước
+- Vì đai làm sáp cứng
+- Không có lý do
+= Cân bằng.
+? Vì sao giãn nở nhiệt của sáp không hồi phục đúng khi làm lạnh?
++ Các thành phần chuyển trạng thái khác nhau, có ứng suất và sắp xếp lại phân tử
+- Vì sáp phản ứng hóa học
+- Vì sáp hút nước
+- Vì sáp là kim loại
+= Không tuyến tính.
+? Sáp ong được thêm vào sáp lấy dấu vì:
++ Giúp sáp chảy ở nhiệt độ miệng
+- Làm sáp cứng như carnauba
+- Tăng nhiệt độ chảy lên 90°C
+- Tạo màu đỏ
+= Sáp ong.
+? Sáp ghi khớp cắn cứng, giòn cần nhiệt độ nóng chảy cao và thời gian làm lạnh ngắn vì:
++ Nhanh cứng lại, không chảy ở nhiệt độ miệng, không biến dạng khi lấy ra
+- Để chảy tốt hơn trong miệng
+- Để dễ dính răng
+- Không liên quan
+= Khớp cắn.
+? Chuỗi hydrocarbon dài cho phép sáp:
++ Mềm dẻo ở nhiệt độ phòng
+- Giòn như sứ
+- Dẫn điện
+- Lỏng hoàn toàn
+= Chuỗi dài.
+? Vì sao vi tinh thể ít thay đổi thể tích khi hóa rắn hơn paraffin?
++ Tinh thể nhỏ, mạch phân nhánh, kết tinh ít co
+- Vì có nhiều nước
+- Vì là kim loại
+- Vì không kết tinh được
+= Vi tinh thể.
+? Ở khí hậu nóng, cần lưu ý khoảng nóng chảy vì:
++ Nhiệt độ môi trường gần khoảng chảy làm sáp mềm, biến dạng
+- Sáp cứng lại
+- Sáp đổi màu
+- Không cần lưu ý
+= Môi trường.
+? Mối liên hệ giữa giãn nở nhiệt sáp và kỹ thuật mất sáp:
++ Thay đổi kích thước mẫu sáp truyền sang vật đúc, gây sai số khít
+- Không liên quan
+- Chỉ ảnh hưởng màu
+- Làm hợp kim bền hơn
+= Lost-wax.
+? Sự khác biệt cơ bản giữa sáp và vật liệu đông bằng phản ứng hóa học:
++ Sáp thay đổi trạng thái thuận nghịch theo nhiệt, không phản ứng hóa học
+- Sáp đông bằng xúc tác
+- Sáp không chảy
+- Sáp có sản phẩm phụ
+= Nhiệt dẻo.
+? Vì sao sáp ghi khớp cắn chứa hạt nhôm hoặc đồng?
++ Tăng dẫn nhiệt, cứng nhanh và ổn định hơn
+- Để cản quang
+- Để tạo màu
+- Để dính răng
+= Hạt kim loại.
+? Tính chảy của sáp tăng khi:
++ Nhiệt độ tăng gần khoảng nóng chảy và thời gian chịu lực dài
+- Nhiệt độ giảm
+- Thời gian ngắn
+- Có hạt kim loại
+= Flow.
+? Nhựa tự nhiên (rosin, shellac) thêm vào sáp nhằm:
++ Điều chỉnh độ cứng, độ dính và tính chảy
+- Tạo mùi thơm
+- Làm sáp lỏng
+- Tăng giãn nở
+= Phụ gia.
+? Vì sao sáp dính phải cứng giòn khi nguội?
++ Để giữ cố định các phần mà không trượt, biến dạng, và gãy báo khi bị xê dịch
+- Để dễ uốn
+- Để chảy ở nhiệt độ miệng
+- Để làm khuôn đúc
+= Sáp dính.
+? Dấu sáp hiệu chỉnh khác dấu sáp ghi khớp cắn ở chỗ:
++ Hiệu chỉnh cần chảy ở nhiệt độ miệng; ghi khớp cắn cần cứng không chảy
+- Giống nhau
+- Hiệu chỉnh cứng giòn
+- Ghi khớp cắn chảy 100% ở 37,5°C
+= So sánh.
+? Ứng suất dư mắc kẹt trong mẫu sáp được giải phóng nhanh hơn khi:
++ Nhiệt độ bảo quản tăng
+- Bảo quản lạnh
+- Ngâm đá
+- Không bao giờ
+= Nhiệt độ bảo quản.
+? Biện pháp giảm ứng suất dư khi tạo mẫu sáp:
++ Làm mềm sáp đồng đều, thêm từng lớp, tránh làm nguội đột ngột
+- Đổ dày một lần, làm lạnh nhanh
+- Hơ lửa không đều
+- Bảo quản lâu
+= Kỹ thuật.
+? Vì sao sáp có thể bốc hơi khi đun quá cao?
++ Các thành phần nhẹ hóa hơi sau khi chảy lỏng
+- Vì sáp là nước
+- Vì sáp phân hủy thành kim loại
+- Không thể bốc hơi
+= Khoảng nóng chảy.
+? Trong kỹ thuật mất sáp, sáp lý tưởng cần:
++ Cháy sạch không để lại cặn khi nung khuôn
+- Để lại nhiều tro
+- Không cháy
+- Có hạt kim loại
+= Burnout.
+? So sánh carnauba và paraffin, phát biểu đúng:
++ Carnauba cứng hơn, chảy ở nhiệt độ cao hơn
+- Paraffin cứng hơn
+- Carnauba từ dầu mỏ
+- Paraffin từ thực vật
+= So sánh.
+? Mẹo nhớ "Paraffin – Petrol, Ong – Insect, Carnauba – Cây cọ" dùng để nhớ:
++ Nguồn gốc các loại sáp tự nhiên
+- Màu sáp
+- Nhiệt độ chảy
+- Ứng dụng sáp
+= Nguồn gốc.
+? Vì sao sáp inlay có thành phần phức tạp 5–6 loại sáp?
++ Phối hợp để có khoảng chảy, độ cứng, tính chảy phù hợp điêu khắc và đúc
+- Để rẻ
+- Để có màu
+- Không có lý do
+= Phối hợp.
+? Nếu sáp chảy ở nhiệt độ phòng thì:
++ Mẫu sáp rất khó kiểm soát, dễ biến dạng
+- Mẫu ổn định
+- Mẫu cứng hơn
+- Đúc chính xác hơn
+= Tính chảy.
+? Sáp chuyển từ que, tấm sang dạng in 3D hoặc tiện cho thấy:
++ Sáp vẫn được dùng trong quy trình kỹ thuật số làm mẫu đúc
+- Sáp đã lỗi thời
+- Sáp chỉ dùng tay
+- Sáp không đúc được
+= Hiện đại.
+? Vì sao lõi mẫu sáp bị ràng buộc khi nguội tạo ra ứng suất kéo nén mắc kẹt?
++ Lõi muốn co thêm nhưng lớp vỏ đã cứng giữ lại, tạo ứng suất dư
+- Lõi nở ra đẩy vỏ
+- Vỏ và lõi co bằng nhau
+- Không có ứng suất
+= Cơ chế.

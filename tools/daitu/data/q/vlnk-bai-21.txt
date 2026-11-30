@@ -1,0 +1,729 @@
+@cb
+? Bốn nhóm vật liệu dự phòng nha khoa chính là:
++ Bột đánh bóng, kem đánh răng, fluor, sealant
+- Composite, amalgam, GIC, sứ
+- Alginate, thạch cao, sáp, compound
+- Hợp kim, titan, zirconia, PMMA
+= 4 nhóm.
+? Bột đánh bóng nha chu được dùng trước khi bôi fluor nhằm:
++ Làm sạch để men dễ tiếp cận, phản ứng với fluor
+- Làm men cứng
+- Tạo màu
+- Thay thế fluor
+= Trước fluor.
+? Thành phần chính của bột đánh bóng nha chu là:
++ Chất mài mòn
+- Fluor
+- Hương liệu
+- Nước
+= Mài mòn.
+? Chất mài mòn làm sạch tốt nhất nhưng mài mòn nhiều nhất trong bột đánh bóng là:
++ Đá bọt (pumice) và thạch anh
+- Zirconium silicate
+- Perlite
+- NovaMin
+= Mài mạnh.
+? Đá trân châu (perlite) có đặc điểm:
++ Hạt nhỏ dần khi mài nhưng vẫn mài, bề mặt ngày càng nhẵn bóng
+- Mài mòn cao nhất
+- Không đánh bóng được
+- Tan trong nước
+= Perlite.
+? Bột đánh bóng thường mài ngà so với men:
++ Gấp 5–6 lần
+- Bằng nhau
+- Bằng một nửa
+- Gấp 100 lần
+= Ngà mềm.
+? Vật liệu dễ bị bột đánh bóng làm tổn hại do độ cứng thấp là:
++ Polyme (composite, nhựa nền hàm, răng nhựa)
+- Men răng
+- Sứ
+- Hợp kim Co-Cr
+= Polyme.
+? Chức năng của bột đánh bóng là loại bỏ:
++ Vết nhiễm màu ngoại sinh, mảng bám, mảnh vụn
+- Sâu răng
+- Vôi răng dưới nướu sâu
+- Men răng
+= Chức năng.
+? Tỷ lệ chất mài mòn trong kem đánh răng khoảng:
++ 20–40%
+- 1–2%
+- 70–90%
+- < 1%
+= Kem đánh răng.
+? Chất trị liệu trong kem đánh răng chiếm khoảng:
++ ≤ 5%
+- 20–40%
+- 50%
+- 0%
+= Trị liệu.
+? Chất mài mòn kem đánh răng phổ biến nhất hiện nay là:
++ Silicate (oxit silic)
+- Carbonate
+- Đá bọt thô
+- Thạch anh
+= Trơ hóa học.
+? Nhược điểm của carbonate trong kem đánh răng là:
++ Ion canxi giới hạn lượng fluor hòa tan
+- Quá đắt
+- Không làm sạch
+- Gây sâu
+= Carbonate.
+? Chất mài mòn phosphate (pyrophosphate) có ưu điểm:
++ Làm sạch và làm trắng tốt
+- Trơ hóa học tuyệt đối
+- Không mài mòn
+- Rẻ nhất
+= Phosphate.
+? Chất giữ ẩm trong kem đánh răng gồm:
++ Sorbitol, mannitol, glycerol, propylene glycol
+- Natri lauryl sulfate
+- Triclosan
+- Kali nitrate
+= Giữ ẩm.
+? Vì có chất giữ ẩm, kem đánh răng cần thêm:
++ Chất bảo quản
+- Đường
+- Thêm nước
+- Thêm đá bọt
+= Nấm mốc.
+? Chất kết dính trong kem đánh răng có vai trò:
++ Ngăn chất rắn lắng tách
+- Tạo bọt
+- Chống sâu
+- Tạo vị ngọt
+= Binder.
+? Chất tẩy rửa phổ biến trong kem đánh răng hiện nay là:
++ Natri lauryl sulfate (SLS)
+- Xà phòng
+- Cồn
+- Glycerin
+= SLS.
+? Chất tạo ngọt không bị vi khuẩn chuyển hóa tạo axit và thúc đẩy tái khoáng là:
++ Xylitol
+- Đường sucrose
+- Mật ong
+- Glucose
+= Xylitol.
+? Nồng độ fluor của kem đánh răng không kê toa là:
++ 1.000–1.500 ppm
+- 5.000 ppm
+- 12.300 ppm
+- 22.600 ppm
+= OTC.
+? Kem đánh răng kê toa có fluor khoảng:
++ 5.000 ppm
+- 1.000 ppm
+- 225 ppm
+- 50 ppm
+= PreviDent 5000.
+? NaF 0,22% trong kem tương ứng khoảng:
++ 1.100 ppm
+- 5.000 ppm
+- 225 ppm
+- 12.300 ppm
+= NaF.
+? MFP 0,76% trong kem tương ứng khoảng:
++ 1.000 ppm
+- 7.600 ppm
+- 100 ppm
+- 22.600 ppm
+= MFP.
+? Chất kháng khuẩn phổ rộng trong kem đánh răng là:
++ Triclosan
+- Kali nitrate
+- Sorbitol
+- Silica
+= Triclosan.
+? Kali nitrate giảm ê buốt nhờ:
++ Ion kali khử cực tế bào thần kinh
+- Bít ống ngà
+- Tái khoáng men
+- Diệt khuẩn
+= Thần kinh.
+? Thiếc florua và strontium clorua giảm ê buốt nhờ:
++ Bít kín ống ngà
+- Khử cực thần kinh
+- Làm trắng
+- Tạo bọt
+= Bít ống ngà.
+? Không nên dùng kem đánh răng để làm sạch:
++ Nền nhựa, răng nhựa hàm giả
+- Răng thật
+- Lưỡi
+- Men răng
+= Mài mòn nhựa.
+? Fluor tại chỗ thúc đẩy tái khoáng men dưới dạng:
++ Fluorhydroxyapatite
+- Hydroxyapatite thuần
+- Calcium carbonate
+- Calcium fluoride hoàn toàn
+= Cơ chế.
+? Fluor ức chế đường phân của vi khuẩn bằng cách cản trở enzyme:
++ Enolase
+- Amylase
+- Collagenase
+- MMP
+= Enolase.
+? Nồng độ fluor đã cản trở chuyển hóa vi khuẩn khoảng:
++ 50 ppm
+- 5.000 ppm
+- 1 ppm
+- 12.300 ppm
+= Ức chế.
+? Fluor liên kết trong mảng bám phân ly thành F⁻ khi:
++ pH giảm (axit hình thành)
+- pH tăng
+- Nhiệt độ giảm
+- Có đường
+= Phân ly.
+? Nồng độ fluor của gel APF là:
++ 1,23% (12.300 ppm)
+- 0,22% (1.100 ppm)
+- 5% (22.600 ppm)
+- 0,05% (225 ppm)
+= APF.
+? Gel APF có pH khoảng:
++ 3
+- 7
+- 10
+- 1
+= Axit.
+? Gel fluor thường có môi trường axit vì:
++ Men hấp thu fluor tốt hơn trong môi trường axit
+- Để vị chua
+- Để bảo quản
+- Không lý do
+= pH 3.
+? Thời gian giữ máng gel fluor thường là:
++ 4 phút
+- 30 giây
+- 30 phút
+- 2 giờ
+= Máng.
+? Sau bôi gel fluor, bệnh nhân không ăn, uống, súc miệng trong:
++ 30 phút
+- 5 phút
+- 24 giờ
+- 1 tuần
+= Kiêng.
+? Vecni fluor NaF 5% chứa khoảng:
++ 22.600 ppm fluor
+- 12.300 ppm
+- 1.000 ppm
+- 225 ppm
+= Vecni.
+? Vecni fluor được khuyến cáo cho:
++ Răng sữa của trẻ sơ sinh và trẻ mọc răng
+- Chỉ người già
+- Chỉ người lớn
+- Không dùng cho trẻ
+= Vecni.
+? Kỹ thuật Knutson là:
++ 4 lần bôi NaF cách nhau 1 tuần ở các tuổi 3, 7, 10, 13
+- Bôi mỗi ngày
+- Bôi 1 lần duy nhất
+- Súc miệng hằng tuần
+= Knutson.
+? Răng mới mọc nên bôi fluor trong:
++ 12 tháng đầu sau mọc
+- 10 năm sau mọc
+- Không cần
+- Trước khi mọc
+= Men đang trưởng thành.
+? Nước súc miệng NaF hằng ngày có nồng độ khoảng:
++ 200–225 ppm
+- 900 ppm
+- 12.300 ppm
+- 5.000 ppm
+= Súc hằng ngày.
+? Nước súc miệng fluor không kê toa không dùng cho:
++ Trẻ dưới 6 tuổi
+- Người lớn
+- Bệnh nhân chỉnh nha
+- Người khô miệng
+= Nguy cơ nuốt.
+? Liều fluor gây tử vong người lớn trung bình khoảng:
++ 4–5 g
+- 4–5 mg
+- 400 g
+- 0,4 mg
+= Liều chết.
+? Liều khả năng gây độc (PTD) của fluor là:
++ 5 mg/kg
+- 50 mg/kg
+- 0,5 mg/kg
+- 500 mg/kg
+= PTD.
+? Nuốt fluor ≥ 15 mg/kg cần:
++ Sơ cứu và chuyển cấp cứu bệnh viện ngay
+- Uống sữa ở nhà
+- Không cần xử trí
+- Súc miệng
+= Có thể tử vong.
+? Thuốc giải độc sơ cứu khi nuốt fluor < 5 mg/kg là:
++ Sản phẩm chứa canxi, nhôm, magie (sữa)
+- Nước muối
+- Nước chanh
+- Gây nôn bằng tay
+= Giải độc.
+? "3C" trong ngộ độc fluor nặng gồm:
++ Hôn mê, co giật, rối loạn nhịp tim
+- Cảm, cúm, ho
+- Chảy máu, choáng, co rút
+- Cười, khóc, cáu
+= 3C.
+? Lượng kem đánh răng cho trẻ từ răng đầu tiên đến 3 tuổi là:
++ Bằng hạt gạo
+- Bằng hạt đậu Hà Lan
+- Phủ kín bàn chải
+- Không dùng kem fluor
+= ADA.
+? Lượng kem đánh răng cho trẻ 3–6 tuổi là:
++ Bằng hạt đậu Hà Lan
+- Bằng hạt gạo
+- Đầy bàn chải
+- Không dùng
+= ADA.
+? Thời gian chải răng khuyến cáo:
++ 2 phút, 2 lần mỗi ngày
+- 30 giây, 1 lần mỗi ngày
+- 10 phút sau mỗi bữa
+- 5 phút mỗi tuần
+= Chải răng.
+? Lượng fluor tối ưu cho trẻ trên 6 tháng khoảng:
++ 0,05 mg/kg/ngày
+- 5 mg/kg/ngày
+- 0,5 g/ngày
+- 0 mg
+= HMD.
+? Sealant theo ADA là:
++ Vật liệu thâm nhập hố rãnh tạo rào cản vật lý trên mặt nhai
+- Chất tẩy trắng
+- Xi măng gắn mão
+- Thuốc sát khuẩn
+= Định nghĩa.
+? Fluor và kiểm soát mảng bám kém hiệu quả ở hố rãnh vì:
++ Cấu tạo giải phẫu hố rãnh sâu, khó làm sạch
+- Hố rãnh không có men
+- Fluor không vào miệng
+- Hố rãnh quá rộng
+= Lý do sealant.
+? Chất khơi mào sealant quang trùng hợp là:
++ Camphorquinone
+- Benzoyl peroxide
+- Amin bậc 3
+- Platin
+= CQ.
+? Bước sóng đèn quang trùng hợp sealant khoảng:
++ 400–500 nm
+- 200–300 nm
+- 700–800 nm
+- 1.000 nm
+= Ánh sáng xanh.
+? So sánh khả năng lưu giữ của sealant quang trùng hợp và hóa trùng hợp:
++ Ngang nhau
+- Quang trùng hợp kém hơn nhiều
+- Hóa trùng hợp kém hơn nhiều
+- Không so sánh được
+= Lưu giữ.
+? Sealant GIC được dùng nhiều trong:
++ ART và ITM ở trẻ nhỏ, nơi thiếu nha sĩ
+- Phục hình sứ
+- Chỉnh nha cố định
+- Nội nha
+= GIC.
+? Sealant phóng thích fluor có nhược điểm:
++ Lưu giữ kém hơn sealant nhựa sau 48 tháng
+- Không phóng thích fluor
+- Quá cứng
+- Gây sâu
+= Phóng thích fluor.
+? Sealant có màu có ưu điểm:
++ Dễ đặt chính xác, theo dõi lưu giữ
+- Thẩm mỹ nhất
+- Nhìn thấy sâu bên dưới
+- Không cần trùng hợp
+= Có màu.
+? Sealant trong suốt có ưu điểm:
++ Thẩm mỹ, nhìn thấy sâu răng bên dưới
+- Dễ theo dõi lưu giữ nhất
+- Không cần đèn
+- Phóng thích fluor nhiều
+= Trong suốt.
+? Chống chỉ định sealant khi:
++ Bệnh nhân không hợp tác giữ khô, hoặc có sâu hở rõ rệt
+- Răng mới mọc hoàn toàn
+- Tổn thương sớm hố rãnh
+- Nguy cơ sâu cao
+= Chống chỉ định.
+? Sealant được dùng ở cộng đồng:
++ Cả đã fluor hóa nước và chưa fluor hóa
+- Chỉ nơi chưa fluor hóa
+- Chỉ nơi đã fluor hóa
+- Không dùng ở cộng đồng
+= Chỉ định.
+@vd case
+? Bệnh nhân có miếng trám composite lớn và lộ ngà cổ răng, cần đánh bóng sau cạo vôi. Chọn bột:
++ Bột ít mài mòn, đánh nhẹ
+- Đá bọt thô
+- Thạch anh thô
+- Không cần đánh bóng
+= Liên hệ lâm sàng.
+? Bệnh nhân có vết dính thuốc lá cứng đầu trên men. Có thể chọn:
++ Bột đá bọt thô, chỉ dùng trên men
+- Không đánh bóng được
+- Kem đánh răng trẻ em
+- Sealant
+= Vết dính cứng.
+? Bệnh nhân bị mòn cổ răng hình chêm do chải răng mạnh. Lời khuyên:
++ Chải nhẹ, bàn chải mềm, kem ít mài mòn
+- Chải mạnh hơn
+- Dùng kem nhiều đá bọt
+- Chải ngang lực mạnh
+= Mòn cổ răng.
+? Bệnh nhân ê buốt ngà, muốn kem giúp giảm nhanh qua cơ chế thần kinh. Chọn kem có:
++ Kali nitrate
+- Triclosan
+- Xylitol
+- SLS
+= Kali.
+? Bệnh nhân ê buốt ngà và viêm nướu, muốn một hoạt chất vừa bít ống ngà vừa kháng khuẩn. Chọn:
++ Thiếc florua (SnF₂)
+- Kali nitrate
+- Sorbitol
+- Calcium carbonate
+= SnF₂.
+? Người cao tuổi tụt nướu, sâu chân răng nhiều. Kem đánh răng phù hợp:
++ Kem fluor kê toa 5.000 ppm
+- Kem không fluor
+- Kem trẻ em 500 ppm
+- Bột đá bọt
+= Sâu chân răng.
+? Bệnh nhân xạ trị vùng đầu cổ, khô miệng. Biện pháp fluor tại nhà:
++ Nước súc miệng fluor hằng ngày hoặc gel qua máng
+- Không dùng fluor
+- Chỉ đánh răng không kem
+- Súc nước muối
+= Chỉ định.
+? Bệnh nhân mang mắc cài chỉnh nha, có nguy cơ đốm trắng. Biện pháp dự phòng tốt:
++ Vecni fluor định kỳ và nước súc miệng fluor
+- Ngưng đánh răng
+- Kem không fluor
+- Đá bọt mỗi ngày
+= Chỉnh nha.
+? Trẻ 2 tuổi bắt đầu chải răng. Lời khuyên dùng kem:
++ Kem có fluor lượng bằng hạt gạo, phụ huynh giám sát
+- Không dùng fluor
+- Lượng bằng hạt đậu
+- Đầy bàn chải
+= ADA.
+? Trẻ 5 tuổi, mẹ dùng kem phủ kín bàn chải. Nhận xét:
++ Nên giảm còn lượng bằng hạt đậu Hà Lan, giám sát nhổ
+- Đúng như khuyến cáo
+- Nên dùng nhiều hơn
+- Không dùng kem fluor
+= Lượng kem.
+? Trẻ 10 kg nuốt một lượng fluor tính ra 30 mg. Xử trí:
++ < 5 mg/kg (3 mg/kg): cho uống sữa, theo dõi
+- Cấp cứu ngay vì tử vong chắc chắn
+- Không cần làm gì
+- Gây nôn bằng muối
+= 30/10 = 3 mg/kg.
+? Trẻ 20 kg nuốt khoảng 150 mg fluor. Xử trí:
++ > 5 mg/kg: sơ cứu và theo dõi tại bệnh viện
+- Chỉ uống nước
+- Không cần làm gì
+- Cho ăn kẹo
+= 7,5 mg/kg.
+? Trẻ 10 kg nuốt khoảng 200 mg fluor. Xử trí:
++ ≥ 15 mg/kg: sơ cứu, chuyển cấp cứu ngay
+- Uống sữa ở nhà
+- Theo dõi tại nhà
+- Không nguy hiểm
+= 20 mg/kg.
+? Trẻ ngộ độc fluor có co cứng cơ. Cơ chế:
++ Fluor liên kết canxi gây hạ canxi máu
+- Tăng canxi máu
+- Thiếu đường
+- Dị ứng
+= Hạ canxi.
+? Bác sĩ bôi gel APF cho bệnh nhân trẻ, đổ đầy máng. Nguy cơ:
++ Trẻ nuốt nhiều fluor; nên dùng lượng vừa đủ
+- Hiệu quả tốt hơn
+- Không có nguy cơ
+- Răng trắng hơn
+= Lượng gel.
+? Bệnh nhân vừa bôi gel fluor xong muốn uống nước ngay. Lời khuyên:
++ Chờ 30 phút
+- Uống ngay được
+- Chờ 24 giờ
+- Súc miệng ngay
+= Kiêng 30 phút.
+? Trẻ 18 tháng nguy cơ sâu răng cao. Biện pháp fluor tại phòng khám phù hợp:
++ Vecni fluor
+- Gel APF máng 4 phút
+- Nước súc miệng
+- Viên ngậm fluor
+= Trẻ nhỏ.
+? Sau bôi vecni fluor, phụ huynh hỏi về đánh răng. Hướng dẫn:
++ Không đánh răng đến sáng hôm sau, tránh đồ ăn cứng
+- Đánh răng ngay
+- Súc miệng ngay
+- Không ăn 3 ngày
+= Vecni.
+? Bệnh nhân lo vecni làm răng vàng. Giải thích:
++ Có thể ố vàng tạm thời khoảng 24 giờ
+- Vàng vĩnh viễn
+- Không bao giờ đổi màu
+- Răng sẽ đen
+= Vecni.
+? Bệnh nhân dị ứng nhựa thông. Lưu ý khi chọn vecni fluor:
++ Có thể quá mẫn với nhựa thông trong vecni, cân nhắc thay thế
+- Không liên quan
+- Dùng liều cao hơn
+- Vecni không có nhựa thông
+= Quá mẫn.
+? Bệnh nhân có sâu răng đang hoạt động nhiều. Lịch bôi fluor:
++ Loạt đầu 4 lần trong 2–4 tuần, sau đó mỗi 3–12 tháng
+- 1 lần mỗi 5 năm
+- Không bôi
+- Mỗi ngày tại phòng khám suốt đời
+= Tần suất.
+? Trẻ 7 tuổi, răng 6 mới mọc hoàn toàn, rãnh sâu, chưa sâu. Răng 6 bên kia đã sâu. Chỉ định:
++ Trám bít hố rãnh (sealant)
+- Không làm gì
+- Trám amalgam
+- Nhổ răng
+= Chỉ định sealant.
+? Răng 6 mọc chưa hết, nướu còn phủ một phần mặt nhai. Sealant:
++ Chưa nên vì khó cách ly, hố chưa mọc hoàn toàn
+- Đặt ngay
+- Bắt buộc
+- Thay bằng mão
+= Chỉ định.
+? Trẻ không hợp tác, không giữ khô được, cần bít hố rãnh. Lựa chọn:
++ Sealant GIC (ít nhạy ẩm)
+- Sealant nhựa quang trùng hợp bắt buộc
+- Không làm gì
+- Mão kim loại
+= GIC.
+? Răng có lỗ sâu hở rõ rệt ở mặt nhai. Có đặt sealant không?
++ Không, cần điều trị phục hồi
+- Có, sealant chữa sâu hở
+- Có, dùng sealant màu
+- Có, sealant phóng thích fluor
+= Chống chỉ định.
+? Người lớn dùng methamphetamine, khô miệng, nhiều sâu răng. Sealant:
++ Có chỉ định vì nguy cơ sâu cao
+- Chống chỉ định tuyệt đối
+- Chỉ dùng cho trẻ
+- Không có ích
+= Người lớn nguy cơ cao.
+? Bác sĩ muốn kiểm tra sealant còn giữ không ở lần tái khám. Chọn loại:
++ Sealant có màu
+- Sealant trong suốt
+- Không dùng sealant
+- Sealant hóa trùng hợp
+= Theo dõi.
+? Chiếu đèn sealant, trợ thủ nhìn trực tiếp ánh sáng xanh. Khuyến cáo:
++ Dùng kính lọc bảo vệ mắt
+- Không cần bảo vệ
+- Nhìn kỹ để kiểm tra
+- Tắt đèn phòng
+= An toàn mắt.
+? Sealant hóa trùng hợp đã trộn xong nhưng bệnh nhân nhiễm nước bọt. Xử trí:
++ Làm lại cách ly, trộn lại sealant mới
+- Dùng tiếp hỗn hợp cũ
+- Chiếu đèn
+- Bỏ qua
+= Hóa trùng hợp.
+? Bệnh nhân có răng nhựa hàm giả, dùng kem đánh răng chải hàm mỗi ngày. Sau 1 năm răng nhựa mờ, nhám. Giải thích:
++ Kem đánh răng mài mòn nhựa độ cứng thấp
+- Do fluor
+- Do nước bọt
+- Do hàm quá cũ tự nhiên
+= Không dùng kem cho nhựa.
+? Bác sĩ đánh bóng quanh mão composite bằng đá bọt thô. Hậu quả:
++ Tăng độ nhám, tổn hại bờ phục hồi
+- Bóng đẹp hơn
+- Không ảnh hưởng
+- Composite cứng hơn
+= Polyme dễ mòn.
+? Trẻ 4 tuổi muốn dùng nước súc miệng fluor của bố mẹ. Lời khuyên:
++ Không dùng cho trẻ dưới 6 tuổi vì nguy cơ nuốt
+- Dùng hằng ngày tốt
+- Dùng gấp đôi liều
+- Pha loãng rồi uống
+= Cảnh báo.
+? Bệnh nhân hỏi có nên chọn kem chứa carbonate hay silica để fluor hiệu quả nhất. Gợi ý:
++ Kem silica vì trơ, không giới hạn fluor hòa tan
+- Carbonate vì giàu canxi tốt hơn
+- Không quan trọng
+- Đá bọt
+= Tương thích fluor.
+? Bệnh nhân mang hàm tháo lắp bán phần, nguy cơ sâu răng trụ. Biện pháp tại nhà:
++ Nước súc miệng fluor hằng ngày và vệ sinh tốt
+- Không dùng fluor
+- Đánh hàm bằng đá bọt
+- Bôi sealant toàn bộ răng
+= Chỉ định súc miệng.
+? Trẻ có miếng trám xoang I amalgam nhỏ, còn hố rãnh sâu xung quanh. Gợi ý:
++ Bơm sealant phủ hố rãnh còn lại và bờ miếng trám
+- Thay bằng mão
+- Không làm gì
+- Trám lại toàn bộ
+= Sealant phối hợp.
+? Răng có miếng trám mặt nhai lớn, bác sĩ định đặt sealant. Nhận định:
++ Chống chỉ định, sealant không có ích ở đây
+- Chỉ định tốt nhất
+- Bắt buộc
+- Dùng sealant màu
+= Chống chỉ định.
+@nc
+? Vì sao silicate phổ biến nhất trong kem đánh răng hiện nay?
++ Trơ hóa học, không phản ứng với fluor và thành phần khác
+- Mài mòn mạnh nhất
+- Rẻ nhất
+- Tạo màu đẹp
+= Silica.
+? Vì sao kem chứa carbonate có thể giảm hiệu quả fluor?
++ Ca²⁺ kết hợp F⁻ tạo CaF₂ không tan, giảm fluor hòa tan
+- Carbonate phân hủy fluor
+- Carbonate tạo axit
+- Không ảnh hưởng
+= Tương kỵ.
+? Vì sao fluor tích tụ trong mảng bám có lợi khi pH giảm?
++ Phân ly F⁻ đúng lúc axit tăng, ức chế vi khuẩn và hỗ trợ tái khoáng
+- Làm pH giảm thêm
+- Nuôi vi khuẩn
+- Không có lợi
+= Hồ chứa fluor.
+? Vecni ít gây nhiễm fluor răng ở trẻ < 6 tuổi vì:
++ Lượng nhỏ, bám dính, bệnh nhân nuốt ít hơn gel
+- Không chứa fluor
+- Nồng độ thấp hơn kem
+- Được rửa ngay
+= An toàn.
+? Người lớn bôi vecni không nên uống rượu 4 giờ đầu vì:
++ Cồn làm tan vecni
+- Cồn tăng độc fluor
+- Cồn làm răng vàng
+- Không có lý do
+= Vecni.
+? Vì sao men răng mới mọc hấp thu fluor tốt nhất?
++ Men còn đang trưởng thành sau mọc, xốp hơn
+- Vì men cứng nhất
+- Vì không có mảng bám
+- Vì đã có fluor tối đa
+= 12 tháng đầu.
+? Tăng kali máu trong ngộ độc fluor gây nguy hiểm vì:
++ Độc cho tim, gây rối loạn nhịp
+- Gây sâu răng
+- Gây bỏng da
+- Làm hạ đường huyết
+= Cơ chế.
+? Muối fluor đặc tiếp xúc niêm mạc ẩm gây bỏng vì:
++ Tạo axit flohydric
+- Tạo kiềm mạnh
+- Tạo nhiệt
+- Tạo CO₂
+= HF.
+? Buồn nôn, nôn ở ngộ độc fluor do:
++ Axit flohydric hình thành trong dạ dày
+- Hạ đường huyết
+- Dị ứng
+- Tăng canxi
+= Triệu chứng.
+? Trẻ 15 kg chải răng 2 lần/ngày lượng hạt gạo, nếu nuốt hết thì liều fluor khoảng:
++ 0,013 mg/kg, dưới ngưỡng khuyến cáo
+- 5 mg/kg
+- 15 mg/kg
+- 1 mg/kg
+= An toàn.
+? Vì sao sealant quang trùng hợp có bề mặt mịn hơn và bền nén tốt hơn?
++ Không trộn nên không lẫn khí
+- Có nhiều hạt độn hơn
+- Vì dùng BPO
+- Vì chiếu đèn làm cứng bề mặt
+= Quang trùng hợp.
+? Sau chiếu đèn, sealant vẫn tiếp tục trùng hợp chậm trong:
++ 24 giờ
+- 1 giây
+- 1 năm
+- Không tiếp tục
+= Post-cure.
+? Bơm sealant vào miếng trám xoang I bảo tồn nhằm:
++ Cải thiện bờ và bít các hố rãnh còn lại
+- Thay thế miếng trám
+- Làm trắng
+- Tăng độ cứng
+= Chỉ định.
+? Hố rãnh có thể sâu hơn biểu hiện lâm sàng. Để phát hiện cần:
++ Phóng đại và làm khô răng
+- Chỉ nhìn bằng mắt thường lúc ướt
+- Chỉ dùng thám trâm ấn mạnh
+- Không cần kiểm tra
+= Chẩn đoán.
+? Vì sao súc miệng fluor hằng ngày tốt hơn hằng tuần?
++ Tiếp xúc fluor thường xuyên, duy trì nồng độ thấp liên tục
+- Vì nồng độ cao hơn
+- Vì súc ít hơn
+- Không khác biệt
+= Tần suất.
+? Nước súc miệng fluor có lợi cộng thêm ở cộng đồng đã fluor hóa nước nghĩa là:
++ Vẫn giảm sâu thêm dù đã có fluor toàn thân
+- Không có lợi thêm
+- Gây ngộ độc
+- Thay thế hoàn toàn fluor nước
+= Cộng thêm.
+? Bôi gel 4 phút hiệu quả hơn 1 phút vì:
++ Thời gian tiếp xúc dài hơn cho men hấp thu fluor
+- Gel 1 phút không có fluor
+- 4 phút làm men mềm
+- Không có khác biệt
+= Thời gian.
+? Sealant phóng thích fluor không phải nguồn fluor lâu dài vì:
++ Lượng phóng thích giảm nhanh theo thời gian
+- Không có fluor
+- Tăng dần mãi
+- Fluor bị khóa vĩnh viễn
+= Phóng thích.
+? Sealant có thành phần dán có ưu điểm:
++ Giảm vi lậu khi nhiễm nước bọt
+- Rẻ hơn
+- Nhanh hơn
+- Không cần xoi mòn
+= Dán.
+? Một số sealant đổi màu khi trùng hợp nhằm:
++ Báo hiệu đã trùng hợp
+- Tăng bền
+- Phóng thích fluor
+- Thẩm mỹ hơn
+= Đổi màu.
+? Vì sao xylitol có lợi hơn sorbitol về phòng sâu?
++ Không bị vi khuẩn chuyển hóa tạo axit, còn thúc đẩy tái khoáng
+- Ngọt hơn
+- Rẻ hơn
+- Làm kem đặc hơn
+= Xylitol.
+? Tinh dầu thymol, bạc hà trong kem ngoài tạo hương còn có:
++ Hiệu ứng kháng khuẩn
+- Tác dụng chống ê buốt
+- Tác dụng mài mòn
+- Tác dụng tẩy trắng mạnh
+= Tinh dầu.
+? Vì sao xà phòng được thay bằng SLS?
++ SLS ổn định, hoạt động pH trung tính, ít kích ứng, vị dễ che
+- Xà phòng rẻ hơn
+- SLS mài mòn mạnh
+- Xà phòng chống sâu
+= SLS.
+? Triclosan kết hợp kẽm citrate nhằm:
++ Giảm sản xuất axit của vi khuẩn
+- Tẩy trắng
+- Giảm ê buốt
+- Tạo bọt
+= Kết hợp.

@@ -1,0 +1,43 @@
+@nc
+? Răng bị nhiễm màu do tetracycline khi còn nhỏ thuộc loại:
++ Intrinsic stain
+- Extrinsic stain
+- Root caries
+- Decalcification
+= Nhiễm màu nội sinh.
+? Răng ố vàng do cà phê, trà, thuốc lá thuộc loại:
++ Extrinsic stain
+- Intrinsic stain
+- Pulp necrosis
+- Periapical lesion
+= Nhiễm màu ngoại sinh.
+? "A digital colorimeter showed better agreement than a visual shade guide." Kết luận:
++ Máy đo màu kỹ thuật số cho kết quả nhất quán hơn bảng so màu bằng mắt
+- Bảng so màu luôn chính xác hơn
+- Không dùng được máy đo màu
+- Máy đo màu dùng để điều trị tủy
+= Đọc hiểu kết quả so sánh.
+? Trình tự điều trị khi viêm tủy không hồi phục là:
++ Root canal treatment → root canal filling → restoration (crown)
+- Tooth whitening → extraction → crown
+- Crown → root canal treatment → pulpitis
+- Extraction → root canal filling → whitening
+= Điều trị tủy, trám bít, phục hồi.
+? Hình ảnh thấu quang quanh chóp răng trên phim X-quang thường gọi là:
++ Periapical lesion
+- Intrinsic stain
+- Shade guide
+- Composite resin
+= Tổn thương quanh chóp.
+? Bệnh nhân mất toàn bộ răng được mô tả là:
++ Edentulous
+- Decalcification
+- Esthetic dentistry
+- Incisal third
+= Edentulous.
+? Đốm trắng quanh mắc cài sau tháo chỉnh nha thường do:
++ Decalcification
+- Intrinsic stain do tetracycline
+- Pulp necrosis
+- Edentulous
+= Mất khoáng do mảng bám.

@@ -1,0 +1,741 @@
+@cb
+? Hợp kim được định nghĩa là:
++ Vật liệu có tính kim loại, gồm hai hay nhiều nguyên tố, ít nhất một là kim loại
+- Kim loại nguyên chất đã đánh bóng
+- Hỗn hợp polyme và sứ
+- Vật liệu chỉ gồm phi kim
+= Định nghĩa hợp kim.
+? Thép không gỉ chống ăn mòn nhờ lớp:
++ Oxit crom (Cr₂O₃)
+- Oxit sắt
+- Oxit vàng
+- Carbon tự do
+= Thêm crom.
+? Kim loại nào sau đây được dùng ở dạng gần nguyên chất trong nha khoa?
++ Titan thương mại nguyên chất (CP-Ti)
+- Thép không gỉ
+- Amalgam
+- Hợp kim Co-Cr
+= Vàng lá, CP-Ti, côn bạc.
+? Hợp kim quý (HKQ) có thành phần:
++ ≥ 40% vàng và ≥ 60% kim loại quý theo trọng lượng
+- ≥ 25% kim loại quý
+- < 25% kim loại quý
+- 100% vàng
+= Hợp kim quý.
+? Hợp kim bán quý chủ yếu là hợp kim nền:
++ Palladium, kim loại quý ≥ 25%
+- Niken – crom
+- Coban – crom
+- Sắt – carbon
+= Bán quý.
+? Hợp kim thường có kim loại quý:
++ Dưới 25%
+- Trên 60%
+- Trên 40% vàng
+- 100%
+= Ni-Cr, Co-Cr, Ti.
+? Loại CP-Ti dùng nhiều nhất là:
++ Loại 2
+- Loại 1
+- Loại 3
+- Loại 4
+= Dễ tạo dạng, ≥ 275 MPa.
+? Kim loại quý gồm:
++ Vàng, platin, palladium, iridi, osmi, rhodium, ruteni
+- Bạc, đồng, kẽm
+- Niken, coban, crom
+- Sắt, titan, nhôm
+= Bạc không phải kim loại quý.
+? Kim loại quý nguyên chất có nhược điểm:
++ Quá mềm để đúc phục hình chịu lực
+- Dễ ăn mòn
+- Quá giòn
+- Từ tính mạnh
+= Phải hợp kim hóa.
+? Để hợp kim quý liên kết với sứ, cần thêm nguyên tố tạo oxit như:
++ Sắt, thiếc, indium
+- Vàng, platin
+- Bạc, đồng
+- Iridi, ruteni
+= Lớp oxit liên kết sứ.
+? Độ bền gãy (KIC) của kim loại so với sứ:
++ Cao hơn nhiều (25–60 so với 0,75–12 MPa·m1/2)
+- Thấp hơn
+- Bằng nhau
+- Không đo được
+= Kim loại hấp thụ năng lượng.
+? Hợp kim palladium có màu vàng là:
++ Pd-In
+- Pd-Ag
+- Pd-Cu
+- Pd-Ga
+= Pd-In màu vàng.
+? Nguyên tố thêm vào để thụ động hóa bề mặt hợp kim thường là:
++ Crom
+- Đồng
+- Kẽm
+- Bạc
+= Lớp oxit crom.
+? Liên kết kim loại có đặc điểm:
++ Đám mây điện tử tự do, liên kết không định hướng
+- Liên kết cộng hóa trị định hướng
+- Liên kết ion cố định
+- Liên kết hydro
+= Electron tự do.
+? Electron tự do trong kim loại giải thích tính chất:
++ Dẫn nhiệt, dẫn điện, độ bóng, tính dẻo
+- Giòn và trong suốt
+- Cách điện
+- Không biến dạng
+= Liên kết kim loại.
+? Sứ vỡ giòn vì:
++ Liên kết định hướng, lớp nguyên tử không trượt lên nhau được
+- Có đám mây điện tử
+- Liên kết kim loại
+- Quá dẻo
+= Liên kết cộng hóa trị, ion.
+? Cách phân loại hợp kim dùng nhiều nhất trong nha khoa là theo:
++ Tính quý
+- Màu sắc
+- Trọng lượng riêng
+- Nước sản xuất
+= Quý, bán quý, titan, thường.
+? Dung dịch rắn là:
++ Nguyên tử hai kim loại hòa tan hoàn toàn trong cùng mạng tinh thể, một pha
+- Hỗn hợp nhiều pha không hòa tan
+- Hợp chất kim loại trung gian
+- Kim loại lỏng
+= Phần lớn hợp kim vàng.
+? Vai trò chính của palladium trong hợp kim là:
++ Tăng độ bền, độ cứng, làm trắng hợp kim
+- Làm đỏ hợp kim
+- Giảm nhiệt độ nóng chảy mạnh
+- Tạo từ tính
+= Pd.
+? Vai trò của đồng trong hợp kim Au-Ag-Cu là:
++ Gia bền và làm đỏ hợp kim
+- Làm trắng
+- Mịn hóa hạt
+- Hút oxy
+= Cu.
+? Vai trò của bạc trong hợp kim Au-Ag-Cu là:
++ Bù màu đỏ của đồng
+- Làm đỏ thêm
+- Tạo oxit liên kết sứ chính
+- Mịn hóa hạt
+= Ag.
+? Nguyên tố có vai trò chất hút oxy, giảm xốp khí khi đúc là:
++ Kẽm
+- Vàng
+- Iridi
+- Platin
+= Zn.
+? Nguyên tố mịn hóa hạt với lượng rất nhỏ là:
++ Iridi, rheni, ruteni
+- Đồng, bạc
+- Kẽm, gallium
+- Sắt, thiếc
+= Ir, Re, Ru.
+? Coban được thêm vào hợp kim Pd thay đồng nhằm:
++ Tránh đổi màu sứ
+- Làm đỏ hợp kim
+- Giảm độ cứng
+- Tăng từ tính
+= Co thay Cu.
+? Trên đường cong nhiệt độ – thời gian, đoạn "bình nguyên" BC biểu thị:
++ Nhiệt độ cứng hóa không đổi, lỏng và rắn cùng tồn tại
+- Kim loại đã rắn hoàn toàn
+- Kim loại lỏng siêu mát
+- Kim loại sôi
+= Tf.
+? Hiện tượng siêu mát (A → B') là:
++ Kim loại lỏng ở dưới nhiệt độ đông đặc mà chưa đông
+- Kim loại rắn nóng lên
+- Kim loại bay hơi
+- Kim loại bị ăn mòn
+= Supercooling.
+? Nhiệt độ tăng trở lại từ B' đến B do:
++ Nhiệt tiềm tàng cứng hóa được giải phóng
+- Lò đúc nóng lên
+- Ma sát
+- Phản ứng oxy hóa
+= Latent heat.
+? Phôi kết tinh nhỏ hơn bán kính tới hạn rc sẽ:
++ Không ổn định, tự tan
+- Phát triển thành hạt
+- Thành pha eutectic
+- Thành siêu mạng
+= rc.
+? Làm mát càng nhanh thì:
++ Càng nhiều nhân, hạt càng mịn
+- Càng ít nhân, hạt to
+- Không ảnh hưởng hạt
+- Hạt tan hết
+= rc nhỏ.
+? Tạo nhân không đồng nhất xảy ra ở:
++ Tạp chất hoặc thành khuôn
+- Khắp khối lỏng ngẫu nhiên
+- Chỉ ở trung tâm
+- Không bao giờ
+= Khuôn bẩn tạo nhân bất thường.
+? Cấu trúc tinh thể không mong muốn vì dễ khởi phát nứt gãy là:
++ Cấu trúc phân nhánh (dendrite)
+- Đa tinh thể cân bằng
+- Hạt mịn đồng nhất
+- Siêu mạng định hướng
+= Vùng gian nhánh.
+? Hợp kim quý và bán quý thường cứng hóa với cấu trúc:
++ Đa tinh thể cân bằng (hạt 10–20 µm)
+- Phân nhánh thô
+- Vô định hình
+- Đơn tinh thể
+= Hạt cân bằng.
+? "Vết xé nóng" là:
++ Nứt vi thể ở vùng mỏng khi không đủ dày chống ứng suất cứng hóa
+- Bỏng tay khi đúc
+- Đổi màu do nhiệt
+- Rão ở nhiệt độ miệng
+= Hot tear.
+? Tương quan Hall-Petch cho biết độ bền yield:
++ Tỷ lệ nghịch với căn bậc hai kích thước hạt
+- Tỷ lệ thuận với kích thước hạt
+- Không liên quan kích thước hạt
+- Tỷ lệ với màu
+= Hạt mịn bền hơn.
+? Hợp kim đông đặc trong khoảng nhiệt độ từ:
++ Liquidus đến solidus
+- 0°C đến 100°C
+- Nhiệt độ phòng đến nhiệt độ miệng
+- Một điểm duy nhất như kim loại nguyên chất
+= Khoảng liquidus – solidus.
+? Hợp kim Ni-Cr-Mo-Be chứa 1,8% Be theo trọng lượng nhưng chiếm khoảng bao nhiêu % nguyên tử?
++ 11%
+- 1,8%
+- 0,5%
+- 50%
+= % trọng lượng ≠ % nguyên tử.
+? Dung dịch rắn thay thế là khi nguyên tử chất tan:
++ Thay chỗ nguyên tử dung môi trong mạng
+- Nằm giữa các nguyên tử dung môi
+- Không vào mạng
+- Tạo hợp chất cố định
+= Ag thay Pd.
+? Ví dụ dung dịch rắn xen kẽ là:
++ Carbon trong sắt (thép)
+- Bạc trong palladium
+- Đồng trong vàng
+- Thiếc trong bạc
+= Nguyên tử rất nhỏ.
+? Siêu mạng lưới AuCu₃ có đặc điểm:
++ Au ở các góc, Cu ở tâm các mặt, sắp xếp định hướng
+- Ngẫu nhiên hoàn toàn
+- Không có đồng
+- Vô định hình
+= Superlattice.
+? Điều kiện kích thước nguyên tử để tạo dung dịch rắn thuận lợi là chênh lệch:
++ Dưới 15%
+- Trên 50%
+- Đúng 30%
+- Không quan trọng
+= < 15%.
+? Ái lực hóa học cao giữa hai kim loại có xu hướng tạo:
++ Hợp chất kim loại trung gian
+- Dung dịch rắn liên tục
+- Kim loại nguyên chất
+- Phi kim
+= Intermetallic.
+? Pha quan trọng trong amalgam tạo thành khi Sn tăng trong hệ Ag-Sn là:
++ Ag₃Sn
+- AuCu₃
+- Cr₂O₃
+- Ag-Cu eutectic
+= Ag₃Sn.
+? Dung dịch rắn làm tăng độ bền vì:
++ Nguyên tử chất tan làm biến dạng mạng, cản trở lệch mạng
+- Làm giảm số nguyên tử
+- Tạo khe hở
+- Làm hạt to
+= Gia bền dung dịch rắn.
+? Thêm bao nhiêu đồng vào vàng là đủ bền cho inlay, onlay?
++ 5%
+- 50%
+- 0,05%
+- 95%
+= 5% Cu.
+? Sơ đồ pha cân bằng cho biết:
++ Các pha có mặt theo thành phần và nhiệt độ
+- Màu hợp kim
+- Giá hợp kim
+- Độ cản quang
+= Dự đoán vi cấu trúc.
+? Đường phân cách vùng lỏng và vùng lỏng + rắn là:
++ Liquidus
+- Solidus
+- Eutectic
+- Trục trung hòa
+= Liquidus.
+? Tinh thể rắn đầu tiên khi làm nguội hợp kim 65% Pd – 35% Ag có thành phần:
++ Giàu Pd hơn hợp kim ban đầu (~77% Pd)
+- Giàu Ag hơn
+- Đúng 65% Pd
+- 100% Ag
+= Phần lỏng cuối giàu Ag.
+? Công cụ tính tỷ lệ pha ở một nhiệt độ trên sơ đồ pha là:
++ Luật đòn bẩy (lever rule)
+- Định luật Hooke
+- Tương quan Hall-Petch
+- Hệ Munsell
+= Lever rule.
+? Hiện tượng tạo lõi (coring) xảy ra khi:
++ Làm lạnh nhanh, không đủ thời gian khuếch tán
+- Làm lạnh rất chậm
+- Kim loại nguyên chất
+- Đánh bóng bề mặt
+= Coring.
+? Khắc phục tạo lõi bằng:
++ Xử lý nhiệt đồng nhất gần solidus nhiều giờ
+- Làm lạnh nhanh hơn
+- Đánh bóng
+- Mạ vàng
+= Homogenization.
+? Thành phần eutectic có đặc điểm:
++ Nhiệt độ nóng chảy thấp nhất trong hệ, đông ở một nhiệt độ
+- Nhiệt độ nóng chảy cao nhất
+- Đông trong khoảng rộng
+- Chỉ có một pha
+= Eutectic.
+? Điểm eutectic hệ Ag-Cu là:
++ 72% Ag – 28% Cu, 779°C
+- 50% Ag – 50% Cu, 1.000°C
+- 28% Ag – 72% Cu, 500°C
+- 80,1% Au, 911°C
+= Ag-Cu.
+? Phản ứng eutectic khi làm mát là:
++ Lỏng → rắn α + rắn β
+- Lỏng + β → α
+- Rắn → lỏng
+- α → lỏng + β
+= Eutectic.
+? Phản ứng peritectic khi làm mát là:
++ Lỏng + rắn β → rắn α
+- Lỏng → α + β
+- α + β → lỏng
+- Rắn → khí
+= Peritectic.
+? Ứng dụng của hợp kim eutectic trong nha khoa là:
++ Hàn nha khoa và hạt cầu Ag-Cu trong amalgam đồng cao
+- Khung hàm Co-Cr
+- Implant titan
+- Mão vàng loại I
+= Nhiệt độ chảy thấp.
+? Hệ peritectic là thành phần chính của amalgam ban đầu là:
++ Ag-Sn
+- Au-Cu
+- Pd-Ag
+- Ni-Cr
+= Ag-Sn.
+? Hợp kim vàng có thể gia cứng bằng xử lý nhiệt là:
++ Loại III và IV
+- Loại I và II
+- Mọi loại
+- Không loại nào
+= Đủ đồng.
+? Sự trật tự hóa Au-Cu tạo pha cứng xảy ra dưới khoảng:
++ 410°C
+- 1.500°C
+- 37°C
+- 0°C
+= AuCu₃, AuCu I, II.
+? Màu vàng đẹp của hợp kim sứ – kim loại cần khoảng:
++ 84% vàng
+- 40% vàng
+- 10% vàng
+- 100% bạc
+= 40% vàng thì màu trắng.
+? Trong hệ Au-Ag-Cu, nguyên tố kéo màu về trắng là:
++ Bạc
+- Đồng
+- Vàng
+- Kẽm
+= Ag → trắng; Cu → đỏ.
+? Bạc – palladium (Ag chiếm phần lớn) có dùng đúc khung sứ không?
++ Không
+- Có, là lựa chọn tốt nhất
+- Có, cho mọi phục hình
+- Chỉ cho implant
+= Phân biệt với hợp kim Pd.
+@vd case
+? Kỹ thuật viên đúc mão bằng hợp kim thường (Ni-Cr) có vùng rất mỏng, sau đó phát hiện nứt vi thể. Nguyên nhân và cách phòng:
++ Vết xé nóng; làm vật đúc đủ dày, giảm nhiệt độ đúc
+- Ăn mòn; mạ vàng
+- Rão; tăng nhiệt độ
+- Metamerism; đổi đèn
+= Hot tear.
+? Khuôn đúc lẫn bụi bẩn, mão đúc có cấu trúc hạt bất thường. Cơ chế:
++ Tạo nhân không đồng nhất trên tạp chất
+- Tạo nhân đồng nhất
+- Siêu mạng
+- Eutectic
+= Khuôn không sạch.
+? Mão đúc vàng sau 2 năm bị xỉn màu loang lổ. Nguyên nhân có thể:
++ Hợp kim chưa đồng nhất (tạo lõi), pha giàu bạc lộ ra
+- Hợp kim quá đồng nhất
+- Do huỳnh quang
+- Do bệnh nhân đánh răng
+= Coring.
+? Nha sĩ đọc MSDS hợp kim thấy Be chỉ 1,8% trọng lượng và cho rằng không đáng kể. Nhận định đúng:
++ Be chiếm tới ~11% số nguyên tử, cần thận trọng vì độc hại
+- Hoàn toàn không đáng kể
+- Be không độc
+- Không cần đọc MSDS
+= % trọng lượng ≠ % nguyên tử.
+? Bệnh nhân dị ứng niken cần phục hình kim loại. Lựa chọn hợp lý:
++ Tránh hợp kim Ni-Cr, chọn hợp kim quý hoặc titan
+- Dùng Ni-Cr giàu Be
+- Dùng thép không gỉ có Ni cao
+- Không cần quan tâm
+= Đọc thành phần hợp kim.
+? Kỹ thuật viên cần hàn hai phần khung kim loại. Hợp kim hàn phù hợp có đặc điểm:
++ Nhiệt độ nóng chảy thấp (thành phần eutectic)
+- Nhiệt độ nóng chảy cao nhất hệ
+- Không chảy
+- Giòn nhất
+= Hàn dùng eutectic.
+? Mão vàng loại III vừa đúc cần chỉnh bờ dễ dàng. Cách xử lý nhiệt phù hợp:
++ Làm nguội nhanh (nhúng nước) để mềm, dễ chỉnh
+- Nung 700°C rồi để nguội chậm
+- Nung đến chảy
+- Không xử lý
+= Dung dịch rắn ngẫu nhiên mềm.
+? Sau khi chỉnh xong, muốn tăng độ cứng mão vàng loại IV. Cách làm:
++ Nung dưới solidus (~700°C) ~10 phút rồi để nguội (gia cứng)
+- Nhúng nước lạnh ngay
+- Đánh bóng thật nhiều
+- Mạ vàng
+= Gia cứng loại III, IV.
+? Kỹ thuật viên định gia cứng hợp kim vàng loại I. Nhận định:
++ Không hiệu quả vì lượng đồng không đủ
+- Hiệu quả cao nhất
+- Làm hợp kim tan
+- Làm hợp kim đỏ
+= Loại I, II.
+? Bệnh nhân hỏi vì sao mão sứ – kim loại hợp kim quý của mình màu trắng bạc như hợp kim thường. Giải thích:
++ Hầu hết hợp kim palladium màu trắng; quý hay thường không phân biệt bằng mắt
+- Bị lừa dùng hợp kim rẻ
+- Hợp kim đã ăn mòn
+- Do huỳnh quang
+= Giáo dục bệnh nhân.
+? Sứ đắp lên khung hợp kim chứa nhiều bạc bị ngả xanh. Hiện tượng:
++ "Xanh" sứ do bạc
+- Mỏi màu
+- Metamerism
+- Rão
+= Ag gây xanh sứ.
+? Khung sứ kim loại dùng hợp kim vàng cao chứa nhiều đồng, sứ bị sẫm màu ở bờ. Nguyên nhân:
++ Oxit đồng sẫm màu
+- Bạc quá nhiều
+- Iridi mịn hóa hạt
+- Thiếu đồng
+= Cu không dùng trong hợp kim vàng cao cho sứ.
+? Hợp kim Pd có hệ số giãn nở nhiệt quá thấp so với sứ. Nguyên tố thêm để nâng TEC:
++ Vàng, bạc, đồng
+- Iridi
+- Ruteni
+- Kẽm
+= Tăng TEC.
+? Khi đúc, hợp kim bị xốp khí nhiều. Nguyên tố có thể giúp giảm:
++ Kẽm (chất hút oxy)
+- Iridi
+- Platin
+- Palladium
+= Zn.
+? Phục hình đúc từ hợp kim thường có cấu trúc phân nhánh thô bị gãy. Vị trí khởi phát nứt thường là:
++ Vùng gian nhánh
+- Lõi nhánh
+- Bề mặt đánh bóng
+- Lớp oxit
+= Dendrite.
+? Kỹ thuật viên muốn hạt hợp kim mịn hơn để tăng độ bền. Cách làm:
++ Làm mát nhanh hơn và dùng hợp kim có Ir, Ru, Re
+- Làm mát thật chậm
+- Bỏ các nguyên tố mịn hóa
+- Tăng nhiệt độ đúc tối đa
+= Mịn hóa hạt.
+? Hợp kim nhị phân cần độ cứng tối đa của dung dịch rắn. Thành phần phù hợp khoảng:
++ 50% mỗi kim loại
+- 99% một kim loại
+- 1% một kim loại
+- 100% nguyên chất
+= Độ cứng tối đa ở ~50%.
+? Kỹ thuật viên muốn khung titan cho bệnh nhân dị ứng kim loại, chọn loại CP-Ti nào phổ biến?
++ Loại 2
+- Loại 4 luôn luôn
+- Loại 1 bắt buộc
+- Không có loại nào
+= Loại 2.
+? Hợp kim Pd-Ag 65% Pd làm nguội rất nhanh. Dự đoán vi cấu trúc:
++ Tạo lõi: lõi nhánh giàu Pd, vùng giữa nhánh giàu Ag
+- Hoàn toàn đồng nhất
+- Pha eutectic
+- Siêu mạng
+= Coring.
+? Ở 1.370°C trong ví dụ Pd-Ag 65%, tỷ lệ pha rắn khoảng:
++ 56%
+- 5%
+- 95%
+- 0%
+= Lever rule.
+? Bệnh nhân muốn mão kim loại màu vàng đậm truyền thống. Hợp kim phù hợp:
++ Hợp kim vàng cao (~84% Au trở lên)
+- Hợp kim 40% vàng
+- Hợp kim Pd-Ag
+- Ni-Cr
+= Màu vàng.
+? Kỹ thuật viên dùng hợp kim Pd-Ag cho khung sứ nhưng sứ ngả xanh vàng ở bờ. Hướng khắc phục:
++ Dùng hợp kim Pd không bạc (Pd-Cu-Ga hoặc Pd-Co)
+- Tăng bạc trong hợp kim
+- Nung sứ nhiều lần hơn
+- Đổi sang sứ trong suốt hơn
+= Tránh xanh sứ do Ag.
+? Bệnh nhân hỏi vì sao mão vàng 18K (75% Au) lại có màu nhạt hơn mão 22K. Giải thích hợp lý:
++ Hàm lượng vàng thấp hơn, bạc và Pd kéo màu về trắng
+- Do mão đã bị ăn mòn
+- Do kỹ thuật viên đánh bóng sai
+- Do huỳnh quang của men răng
+= Màu theo tỷ lệ Au.
+? Phòng labo đổi khuôn sạch hơn và tăng tốc độ làm nguội, mão đúc bền hơn hẳn. Giải thích:
++ Hạt mịn và đồng đều hơn, theo Hall-Petch tăng độ bền
+- Hạt to hơn nên bền hơn
+- Hợp kim đổi thành phần
+- Do tăng lượng bạc
+= Hạt mịn.
+? Sinh viên tính thành phần hợp kim theo % trọng lượng để ước lượng nguy cơ độc của nguyên tố nhẹ. Nhận xét:
++ Nên quy đổi sang % nguyên tử vì nguyên tố nhẹ chiếm nhiều nguyên tử hơn
+- % trọng lượng luôn phản ánh đúng
+- Không cần quan tâm nguyên tố nhẹ
+- % nguyên tử luôn nhỏ hơn % trọng lượng
+= Ví dụ Be.
+? Hợp kim vàng loại IV đã gia cứng, kỹ thuật viên cần uốn chỉnh móc. Nên làm gì trước?
++ Làm mềm bằng nung rồi nhúng nước, chỉnh xong mới gia cứng lại
+- Uốn ngay khi đang cứng
+- Nung chảy lại toàn bộ
+- Đánh bóng rồi uốn
+= Thứ tự xử lý nhiệt.
+? Mão đúc từ hợp kim chưa xử lý đồng nhất có vùng giàu bạc ở gian nhánh. Nguy cơ lâm sàng chính:
++ Ăn mòn, xỉn màu cục bộ tại vùng giàu bạc
+- Mão nhẹ hơn
+- Mão dẫn nhiệt kém
+- Mão trong suốt hơn
+= Ăn mòn do vi tách.
+? Kỹ thuật viên cần hợp kim chảy ở nhiệt độ thấp để hàn khung Au mà không làm chảy khung. Chọn:
++ Hợp kim hàn có nhiệt độ chảy thấp hơn khung (gần thành phần eutectic)
+- Hợp kim cùng thành phần khung
+- Hợp kim có nhiệt độ chảy cao hơn khung
+- Kim loại nguyên chất có Tf cao
+= Nguyên tắc hàn.
+? Hợp kim Ni-Cr có cấu trúc phân nhánh rõ, bệnh nhân nhai mạnh làm gãy cầu. Biện pháp ở labo:
++ Kiểm soát nhiệt độ đúc, làm nguội và thiết kế đủ dày để giảm khuyết tật gian nhánh
+- Làm nguội thật chậm cho hạt to
+- Làm cầu mỏng hơn
+- Dùng khuôn bẩn để tạo nhiều nhân
+= Giảm khởi phát nứt.
+? Hai mão cùng hợp kim, một mão làm nguội trong khuôn đến nhiệt độ phòng, một mão nhúng nước ngay. Mão nào mềm hơn (hợp kim vàng loại III)?
++ Mão nhúng nước ngay
+- Mão nguội chậm trong khuôn
+- Hai mão như nhau
+- Không dự đoán được
+= Nguội chậm gây trật tự hóa, cứng hơn.
+? Kỹ thuật viên chọn hợp kim cho khung sứ và cần lớp oxit để sứ bám. Thành phần cần có:
++ Một lượng nhỏ Sn, In hoặc Fe
+- Chỉ Au và Pt tinh khiết
+- Nhiều Cu
+- Nhiều Ag
+= Oxit liên kết sứ.
+? Bệnh nhân được làm inlay vàng loại I ở vùng chịu lực nhai mạnh, inlay bị biến dạng. Nguyên nhân:
++ Hợp kim loại I quá mềm, không gia cứng được
+- Hợp kim quá cứng
+- Do ăn mòn điện hóa
+- Do sứ nứt
+= Chọn loại theo vị trí.
+? Trong sơ đồ pha Pd-Ag, kỹ thuật viên nung hợp kim 65% Pd ở nhiệt độ giữa liquidus và solidus. Trạng thái:
++ Hỗn hợp lỏng và rắn, rắn giàu Pd, lỏng giàu Ag
+- Hoàn toàn lỏng
+- Hoàn toàn rắn
+- Hai pha rắn
+= Vùng hai pha.
+? Labo muốn tránh tạo lõi ở hợp kim có khoảng liquidus – solidus rộng. Biện pháp:
++ Xử lý nhiệt đồng nhất sau đúc hoặc chọn hợp kim có khoảng hẹp
+- Làm nguội nhanh hơn nữa
+- Tăng khoảng đông đặc
+- Không thể khắc phục
+= Coring.
+? Bệnh nhân muốn phục hình kim loại rẻ, không dị ứng, không có Be. Lựa chọn hợp lý:
++ Hợp kim Co-Cr hoặc titan
+- Ni-Cr-Be
+- Hợp kim vàng loại IV
+- Hợp kim có Ni cao
+= Theo yêu cầu bệnh nhân.
+? Hợp kim Au-Cu chậm nguội qua vùng ~410°C làm khung bị giòn khi chỉnh. Giải thích:
++ Hình thành pha trật tự AuCu cứng, giảm dẻo
+- Hợp kim bị oxy hóa
+- Do tạo eutectic
+- Do mất vàng
+= Trật tự hóa.
+? Kỹ thuật viên thấy hợp kim Ag-Cu 50/50 giòn hơn hợp kim 95% Ag. Giải thích:
++ Thành phần 50/50 chứa nhiều cấu trúc eutectic hai pha
+- 95% Ag là eutectic
+- Đồng làm dẻo hơn
+- Không có lý do
+= Vùng eutectic giòn.
+@nc
+? Vì sao làm mát nhanh lại tạo hạt mịn?
++ Độ siêu mát lớn làm bán kính tới hạn nhỏ, nhiều nhân ổn định hình thành cùng lúc
+- Vì làm mát nhanh làm tan nhân
+- Vì làm mát nhanh tăng rc
+- Không liên quan
+= Năng lượng tạo nhân.
+? Năng lượng bề mặt và năng lượng tự do khối của phôi lần lượt tăng theo:
++ Bình phương và lũy thừa ba bán kính
+- Lũy thừa ba và bình phương
+- Tuyến tính và bình phương
+- Không thay đổi
+= Fs ~ r², Fv ~ r³.
+? Hạt mịn ngoài tăng bền còn giúp:
++ Đồng nhất thành phần, chống ăn mòn tốt hơn (ít vi tách)
+- Tăng giòn
+- Giảm độ bóng
+- Tăng xốp
+= Lợi ích hạt mịn.
+? Hợp kim chưa đồng nhất có đặc tính so với sau đồng nhất hóa:
++ Dễ xỉn màu, ăn mòn và giòn hơn
+- Dẻo hơn
+- Chống ăn mòn tốt hơn
+- Không khác
+= Đồng nhất hóa làm dẻo hơn.
+? Hợp kim nằm trong khoảng ~9–92% Cu của hệ Ag-Cu (chứa phần eutectic) có tính chất:
++ Giòn hơn
+- Dẻo hơn, kháng xỉn tốt hơn
+- Không đông đặc
+- Màu vàng
+= Ngoài khoảng: dẻo, kháng xỉn.
+? Ag và Sn chỉ chênh ~4% kích thước nhưng hòa tan hạn chế vì:
++ Khác hóa trị và cấu trúc tinh thể
+- Vì chênh kích thước quá lớn
+- Vì ái lực quá thấp
+- Vì cùng mạng FCC
+= Điều kiện dung dịch rắn.
+? Au-Cu và Pd-Ag tạo dung dịch rắn liên tục vì:
++ Cùng cấu trúc FCC, kích thước gần nhau
+- Khác mạng tinh thể
+- Ái lực hóa học rất cao
+- Khác hóa trị nhiều
+= Cùng kiểu mạng.
+? Vì sao sơ đồ pha nhị phân chỉ dùng để ước lượng khi đúc thực tế?
++ Đúc và làm mát thực tế là điều kiện không cân bằng, hợp kim đa thành phần
+- Vì sơ đồ sai
+- Vì đúc ở nhiệt độ phòng
+- Vì không có pha rắn
+= Không cân bằng.
+? Cấu trúc lõi trong peritectic có đặc điểm:
++ Chống ăn mòn kém và dễ gãy hơn dung dịch rắn đồng chất
+- Bền nhất
+- Không bao giờ hình thành
+- Làm vật liệu dẻo hơn
+= Peritectic dễ tạo lõi.
+? Hệ Au-Ir với lượng Ir rất nhỏ (~0,005%) có tác dụng:
++ Mịn hóa hạt hợp kim vàng
+- Làm đỏ hợp kim
+- Giảm nhiệt độ chảy
+- Tạo oxit dính sứ
+= Ir mịn hóa hạt.
+? Thành phần eutectic đông ở một nhiệt độ dù có hai pha rắn, cấu trúc thường gặp là:
++ Phiến xen kẽ α và β
+- Một pha đồng nhất
+- Phân nhánh thô
+- Vô định hình
+= Lamellar.
+? Vì sao Pd được ưa chuộng làm khung sứ kim loại từ thập niên 1990?
++ Cơ tính tốt và liên kết sứ rất tốt
+- Vì có màu vàng đẹp
+- Vì rẻ nhất
+- Vì từ tính
+= Hợp kim Pd.
+? Platin có vai trò khác bạc ở chỗ:
++ Tăng độ bền, độ cứng và ít làm đổi màu hợp kim giàu vàng
+- Làm đỏ hợp kim
+- Gây xanh sứ
+- Giảm nhiệt độ chảy
+= Pt.
+? Gallium trong hợp kim Pd có vai trò:
++ Gia bền và giảm nhiệt độ nóng chảy
+- Làm đỏ
+- Hút oxy
+- Mịn hóa hạt
+= Ga.
+? Vì sao gallium và thủy ngân lỏng ở nhiệt độ cơ thể vẫn có trong hợp kim rắn?
++ Khi tạo hợp kim, chúng trở thành thành phần của pha rắn ở nhiệt độ miệng
+- Chúng bay hơi hết
+- Chúng không dùng trong nha khoa
+- Chúng chỉ ở dạng lỏng
+= Amalgam, hợp kim Ga.
+? Hiệu ứng gia bền của dung dịch rắn tương tự:
++ Làm lạnh (cold working)
+- Ủ mềm
+- Nung chảy
+- Đánh bóng
+= Cản trở lệch mạng.
+? Ủ đẳng nhiệt (annealing) dùng cho:
++ Hợp kim dẻo, ở nhiệt độ cao hơn đồng nhất hóa
+- Sứ
+- Polyme
+- Sáp
+= Annealing.
+? Hợp kim giàu bạc của hệ Au-Ag-Cu có màu:
++ Hơi xanh lục
+- Đỏ đậm
+- Vàng đậm
+- Đen
+= Ag giàu.
+? Kim loại nguyên chất đông ở một nhiệt độ, còn hợp kim đông trong khoảng. Hệ quả lâm sàng:
++ Thành phần pha thay đổi trong khi đông, dễ tạo lõi nếu nguội nhanh
+- Hợp kim luôn đồng nhất
+- Hợp kim không co ngót
+- Không có hệ quả
+= Khoảng liquidus – solidus.
+? Vì sao kim loại hấp thụ năng lượng tốt hơn sứ?
++ Biến dạng dẻo ở đầu vết nứt làm hạn chế nứt lan
+- Vì nhẹ hơn
+- Vì cứng hơn
+- Vì trong suốt
+= KIC cao.
+? Nhận định đúng về hợp kim thường cứng hóa:
++ Theo cùng nguyên tắc như hợp kim quý nhưng hay tạo cấu trúc phân nhánh
+- Không theo nguyên tắc nào
+- Luôn tạo đa tinh thể cân bằng
+- Không đông đặc
+= Hợp kim thường.
+? Giảm nhiệt độ đúc giúp tránh vết xé nóng vì:
++ Hợp kim bền hơn ở nhiệt độ thấp, chịu ứng suất cứng hóa tốt hơn
+- Hợp kim chảy loãng hơn
+- Không có lý do
+- Vì khuôn nở hơn
+= Phòng hot tear.
+? Liquidus và solidus hệ Au-Cu gặp nhau tại:
++ 80,1% Au, 911°C
+- 72% Ag, 779°C
+- 50% Au, 500°C
+- 100% Cu, 1.083°C
+= Điểm cực tiểu.
+? Vì sao tạo nhân không đồng nhất dễ xảy ra hơn tạo nhân đồng nhất?
++ Bề mặt sẵn có làm giảm năng lượng bề mặt cần để tạo phôi
+- Vì cần siêu mát lớn hơn
+- Vì không có tạp chất
+- Vì năng lượng khối tăng
+= Heterogeneous.
+? Tại sao hợp kim quý đúc khung sứ cần TEC hơi cao hơn sứ?
++ Để sứ chịu ứng suất nén nhẹ khi nguội, chống nứt
+- Để sứ chịu kéo
+- Để kim loại co ít hơn
+- Không cần quan tâm
+= Ghép nối nhiệt.

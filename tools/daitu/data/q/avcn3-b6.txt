@@ -1,0 +1,44 @@
+@cb
+? "Prevalence" khác "incidence" ở chỗ:
++ Prevalence là tỷ lệ đang mắc; incidence là tỷ lệ mới mắc trong một khoảng thời gian
+- Hai từ cùng nghĩa
+- Prevalence là giá trị p
+- Incidence là khoảng tin cậy
+= Hiện mắc vs mới mắc.
+@nc
+? Kết quả "OR = 2.5; 95% CI: 1.4–4.3; p = 0.002" nên hiểu là:
++ Phơi nhiễm làm tăng odds mắc bệnh khoảng 2,5 lần, có ý nghĩa thống kê
+- Phơi nhiễm làm giảm nguy cơ
+- Không có ý nghĩa thống kê vì CI chứa 1
+- Kết quả bị gây nhiễu chắc chắn
+= OR > 1, CI không chứa 1, p < 0.05.
+? Kết quả "OR = 1.3; 95% CI: 0.8–2.1" nên hiểu là:
++ Không có ý nghĩa thống kê vì khoảng tin cậy chứa 1
+- Có ý nghĩa thống kê mạnh
+- Phơi nhiễm là yếu tố bảo vệ chắc chắn
+- Tỷ lệ hiện mắc là 1,3%
+= CI chứa 1 → không có ý nghĩa.
+? Trong nghiên cứu cà phê và ung thư miệng, hút thuốc vừa liên quan cà phê vừa liên quan ung thư. Hút thuốc là:
++ Confounding factor
+- Outcome
+- Prevalence
+- Mean
+= Yếu tố gây nhiễu.
+? Câu "Heterogeneity among studies was high (I² = 85%)" thường xuất hiện trong:
++ Meta-analysis
+- Case report
+- Questionnaire
+- Ethical approval
+= Đánh giá tính không đồng nhất giữa các nghiên cứu.
+? Nghiên cứu chỉ chọn bệnh nhân đến bệnh viện tuyến trung ương nên kết quả không đại diện cộng đồng. Đây là một dạng:
++ Bias (selection bias)
+- Incidence
+- Mean
+- Odds ratio
+= Sai lệch chọn mẫu.
+? Câu "p = 0.03" có nghĩa thường được diễn giải là:
++ Khác biệt có ý nghĩa thống kê ở ngưỡng 0,05
+- Khác biệt không có ý nghĩa
+- Tỷ lệ mới mắc 3%
+- Trung bình 0,03
+= p < 0.05 → statistically significant.

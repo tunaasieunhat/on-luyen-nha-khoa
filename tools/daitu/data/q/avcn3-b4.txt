@@ -1,0 +1,43 @@
+@nc
+? Chọn động từ đúng: "Participants were ____ from three dental clinics between 2020 and 2022."
++ recruited
+- published
+- cited
+- rejected
+= Recruit = tuyển đối tượng.
+? Chọn động từ đúng: "The manuscript was ____ by the journal because the sample was too small."
++ rejected
+- enrolled
+- measured
+- formulated
+= Reject = từ chối (bài báo).
+? Chọn động từ đúng: "The authors ____ the manuscript according to the reviewers' comments."
++ revised
+- recruited
+- interpreted
+- collected
+= Revise = chỉnh sửa.
+? Trình tự đúng của các động từ trong một nghiên cứu là:
++ identify → formulate → conduct → collect → analyze → interpret → submit → publish
+- publish → submit → collect → identify
+- analyze → recruit → identify → cite
+- submit → conduct → formulate → measure
+= Từ xác định vấn đề đến xuất bản.
+? Chọn động từ đúng: "Plaque was ____ using the Silness–Löe index."
++ measured
+- submitted
+- proposed
+- rejected
+= Measure = đo lường.
+? Phân biệt "recruit" và "enroll":
++ Recruit là mời/tuyển người tham gia; enroll là chính thức đưa người đủ tiêu chuẩn vào nghiên cứu
+- Hai từ hoàn toàn khác lĩnh vực
+- Enroll là xuất bản bài báo
+- Recruit là phân tích số liệu
+= Recruit → enroll.
+? Chọn động từ đúng: "These results should be ____ with caution because of the cross-sectional design."
++ interpreted
+- recruited
+- enrolled
+- submitted
+= Interpret = diễn giải.

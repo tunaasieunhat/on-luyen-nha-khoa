@@ -1,0 +1,37 @@
+@nc
+? Một bài báo theo dõi 500 người hút thuốc và 500 người không hút trong 10 năm để xem ai mắc viêm nha chu. Đây là:
++ Cohort study
+- Case-control study
+- Cross-sectional study
+- Case report
+= Theo dõi theo thời gian từ phơi nhiễm đến kết cục = đoàn hệ.
+? Nghiên cứu chọn 100 người ung thư miệng và 100 người không ung thư rồi hỏi tiền sử nhai trầu. Đây là:
++ Case-control study
+- Cohort study
+- Randomized controlled trial
+- Narrative review
+= Bắt đầu từ bệnh rồi tìm ngược phơi nhiễm = bệnh chứng.
+? Nghiên cứu khám một lần 800 học sinh để tính tỷ lệ sâu răng hiện tại. Đây là:
++ Cross-sectional study
+- Cohort study
+- Clinical trial
+- Meta-analysis
+= Một thời điểm = cắt ngang.
+? Bài báo gộp số liệu của 12 RCT và tính một hiệu quả chung. Đây là:
++ Meta-analysis
+- Narrative review
+- Case series
+- Scoping review
+= Gộp thống kê = phân tích gộp.
+? Điểm khác biệt chính giữa systematic review và narrative review là:
++ Systematic review có câu hỏi rõ, tìm kiếm và đánh giá tài liệu theo quy trình có hệ thống
+- Narrative review luôn có phân tích gộp
+- Systematic review chỉ mô tả một ca bệnh
+- Không có khác biệt
+= Tổng quan hệ thống có phương pháp tái lập được.
+? Bài báo mô tả 5 bệnh nhân có cùng một biến chứng hiếm sau đặt implant. Đây là:
++ Case series
+- Case report
+- Cohort study
+- RCT
+= Nhiều ca cùng loại = chuỗi ca bệnh; 1 ca = case report.

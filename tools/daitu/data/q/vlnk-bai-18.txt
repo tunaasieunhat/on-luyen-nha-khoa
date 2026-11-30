@@ -1,0 +1,873 @@
+@cb
+? Vật liệu lấy dấu hoàn nguyên là vật liệu:
++ Mềm khi làm ấm, cứng khi nguội, không thay đổi hóa học
+- Đông bằng phản ứng hóa học không đảo ngược
+- Luôn đàn hồi
+- Không bao giờ cứng
+= Agar, compound.
+? Vật liệu lấy dấu thuộc nhóm hoàn nguyên, đàn hồi là:
++ Agar
+- Alginate
+- Compound
+- ZOE
+= Agar.
+? Vật liệu lấy dấu thuộc nhóm hoàn nguyên, không đàn hồi là:
++ Compound
+- Agar
+- Polyether
+- Alginate
+= Compound.
+? Vật liệu lấy dấu không đàn hồi, đông bằng phản ứng hóa học là:
++ ZOE và thạch cao
+- Agar
+- Alginate
+- Silicone cộng thêm
+= Không đàn hồi.
+? Vật liệu đàn hồi có ưu điểm lâm sàng:
++ Sao chép chính xác cả vùng lẹm
+- Gãy đột ngột khi gỡ
+- Chỉ dùng cho hàm mất răng toàn bộ
+- Không cần khay
+= Đàn hồi.
+? Vật liệu không đàn hồi (ZOE, thạch cao) lý tưởng cho:
++ Hàm mất răng toàn bộ, mô mềm, ít nén mô
+- Phục hình cố định có vùng lẹm sâu
+- Mão nhiều răng trụ
+- Chỉnh nha
+= Không nén mô.
+? Ba loại vật liệu lấy dấu đàn hồi tổng hợp (elastomer) là:
++ Polysulfide, silicone, polyether
+- Agar, alginate, ZOE
+- Compound, thạch cao, sáp
+- PMMA, composite, GIC
+= Elastomer.
+? Độ nhất quán cực nhẹ và putty chỉ có ở:
++ Silicone
+- Polysulfide
+- Polyether
+- Alginate
+= Độ nhất quán.
+? Chất xúc tác của polysulfide là:
++ Dioxide chì (PbO₂)
+- Muối platin
+- Octoate thiếc
+- Este sulfonat thơm
+= Màu nâu.
+? Sản phẩm phụ của phản ứng polysulfide là:
++ Nước
+- Cồn ethylic
+- Khí hydro
+- Không có
+= Polysulfide.
+? Sản phẩm phụ của silicone trùng ngưng là:
++ Cồn ethylic
+- Nước
+- Không có
+- CO₂
+= Co dấu.
+? Chất xúc tác của silicone cộng thêm là:
++ Muối platin
+- PbO₂
+- Octoate thiếc
+- CaSO₄
+= PVS.
+? Silicone cộng thêm có thể giải phóng khí:
++ Hydro
+- Oxy
+- CO₂
+- Nitơ
+= Khí H₂.
+? Khí hydro của silicone cộng thêm gây:
++ Rỗ bọt mẫu thạch cao nếu đổ quá sớm
+- Thay đổi kích thước dấu
+- Rách dấu
+- Đổi màu dấu
+= Chờ đổ mẫu.
+? Nhà sản xuất thêm palladium vào silicone cộng thêm nhằm:
++ Hấp thụ khí hydro
+- Tăng màu
+- Tăng độ cứng
+- Làm chậm đông
+= Pd.
+? Chất ức chế trùng hợp silicone cộng thêm thường gặp là:
++ Lưu huỳnh trong găng tay latex
+- Nước cất
+- Ánh sáng
+- Oxy
+= Găng latex.
+? Polyether loại 1 trùng hợp bằng:
++ Mở vòng aziridin, khơi mào bằng este sulfonat thơm
+- Phản ứng S-S
+- Phản ứng cộng với platin
+- Trao đổi ion Ca²⁺
+= Polyether.
+? Vật liệu lấy dấu đàn hồi ưa nước nhất là:
++ Polyether
+- Silicone trùng ngưng
+- Silicone cộng thêm thông thường
+- Polysulfide
+= Góc tiếp xúc ~49°.
+? Vật liệu lấy dấu đàn hồi cứng nhất là:
++ Polyether
+- Polysulfide
+- Silicone trùng ngưng
+- Agar
+= Độ cứng.
+? Thứ tự 6 bước lấy dấu vật liệu đàn hồi bắt đầu bằng:
++ Chuẩn bị khay, quản lý mô
+- Đổ mẫu, gỡ dấu
+- Lấy dấu, chuẩn bị khay
+- Khử trùng, trộn
+= 6 bước.
+? Vật liệu đàn hồi cần khay cá nhân để chính xác là:
++ Polysulfide
+- Polyether
+- Silicone cộng thêm
+- Alginate
+= Bảng tính chất.
+? Keo dán khay cần:
++ Phủ qua mép ngoài và để khô trước khi lấy dấu
+- Bôi ngay khi lấy dấu, còn ướt
+- Không cần
+- Chỉ bôi ở đáy khay
+= Keo khay.
+? Chỉ co nướu nên đặt trước khi lấy dấu tối thiểu:
++ 5 phút
+- 30 giây
+- 1 giờ
+- 24 giờ
+= Tách nướu.
+? Kỹ thuật dây đôi dùng khi:
++ Đường hoàn tất sâu dưới nướu
+- Đường hoàn tất trên nướu
+- Không có răng
+- Lấy dấu alginate
+= Dây đôi.
+? Trong kỹ thuật dây đôi, khi lấy dấu:
++ Gỡ sợi trên, giữ sợi dưới
+- Gỡ cả hai sợi
+- Giữ cả hai sợi
+- Gỡ sợi dưới, giữ sợi trên
+= Dây đôi.
+? Ống trộn của súng trộn có khoảng:
++ 11–12 lá xoắn
+- 2 lá
+- 50 lá
+- Không có lá
+= Trộn ống.
+? Kỹ thuật lấy dấu một lần hai vật liệu (multiple-mix) là:
++ Trộn đồng thời vật liệu nhẹ bơm và nặng trong khay
+- Lấy putty trước, lấy nhẹ sau
+- Dùng một vật liệu trung bình
+- Chỉ dùng alginate
+= Multiple-mix.
+? Kỹ thuật putty-wash ban đầu phát triển cho:
++ Silicone trùng ngưng
+- Polyether
+- Agar
+- ZOE
+= Hai lần.
+? Kỹ thuật monophase dựa vào tính chất:
++ Dàn mỏng (shear thinning)
+- Hoàn nguyên nhiệt
+- Hút nước
+- Giòn
+= Monophase.
+? Thời gian gỡ dấu vật liệu đàn hồi thường khoảng:
++ 10 phút từ lúc trộn (6–8 phút trong miệng)
+- 30 giây
+- 1 giờ
+- 24 giờ
+= Gỡ dấu.
+? Vật liệu đàn hồi dễ gỡ nhất (mềm nhất) là:
++ Polysulfide
+- Polyether
+- Silicone cộng thêm
+- ZOE
+= Gỡ dấu.
+? Gỡ dấu vật liệu nhớt đàn hồi đúng cách là:
++ Nhanh, dứt khoát, theo trục răng
+- Chậm, lắc qua lại
+- Xoắn vặn
+- Để thêm 1 giờ rồi gỡ từ từ
+= Maxwell-Voigt.
+? Dấu silicone kỵ nước khi đổ mẫu thạch cao dễ:
++ Bọt khí trên mẫu
+- Dính chặt mẫu
+- Rách dấu
+- Đổi màu mẫu
+= Chất khử bọt.
+? Vật liệu đổ được 2–3 mẫu chính xác là:
++ Polyether và silicone cộng thêm
+- Alginate
+- Agar
+- Silicone trùng ngưng
+= Ổn định.
+? Vật liệu có thời gian làm việc dài nhất là:
++ Polysulfide (4–7 phút)
+- Silicone cộng thêm
+- Polyether
+- Alginate nhanh
+= Thời gian làm việc.
+? Vật liệu đàn hồi có độ bền rách cao nhất là:
++ Polysulfide
+- Silicone
+- Polyether thế hệ đầu
+- Agar
+= Bền rách.
+? Vật liệu đàn hồi có co ngót 24 giờ thấp nhất là:
++ Silicone cộng thêm (0,14–0,17%)
+- Silicone trùng ngưng
+- Polysulfide
+- Polyether
+= Co ngót.
+? Vật liệu đàn hồi có mùi khó chịu là:
++ Polysulfide
+- Silicone cộng thêm
+- Polyether
+- Agar
+= Mùi.
+? Khi nhiệt độ tăng, thời gian đông của vật liệu đàn hồi:
++ Rút ngắn
+- Kéo dài
+- Không đổi
+- Không đông
+= Nhiệt độ.
+? Tăng hạt độn trong vật liệu đàn hồi làm thời gian làm việc:
++ Giảm
+- Tăng
+- Không đổi
+- Bằng 0
+= Hạt độn.
+? Biến dạng vĩnh viễn sau gỡ thấp nhất ở:
++ Silicone cộng thêm
+- Polysulfide
+- Polyether
+- Silicone trùng ngưng
+= Hồi phục đàn hồi.
+? Tiêu chuẩn ADA về co ngót 24 giờ của vật liệu đàn hồi loại I, III là:
++ ≤ 0,5%
+- ≤ 5%
+- ≤ 0,01%
+- ≥ 1%
+= ISO 4823.
+? Polysulfide và silicone trùng ngưng phải đổ mẫu trong vòng:
++ 30 phút
+- 24 giờ
+- 1 tuần
+- 5 ngày
+= Ổn định kém.
+? Silicone cộng thêm có thể đổ mẫu sau:
++ 24 giờ đến 1 tuần vẫn chính xác
+- Chỉ trong 5 phút
+- Chỉ trong 30 phút
+- Không đổ được
+= Ổn định nhất.
+? Mẹo nhớ "Ngưng thì Nhả, Cộng thì Chắc" nghĩa là:
++ Silicone trùng ngưng nhả cồn nên co; cộng thêm không sản phẩm phụ nên ổn định
+- Cả hai đều nhả cồn
+- Cộng thêm co nhiều nhất
+- Trùng ngưng ổn định nhất
+= Mẹo nhớ.
+? Thời gian ngâm khử trùng dấu alginate nên:
++ Dưới 10 phút (chlorine hoặc iodophor)
+- Trên 1 giờ
+- 24 giờ
+- Không khử trùng
+= Alginate.
+? Dấu ZOE không tương thích với chất khử trùng:
++ Chlorine
+- Glutaraldehyde
+- Iodophor
+- Nước
+= ZOE.
+? Vật liệu có độc tính tế bào cao nhất trong nhóm đàn hồi là:
++ Polyether
+- Polysulfide
+- Silicone cộng thêm
+- Agar
+= Độc tế bào.
+? Polysulfide dễ phát hiện mảnh sót trên X quang vì:
++ Cản quang
+- Màu nâu
+- Có mùi
+- Ưa nước
+= Cản quang.
+? Hydrocolloid là colloid có môi trường phân tán là:
++ Nước
+- Dầu
+- Cồn
+- Không khí
+= Hydrocolloid.
+? Nhiệt độ hóa lỏng agar khoảng:
++ 70–100°C
+- 37–50°C
+- 20°C
+- 150°C
+= Gel → sol.
+? Nhiệt độ gel hóa agar khoảng:
++ 37–50°C
+- 70–100°C
+- 0°C
+- 120°C
+= Sol → gel.
+? Sulfat kali trong agar có vai trò:
++ Làm cứng thạch cao (trung hòa tác dụng chậm của borax)
+- Gia cố gel
+- Tạo độ nhớt
+- Chất xúc tác
+= Sulfat kali.
+? Ba ngăn của thiết bị agar có nhiệt độ:
++ Hóa lỏng 100°C, lưu trữ 65°C, ủ 45°C
+- 37°C, 50°C, 70°C
+- 0°C, 20°C, 37°C
+- 150°C, 100°C, 50°C
+= Thiết bị 3 ngăn.
+? Vật liệu agar dạng bơm có cần ủ không?
++ Không bao giờ ủ
+- Luôn ủ 10 phút
+- Ủ 30 phút
+- Ủ ở 100°C
+= Ủ chỉ cho khay.
+? Làm nguội dấu agar trong miệng bằng nước:
++ 18–21°C trong 3–5 phút
+- Nước đá 0°C
+- Nước sôi
+- Không làm nguội
+= Nước 20°C tốt hơn nước đá.
+? Chất xúc tác (cung cấp Ca²⁺) trong alginate là:
++ Sulfat canxi dihydrate
+- Phosphate natri
+- Diatomit
+- Florua kali titan
+= CaSO₄.
+? Chất làm chậm trong alginate là:
++ Phosphate natri (trisodium phosphate)
+- Sulfat canxi
+- Oxit kẽm
+- Alginate kali
+= Retarder.
+? Thành phần chiếm tỷ lệ lớn nhất trong bột alginate là:
++ Diatomit (~60%)
+- Alginate kali (~15%)
+- Sulfat canxi (~16%)
+- Oxit kẽm (~4%)
+= Hạt độn.
+? Florua kali titan trong alginate có vai trò:
++ Làm cứng thạch cao
+- Chất xúc tác
+- Chất làm chậm
+- Hạt độn chính
+= Chất làm cứng.
+? Nguy cơ sức khỏe khi trộn alginate có bụi là:
++ Bệnh bụi phổi silic do diatomit
+- Dị ứng latex
+- Ngộ độc chì
+- Bỏng
+= Bụi diatomit.
+? Phản ứng gel hóa alginate tạo:
++ Alginate canxi không tan
+- Alginate natri tan
+- Eugenolat kẽm
+- Polysulfide
+= Ca²⁺ thay Na⁺/K⁺.
+? Ca²⁺ trong alginate phản ứng với alginate khi:
++ Đã hết phosphate
+- Ngay lập tức trước phosphate
+- Chỉ khi đun nóng
+- Không bao giờ
+= Retarder.
+? Nhiệt độ nước chuẩn khi trộn alginate là:
++ 20°C
+- 37°C
+- 50°C
+- 0°C
+= Nước ấm đông nhanh.
+? Dùng nước máy thay nước cất khi trộn alginate làm:
++ Đông nhanh hơn (có Ca²⁺, Mg²⁺)
+- Đông chậm hơn
+- Không đông
+- Không ảnh hưởng
+= Nước máy.
+? Thời gian trộn alginate khoảng:
++ 45 giây – 1 phút
+- 5 phút
+- 10 giây
+- 3 phút
+= Trộn.
+? Độ dày alginate giữa khay và mô nên:
++ ≥ 3 mm
+- 0,5 mm
+- 10 mm
+- Không quan trọng
+= Alginate yếu.
+? Không gỡ dấu alginate sớm hơn:
++ 3 phút sau gel hóa
+- 30 giây
+- 15 phút
+- 1 giờ
+= Độ bền tăng gấp đôi trong 4 phút đầu.
+? Môi trường lưu trữ dấu hydrocolloid tốt nhất là:
++ Độ ẩm tương đối 100%
+- Ngâm nước
+- Để ngoài không khí
+- Tủ sấy
+= Hydrocolloid.
+? Dấu alginate để ngoài không khí sẽ:
++ Bốc hơi, co lại
+- Trương phồng
+- Không đổi
+- Đông thêm
+= Syneresis.
+? Kỹ thuật laminate là phối hợp:
++ Agar bơm và alginate lạnh trong khay
+- Putty và silicone nhẹ
+- ZOE và compound
+- Polyether và PVS
+= Agar – alginate.
+? Agar dùng sao mẫu phổ biến vì:
++ Dùng lại được nhiều lần
+- Rẻ nhất một lần
+- Không cần nhiệt
+- Cứng nhất
+= Sao mẫu.
+? Compound loại I dùng để:
++ Lấy dấu
+- Làm khay
+- Gắn tạm
+- Đúc kim loại
+= Loại II làm khay.
+? Dấu compound cần đổ mẫu trong vòng:
++ 1 giờ
+- 1 tuần
+- 24 giờ
+- 5 phút
+= Compound.
+? ZOE lấy dấu đông kết bằng phản ứng tạo:
++ Eugenolat kẽm
+- Alginate canxi
+- Liên kết S-S
+- Polyme platin
+= ZOE.
+? Nhược điểm chính của ZOE lấy dấu là:
++ Cảm giác rát bỏng do eugenol
+- Co ngót lớn
+- Cần thiết bị đắt
+- Rách dễ
+= ZOE.
+? Độ co của ZOE lấy dấu khoảng:
++ Dưới 0,1%
+- 5%
+- 1%
+- 21%
+= Ổn định tốt.
+@vd case
+? Bác sĩ mang găng latex lấy dấu silicone cộng thêm, bề mặt dấu vùng cùi răng không đông. Nguyên nhân:
++ Lưu huỳnh trong găng latex ức chế trùng hợp
+- Nhiệt độ miệng quá cao
+- Trộn quá lâu
+- Dùng khay cá nhân
+= Găng latex.
+? Mẫu thạch cao đổ từ dấu PVS ngay sau 5 phút có nhiều lỗ nhỏ. Nguyên nhân:
++ Khí hydro thoát ra từ PVS không có Pd
+- Do găng latex
+- Do co ngót PVS
+- Do nhiệt độ
+= Chờ đổ mẫu.
+? Bác sĩ đặt khay chậm, vật liệu nặng đã bắt đầu đông. Mẫu thu được:
++ Hẹp và ngắn hơn thực tế do dấu "bung trở lại"
+- Rộng hơn
+- Chính xác hoàn toàn
+- Có bọt khí
+= Nén đàn hồi.
+? Dấu có khiếm khuyết nhỏ ở đường hoàn tất. Bác sĩ định đắp thêm vật liệu nhẹ và đặt lại khay. Khuyến cáo:
++ Lấy lại dấu mới
+- Đắp thêm là an toàn
+- Gửi labo sửa
+- Đổ mẫu luôn
+= Không sửa dấu.
+? Lấy dấu polysulfide nhưng 3 giờ sau mới đổ mẫu. Hậu quả:
++ Dấu co (mất nước), mẫu kém chính xác
+- Mẫu hoàn hảo
+- Khí hydro
+- Mẫu to hơn
+= Đổ trong 30 phút.
+? Gửi dấu sang labo xa, 2 ngày mới đổ mẫu. Vật liệu phù hợp:
++ Silicone cộng thêm
+- Alginate
+- Silicone trùng ngưng
+- Polysulfide
+= Ổn định 24 giờ – 1 tuần.
+? Lấy dấu polyether, sau đó ngâm khử trùng 1 giờ. Hậu quả:
++ Polyether hút nước, dấu biến dạng
+- Dấu tốt hơn
+- Không ảnh hưởng
+- Dấu cứng hơn
+= Khử trùng < 10 phút.
+? Bệnh nhân có răng nha chu lung lay, bác sĩ định lấy dấu polyether thế hệ cũ. Lo ngại:
++ Vật liệu quá cứng có thể nhổ răng khi gỡ
+- Vật liệu quá mềm
+- Vật liệu có mùi
+- Không lo ngại gì
+= Polyether cứng.
+? Dấu bị rách vùng dưới nướu khi gỡ. Việc cần làm ngay:
++ Kiểm tra rãnh nướu, lấy mảnh vật liệu sót
+- Bỏ qua
+- Đổ mẫu luôn
+- Đắp thêm vật liệu
+= Phòng viêm nướu.
+? Bệnh nhân viêm nướu nặng sau làm mão, phim X quang thấy dị vật cản quang dưới nướu. Nghĩ tới:
++ Mảnh polysulfide sót lại
+- Silicone cộng thêm
+- Alginate
+- Bọt khí
+= Cản quang.
+? Bác sĩ dùng dấu PVS kỵ nước, muốn mẫu thạch cao không bọt. Cách xử lý:
++ Phun chất khử bọt (hoạt diện) lên dấu trước khi đổ
+- Ngâm dấu trong nước 1 giờ
+- Đổ thạch cao rất loãng
+- Thổi khô thật lâu
+= Khử bọt.
+? Đường hoàn tất sâu dưới nướu, nhiều dịch. Kỹ thuật tách nướu phù hợp:
++ Kỹ thuật dây đôi
+- Không dùng chỉ
+- Dây đơn mỏng
+- Lấy dấu alginate
+= Dây đôi.
+? Chỉ co nướu tẩm epinephrine cho bệnh nhân tim mạch. Lưu ý:
++ Thận trọng vì phản ứng phụ toàn thân
+- Dùng liều cao
+- Không có lưu ý
+- Bắt buộc dùng
+= Epinephrine.
+? Mão có vùng lẹm lớn, bác sĩ dùng khay cá nhân sát với polyether. Vấn đề:
++ Khó gỡ dấu do lớp vật liệu mỏng, vật liệu cứng
+- Dấu dễ gỡ hơn
+- Dấu co nhiều
+- Không vấn đề
+= Tránh khay cá nhân khi lẹm.
+? Nhân viên trộn alginate vào chén vừa trộn thạch cao còn dính. Hậu quả:
++ Alginate đông nhanh bất thường
+- Alginate đông chậm
+- Alginate bền hơn
+- Không ảnh hưởng
+= Chén riêng.
+? Phòng khám ngày nóng 35°C, alginate đông quá nhanh. Cách xử lý:
++ Dùng nước lạnh, làm lạnh chén và bay
+- Thêm nhiều nước hơn tỷ lệ
+- Thêm ít nước hơn
+- Trộn lâu hơn 3 phút
+= Nước lạnh.
+? Muốn kéo dài thời gian làm việc alginate, nhân viên giảm lượng bột. Nhận định:
++ Sai, thay đổi tỷ lệ làm yếu gel; nên dùng nước lạnh
+- Đúng
+- Tăng độ bền
+- Không ảnh hưởng
+= Không đổi tỷ lệ.
+? Trộn alginate quá 3 phút. Hậu quả:
++ Phá vỡ mạng gel, giảm độ bền, dễ rách
+- Bền hơn
+- Đông chậm hơn có lợi
+- Không ảnh hưởng
+= Trộn quá lâu.
+? Gỡ dấu alginate ngay khi vừa gel hóa 30 giây. Hậu quả:
++ Dấu yếu, dễ rách và biến dạng
+- Chính xác hơn
+- Không ảnh hưởng
+- Mẫu cứng hơn
+= ≥ 3 phút.
+? Để dấu alginate trong miệng 15 phút cho chắc. Nhận định:
++ Có thể biến dạng khi để quá 9–10 phút
+- Càng lâu càng tốt
+- Bắt buộc
+- Không ảnh hưởng
+= Không để quá lâu.
+? Dấu alginate chưa đổ được ngay. Cách bảo quản đúng:
++ Rửa, khử trùng, bọc khăn giấy ẩm, cho vào túi kín
+- Ngâm trong nước
+- Để ngoài không khí
+- Bỏ vào tủ sấy
+= Độ ẩm 100%.
+? Nhân viên ngâm dấu alginate trong nước suốt đêm. Hậu quả:
++ Dấu trương phồng, mẫu sai kích thước
+- Dấu co lại
+- Không ảnh hưởng
+- Dấu cứng hơn
+= Imbibition.
+? Mẫu thạch cao đổ từ dấu alginate có bề mặt mềm, phấn. Nguyên nhân có thể:
++ Dấu còn ướt, chất trong alginate làm chậm đông thạch cao
+- Thạch cao quá cứng
+- Dấu quá khô
+- Do khí hydro
+= Tương thích thạch cao.
+? Dấu alginate quá khô khi đổ mẫu. Hậu quả:
++ Dấu dính vào mẫu, rách khi gỡ
+- Mẫu bóng đẹp
+- Mẫu to hơn
+- Không ảnh hưởng
+= Bề mặt bóng, không màng nước.
+? Để mẫu thạch cao trong dấu alginate qua đêm. Hậu quả:
++ Bề mặt mẫu rỗ dạng phấn
+- Mẫu bền hơn
+- Không ảnh hưởng
+- Dấu đổ lại được
+= Gỡ mẫu 30–60 phút.
+? Dùng khay nhựa không lỗ lấy dấu alginate. Cần:
++ Thoa keo dán alginate và để khô
+- Không cần gì
+- Thoa vaseline
+- Làm ướt khay
+= Lưu giữ dấu.
+? Lấy dấu agar, nhân viên làm nguội khay bằng nước đá. Vấn đề:
++ Làm nguội quá nhanh, tập trung ứng suất gần khay
+- Dấu chính xác hơn
+- Agar không gel hóa
+- Không ảnh hưởng
+= Nước 18–21°C.
+? Ủ agar khay quá 10 phút. Hậu quả:
++ Gel hóa một phần, giảm khả năng sao chép
+- Agar lỏng hơn
+- Bỏng bệnh nhân
+- Không ảnh hưởng
+= Ủ 3–10 phút.
+? Dấu agar trước khi đổ thạch cao nên nhúng vào:
++ Sulfat kali 2%
+- Nước muối
+- Cồn
+- Chlorine đậm đặc
+= Chống bề mặt mềm.
+? Cần mẫu nghiên cứu chỉnh nha nhanh, rẻ. Vật liệu lấy dấu phù hợp:
++ Alginate
+- Polyether
+- Agar với thiết bị
+- ZOE
+= Mẫu nghiên cứu.
+? Cần lấy dấu mão sứ nhiều đơn vị, chính xác, có thể đổ nhiều mẫu. Chọn:
++ Silicone cộng thêm hoặc polyether
+- Alginate
+- Compound
+- ZOE
+= Phục hình cố định.
+? Lấy dấu hàm mất răng toàn bộ, muốn ít nén mô, ổn định lâu. Chọn:
++ ZOE lấy dấu trong khay cá nhân
+- Polyether cứng
+- Silicone putty
+- Compound loại II
+= Hàm toàn bộ.
+? ZOE lấy dấu đông quá chậm. Cách rút ngắn:
++ Thêm một giọt nước hoặc acetate kẽm, trộn lâu hơn
+- Dùng kính trộn lạnh
+- Thêm dầu
+- Giảm oxit kẽm
+= ZOE.
+? Muốn kéo dài thời gian làm việc ZOE:
++ Dùng kính trộn lạnh
+- Thêm nước
+- Thêm acetate kẽm
+- Trộn lâu hơn
+= ZOE.
+? Làm mềm compound que trên ngọn lửa đến khi sôi cháy. Nhận định:
++ Sai, không để sôi hay cháy
+- Đúng, càng nóng càng tốt
+- Bắt buộc
+- Không ảnh hưởng
+= Compound.
+? Ngâm compound trong nước nóng quá lâu. Hậu quả:
++ Giòn do thành phần nhẹ thoát ra
+- Mềm dẻo hơn
+- Đổi màu đẹp
+- Không ảnh hưởng
+= Compound.
+? Bác sĩ dùng găng vinyl khi lấy dấu PVS, vẫn có vùng không đông. Giải thích:
++ Một số găng vinyl cũng ức chế, hoặc răng đã bị nhiễm trước đó
+- Găng vinyl tăng đông
+- Do nhiệt
+- Không thể xảy ra
+= Nhiễm bẩn.
+? Dấu bị biến dạng do keo dán khay chưa khô. Bài học:
++ Phủ keo qua mép, chờ khô trước khi lấy dấu
+- Không dùng keo
+- Bôi keo nhiều hơn khi còn ướt
+- Dùng khay mềm
+= Biến dạng.
+? Lấy dấu PVS putty, bác sĩ ấn khay rất mạnh ngay từ đầu. Nguy cơ:
++ Putty đàn hồi sớm, nén quá mức gây biến dạng
+- Dấu chính xác hơn
+- Không ảnh hưởng
+- Khí hydro tăng
+= PVS putty.
+? Bác sĩ để dấu silicone trong miệng thêm 1–2 phút so với hướng dẫn. Lợi ích:
++ Tăng đàn hồi, giảm biến dạng vĩnh viễn khi gỡ
+- Dấu co nhiều hơn
+- Rách nhiều hơn
+- Không lợi gì
+= Đàn hồi.
+? Nhân viên bị viêm da tay sau thời gian làm việc với một vật liệu lấy dấu. Nghĩ tới:
++ Chất xúc tác polyether
+- Alginate
+- Agar
+- Compound
+= Quá mẫn.
+? Cần lấy dấu một mão đơn chi tiết cao, chi phí thiết bị thấp. Kỹ thuật:
++ Laminate agar – alginate
+- Agar với thiết bị 3 ngăn đầy đủ
+- Compound
+- Thạch cao
+= Laminate.
+? Muốn đổ mẫu epoxy từ dấu PVS. Khuyến cáo:
++ Chờ qua đêm cho khí hydro thoát hết
+- Đổ ngay sau 1 phút
+- Không đổ được
+- Ngâm nước trước
+= Epoxy.
+@nc
+? Theo mô hình Maxwell-Voigt, gỡ dấu nhanh giảm biến dạng vĩnh viễn vì:
++ Lực tác dụng ngắn, phần nhớt ít biến dạng vĩnh viễn
+- Phần lò xo bị phá vỡ
+- Vật liệu cứng hơn khi gỡ chậm
+- Không có lý do
+= Nhớt đàn hồi.
+? Polysulfide bền rách nhất nhưng vẫn nguy hiểm vì:
++ Dễ biến dạng hơn là rách, biến dạng thì không nhìn thấy
+- Rách dễ thấy
+- Không bao giờ biến dạng
+- Quá cứng
+= Bền rách vs biến dạng.
+? Chính xác kích thước khác ổn định kích thước ở chỗ:
++ Chính xác là không đổi khi trùng hợp và ngay sau gỡ; ổn định là không đổi theo thời gian
+- Giống nhau
+- Chính xác chỉ áp dụng cho alginate
+- Ổn định là ngay sau gỡ
+= Định nghĩa.
+? Nguyên nhân thay đổi kích thước dấu đàn hồi gồm các yếu tố sau, TRỪ:
++ Màu vật liệu
+- Mất sản phẩm phụ
+- Co nhiệt từ miệng xuống phòng
+- Hấp thu nước
+= 6 nguyên nhân.
+? Ống trộn 12 lá xoắn tách đôi vật liệu khoảng 2¹¹ lần giúp:
++ Trộn đồng nhất, không lẫn bọt khí
+- Làm vật liệu loãng
+- Làm đông chậm
+- Tăng khí hydro
+= Trộn ống.
+? Vì sao nên ép bỏ một ít vật liệu trước khi gắn ống trộn?
++ Bảo đảm hai thành phần ra đều, tránh sai tỷ lệ đầu ống
+- Để tiết kiệm
+- Để vật liệu lạnh
+- Không cần
+= Trộn ống.
+? Giả dẻo khác lưỡng pha (thixotropy) ở chỗ:
++ Giả dẻo phục hồi độ nhớt ngay; thixotropy cần thời gian phục hồi
+- Giống nhau
+- Thixotropy phục hồi ngay
+- Giả dẻo không giảm nhớt
+= Lưu biến.
+? Vì sao alginate giàu axit mannuronic thích hợp lấy dấu hơn?
++ Giàu guluronic thì gel quá bền, cứng
+- Mannuronic không tạo gel
+- Guluronic không tan
+- Không khác biệt
+= Thành phần alginate.
+? Cấu trúc "brush-heap" của gel hydrocolloid là:
++ Mạng sợi micelle phân nhánh giữ nước bằng mao dẫn
+- Tinh thể ion
+- Mạng S-S
+- Polyme silicone
+= Gel.
+? Vì sao nhiệt độ gel hóa agar không được quá gần nhiệt độ miệng?
++ Agar sẽ không gel hóa được trong miệng
+- Sẽ gây bỏng
+- Sẽ đông quá nhanh
+- Không quan trọng
+= Agar.
+? Độ bền nén alginate tăng gấp đôi trong 4 phút đầu sau gel hóa (330 → 770 kPa). Hệ quả:
++ Chờ ít nhất 3 phút sau gel hóa mới gỡ
+- Gỡ ngay khi gel hóa
+- Chờ 1 giờ
+- Không liên quan gỡ dấu
+= Thời điểm gỡ.
+? Vì sao polyether khó gỡ hơn silicone ở bước phá dính?
++ Ưa nước nên bám mô ướt chặt hơn
+- Kỵ nước
+- Quá mềm
+- Có khí hydro
+= Gỡ dấu.
+? Sản phẩm phụ là nước (polysulfide) và cồn (silicone trùng ngưng) ảnh hưởng:
++ Bay hơi sau đông gây co dấu theo thời gian
+- Không ảnh hưởng
+- Làm dấu nở ra
+- Tăng độ bền rách
+= Sản phẩm phụ.
+? PVS ưa nước có chất hoạt diện không ion, nếu ngâm khử trùng lâu:
++ Chất hoạt diện rò rỉ, dấu kém ưa nước
+- Ưa nước hơn
+- Cứng hơn
+- Không ảnh hưởng
+= Khử trùng.
+? Tăng tỷ lệ chất nền / chất xúc tác thường:
++ Kéo dài thời gian làm việc
+- Rút ngắn
+- Không đổi
+- Làm vật liệu không đông
+= Điều chỉnh.
+? Vì sao compound cần chờ đủ lâu trước khi gỡ?
++ Dẫn nhiệt thấp, lớp sâu nguội chậm
+- Dẫn nhiệt cao
+- Phản ứng hóa học chậm
+- Không cần chờ
+= Compound.
+? Vì sao compound phải đổ mẫu trong 1 giờ?
++ Biến dạng do giải phóng ứng suất khi nhiệt độ thay đổi
+- Vì bốc hơi nước
+- Vì có khí hydro
+- Vì hút nước
+= Ổn định compound.
+? Phản ứng đông ZOE được đẩy nhanh bởi:
++ Nước và acetate kẽm
+- Lạnh
+- Dầu khoáng
+- Lanolin
+= Xúc tác ZOE.
+? Dầu thực vật hoặc dầu khoáng trong chất nền ZOE nhằm:
++ Làm dẻo, giảm kích thích của eugenol
+- Tăng tốc đông
+- Tạo màu
+- Tăng cản quang
+= Thành phần.
+? Nhược điểm của kỹ thuật laminate là:
++ Liên kết agar – alginate yếu, alginate có thể đẩy agar khỏi răng
+- Chi phí thiết bị cao
+- Chi tiết kém
+- Dùng cho nhiều đơn vị
+= Laminate.
+? Vì sao dấu silicone, polyether cứng chỉ nên đổ thạch cao cứng?
++ Gỡ mẫu khó, thạch cao thường dễ gãy
+- Thạch cao thường không đông
+- Thạch cao cứng rẻ hơn
+- Không có lý do
+= Đổ mẫu.
+? Giữa hai lần đổ mẫu từ dấu PVS/polyether không nên quá:
++ 30 phút
+- 1 tuần
+- 1 phút
+- 24 giờ
+= Đổ nhiều mẫu.
+? Silicone cộng thêm làm việc 3,1 phút ở 23°C nhưng 1,8 phút ở 37°C. Hệ quả lâm sàng:
++ Vật liệu đông nhanh trong miệng, cần thao tác nhanh
+- Không ảnh hưởng
+- Nên làm ấm vật liệu trước
+- Đông chậm trong miệng
+= Nhiệt độ.
+? Vì sao ZOE nhớt cao nén mô nhiều hơn?
++ Cần lực lớn hơn để vật liệu chảy, đẩy mô mềm
+- Vì nhẹ
+- Vì đông nhanh
+- Vì ưa nước
+= ZOE.
+? Agar có độ chính xác cao nhất trong hydrocolloid nhưng ít dùng vì:
++ Cần thiết bị, dễ rách, phải đổ mẫu ngay
+- Đắt nhất
+- Độc
+- Không đàn hồi
+= Agar.

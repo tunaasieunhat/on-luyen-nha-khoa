@@ -1,0 +1,735 @@
+@cb
+? Nguyên lý cốt lõi của dán nha khoa là:
++ Lấy đi một ít hydroxyapatite, cho nhựa xâm nhập rồi trùng hợp cài khóa
+- Mài lẹm, mài ngàm để lưu giữ cơ học
+- Dùng xi măng lấp đầy khe hở
+- Làm nóng chảy bề mặt răng
+= Cơ chế trao đổi.
+? Vì sao dán vào ngà khó hơn dán vào men?
++ Ngà ướt, nhiều collagen, ít khoáng hơn
+- Ngà khô và nhiều khoáng
+- Ngà không có ống
+- Ngà cứng hơn men
+= Bài toán ngà.
+? Hệ thống dán thực hiện các chức năng:
++ Chống tách rời, phân bố ứng suất, hàn kín giao diện
+- Tẩy trắng răng
+- Tăng độ cản quang
+- Thay thế mô tủy
+= 3 chức năng.
+? Người đầu tiên xoi mòn men bằng axit phosphoric (1955) là:
++ Buonocore
+- Fusayama
+- Nakabayashi
+- Bowen
+= Buonocore.
+? Kỹ thuật xoi mòn toàn bộ (men + ngà) do ai đề xuất năm 1979?
++ Fusayama
+- Buonocore
+- Hagger
+- Van Meerbeek
+= Total-etch.
+? Khái niệm lớp lai (hybrid layer) gắn với tên:
++ Nakabayashi
+- Buonocore
+- Bowen
+- Hagger
+= 1982–1984.
+? Keo dán thời đầu thất bại chủ yếu do nhựa acrylic:
++ Co ngót > 6% thể tích và hệ số giãn nở nhiệt cao
+- Quá cứng
+- Không trùng hợp
+- Quá đắt
+= Ứng suất phá liên kết.
+? "Dính" (adhesion) là:
++ Lực nối hai bề mặt khi tiếp xúc mật thiết
+- Quá trình gắn vật liệu vào răng
+- Rào chắn không thấm ở giao diện
+- Lấp đầy khe hở
+= Dính là lực.
+? "Dán" (bonding) là:
++ Quá trình gắn vật liệu vào răng qua chất trung gian
+- Lực vật lý giữa hai bề mặt
+- Kết quả không thấm
+- Hiệu quả đệm
+= Dán là quá trình.
+? "Bít kín" (sealing) là:
++ Kết quả tạo rào chắn không thấm ở giao diện, có thể đạt hoặc không
+- Lực nối hai bề mặt
+- Một bước xoi mòn
+- Loại keo dán
+= Bít kín là kết quả.
+? Gắn (luting) khác dán ở chỗ gắn chủ yếu:
++ Lấp đầy khe hở, tạo hiệu quả đệm
+- Tạo lớp lai
+- Liên kết hóa học với Ca²⁺
+- Xoi mòn men
+= Như vữa lấp kẽ gạch.
+? Bước đầu tiên bắt buộc để dán thành công là:
++ Thấm ướt bề mặt
+- Chiếu đèn
+- Đánh bóng
+- Gắn xi măng
+= Năng lượng bề mặt và thấm ướt.
+? Góc tiếp xúc nào thể hiện thấm ướt tốt?
++ Nhỏ hơn 90°
+- Lớn hơn 90°
+- Đúng 180°
+- Không liên quan góc
+= 0° ướt tuyệt đối.
+? Monome có khả năng liên kết hóa học với Ca²⁺ của răng là:
++ 10-MDP, phenyl-P (phosphate), 4-MET (carboxyl)
+- Bis-GMA thuần
+- TEGDMA
+- Camphorquinone
+= Liên kết hóa học.
+? Lớp mùn (smear layer) hình thành do:
++ Mảnh vụn khoáng và hữu cơ khi mài bằng dụng cụ quay
+- Vi khuẩn mảng bám
+- Keo dán thừa
+- Axit xoi mòn
+= Smear layer.
+? Đặc điểm của lớp mùn:
++ Giảm tính thấm ngà nhưng dính rất yếu, cản trở dán
+- Dính rất chắc vào ngà
+- Tăng độ bền dán
+- Không ảnh hưởng dán
+= Phải làm sạch.
+? Chất xoi mòn ưa dùng nhất là:
++ Axit phosphoric 37%
+- Axit hydrofluoric 9%
+- Axit citric 10%
+- EDTA 17%
+= 30–50%, điển hình 37%.
+? Axit phosphoric nồng độ trên 50% gây:
++ Lắng đọng monocalcium phosphate monohydrate, ức chế hòa tan khoáng
+- Xoi mòn sâu hơn có lợi
+- Tạo lớp lai tốt hơn
+- Không thay đổi
+= > 50% không tốt.
+? Chất xoi mòn thường được làm dạng gel để:
++ Đặt đúng chỗ, dễ kiểm soát
+- Xoi mòn sâu hơn
+- Tăng nồng độ axit
+- Không cần rửa
+= Gel.
+? Primer là:
++ Monome lưỡng chức trong dung môi, một đầu kỵ nước, một đầu ưa nước
+- Axit mạnh pH 1
+- Hạt độn nano
+- Chất khơi mào
+= HEMA phổ biến nhất.
+? Monome primer phổ biến nhất là:
++ HEMA
+- Bis-GMA
+- UDMA
+- PMMA
+= Phân tử nhỏ, tan trong nước.
+? Thứ tự độ axit các nhóm chức từ mạnh đến yếu:
++ Sulfonic > phosphonic > phosphoric > carboxylic > alcohol
+- Alcohol > carboxylic > phosphoric
+- Carboxylic > sulfonic > alcohol
+- Phosphoric > sulfonic > alcohol
+= Độ axit.
+? Dung môi đuổi nước tốt nhất nhưng rất nhạy độ ẩm ngà là:
++ Acetone
+- Nước
+- Ethanol
+- Glycerin
+= Acetone.
+? Ưu điểm của dung môi nước là:
++ Tái ngậm nước cho collagen bị khô
+- Bay hơi rất nhanh
+- Dễ loại trừ hoàn toàn
+- Đuổi nước tốt nhất
+= Nước.
+? Keo dán chủ yếu gồm:
++ Dimethacrylate kỵ nước (bis-GMA, TEGDMA, UDMA) và ít HEMA
+- Chỉ axit phosphoric
+- Chỉ nước và ethanol
+- Kẽm oxit và eugenol
+= Keo dán.
+? Đuôi nhựa trong men xoi mòn có chiều dài khoảng:
++ 10–20 µm (khe 20–30 µm)
+- 1 mm
+- 0,1 µm
+- 500 µm
+= Đuôi nhựa men.
+? Liên kết dễ bị thủy phân trong keo dán là:
++ Liên kết ester
+- Liên kết methacrylamide
+- Liên kết kim loại
+- Liên kết ion Ca–P
+= Methacrylamide bền hơn.
+? Silane có cấu trúc:
++ M-R-X
+- A-B-A
+- Ca-P-O
+- C-H-O
+= Silane.
+? Chất khơi mào quang trùng hợp phổ biến là:
++ Camphorquinone
+- Benzoyl peroxide
+- Glutaraldehyde
+- Chlorhexidine
+= CQ.
+? Glutaraldehyde trong keo dán có tác dụng:
++ Giảm nhạy cảm ngà, cố định collagen
+- Kháng khuẩn chính
+- Khơi mào trùng hợp
+- Phóng thích fluoride
+= Gluma.
+? Chất ức chế MMPs, giúp bảo vệ lớp lai là:
++ Chlorhexidine
+- Camphorquinone
+- HEMA
+- Acetone
+= MMPs.
+? Mục tiêu độ bền dán tối thiểu được đề xuất khoảng:
++ 20 MPa
+- 2 MPa
+- 200 MPa
+- 0,2 MPa
+= ≈ 20 MPa.
+? Vi lậu thường được đánh giá bằng:
++ Chất nhuộm màu xâm nhập
+- Đo độ cứng
+- X-quang
+- Đo màu Munsell
+= Vi lậu.
+? Phân loại keo dán theo van Meerbeek (2003) dựa vào:
++ Cơ chế (xoi mòn – rửa hay tự xoi mòn) và số bước
+- Màu sắc
+- Giá thành
+- Nước sản xuất
+= Van Meerbeek.
+? Keo dán thế hệ 4 là:
++ Xoi mòn và rửa 3 bước
+- Xoi mòn và rửa 2 bước
+- Tự xoi mòn 2 bước
+- Tự xoi mòn 1 bước
+= Chuẩn vàng.
+? Keo dán thế hệ 5 gộp chung:
++ Primer và keo dán
+- Axit và primer
+- Axit, primer và keo
+- Không gộp gì
+= Thế hệ 5.
+? Keo dán thế hệ 6 gộp chung:
++ Axit và primer (primer tự xoi mòn)
+- Primer và keo dán
+- Không gộp gì
+- Axit và keo
+= Thế hệ 6.
+? Clearfil SE Bond thuộc nhóm:
++ Tự xoi mòn 2 bước (thế hệ 6)
+- Xoi mòn và rửa 3 bước
+- Xoi mòn và rửa 2 bước
+- Tự xoi mòn 1 bước
+= Clearfil SE.
+? Keo "ba trong một" là:
++ Thế hệ 7 (tự xoi mòn 1 bước)
+- Thế hệ 4
+- Thế hệ 5
+- Thế hệ 6
+= Một lọ.
+? Mẹo nhớ "4-5 rửa, 6-7 không rửa" nghĩa là:
++ Thế hệ 4, 5 xoi mòn rồi rửa; thế hệ 6, 7 tự xoi mòn không rửa
+- Thế hệ 4, 5 không cần axit
+- Thế hệ 6, 7 phải rửa 2 lần
+- Không có ý nghĩa
+= Mẹo nhớ.
+? Keo đa năng (universal) có đặc điểm:
++ Dùng được cả kiểu tự xoi mòn lẫn xoi mòn toàn bộ
+- Chỉ dùng cho men
+- Không chứa monome phosphate
+- Chỉ dùng với amalgam
+= Scotchbond Universal.
+? Ưu điểm nổi bật của keo tự xoi mòn so với xoi mòn và rửa:
++ Nhanh hơn, bít kín ngà tốt, ít ê buốt
+- Độ bền dán men cao hơn
+- Nhiều bước hơn
+- Không cần chiếu đèn
+= Tự xoi mòn.
+? Xoi mòn men bằng axit lấy đi khoảng:
++ 10 µm men, lộ trụ men dạng tổ ong
+- 1 mm men
+- Toàn bộ men
+- 0,01 µm
+= Xoi mòn men.
+? Kiểu xoi mòn men hòa tan trung tâm trụ là:
++ Loại I
+- Loại II
+- Loại III
+- Loại IV
+= Loại II hòa tan ngoại biên.
+? Dấu hiệu lâm sàng của men đã xoi mòn là:
++ Màu trắng đục, mờ
+- Bóng láng
+- Vàng nâu
+- Trong suốt
+= Trắng phấn.
+? Trước khi xoi mòn nên làm sạch bằng:
++ Bột pumice, không dùng bột đánh bóng có dầu
+- Bột đánh bóng có dầu
+- Nước bọt
+- Cồn tuyệt đối
+= Pumice.
+? Thành phần ngà theo thể tích khoảng:
++ 50% khoáng, 30% hữu cơ, 20% nước
+- 96% khoáng
+- 10% khoáng, 90% nước
+- 100% collagen
+= Ngà.
+? Thời gian xoi mòn hiện nay với đa số chất xoi mòn khoảng:
++ 15 giây
+- 2 phút
+- 5 phút
+- 1 giây
+= 15 giây.
+? Nếu bề mặt đã xoi mòn bị nhiễm nước bọt, cần:
++ Rửa sạch và xoi mòn lại khoảng 10 giây
+- Thổi khô rồi bôi keo luôn
+- Bỏ qua
+- Lau bằng gạc
+= Nhiễm bẩn.
+? Giải pháp tốt nhất chống nhiễm bẩn khi dán là:
++ Đê cao su
+- Cuộn gòn
+- Ống hút nước bọt
+- Gạc
+= Rubber dam.
+? Nhược điểm của axit xoi mòn dạng lỏng:
++ Dễ chảy tràn ra men không cần dán và mô mềm
+- Khó rửa sạch phụ gia
+- Không xoi mòn được
+- Phải bơm bằng ống chích
+= Lỏng vs gel.
+? Ứng dụng chọn keo 3 bước (xoi mòn và rửa) theo gợi ý là:
++ Dán sườn composite
+- Phục hình toàn sứ
+- Không dùng keo riêng
+- Sealant
+= Chọn theo tình huống.
+? Xi măng nhựa tự dán điển hình là:
++ RelyX Unicem
+- Clearfil SE Bond
+- Scotchbond Multi-Purpose
+- G-Bond
+= Không cần keo riêng.
+? Sửa soạn bề mặt phục hình sứ trước khi gắn gồm:
++ Thổi cát, xoi mòn axit hydrofluoric, silane hóa
+- Xoi mòn axit phosphoric 37% trên ngà
+- Đánh bóng có dầu
+- Bôi ZOE
+= Sứ.
+? Veneer nên gắn bằng xi măng nhựa loại:
++ Quang trùng hợp
+- Hóa trùng hợp
+- Tự dán
+- ZOE
+= Veneer.
+? C-factor trong ống tủy có thể:
++ Trên 1.000
+- Dưới 1
+- Bằng 0
+- Khoảng 5
+= Ứng suất co ngót lớn.
+? Sealer GIC trong nội nha có nhược điểm:
++ Không dính gutta-percha
+- Không dính ngà
+- Co ngót quá lớn
+- Gây đổi màu
+= GIC.
+? Độ bền dán amalgam bằng keo khoảng:
++ 6–15 MPa
+- 60–100 MPa
+- 0,1 MPa
+- 200 MPa
+= Phụ trợ.
+? Sealant hố rãnh cần đặc tính:
++ Độ nhớt thấp để chảy vào đáy rãnh
+- Độ nhớt rất cao
+- Nhiều hạt độn thô
+- Không trùng hợp
+= Sealant.
+? Hiệu quả sealant sau 7 năm: tỷ lệ răng cối lớn thứ nhất không sâu là:
++ 78% so với 31% nhóm chứng
+- 31% so với 78%
+- 50% so với 50%
+- 100% so với 0%
+= Sealant.
+? PRR (phục hồi nhựa phòng ngừa) gồm:
++ Sửa soạn tối thiểu + composite + sealant
+- Amalgam + sealant
+- Mão toàn phần
+- Chỉ bôi fluoride
+= 75% sau 9 năm.
+? Primer tự xoi mòn được tạo ra bằng cách:
++ Tăng monome axit trong HEMA đến pH ~1–2
+- Thêm nước vào HEMA
+- Thêm hạt độn
+- Bỏ dung môi
+= Self-etch primer.
+@vd case
+? Sau xoi mòn và rửa, bác sĩ thổi khô ngà đến khi trắng đục rồi bôi keo 2 bước. Hậu quả có thể:
++ Collagen sụm, nhựa không xâm nhập, độ bền dán giảm
+- Độ bền dán tăng
+- Lớp lai dày hơn
+- Không ảnh hưởng
+= Ngà phải giữ ẩm.
+? Bác sĩ lỡ thổi khô ngà quá mức sau xoi mòn. Cách xử lý:
++ Làm ẩm lại bằng nước rồi mới bôi primer
+- Xoi mòn lại 60 giây
+- Bôi keo ngay
+- Thổi khô thêm
+= Rewet.
+? Đang bôi keo thì vùng xoang bị nhiễm máu. Xử lý đúng:
++ Rửa sạch, xoi mòn lại khoảng 10 giây, cách ly lại
+- Lau gạc rồi dán tiếp
+- Chiếu đèn lâu hơn
+- Bôi thêm keo dày
+= Nhiễm bẩn.
+? Bác sĩ dùng keo tự xoi mòn nhẹ cho xoang có nhiều men ở bờ. Để tăng dán men nên:
++ Xoi mòn chọn lọc men bằng axit phosphoric trước
+- Xoi mòn toàn bộ ngà 60 giây
+- Bỏ keo, chỉ dùng composite
+- Thổi khô men bằng khí có dầu
+= Selective enamel etch.
+? Bệnh nhân hay ê buốt sau trám composite. Chọn hệ dán nào giúp giảm ê buốt?
++ Tự xoi mòn (thế hệ 6)
+- Xoi mòn và rửa xoi mòn ngà lâu
+- Không dùng keo
+- Axit phosphoric 60%
+= Ít ê buốt.
+? Trẻ có răng sữa cần dán sealant. Điều chỉnh xoi mòn:
++ Kéo dài thời gian xoi mòn vì men răng sữa ít trụ
+- Rút ngắn còn 3 giây
+- Không xoi mòn
+- Dùng HF
+= Răng sữa.
+? Bệnh nhân có men nhiễm fluor cần dán composite. Lưu ý:
++ Mài nhẹ lớp men ngoài và kéo dài thời gian xoi mòn
+- Rút ngắn xoi mòn
+- Không cần xoi mòn
+- Dùng bột đánh bóng có dầu
+= Men nhiễm fluor.
+? Bác sĩ dùng gel axit nhưng rửa nhanh 3 giây. Hậu quả:
++ Sót hạt silica chặn đuôi nhựa, giảm độ bền dán
+- Tăng độ bền dán
+- Lớp lai dày hơn
+- Không ảnh hưởng
+= Rửa ~20 giây.
+? Khi xoi mòn men, bác sĩ thấy bọt khí trong gel. Hậu quả:
++ Chỗ có bọt không được xoi mòn
+- Xoi mòn sâu hơn
+- Rút ngắn thời gian
+- Không ảnh hưởng
+= Tránh bọt khí.
+? Bác sĩ xoi mòn men 60 giây vì nghĩ càng lâu càng tốt. Nhận định:
++ Không tăng độ sâu khe đáng kể, mất khoáng quá mức, có thể giảm dán
+- Đúng, càng lâu càng bền
+- Bắt buộc với mọi răng
+- Làm men cứng hơn
+= 15 giây đủ.
+? Cần gắn phục hình toàn sứ bằng xi măng nhựa. Keo dán gợi ý:
++ Keo 1 bước (thế hệ 7)
+- Keo 3 bước bắt buộc
+- Không dán
+- ZOE
+= Bảng chọn keo.
+? Gắn mắc cài chỉnh nha, bác sĩ định dùng xi măng tự dán cho nhanh. Nhận định:
++ Không khuyến cáo vì độ bền dán thấp hơn
+- Lựa chọn tốt nhất
+- Bắt buộc dùng
+- Tăng độ bền gấp đôi
+= Mắc cài.
+? Dán mắc cài lên răng có miếng trám amalgam. Cách xử lý bề mặt:
++ Mài nhám, thổi cát và dùng chất chứa 4-META, 10-MDP
+- Xoi mòn axit phosphoric như men
+- Không cần xử lý
+- Bôi ZOE
+= Kim loại, amalgam.
+? Sau khi dùng NaOCl tưới rửa ống tủy, bác sĩ dán chốt sợi ngay. Lo ngại:
++ NaOCl biến đổi collagen làm giảm độ bền dán
+- NaOCl tăng độ bền dán
+- Không ảnh hưởng
+- NaOCl làm trùng hợp nhanh
+= Nội nha.
+? Bác sĩ trám amalgam lớn, muốn giảm vi lậu và tăng kháng nứt. Có thể:
++ Dùng keo dán amalgam (lớp keo dày) nhưng vẫn giữ lưu giữ cơ học
+- Bỏ hoàn toàn lưu giữ cơ học
+- Dùng sealant phủ ngoài
+- Không có cách
+= Amalgam bonding.
+? Trẻ 7 tuổi, răng 6 mới mọc có rãnh sâu chưa sâu răng. Biện pháp dự phòng:
++ Trám bít hố rãnh (sealant)
+- Mão kim loại
+- Trám amalgam
+- Nhổ răng
+= Sealant.
+? Răng có tổn thương sâu sớm ở rãnh. Nếu đặt sealant và sealant giữ tốt thì:
++ Sâu không tiến triển
+- Sâu lan nhanh hơn
+- Phải mài bỏ ngay
+- Gây viêm tủy
+= Sealant trên sâu sớm.
+? Bác sĩ dùng keo dung môi acetone, bề mặt ngà quá ướt. Hậu quả:
++ Nhựa không thay được nước, gây vi lậu
+- Dán tốt hơn
+- Collagen sụm
+- Không ảnh hưởng
+= Quá ướt.
+? Bác sĩ dùng primer dung môi cao. Kỹ thuật đúng:
++ Bôi nhiều lớp vì lớp mỏng
+- Bôi một lớp mỏng duy nhất
+- Không thổi
+- Rửa nước sau bôi
+= Dung môi cao.
+? Miếng trám dán bằng keo 1 bước có bờ dễ đổi màu sau thời gian. Giải thích:
++ Keo 1 bước xoi mòn men kém, bờ dễ vi lậu
+- Keo quá kỵ nước
+- Do đê cao su
+- Do xoi mòn quá lâu
+= Đổi màu bờ.
+? Bác sĩ muốn độ bền dán ngà ổn định lâu dài nhất. Lựa chọn:
++ Keo xoi mòn và rửa 3 bước
+- Keo 2 bước xoi mòn và rửa
+- Keo 1 bước
+- Không dùng keo
+= 2 bước giảm sau 4–5 năm.
+? Dán composite cho bệnh nhân khó cách ly, nước bọt nhiều. Biện pháp quan trọng nhất:
++ Đặt đê cao su
+- Tăng thời gian chiếu đèn
+- Dùng keo nhiều lớp
+- Bỏ xoi mòn
+= Kiểm soát ẩm.
+? Trám xoang sâu sát tủy, bác sĩ xoi mòn ngà sâu kéo dài. Nguy cơ:
++ Phản ứng tủy
+- Tăng độ bền dán vượt trội
+- Không ảnh hưởng
+- Giảm ê buốt
+= Xoi mòn quá sâu.
+? Phục hồi gần tủy cần giảm nhạy cảm ngà, bác sĩ chọn chất có:
++ Glutaraldehyde (ví dụ Gluma)
+- Acetone nồng độ cao
+- Axit phosphoric 60%
+- BPO
+= Giảm nhạy cảm.
+? Bác sĩ chọn keo chứa MDPB. Mục đích:
++ Kháng khuẩn
+- Khơi mào trùng hợp
+- Làm trắng
+- Tăng độ nhớt
+= Clearfil Protect Bond.
+? Thử nghiệm phá mẫu dán thấy gãy trong ngà chứ không ở giao diện. Kết luận:
++ Độ bền dán đã vượt độ bền ngà
+- Keo dán kém
+- Ngà quá cứng
+- Thử nghiệm sai hoàn toàn
+= Keo hiện đại.
+? Bác sĩ muốn trám composite với độ bền dán cao, kiểm soát được nhiều bước. Ưu tiên:
++ Xoi mòn và rửa
+- Keo 1 bước
+- Không dán
+- Xi măng tự dán
+= Bảng so sánh.
+? Bác sĩ dùng keo tự xoi mòn nhưng trùng hợp hóa học cho phục hình. Lưu ý:
++ Nhiều keo tự xoi mòn chỉ tương thích với quang trùng hợp
+- Hoàn toàn tương thích
+- Tăng độ bền dán
+- Không cần lưu ý
+= Hạn chế tự xoi mòn.
+? Dán composite vào sườn composite cũ cần sửa chữa. Gợi ý theo bảng:
++ Keo 3 bước xoi mòn và rửa
+- Keo 1 bước
+- ZOE
+- Xi măng tự dán
+= Sườn composite.
+? Bác sĩ thổi men bằng khí có dầu sau xoi mòn. Hậu quả:
++ Nhiễm dầu làm giảm mạnh độ bền dán
+- Tăng độ bóng
+- Không sao
+- Tăng thấm ướt
+= Khí không dầu.
+? Kỹ thuật viên xử lý mặt trong mão sứ trước gắn nhưng quên silane. Hậu quả:
++ Giảm liên kết hóa học giữa sứ và xi măng nhựa
+- Tăng độ bền dán
+- Mão đổi màu
+- Không ảnh hưởng
+= Silane hóa.
+? Bác sĩ chọn keo có hạt độn để tạo màng dày. Lợi ích:
++ Tăng độ bền, giảm ứng suất co ngót, giảm ức chế oxy
+- Xâm nhập collagen tốt hơn chắc chắn
+- Làm keo loãng hơn
+- Giảm độ bền
+= Hạt độn nano.
+? Lớp keo dán có nhiều bọt khí do độ quánh cao. Hệ quả:
++ Tạo vùng ức chế oxy, giảm chất lượng dán
+- Tăng độ bền
+- Không ảnh hưởng
+- Giúp đông nhanh
+= Độ quánh.
+? Dán mắc cài tốt còn giúp lâm sàng:
++ Giảm nguy cơ đốm trắng mất khoáng quanh mắc cài
+- Răng trắng hơn
+- Không cần vệ sinh
+- Giảm thời gian chỉnh nha một nửa
+= Lợi ích.
+? Trám bít ống tủy bằng hệ Resilon. Khó khăn chính khi dán trong ống tủy:
++ C-factor rất cao, khó kiểm soát keo và dung môi
+- Ống tủy quá rộng
+- Ngà ống tủy không có collagen
+- Không cần keo
+= Nội nha.
+? Bệnh nhân hỏi vì sao trám dán bảo tồn mô hơn amalgam truyền thống. Giải thích:
++ Không cần mài lẹm, mài ngàm lưu giữ cơ học
+- Vì composite cứng hơn
+- Vì dán không cần xoi mòn
+- Vì amalgam co ngót
+= Bảo tồn mô răng.
+@nc
+? Vì sao keo 2 bước xoi mòn và rửa giảm độ bền ngà sau 4–5 năm?
++ Giao diện ưa nước hút nước, collagen lớp lai bị MMPs thoái biến
+- Do men bị hòa tan
+- Do keo quá kỵ nước
+- Do thiếu axit
+= Lão hóa lớp lai.
+? Siêu lậu (nanoleakage) xảy ra khi:
++ Vùng khử khoáng sâu hơn vùng nhựa thấm được, để lại collagen trần
+- Nhựa thấm sâu hơn vùng khử khoáng
+- Không xoi mòn
+- Men bị nứt
+= Nanoleakage.
+? Keo tự xoi mòn nhẹ (pH ≈ 2) dán ngà tốt nhờ:
++ Còn hydroxyapatite cho 10-MDP liên kết hóa học với Ca²⁺
+- Hòa tan toàn bộ khoáng
+- Tạo lớp lai rất dày
+- Không có monome axit
+= Liên kết hóa học.
+? Keo tự xoi mòn mạnh (pH < 1) có cơ chế giống:
++ Xoi mòn và rửa
+- Keo 3 bước có lớp mùn nguyên vẹn
+- Xi măng GIC
+- Silane
+= Mạnh.
+? Keo dán phải vừa kỵ nước vừa ưa nước vì:
++ Cần kỵ nước để ngăn dịch thấm và ưa nước để khuếch tán vào ngà ướt
+- Chỉ cần kỵ nước
+- Chỉ cần ưa nước
+- Không quan trọng
+= Mâu thuẫn ngà.
+? Vì sao làm ẩm lại ngà sau khi khô quá vẫn không hoàn toàn như ban đầu?
++ Collagen bung lại nhưng không phục hồi hoàn toàn khung ban đầu
+- Vì nước làm hòa tan collagen
+- Vì nước làm trùng hợp keo
+- Vì ngà hết khoáng
+= Rewet.
+? Nếu men quanh bờ được hàn kín tốt, độ bền dán ngà giữ lâu hơn vì:
++ Men bảo vệ giao diện ngà khỏi nước và enzym
+- Men làm ngà cứng hơn
+- Men phóng thích fluoride
+- Men tăng C-factor
+= Enamel seal.
+? Hạn chế lớn hiện nay của dán composite chủ yếu đến từ:
++ Ứng suất co ngót trùng hợp của composite
+- Độ bền keo quá thấp
+- Không có chất xoi mòn
+- Men không xoi mòn được
+= Co ngót.
+? Ở men, xoi mòn giúp dán nhờ các yếu tố sau, TRỪ:
++ Giảm năng lượng bề mặt
+- Tăng diện tích
+- Tăng độ nhám
+- Tăng thấm ướt
+= Xoi mòn tăng năng lượng bề mặt.
+? Vì sao lớp 5 µm ngoài cùng của men khó xoi mòn?
++ Men vô định hình, không có cấu trúc trụ rõ
+- Vì quá mềm
+- Vì nhiều collagen
+- Vì nhiều nước
+= Men không trụ.
+? Monome có liên kết methacrylamide được dùng thay ester nhằm:
++ Tăng độ bền chống thủy phân
+- Tăng tốc bay hơi
+- Giảm độ bền
+- Tăng màu
+= Methacrylamide.
+? Có quan điểm chỉ làm sạch một phần lớp mùn ở ngà vì:
++ Giữ tác dụng bảo vệ giảm thấm ngà mà keo vẫn vào ống ngà
+- Lớp mùn dính rất chắc
+- Lớp mùn tăng độ bền dán
+- Không cần keo
+= Smear layer.
+? Hạt độn nano trong keo còn tranh cãi vì:
++ Chưa chắc lọt vào khe collagen (~20 nm)
+- Quá lớn hơn 1 mm
+- Không làm tăng độ bền
+- Gây độc tủy
+= Silica 40 nm.
+? Gel xoi mòn có thể xâm nhập kém hơn dạng lỏng do:
++ Chất làm đặc và phụ gia hạn chế chảy vào vi lỗ
+- Nồng độ axit thấp hơn nhiều
+- Không có axit
+- Quá loãng
+= Gel vs lỏng.
+? Keo 2 bước tự xoi mòn và keo 2 bước xoi mòn – rửa khác nhau ở chỗ:
++ Thế hệ 6 gộp axit + primer; thế hệ 5 gộp primer + keo
+- Giống hệt nhau
+- Thế hệ 5 không dùng axit
+- Thế hệ 6 phải rửa
+= Hai loại 2 bước.
+? Vì sao xi măng nhựa có độ bền dán zirconia tốt hơn xi măng thường?
++ Có monome phosphate (10-MDP) liên kết hóa học với oxit kim loại và cơ tính vượt trội
+- Vì xi măng nhựa tan trong nước
+- Vì zirconia xoi mòn dễ bằng HF
+- Vì xi măng thường có silane
+= Zirconia.
+? Tỷ lệ bong sealant khoảng 5% mỗi năm cho thấy:
++ Cần kiểm tra định kỳ và trám bổ sung khi bong
+- Sealant không bao giờ bong
+- Không cần tái khám
+- Sealant vô hiệu
+= Duy trì.
+? Đánh giá độ bền dán bằng vi căng (microtensile) dùng mẫu thiết diện nhỏ ~1 mm² nhằm:
++ Giảm khuyết tật, phân bố ứng suất đồng đều hơn
+- Tăng diện tích dán
+- Đo màu sắc
+- Đo vi lậu
+= Microtensile.
+? Lý do chính keo một bước thế hệ 7 dễ bị thoái biến theo thời gian:
++ Hàm lượng monome ưa nước và nước cao, lớp keo hoạt động như màng bán thấm
+- Không có HEMA
+- Quá kỵ nước
+- Có nhiều bước
+= Ưa nước.
+? Dán amalgam có cơ chế chủ yếu là:
++ Vi cơ học khi nhồi amalgam vào lớp keo còn nhớt
+- Liên kết ion với Hg
+- Xoi mòn amalgam
+- Lớp lai trong amalgam
+= Amalgam bonding.
+? Ba điều kiện để dán thành công là:
++ Bảo tồn cấu trúc răng, lưu giữ tối ưu, ngăn vi lậu
+- Màu đẹp, giá rẻ, nhanh
+- Không xoi mòn, không keo, không đèn
+- Mài lẹm, mài ngàm, gắn xi măng
+= 3 điều kiện.
+? Một nhược điểm của dung môi nước trong primer là:
++ Không bay hơi nhanh, khó loại trừ, có thể cản trở dán
+- Đuổi nước tốt quá mức
+- Gây sụm collagen
+- Bay hơi tức thì
+= Nước.
+? PRR có tỷ lệ thành công 75% sau 9 năm, cao hơn amalgam vì:
++ Sửa soạn tối thiểu và bít kín hố rãnh còn lại
+- Dùng nhiều mô răng hơn
+- Không cần dán
+- Amalgam không có lưu giữ
+= PRR.
+? Trong hệ tự xoi mòn, lớp mùn được:
++ Hòa tan và kết hợp vào lớp lai, không rửa bỏ
+- Rửa bỏ hoàn toàn
+- Giữ nguyên không đổi
+- Biến thành men
+= Self-etch.

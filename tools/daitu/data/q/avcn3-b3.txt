@@ -1,0 +1,62 @@
+@cb
+? Phần nào của bài báo trả lời câu hỏi "Why did they do the study?"
++ Introduction
+- Methods
+- Results
+- References
+= Introduction (background) giải thích lý do nghiên cứu.
+? Phần nào liệt kê các tài liệu được trích dẫn trong bài?
++ References
+- Abstract
+- Keyword
+- Limitation
+= References = tài liệu tham khảo.
+? Phần "Limitation" của bài báo nói về:
++ Hạn chế của nghiên cứu
+- Kết luận chính
+- Từ khóa
+- Cách chọn mẫu
+= Limitation thường nằm trong Discussion.
+@nc
+? Câu "A total of 312 patients were included; the mean age was 45 years." nằm ở phần nào?
++ Results
+- Methods
+- Introduction
+- Conclusion
+= Mô tả số liệu thu được = Results.
+? Câu "Patients were examined by two calibrated dentists using a WHO probe." nằm ở phần nào?
++ Methods
+- Results
+- Discussion
+- Abstract keyword
+= Mô tả cách làm = Methods.
+? Câu "Our findings are consistent with those of Smith et al., but the small sample size may limit generalization." nằm ở phần nào?
++ Discussion
+- Methods
+- Results
+- Title
+= So sánh với nghiên cứu khác và nêu hạn chế = Discussion.
+? Cấu trúc tóm tắt có cấu trúc (structured abstract) thường gồm:
++ Background – Methods – Results – Conclusion
+- Title – Keyword – References – Limitation
+- Introduction – References – Title – Discussion
+- Results – Title – Keyword – Methods
+= Abstract có cấu trúc theo IMRaD rút gọn.
+? Khi chỉ có 1 phút đọc một bài báo, nên đọc phần nào trước để biết bài nói gì?
++ Title và abstract
+- References
+- Methods chi tiết
+- Bảng phụ lục
+= Title + abstract cho biết nội dung chính.
+? Câu "In conclusion, fluoride varnish reduced caries by 30% in this population." nằm ở phần:
++ Conclusion
+- Methods
+- Introduction
+- References
+= "In conclusion" mở đầu phần kết luận.
+? Ý nghĩa của "keywords" trong bài báo là:
++ Giúp phân loại và tìm kiếm bài báo trên cơ sở dữ liệu
+- Liệt kê tác giả
+- Tóm tắt kết quả
+- Nêu hạn chế
+= Từ khóa phục vụ tìm kiếm.

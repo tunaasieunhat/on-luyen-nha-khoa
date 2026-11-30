@@ -1,0 +1,735 @@
+@cb
+? Vật liệu làm nền hàm giả phổ biến từ thập niên 1940 đến nay là:
++ PMMA dạng bột – lỏng
+- Cao su silicone
+- Hợp kim Co-Cr
+- Sứ feldspathic
+= PMMA.
+? Phần lỏng của nhựa acrylic chủ yếu là:
++ Methyl methacrylate (MMA) chưa trùng hợp
+- Hạt PMMA tiền trùng hợp
+- Benzoyl peroxide
+- Thạch cao
+= Lỏng là monome.
+? Phần bột của nhựa nấu gồm:
++ Hạt PMMA tiền trùng hợp và benzoyl peroxide
+- MMA và hydroquinone
+- Glycol dimethacrylate và amin
+- Camphorquinone và silica
+= Bột.
+? Vai trò của benzoyl peroxide trong nhựa nấu là:
++ Chất khơi mào
+- Chất ức chế
+- Chất liên kết ngang
+- Chất làm dẻo
+= BPO.
+? Vai trò của hydroquinone trong phần lỏng là:
++ Chất ức chế, ngăn trùng hợp khi bảo quản
+- Chất khơi mào
+- Chất liên kết ngang
+- Chất tạo màu
+= Hydroquinone.
+? Glycol dimethacrylate (1–2%) đóng vai trò:
++ Chất liên kết ngang, tăng kháng biến dạng
+- Chất khơi mào
+- Chất ức chế
+- Chất cách ly
+= Cross-linker.
+? Ở nhựa nấu, chất kích hoạt là:
++ Nhiệt
+- Amin bậc 3
+- Ánh sáng xanh
+- Nước
+= Nhiệt kích hoạt.
+? Benzoyl peroxide bắt đầu phân hủy tạo gốc tự do khi nhiệt độ:
++ Trên 60°C
+- Dưới 0°C
+- Đúng 37°C
+- Trên 200°C
+= > 60°C.
+? Loại bỏ sáp khỏi khuôn bằng cách:
++ Ngâm khuôn trong nước sôi khoảng 4 phút
+- Nung lò 900°C
+- Ngâm cồn
+- Chiếu đèn
+= Loại sáp.
+? Chất cách ly phổ biến nhất khi ép nhựa là:
++ Dung dịch alginat tan trong nước
+- Vaseline
+- Dầu silicone
+- Axit phosphoric
+= Alginat canxi.
+? Mục đích của chất cách ly là:
++ Ngăn nước thạch cao vào nhựa và ngăn nhựa dính thạch cao
+- Tăng độ cứng nhựa
+- Tạo màu nền hàm
+- Làm trùng hợp nhanh
+= Cách ly.
+? Trùng hợp MMA thành PMMA làm giảm thể tích khoảng:
++ 21%
+- 7%
+- 1%
+- 50%
+= 21%.
+? Tỷ lệ polyme : monome theo thể tích thường dùng là:
++ 3 : 1
+- 1 : 3
+- 1 : 1
+- 10 : 1
+= Co ngót còn ~7%.
+? Với tỷ lệ bột/lỏng 3:1, co ngót thể tích còn khoảng:
++ 7%
+- 21%
+- 0,1%
+- 30%
+= ~7%.
+? Thứ tự 5 giai đoạn tương tác polyme – monome là:
++ Cát – sợi – dẻo – cao su – cứng
+- Sợi – cát – dẻo – cứng – cao su
+- Dẻo – cát – sợi – cao su – cứng
+- Cát – dẻo – sợi – cứng – cao su
+= Mẹo nhớ.
+? Giai đoạn lý tưởng để ép nhựa là:
++ Giai đoạn dẻo
+- Giai đoạn cát
+- Giai đoạn sợi
+- Giai đoạn cao su
+= Hết dính, chưa đàn hồi.
+? Giai đoạn sợi có đặc điểm:
++ Hỗn hợp dính, kéo thành sợi
+- Thô như cát
+- Đàn hồi
+- Khô cứng
+= Sợi.
+? Thời gian làm việc (giai đoạn dẻo) của nhựa nấu khoảng:
++ 5 phút
+- 30 giây
+- 1 giờ
+- 8 giờ
+= ~5 phút.
+? Kéo dài thời gian làm việc của nhựa bằng cách:
++ Bảo quản trong tủ lạnh, hộp kín
+- Đun nóng hỗn hợp
+- Thêm nhiều monome
+- Để ngoài nắng
+= Tủ lạnh.
+? Lượng nhựa ép thừa sẽ gây:
++ Chạy răng, nền hàm quá dày
+- Bọt trong hàm
+- Hàm quá mỏng
+- Không trùng hợp
+= Thừa nhựa.
+? Lượng nhựa ép thiếu sẽ gây:
++ Bọt trong hàm
+- Chạy răng
+- Nền quá dày
+- Cong vênh
+= Thiếu nhựa.
+? Phản ứng trùng hợp nhựa nấu có đặc điểm:
++ Tỏa nhiệt
+- Thu nhiệt
+- Không trao đổi nhiệt
+- Cần làm lạnh
+= Tỏa nhiệt.
+? Điểm sôi của monome MMA là:
++ 100,8°C
+- 60°C
+- 37°C
+- 180°C
+= Vượt điểm sôi gây xốp.
+? Chu trình nấu chậm là:
++ 74°C trong 8 giờ, sau đó 100°C trong 1 giờ
+- 100°C ngay từ đầu trong 20 phút
+- 37°C trong 24 giờ
+- 180°C trong 30 phút
+= Nấu chậm.
+? Chu trình nấu nhanh là:
++ 72°C khoảng 2 giờ, sau đó 100°C trong 1 giờ
+- 74°C trong 8 giờ
+- 100°C ngay trong 5 phút
+- 150°C trong 2 giờ
+= Nấu nhanh.
+? Sau khi nấu, khuôn cần:
++ Nguội từ từ đến nhiệt độ phòng
+- Nhúng nước đá ngay
+- Mở khuôn khi còn nóng
+- Nung tiếp
+= Tránh biến dạng.
+? Hàm giả sau khi gỡ khuôn cần:
++ Ngâm trong nước đến khi giao bệnh nhân
+- Để khô ngoài không khí
+- Ngâm cồn
+- Hấp nhiệt
+= Ngâm nước.
+? Chất kích hoạt của nhựa tự cứng là:
++ Amin bậc 3 (dimethyl-para-toluidine)
+- Nhiệt
+- Ánh sáng
+- Hydroquinone
+= Hóa trùng hợp.
+? Monome tự do còn lại trong nhựa tự cứng khoảng:
++ 3–5%
+- 0,2–0,5%
+- 20%
+- 0%
+= Nhựa nấu 0,2–0,5%.
+? Nhựa tự cứng kém ổn định màu vì:
++ Amin bậc 3 bị oxy hóa
+- Có nhiều chất liên kết ngang
+- Không có BPO
+- Trùng hợp quá đầy đủ
+= Đổi màu.
+? Ưu điểm của nhựa tự cứng so với nhựa nấu:
++ Ít co ngót, chính xác hơn
+- Bền hơn
+- Ít monome dư hơn
+- Ổn định màu hơn
+= Chính xác.
+? Khi ép nhựa tự cứng cần duy trì áp lực ít nhất:
++ 3 giờ sau khi ép xong
+- 5 phút
+- 30 giây
+- 24 ngày
+= Trùng hợp đầy đủ.
+? Nhựa nền hàm quang trùng hợp thực chất là:
++ Composite (khuôn UDMA, độn silic) với chất khơi mào camphorquinone
+- PMMA nhiệt trùng hợp
+- Cao su silicone
+- Sứ
+= Quang trùng hợp.
+? Nhựa quang trùng hợp nền hàm được cung cấp dạng:
++ Tấm và que trong bao kín
+- Bột – lỏng
+- Dạng gel 2 tuýp
+- Khối CAD/CAM
+= Tấm và que.
+? Mật độ MMA thay đổi khi trùng hợp từ:
++ 0,94 lên 1,19 g/cm³
+- 1,19 xuống 0,94
+- 2,5 lên 3
+- Không đổi
+= Co ngót.
+? Co ngót tuyến tính thực tế của nhựa nền hàm hiếm khi vượt:
++ 1%
+- 7%
+- 21%
+- 10%
+= < 1%.
+? Nhiệt độ chuyển pha thủy tinh (Tg) của PMMA khoảng:
++ 105°C
+- 37°C
+- 0°C
+- 250°C
+= Tg.
+? Xốp do nhiệt thường xuất hiện ở:
++ Phần dày, trung tâm nền hàm
+- Bờ mỏng sát thành khuôn
+- Mặt nhai răng
+- Đều khắp bề mặt
+= Xốp nhiệt.
+? Xốp do thiếu áp suất có đặc điểm:
++ Lỗ không đều khắp nền hàm, nền đục và nhẹ
+- Chỉ ở trung tâm dày
+- Lỗ lớn đơn lẻ
+- Không có lỗ
+= Thiếu áp suất.
+? PMMA hấp thụ nước chủ yếu theo cơ chế:
++ Khuếch tán giữa các chuỗi polyme
+- Phản ứng hóa học
+- Mao dẫn qua lỗ lớn
+- Thẩm thấu qua màng
+= Khuếch tán.
+? Tiêu chuẩn ADA về hấp thụ nước của nhựa nền hàm là:
++ ≤ 0,8 mg/cm² sau 7 ngày
+- ≤ 8 mg/cm²
+- ≥ 0,8 mg/cm²
+- 0 mg/cm²
+= ADA.
+? Hàm nhựa bão hòa nước sau khoảng:
++ 17 ngày
+- 1 giờ
+- 1 năm
+- 17 phút
+= 17 ngày.
+? Tiêu chuẩn ADA về độ tan của nhựa nền hàm là:
++ Giảm trọng lượng ≤ 0,04 mg/cm²
+- ≤ 4 mg/cm²
+- ≥ 1 mg/cm²
+- Không quy định
+= Tính tan.
+? Rạn nứt (crazing) là:
++ Vết nứt nhỏ, thẳng ở bề mặt nhựa
+- Gãy đôi hàm
+- Bong răng
+- Đổi màu toàn bộ
+= Crazing.
+? Yếu tố quyết định nhất độ bền nhựa nền hàm là:
++ Mức độ trùng hợp
+- Màu nhựa
+- Hình dạng răng
+- Loại thạch cao
+= Trùng hợp.
+? Nhựa nền hàm có tính nhớt đàn hồi nên khi chịu tải liên tục sẽ:
++ Rão (biến dạng tăng dần theo thời gian)
+- Không biến dạng
+- Gãy ngay
+- Co lại
+= Creep.
+? Monome bề mặt của hàm được loại hoàn toàn nếu ngâm nước khoảng:
++ 17 giờ
+- 17 giây
+- 17 tháng
+- 1 phút
+= Ngâm nước.
+? Thời gian bán hủy MMA trong máu khoảng:
++ 20–40 phút
+- 20–40 ngày
+- 2 năm
+- 1 giây
+= Thủy phân thành axit methacrylic.
+? Nhựa mềm hóa trùng hợp dùng chủ yếu:
++ Ngắn hạn, làm chất chuẩn bị mô
+- Lót vĩnh viễn
+- Làm răng giả
+- Làm khung kim loại
+= Tissue conditioner.
+? Nhược điểm chính của nhựa mềm kích hoạt nhiệt là:
++ Chất làm dẻo rò rỉ nên cứng dần
+- Mềm vĩnh viễn
+- Không bám nền
+- Không có Tg
+= Cứng dần.
+? Cao su silicone đệm hàm có nhược điểm:
++ Kém bám dính nền hàm, dễ mọc nấm
+- Cứng nhanh do mất chất làm dẻo
+- Có monome dư cao
+- Không đàn hồi
+= Silicone.
+? Polyphosphazene fluoroelastomer có ưu điểm:
++ Mềm vĩnh viễn, không xốp, kháng nấm
+- Rẻ nhất
+- Cứng nhất
+- Cần chất làm dẻo nhiều
+= NOVUS.
+? Răng nhựa làm sẵn có liên kết ngang cao ở:
++ Mặt nhai và bờ cắn
+- Cổ răng
+- Toàn bộ đồng đều
+- Không có
+= Cổ răng ít liên kết ngang để dán nền.
+? Ưu điểm của răng nhựa acrylic so với răng sứ:
++ Liên kết hóa học với nền hàm, dễ mài chỉnh
+- Kháng mòn tốt nhất
+- Màu đẹp nhất
+- Không mòn
+= Răng nhựa.
+? Răng sứ trên hàm giả được lưu giữ bằng:
++ Chân nối, vùng lẹm, silane (cơ học)
+- Liên kết hóa học với PMMA
+- Keo cyanoacrylate
+- Lực hút
+= Không liên kết hóa học.
+? Vật liệu phục hình hàm mặt dùng phổ biến nhất là:
++ Cao su silicone
+- Latex
+- Nhựa vinyl
+- PMMA cứng
+= Silicone.
+? Latex trong phục hình hàm mặt có nhược điểm:
++ Thoái hóa nhanh, chỉ dùng vài tháng
+- Quá cứng
+- Quá đắt
+- Không mềm
+= Latex.
+? Silicone nhiệt trùng hợp phục hình mặt được ép trong khuôn kim loại ở:
++ 180°C trong 30 phút
+- 74°C trong 8 giờ
+- 37°C trong 24 giờ
+- 100°C trong 1 phút
+= Silicone nhiệt.
+? Polyethylene clo hóa (CPE) có ưu điểm:
++ Bền, đàn hồi vĩnh cửu, ít nấm
+- Thoái hóa nhanh
+- Cứng dần do UV
+- Cần 3 thành phần chính xác
+= CPE.
+? Nhựa dẻo vinyl dùng phục hình hàm mặt có ưu điểm:
++ Thêm màu theo da được
+- Không bao giờ cứng
+- Kháng UV tuyệt đối
+- Mềm vĩnh viễn
+= Plastisol.
+? Hàm trên khi ép nhựa thường thêm:
++ Một mảnh nhựa dẹp ở vùng khẩu cái
+- Một lớp sáp
+- Lớp cách ly lên răng
+- Thạch cao vào nhựa
+= Ép nhựa hàm trên.
+@vd case
+? Hàm giả nấu xong có nhiều bọt nhỏ ở vùng dày trung tâm khẩu cái. Nguyên nhân:
++ Nhiệt nhựa vượt điểm sôi monome do nâng nhiệt quá nhanh
+- Thiếu áp suất
+- Trộn thiếu monome
+- Chất cách ly quá dày
+= Xốp nhiệt.
+? Hàm giả có lỗ bọt không đều khắp nền, nền đục và nhẹ. Nguyên nhân:
++ Thiếu áp suất, không đủ nhựa trong khuôn
+- Nhiệt độ quá cao
+- Dùng alginat cách ly
+- Làm nguội chậm
+= Thiếu áp suất.
+? Hàm giả có lỗ bọt lớn rải rác. Nguyên nhân hay gặp:
++ Trộn không đều, vùng thừa monome co ngót nhiều
+- Nhiệt quá thấp
+- Thiếu chất cách ly
+- Ngâm nước lâu
+= Trộn sai.
+? Kỹ thuật viên ép nhựa khi hỗn hợp còn dính tay, kéo thành sợi. Hậu quả có thể:
++ Thừa monome, dễ xốp và co ngót nhiều
+- Nhựa quá cứng, không ép được
+- Hàm bền hơn
+- Không ảnh hưởng
+= Phải ép ở giai đoạn dẻo.
+? Kỹ thuật viên chờ quá lâu, hỗn hợp đã đàn hồi như cao su mới ép. Hậu quả:
++ Không tạo dạng được, khuôn không đầy, sai khớp
+- Nhựa đầy khuôn hoàn hảo
+- Tăng độ bền
+- Giảm xốp
+= Giai đoạn cao su.
+? Kỹ thuật viên nhúng khuôn vào nước lạnh ngay sau khi nấu để tiết kiệm thời gian. Hậu quả:
++ Biến dạng nền hàm do chênh lệch co nhiệt nhựa – thạch cao
+- Hàm cứng hơn
+- Không ảnh hưởng
+- Hết monome dư
+= Làm nguội từ từ.
+? Bệnh nhân mang hàm mới bị rát niêm mạc vài ngày đầu. Nguyên nhân hay gặp và xử lý:
++ Monome dư; ngâm hàm trong nước trước khi giao (~17 giờ)
+- Dị ứng thật với PMMA; bỏ hàm
+- Do răng sứ
+- Do chất cách ly
+= Monome tồn dư.
+? Bệnh nhân mang hàm 24/24, vệ sinh kém, niêm mạc dưới hàm đỏ rát. Nguyên nhân nghĩ tới nhiều nhất:
++ Nhiễm nấm Candida
+- Dị ứng acrylic thật
+- Monome dư sau 5 năm
+- Thiếu fluoride
+= Kích ứng do nấm.
+? Bệnh nhân hỏi vì sao nên tháo hàm, ngâm nước khi không dùng. Giải thích:
++ Hàm hút nước giãn nở bù co ngót; để khô có thể co và mất khít
+- Để hàm trắng hơn
+- Để tiêu diệt monome
+- Không cần thiết
+= Hấp thụ nước.
+? Bệnh nhân ngâm hàm trong rượu để khử trùng, sau đó thấy nền hàm có vết nứt nhỏ ngẫu nhiên. Hiện tượng:
++ Rạn nứt do dung môi
+- Rão
+- Xốp nhiệt
+- Bong răng
+= Crazing do ethanol.
+? Bệnh nhân có hàm răng sứ, nền quanh răng sứ có nhiều vết rạn. Giải thích:
++ Ứng suất quanh răng sứ do khác giãn nở nhiệt, gây rạn nứt
+- Do nhựa quá mềm
+- Do nấm
+- Do nước
+= Crazing quanh răng sứ.
+? Kỹ thuật viên cần sửa nhanh hàm gãy tại phòng khám. Lựa chọn nhựa:
++ Nhựa tự cứng
+- Nhựa nấu chậm 8 giờ
+- Silicone nhiệt 180°C
+- Sứ
+= Nhanh, chính xác.
+? Hàm đệm bằng nhựa tự cứng sau vài tháng đổi màu vàng. Nguyên nhân:
++ Amin bậc 3 bị oxy hóa
+- Hydroquinone thừa
+- Do nấu quá lâu
+- Do nước
+= Ổn định màu kém.
+? Bệnh nhân có sống hàm mỏng, đau khi nhai với hàm cứng. Giải pháp vật liệu:
++ Lót đệm mềm dài hạn (silicone hoặc nhựa mềm nhiệt)
+- Thay răng sứ
+- Nền kim loại dày hơn
+- Không làm gì
+= Giảm sốc.
+? Hàm mới đệm mềm bằng nhựa mềm kích hoạt nhiệt, sau 1 năm bệnh nhân thấy cứng dần. Giải thích:
++ Chất làm dẻo rò rỉ ra ngoài
+- Do monome dư
+- Do nhiệt độ miệng tăng
+- Do nấm làm cứng
+= Mất chất làm dẻo.
+? Bệnh nhân ngâm hàm đệm silicone trong dung dịch hypochlorite hằng ngày. Hậu quả:
++ Đổi màu và hủy lớp đệm
+- Lớp đệm bền hơn
+- Không ảnh hưởng
+- Chống nấm hoàn toàn
+= Vệ sinh bằng bàn chải mềm.
+? Lớp đệm mềm dày làm nền hàm mỏng đi. Nguy cơ:
++ Giảm độ bền, có thể gãy hàm
+- Tăng độ bền
+- Hàm nặng hơn
+- Răng mòn nhanh
+= Đệm dày.
+? Sau nấu, một số răng nhựa bị bong khỏi nền hàm. Nguyên nhân hay gặp:
++ Sáp dư hoặc chất cách ly dính cổ răng
+- Nấu quá chậm
+- Răng có liên kết ngang cao ở mặt nhai
+- Ngâm nước quá lâu
+= Bong răng.
+? Để tăng liên kết răng nhựa với nền khi ép, kỹ thuật viên nên:
++ Làm ướt cổ răng bằng monome trước khi ép
+- Bôi cách ly lên răng
+- Đánh bóng cổ răng bằng dầu
+- Để sáp lại trên răng
+= Phòng bong răng.
+? Bệnh nhân làm hàm toàn bộ trên, hàm dưới còn răng thật. Chọn răng giả hàm trên:
++ Răng nhựa để tránh mòn men răng đối diện
+- Răng sứ cứng nhất
+- Răng kim loại
+- Không quan trọng
+= Răng sứ mòn răng đối diện.
+? Hàm có răng sứ, xung quanh răng xuất hiện đường sẫm màu. Nguyên nhân:
++ Rò rỉ ở giao diện vì răng sứ không liên kết hóa học với nền
+- Do răng sứ bị ăn mòn
+- Do monome dư
+- Do nhiệt
+= Lưu giữ cơ học.
+? Kỹ thuật viên sắp răng lai composite – PMMA, mài mất lớp PMMA ở cổ răng. Hậu quả:
++ Răng khó dán vào nền hàm, dễ bong
+- Răng bền hơn
+- Màu đẹp hơn
+- Không sao
+= Không mài cổ PMMA.
+? Bệnh nhân được làm tai giả latex, sau 3 tháng đổi màu và rã. Giải thích:
++ Latex thoái hóa nhanh, màu không ổn định
+- Do silicone
+- Do nấm luôn luôn
+- Do bệnh nhân rửa nước
+= Latex.
+? Phục hình mũi giả bằng nhựa vinyl để ngoài nắng nhiều bị cứng và hỏng nhanh. Nguyên nhân:
++ Rò chất làm dẻo và tác động tia UV
+- Do nhiệt độ thấp
+- Do nấm
+- Do silicone
+= Plastisol.
+? Bệnh nhân phục hình mặt silicone bị bám nấm. Lời khuyên:
++ Vệ sinh kỹ, kiểm tra định kỳ; cân nhắc vật liệu ít nấm như CPE
+- Dùng hypochlorite đậm đặc hằng ngày
+- Không cần vệ sinh
+- Đổi sang latex
+= Silicone nhiễm nấm.
+? Kỹ thuật viên dùng nhựa tự cứng ép khuôn nhưng mở khuôn sau 20 phút. Hậu quả:
++ Trùng hợp chưa đủ, hàm không ổn định kích thước và kích ứng mô
+- Hàm hoàn hảo
+- Hàm cứng hơn nhựa nấu
+- Không ảnh hưởng
+= Giữ áp lực ≥ 3 giờ.
+? Kỹ thuật viên đặt khuôn vào nồi nước đã sôi 100°C ngay từ đầu. Dự đoán:
++ Nhựa vượt điểm sôi monome, gây xốp
+- Trùng hợp hoàn hảo
+- Còn nhiều monome do quá chậm
+- Không ảnh hưởng
+= Đường C.
+? Kỹ thuật viên nấu ở nhiệt độ quá thấp, thời gian quá ngắn. Hậu quả:
++ Còn nhiều monome chưa phản ứng
+- Xốp nhiệt
+- Nhựa quá giòn
+- Không ảnh hưởng
+= Đường A.
+? Kỹ thuật viên thoa chất cách ly lên cả răng trước khi ép. Hậu quả:
++ Răng không liên kết với nền, dễ bong
+- Răng dán chắc hơn
+- Màu răng đẹp hơn
+- Không sao
+= Không để cách ly dính răng.
+? Kỹ thuật viên lấy nhựa từ tủ lạnh và mở hộp ngay. Vấn đề:
++ Hơi ẩm ngưng tụ vào vật liệu
+- Nhựa trùng hợp ngay
+- Không vấn đề
+- Mất chất khơi mào
+= Chờ về nhiệt độ phòng.
+? Kỹ thuật viên làm việc với monome hằng ngày bằng tay trần, bị viêm da. Biện pháp:
++ Đeo găng, làm việc nơi thông gió tốt
+- Rửa tay bằng monome
+- Dùng nhiều monome hơn
+- Không cần biện pháp
+= Viêm da tiếp xúc.
+? Bệnh nhân lo nhựa hàm đỏ có độc vì từng nghe nói về cadmium. Giải thích:
++ Hiện nay đã thay bằng sắc tố hữu cơ không độc
+- Vẫn dùng cadmium
+- Nhựa luôn độc
+- Màu đỏ do máu
+= Độc tính.
+? Bệnh nhân cần hàm có độ bền va đập cao vì hay làm rơi hàm. Lựa chọn:
++ Nhựa chịu va đập cao (có butyl acrylate, như Lucitone 199)
+- Nhựa tự cứng
+- Răng sứ
+- Nhựa mềm
+= High impact.
+? Chọn kỹ thuật nấu cho hàm có vùng nhựa rất dày, muốn hạn chế xốp:
++ Nấu chậm 74°C 8 giờ rồi 100°C 1 giờ
+- Đặt ngay vào nước sôi
+- Nấu 150°C
+- Nấu 30 phút
+= Kiểm soát tỏa nhiệt.
+? Bệnh nhân dùng hàm tháo lắp lâu năm thấy hàm lỏng dần, nền mòn và nhạt màu. Kỹ thuật viên xác nhận nền rất xốp. Ảnh hưởng lâm sàng của độ xốp:
++ Giảm độ bền, thẩm mỹ và khó vệ sinh, dễ bám vi khuẩn nấm
+- Không ảnh hưởng
+- Hàm nhẹ hơn nên tốt hơn
+- Tăng độ bền
+= Độ xốp.
+? Kỹ thuật viên muốn hàm khít nhất có thể cho bệnh nhân khó mang hàm, chấp nhận độ bền thấp hơn. Có thể chọn:
++ Nhựa tự cứng ép khuôn, giữ áp lực đủ lâu
+- Nhựa nấu nhanh 100°C ngay
+- Latex
+- Silicone mặt
+= Độ chính xác.
+? Bệnh nhân tự dán lớp đệm bằng keo, sau vài tuần nền hàm mềm và mỏng chỗ dán. Giải thích:
++ Dung môi keo dán lớp đệm hòa tan một phần nền hàm
+- Do nấm
+- Do nhiệt độ miệng
+- Do răng sứ
+= Keo đệm.
+@nc
+? Vì sao dùng bột PMMA tiền trùng hợp giảm co ngót?
++ Phần lớn thể tích đã trùng hợp sẵn, chỉ phần monome co ngót
+- Vì bột giãn nở bù trừ
+- Vì bột không trùng hợp
+- Vì bột chứa nước
+= Giảm từ 21% còn 7%.
+? Vì sao co ngót thể tích phân bố đều nên hàm vẫn khít, còn co tuyến tính mới quan trọng?
++ Co tuyến tính quyết định sai lệch kích thước tại bờ và vùng tiếp xúc mô
+- Vì co thể tích lớn hơn
+- Vì co tuyến tính bằng 0
+- Không có khác biệt
+= Độ khít.
+? Từ 105°C nguội về 20°C, co nhiệt tuyến tính PMMA khoảng 0,69% do:
++ Hệ số giãn nở 81 ppm/°C nhân với chênh lệch 85°C
+- Do mất nước
+- Do monome bay hơi
+- Do Tg 37°C
+= Tính toán.
+? Hút nước và co ngót nhiệt có quan hệ:
++ Giãn nở do hút nước gần bằng co nhiệt, bù trừ nhau
+- Cộng dồn làm hàm co nhiều hơn
+- Không liên quan
+- Hút nước làm co thêm
+= Bù trừ.
+? Vì sao nhựa và thạch cao dẫn nhiệt kém làm xốp nhiệt dễ xảy ra?
++ Nhiệt tỏa ra tích tụ trong khối nhựa dày, vượt điểm sôi monome
+- Vì nhiệt thoát quá nhanh
+- Vì nước lạnh đi
+- Vì monome không bay hơi
+= Tỏa nhiệt.
+? Vì sao nhựa tự cứng có độ chính xác cao hơn nhựa nấu?
++ Trùng hợp ở nhiệt độ thấp nên co nhiệt ít hơn (0,26% so với 0,53%)
+- Vì nhiều monome dư
+- Vì bền hơn
+- Vì có nhiều chất liên kết ngang
+= Co nhiệt.
+? Chất liên kết ngang giúp nhựa giảm rạn nứt và trương phồng vì:
++ Mạng lưới ba chiều cản dung môi và ứng suất làm tách chuỗi
+- Làm nhựa mềm hơn
+- Làm tăng monome dư
+- Giảm Tg xuống dưới 37°C
+= Cross-link.
+? Vết rạn do ứng suất căng có hướng:
++ Vuông góc với hướng ứng suất
+- Ngẫu nhiên
+- Song song ứng suất
+- Tròn
+= Do dung môi thì ngẫu nhiên.
+? Tốc độ rão nhựa nền hàm tăng khi:
++ Nhiệt độ, lực tải, monome tồn dư, chất dẻo hóa tăng
+- Nhiệt độ giảm
+- Monome dư giảm
+- Liên kết ngang tăng
+= Creep.
+? Ứng suất bên trong nền hàm sau nấu, khi giải tỏa sẽ:
++ Gây biến dạng nền hàm
+- Làm hàm khít hơn
+- Không ảnh hưởng
+- Tăng độ cứng
+= Ứng suất.
+? Vì sao nhựa mềm hóa trùng hợp không gây kích ứng monome?
++ Không có monome, chỉ polyme và chất làm dẻo
+- Vì có nhiều monome
+- Vì trùng hợp nhiệt
+- Vì chứa BPO
+= Tissue conditioner.
+? Nhựa mềm kích hoạt nhiệt mềm được trong miệng vì:
++ Tg thấp hơn nhiệt độ miệng
+- Tg rất cao
+- Không có Tg
+- Do hút nước
+= Tg.
+? Lo ngại sức khỏe của chất làm dẻo phthalate là:
++ Hiệu ứng giống estrogen
+- Gây sâu răng
+- Gây dị ứng latex
+- Gây ung thư da chắc chắn
+= Đang được thay.
+? Vì sao răng nhựa ít liên kết ngang ở cổ răng?
++ Để monome nền hàm thấm vào, liên kết hóa học với nền
+- Để răng mòn nhanh
+- Để màu đẹp
+- Để rẻ
+= Thiết kế răng.
+? Xử lý răng lai bằng methylene chloride + MMA khoảng 5 phút nhằm:
++ Làm trương bề mặt, tăng liên kết với nền
+- Làm trắng răng
+- Làm cứng răng
+- Khử trùng
+= Tăng liên kết.
+? Vì sao răng sứ dễ vỡ khi rơi nhưng kháng mòn tốt?
++ Sứ cứng, giòn, độ bền gãy thấp
+- Sứ mềm dẻo
+- Sứ có liên kết ngang
+- Sứ nhẹ
+= Tính chất sứ.
+? Lý do PMMA không độc với người dù có monome dư:
++ Lượng rất thấp, phải qua niêm mạc và MMA thủy phân nhanh (20–40 phút)
+- Vì monome không tồn tại
+- Vì PMMA tan trong nước bọt
+- Vì cơ thể không hấp thu gì
+= Độc tính thấp.
+? Nhựa nấu có độ cứng Knoop khoảng 20, nhựa tự cứng 16–18. Giải thích:
++ Nhựa tự cứng trùng hợp không hoàn toàn, nhiều monome dư làm dẻo
+- Nhựa tự cứng có nhiều chất độn
+- Do màu
+- Do khác Tg
+= Mức trùng hợp.
+? Nhựa tự cứng và nhựa nấu có mô đun đàn hồi:
++ Tương tự nhau
+- Nhựa tự cứng gấp 10 lần
+- Nhựa nấu bằng 0
+- Không đo được
+= Kém bền nhưng mô đun tương tự.
+? Chu trình nấu tối ưu nằm giữa đường A và C nhằm:
++ Trùng hợp đầy đủ mà nhiệt không vượt điểm sôi monome
+- Nấu càng nhanh càng tốt
+- Giữ nhiều monome
+- Làm xốp có chủ ý
+= Cân bằng.
+? Vì sao vật liệu phục hình hàm mặt lý tưởng chưa tồn tại?
++ Không vật liệu nào vừa giống da, bền màu, kháng nấm, rẻ và dễ chế tác
+- Vì silicone hoàn hảo
+- Vì latex hoàn hảo
+- Vì không cần phục hình mặt
+= Yêu cầu.
+? Polyurethane phục hình mặt khó dùng vì:
++ Cần tỷ lệ chính xác 3 thành phần, dễ hư, mọc nấm
+- Quá cứng
+- Không có cảm giác tự nhiên
+- Không thể tạo màu
+= PU.
+? Silicone hóa trùng hợp 1 thành phần đông cứng nhờ:
++ Bốc hơi axit acetic khi tiếp xúc ẩm không khí
+- Nhiệt 180°C
+- Ánh sáng xanh
+- Amin bậc 3
+= RTV.
+? Vì sao lớp đệm mềm dễ có mùi hôi?
++ Bề mặt xốp tích tụ mảnh vụn, nấm Candida phát triển
+- Do monome dư
+- Do nhiệt
+- Do răng sứ
+= Khó vệ sinh.

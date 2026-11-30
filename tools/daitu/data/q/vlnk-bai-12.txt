@@ -1,0 +1,747 @@
+@cb
+? Tính chất cơ học của vật liệu đo khả năng:
++ Kháng biến dạng và nứt gãy dưới lực
+- Thay đổi màu theo ánh sáng
+- Truyền nhiệt từ ngoài vào tủy
+- Chống ăn mòn trong nước bọt
+= Cơ học: kháng biến dạng, nứt gãy.
+? Với vật liệu giòn, chỉ số mô tả chính xác hơn khả năng chống nứt là:
++ Độ kháng gãy
+- Độ bền trung bình
+- Độ dẻo
+- Phần trăm kéo dài
+= Độ bền vật liệu giòn biến thiên nhiều.
+? Ứng suất được tính bằng:
++ Lực chia diện tích vuông góc với lực
+- Lực nhân chiều dài
+- Thay đổi chiều dài chia chiều dài ban đầu
+- Diện tích chia lực
+= σ = F/A.
+? Đơn vị ứng suất thường dùng trong nha khoa là:
++ MPa (N/mm²)
+- Newton
+- Kelvin
+- Centipoise
+= MPa.
+? Biến dạng (ε) được tính bằng:
++ Thay đổi chiều dài chia chiều dài ban đầu, không có đơn vị
+- Lực chia diện tích
+- Ứng suất nhân diện tích
+- Năng lượng chia thể tích
+= ε không đơn vị.
+? Biến dạng hồi phục hoàn toàn khi hết lực là:
++ Biến dạng đàn hồi
+- Biến dạng dẻo
+- Rão
+- Gãy mỏi
+= Đàn hồi.
+? Biến dạng phụ thuộc thời gian, điển hình ở vật liệu lấy dấu là:
++ Đàn hồi nhớt
+- Đàn hồi thuần
+- Dẻo vĩnh viễn
+- Giòn
+= Viscoelastic.
+? Ba loại ứng suất đơn giản là:
++ Căng, nén, xé
+- Uốn, xoắn, nén
+- Căng, uốn, xoắn
+- Nén, mỏi, rão
+= Căng, nén, xé; phức tạp: uốn, xoắn.
+? Mắc cài bị sút khi có lực song song mặt men là do thất bại của:
++ Ứng suất xé của vật liệu gắn
+- Ứng suất nén của men
+- Ứng suất căng của dây cung
+- Ứng suất uốn của mắc cài
+= Ứng suất xé.
+? Ở cầu 3 đơn vị chịu lực ở giữa, phía nướu chịu:
++ Ứng suất căng
+- Ứng suất nén
+- Không chịu ứng suất
+- Ứng suất xoắn
+= Cầu thường căng dưới.
+? Ở cầu với, ứng suất căng tối đa nằm ở:
++ Phía mặt nhai
+- Phía nướu
+- Trục trung hòa
+- Răng trụ đối diện
+= Cầu với căng trên.
+? Khiếm khuyết nguy hiểm hơn khi vật liệu giòn chịu:
++ Ứng suất căng
+- Ứng suất nén
+- Không có lực
+- Nhiệt độ thấp
+= Nén có xu hướng đóng vết nứt.
+? Biện pháp giảm tập trung ứng suất do khiếm khuyết bề mặt là:
++ Đánh bóng bề mặt
+- Làm nhám bề mặt
+- Tăng góc nhọn xoang
+- Giảm độ dày phục hình
+= Đánh bóng giảm độ sâu khiếm khuyết.
+? Mô đun đàn hồi (E) biểu thị:
++ Độ cứng tương đối (stiffness) của vật liệu
+- Độ cứng bề mặt (hardness)
+- Độ bền tối đa
+- Độ dẻo
+= E = σ/ε, độ dốc vùng đàn hồi.
+? Tăng độ dày phục hình sẽ:
++ Làm phục hình cứng hơn nhưng không đổi mô đun đàn hồi vật liệu
+- Tăng mô đun đàn hồi vật liệu
+- Giảm mô đun đàn hồi
+- Làm vật liệu giòn hơn
+= E là hằng số vật liệu.
+? Mô đun đàn hồi men so với ngà:
++ Lớn hơn khoảng 3–7 lần
+- Nhỏ hơn 3–7 lần
+- Bằng nhau
+- Lớn hơn 100 lần
+= Men cứng giòn, ngà nâng đỡ.
+? Vật liệu lấy dấu đàn hồi có mô đun đàn hồi lớn nhất, gây lực tháo khay lớn là:
++ Polyether
+- Alginate
+- Polysulfide
+- Silicone ngưng tụ
+= Polyether.
+? Hầu hết vật liệu kỹ thuật có tỷ số Poisson khoảng:
++ 0,25–0,30
+- 0,05
+- 0,5–0,8
+- 1,0
+= Vật liệu đẳng hướng lý tưởng 0,5.
+? Tính đàn hồi (resilience) là:
++ Năng lượng hấp thụ khi ứng suất dưới giới hạn tỷ lệ
+- Tổng diện tích dưới đường cong đến gãy
+- Độ kháng lõm bề mặt
+- Phần trăm kéo dài sau gãy
+= Diện tích vùng đàn hồi.
+? Độ chắc (toughness) là:
++ Tổng diện tích dưới đường cong ứng suất – biến dạng đến điểm gãy
+- Diện tích vùng đàn hồi
+- Độ dốc vùng đàn hồi
+- Ứng suất tại giới hạn tỷ lệ
+= Đàn hồi + dẻo.
+? Giá trị độ bền nhà sản xuất công bố là giá trị trung bình, nghĩa là:
++ 50% mẫu thử đã gãy ở mức này
+- Không mẫu nào gãy
+- 100% mẫu đã gãy
+- 5% mẫu đã gãy
+= Không chấp nhận trong phục hồi.
+? Giới hạn tỷ lệ là mức ứng suất mà dưới đó:
++ Ứng suất tỷ lệ thuận với biến dạng (định luật Hooke)
+- Vật liệu biến dạng dẻo
+- Vật liệu gãy
+- Vật liệu rão
+= Đoạn thẳng trên đồ thị.
+? Độ bền yield là ứng suất tại đó có:
++ 0,1% hoặc 0,2% biến dạng dẻo
+- 50% biến dạng
+- Gãy hoàn toàn
+- Không biến dạng
+= Phần trăm bù trừ.
+? Vật liệu không xác định được độ bền yield là:
++ Vật liệu giòn
+- Vật liệu dẻo
+- Kim loại vàng
+- Dây cung thép
+= Không có vùng biến dạng dẻo.
+? Thử nghiệm nén xuyên tâm dùng để đo độ bền căng của:
++ Vật liệu giòn
+- Vật liệu biến dạng dẻo nhiều
+- Sáp
+- Thạch cao lỏng
+= σ = 2F/(πDt).
+? Gãy mỏi là:
++ Vết nứt nhỏ lan dần qua nhiều chu kỳ lực đến khi gãy đột ngột
+- Gãy ngay sau một lần tải lực lớn
+- Biến dạng dẻo dưới tải tĩnh
+- Đổi màu bề mặt
+= Fatigue.
+? Giới hạn độ bền (endurance limit) của bề mặt thô ráp so với bề mặt đánh bóng:
++ Thấp hơn
+- Cao hơn
+- Bằng nhau
+- Không xác định
+= Đánh bóng tăng giới hạn bền mỏi.
+? Độ kháng gãy của veneer sứ khoảng 0,75, thấp hơn nhiều khung sứ:
++ Alumina, zirconia (~3,4)
+- Feldspathic
+- Sứ bóng
+- Composite
+= K_IC.
+? Vật liệu giòn có đặc điểm:
++ Độ bền căng thấp hơn nhiều độ bền nén
+- Độ bền căng cao hơn độ bền nén
+- Luôn yếu
+- Kéo dãn lớn
+= Giòn không có nghĩa là yếu.
+? Kim loại dẻo và dễ uốn nhất là:
++ Vàng
+- Bạc
+- Bạch kim
+- Đồng
+= Vàng, sau đó bạc.
+? Tính dẻo (ductility) là khả năng giữ biến dạng vĩnh viễn lớn dưới:
++ Lực kéo (kéo thành sợi)
+- Lực nén (dát mỏng)
+- Nhiệt độ cao
+- Ánh sáng
+= Dễ uốn là dưới lực nén.
+? Thử nghiệm độ cứng dùng đầu bi thép tròn là:
++ Brinell
+- Vickers
+- Knoop
+- Rockwell kim cương
+= B = Bi thép.
+? Thử nghiệm độ cứng dùng kim cương chóp thoi là:
++ Knoop
+- Vickers
+- Brinell
+- Rockwell
+= Knoop.
+? Thử nghiệm độ cứng vi thể dùng được cho vật liệu giòn là:
++ Knoop và Vickers
+- Brinell và Rockwell
+- Chỉ Brinell
+- Chỉ Rockwell
+= Vi thể, kim cương.
+? Độ bền căng của ngà so với men:
++ Ngà ~50 MPa, lớn hơn men ~10 MPa
+- Men lớn hơn ngà
+- Bằng nhau
+- Ngà ~5 MPa
+= Men ít đàn hồi hơn ngà.
+? Lực cắn tối đa trung bình khoảng:
++ 756 N
+- 75 N
+- 7.560 N
+- 7,5 N
+= Răng cối 400–890 N.
+? Người nghiến răng có lực cắn có thể cao gấp:
++ 6 lần
+- 1,1 lần
+- 100 lần
+- Không khác
+= Nguy cơ cao với vật liệu giòn.
+? Mắt người nhạy nhất ở bước sóng khoảng:
++ 555 nm (xanh – vàng)
+- 400 nm
+- 700 nm
+- 300 nm
+= Nhạy nhất ~555 nm.
+? Chỉ số khúc xạ của men răng khoảng:
++ 1,65
+- 1,0
+- 2,5
+- 0,5
+= Men trong mờ.
+? Ba thuộc tính màu theo hệ Munsell là:
++ Màu sắc (hue), giá trị (value), sắc độ (chroma)
+- Đỏ, xanh, vàng
+- Sáng, tối, trung tính
+- L*, a*, b* là ba thuộc tính Munsell
+= Hệ Munsell.
+? Giá trị màu (value) biểu thị:
++ Độ sáng – tối, từ 0 (đen) đến 10 (trắng)
+- Độ bão hòa
+- Bước sóng ưu thế
+- Độ trong mờ
+= Value.
+? Sắc độ (chroma) biểu thị:
++ Độ bão hòa của màu
+- Độ sáng tối
+- Bước sóng
+- Độ cản quang
+= Chroma.
+? Trong hệ CIE L*a*b*, trục b* biểu thị:
++ Vàng (+) – xanh dương (–)
+- Đỏ (+) – xanh lá (–)
+- Sáng – tối
+- Trong – đục
+= b*.
+? Trong bảng VITA cổ điển, nhóm A là:
++ Đỏ nâu
+- Đỏ vàng
+- Xám
+- Đỏ xám
+= A đỏ nâu, B đỏ vàng, C xám, D đỏ xám.
+? Khi so màu răng nên chọn thuộc tính nào trước?
++ Giá trị màu (độ sáng)
+- Sắc độ
+- Màu sắc
+- Độ cản quang
+= Mắt nhận sai lệch sáng tối rõ nhất.
+? Hiện tượng một màu khớp dưới nguồn sáng này nhưng lệch dưới nguồn khác gọi là:
++ Metamerism
+- Huỳnh quang
+- Mỏi màu
+- Bezold–Brücke
+= So màu dưới ít nhất 2 nguồn sáng.
+? Răng tự nhiên hấp thụ tia cận tử ngoại và phát ánh sáng xanh trắng là hiện tượng:
++ Huỳnh quang
+- Metamerism
+- Phản xạ gương
+- Khúc xạ
+= Fluorescence.
+? Yêu cầu của ADA về độ cản quang của composite là:
++ Ít nhất bằng nhôm
+- Ít nhất bằng vàng
+- Thấu quang hoàn toàn
+- Bằng nhựa
+= Composite ≥ nhôm.
+? Thứ tự dẫn nhiệt tăng dần là:
++ Polymer < sứ < kim loại
+- Kim loại < sứ < polymer
+- Sứ < polymer < kim loại
+- Polymer < kim loại < sứ
+= Dẫn nhiệt.
+? Vàng dẫn nhiệt cao hơn ngà khoảng:
++ 500 lần
+- 5 lần
+- 50 lần
+- 5.000 lần
+= Tủy dưới trám vàng ít được bảo vệ.
+? Vật liệu có hệ số giãn nở nhiệt gần men nhất là:
++ Glass-ionomer
+- Amalgam
+- Composite
+- Sáp inlay
+= GIC gần men.
+? Vật liệu có hệ số giãn nở nhiệt cao nhất trong bảng là:
++ Sáp inlay
+- Amalgam
+- Vàng
+- Titan
+= Sáp inlay 400 ppm/K.
+? Hệ số giãn nở của sứ và kim loại trong phục hình sứ – kim loại nên chênh lệch trong vòng:
++ 4%
+- 40%
+- 0,04%
+- 100%
+= Tránh ứng suất căng trong sứ.
+? Ăn mòn là quá trình:
++ Điện hóa
+- Cơ học thuần túy
+- Quang học
+- Nhiệt học
+= Môi trường miệng thuận lợi.
+? Xỉn màu (tarnish) là:
++ Đổi màu, mất bóng bề mặt do màng oxit, sulfide – dấu hiệu sớm của ăn mòn
+- Phá hủy kim loại gây gãy
+- Rão kim loại
+- Tăng độ cứng bề mặt
+= Tarnish.
+? Kim loại không bị ăn mòn vì tồn tại thuần chất trong tự nhiên là:
++ Vàng
+- Sắt
+- Nhôm
+- Đồng
+= Vàng.
+? Trong pin điện hóa amalgam – vàng – nước bọt, cực bị ăn mòn là:
++ Amalgam (dương cực)
+- Vàng (âm cực)
+- Nước bọt
+- Cả hai như nhau
+= Dương cực – dễ mòn.
+? Kim loại có điện thế dương nhất trong dãy là:
++ Vàng
+- Kẽm
+- Nhôm
+- Sắt
+= Vàng +1,50 V.
+? Tính chất làm vật liệu trở nên ít nhớt khi bị khuấy và đặc lại khi đứng yên là:
++ Tính xúc biến (thixotropic)
+- Tính Newton
+- Tính trương nở
+- Tính rão
+= Thixotropic.
+? Vật liệu lấy dấu bơm qua súng trộn có kiểu chảy:
++ Giả dẻo (trộn càng nhanh càng loãng)
+- Newton
+- Trương nở
+- Dẻo kiểu sốt cà chua
+= Pseudoplastic.
+? Rão (creep) là:
++ Biến dạng dẻo tăng dần theo thời gian dưới tải tĩnh
+- Gãy đột ngột
+- Đổi màu
+- Hồi phục hoàn toàn
+= Creep.
+? Vật liệu trám dễ bị rão trong miệng là:
++ Amalgam
+- Vàng đúc
+- Sứ
+- Composite đã trùng hợp
+= Amalgam chứa 42–52% thủy ngân.
+? Độ nhớt của nước ở 20°C khoảng:
++ 1 cP
+- 100 cP
+- 300.000 cP
+- 0,01 cP
+= Nước 1 cP.
+@vd case
+? Bác sĩ dùng đá mài ép bờ mão kim loại để khép khe hở nhưng sau khi ngưng, bờ lại hở một phần. Nguyên nhân:
++ Phần biến dạng đàn hồi bật lại khi ngưng lực
+- Kim loại bị ăn mòn ngay
+- Bờ mão bị rão
+- Do metamerism
+= Chỉ phần dẻo giữ lại.
+? Thiết kế cầu 3 đơn vị sứ, vị trí cần vật liệu dày và chắc nhất ở nhịp giữa là:
++ Phía nướu (chịu căng)
+- Phía mặt nhai (chịu nén)
+- Trục trung hòa
+- Răng trụ
+= Cầu thường căng dưới.
+? Thiết kế cầu với, vùng cần chú ý nguy cơ nứt gãy là:
++ Phía mặt nhai (chịu căng)
+- Phía nướu (chịu nén)
+- Đầu xa nhịp
+- Không có
+= Cầu với căng trên.
+? Mão sứ bị nứt sau 5 năm sử dụng dù lực nhai bình thường. Cơ chế gãy phù hợp nhất:
++ Gãy mỏi do lực nhai chu kỳ
+- Gãy do quá tải một lần
+- Ăn mòn điện hóa
+- Rão sứ
+= Gãy mỏi.
+? Sau khi điều chỉnh khớp cắn bằng mũi mài, bề mặt sứ thô ráp. Việc cần làm:
++ Đánh bóng lại để giảm khiếm khuyết bề mặt
+- Để nguyên vì không ảnh hưởng
+- Mài thêm cho nhám
+- Phủ vecni
+= Khiếm khuyết bề mặt giảm bền.
+? Xoang trám có góc trong quá nhọn. Nguy cơ cho vật liệu trám:
++ Tập trung ứng suất, dễ nứt
+- Tăng độ bền
+- Giảm vi kẽ chắc chắn
+- Không ảnh hưởng
+= Bo tròn góc xoang.
+? Bác sĩ bo tròn góc xoang quá mức. Nguy cơ:
++ Tăng nguy cơ nứt tét răng
+- Không có nguy cơ
+- Giảm lưu giữ amalgam có lợi
+- Làm vật liệu bền hơn tuyệt đối
+= Lưu ý.
+? Bệnh nhân nghiến răng nặng cần phục hồi răng sau. Lưu ý chọn vật liệu:
++ Bệnh nhân nguy cơ cao với vật liệu giòn, cần chọn vật liệu và thiết kế phù hợp
+- Dùng vật liệu giòn mỏng nhất
+- Không cần lưu ý
+- Luôn dùng sáp
+= Lực cắn cao gấp 6 lần.
+? Một hãng mới quảng cáo vật liệu phục hồi có độ bền phòng thí nghiệm rất cao. Thái độ hợp lý:
++ Chờ bằng chứng lâm sàng theo thời gian vì thử nghiệm một lần không phản ánh gãy mỏi
+- Dùng ngay cho mọi bệnh nhân
+- Bỏ qua mọi vật liệu cũ
+- Chỉ dựa vào giá
+= Không là người đầu tiên.
+? Lò xo khí cụ chỉnh nha cần tính chất nào?
++ Biến dạng lớn với lực nhỏ (độ dẻo/flexibility cao)
+- Mô đun đàn hồi rất cao, biến dạng nhỏ
+- Giòn
+- Rão nhiều
+= Lò xo cần flexibility.
+? Khi tháo khay lấy dấu polyether ở vùng lẹm nhiều, bệnh nhân rất khó chịu. Nguyên nhân:
++ Polyether có mô đun đàn hồi cao, lực tháo lớn
+- Polyether quá mềm
+- Polyether rão
+- Polyether bị ăn mòn
+= Polyether cứng.
+? Cần đo độ cứng lớp men mỏng ở mặt cắt răng. Thử nghiệm phù hợp:
++ Knoop hoặc Vickers
+- Brinell
+- Rockwell bi thép
+- Thử nghiệm uốn ba điểm
+= Vi thể.
+? Muốn so sánh độ bền của các loại sứ, phương pháp phù hợp là:
++ Nén xuyên tâm hoặc uốn hai trục
+- Đo độ bền yield
+- Đo phần trăm kéo dài
+- Thử nghiệm Brinell
+= Vật liệu giòn.
+? So màu răng cho mặt dán sứ, bác sĩ nhìn cây màu rất lâu rồi không phân biệt được. Hiện tượng:
++ Mỏi màu
+- Metamerism
+- Huỳnh quang
+- Mù màu bẩm sinh
+= So nhanh vài giây.
+? Mão sứ khớp màu dưới đèn phòng khám nhưng ra ánh sáng ngoài trời thì lệch màu. Hiện tượng:
++ Metamerism
+- Mỏi màu
+- Huỳnh quang
+- Xúc biến
+= So dưới ít nhất 2 nguồn sáng.
+? Bệnh nhân nữ phàn nàn mặt dán sứ trông như mất răng khi vào vũ trường có đèn tím. Nguyên nhân:
++ Sứ thiếu chất huỳnh quang
+- Sứ quá trong
+- Sứ có độ cản quang thấp
+- Sứ bị ăn mòn
+= Huỳnh quang.
+? Bệnh nhân mặc áo đỏ, son môi đậm khi so màu. Hướng xử trí:
++ Che áo, lau son vì nền màu ảnh hưởng lựa chọn
+- Không ảnh hưởng
+- So màu dưới đèn tối
+- So màu càng lâu càng tốt
+= Mẹo so màu.
+? Bác sĩ cần phân biệt composite với sâu răng tái phát dưới miếng trám trên phim. Yêu cầu vật liệu:
++ Composite có độ cản quang đủ (≥ nhôm)
+- Composite thấu quang
+- Composite có huỳnh quang
+- Composite màu tối
+= Cản quang.
+? Bệnh nhân nuốt nhầm răng giả nhựa, cần định vị trên phim. Yêu cầu nhựa hàm giả:
++ Có thêm hợp chất kim loại nặng tăng cản quang
+- Thấu quang hoàn toàn
+- Có huỳnh quang
+- Có màu sáng
+= Định vị dị vật.
+? Xoang sâu còn lớp ngà rất mỏng, dự định trám amalgam. Cần làm:
++ Lót xi măng cách nhiệt
+- Trám trực tiếp không lót
+- Dùng nền vàng
+- Không cần quan tâm nhiệt
+= Amalgam dẫn nhiệt cao.
+? Bệnh nhân phàn nàn ê buốt khi uống nước đá sau trám vàng xoang sâu. Giải thích:
++ Vàng dẫn và khuếch tán nhiệt rất cao, tủy ít được bảo vệ
+- Vàng cách nhiệt quá tốt
+- Do huỳnh quang
+- Do metamerism
+= Tính chất nhiệt.
+? Nền hàm giả toàn hàm nên có tính chất nhiệt nào?
++ Truyền nhiệt để bệnh nhân cảm nhận nóng lạnh thức ăn
+- Cách nhiệt hoàn toàn
+- Giãn nở nhiệt rất cao
+- Không quan trọng
+= Nền hàm nên dẫn nhiệt.
+? Mẫu sáp inlay làm ở labo ấm được mang ra chỗ lạnh trước khi lên khuôn. Hậu quả:
++ Sáp co đáng kể làm phục hình đúc mất chính xác
+- Sáp nở to
+- Không ảnh hưởng
+- Sáp cứng hơn có lợi
+= Hệ số giãn nở sáp rất cao.
+? Phục hình sứ – kim loại bị nứt sứ sau khi nung. Nguyên nhân về nhiệt có thể là:
++ Hệ số giãn nở sứ và kim loại chênh lệch lớn
+- Sứ có huỳnh quang
+- Kim loại quá quý
+- Sứ quá dày
+= Chênh lệch trong vòng 4%.
+? Bệnh nhân vừa gắn inlay vàng, khi cắn chạm miếng amalgam đối diện thì đau nhói. Hiện tượng:
++ Sốc galvanic
+- Viêm tủy cấp
+- Dị ứng vàng
+- Gãy mỏi
+= Hai kim loại khác nhau.
+? Xử trí thực tế đau do sốc galvanic ngay sau gắn phục hồi kim loại:
++ Bôi vecni lên phục hồi để cách ly nước bọt
+- Nhổ răng
+- Lấy tủy ngay
+- Thay bằng amalgam
+= Vecni, tủy thích nghi.
+? Bệnh nhân có mão vàng đối diện miếng trám amalgam, than vị kim loại kéo dài. Lời khuyên:
++ Tránh đặt mão vàng đối diện amalgam
+- Không liên quan
+- Thêm một miếng amalgam
+- Mạ vàng amalgam
+= Thủy ngân làm suy yếu vàng.
+? Bệnh nhân ngâm hàm khung hợp kim crom bằng nước tẩy gia dụng. Lời khuyên:
++ Không dùng chất tẩy chứa clo vì phá màng oxit crom
+- Ngâm lâu hơn
+- Ngâm nước sôi
+- Không ảnh hưởng
+= Ion Cl⁻.
+? Phục hồi kim loại có vết trầy sâu đọng thức ăn bị rỗ nhanh. Cơ chế:
++ Ăn mòn tập trung do thiếu oxy ở đáy vết trầy (dương cực nhỏ)
+- Ăn mòn khô
+- Rão
+- Huỳnh quang
+= Đánh bóng mọi phục hồi.
+? Bờ phục hồi kim loại bị đánh bóng, gõ dẹp quá mức. Nguy cơ:
++ Ăn mòn ứng suất ở vùng biến dạng
+- Tăng chống ăn mòn
+- Không ảnh hưởng
+- Tăng huỳnh quang
+= Chống chỉ định đánh bóng quá mức.
+? Kỹ thuật viên lưu trữ hợp kim amalgam nơi ẩm nóng. Hậu quả:
++ Hợp kim bạc – đồng bị oxy hóa, giảm phản ứng với thủy ngân
+- Hợp kim tốt hơn
+- Không ảnh hưởng
+- Tăng độ bền
+= Ăn mòn hóa học.
+? Khi bơm chất lấy dấu nhẹ quanh cùi răng, vật liệu chảy vào rãnh nướu nhưng không chảy xuống họng. Tính chất giải thích:
++ Tính giả dẻo và xúc biến
+- Tính Newton
+- Tính trương nở
+- Tính rão
+= Pseudoplastic, thixotropic.
+? Bệnh nhân ngâm hàm nhựa vào nước sôi để khử khuẩn, hàm bị vênh. Hiện tượng:
++ Hồi phục ứng suất ở vật liệu vô định hình khi tăng nhiệt
+- Rão kim loại
+- Ăn mòn
+- Huỳnh quang
+= Stress relaxation.
+? Bệnh nhân nghiến răng có miếng trám amalgam tỷ lệ đồng thấp bị biến dạng, vỡ bờ. Cơ chế liên quan:
++ Rão amalgam
+- Gãy mỏi sứ
+- Metamerism
+- Huỳnh quang
+= Amalgam rão.
+? Cầu sứ – kim loại nhịp dài bị võng sau nung. Nguyên nhân:
++ Khung sườn có độ bền rão thấp ở nhiệt độ nung
+- Sứ giãn nở thấp
+- Ăn mòn điện hóa
+- Mỏi màu
+= Rão khi nung ~1.000°C.
+? Nha sĩ muốn so màu chính xác cho mão sứ răng cửa. Quy trình hợp lý:
++ So nhanh dưới ánh sáng ban ngày, chọn độ sáng trước, chụp ảnh cây màu cạnh răng gửi labo
+- So rất lâu dưới đèn vàng
+- Chỉ dựa trí nhớ màu
+- Chọn màu tối nhất cho chắc
+= Mẹo so màu.
+@nc
+? Vì sao vật liệu phục hồi nên có mô đun đàn hồi tương đối cao và tính đàn hồi tương đối thấp?
++ Hạn chế biến dạng đàn hồi dưới lực nhai, phối hợp phản xạ giảm lực của dây chằng nha chu
+- Để hấp thụ thật nhiều năng lượng
+- Để dễ biến dạng dẻo
+- Để dễ đánh bóng ép
+= Thụ thể dây chằng nha chu.
+? Ở vật liệu dẻo, khiếm khuyết ít gây gãy hơn vật liệu giòn vì:
++ Đầu khiếm khuyết biến dạng dẻo làm giảm ứng suất cục bộ
+- Vật liệu dẻo không có khiếm khuyết
+- Vật liệu dẻo luôn bền hơn
+- Vật liệu dẻo không chịu căng
+= Tập trung ứng suất.
+? Độ bền sứ tỷ lệ nghịch với:
++ Căn bậc hai chiều sâu khiếm khuyết
+- Bình phương độ dày
+- Nhiệt độ nung
+- Màu sắc
+= Mài từ thô đến mịn cũng tạo khiếm khuyết.
+? Vật liệu có độ kéo dãn thấp như amalgam, composite, sứ gần như không thể:
++ Làm bóng ép (burnish) khép bờ
+- Đánh bóng
+- Cản quang
+- Dẫn nhiệt
+= Không biến dạng dẻo.
+? Mô đun xé G liên hệ với E qua tỷ số Poisson theo:
++ G = E / 2(1+ν) ≈ 0,38E
+- G = 2E
+- G = E × ν
+- G = E/ν
+= Mô đun xé.
+? Ở giao diện dán giữa hai vật liệu có hệ số giãn nở khác nhau, nguyên tắc chọn là:
++ Vật liệu giòn hơn có hệ số thấp hơn một ít để giữ ứng suất nén bảo vệ
+- Vật liệu giòn có hệ số cao hơn nhiều
+- Chênh lệch càng lớn càng tốt
+- Không cần quan tâm
+= Ứng suất nén bảo vệ sứ.
+? Khi ăn uống nóng lạnh thay đổi nhanh, tính chất nhiệt nào quan trọng hơn?
++ Khuếch tán nhiệt
+- Dẫn nhiệt ở trạng thái ổn định
+- Hệ số giãn nở
+- Huỳnh quang
+= h = K/(cp × ρ).
+? Ăn mòn khu trú ở bờ amalgam có lợi vì:
++ Sản phẩm ăn mòn hàn kín vi khe bờ trám
+- Làm amalgam sáng hơn
+- Giảm rão
+- Tăng huỳnh quang
+= Ngoại lệ có lợi.
+? Chỉ một phục hồi kim loại trong miệng vẫn có dòng galvanic vì:
++ Khác biệt giữa nước bọt bên ngoài và dịch ống ngà bên trong (Cl⁻ cao hơn ~7 lần)
+- Kim loại tự phát điện
+- Do ánh sáng
+- Không thể có dòng điện
+= Pin nồng độ.
+? Vì sao mạ vàng thường không bảo vệ chống ăn mòn hiệu quả?
++ Lớp mạ mỏng, không kín, dễ trầy; khi trầy kim loại bên dưới bị ăn mòn rất nhanh
+- Vàng tự ăn mòn
+- Vàng phản ứng với nước bọt
+- Vàng làm tăng dòng điện
+= Mạ vàng.
+? Khi hai kim loại khác nhau buộc phải tiếp xúc, cách giảm ăn mòn tốt hơn là:
++ Phủ lớp không dẫn điện lên kim loại quý hơn (âm cực)
+- Phủ lên kim loại kém quý
+- Mạ vàng cả hai
+- Đánh nhám bề mặt
+= Giảm diện âm cực.
+? Kim loại thụ động chống ăn mòn nhờ:
++ Tạo màng oxit bám chắc tự bảo vệ (oxit crom, oxit titan)
+- Có điện thế rất âm
+- Không tiếp xúc nước bọt
+- Tan nhanh trong nước bọt
+= Passivation.
+? Hợp kim nha khoa chống ăn mòn tốt nên có:
++ Ít nhất một nửa số nguyên tử là kim loại quý
+- Toàn kẽm
+- Nhiều nhôm
+- Không có palladium
+= Kim loại quý.
+? Ăn mòn rỗ diễn ra rất nhanh vì:
++ Dương cực (đáy hố) rất nhỏ so với âm cực
+- Dương cực rất lớn
+- Không có chất điện phân
+- Do nhiệt độ thấp
+= Mật độ dòng cao.
+? Đường cong ứng suất – biến dạng của men so với ngà dưới nén cho thấy:
++ Men giới hạn tỷ lệ và mô đun cao hơn; ngà biến dạng nhiều hơn trước khi gãy
+- Ngà cứng hơn men
+- Men biến dạng dẻo nhiều
+- Hai đường trùng nhau
+= Men cần ngà nâng đỡ.
+? Tại sao amalgam bị rão còn kim loại đúc thì không trong miệng?
++ Nhiệt độ nóng chảy amalgam chỉ hơi cao hơn nhiệt độ miệng; kim loại đúc nóng chảy rất cao
+- Amalgam có nhiều vàng
+- Kim loại đúc giòn
+- Amalgam không chịu lực
+= Rão gần nhiệt độ nóng chảy.
+? Hợp kim Co-Cr kéo dãn < 1,5% mà độ bền căng 870 MPa chứng minh:
++ Giòn không có nghĩa là yếu
+- Co-Cr là vật liệu dẻo nhất
+- Co-Cr không dùng được
+- Độ bền tỷ lệ với độ kéo dãn
+= Giòn ≠ yếu.
+? Vết nứt trên răng thường dừng lại ở:
++ Vùng nối men – ngà
+- Bề mặt men
+- Tủy răng
+- Chóp răng
+= Ngà biến dạng dẻo hấp thụ năng lượng.
+? Nhiệt độ tăng ảnh hưởng độ nhớt vật liệu như thế nào?
++ Độ nhớt giảm nhanh
+- Độ nhớt tăng
+- Không đổi
+- Vật liệu hóa rắn ngay
+= Lưu biến.
+? Hiệu ứng Bezold–Brücke là:
++ Ánh sáng quá mạnh làm thay đổi cảm nhận màu
+- Ánh sáng yếu làm mất màu
+- Nhìn đỏ lâu thấy xanh
+- Nền xanh làm chọn màu vàng
+= Ánh sáng mạnh.
+? Nền xanh dương khi so màu làm bác sĩ có xu hướng chọn màu:
++ Ngả vàng
+- Ngả xanh
+- Tối hơn
+- Không ảnh hưởng
+= Nền ảnh hưởng.
+? Kim loại có số nguyên tử từ bao nhiêu trở lên cho hình ảnh cản quang?
++ 19 (kali)
+- 6 (carbon)
+- 1 (hydro)
+- 92 (urani)
+= Hấp thụ tia X theo số nguyên tử.
+? Vì sao thử nghiệm uốn hai trục được dùng cho sứ thay vì uốn ba điểm?
++ Tránh gãy bắt đầu từ cạnh mẫu
+- Rẻ hơn
+- Đo được độ dẻo
+- Đo được màu
+= Đĩa trên 3 bi thép.
+? Ăn mòn ở biên giới hạt xảy ra vì:
++ Biên giới hạt có điện thế khác lõi hạt, trở thành dương cực
+- Biên hạt quý hơn
+- Biên hạt không tiếp xúc nước bọt
+- Do ánh sáng
+= Ăn mòn trong hợp kim.
+? Chất lỏng Newton có đặc điểm:
++ Độ nhớt không đổi theo tốc độ biến dạng
+- Càng khuấy càng loãng
+- Càng khuấy càng đặc
+- Chỉ chảy khi vượt ngưỡng lực
+= Nước.

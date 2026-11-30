@@ -75,14 +75,14 @@ def place(q, pos):
 
 
 def select(cands, k, cnt):
-    # cands: câu cũ (đã có answer) và câu mới (opts, chưa có vị trí). Ưu tiên câu mới, giữ thứ tự, cân vị trí đáp án.
+    # câu cũ (đã có answer) ưu tiên trước, giữ thứ tự, cân vị trí đáp án; thiếu thì bù câu mới (opts) đặt vào vị trí đang ít nhất.
     chosen = []; old = [q for q in cands if 'opts' not in q]; new = [q for q in cands if 'opts' in q]
-    for q in new[:k]:
-        pos = min(range(4), key=lambda p: (cnt[p], p)); chosen.append(place(dict(q), pos)); cnt[pos] += 1
-    left = k - len(chosen); byp = {p: [q for q in old if q['answer'] == p] for p in range(4)}
-    while left > 0 and any(byp.values()):
+    byp = {p: [q for q in old if q['answer'] == p] for p in range(4)}
+    while len(chosen) < k and any(byp.values()):
         p = min((p for p in range(4) if byp[p]), key=lambda p: (cnt[p], p))
-        chosen.append(byp[p].pop(0)); cnt[p] += 1; left -= 1
+        chosen.append(byp[p].pop(0)); cnt[p] += 1
+    for q in new[:k - len(chosen)]:
+        pos = min(range(4), key=lambda p: (cnt[p], p)); chosen.append(place(dict(q), pos)); cnt[pos] += 1
     return chosen
 
 

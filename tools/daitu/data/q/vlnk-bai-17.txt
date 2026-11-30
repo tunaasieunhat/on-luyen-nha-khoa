@@ -1,0 +1,729 @@
+@cb
+? Hợp kim mềm (wrought alloy) là hợp kim:
++ Được cán, kéo, uốn thành dây, tấm, ống
+- Để nguyên trạng thái đúc
+- Ở dạng bột
+- Ở dạng lỏng
+= Wrought.
+? Hai đặc tính của hợp kim mềm được khai thác nhiều nhất là:
++ Tính đàn hồi và tính dẻo
+- Màu sắc và độ trong
+- Dẫn điện và từ tính
+- Độ xốp và hút nước
+= Dây chỉnh nha.
+? Thép carbon là hợp kim sắt – carbon với carbon:
++ Dưới 2,1%
+- Trên 10%
+- Đúng 18%
+- 0%
+= Thép carbon.
+? Ferrit có cấu trúc:
++ Lập phương tâm khối (BCC)
+- Lập phương tâm diện (FCC)
+- Tứ diện tâm khối (BCT)
+- Lục giác
+= Ferrit.
+? Austenit có cấu trúc:
++ Lập phương tâm diện (FCC)
+- Lập phương tâm khối (BCC)
+- Tứ diện tâm khối
+- Vô định hình
+= Austenit.
+? Martensit hình thành khi:
++ Làm nguội nhanh austenit
+- Làm nguội chậm
+- Nung lâu ở 400°C
+- Thêm crom
+= Martensit.
+? Đặc điểm của martensit là:
++ Rất cứng, bền nhưng giòn
+- Mềm, dẻo
+- Không từ tính
+- Trong suốt
+= Cạnh sắc dụng cụ.
+? Pearlit hình thành khi:
++ Làm nguội chậm thép 0,8% carbon
+- Làm nguội nhanh thép
+- Thêm niken
+- Gia công nguội
+= Pearlit.
+? Thép không gỉ chứa crom khoảng:
++ 12–30%
+- 1–2%
+- 50–60%
+- 0%
+= Crom.
+? Lớp bảo vệ của thép không gỉ là:
++ Cr₂O₃ mỏng, trong suốt, tự tái tạo
+- Lớp vàng
+- Lớp sơn
+- Lớp carbon
+= Thụ động hóa.
+? Thép không gỉ loại nào không làm cứng được bằng xử lý nhiệt?
++ Ferrit
+- Martensit
+- Pearlit
+- Thép carbon cao
+= Ferrit.
+? Thép không gỉ Martensit dùng làm:
++ Dụng cụ phẫu thuật, dụng cụ cắt
+- Dây cung chỉnh nha
+- Mão trẻ em
+- Implant
+= Martensit.
+? Thép không gỉ có chống ăn mòn cao nhất là:
++ Austenit
+- Ferrit
+- Martensit
+- Thép carbon
+= Austenit.
+? Thép 18-8 nghĩa là:
++ 18% crom, 8% niken
+- 18% niken, 8% crom
+- 18% carbon, 8% sắt
+- 18% titan, 8% molybden
+= 18-8.
+? Vai trò của niken trong thép Austenit là:
++ Ổn định pha austenit
+- Tạo oxit
+- Làm giòn
+- Tạo martensit
+= Ni.
+? Thép Austenit được ưa chuộng hơn Ferrit vì:
++ Dẻo hơn, bền tăng khi gia công nguội, dễ hàn
+- Rẻ hơn
+- Không chứa crom
+- Có từ tính mạnh
+= Austenit.
+? Không nên dùng chất tẩy rửa nào cho khí cụ thép không gỉ?
++ Chất chứa clo
+- Xà phòng nhẹ
+- Nước
+- Bàn chải mềm
+= Clo.
+? Nhạy mòn (sensitization) xảy ra khi nung thép ở:
++ 400–900°C
+- Dưới 100°C
+- Trên 1.500°C
+- Nhiệt độ phòng
+= Nhạy mòn.
+? Cơ chế nhạy mòn là:
++ Carbua Fe-Cr kết tủa biên hạt, vùng lân cận thiếu crom
+- Mất niken
+- Tạo martensit
+- Hút nước
+= Ăn mòn liên hạt.
+? Khắc phục nhạy mòn bằng:
++ Giảm carbon hoặc thêm Ti, Ta ổn định hóa
+- Tăng carbon
+- Nung lâu hơn
+- Thêm clo
+= Ổn định hóa.
+? Gia công nguội thép Austenit làm yield tăng từ khoảng:
++ 275 lên ~1.100 MPa
+- 1.100 xuống 275 MPa
+- 10 lên 20 MPa
+- Không đổi
+= Biến cứng.
+? Dây thép không gỉ tái kết tinh ở nhiệt độ hàn khoảng:
++ 700–800°C
+- 100°C
+- 37°C
+- 1.500°C
+= Tái kết tinh.
+? Xử lý nhiệt phục hồi dây thép không gỉ là:
++ Nung 400–500°C trong 5–120 giây
+- Nung 900°C trong 1 giờ
+- Làm lạnh âm
+- Ngâm axit
+= Loại ứng suất dư.
+? Dây chỉnh nha có mô đun đàn hồi cao nhất là:
++ Co-Cr-Ni (Elgiloy)
+- Ni-Ti
+- β-Ti
+- Dây vàng
+= 184 GPa.
+? Dây chỉnh nha có mô đun thấp nhất là:
++ Ni-Ti
+- Thép không gỉ
+- Elgiloy
+- β-Ti
+= 41 GPa.
+? Vảy hàn mềm có nhiệt độ chảy:
++ Dưới 450°C (thiếc – chì)
+- Trên 450°C
+- Trên 1.000°C
+- Đúng 882°C
+= Hàn mềm.
+? Vảy hàn cứng chủ yếu là:
++ Vảy bạc (bạc – đồng – kẽm)
+- Thiếc – chì
+- Vàng nguyên chất
+- Titan
+= Hàn cứng.
+? Thuốc hàn dùng cho hàn cứng thường là:
++ Muối borat
+- Nước cất
+- Dầu
+- Axit phosphoric
+= Flux.
+? Vai trò của thuốc hàn (flux) là:
++ Làm sạch oxit, bảo vệ bề mặt khỏi oxy hóa
+- Làm cứng mối hàn
+- Tạo màu
+- Hạ nhiệt độ lửa
+= Flux.
+? Khi hàn vảy, vật hàn không bao giờ vượt quá:
++ Màu đỏ xỉn
+- Màu trắng sáng
+- Màu vàng chói
+- Chảy lỏng
+= Kiểm soát nhiệt.
+? Mối hàn vảy chủ yếu là:
++ Liên kết cơ học, lớp vảy càng mỏng càng chắc
+- Liên kết hóa học khuếch tán
+- Liên kết ion
+- Vảy càng dày càng chắc
+= Hàn vảy.
+? Hàn điểm điện trở (spot welding) có đặc điểm:
++ Nối trực tiếp bằng dòng điện, không cần vảy
+- Cần vảy bạc
+- Dùng laser
+- Dùng đèn khò
+= Spot welding.
+? Ưu điểm của hàn laser là:
++ Chính xác, mối hàn bền, ít nhạy mòn
+- Rẻ nhất
+- Cần vảy dày
+- Nóng lâu
+= Laser.
+? Elgiloy ban đầu được làm:
++ Lò xo đồng hồ
+- Dây điện
+- Đồ trang sức
+- Ống dẫn nước
+= Elgiloy.
+? Loại Elgiloy dùng rộng rãi nhất là:
++ Elgiloy Blue (mềm)
+- Elgiloy Red
+- Elgiloy Green
+- Elgiloy Yellow
+= Blue.
+? Xử lý nhiệt Elgiloy Blue trong lò là:
++ 480°C trong 7–12 phút
+- 900°C trong 1 giờ
+- 100°C trong 1 phút
+- 1.500°C
+= Tăng đàn hồi.
+? Tên Nitinol xuất phát từ:
++ Ni + Ti + Naval Ordnance Laboratory
+- Nitơ + Inox
+- Niken + Tin
+- Tên người phát minh
+= Nitinol.
+? Thành phần dây Ni-Ti khoảng:
++ 55% Ni, 45% Ti
+- 18% Cr, 8% Ni
+- 79% Ti, 11% Mo
+- 50% Au, 50% Pd
+= Nitinol.
+? Pha austenit của Ni-Ti chịu:
++ Nhiệt độ cao, ứng suất thấp
+- Nhiệt độ thấp, ứng suất cao
+- Chỉ ở 0 K
+- Chỉ khi hàn
+= A-NiTi.
+? Martensit Ni-Ti khi chuyển pha tăng thể tích khoảng:
++ 4,3%
+- 43%
+- 0,01%
+- 21%
+= Chuyển pha.
+? Nhiệt độ chuyển pha Ni-Ti gần:
++ Nhiệt độ cơ thể
+- 882°C
+- 1.668°C
+- 0 K
+= Siêu đàn hồi, tính nhớ.
+? Siêu đàn hồi của Ni-Ti là do:
++ Chuyển pha austenit → martensit gây bởi lực
+- Chuyển pha do nhiệt
+- Mất niken
+- Oxy hóa
+= Siêu đàn hồi.
+? Tính nhớ (shape memory) là:
++ Trở lại hình dạng ban đầu khi được làm ấm sau biến dạng ở pha martensit
+- Giữ mãi hình dạng biến dạng
+- Gãy khi nung
+- Đổi màu theo nhiệt
+= Đàn hồi nhiệt.
+? Thêm đồng vào Ni-Ti nhằm:
++ Hạ nhiệt độ biến pha, bảo đảm chuyển hoàn toàn sang austenit trong miệng
+- Tăng mô đun
+- Làm dây hàn được
+- Làm dây đỏ
+= Cu-NiTi.
+? Nhược điểm dây Ni-Ti gồm:
++ Khó bẻ, không hàn được, bề mặt nhám ma sát cao
+- Mô đun quá cao
+- Lực quá lớn
+- Dễ biến dạng vĩnh viễn
+= Ni-Ti.
+? Trâm nội nha Ni-Ti được ưa chuộng vì:
++ Siêu đàn hồi, trượt theo ống tủy cong, giảm nguy cơ thủng
+- Rẻ nhất
+- Không bao giờ gãy
+- Cứng nhất
+= Trâm Ni-Ti.
+? Trâm Ni-Ti được chế tạo bằng cách:
++ Mài (gia công) bằng máy đặc biệt
+- Xoắn như thép không gỉ
+- Đúc
+- In 3D
+= Mài.
+? Thành phần dây β-titan thương mại đầu tiên:
++ 79% Ti, 11% Mo, 6% Zr, 4% Sn
+- 55% Ni, 45% Ti
+- 18% Cr, 8% Ni
+- 100% Ti
+= TMA.
+? Nguyên tố ổn định pha β của titan ở nhiệt độ phòng trong TMA là:
++ Molybden
+- Nhôm
+- Oxy
+- Nitơ
+= Mo.
+? Mô đun đàn hồi của β-titan khoảng:
++ 72 GPa
+- 41 GPa
+- 184 GPa
+- 200 GPa
+= Trung gian.
+? Dây chỉnh nha duy nhất không chứa niken là:
++ β-titan (TMA)
+- Thép không gỉ
+- Elgiloy
+- Ni-Ti
+= Dị ứng niken.
+? Dây TMA không hàn bằng đèn khò vì:
++ Titan phản ứng mạnh với oxy ở nhiệt độ cao
+- Quá mềm
+- Có niken
+- Không dẫn điện
+= Hàn trong argon.
+? Dây duy nhất hàn điện trở đạt yêu cầu mà không cần gia cố vảy là:
++ β-titan
+- Thép không gỉ
+- Elgiloy
+- Ni-Ti
+= TMA.
+? Cấy ion nitơ lên dây TMA nhằm:
++ Giảm ma sát bề mặt
+- Tăng mô đun
+- Làm dây hàn được bằng đèn khò
+- Tạo màu
+= Ion implantation.
+? Mô đun hợp kim vàng dạng dây khoảng:
++ 100–120 GPa
+- 41 GPa
+- 200 GPa
+- 10 GPa
+= Dây quý kim.
+? Dây P-G-P có nhiệt độ nóng chảy cao (1.500–1.530°C) nên hữu ích khi:
++ Đúc khung hàm tháo lắp lên dây
+- Hàn mềm
+- Làm trâm nội nha
+- Làm mắc cài
+= P-G-P.
+? Ticonium dùng chủ yếu làm:
++ Tay móc hàm bán phần
+- Dây cung chỉnh nha
+- Trâm nội nha
+- Mão trẻ em
+= Ticonium.
+? Thép không gỉ Austenit dùng làm mão răng:
++ Trẻ em (mão làm sẵn)
+- Răng cửa người lớn thẩm mỹ
+- Implant
+- Veneer
+= Mão SSC.
+? Dây chỉnh nha chịu được nhiều lần bẻ 90° nhất là:
++ Co-Cr-Ni (8 lần)
+- Ni-Ti (2 lần)
+- β-Ti (4 lần)
+- Thép không gỉ (5 lần)
+= Bảng dây.
+? Thép > 0,8% carbon chứa carbide và pearlit được dùng làm:
++ Mũi khoan cắt mão – cầu kim loại
+- Dây cung chỉnh nha
+- Mão trẻ em
+- Tay móc mềm
+= Thép carbon cao.
+? Hợp kim dạng dây quý kim đôi khi dùng làm:
++ Tay móc hàm tháo lắp, chốt phục hình
+- Trâm nội nha
+- Mũi khoan
+- Dụng cụ phẫu thuật
+= Dây quý kim.
+@vd case
+? Bác sĩ chỉnh nha giai đoạn đầu, răng chen chúc nhiều, cần lực nhẹ liên tục. Chọn dây:
++ Ni-Ti siêu đàn hồi
+- Thép không gỉ cứng
+- Elgiloy Red
+- Dây vàng
+= Lực nhẹ, khoảng đàn hồi lớn.
+? Bệnh nhân dị ứng niken cần dây cung chỉnh nha. Lựa chọn:
++ β-titan (TMA)
+- Ni-Ti
+- Thép 18-8
+- Elgiloy
+= Không niken.
+? Bác sĩ cần bẻ nhiều vòng loop phức tạp trên dây, sau đó muốn dây đàn hồi tốt hơn. Chọn:
++ Elgiloy Blue rồi xử lý nhiệt
+- Ni-Ti
+- Thép không gỉ đã hàn nóng
+- Dây quý kim mềm
+= Elgiloy Blue.
+? Bác sĩ định hàn lò xo lên dây Ni-Ti. Nhận định:
++ Không hàn được dây Ni-Ti
+- Hàn vảy bạc dễ dàng
+- Hàn đèn khò tốt
+- Hàn mềm thiếc – chì
+= Ni-Ti không hàn.
+? Kỹ thuật viên hàn vảy dây thép không gỉ lâu ở nhiệt cao, dây mềm và mất đàn hồi. Giải thích:
++ Dây tái kết tinh ở 700–800°C, giảm yield
+- Do thuốc hàn
+- Do niken bay hơi
+- Do dây quá cứng
+= Hàn nhanh, ít nhiệt.
+? Khí cụ thép không gỉ sau hàn bị ăn mòn dọc biên hạt quanh mối hàn. Cơ chế:
++ Nhạy mòn do carbua Cr kết tủa ở 400–900°C
+- Do dây quá mỏng
+- Do niken quá cao
+- Do đánh bóng
+= Sensitization.
+? Bác sĩ dùng kìm thép carbon chỉnh dây thép không gỉ, sau đó dây bị gỉ điểm. Nguyên nhân:
++ Mảnh thép carbon vùi vào bề mặt tạo pin điện hóa
+- Dây hết crom
+- Do nước bọt
+- Do nhiệt độ miệng
+= Ăn mòn điện hóa.
+? Bệnh nhân ngâm khí cụ thép không gỉ trong nước tẩy javel. Hậu quả:
++ Clo phá lớp thụ động, gây ăn mòn
+- Khí cụ sáng bóng hơn
+- Không ảnh hưởng
+- Tăng độ bền
+= Tránh clo.
+? Khí cụ chỉnh nha để bề mặt nhám, nhiều mảng bám lắng đọng. Nguy cơ:
++ Ăn mòn tại vùng có chất lắng đọng
+- Không có nguy cơ
+- Khí cụ bền hơn
+- Giảm ma sát
+= Đánh bóng sạch.
+? Khi bẻ dây thép không gỉ vừa kéo nguội, dây gãy. Biện pháp:
++ Xử lý nhiệt phục hồi 400–500°C để giảm ứng suất dư
+- Nung 900°C rồi bẻ
+- Bẻ mạnh hơn
+- Làm lạnh dây
+= Ứng suất dư.
+? Kỹ thuật viên hàn vảy với lớp vảy dày cho chắc. Nhận định:
++ Sai, lớp vảy càng mỏng mối hàn càng chắc
+- Đúng, vảy dày chắc hơn
+- Không ảnh hưởng
+- Vảy dày chống ăn mòn
+= Hàn vảy.
+? Kỹ thuật viên hàn dưới ánh sáng mạnh, khó đánh giá nhiệt. Khuyến cáo:
++ Hàn trên nền đen, trong bóng tối để đánh giá nhiệt qua màu
+- Hàn ngoài nắng
+- Không cần quan sát màu
+- Hàn trong nước
+= Kỹ thuật hàn.
+? Cần nối khâu chỉnh nha nhanh, không dùng vảy. Phương pháp:
++ Hàn điểm điện trở
+- Hàn vảy bạc
+- Hàn mềm thiếc – chì
+- Dán keo
+= Spot welding.
+? Mối hàn điểm thép không gỉ sau một thời gian bị gỉ. Giải thích:
++ Mất thụ động hóa tại mối hàn
+- Do vảy bạc
+- Do quá nhiều crom
+- Do niken
+= Spot welding.
+? Labo muốn mối hàn chính xác, bền, ít nhạy mòn cho khí cụ. Chọn:
++ Hàn laser
+- Hàn vảy nhiệt cao kéo dài
+- Hàn mềm
+- Hàn đèn khò lâu
+= Laser.
+? Sửa soạn ống tủy cong nhiều, bác sĩ lo thủng chân răng. Chọn dụng cụ:
++ Trâm Ni-Ti
+- Trâm thép không gỉ cỡ lớn
+- Mũi khoan Gates lớn
+- Trâm carbon
+= Giữ dạng ống tủy.
+? Trâm Ni-Ti gãy trong ống tủy mà không thấy biến dạng trước. Giải thích:
++ Gãy mỏi không báo trước do khiếm khuyết bề mặt khi mài
+- Do dùng quá nhẹ
+- Do trâm quá mềm
+- Do hàn
+= Gãy mỏi.
+? Để giảm nguy cơ gãy trâm Ni-Ti, bác sĩ nên:
++ Kiểm soát số lần dùng, không ép lực trong ống tủy cong
+- Dùng mãi đến khi gãy
+- Ép mạnh để nhanh
+- Uốn trước trâm
+= Phòng gãy.
+? Dây Ni-Ti làm đóng khoảng chậm hơn dự kiến. Nguyên nhân có thể:
++ Bề mặt nhám, ma sát cao với mắc cài
+- Lực quá lớn
+- Mô đun quá cao
+- Dây bị hàn
+= Ma sát.
+? Bác sĩ dùng dây Ni-Ti có tính nhớ, làm lạnh dây trước khi gắn. Mục đích:
++ Dây ở pha martensit mềm dễ gắn, ấm lên trong miệng trở lại hình dạng
+- Làm dây cứng hơn khi gắn
+- Để hàn dễ
+- Không có lý do
+= Tính nhớ.
+? Dây Cu-NiTi được chọn vì:
++ Nhiệt độ biến pha kiểm soát tốt, chuyển hoàn toàn austenit ở nhiệt độ miệng
+- Rẻ hơn thép
+- Hàn được
+- Không có niken
+= Cu.
+? Bác sĩ cần dây giai đoạn hoàn thiện, bẻ chi tiết, lực trung bình, có thể hàn. Chọn:
++ β-titan (TMA)
+- Ni-Ti
+- Dây vàng mềm
+- Không có dây phù hợp
+= TMA.
+? Bác sĩ tự xử lý nhiệt dây TMA tại ghế. Nhận định:
++ Không nên vì làm thay đổi tính chất dây
+- Bắt buộc
+- Làm dây tốt hơn
+- Làm dây không có niken
+= TMA.
+? Dây TMA bị kẹt với mắc cài kim loại khi trượt. Nguyên nhân:
++ Bề mặt TMA nhám, ma sát cao
+- Mô đun quá cao
+- Có niken
+- Do hàn
+= Ma sát TMA.
+? Dây Ni-Ti uốn cong lớn khi gắn vào răng lệch nhưng không biến dạng vĩnh viễn. Giải thích:
++ Khoảng đàn hồi lớn, siêu đàn hồi
+- Dây quá cứng
+- Dây đã gãy
+- Do hàn
+= Ni-Ti.
+? Bác sĩ cần lực lớn để giữ cung ổn định giai đoạn cuối. Chọn:
++ Thép không gỉ
+- Ni-Ti
+- Dây vàng mềm
+- Dây chỉ
+= Lực lớn.
+? Khí cụ chịu lực thấp, kỹ thuật viên muốn hàn ở nhiệt độ thấp. Chọn vảy:
++ Vảy hàn mềm thiếc – chì
+- Vảy vàng 1.500°C
+- Vảy bạc nhiệt cao
+- Không dùng vảy
+= Hàn mềm.
+? Bệnh nhân hỏi vì sao mối hàn khí cụ có thể ăn mòn nhưng vẫn dùng được. Giải thích:
++ Khí cụ chỉnh nha thường dùng dưới 3 năm
+- Mối hàn không bao giờ ăn mòn
+- Ăn mòn có lợi
+- Vảy bằng vàng
+= Chấp nhận được.
+? Hàm tháo lắp cần tay móc bằng dây, đúc khung lên dây. Dây phù hợp:
++ P-G-P (nóng chảy 1.500–1.530°C)
+- Dây Ni-Ti
+- Dây thiếc
+- Dây đồng
+= Không chảy khi đúc khung.
+? Dây thép không gỉ có yield cao nhất trong bảng (1,6 GPa). Lợi ích:
++ Chịu lực lớn mà không biến dạng vĩnh viễn
+- Mềm, dễ biến dạng
+- Lực nhẹ
+- Không hàn được
+= Thép.
+? Kỹ thuật viên làm nguội mối hàn vảy bằng nước ngay sau khi hàn. Mục đích:
++ Hạn chế thời gian ở nhiệt độ cao, giảm tái kết tinh và nhạy mòn
+- Làm vảy chảy lại
+- Tạo màu
+- Không có lý do
+= Làm nguội nhanh.
+? Bác sĩ cần mão tạm bền cho răng sữa sâu lớn. Vật liệu phù hợp:
++ Mão thép không gỉ Austenit làm sẵn
+- Mão vàng đúc
+- Veneer sứ
+- Mão Ni-Ti
+= SSC.
+? Kỹ thuật viên hàn cung lưỡi vào khâu bằng lửa to, phủ rộng. Khuyến cáo đúng:
++ Lửa đầu nhỏ, không phát sáng, giảm vùng tiếp xúc lửa
+- Lửa càng to càng tốt
+- Hàn bằng lửa phát sáng
+- Hàn lâu cho chắc
+= Kỹ thuật hàn.
+? Bác sĩ muốn dây khi gắn vào răng lệch xa vẫn tạo lực nhẹ, không cần thay dây nhiều. Lý do chọn Ni-Ti:
++ Khoảng đàn hồi lớn, lực thấp ổn định
+- Mô đun cao nhất
+- Hàn được
+- Bẻ dễ nhất
+= Ni-Ti.
+? Labo cần khí cụ có cung khẩu cái hàn vào khâu, chịu lực nhẹ. Phương pháp hợp lý:
++ Hàn vảy bạc với thuốc hàn borat
+- Hàn đèn khò dây TMA
+- Hàn Ni-Ti
+- Dán keo composite
+= Hàn vảy.
+? Bác sĩ chọn dây Elgiloy vì cần kháng ố, kháng ăn mòn tốt cho khí cụ lâu dài. Nhận định:
++ Hợp lý, Elgiloy kháng ố và ăn mòn tuyệt vời
+- Sai, Elgiloy rất dễ gỉ
+- Elgiloy không dùng chỉnh nha
+- Elgiloy không hàn được
+= Elgiloy.
+@nc
+? Vì sao gia công nguội làm mô đun thép Austenit giảm nhưng yield tăng?
++ Một phần austenit chuyển thành martensit mô đun thấp, đồng thời biến cứng tăng yield
+- Vì mất crom
+- Vì tái kết tinh
+- Vì hút nước
+= 200 → 150 GPa, 275 → 1.100 MPa.
+? Trên đồ thị Ni-Ti, đoạn F → G khi ngưng tải có ý nghĩa:
++ Lực gần như không đổi lên răng khi dây trở về
+- Lực tăng dần
+- Lực bằng 0
+- Dây gãy
+= Siêu đàn hồi.
+? Đoạn B → C trên đồ thị Ni-Ti khi tải thể hiện:
++ Ứng suất gần không đổi khi austenit chuyển thành martensit (~10% biến dạng)
+- Biến dạng đàn hồi tuyến tính
+- Gãy dây
+- Biến dạng vĩnh viễn
+= Vùng siêu đàn hồi.
+? Thép không gỉ và Elgiloy không có đặc điểm nào sau đây?
++ Lực gần như không đổi khi dây trở về
+- Mô đun cao
+- Hàn được
+- Bẻ được
+= Chỉ Ni-Ti.
+? Vì sao thêm Ti, Ta chống được nhạy mòn?
++ Ti, Ta dễ tạo carbua hơn crom, giữ crom lại trong mạng
+- Ti, Ta tạo lớp oxit vàng
+- Vì làm tăng carbon
+- Vì giảm niken
+= Ổn định hóa.
+? Vì sao Ni-Ti nhạy vết khắc, dễ gãy?
++ Pha austenit và martensit có cấu trúc rất khác, vết khắc tập trung ứng suất
+- Vì Ni-Ti quá mềm
+- Vì có crom
+- Vì xoắn khi chế tạo
+= Notch sensitivity.
+? Vì sao β-titan dễ gia công nguội và uốn bẻ?
++ Cấu trúc BCC (pha β ổn định bởi Mo)
+- Cấu trúc lục giác
+- Không có Mo
+- Vì có niken
+= TMA.
+? Độ bật đàn hồi (springback) được ước lượng bằng:
++ Tỷ số YS/E
+- Tích YS × E
+- Chỉ E
+- Mật độ
+= Springback.
+? TMA có springback gần Nitinol vì:
++ Tỷ số YS/E cao do mô đun thấp
+- Mô đun cao nhất
+- Yield bằng 0
+- Có niken
+= TMA.
+? Vì sao pearlit cứng hơn ferrit?
++ Có phiến cementit (Fe₃C) cứng xen kẽ
+- Không có carbon
+- Có niken
+- Là FCC
+= Pearlit.
+? Nhiệt luyện martensit có tác dụng:
++ Chuyển martensit thành ferrit và carbide, giảm cứng, tăng bền dai
+- Tăng giòn
+- Tạo austenit
+- Không thay đổi
+= Tempering.
+? Ferrit hòa tan carbon tối đa khoảng:
++ 0,02% ở 723°C
+- 2,1%
+- 18%
+- 50%
+= Ferrit.
+? Austenit hòa tan carbon tối đa khoảng:
++ 2,1%
+- 0,02%
+- 30%
+- 0%
+= Austenit.
+? Mối hàn vảy chủ yếu liên kết cơ học vì:
++ Không có khuếch tán nguyên tử đáng kể giữa vảy và dây
+- Vảy tan vào dây hoàn toàn
+- Có liên kết ion
+- Vảy là kim loại quý
+= Cơ chế hàn vảy.
+? Elgiloy Blue sau xử lý nhiệt có mô đun tăng lên khoảng:
++ 180–210 GPa
+- 41 GPa
+- 72 GPa
+- 1.000 GPa
+= Elgiloy.
+? So với thép không gỉ, Elgiloy Blue khác ở chỗ:
++ Bẻ lúc mềm rồi xử lý nhiệt làm cứng; thép thì cứng sẵn và có thể mềm đi khi hàn
+- Elgiloy không hàn được
+- Thép mềm hơn Elgiloy Blue sau xử lý
+- Không khác
+= Liên hệ lâm sàng.
+? Tính nhớ dây cung được thiết lập bằng nung khoảng:
++ 480°C để ổn định austenit theo hình dạng mong muốn
+- 37°C
+- 1.668°C
+- -100°C
+= Shape setting.
+? Martensit song tinh (twinned) hình thành khi:
++ Làm lạnh austenit dưới nhiệt độ chuyển pha mà không có lực
+- Nung trên 480°C
+- Hàn dây
+- Ngâm nước
+= Twinned.
+? Vì sao hàn laser ít nhạy mòn hơn hàn vảy?
++ Nóng và nguội rất nhanh, vùng nhiệt hẹp, ít thời gian ở 400–900°C
+- Dùng nhiệt thấp hơn 100°C
+- Không có nhiệt
+- Dùng vảy vàng
+= Laser.
+? Ticonium khác Elgiloy ở chỗ:
++ Không xử lý nhiệt được
+- Xử lý nhiệt tăng đàn hồi
+- Không chứa coban
+- Là thép không gỉ
+= Ticonium.
+? Dây P-S-C so với dây vàng:
++ Nhiệt độ chảy cao hơn, có thể biến cứng lão hóa
+- Chảy thấp hơn nhiều
+- Không có Pd
+- Là Ni-Ti
+= P-S-C.
+? Vì sao trâm thép không gỉ thường báo trước trước khi gãy?
++ Bị xoắn, giãn rãnh (biến dạng dẻo) nhìn thấy được
+- Đổi màu đỏ
+- Phát ra tiếng
+- Không bao giờ gãy
+= Trâm thép.
+? Cấy ion nitơ lên TMA trên lâm sàng:
++ Giảm ma sát nhưng chưa thấy khác biệt rõ về tốc độ đóng khoảng
+- Tăng mô đun gấp đôi
+- Làm dây không niken
+- Làm dây hàn được bằng khò
+= Bằng chứng lâm sàng.
+? Martensit Ni-Ti tăng thể tích 4,3% khi chuyển pha ảnh hưởng:
++ Có thể tạo ứng suất nội và vi nứt khi chu kỳ chuyển pha lặp lại
+- Không ảnh hưởng gì
+- Làm dây nhẹ hơn
+- Làm dây đổi màu
+= Chuyển pha.

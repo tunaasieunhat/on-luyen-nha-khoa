@@ -1,0 +1,729 @@
+@cb
+? Công thức thạch cao thiên nhiên là:
++ CaSO₄·2H₂O (dihydrate)
+- CaSO₄·½H₂O
+- CaSO₄ khan
+- CaCO₃
+= Thạch cao thiên nhiên.
+? Công thức thạch cao nha khoa (dạng bột) là:
++ CaSO₄·½H₂O (hemihydrate)
+- CaSO₄·2H₂O
+- CaCl₂
+- Ca(OH)₂
+= Hemihydrate.
+? Thạch cao nha khoa được điều chế bằng cách nung thạch cao thiên nhiên ở:
++ 110–130°C
+- 37°C
+- 500°C
+- 1.000°C
+= Canxi hóa.
+? Quá trình loại bỏ một phần nước kết tinh của thạch cao gọi là:
++ Canxi hóa
+- Hydrat hóa
+- Trùng hợp
+- Thiêu kết
+= Calcination.
+? Nung thạch cao ở nhiệt độ cao hơn nữa tạo:
++ Anhydrit
+- Dihydrate
+- Hemihydrate α
+- Calcium carbonate
+= Anhydrit.
+? β-hemihydrate được điều chế bằng cách:
++ Nung trong thùng hở
+- Nung trong hơi nước áp suất
+- Nung trong CaCl₂ 30%
+- Không nung
+= Thạch cao Paris.
+? Tinh thể β-hemihydrate có đặc điểm:
++ Sợi nhỏ, lỗ rỗ, không đồng nhất
+- Que lăng trụ đồng nhất
+- Khối dày đặc
+- Vô định hình hoàn toàn
+= β.
+? α-hemihydrate được điều chế bằng cách:
++ Nung trong môi trường ẩm, hơi nước áp suất
+- Nung trong thùng hở
+- Không nung
+- Nung trong dầu
+= α.
+? α-hemihydrate biến đổi được điều chế trong:
++ Dung dịch CaCl₂ 30% dưới áp suất
+- Thùng hở
+- Nước lạnh
+- Chân không
+= Die stone.
+? Tinh thể α-hemihydrate biến đổi có dạng:
++ Hình khối, ngắn, dày đặc
+- Sợi xốp
+- Que dài rỗng
+- Vô định hình
+= α biến đổi.
+? Phản ứng đông kết thạch cao là:
++ CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O + nhiệt
+- CaSO₄·2H₂O → CaSO₄·½H₂O + nước
+- CaSO₄ + CO₂ → CaCO₃
+- Không có phản ứng
+= Phản ứng.
+? Phản ứng đông kết thạch cao có đặc điểm:
++ Tỏa nhiệt
+- Thu nhiệt
+- Không trao đổi nhiệt
+- Cần đun sôi
+= Tỏa nhiệt.
+? Thuyết giải thích đông kết thạch cao được chấp nhận rộng rãi nhất là:
++ Thuyết hòa tan – kết tủa
+- Thuyết keo
+- Thuyết hydrat hóa
+- Thuyết trùng hợp
+= Hòa tan – kết tủa.
+? Cơ sở của thuyết hòa tan – kết tủa là:
++ Hemihydrate tan trong nước nhiều hơn dihydrate
+- Dihydrate tan nhiều hơn
+- Cả hai không tan
+- Nước không tham gia
+= Siêu bão hòa.
+? Thuyết keo giải thích đông kết thạch cao qua:
++ Trạng thái sol – gel
+- Liên kết hydro giữa sulfat
+- Kết tủa dihydrate
+- Trùng hợp gốc tự do
+= Thuyết keo.
+? Thuyết hydrat hóa giải thích đông kết qua:
++ Nhóm sulfat hấp thu nước liên kết nhau bằng liên kết hydro
+- Sol – gel
+- Kết tủa
+- Phản ứng oxy hóa
+= Thuyết hydrat hóa.
+? Thời gian đông kết của thạch cao đổ mẫu thường khoảng:
++ 30 phút trở lên
+- 3 giây
+- 24 giờ
+- 1 tuần
+= Thời gian đông.
+? Thời gian trộn tay thạch cao tối thiểu:
++ 1 phút
+- 5 giây
+- 10 phút
+- 30 phút
+= Trộn tay.
+? Thời gian làm việc của thạch cao thường khoảng:
++ 3 phút
+- 30 giây
+- 30 phút
+- 1 giờ
+= Làm việc.
+? Hạt bột thạch cao càng mịn thì:
++ Đông càng nhanh
+- Đông càng chậm
+- Không đông
+- Không ảnh hưởng
+= Hạt mịn.
+? Trộn thạch cao càng lâu, càng nhanh thì:
++ Đông càng nhanh (trong giới hạn)
+- Đông càng chậm
+- Không đông
+- Không ảnh hưởng
+= Trộn.
+? Tỷ lệ nước/bột càng thấp thì thời gian đông:
++ Càng nhanh
+- Càng chậm
+- Không đổi
+- Không đông
+= Ít nước.
+? Ở 100°C, phản ứng đông kết thạch cao:
++ Không xảy ra
+- Nhanh nhất
+- Chậm vừa
+- Bình thường
+= Nhiệt độ.
+? Từ 20 đến 37°C, tăng nhiệt độ làm thạch cao:
++ Đông nhanh hơn
+- Đông chậm hơn
+- Không đông
+- Phân hủy
+= Nhiệt độ.
+? Chất gia tốc đông kết thạch cao gồm:
++ NaCl < 5%, Na₂SO₄ < 12%, bột dihydrate
+- Borax, citrat
+- Muối đậm đặc
+- Acetat kiềm
+= Gia tốc.
+? Chất giảm tốc đông kết thạch cao gồm:
++ Borax, citrat, acetat kiềm, muối đậm đặc
+- NaCl < 5%
+- Bột dihydrate
+- Na₂SO₄ < 12%
+= Giảm tốc.
+? Bột dihydrate làm thạch cao đông nhanh vì:
++ Làm mầm kết tinh
+- Hòa tan nhanh
+- Hút nước
+- Tỏa nhiệt
+= Mầm.
+? Thạch cao khi đông có giãn nở tuyến tính khoảng:
++ 0,06–0,5%
+- 5–10%
+- 0%
+- 21%
+= Giãn nở đông kết.
+? Nghịch lý giãn nở thạch cao là:
++ Thể tích dihydrate tính toán nhỏ hơn nhưng khối vẫn nở ra
+- Thể tích không đổi
+- Thạch cao co nhiều
+- Không có giãn nở
+= Tinh thể đẩy nhau.
+? Thể tích dihydrate theo tính toán nhỏ hơn tổng hemihydrate + nước khoảng:
++ 7,11%
+- 21%
+- 0,5%
+- 50%
+= Nghịch lý.
+? Yếu tố làm thạch cao mau đông cũng làm giãn nở:
++ Tăng
+- Giảm
+- Không đổi
+- Bằng 0
+= Liên hệ.
+? Thêm chất gia tốc hoặc chất giảm tốc đều làm giãn nở đông kết:
++ Giảm
+- Tăng
+- Không đổi
+- Gấp đôi
+= Rối loạn kết tinh.
+? Giãn nở hút ẩm của thạch cao so với trong không khí:
++ Gấp 2–3 lần
+- Bằng nhau
+- Bằng một nửa
+- Gấp 100 lần
+= Hút ẩm.
+? Thạch cao có độ bền nén thấp nhất là:
++ Thạch cao lấy dấu
+- Thạch cao loại IV
+- Thạch cao loại V
+- Thạch cao loại III
+= Nhiều nước dư.
+? Thạch cao loại IV có độ bền nén so với thạch cao lấy dấu khoảng:
++ Gấp 4 lần
+- Bằng nhau
+- Bằng một nửa
+- Gấp 100 lần
+= Ít nước dư.
+? Theo ANSI/ADA số 25, thạch cao nha khoa có:
++ 5 loại
+- 3 loại
+- 2 loại
+- 7 loại
+= Phân loại.
+? Thạch cao loại I là:
++ Thạch cao lấy dấu
+- Thạch cao đổ mẫu thông thường
+- Thạch cao cứng
+- Die stone
+= Loại I.
+? Thạch cao loại I có giãn nở khoảng:
++ 0,06% (rất ít)
+- 0,30%
+- 1%
+- 5%
+= Loại I.
+? Thạch cao loại II dùng chủ yếu để:
++ Đổ khuôn ép chế tác hàm giả (vô múp)
+- Đổ đai
+- Lấy dấu
+- Đúc kim loại
+= Loại II.
+? Thạch cao loại III là:
++ Thạch cao cứng (dental stone), α-hemihydrate
+- Thạch cao Paris
+- Die stone giãn nở cao
+- Thạch cao lấy dấu
+= Loại III.
+? Độ bền nén thạch cao loại III sau 1 giờ tối thiểu:
++ 20 MPa
+- 2 MPa
+- 200 MPa
+- 0,2 MPa
+= Loại III.
+? Thạch cao loại IV dùng để:
++ Đổ đai
+- Vô múp
+- Lấy dấu
+- Lên giá khớp
+= Die stone.
+? Đặc điểm thạch cao loại IV:
++ Bền, cứng, giãn nở tối thiểu
+- Giãn nở cao nhất
+- Mềm nhất
+- Đông 3 phút
+= Loại IV.
+? Độ cứng bề mặt thạch cao loại IV khoảng:
++ 92 Rockwell
+- 82 Rockwell
+- 20 Rockwell
+- 200 Rockwell
+= Loại III là 82.
+? Thạch cao loại V có giãn nở đông kết:
++ 0,10–0,30% (cao)
+- 0,06%
+- 0%
+- 5%
+= Loại V.
+? Thạch cao loại V dùng đổ đai cho phục hình từ:
++ Hợp kim co nhiều (bù co ngót)
+- Inlay vàng
+- Hàm nhựa
+- Sứ ép
+= Loại V.
+? Thạch cao loại II có màu:
++ Trắng tự nhiên
+- Xanh
+- Vàng
+- Hồng
+= Loại II.
+? Mẹo nhớ "I – Impression, IV – Die" nghĩa là:
++ Loại I lấy dấu, loại IV đổ đai
+- Loại I đổ đai
+- Loại IV lấy dấu
+- Không liên quan
+= Mẹo nhớ.
+? Khi trộn thạch cao, đúng là:
++ Cho bột vào nước
+- Cho nước vào bột
+- Trộn khô
+- Đun nóng trước
+= Bột vào nước.
+? Thời gian cho bột vào nước khoảng:
++ 20–30 giây
+- 5 phút
+- 1 giây
+- 10 phút
+= Đuổi khí.
+? Tốc độ đánh thạch cao bằng tay khoảng:
++ 2 vòng mỗi giây
+- 10 vòng mỗi giây
+- 1 vòng mỗi phút
+- Không cần đánh
+= Đánh thạch cao.
+? Đổ mẫu thạch cao trên máy rung nhằm:
++ Đuổi bọt khí
+- Làm đông nhanh
+- Làm cứng
+- Tạo màu
+= Vibrator.
+? Lấy mẫu thạch cao ra sau khoảng:
++ 45–60 phút
+- 5 phút
+- 24 giờ bắt buộc
+- 1 tuần
+= Gỡ mẫu.
+? Đong bột thạch cao khi đổ đai nên dùng:
++ Cân
+- Muỗng ước lượng
+- Mắt nhìn
+- Ly bất kỳ
+= Đong chính xác.
+? Bảo quản thạch cao trong:
++ Hộp kín chống ẩm
+- Bao mở để thoáng
+- Nơi ẩm
+- Ngâm nước
+= Hút ẩm.
+? Mẫu hàm in 3D có ưu điểm:
++ Không cần đổ thạch cao, chính xác và tiện lợi
+- Cần thạch cao nhiều hơn
+- Kém chính xác
+- Không dùng được
+= Số hóa.
+? Thạch cao loại I ngày nay dùng chủ yếu để:
++ Lên giá khớp
+- Đổ đai
+- Đổ mẫu cứng
+- Đúc kim loại
+= Loại I.
+? Thạch cao loại III dùng để:
++ Đổ mẫu phục hình tháo lắp, đế đối mẫu hàm
+- Đổ đai inlay
+- Lấy dấu
+- Vô múp
+= Loại III.
+? Số loại thạch cao càng lớn thì:
++ Càng cứng, càng bền
+- Càng mềm
+- Càng giãn nhiều luôn
+- Càng xốp
+= Mẹo nhớ.
+? Thạch cao đông nhanh cần đánh khoảng:
++ 15–20 giây
+- 5 phút
+- 2 phút
+- Không cần đánh
+= Đông nhanh.
+@vd case
+? Kỹ thuật viên đổ đai inlay bằng thạch cao loại V. Inlay chật khi thử? Nhận định:
++ Giãn nở loại V cao dễ làm phục hình không khít; nên dùng loại IV
+- Loại V lý tưởng cho inlay
+- Không liên quan
+- Phải dùng loại I
+= Cảnh báo.
+? Đổ đai cho mão Ni-Cr co đúc nhiều. Thạch cao phù hợp:
++ Loại V (giãn nở cao bù co)
+- Loại I
+- Loại II
+- Thạch cao Paris
+= Loại V.
+? Phòng khám cần thạch cao gắn mẫu lên giá khớp, đông nhanh, giãn ít. Chọn:
++ Loại I
+- Loại V
+- Loại IV
+- Loại III
+= Giá khớp.
+? Labo cần vô múp hàm giả nhựa nấu. Chọn thạch cao:
++ Loại II
+- Loại IV
+- Loại V
+- Loại I
+= Vô múp.
+? Thạch cao trộn xong đông quá nhanh, không kịp đổ. Cách xử lý lần sau:
++ Dùng nước mát, giảm tốc độ và thời gian trộn
+- Dùng nước ấm 37°C
+- Thêm muối NaCl 2%
+- Thêm bột dihydrate
+= Đông chậm lại.
+? Muốn thạch cao đông nhanh hơn trong labo. Có thể:
++ Thêm một ít bột dihydrate (mầm) hoặc NaCl nồng độ thấp
+- Thêm borax
+- Thêm citrat
+- Thêm nhiều nước
+= Gia tốc.
+? Nhân viên cho thêm nước khi thạch cao đặc khó đổ. Hậu quả:
++ Mẫu yếu, xốp, kém cứng
+- Mẫu cứng hơn
+- Giãn nở tăng
+- Không ảnh hưởng
+= Nước dư.
+? Mẫu thạch cao đổ từ dấu agar có bề mặt mềm. Nguyên nhân:
++ Borax trong agar làm chậm đông thạch cao bề mặt
+- Do thạch cao quá cứng
+- Do nhiệt độ thấp
+- Do máy rung
+= Borax.
+? Thạch cao để hở bao lâu ngày, khi trộn đông thất thường, mẫu kém bền. Giải thích:
++ Hút ẩm, một phần đã chuyển dihydrate làm mầm kết tinh
+- Thạch cao hết hạn tự nhiên
+- Do nhiệt độ
+- Không giải thích được
+= Bảo quản.
+? Nhân viên đổ nước vào bột thạch cao. Vấn đề:
++ Dễ lẫn khí, vón cục, trộn không đều
+- Tốt hơn
+- Đông chậm có lợi
+- Không ảnh hưởng
+= Bột vào nước.
+? Mẫu thạch cao có nhiều bọt khí trên bề mặt răng. Nguyên nhân hay gặp:
++ Không dùng máy rung khi đổ, trộn lẫn khí
+- Dùng máy rung quá nhiều
+- Thạch cao loại IV
+- Nhiệt độ thấp
+= Bọt khí.
+? Kỹ thuật viên gỡ mẫu sau 10 phút, mẫu bị gãy răng. Nguyên nhân:
++ Thạch cao chưa đông đủ bền
+- Thạch cao quá cứng
+- Do máy rung
+- Do bột mịn
+= Gỡ 45–60 phút.
+? Kỹ thuật viên nhúng khối thạch cao đang đông vào nước. Hậu quả:
++ Giãn nở hút ẩm gấp 2–3 lần, sai kích thước
+- Co lại
+- Không ảnh hưởng
+- Cứng hơn
+= Giãn nở hút ẩm.
+? Cần mẫu đai chịu mài mòn khi kỹ thuật viên điêu khắc sáp nhiều. Chọn:
++ Thạch cao loại IV
+- Loại I
+- Loại II
+- Thạch cao Paris
+= Độ cứng bề mặt.
+? Labo dùng thạch cao loại II đổ đai mão sứ. Hậu quả có thể:
++ Đai mềm, dễ mòn, sứt bờ, giãn nở không kiểm soát
+- Đai cứng nhất
+- Không ảnh hưởng
+- Mão chính xác hơn
+= Chọn sai loại.
+? Kỹ thuật viên đổ thạch cao trong phòng rất nóng (40°C). Dự đoán:
++ Đông có thể chậm lại khi trên 37°C
+- Đông nhanh nhất
+- Không đông
+- Không ảnh hưởng
+= Nhiệt độ.
+? Kỹ thuật viên trộn thạch cao bằng máy chân không. Lợi ích:
++ Giảm bọt khí, mẫu đồng nhất và bền hơn
+- Đông chậm hơn
+- Giãn nở nhiều hơn
+- Mẫu mềm hơn
+= Trộn chân không.
+? Mẫu hàm cần làm đế đối dùng cưa đai. Chọn thạch cao:
++ Loại III
+- Loại I
+- Loại V
+- Loại II
+= Đế đối.
+? Kỹ thuật viên đổ đai không cân bột mà ước lượng. Hậu quả:
++ Tỷ lệ nước/bột sai, giãn nở và độ bền không đúng
+- Chính xác hơn
+- Không ảnh hưởng
+- Tiết kiệm
+= Đong chính xác.
+? Labo thêm citrat vào thạch cao để kéo dài thời gian làm việc. Ảnh hưởng phụ:
++ Giảm giãn nở đông kết
+- Tăng giãn nở
+- Tăng độ cứng
+- Không ảnh hưởng gì
+= Giảm tốc.
+? Muốn thạch cao lấy dấu tách khỏi mẫu dễ. Lợi thế loại I:
++ Độ bền thấp, dễ bẻ tách khỏi mẫu
+- Cứng nhất
+- Giãn nở cao
+- Không đông
+= Loại I.
+? Labo số hóa, nhận file quét trong miệng, cần mẫu kiểm tra mão. Giải pháp:
++ In 3D mẫu hàm từ dữ liệu quét
+- Đổ thạch cao loại I
+- Lấy dấu alginate lại
+- Không cần mẫu
+= In 3D.
+? Kỹ thuật viên đánh thạch cao loại đông nhanh trong 2 phút. Hậu quả:
++ Phá vỡ tinh thể đang hình thành, mẫu yếu, có thể đông khi đang đổ
+- Bền hơn
+- Đông chậm
+- Không ảnh hưởng
+= Đánh ngắn.
+? Mẫu thạch cao cần khử khuẩn trước gửi labo. Thời điểm:
++ Sau khi đông cứng và gỡ mẫu
+- Khi đang trộn
+- Trước khi đổ
+- Không bao giờ
+= Khử khuẩn.
+? Kỹ thuật viên dùng dụng cụ ướt múc thạch cao trong hộp. Hậu quả:
++ Nhiễm ẩm phần bột còn lại, đông thất thường
+- Không ảnh hưởng
+- Bột tốt hơn
+- Bột cứng hơn
+= Dụng cụ khô.
+? Đổ mẫu hàm hai lần trong cùng ngày, lần hai mẫu đông nhanh bất thường. Nguyên nhân có thể:
++ Bát trộn còn sót thạch cao cũ làm mầm kết tinh
+- Nước lạnh hơn
+- Bột mới hơn
+- Máy rung
+= Mầm dihydrate.
+? Sinh viên thấy mẫu thạch cao ấm lên sau đổ. Giải thích:
++ Phản ứng đông kết tỏa nhiệt
+- Do máy rung
+- Do phòng nóng
+- Do bột hỏng
+= Tỏa nhiệt.
+? Bác sĩ cần mẫu nghiên cứu nhanh, không đòi hỏi độ cứng cao. Có thể dùng:
++ Thạch cao loại II hoặc III
+- Loại V
+- Chỉ loại IV
+- Không đổ
+= Mẫu nghiên cứu.
+? Thạch cao loại IV bền hơn loại III vì:
++ Tinh thể α biến đổi dày đặc cần ít nước khi trộn
+- Có nhiều nước dư hơn
+- Tinh thể β xốp
+- Có thêm borax
+= Ít lỗ rỗ.
+? Mẫu thạch cao đổ có bề mặt phấn khi đổ từ dấu alginate ướt. Biện pháp:
++ Rửa và thấm bớt nước, dấu bóng nhưng không có màng nước
+- Đổ khi dấu ngập nước
+- Thêm nước vào thạch cao
+- Phơi khô dấu hoàn toàn
+= Tương thích.
+? Kỹ thuật viên dùng thạch cao loại III đổ đai inlay vàng chính xác. Nhận định:
++ Có thể kém hơn loại IV về độ cứng bề mặt và kiểm soát giãn nở
+- Tốt hơn loại IV
+- Bắt buộc dùng loại III
+- Không khác biệt
+= Chọn loại IV.
+? Bệnh nhân hàm mất răng toàn bộ, bác sĩ muốn lấy dấu sau cùng bằng vật liệu không nén mô, giãn ít. Truyền thống có thể dùng:
++ Thạch cao lấy dấu loại I
+- Thạch cao loại V
+- Thạch cao loại IV
+- Thạch cao loại III
+= Loại I.
+? Kỹ thuật viên cân 100 g bột nhưng dùng nước theo cảm tính nhiều hơn hướng dẫn. Mẫu đai sẽ:
++ Kém bền, bề mặt mềm, giãn nở giảm
+- Bền hơn
+- Giãn nở tăng
+- Không đổi
+= Tỷ lệ nước.
+? Labo cần kéo dài thời gian làm việc của thạch cao vì đổ nhiều mẫu cùng lúc. Lựa chọn an toàn:
++ Dùng nước mát và trộn vừa đủ, không thêm nước dư
+- Thêm thật nhiều nước
+- Thêm NaCl 2%
+- Thêm bột dihydrate
+= Kiểm soát đông.
+? Mẫu thạch cao bị bẻ gãy khi tách khỏi dấu silicone cứng. Lựa chọn tốt hơn:
++ Dùng thạch cao cứng loại III hoặc IV
+- Dùng loại I
+- Thêm nước dư
+- Gỡ sau 10 phút
+= Đổ dấu cứng.
+? Kỹ thuật viên dùng nước nóng 50°C để trộn thạch cao cho nhanh. Kết quả có thể:
++ Đông chậm lại hoặc khó đoán, không như mong muốn
+- Đông nhanh nhất
+- Không đông
+- Cứng gấp đôi
+= Trên 37°C.
+? Sinh viên định đổ đai inlay bằng thạch cao loại V vì "bền nhất". Lời khuyên:
++ Dùng loại IV vì loại V giãn nở cao làm inlay không khít
+- Loại V là tốt nhất cho inlay
+- Dùng loại I
+- Dùng loại II
+= Tránh loại V cho inlay.
+@nc
+? Vì sao thạch cao không phản ứng ở 100°C và đảo ngược trên đó?
++ Độ tan hemihydrate và dihydrate xấp xỉ nhau, trên đó dihydrate mất nước thành hemihydrate
+- Vì nước sôi hết
+- Vì thạch cao cháy
+- Không có lý do
+= Nhiệt độ.
+? Vì sao muối vô cơ nồng độ thấp tăng tốc mà nồng độ cao lại giảm tốc?
++ Nồng độ thấp tăng độ tan hemihydrate; nồng độ cao kết tủa lên bề mặt, cản kết tinh
+- Luôn tăng tốc
+- Luôn giảm tốc
+- Không ảnh hưởng
+= Muối.
+? Vì sao giãn nở hút ẩm lớn hơn giãn nở bình thường?
++ Tinh thể có thêm không gian tăng trưởng, không bị sức căng bề mặt nước ức chế
+- Vì phản ứng hóa học khác
+- Vì thạch cao hút nước thành hemihydrate
+- Vì nhiệt
+= Không gian.
+? Vì sao khối thạch cao nở ra dù thể tích dihydrate nhỏ hơn?
++ Tinh thể dihydrate mọc ra đẩy nhau, để lại lỗ rỗng bên trong
+- Vì thạch cao hút khí
+- Vì nhiệt độ tăng làm nở vĩnh viễn
+- Vì đo sai
+= Nghịch lý.
+? Vì sao tinh thể dày đặc cần ít nước khi trộn?
++ Diện tích bề mặt và độ xốp thấp nên cần ít nước để làm ướt
+- Vì tan nhanh hơn
+- Vì hút nước nhiều
+- Vì chứa nước sẵn
+= α biến đổi.
+? Phần nước không tham gia phản ứng sau khi bay hơi để lại:
++ Lỗ rỗ, làm giảm độ bền
+- Tinh thể cứng
+- Lớp bóng
+- Không gì cả
+= Nước dư.
+? Theo lý thuyết, lượng nước cần để phản ứng với 100 g hemihydrate khoảng 18,6 mL, nhưng thực tế dùng nhiều hơn vì:
++ Cần nước dư để hỗn hợp đủ lỏng, đổ được
+- Phản ứng cần nhiều nước hơn
+- Nước bốc hơi hết
+- Không cần nước dư
+= Nước dư.
+? Hiện tượng co nhẹ ban đầu rồi giãn nở trên đồ thị đông thạch cao:
++ Co do thể tích phản ứng giảm, sau đó tinh thể mọc đẩy gây giãn
+- Do nhiệt
+- Do máy rung
+- Do sai đo
+= Hình 2.
+? Borax làm chậm đông thạch cao vì:
++ Tạo lớp calcium borate trên hạt, cản hòa tan và kết tinh
+- Tăng độ tan
+- Làm mầm kết tinh
+- Tăng nhiệt độ
+= Borax.
+? Vì sao thạch cao loại V bền hơn loại IV?
++ Tỷ lệ nước/bột thấp hơn
+- Nhiều nước hơn
+- Tinh thể β
+- Có borax
+= Loại V.
+? Trong thuyết hòa tan – kết tủa, dung dịch là siêu bão hòa với:
++ Dihydrate
+- Hemihydrate
+- Nước
+- Anhydrit
+= Kết tủa.
+? Vì sao thạch cao điều chế khử nước không hoàn toàn đông nhanh?
++ Còn dihydrate sẵn làm mầm kết tinh
+- Vì ít Ca²⁺
+- Vì quá khô
+- Vì hạt to
+= Điều chế.
+? Mối liên hệ giữa giãn nở đông kết và độ khít phục hình:
++ Giãn nở đai thích hợp bù co hợp kim; quá nhiều gây chật hoặc lỏng sai lệch
+- Không liên quan
+- Luôn làm phục hình khít hơn
+- Chỉ ảnh hưởng màu
+= Ý nghĩa.
+? Vì sao tinh thể β cần nhiều nước hơn α khi trộn?
++ Tinh thể xốp, không đều, diện tích bề mặt lớn
+- Tinh thể dày đặc
+- Vì ít tan
+- Vì có borax
+= β.
+? Thạch cao có màu (loại III, IV) nhằm:
++ Phân biệt loại và dễ quan sát chi tiết, tương phản với sáp
+- Tăng độ bền
+- Giảm giãn nở
+- Làm đông chậm
+= Màu.
+? Vì sao trộn quá lâu (vượt giới hạn) có thể làm giảm độ bền?
++ Phá vỡ tinh thể dihydrate đang hình thành
+- Tăng giãn nở có lợi
+- Làm đông chậm lại
+- Không ảnh hưởng
+= Giới hạn.
+? Hiện tượng giãn nở hút ẩm được khai thác trong:
++ Bột đúc để bù co hợp kim khi đúc
+- Lấy dấu alginate
+- Nhựa nấu
+- Composite
+= Ứng dụng.
+? Vì sao mẫu thạch cao loại I không dùng đổ mẫu phục hình?
++ Độ bền thấp, dễ gãy mòn
+- Quá cứng
+- Giãn nở quá cao
+- Đắt
+= Loại I.
+? Khi đổ đai, tỷ lệ nước/bột chính xác quan trọng vì ảnh hưởng đồng thời:
++ Độ bền, độ cứng và giãn nở
+- Chỉ màu
+- Chỉ mùi
+- Không ảnh hưởng
+= Tỷ lệ.
+? Vì sao chất gia tốc và chất giảm tốc đều giảm giãn nở?
++ Đều làm rối loạn sự phát triển tinh thể dihydrate
+- Một tăng một giảm
+- Đều tăng nhiệt
+- Không đúng
+= Kết tinh.
+? Nhiệt độ trên 37°C làm thạch cao đông chậm lại vì:
++ Độ tan tương đối của hemihydrate và dihydrate gần nhau hơn, giảm siêu bão hòa
+- Nước bay hơi
+- Phản ứng thu nhiệt
+- Tinh thể tan
+= Độ tan.
+? Mẫu in 3D khác mẫu thạch cao ở chỗ:
++ Không có phản ứng đông kết, kích thước phụ thuộc máy in và vật liệu in
+- Có giãn nở đông kết
+- Phải trộn nước
+- Luôn kém chính xác
+= In 3D.
+? Thạch cao Paris được gọi như vậy vì:
++ Xuất phát từ mỏ thạch cao lớn gần Paris, là dạng β-hemihydrate
+- Do màu
+- Do giá
+- Do người phát minh tên Paris
+= Thạch cao Paris.
+? Vì sao lắc rung mạnh quá mức khi đổ mẫu đã gần đông không tốt?
++ Phá cấu trúc đang đông, gây khiếm khuyết
+- Giúp đông nhanh
+- Không ảnh hưởng
+- Tăng cứng
+= Thời điểm rung.

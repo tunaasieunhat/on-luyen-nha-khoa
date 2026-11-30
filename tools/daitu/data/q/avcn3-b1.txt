@@ -1,0 +1,43 @@
+@nc
+? Đọc câu: "Although fluoride varnish is widely used, little is known about its effect in elderly patients." Câu này đang chỉ ra điều gì của nghiên cứu?
++ Knowledge gap
+- Hypothesis
+- Data
+- Publication
+= "Little is known about…" là cách viết điển hình để nêu khoảng trống kiến thức.
+? Câu "We hypothesized that patients using an electric toothbrush would have less plaque." thuộc thành phần nào?
++ Hypothesis
+- Objective
+- Clinical problem
+- Evidence
+= "We hypothesized that…" = giả thuyết, một dự đoán có thể kiểm chứng.
+? Câu "The aim of this study was to compare plaque scores between two toothbrushes." thuộc thành phần nào?
++ Objective
+- Hypothesis
+- Knowledge gap
+- Analysis
+= "The aim of this study was to…" = mục tiêu nghiên cứu.
+? Trình tự đúng từ ý tưởng đến bài báo theo bài giảng là:
++ Clinical problem → knowledge gap → research question → objective → study design → article
+- Article → objective → clinical problem → study design
+- Hypothesis → journal → data → clinical problem
+- Study design → clinical problem → publication → objective
+= Đi từ vấn đề lâm sàng tới bài báo.
+? Câu nào là một research question đúng nghĩa?
++ Does fluoride varnish reduce caries in children aged 6–12?
+- Fluoride is good for teeth.
+- We collected data from 200 children.
+- The journal published our article.
+= Research question là câu hỏi cụ thể, có thể trả lời bằng nghiên cứu.
+? "The results provide strong evidence for the use of sealants." Từ "evidence" ở đây nghĩa là:
++ Bằng chứng dùng để ra quyết định lâm sàng
+- Dữ liệu thô chưa phân tích
+- Tạp chí khoa học
+- Giả thuyết chưa kiểm chứng
+= Evidence = bằng chứng (nền tảng của nha khoa dựa trên bằng chứng).
+? Phân biệt "data" và "analysis" trong câu "Data were collected by questionnaire and the analysis was performed with SPSS":
++ Data là số liệu thu được; analysis là quá trình xử lý số liệu
+- Data là kết luận; analysis là giả thuyết
+- Hai từ cùng nghĩa
+- Data là tạp chí; analysis là bài báo
+= Data – dữ liệu; analysis – phân tích.
