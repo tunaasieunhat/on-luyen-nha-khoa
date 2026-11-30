@@ -24,7 +24,7 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 
 ## Form chuẩn cho mọi môn mới (chủ dự án chốt 30/11/2026, luôn áp dụng)
 
-1. **Câu hỏi**: số lượng theo yêu cầu (N). Chia mức: **Hiểu 50%** (câu không có `level`), **Vận dụng 30%** (`level:'vd'`), **Vận dụng cao 20%** (`level:'nc'`; chủ dự án ghi "theo yêu cầu", hiểu là phần còn lại). Đáp án đúng phân bố đều các vị trí.
+1. **Câu hỏi**: số lượng theo yêu cầu (N). Mặc định (chủ dự án chốt 30/11): **môn chuyên ngành 120 câu/bài, môn không chuyên ngành 50 câu/bài**. Đang hiểu chuyên ngành = môn Răng Hàm Mặt (VLNK, BHM2); AVCN, Nhi, Mắt, TMH, Da Liễu là không chuyên ngành. Chia mức: **Hiểu 50%** (câu không có `level`), **Vận dụng 30%** (`level:'vd'`), **Vận dụng cao 20%** (`level:'nc'`; chủ dự án ghi "theo yêu cầu", hiểu là phần còn lại). Đáp án đúng phân bố đều các vị trí.
 2. **Flashcard**: tạo từ (a) các **định nghĩa** trong bài, (b) các **thuật ngữ dễ gây hiểu lầm**, (c) các **tính chất, phần quan trọng**.
 3. **Bài giảng (slide)**: gọn nhưng đầy đủ kiến thức; giải thích thuật ngữ, hiện tượng và những chỗ người xem dễ thắc mắc.
 4. **Giáo trình** (thống nhất):
@@ -47,6 +47,8 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 - Nguồn dựng nội dung: `avcn2-src/` (slide AVCN2), `tools/` (script các bản 2.6.1–2.6.3).
 
 ## Việc còn treo
+
+- **ĐẠI TU toàn bộ môn theo form chuẩn** (chủ dự án yêu cầu 30/11, phạm vi: tất cả các môn), làm trên nhánh `daitu` (tách từ `bhm2`), script ở `tools/daitu/`. Xong: giáo trình 8 môn (`cover.py` → `cover-shot.js` → `gt.py html` → `print.js` → `gt.py book` → `patchgt.py`, có thêm giáo trình TMH). Còn: câu hỏi (50/30/20; BHM2, DL viết mới), flashcard, slide, đề thi, rồi gỡ khóa và phát hành.
 
 - **App đang KHÓA để bảo trì** (từ 30/11/2026, bản 2.8.1): màn hình "THÔNG BÁO CHÍNH THỨC" phủ toàn app (khối `@@LOCK` trong 3 file HTML, script `tools/lock/lock.py on|off`). Gỡ khóa: `python3 -I tools/lock/lock.py off <3 file>` rồi phát hành lại (đổi `sw.js`, tăng phiên bản APK). Cache `sw.js` hiện là v31.
 - Môn **Bệnh học miệng – Hàm mặt 2** đang làm trên nhánh `bhm2` (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`), chưa phát hành.
