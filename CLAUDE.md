@@ -22,6 +22,18 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 
 Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v31).
 
+## Form chuẩn cho mọi môn mới (chủ dự án chốt 30/11/2026, luôn áp dụng)
+
+1. **Câu hỏi**: số lượng theo yêu cầu (N). Chia mức: **Hiểu 50%** (câu không có `level`), **Vận dụng 30%** (`level:'vd'`), **Vận dụng cao 20%** (`level:'nc'`; chủ dự án ghi "theo yêu cầu", hiểu là phần còn lại). Đáp án đúng phân bố đều các vị trí.
+2. **Flashcard**: tạo từ (a) các **định nghĩa** trong bài, (b) các **thuật ngữ dễ gây hiểu lầm**, (c) các **tính chất, phần quan trọng**.
+3. **Bài giảng (slide)**: gọn nhưng đầy đủ kiến thức; giải thích thuật ngữ, hiện tượng và những chỗ người xem dễ thắc mắc.
+4. **Giáo trình** (thống nhất):
+   - **Bìa**: phong cách bìa hiện tại (mẫu `tools/avcn3/cover/cover.html`, `tools/bhm2/cover/cover.html`), **bỏ dòng tiêu đề phụ nhỏ dưới tên sách**.
+   - **Mục lục**: tên bài + **nguồn tài liệu dùng để biên soạn**.
+   - **Nội dung**: tên bài + nội dung bài; **bỏ tiêu đề phụ và mục lục các phần ở đầu bài**; font **Times New Roman** (bản in PDF).
+5. **OSCE**: chỉ làm khi được yêu cầu; tạo tình huống lâm sàng, phân bố câu như phần Câu hỏi (50/30/20); số lượng theo yêu cầu.
+6. **Đề thi**: tổng hợp từ các câu hỏi đã tạo của môn.
+
 ## Cấu trúc app (bản 2.7.0)
 
 - App là **một file HTML lớn đã dựng sẵn** (~12 MB). Bộ dựng gốc đã mất; các bản sau được **vá trực tiếp** bằng khối có đánh dấu (`/* @@SL-JS */`, `/* @@VT-JS */`, `/* @@VD-JS */`, `/* @@AVS-JS */`…) – xem `tools/README.md`.
