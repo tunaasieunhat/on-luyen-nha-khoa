@@ -1,0 +1,92 @@
+# bài | mã file | ảnh (trang-số) | chú thích
+1 | d8bc18a4 | 011-014 | Nấm Candida giả mạc: mảng trắng kem cạo được trên lưng lưỡi
+1 | d8bc18a4 | 011-016 | Nấm Candida thể ban đỏ: lưng lưỡi đỏ, mất gai
+1 | d8bc18a4 | 011-015 | Viêm khóe miệng hai bên
+1 | d8bc18a4 | 014-053 | Ban đỏ nướu dạng đường: dải đỏ dọc viền nướu
+1 | d8bc18a4 | 018-058 | Bạch sản dạng lông ở bờ bên lưỡi: mảng trắng gợn sóng, không cạo được
+1 | d8bc18a4 | 020-095 | Sarcoma Kaposi ở khẩu cái: mảng tím
+1 | d8bc18a4 | 022-100 | U lympho không Hodgkin ở nướu: khối sùi loét
+1 | d8bc18a4 | 026-106 | Loét áp-tơ nhỏ: vết loét tròn, nền vàng, viền đỏ
+1 | d8bc18a4 | 029-110 | Zona theo nhánh thần kinh V, một bên mặt
+1 | d8bc18a4 | 031-112 | Tổn thương do HPV: sẩn dạng nhú ở niêm mạc miệng
+1 | d8bc18a4 | 032-114 | Tăng sắc tố niêm mạc khẩu cái
+1 | d8bc18a4 | 036-129 | Sâu răng nhiều mặt ở bệnh nhân khô miệng
+2 | 27098fb0 | 005-028 | Mòn răng mặt khẩu cái răng trên do trào ngược dạ dày – thực quản
+2 | 27098fb0 | 009-044 | Biểu hiện miệng bệnh Crohn: sưng môi, niêm mạc dày tạo rãnh "đá lát", tăng sản dạng nếp gấp
+2 | 27098fb0 | 012-055 | Viêm miệng mủ dạng sùi: mụn mủ vàng trắng trên nền đỏ ở khẩu cái
+2 | 27098fb0 | 015-070 | Hội chứng Peutz–Jeghers: nhiều dát nâu nhỏ ở môi và quanh miệng
+2 | 27098fb0 | 020-090 | Thiếu máu thiếu sắt: lưỡi đỏ, nhẵn do mất gai
+2 | 27098fb0 | 024-118 | Thalassemia: X-quang sọ hình "tóc dựng đứng" (hair-on-end)
+2 | 27098fb0 | 026-140 | Giảm tiểu cầu: bọng máu dưới niêm mạc
+2 | 27098fb0 | 031-169 | Bệnh bạch cầu: nướu phì đại, sẫm màu, chảy máu do thâm nhiễm tế bào bệnh
+2 | 27098fb0 | 037-185 | Bệnh mô bào tế bào Langerhans: tiêu xương quanh chân răng, hình ảnh "răng nổi"
+2 | 27098fb0 | 040-193 | Thoái hóa tinh bột: lưỡi to, có dấu ấn răng và nốt ở bờ lưỡi
+2 | 27098fb0 | 043-198 | Bệnh nha chu tiến triển ở bệnh nhân đái tháo đường kiểm soát kém
+2 | 27098fb0 | 045-203 | Suy giáp: lưỡi to
+2 | 27098fb0 | 054-231 | Bệnh Addison: tăng sắc tố nướu
+2 | 27098fb0 | 061-250 | Viêm miệng do urê huyết ở bệnh nhân suy thận
+2 | 27098fb0 | 068-266 | Lao: loét mạn tính ở bờ lưỡi
+2 | 27098fb0 | 071-278 | Hội chứng Sjögren: lưỡi khô, đỏ, nứt dạng "đá lát"
+2 | 27098fb0 | 080-300 | Phì đại nướu do thuốc: nướu nhú kẽ phì đại dạng nốt
+3 | bb50811c | 010-039 | Loét tăng bạch cầu ái toan ở bờ lưỡi: ổ loét sâu, bờ gồ
+3 | bb50811c | 012-046 | Riga–Fede: loét mặt bụng lưỡi ở trẻ nhỏ do răng cửa cọ xát
+3 | bb50811c | 014-053 | Viêm tuyến nước bọt hoại tử: ổ loét sâu, giới hạn rõ ở khẩu cái
+3 | bb50811c | 019-062 | Săng giang mai nguyên phát
+3 | bb50811c | 020-066 | Giang mai kỳ II: mảng nhầy và sẩn ở môi, lưỡi, niêm mạc
+3 | bb50811c | 021-070 | Giang mai bẩm sinh: răng cửa Hutchinson
+3 | bb50811c | 028-090 | Lao miệng: ổ loét mạn, bờ không đều
+3 | bb50811c | 036-117 | Noma: hoại tử lan rộng mô mềm và xương hàm
+3 | bb50811c | 048-168 | Loét áp-tơ nhỏ: ổ loét tròn, đáy vàng, quầng đỏ
+3 | bb50811c | 049-190 | Loét áp-tơ lớn ở khẩu cái mềm: loét sâu, bờ không đều
+3 | bb50811c | 050-212 | Loét áp-tơ dạng herpes: nhiều ổ loét nhỏ 1–3 mm
+3 | bb50811c | 061-247 | Bệnh u hạt kèm viêm mạch: viêm nướu "dâu tây"
+3 | bb50811c | 068-261 | Ung thư biểu mô tế bào vảy khoang miệng ở nhiều vị trí
+3 | bb50811c | 073-279 | Ung thư tế bào đáy của da: sẩn bóng, loét trung tâm
+4 | 7c5d2a52 | 007-013 | Tăng sắc tố sinh lý ở nướu: dải nâu đối xứng
+4 | 7c5d2a52 | 008-015 | Tăng sắc tố do hút thuốc ở nướu mặt môi vùng răng trước
+4 | 7c5d2a52 | 010-019 | Tăng sắc tố do thuốc ở nướu
+4 | 7c5d2a52 | 011-020 | Dát hắc tố ở môi dưới: dát nâu nhỏ, giới hạn rõ
+4 | 7c5d2a52 | 012-022 | Nốt ruồi xanh ở khẩu cái
+4 | 7c5d2a52 | 014-025 | U hắc tố gai ở niêm mạc má: mảng nâu đen lớn nhanh
+4 | 7c5d2a52 | 015-028 | U hắc tố ác tính ở nướu hàm trên: màu không đồng nhất, nổi gồ
+4 | 7c5d2a52 | 020-031 | Bệnh Addison: tăng sắc tố nướu
+4 | 7c5d2a52 | 027-036 | U máu ở lưỡi: nốt đỏ tím
+4 | 7c5d2a52 | 027-037 | Giãn tĩnh mạch mặt dưới lưỡi
+4 | 7c5d2a52 | 030-039 | Hình xăm amalgam: dát xám xanh gần răng phục hồi amalgam
+4 | 7c5d2a52 | 031-040 | Hình xăm amalgam trên X-quang: mảnh cản quang trong mô mềm
+4 | 7c5d2a52 | 033-043 | Đường kim loại nặng dọc viền nướu
+5 | 1b9bcc1d | 007-012 | Viêm gai lưỡi thoáng qua dạng lan tỏa: nhiều nhú dạng nấm sưng đỏ
+5 | 1b9bcc1d | 015-015 | Hội chứng dị ứng miệng: sưng môi sau khi ăn trái cây sống
+5 | 1b9bcc1d | 022-017 | Phù mạch: sưng môi và mặt (A) và sau khi hết phù (B)
+5 | 1b9bcc1d | 027-018 | Viêm da tiếp xúc do găng tay latex ở bàn tay
+5 | 1b9bcc1d | 042-023 | Viêm miệng tiếp xúc do hương quế: mảng trắng lởm chởm trên nền đỏ ở bờ lưỡi
+5 | 1b9bcc1d | 046-028 | Viêm môi tiếp xúc dị ứng: môi đỏ, khô, bong vảy
+5 | 1b9bcc1d | 049-029 | Viêm da quanh miệng: sẩn đỏ quanh miệng, chừa dải da sát viền môi
+5 | 1b9bcc1d | 053-030 | Phản ứng dạng lichen ở bờ lưỡi tiếp xúc với phục hồi amalgam
+6 | d631032e | 005-019 | Chốc: vảy tiết màu vàng mật ong quanh miệng
+6 | d631032e | 006-020 | Viêm khóe miệng hai bên
+6 | d631032e | 007-032 | Actinomyces cổ – mặt: sưng cứng và đường rò ra da
+6 | d631032e | 016-076 | Pemphigus vulgaris: trợt loét nông, bờ không đều ở niêm mạc má và môi
+6 | d631032e | 017-081 | Pemphigus vulgaris trên mô học: tách trên lớp đáy, tế bào đáy còn bám tạo "hàng bia mộ"
+6 | d631032e | 021-093 | Pemphigoid niêm mạc: viêm nướu bong tróc
+6 | d631032e | 021-092 | Pemphigoid niêm mạc ở mắt: dính kết mạc
+6 | d631032e | 025-100 | Lichen phẳng dạng lưới: vân Wickham trắng ở niêm mạc má
+6 | d631032e | 029-110 | Lupus ban đỏ hệ thống: ban cánh bướm ở mặt
+6 | d631032e | 033-121 | Lupus ban đỏ: vùng đỏ và vệt trắng tỏa tia ở khẩu cái
+6 | d631032e | 035-126 | Hồng ban đa dạng: tổn thương hình bia trên da
+6 | d631032e | 035-127 | Hồng ban đa dạng: môi loét, đóng vảy xuất huyết
+6 | d631032e | 037-142 | Hoại tử thượng bì nhiễm độc: loét rộng, vảy xuất huyết ở môi
+6 | d631032e | 042-160 | Bệnh ghép chống chủ mạn ở miệng: vệt trắng dạng lưới và vùng loét
+6 | d631032e | 045-166 | Xơ cứng hệ thống: mặt nạ, môi mỏng, giảm độ mở miệng
+6 | d631032e | 052-194 | Loạn sản ngoại bì: thiếu nhiều răng, răng hình nón
+6 | d631032e | 055-205 | Nốt ruồi bọt biển trắng: mảng trắng dày, gấp nếp ở niêm mạc má
+6 | d631032e | 062-227 | Giãn mao mạch xuất huyết di truyền: nhiều điểm đỏ ở khẩu cái
+7 | 3f51e5d6 | 015-022 | Chuỗi Robin: khe hở khẩu cái rộng hình chữ U
+7 | 3f51e5d6 | 017-023 | Hình dạng đầu gợi ý khớp sọ bị dính sớm
+7 | 3f51e5d6 | 018-025 | Hội chứng Apert: vòm miệng cao, hẹp, sống hàm trên phì đại
+7 | 3f51e5d6 | 018-026 | Hội chứng Apert: dính ngón tay đối xứng
+7 | 3f51e5d6 | 019-031 | Hội chứng Crouzon: hàm trên lùi, khớp cắn hạng III, cắn chéo trước
+7 | 3f51e5d6 | 020-033 | Hội chứng Pfeiffer: ngón tay cái to, lệch
+7 | 3f51e5d6 | 023-036 | Hội chứng Treacher Collins: thiểu sản xương gò má và hàm dưới trên phim sọ nghiêng
+7 | 3f51e5d6 | 027-045 | Hội chứng Gardner: nhiều u xương ở hàm, răng ngầm và răng dư
+7 | 3f51e5d6 | 028-047 | Hội chứng McCune–Albright: dát cà phê sữa bờ không đều

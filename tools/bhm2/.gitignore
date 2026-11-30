@@ -1,0 +1,5 @@
+out/
+print/
+pdf/
+cover/*.ttf
+__pycache__/

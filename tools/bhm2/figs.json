@@ -1,0 +1,912 @@
+[
+{
+"b": 1,
+"n": 1,
+"cap": "Nấm Candida giả mạc: mảng trắng kem cạo được trên lưng lưỡi",
+"img": "fig/f00.webp",
+"size": [
+340,
+252
+]
+},
+{
+"b": 1,
+"n": 2,
+"cap": "Nấm Candida thể ban đỏ: lưng lưỡi đỏ, mất gai",
+"img": "fig/f01.webp",
+"size": [
+340,
+252
+]
+},
+{
+"b": 1,
+"n": 3,
+"cap": "Viêm khóe miệng hai bên",
+"img": "fig/f02.webp",
+"size": [
+340,
+252
+]
+},
+{
+"b": 1,
+"n": 4,
+"cap": "Ban đỏ nướu dạng đường: dải đỏ dọc viền nướu",
+"img": "fig/f03.webp",
+"size": [
+599,
+390
+]
+},
+{
+"b": 1,
+"n": 5,
+"cap": "Bạch sản dạng lông ở bờ bên lưỡi: mảng trắng gợn sóng, không cạo được",
+"img": "fig/f04.webp",
+"size": [
+396,
+537
+]
+},
+{
+"b": 1,
+"n": 6,
+"cap": "Sarcoma Kaposi ở khẩu cái: mảng tím",
+"img": "fig/f05.webp",
+"size": [
+501,
+327
+]
+},
+{
+"b": 1,
+"n": 7,
+"cap": "U lympho không Hodgkin ở nướu: khối sùi loét",
+"img": "fig/f06.webp",
+"size": [
+500,
+330
+]
+},
+{
+"b": 1,
+"n": 8,
+"cap": "Loét áp-tơ nhỏ: vết loét tròn, nền vàng, viền đỏ",
+"img": "fig/f07.webp",
+"size": [
+521,
+346
+]
+},
+{
+"b": 1,
+"n": 9,
+"cap": "Zona theo nhánh thần kinh V, một bên mặt",
+"img": "fig/f08.webp",
+"size": [
+539,
+346
+]
+},
+{
+"b": 1,
+"n": 10,
+"cap": "Tổn thương do HPV: sẩn dạng nhú ở niêm mạc miệng",
+"img": "fig/f09.webp",
+"size": [
+665,
+444
+]
+},
+{
+"b": 1,
+"n": 11,
+"cap": "Tăng sắc tố niêm mạc khẩu cái",
+"img": "fig/f10.webp",
+"size": [
+758,
+521
+]
+},
+{
+"b": 1,
+"n": 12,
+"cap": "Sâu răng nhiều mặt ở bệnh nhân khô miệng",
+"img": "fig/f11.webp",
+"size": [
+710,
+432
+]
+},
+{
+"b": 2,
+"n": 1,
+"cap": "Mòn răng mặt khẩu cái răng trên do trào ngược dạ dày – thực quản",
+"img": "fig/f12.webp",
+"size": [
+564,
+370
+]
+},
+{
+"b": 2,
+"n": 2,
+"cap": "Biểu hiện miệng bệnh Crohn: sưng môi, niêm mạc dày tạo rãnh \"đá lát\", tăng sản dạng nếp gấp",
+"img": "fig/f13.webp",
+"size": [
+839,
+560
+]
+},
+{
+"b": 2,
+"n": 3,
+"cap": "Viêm miệng mủ dạng sùi: mụn mủ vàng trắng trên nền đỏ ở khẩu cái",
+"img": "fig/f14.webp",
+"size": [
+375,
+498
+]
+},
+{
+"b": 2,
+"n": 4,
+"cap": "Hội chứng Peutz–Jeghers: nhiều dát nâu nhỏ ở môi và quanh miệng",
+"img": "fig/f15.webp",
+"size": [
+387,
+443
+]
+},
+{
+"b": 2,
+"n": 5,
+"cap": "Thiếu máu thiếu sắt: lưỡi đỏ, nhẵn do mất gai",
+"img": "fig/f16.webp",
+"size": [
+661,
+523
+]
+},
+{
+"b": 2,
+"n": 6,
+"cap": "Thalassemia: X-quang sọ hình \"tóc dựng đứng\" (hair-on-end)",
+"img": "fig/f17.webp",
+"size": [
+526,
+342
+]
+},
+{
+"b": 2,
+"n": 7,
+"cap": "Giảm tiểu cầu: bọng máu dưới niêm mạc",
+"img": "fig/f18.webp",
+"size": [
+594,
+385
+]
+},
+{
+"b": 2,
+"n": 8,
+"cap": "Bệnh bạch cầu: nướu phì đại, sẫm màu, chảy máu do thâm nhiễm tế bào bệnh",
+"img": "fig/f19.webp",
+"size": [
+707,
+473
+]
+},
+{
+"b": 2,
+"n": 9,
+"cap": "Bệnh mô bào tế bào Langerhans: tiêu xương quanh chân răng, hình ảnh \"răng nổi\"",
+"img": "fig/f20.webp",
+"size": [
+266,
+394
+]
+},
+{
+"b": 2,
+"n": 10,
+"cap": "Thoái hóa tinh bột: lưỡi to, có dấu ấn răng và nốt ở bờ lưỡi",
+"img": "fig/f21.webp",
+"size": [
+376,
+255
+]
+},
+{
+"b": 2,
+"n": 11,
+"cap": "Bệnh nha chu tiến triển ở bệnh nhân đái tháo đường kiểm soát kém",
+"img": "fig/f22.webp",
+"size": [
+496,
+657
+]
+},
+{
+"b": 2,
+"n": 12,
+"cap": "Suy giáp: lưỡi to",
+"img": "fig/f23.webp",
+"size": [
+374,
+242
+]
+},
+{
+"b": 2,
+"n": 13,
+"cap": "Bệnh Addison: tăng sắc tố nướu",
+"img": "fig/f24.webp",
+"size": [
+763,
+504
+]
+},
+{
+"b": 2,
+"n": 14,
+"cap": "Viêm miệng do urê huyết ở bệnh nhân suy thận",
+"img": "fig/f25.webp",
+"size": [
+459,
+342
+]
+},
+{
+"b": 2,
+"n": 15,
+"cap": "Lao: loét mạn tính ở bờ lưỡi",
+"img": "fig/f26.webp",
+"size": [
+559,
+476
+]
+},
+{
+"b": 2,
+"n": 16,
+"cap": "Hội chứng Sjögren: lưỡi khô, đỏ, nứt dạng \"đá lát\"",
+"img": "fig/f27.webp",
+"size": [
+703,
+497
+]
+},
+{
+"b": 2,
+"n": 17,
+"cap": "Phì đại nướu do thuốc: nướu nhú kẽ phì đại dạng nốt",
+"img": "fig/f28.webp",
+"size": [
+500,
+277
+]
+},
+{
+"b": 3,
+"n": 1,
+"cap": "Loét tăng bạch cầu ái toan ở bờ lưỡi: ổ loét sâu, bờ gồ",
+"img": "fig/f29.webp",
+"size": [
+471,
+464
+]
+},
+{
+"b": 3,
+"n": 2,
+"cap": "Riga–Fede: loét mặt bụng lưỡi ở trẻ nhỏ do răng cửa cọ xát",
+"img": "fig/f30.webp",
+"size": [
+345,
+249
+]
+},
+{
+"b": 3,
+"n": 3,
+"cap": "Viêm tuyến nước bọt hoại tử: ổ loét sâu, giới hạn rõ ở khẩu cái",
+"img": "fig/f31.webp",
+"size": [
+642,
+763
+]
+},
+{
+"b": 3,
+"n": 4,
+"cap": "Săng giang mai nguyên phát",
+"img": "fig/f32.webp",
+"size": [
+698,
+463
+]
+},
+{
+"b": 3,
+"n": 5,
+"cap": "Giang mai kỳ II: mảng nhầy và sẩn ở môi, lưỡi, niêm mạc",
+"img": "fig/f33.webp",
+"size": [
+900,
+647
+]
+},
+{
+"b": 3,
+"n": 6,
+"cap": "Giang mai bẩm sinh: răng cửa Hutchinson",
+"img": "fig/f34.webp",
+"size": [
+552,
+370
+]
+},
+{
+"b": 3,
+"n": 7,
+"cap": "Lao miệng: ổ loét mạn, bờ không đều",
+"img": "fig/f35.webp",
+"size": [
+470,
+316
+]
+},
+{
+"b": 3,
+"n": 8,
+"cap": "Noma: hoại tử lan rộng mô mềm và xương hàm",
+"img": "fig/f36.webp",
+"size": [
+510,
+322
+]
+},
+{
+"b": 3,
+"n": 9,
+"cap": "Loét áp-tơ nhỏ: ổ loét tròn, đáy vàng, quầng đỏ",
+"img": "fig/f37.webp",
+"size": [
+510,
+546
+]
+},
+{
+"b": 3,
+"n": 10,
+"cap": "Loét áp-tơ lớn ở khẩu cái mềm: loét sâu, bờ không đều",
+"img": "fig/f38.webp",
+"size": [
+510,
+328
+]
+},
+{
+"b": 3,
+"n": 11,
+"cap": "Loét áp-tơ dạng herpes: nhiều ổ loét nhỏ 1–3 mm",
+"img": "fig/f39.webp",
+"size": [
+527,
+348
+]
+},
+{
+"b": 3,
+"n": 12,
+"cap": "Bệnh u hạt kèm viêm mạch: viêm nướu \"dâu tây\"",
+"img": "fig/f40.webp",
+"size": [
+474,
+314
+]
+},
+{
+"b": 3,
+"n": 13,
+"cap": "Ung thư biểu mô tế bào vảy khoang miệng ở nhiều vị trí",
+"img": "fig/f41.webp",
+"size": [
+556,
+490
+]
+},
+{
+"b": 3,
+"n": 14,
+"cap": "Ung thư tế bào đáy của da: sẩn bóng, loét trung tâm",
+"img": "fig/f42.webp",
+"size": [
+516,
+304
+]
+},
+{
+"b": 4,
+"n": 1,
+"cap": "Tăng sắc tố sinh lý ở nướu: dải nâu đối xứng",
+"img": "fig/f43.webp",
+"size": [
+900,
+384
+]
+},
+{
+"b": 4,
+"n": 2,
+"cap": "Tăng sắc tố do hút thuốc ở nướu mặt môi vùng răng trước",
+"img": "fig/f44.webp",
+"size": [
+665,
+446
+]
+},
+{
+"b": 4,
+"n": 3,
+"cap": "Tăng sắc tố do thuốc ở nướu",
+"img": "fig/f45.webp",
+"size": [
+473,
+299
+]
+},
+{
+"b": 4,
+"n": 4,
+"cap": "Dát hắc tố ở môi dưới: dát nâu nhỏ, giới hạn rõ",
+"img": "fig/f46.webp",
+"size": [
+471,
+328
+]
+},
+{
+"b": 4,
+"n": 5,
+"cap": "Nốt ruồi xanh ở khẩu cái",
+"img": "fig/f47.webp",
+"size": [
+599,
+430
+]
+},
+{
+"b": 4,
+"n": 6,
+"cap": "U hắc tố gai ở niêm mạc má: mảng nâu đen lớn nhanh",
+"img": "fig/f48.webp",
+"size": [
+595,
+449
+]
+},
+{
+"b": 4,
+"n": 7,
+"cap": "U hắc tố ác tính ở nướu hàm trên: màu không đồng nhất, nổi gồ",
+"img": "fig/f49.webp",
+"size": [
+686,
+454
+]
+},
+{
+"b": 4,
+"n": 8,
+"cap": "Bệnh Addison: tăng sắc tố nướu",
+"img": "fig/f50.webp",
+"size": [
+512,
+334
+]
+},
+{
+"b": 4,
+"n": 9,
+"cap": "U máu ở lưỡi: nốt đỏ tím",
+"img": "fig/f51.webp",
+"size": [
+516,
+344
+]
+},
+{
+"b": 4,
+"n": 10,
+"cap": "Giãn tĩnh mạch mặt dưới lưỡi",
+"img": "fig/f52.webp",
+"size": [
+599,
+339
+]
+},
+{
+"b": 4,
+"n": 11,
+"cap": "Hình xăm amalgam: dát xám xanh gần răng phục hồi amalgam",
+"img": "fig/f53.webp",
+"size": [
+467,
+314
+]
+},
+{
+"b": 4,
+"n": 12,
+"cap": "Hình xăm amalgam trên X-quang: mảnh cản quang trong mô mềm",
+"img": "fig/f54.webp",
+"size": [
+473,
+239
+]
+},
+{
+"b": 4,
+"n": 13,
+"cap": "Đường kim loại nặng dọc viền nướu",
+"img": "fig/f55.webp",
+"size": [
+529,
+352
+]
+},
+{
+"b": 5,
+"n": 1,
+"cap": "Viêm gai lưỡi thoáng qua dạng lan tỏa: nhiều nhú dạng nấm sưng đỏ",
+"img": "fig/f56.webp",
+"size": [
+599,
+538
+]
+},
+{
+"b": 5,
+"n": 2,
+"cap": "Hội chứng dị ứng miệng: sưng môi sau khi ăn trái cây sống",
+"img": "fig/f57.webp",
+"size": [
+751,
+295
+]
+},
+{
+"b": 5,
+"n": 3,
+"cap": "Phù mạch: sưng môi và mặt (A) và sau khi hết phù (B)",
+"img": "fig/f58.webp",
+"size": [
+644,
+476
+]
+},
+{
+"b": 5,
+"n": 4,
+"cap": "Viêm da tiếp xúc do găng tay latex ở bàn tay",
+"img": "fig/f59.webp",
+"size": [
+443,
+409
+]
+},
+{
+"b": 5,
+"n": 5,
+"cap": "Viêm miệng tiếp xúc do hương quế: mảng trắng lởm chởm trên nền đỏ ở bờ lưỡi",
+"img": "fig/f60.webp",
+"size": [
+370,
+239
+]
+},
+{
+"b": 5,
+"n": 6,
+"cap": "Viêm môi tiếp xúc dị ứng: môi đỏ, khô, bong vảy",
+"img": "fig/f61.webp",
+"size": [
+640,
+547
+]
+},
+{
+"b": 5,
+"n": 7,
+"cap": "Viêm da quanh miệng: sẩn đỏ quanh miệng, chừa dải da sát viền môi",
+"img": "fig/f62.webp",
+"size": [
+795,
+512
+]
+},
+{
+"b": 5,
+"n": 8,
+"cap": "Phản ứng dạng lichen ở bờ lưỡi tiếp xúc với phục hồi amalgam",
+"img": "fig/f63.webp",
+"size": [
+796,
+518
+]
+},
+{
+"b": 6,
+"n": 1,
+"cap": "Chốc: vảy tiết màu vàng mật ong quanh miệng",
+"img": "fig/f64.webp",
+"size": [
+399,
+259
+]
+},
+{
+"b": 6,
+"n": 2,
+"cap": "Viêm khóe miệng hai bên",
+"img": "fig/f65.webp",
+"size": [
+609,
+450
+]
+},
+{
+"b": 6,
+"n": 3,
+"cap": "Actinomyces cổ – mặt: sưng cứng và đường rò ra da",
+"img": "fig/f66.webp",
+"size": [
+498,
+365
+]
+},
+{
+"b": 6,
+"n": 4,
+"cap": "Pemphigus vulgaris: trợt loét nông, bờ không đều ở niêm mạc má và môi",
+"img": "fig/f67.webp",
+"size": [
+319,
+206
+]
+},
+{
+"b": 6,
+"n": 5,
+"cap": "Pemphigus vulgaris trên mô học: tách trên lớp đáy, tế bào đáy còn bám tạo \"hàng bia mộ\"",
+"img": "fig/f68.webp",
+"size": [
+900,
+629
+]
+},
+{
+"b": 6,
+"n": 6,
+"cap": "Pemphigoid niêm mạc: viêm nướu bong tróc",
+"img": "fig/f69.webp",
+"size": [
+621,
+402
+]
+},
+{
+"b": 6,
+"n": 7,
+"cap": "Pemphigoid niêm mạc ở mắt: dính kết mạc",
+"img": "fig/f70.webp",
+"size": [
+616,
+407
+]
+},
+{
+"b": 6,
+"n": 8,
+"cap": "Lichen phẳng dạng lưới: vân Wickham trắng ở niêm mạc má",
+"img": "fig/f71.webp",
+"size": [
+607,
+400
+]
+},
+{
+"b": 6,
+"n": 9,
+"cap": "Lupus ban đỏ hệ thống: ban cánh bướm ở mặt",
+"img": "fig/f72.webp",
+"size": [
+367,
+475
+]
+},
+{
+"b": 6,
+"n": 10,
+"cap": "Lupus ban đỏ: vùng đỏ và vệt trắng tỏa tia ở khẩu cái",
+"img": "fig/f73.webp",
+"size": [
+472,
+297
+]
+},
+{
+"b": 6,
+"n": 11,
+"cap": "Hồng ban đa dạng: tổn thương hình bia trên da",
+"img": "fig/f74.webp",
+"size": [
+500,
+374
+]
+},
+{
+"b": 6,
+"n": 12,
+"cap": "Hồng ban đa dạng: môi loét, đóng vảy xuất huyết",
+"img": "fig/f75.webp",
+"size": [
+780,
+510
+]
+},
+{
+"b": 6,
+"n": 13,
+"cap": "Hoại tử thượng bì nhiễm độc: loét rộng, vảy xuất huyết ở môi",
+"img": "fig/f76.webp",
+"size": [
+572,
+383
+]
+},
+{
+"b": 6,
+"n": 14,
+"cap": "Bệnh ghép chống chủ mạn ở miệng: vệt trắng dạng lưới và vùng loét",
+"img": "fig/f77.webp",
+"size": [
+375,
+248
+]
+},
+{
+"b": 6,
+"n": 15,
+"cap": "Xơ cứng hệ thống: mặt nạ, môi mỏng, giảm độ mở miệng",
+"img": "fig/f78.webp",
+"size": [
+298,
+452
+]
+},
+{
+"b": 6,
+"n": 16,
+"cap": "Loạn sản ngoại bì: thiếu nhiều răng, răng hình nón",
+"img": "fig/f79.webp",
+"size": [
+374,
+245
+]
+},
+{
+"b": 6,
+"n": 17,
+"cap": "Nốt ruồi bọt biển trắng: mảng trắng dày, gấp nếp ở niêm mạc má",
+"img": "fig/f80.webp",
+"size": [
+376,
+247
+]
+},
+{
+"b": 6,
+"n": 18,
+"cap": "Giãn mao mạch xuất huyết di truyền: nhiều điểm đỏ ở khẩu cái",
+"img": "fig/f81.webp",
+"size": [
+633,
+405
+]
+},
+{
+"b": 7,
+"n": 1,
+"cap": "Chuỗi Robin: khe hở khẩu cái rộng hình chữ U",
+"img": "fig/f82.webp",
+"size": [
+706,
+264
+]
+},
+{
+"b": 7,
+"n": 2,
+"cap": "Hình dạng đầu gợi ý khớp sọ bị dính sớm",
+"img": "fig/f83.webp",
+"size": [
+900,
+681
+]
+},
+{
+"b": 7,
+"n": 3,
+"cap": "Hội chứng Apert: vòm miệng cao, hẹp, sống hàm trên phì đại",
+"img": "fig/f84.webp",
+"size": [
+534,
+386
+]
+},
+{
+"b": 7,
+"n": 4,
+"cap": "Hội chứng Apert: dính ngón tay đối xứng",
+"img": "fig/f85.webp",
+"size": [
+590,
+350
+]
+},
+{
+"b": 7,
+"n": 5,
+"cap": "Hội chứng Crouzon: hàm trên lùi, khớp cắn hạng III, cắn chéo trước",
+"img": "fig/f86.webp",
+"size": [
+539,
+356
+]
+},
+{
+"b": 7,
+"n": 6,
+"cap": "Hội chứng Pfeiffer: ngón tay cái to, lệch",
+"img": "fig/f87.webp",
+"size": [
+566,
+231
+]
+},
+{
+"b": 7,
+"n": 7,
+"cap": "Hội chứng Treacher Collins: thiểu sản xương gò má và hàm dưới trên phim sọ nghiêng",
+"img": "fig/f88.webp",
+"size": [
+332,
+416
+]
+},
+{
+"b": 7,
+"n": 8,
+"cap": "Hội chứng Gardner: nhiều u xương ở hàm, răng ngầm và răng dư",
+"img": "fig/f89.webp",
+"size": [
+774,
+350
+]
+},
+{
+"b": 7,
+"n": 9,
+"cap": "Hội chứng McCune–Albright: dát cà phê sữa bờ không đều",
+"img": "fig/f90.webp",
+"size": [
+519,
+339
+]
+}
+]
