@@ -20,7 +20,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 3. **Trang Claude của app**: artifact `https://claude.ai/artifact/UegAPA9MscNfqxbB32A1nZ`, nội dung là `source/on-luyen-nha-khoa-offline.html` cộng các file đi kèm (PDF, ảnh slide…). Trang này không phục vụ `.pptx`, chặn ảnh/video tải từ trang khác, tối đa 511 file mỗi phiên bản. Chỉ cập nhật được từ nơi có công cụ đăng artifact của claude.ai.
 4. **Trang giới thiệu**: repo `tunaasieunhat/tunaasieunhat.github.io`, sửa `index.html` (số phiên bản, ngày, nhật ký thay đổi, dung lượng APK) – xem `tools/v262-video/promo263.py`.
 
-Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v30).
+Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v31).
 
 ## Cấu trúc app (bản 2.7.0)
 
@@ -35,6 +35,9 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 - Nguồn dựng nội dung: `avcn2-src/` (slide AVCN2), `tools/` (script các bản 2.6.1–2.6.3).
 
 ## Việc còn treo
+
+- **App đang KHÓA để bảo trì** (từ 30/11/2026, bản 2.8.1): màn hình "THÔNG BÁO CHÍNH THỨC" phủ toàn app (khối `@@LOCK` trong 3 file HTML, script `tools/lock/lock.py on|off`). Gỡ khóa: `python3 -I tools/lock/lock.py off <3 file>` rồi phát hành lại (đổi `sw.js`, tăng phiên bản APK). Cache `sw.js` hiện là v31.
+- Môn **Bệnh học miệng – Hàm mặt 2** đang làm trên nhánh `bhm2` (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`), chưa phát hành.
 
 - App **giật lag khi cuộn** (chủ dự án báo, chưa sửa). Nghi phạm: nền phòng khám động (`#bg`, nhiều animation, `paper-drift`), bóng đổ/hiệu ứng nặng, file HTML quá lớn. Có sẵn `tools/tests/perf.js` để đo.
 
