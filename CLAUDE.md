@@ -52,6 +52,7 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 
 - Môn **Bệnh học miệng – Hàm mặt 2** đã phát hành ở 2.9.0 (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`).
 
+- **Nhi khoa thực hành** (chỉ giáo trình, 6 bài `nhith-bai-1…6`, sách `nhith-gt`, môn riêng ngay sau "Nhi khoa"): đã vá trên nhánh `nhi-th` (`tools/nhi-th/build.py` rồi `patch.py patch`, kiểm thử `tools/tests/tnth.js`), đã lên trang xem thử; **chờ chủ dự án "chốt"** mới phát hành (cần gộp vào `main`, sw.js v33, APK 32, ghi chú, README, trang giới thiệu, trang app).
 - App **giật lag khi cuộn** (chủ dự án báo, chưa sửa). Nghi phạm: nền phòng khám động (`#bg`, nhiều animation, `paper-drift`), bóng đổ/hiệu ứng nặng, file HTML quá lớn. Có sẵn `tools/tests/perf.js` để đo.
 
 ## Commit
