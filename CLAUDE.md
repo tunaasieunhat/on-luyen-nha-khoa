@@ -4,7 +4,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 
 ## Cách làm việc
 
-- Bản đang phát hành: **2.8.0** (29/11/2026, gộp nhánh `avcn3`). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
+- Bản đang phát hành: **2.9.0** (1/12/2026, gộp nhánh `daitu`: đại tu toàn bộ, OSCE, BHM2, gỡ khóa). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
 
 ## Bảo mật (luôn áp dụng)
 
@@ -17,10 +17,10 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 
 1. **GitHub Pages**: repo `tunaasieunhat/on-luyen-nha-khoa`, `index.html` ở gốc repo, tự triển khai khi đẩy lên `main`.
 2. **APK Android**: workflow `.github/workflows/android.yml` tự build khi `main` đổi ở `android/**`, `slides/**`; tạo release `apk-<VERSION_CODE>` có `OnLuyenNhaKhoa.apk`. Tăng `android/version.properties` (`VERSION_CODE`, `VERSION_NAME`), viết `android/RELEASE_NOTES.md`. App Android đọc `android/app/src/main/assets/www/index.html` (bản riêng, có thêm đoạn xử lý nút Quay lại).
-3. **Trang Claude của app**: artifact `https://claude.ai/artifact/UegAPA9MscNfqxbB32A1nZ`, nội dung là `source/on-luyen-nha-khoa-offline.html` cộng các file đi kèm (PDF, ảnh slide…). Trang này không phục vụ `.pptx`, chặn ảnh/video tải từ trang khác, tối đa 511 file mỗi phiên bản. Chỉ cập nhật được từ nơi có công cụ đăng artifact của claude.ai.
+3. **Trang Claude của app**: artifact `https://claude.ai/artifact/UegAPA9MscNfqxbB32A1nZ`, nội dung là `source/on-luyen-nha-khoa-offline.html` cộng các file đi kèm (PDF, ảnh slide…). Trang này không phục vụ `.pptx`, chặn ảnh/video tải từ trang khác, tối đa 511 file mỗi phiên bản. Chỉ cập nhật được từ nơi có công cụ đăng artifact của claude.ai. Từ 2.9.0 dựng bằng `tools/daitu/release/artpack.py` (gom ảnh `slides/*/fig` vào `figpack.json` để dưới 511 file; mỗi lần đăng ≤ 256 file, ≤ 64 MiB).
 4. **Trang giới thiệu**: repo `tunaasieunhat/tunaasieunhat.github.io`, sửa `index.html` (số phiên bản, ngày, nhật ký thay đổi, dung lượng APK) – xem `tools/v262-video/promo263.py`.
 
-Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v31).
+Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v32).
 
 ## Form chuẩn cho mọi môn mới (chủ dự án chốt 30/11/2026, luôn áp dụng)
 
@@ -48,10 +48,9 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 
 ## Việc còn treo
 
-- **ĐẠI TU toàn bộ môn theo form chuẩn** (chủ dự án yêu cầu 30/11, phạm vi: tất cả các môn), làm trên nhánh `daitu` (tách từ `bhm2`, CHƯA có khối khóa 2.8.1 của `main`), script ở `tools/daitu/`. Đã xong (1/12): giáo trình 8 môn; ngân hàng 6.880 câu 50/30/20 (`data/q/*.txt` → `qbuild.py patch`, nhãn Hiểu/Vận dụng/Vận dụng cao, đề thi 50/30/20: `patchlv.py`); flashcard 1.578 thẻ (`data/fc/*.txt`, AVCN2/AVCN3 sinh từ bảng bằng `fcavcn2.py` → `fcbuild.py patch`; mở khóa `fcunlock.py`, lọc theo bài `fcui.py`); slide HTML cho 53 bài chưa có slide (`slides/gendeck.py` + `a3deck.py` → `gsapply.py`, khối `@@GS-JS`/`@@GS-CSS`, hình ở `slides/vlnk/fig`, `slides/mat/fig`; chưa có .pptx/bản in nên nút tải bị ẩn). Trang xem thử đã cập nhật. **OSCE (1/12)**: mở khóa nút Ôn Luyện OSCE cho BHM2 (13 bài × 100 trạm, 91 trạm có hình `slides/bhm2/fig`) và TMH (6 bài × 50 trạm), 50/30/20, gồm bệnh học, sang thương, toa thuốc; chế độ Luyện tập/Thi trạm 60 giây; nguồn `tools/daitu/osce/data/*.txt` → `osbuild.py check|patch <3 file>` (khối `osce-data`, `@@OSCE-JS`/`@@OSCE-CSS`, móc `window.__osce`), kiểm thử `tools/tests/tos.js`. Còn: chủ dự án duyệt → gộp `main` (khóa) vào, gỡ khóa, phát hành 4 nơi. Kiểm thử: `tools/tests/tq.js`, `tf.js`, `tgs.js`.
+- **Đại tu + OSCE đã phát hành ở 2.9.0** (1/12/2026): script ở `tools/daitu/` (câu hỏi `data/q`, flashcard `data/fc`, slide `slides/`, OSCE `osce/` → `osbuild.py check|patch <3 file>`, phát hành `release/release290.py`, `artpack.py`, `promo290.py`). Kiểm thử: `tools/tests/tq.js`, `tf.js`, `tgs.js`, `tos.js`. Khóa bảo trì đã gỡ (`tools/lock/lock.py on|off` vẫn dùng được).
 
-- **App đang KHÓA để bảo trì** (từ 30/11/2026, bản 2.8.1): màn hình "THÔNG BÁO CHÍNH THỨC" phủ toàn app (khối `@@LOCK` trong 3 file HTML, script `tools/lock/lock.py on|off`). Gỡ khóa: `python3 -I tools/lock/lock.py off <3 file>` rồi phát hành lại (đổi `sw.js`, tăng phiên bản APK). Cache `sw.js` hiện là v31.
-- Môn **Bệnh học miệng – Hàm mặt 2** đang làm trên nhánh `bhm2` (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`), chưa phát hành.
+- Môn **Bệnh học miệng – Hàm mặt 2** đã phát hành ở 2.9.0 (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`).
 
 - App **giật lag khi cuộn** (chủ dự án báo, chưa sửa). Nghi phạm: nền phòng khám động (`#bg`, nhiều animation, `paper-drift`), bóng đổ/hiệu ứng nặng, file HTML quá lớn. Có sẵn `tools/tests/perf.js` để đo.
 
