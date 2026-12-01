@@ -1,0 +1,353 @@
+@cb
+% Trẻ 3 tuổi sốt, quấy khóc, đau tai sau cảm 2 ngày. Soi màng nhĩ hồng hơn bình thường, mạch máu giãn dọc cán búa, không thấy mức nước.
+? Chẩn đoán?
++ Viêm tai giữa cấp xung huyết
+- Viêm tai giữa mạn
+- Viêm tai ngoài
+- Cholesteatoma
+= Xung huyết: đau tai là chính, màng nhĩ hồng, mạch giãn dọc cán búa.
+% Bệnh nhân ù tai giọng trầm, nghe kém nhẹ sau đi máy bay, đỡ khi nuốt, xì mũi.
+? Chẩn đoán?
++ Viêm tai giữa cấp xuất tiết (dịch thấm) do mất cân bằng áp lực
+- Viêm tai giữa mủ
+- Điếc tiếp nhận
+- Viêm mê nhĩ
+= VTG xuất tiết: ù tai trầm, giảm khi nuốt, xì mũi.
+% Bệnh nhân viêm mũi xoang cấp muốn đi máy bay.
+? Lời khuyên phòng viêm tai giữa?
++ Hạn chế đi máy bay, bơi lội khi đang viêm mũi xoang; xì mũi từng bên
+- Xì mạnh hai bên cùng lúc
+- Lặn sâu để thông tai
+- Không liên quan
+= Phòng VTG xuất tiết.
+% Trẻ 4 tuổi đau tai theo nhịp đập, sốt 39°C, nghe kém; màng nhĩ phồng, đỏ.
+? Chẩn đoán?
++ Viêm tai giữa cấp mủ, màng nhĩ chưa vỡ
+- Viêm tai giữa xung huyết
+- Viêm tai ngoài
+- Zona tai
+= Giai đoạn toàn phát, chưa vỡ: đau theo nhịp đập, màng nhĩ phồng.
+% Trẻ đang đau tai dữ dội, sáng nay chảy mủ tai, hết sốt, đỡ đau.
+? Giải thích?
++ Màng nhĩ đã vỡ, triệu chứng toàn thân giảm nhanh
+- Bệnh nặng thêm
+- Viêm màng não
+- Viêm tai ngoài
+= Vỡ màng nhĩ: triệu chứng giảm nhanh; lỗ thủng nhỏ, trên cao.
+% Bệnh nhân hỏi vì sao viêm họng lại gây viêm tai.
+? Đường lan?
++ Qua vòi nhĩ nối tai giữa với vòm họng
+- Qua máu
+- Qua ống tai ngoài
+- Qua dây thần kinh
+= Vòi nhĩ là nguồn nguyên nhân.
+% Học sinh hỏi đoạn hẹp nhất của vòi nhĩ.
+? Đáp án?
++ Eo vòi, chỗ nối phần xương và phần sụn
+- Lỗ hầu vòi
+- Đầu nhĩ
+- Giữa phần sụn
+= Eo vòi hẹp nhất.
+% Trẻ sơ sinh hay viêm tai giữa.
+? Đặc điểm giải phẫu thuận lợi?
++ Vòi nhĩ ngắn, thượng nhĩ còn gélatin
+- Vòi nhĩ dài, hẹp
+- Không có xương chũm
+- Màng nhĩ dày
+= Trẻ sơ sinh vòi nhĩ ngắn.
+% Bệnh nhân viêm tai giữa cấp, hỏi biến chứng hay xảy ra ở đâu.
+? Cấu trúc nơi xảy ra biến chứng?
++ Xương chũm
+- Vòi nhĩ
+- Ống tai ngoài
+- Vành tai
+= Xương chũm là nơi biến chứng.
+% VTG cấp xung huyết do V.A tái diễn.
+? Điều trị nguyên nhân?
++ Nạo V.A, điều trị viêm mũi xoang
+- Cắt bỏ màng nhĩ
+- Khoét chũm
+- Chỉ nhỏ tai
+= Điều trị nguyên nhân: nạo V.A.
+% Trẻ viêm tai giữa cấp mủ, toa điều trị nội khoa.
+? Nhóm thuốc chính?
++ Giảm đau, hạ sốt và kháng sinh
+- Corticoid nhỏ tai đơn thuần
+- Kháng nấm
+- Thuốc co mạch tai
+= Nội khoa: giảm đau, kháng sinh.
+% Trẻ 15 kg viêm tai giữa cấp mủ.
+? Toa kháng sinh hợp lý?
++ Amoxicillin 80–90 mg/kg/ngày chia 2 lần (~1.200–1.350 mg/ngày) trong 7–10 ngày
+- Amoxicillin 10 mg/kg/ngày
+- Ciprofloxacin uống cho trẻ
+- Không kháng sinh khi màng nhĩ phồng
+= Amoxicillin liều cao là lựa chọn đầu tay cho VTG cấp ở trẻ.
+% Trẻ 15 kg viêm tai giữa sốt 39°C, đau.
+? Toa hạ sốt giảm đau?
++ Paracetamol 150–225 mg/lần, cách 4–6 giờ
+- Aspirin 500 mg
+- Paracetamol 1 g/lần
+- Codeine cho trẻ
+= Paracetamol 10–15 mg/kg/lần.
+% Viêm tai giữa sau cúm, sởi ở trẻ.
+? Đặc điểm thường gặp?
++ Triệu chứng ồ ạt, dễ hủy hoại màng nhĩ – xương con
+- Luôn nhẹ
+- Không bao giờ chảy mủ
+- Chỉ ở người già
+= VTG do bệnh nhiễm trùng nặng.
+% Người già nghe kém, đau tai nhẹ.
+? Đặc điểm VTG cấp ở người già?
++ Không điển hình, dựa vào đau và giảm thính lực
+- Luôn sốt cao
+- Ồ ạt như trẻ
+- Không bao giờ gặp
+= Người già: không điển hình.
+% Nguyên tắc chẩn đoán "3 không" VTG cấp mủ.
+? Nội dung đúng?
++ Không bỏ sót; không nhầm chàm, zona, nhọt ống tai; không nhầm VTG mạn hồi viêm
+- Không khám; không hỏi; không điều trị
+- Không kháng sinh; không giảm đau; không theo dõi
+- Không soi tai; không đo nhiệt; không nạo V.A
+= Nguyên tắc 3 không.
+% Bệnh nhân chảy tai nhầy mủ không hôi, tăng khi viêm mũi xoang, lỗ thủng nhỏ tròn góc trước dưới.
+? Chẩn đoán?
++ Viêm tai giữa mạn nhầy mủ
+- Viêm tai giữa mủ mạn có cholesteatoma
+- Viêm tai ngoài
+- Xơ nhĩ
+= Nhầy mủ: chảy tai không hôi, lỗ thủng góc trước dưới.
+% Bệnh nhân chảy mủ tai đặc, hôi kéo dài, CT thấy hủy xương.
+? Chẩn đoán?
++ Viêm tai giữa mủ mạn (có thể cholesteatoma)
+- VTG nhầy mủ
+- VTG xung huyết
+- Viêm tai ngoài
+= Mủ đặc hôi, hủy xương: VTG mủ mạn.
+% Bệnh nhân VTG mủ mạn có cholesteatoma.
+? Điều trị?
++ Phẫu thuật (khoét chũm, tạo hình tai giữa)
+- Nhỏ tai kháng sinh suốt đời
+- Không cần điều trị
+- Chỉ nạo V.A
+= VTG mủ mạn: phẫu thuật.
+% Bệnh nhân nghe kém dẫn truyền dao động, tiền sử viêm tai xuất tiết nhiều lần, Valsalva âm tính, nhĩ đồ dạng bẹt.
+? Chẩn đoán?
++ Viêm tai giữa mạn xuất tiết – xơ nhĩ
+- VTG cấp mủ
+- Cholesteatoma
+- Điếc tiếp nhận
+= Xơ nhĩ.
+% Học sinh hỏi màng nhĩ bình thường.
+? Đặc điểm?
++ Hình bầu dục, mỏng, xám nhạt, có nón sáng
+- Đỏ, dày
+- Trắng đục, phồng
+- Có lỗ thủng
+= Màng nhĩ bình thường.
+% Bệnh nhân hỏi ba xương con.
+? Thứ tự từ ngoài vào?
++ Búa – đe – bàn đạp
+- Bàn đạp – đe – búa
+- Đe – búa – bàn đạp
+- Búa – bàn đạp – đe
+= Chuỗi xương con.
+% Quá trình bệnh VTG mạn.
+? Thứ tự đúng?
++ Tắc vòi → tai thanh dịch → tai nhầy → xẹp nhĩ → cholesteatoma
+- Cholesteatoma → tắc vòi
+- Xẹp nhĩ → tắc vòi → tai nhầy
+- Tai nhầy → cholesteatoma → tắc vòi
+= Quá trình bệnh.
+% Trẻ viêm tai giữa xuất tiết kéo dài.
+? Can thiệp có thể làm?
++ Đặt ống thông khí
+- Khoét chũm tiệt căn ngay
+- Cắt bỏ màng nhĩ
+- Không làm gì mãi
+= Ống thông khí.
+% Phòng viêm tai giữa ở trẻ hay bị.
+? Biện pháp?
++ Xì mũi đúng cách, điều trị viêm xoang, nạo V.A, cắt amidan khi chỉ định
+- Bơi lặn nhiều khi viêm mũi
+- Xì mũi hai bên thật mạnh
+- Không điều trị viêm mũi
+= Phòng bệnh.
+@vd
+% Trẻ 2 tuổi VTG cấp mủ, sốt 40°C, nôn, tiêu chảy, màng nhĩ phồng căng.
+? Xử trí phù hợp?
++ Chích rạch màng nhĩ kèm kháng sinh
+- Chỉ hạ sốt
+- Nhỏ tai corticoid
+- Chờ tự vỡ
+= Chỉ định chích rạch: toàn thân xấu, màng nhĩ phồng.
+% Trẻ VTG cấp mủ, sau đó sưng đỏ, đau sau tai, vành tai bị đẩy ra trước.
+? Biến chứng?
++ Viêm xương chũm cấp
+- Viêm tai ngoài
+- Quai bị
+- Zona tai
+= Biến chứng cấp: viêm xương chũm.
+% Bệnh nhân VTG cấp, xuất hiện méo miệng cùng bên.
+? Biến chứng?
++ Liệt dây VII
+- Liệt dây V
+- Liệt dây XII
+- Đột quỵ chắc chắn
+= Liệt VII là biến chứng VTG.
+% Bệnh nhân đau tai, nổi mụn nước vành tai và ống tai, liệt mặt.
+? Cần phân biệt với VTG cấp vì đây là?
++ Zona tai
+- Chàm ống tai
+- Nhọt ống tai
+- VTG mạn hồi viêm
+= Không nhầm với zona tai.
+% Trẻ VTG cấp kèm V.A phì đại, tái phát 4 lần trong năm.
+? Hướng xử trí dài hạn?
++ Nạo V.A, điều trị viêm mũi xoang
+- Kháng sinh liên tục cả năm
+- Khoét chũm
+- Không làm gì
+= Điều trị nguyên nhân.
+% Trẻ VTG cấp đang dùng amoxicillin 3 ngày không đỡ, sốt cao.
+? Đổi toa?
++ Amoxicillin – clavulanate liều cao hoặc cephalosporin, đánh giá chích rạch
+- Tiếp tục amoxicillin thêm 3 tuần
+- Ngưng kháng sinh
+- Thêm kháng histamin
+= Thất bại điều trị: đổi kháng sinh, xem xét chích rạch.
+% Bệnh nhân VTG mạn, CT thấy xương chũm kém thông bào, không viêm xương.
+? Thể bệnh phù hợp?
++ VTG mạn nhầy mủ
+- VTG mủ mạn có cholesteatoma
+- VTG cấp mủ
+- Viêm xương chũm cấp
+= Nhầy mủ: không viêm xương.
+% Bệnh nhân VTG mủ mạn, đau đầu, sốt cao, cổ gượng.
+? Biến chứng?
++ Biến chứng nội sọ (viêm màng não, áp xe não)
+- Viêm họng
+- Viêm xoang
+- Đau răng
+= Biến chứng xa: nội sọ.
+% Bệnh nhân VTG mạn, đề kháng kém do tiểu đường, sau xạ trị.
+? Thể hay gặp?
++ VTG mủ mạn
+- VTG xuất tiết
+- VTG xung huyết
+- Không gặp
+= Đề kháng kém là nguyên nhân VTG mủ mạn.
+% Bệnh nhân VTG nhầy mủ hỏi sao chảy tai nặng lên khi bị cảm.
+? Giải thích?
++ Nguyên nhân ở vòm, mũi xoang; viêm mũi xoang làm bệnh tăng
+- Do nước vào tai
+- Do dị ứng thức ăn
+- Do xương con hỏng
+= Nguyên nhân ở vòm, mũi xoang.
+% Bệnh nhân sau VTG nhiều lần, gián đoạn xương con, nghe kém dẫn truyền.
+? Phẫu thuật phục hồi chức năng?
++ Tạo hình xương con, vá nhĩ
+- Khoét chũm tiệt căn đơn thuần
+- Mở khí quản
+- Cắt amidan
+= Phục hồi chức năng.
+% Trẻ 1 tháng tuổi suy dinh dưỡng, VTG cấp.
+? Nguy cơ đặc biệt?
++ Dễ biến chứng viêm xương chũm cấp
+- Không có nguy cơ
+- Tự khỏi luôn
+- Chỉ viêm tai ngoài
+= Thể suy yếu dễ biến chứng.
+% Bệnh nhân hỏi vì sao lỗ thủng màng nhĩ tự vỡ thường nhỏ, trên cao.
+? Nhận định?
++ Đặc điểm của thủng tự vỡ trong VTG cấp mủ
+- Do chích rạch
+- Do chấn thương
+- Do cholesteatoma
+= Tự vỡ: lỗ nhỏ, trên cao.
+% Bệnh nhân chảy tai, ống tai có nhọt sưng đau, kéo vành tai đau.
+? Cần phân biệt?
++ Nhọt ống tai ngoài, không phải VTG
+- VTG cấp mủ
+- Cholesteatoma
+- Xơ nhĩ
+= Không nhầm nhọt ống tai.
+% Trẻ có meche mũi để lâu, nay đau tai, màng nhĩ đỏ.
+? Nguyên nhân?
++ Meche mũi để lâu gây VTG cấp
+- Dị ứng thuốc
+- Chấn thương tai
+- Viêm tai ngoài
+= Đặt meche mũi lâu là nguyên nhân VTG.
+@nc
+% Trẻ VTG cấp mủ do Pneumococcus mucosus, triệu chứng âm thầm.
+? Nguy cơ cần theo dõi?
++ Viêm xương chũm âm thầm
+- Không nguy cơ
+- Viêm tai ngoài
+- Điếc tiếp nhận ngay
+= Pneumococcus mucosus âm thầm, hay gây viêm xương chũm.
+% Bệnh nhân VTG mủ mạn, nghe kém chuyển từ dẫn truyền sang tiếp nhận.
+? Ý nghĩa?
++ Bệnh lan vào tai trong (viêm mê nhĩ), cần phẫu thuật sớm
+- Bệnh khỏi
+- Do tuổi già
+- Không ý nghĩa
+= Điếc dẫn truyền → tiếp nhận là dấu hiệu nặng.
+% Trẻ VTG cấp, kháng sinh che lấp triệu chứng nhưng vẫn sốt nhẹ kéo dài, sưng sau tai.
+? Nguyên tắc nào bị vi phạm?
++ Bỏ sót biến chứng do bị che lấp
+- Nhầm zona
+- Nhầm chàm
+- Không có
+= Nguyên tắc "không bỏ sót".
+% Bệnh nhân cholesteatoma, cần phẫu thuật điều trị viêm.
+? Phẫu thuật?
++ Khoét chũm tiệt căn hoặc tiệt căn cải biên
+- Đặt ống thông khí
+- Nạo V.A
+- Vá nhĩ đơn thuần
+= Điều trị viêm: khoét chũm.
+% Trẻ VTG xuất tiết hai bên kéo dài 3 tháng, chậm nói.
+? Xử trí hợp lý?
++ Đo thính lực, nhĩ lượng, xem xét đặt ống thông khí và xử lý V.A
+- Chờ thêm 2 năm
+- Khoét chũm ngay
+- Chỉ kháng sinh
+= Ảnh hưởng nghe, nói: can thiệp.
+% Hai bệnh nhân: A chảy tai nhầy không hôi; B mủ hôi, đau khi hồi viêm.
+? Đúng?
++ A nhầy mủ, điều trị nguyên nhân vòm mũi xoang; B mủ mạn, phẫu thuật
+- Cả hai phẫu thuật ngay
+- A phẫu thuật, B nhỏ tai
+- Cả hai chỉ nhỏ tai
+= Phân biệt thể bệnh.
+% VTG cấp mủ, màng nhĩ chưa vỡ, toàn thân tốt, cơ năng vừa.
+? Có chích rạch?
++ Chưa cần; điều trị nội khoa và theo dõi
+- Bắt buộc chích ngay
+- Khoét chũm
+- Cắt màng nhĩ
+= Chích rạch khi có chỉ định.
+% Bệnh nhân VTG mạn ở người lao.
+? Đặc điểm cần nghĩ?
++ Đề kháng kém, dễ thành mủ mạn
+- Không ảnh hưởng
+- Luôn khỏi nhanh
+- Chỉ xơ nhĩ
+= Lao là yếu tố thuận lợi.
+% Bệnh nhân VTG mạn có xẹp nhĩ khu trú.
+? Nguy cơ tiếp theo?
++ Cholesteatoma
+- Khỏi tự nhiên chắc chắn
+- Viêm tai ngoài
+- Thủng vách ngăn
+= Xẹp nhĩ → cholesteatoma.
+% Trẻ VTG cấp mủ dị ứng penicillin (nổi mề đay).
+? Kháng sinh thay thế?
++ Macrolide (azithromycin) hoặc theo kháng sinh đồ
+- Amoxicillin – clavulanate
+- Ampicillin
+- Penicillin V
+= Dị ứng penicillin: macrolide.

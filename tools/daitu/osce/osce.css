@@ -1,0 +1,43 @@
+/* @@OSCE-CSS: Ôn Luyện OSCE */
+.os{position:fixed;inset:0;z-index:60;overflow-y:auto;background:var(--wall);color:var(--ink);font-family:var(--f-body);-webkit-overflow-scrolling:touch}
+body.os-open{overflow:hidden}
+.os-wrap{max-width:860px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.os-top{display:flex;align-items:center;gap:12px;padding:8px 0 14px;position:sticky;top:0;background:var(--wall);z-index:2}
+.os-top h1{font-family:var(--f-display);font-size:clamp(1.3rem,4vw,1.7rem);margin:0;flex:1}
+.os-clock{font-family:var(--f-mono);font-weight:700;background:var(--paper);border:2px solid var(--ink);border-radius:10px;padding:.3em .6em}
+.os-clock.warn{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.os-lead{margin:0 0 14px;line-height:1.55}
+.os-card{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-l);padding:16px;box-shadow:0 4px 0 var(--ink);display:grid;gap:10px}
+.os-lbl{display:block;font-weight:800;font-size:.85rem;color:var(--muted);margin-top:4px}
+.os-row{display:flex;flex-wrap:wrap;gap:8px}
+.os .chip{border:2px solid var(--line);background:var(--enamel);border-radius:999px;font-weight:600;color:var(--ink)}
+.os .chip[aria-pressed="true"]{background:var(--scrub);border-color:var(--scrub-deep);color:#fff}
+.os .chip:disabled{opacity:.45}
+.os-ls{display:grid;gap:6px;max-height:340px;overflow-y:auto;padding-right:2px}
+.os-l{display:grid;text-align:left;gap:2px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--enamel);color:var(--ink);font:inherit}
+.os-l small{color:var(--muted)}
+.os-l[aria-pressed="true"]{border-color:var(--scrub);background:var(--scrub-soft)}
+.os-go{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+.os-best{color:var(--muted)}
+.os-st{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-l);padding:16px;box-shadow:0 4px 0 var(--ink);display:grid;gap:12px}
+.os-sh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.os-src{color:var(--muted);font-size:.85rem;flex:1;min-width:0}
+.os-bar{height:6px;border-radius:6px;background:var(--tile);overflow:hidden}.os-bar i{display:block;height:100%;background:var(--scrub)}
+.os-case{background:var(--lamp-soft);border:1.5px solid var(--lamp);border-radius:12px;padding:10px 12px;line-height:1.55}
+.os-case .os-lbl{margin:0 0 2px;color:var(--lamp-deep)}
+.os-fig{margin:0;text-align:center}.os-fig img{max-width:100%;max-height:300px;border-radius:12px;border:2px solid var(--line);cursor:zoom-in}
+.os-fig figcaption{font-size:.78rem;color:var(--muted)}
+.os-q{margin:0;font-weight:700;font-size:1.05rem;line-height:1.5}
+.os-opts{display:grid;gap:8px}
+.os-o{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--enamel);color:var(--ink);font:inherit;line-height:1.4}
+.os-o i{font-style:normal;font-family:var(--f-mono);font-weight:700;width:28px;height:28px;border-radius:8px;border:2px solid currentColor;display:grid;place-items:center;font-size:.85rem}
+.os-o.ok{border-color:var(--ok);background:var(--ok-soft)}.os-o.no{border-color:var(--bad);background:var(--bad-soft)}.os-o.sel{border-color:var(--scrub);background:var(--scrub-soft)}
+.os-o:disabled{opacity:1}
+.os-why{border-radius:12px;padding:10px 12px;line-height:1.55}.os-why.ok{background:var(--ok-soft)}.os-why.no{background:var(--bad-soft)}
+.os-nav{display:flex;align-items:center;gap:10px}.os-nav .spacer{flex:1}
+.os-res{text-align:center;justify-items:center}
+.os-score b{font-family:var(--f-display);font-size:3.2rem;line-height:1}.os-score small{font-size:1.2rem;color:var(--muted)}
+.os-h3{font-family:var(--f-display);margin:22px 0 8px}
+.os-rv{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;line-height:1.5}
+.os-rv-a{margin-top:6px;font-size:.92rem;color:var(--muted)}.os-rv-a b{color:var(--ink)}
+/* @@OSCE-CSS-END */

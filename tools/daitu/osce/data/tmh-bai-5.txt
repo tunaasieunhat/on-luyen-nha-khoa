@@ -1,0 +1,360 @@
+@cb
+% Bé 5 tuổi chưa tiêm chủng, sốt nhẹ, đau họng nhẹ, mạch nhanh không tương xứng nhiệt độ; amidan có màng giả trắng xám lan ra ngoài trụ, khó bóc, bóc chảy máu; cổ bạnh.
+? Chẩn đoán?
++ Bạch hầu họng
+- Viêm amidan cấp do liên cầu
+- Viêm họng Vincent
+- Tăng bạch cầu đơn nhân nhiễm trùng
+= Màng giả lan ngoài amidan, khó bóc, chảy máu, không tiêm chủng: bạch hầu.
+% Nghi bạch hầu họng.
+? Môi trường nuôi cấy chẩn đoán?
++ Krebs – Loeffler (mọc sau 36–48 giờ)
+- Thayer – Martin
+- Sabouraud
+- Lowenstein
+= Bạch hầu cấy Krebs – Loeffler.
+% Trẻ bạch hầu họng, bệnh sử 24 giờ, màng giả chỉ trên amidan.
+? Liều kháng độc tố (ADS)?
++ 20.000–40.000 đơn vị
+- 80.000–120.000 đơn vị
+- 1.000 đơn vị
+- Không cần ADS
+= < 48 giờ hoặc màng giả chỉ trên amidan: 20.000–40.000 đơn vị.
+% Bạch hầu bệnh sử 4 ngày, màng giả lan ra ngoài amidan.
+? Liều ADS?
++ 80.000–120.000 đơn vị
+- 20.000 đơn vị
+- 5.000 đơn vị
+- Không dùng
+= > 48 giờ hoặc lan rộng: 80.000–120.000 đơn vị.
+% Toa kháng sinh cho bạch hầu họng (không dị ứng).
+? Đúng theo bài?
++ Penicillin 600 mg mỗi 6 giờ × 7 ngày
+- Amoxicillin 1 liều
+- Ciprofloxacin 3 ngày
+- Metronidazole đơn thuần
+= Penicillin 600 mg/6 giờ × 7 ngày; dị ứng: erythromycin 500 mg/6 giờ.
+% Bạch hầu, bệnh nhân dị ứng penicillin.
+? Kháng sinh thay thế?
++ Erythromycin 500 mg mỗi 6 giờ
+- Amoxicillin
+- Ampicillin
+- Cefalexin chắc chắn an toàn
+= Erythromycin thay thế.
+% Bạch hầu họng, ngoài thuốc cần biện pháp gì?
+? Đúng?
++ Cách ly 2–4 ngày, theo dõi biến chứng, dinh dưỡng
+- Cho đi học ngay
+- Không cần cách ly
+- Chỉ súc miệng
+= Cách ly 2–4 ngày.
+% Học sinh hỏi tác nhân bạch hầu.
+? Tác nhân?
++ Corynebacterium diphtheriae
+- Streptococcus pyogenes
+- Neisseria gonorrhoeae
+- Epstein – Barr virus
+= Bạch hầu do C. diphtheriae.
+% Nam 22 tuổi đau họng dữ dội một bên, thở hôi, hạch góc hàm một bên; màng giả xám, mủn, dễ bong ở một amidan, loét hoại tử; lợi sưng chảy máu; toàn thân ít rối loạn.
+? Chẩn đoán?
++ Viêm họng Vincent
+- Bạch hầu
+- Giang mai họng
+- Herpangina
+= Vincent: 4 triệu chứng, màng giả một bên dễ bong.
+% Viêm họng Vincent.
+? Toa điều trị?
++ Penicillin G 5–7 ngày + vệ sinh răng miệng
+- Kháng virus acyclovir
+- Kháng nấm
+- Chỉ súc nước muối
+= Vincent: penicillin G (thay thế tetracycline) + vệ sinh răng miệng.
+% Thiếu niên 17 tuổi sốt, đau họng nhiều, màng giả xám dễ bong cả hai amidan, hạch cổ sau to, lách to.
+? Chẩn đoán?
++ Tăng bạch cầu đơn nhân nhiễm trùng (EBV)
+- Bạch hầu
+- Vincent
+- Lậu họng
+= Hạch cổ sau, lách to, màng giả hai bên: EBV.
+% Nghi tăng bạch cầu đơn nhân nhiễm trùng.
+? Xét nghiệm hỗ trợ?
++ Monospot / Paul – Bunnell, công thức máu (mono tăng)
+- Cấy Krebs – Loeffler
+- Huyết thanh giang mai
+- Soi tươi nấm
+= Monospot nhạy 86%, đặc hiệu 99%.
+% Tăng bạch cầu đơn nhân nhiễm trùng không bội nhiễm.
+? Điều trị?
++ Điều trị triệu chứng, đa số tự khỏi; kháng sinh chỉ khi bội nhiễm
+- Kháng sinh 14 ngày bắt buộc
+- Kháng độc tố
+- Phẫu thuật cắt amidan cấp
+= EBV tự khỏi; corticoid khi cần.
+% Trẻ 5 tuổi mùa hè sốt cao đột ngột, đau họng, chảy nước bọt; mụn nước nhỏ ở khẩu cái mềm, trụ trước amidan như chuỗi hạt ngọc.
+? Chẩn đoán?
++ Herpangina (Coxsackie A)
+- Herpes họng
+- Zona họng
+- Bạch hầu
+= Herpangina: chuỗi hạt ngọc ở khẩu cái mềm, trụ trước.
+% Herpangina ở trẻ.
+? Điều trị?
++ Triệu chứng: hạ sốt, súc họng nước muối, nghỉ ngơi
+- Kháng sinh
+- Acyclovir bắt buộc
+- Kháng độc tố
+= Không thuốc đặc trị.
+% Trẻ 3 tuổi sốt, nướu và niêm mạc họng phù đỏ, mụn nước vỡ thành loét nông nhiều nơi.
+? Chẩn đoán?
++ Viêm họng – miệng do Herpes (HSV-1)
+- Herpangina
+- Bạch hầu
+- Vincent
+= HSV-1 ở trẻ 2–5 tuổi, kèm viêm lợi.
+% Herpes họng – miệng ở trẻ.
+? Thuốc đặc hiệu?
++ Acyclovir uống
+- Kháng sinh
+- Corticoid
+- Kháng nấm
+= Kháng sinh, kháng viêm không tác dụng; acyclovir uống.
+% Nam 65 tuổi đau rát họng một bên, mụn nước một bên theo vùng thần kinh hàm trên, dừng ở đường giữa khẩu cái.
+? Chẩn đoán?
++ Zona họng
+- Herpangina
+- Herpes nguyên phát
+- Bạch hầu
+= Zona: một bên, theo dây thần kinh, dừng ở đường giữa.
+% Zona họng ở người 60 kg.
+? Toa acyclovir theo bài?
++ 10 mg/kg mỗi 8 giờ × 7 ngày, càng sớm càng tốt
+- 1 mg/kg/ngày
+- 100 mg/kg một lần
+- Không dùng acyclovir
+= Acyclovir 10 mg/kg/8 giờ × 7 ngày; corticoid phòng đau kéo dài.
+% Nam 25 tuổi đau họng, quan hệ đường miệng, amidan đỏ, xuất tiết trắng vàng ở hốc, hạch cổ không to.
+? Nghĩ đến?
++ Viêm họng do lậu cầu
+- Bạch hầu
+- Herpangina
+- Zona họng
+= Lậu họng: 50–84% không triệu chứng.
+% Viêm họng lậu.
+? Toa điều trị?
++ Ceftriaxone tiêm bắp 1 liều + azithromycin 1 liều
+- Penicillin V 10 ngày
+- Acyclovir
+- Kháng độc tố
+= Ceftriaxone + azithromycin (điều trị đồng thời Chlamydia).
+% Bệnh nhân có vết loét không đau, nền chắc ở amidan, hạch cùng bên, 3 tuần.
+? Nghĩ đến?
++ Săng giang mai thời kỳ I
+- Áp-tơ
+- Vincent
+- Herpangina
+= Săng: không đau, nền chắc, hạch cùng bên.
+% Giang mai họng thời kỳ II.
+? Hình ảnh đặc trưng?
++ Mảng nhầy, loét "dãy ốc sên" màu xám bạc, không đau
+- Màng giả dễ bong một bên
+- Chuỗi hạt ngọc
+- Mụn nước theo dây thần kinh
+= Giang mai II.
+% Giang mai họng thời kỳ I.
+? Toa?
++ Penicillin 2,4 triệu UI tiêm bắp 1 liều
+- Penicillin 2,4 triệu UI × 3 tuần
+- Acyclovir
+- Không điều trị
+= Thời kỳ I, II: 1 liều; trễ: 1 liều/tuần × 3 tuần.
+% Học sinh hỏi chức năng amidan.
+? Đúng?
++ Giám sát miễn dịch, sinh lympho bào, kháng thể đặc hiệu
+- Tiết nước bọt
+- Tiêu hóa tinh bột
+- Điều hòa nhiệt
+= Chức năng amidan.
+% Bác sĩ nhận định "viêm họng là nhiễm khuẩn".
+? Đúng hay sai?
++ Sai: virus chiếm 40–80%, đồng nhất viêm với nhiễm khuẩn dẫn tới lạm dụng kháng sinh
+- Đúng hoàn toàn
+- Chỉ đúng ở người lớn
+- Chỉ đúng ở trẻ sơ sinh
+= Kết luận bài.
+@vd
+% Bé 6 tuổi chưa tiêm chủng, màng giả họng, khó thở, giọng khàn.
+? Nguy cơ cần nghĩ?
++ Bạch hầu lan thanh quản gây tắc nghẽn
+- Viêm tai giữa
+- Herpangina
+- Viêm xoang
+= Bạch hầu có thể lan mũi, thanh quản.
+% Bạch hầu: bác sĩ chờ kết quả cấy mới cho ADS.
+? Nhận định?
++ Sai, ADS phải cho càng sớm càng tốt dựa trên lâm sàng
+- Đúng, phải chờ 48 giờ
+- Không bao giờ dùng ADS
+- Chỉ dùng kháng sinh
+= Kháng độc tố càng sớm càng tốt.
+% Phân biệt bạch hầu với viêm amidan cấp.
+? Dấu hiệu gợi ý bạch hầu?
++ Mạch nhanh không tương xứng nhiệt độ, albumin niệu, màng giả khó bóc
+- Sốt cao 40°C, đau họng dữ dội
+- Mủ trắng dễ lau ở hốc amidan
+- Đã tiêm chủng đủ
+= Điểm phân biệt.
+% Thiếu niên EBV đau họng, bác sĩ kê amoxicillin, bệnh nhân nổi ban.
+? Bài học?
++ Không dùng kháng sinh khi không bội nhiễm; EBV tự khỏi
+- Tăng liều amoxicillin
+- Đổi sang penicillin
+- Thêm kháng độc tố
+= Kháng sinh chỉ khi bội nhiễm.
+% EBV với amidan sưng to, khó nuốt nhiều.
+? Thuốc có thể dùng theo bài?
++ Prednisolon 40–80 mg rồi giảm dần 7–10 ngày
+- Acyclovir liều cao
+- ADS
+- Penicillin G
+= Corticoid giảm phù nề.
+% Vincent cần phân biệt với nhiều bệnh.
+? Danh sách phân biệt đúng?
++ Bạch hầu, giang mai, bệnh máu, tăng bạch cầu đơn nhân
+- Viêm tai giữa, viêm xoang
+- Đau dây V, Horton
+- Chảy máu mũi
+= Chẩn đoán phân biệt Vincent.
+% Bệnh nhân viêm họng loét kéo dài > 8 tuần, nấm, amidan phủ giả mạc trắng nhạt, hạch vùng hầu họng tăng sản.
+? Xét nghiệm cần làm?
++ HIV (ELISA + Western blot)
+- Cấy Krebs – Loeffler
+- Monospot
+- Xét nghiệm mỡ máu
+= Viêm họng do HIV/AIDS.
+% Bệnh nhân nuốt đau lan lên tai, loét nông đáy xám bẩn bờ nham nhở ở trụ amidan, có lao phổi.
+? Chẩn đoán?
++ Lao họng thể loét bã đậu
+- Áp-tơ
+- Vincent
+- Giang mai II
+= Lao loét bã đậu.
+% Bệnh nhân có nhiều hạt nhỏ 1–2 mm như hạt kê ở họng, lưỡi gà sưng.
+? Nghĩ đến?
++ Lao kê họng
+- Herpangina
+- Zona
+- Nấm
+= Lao kê họng.
+% Gôm giang mai họng thời kỳ III vỡ.
+? Đặc điểm dịch và ổ loét?
++ Chảy dịch vàng không phải mủ, bờ thẳng đứng, đáy đỏ sạch
+- Mủ thối, đáy bẩn
+- Mụn nước
+- Màng giả dễ bong
+= Gôm giang mai.
+% Giang mai giai đoạn trễ ở họng.
+? Toa penicillin?
++ 2,4 triệu UI tiêm bắp mỗi tuần × 3 tuần
+- 1 liều duy nhất
+- Uống penicillin V 3 ngày
+- Không cần điều trị
+= Giai đoạn trễ: 1 liều/tuần × 3 tuần.
+% Giang mai II, cần xét nghiệm đặc hiệu.
+? Xét nghiệm đặc hiệu 100% giai đoạn II, III theo bài?
++ TPI (bất động xoắn khuẩn)
+- Monospot
+- ELISA HIV
+- Cấy Loeffler
+= TPI đặc hiệu.
+% Zona họng ở người suy giảm miễn dịch.
+? Nhận định?
++ Bệnh nặng hơn, cần acyclovir sớm, corticoid phòng đau kéo dài
+- Tự khỏi, không cần thuốc
+- Dùng kháng sinh
+- Dùng ADS
+= Zona nặng ở suy giảm miễn dịch.
+% Bé herpes miệng họng, mẹ hỏi dùng kháng sinh và kháng viêm.
+? Tư vấn?
++ Không tác dụng; acyclovir uống, chăm sóc, tự khỏi 1–2 tuần
+- Cần kháng sinh 10 ngày
+- Cần corticoid liều cao
+- Cần cắt amidan
+= Herpes: kháng sinh, kháng viêm không tác dụng.
+% Lậu họng, bệnh nhân hỏi vì sao dùng thêm azithromycin.
+? Giải thích?
++ Điều trị đồng thời Chlamydia trachomatis
+- Vì ceftriaxone không diệt lậu
+- Để giảm đau
+- Để chống nấm
+= Azithromycin cho Chlamydia.
+@nc
+% Bé 4 tuổi bạch hầu, ngày thứ 10 xuất hiện mệt, mạch nhanh, loạn nhịp.
+? Biến chứng cần nghĩ?
++ Viêm cơ tim do độc tố bạch hầu
+- Viêm tai giữa
+- Herpes
+- Viêm xoang
+= Theo dõi biến chứng (tim, thần kinh).
+% Hai trẻ màng giả họng: A đã tiêm chủng, sốt cao, đau họng nhiều, màng dễ bóc; B chưa tiêm, sốt nhẹ, màng khó bóc chảy máu.
+? Nhận định?
++ A nghĩ viêm amidan cấp; B nghĩ bạch hầu, dùng ADS ngay
+- Cả hai bạch hầu
+- A bạch hầu, B viêm amidan
+- Cả hai Vincent
+= Phân biệt bạch hầu – viêm amidan.
+% Nam trẻ đau họng, xét nghiệm cho thấy bạch cầu > 30.000/mm³, mono > 90% từ tuần 2, Paul – Bunnell dương.
+? Chẩn đoán và cảnh báo?
++ Tăng bạch cầu đơn nhân nhiễm trùng; tránh va chạm vì lách to
+- Bạch cầu cấp, hóa trị ngay
+- Bạch hầu
+- Lao họng
+= EBV, lách to 50%.
+% Viêm họng màng giả một bên dễ bong, sờ không thâm nhiễm cứng; người bệnh vệ sinh răng miệng kém.
+? Điểm phân biệt với ung thư amidan?
++ Loét không thâm nhiễm cứng, đáp ứng penicillin và vệ sinh răng miệng
+- Luôn có hạch hai bên cứng
+- Không đau
+- Không thở hôi
+= Vincent: không thâm nhiễm cứng.
+% Bệnh nhân HIV, viêm họng kéo dài > 8 tuần.
+? Đặc điểm khác viêm họng thường?
++ Không tiến triển thành áp xe, viêm tấy quanh amidan; có nấm, giả mạc
+- Luôn tạo áp xe
+- Tự khỏi 3 ngày
+- Không có hạch
+= Viêm họng do HIV.
+% Thai phụ giang mai II ở họng.
+? Ưu tiên điều trị?
++ Penicillin (benzathin) đúng phác đồ, điều trị cả bạn tình
+- Tetracycline
+- Không điều trị trong thai kỳ
+- Acyclovir
+= Penicillin là lựa chọn; tetracycline chống chỉ định thai kỳ.
+% Lậu họng không triệu chứng.
+? Ý nghĩa dịch tễ?
++ Vẫn là nguồn lây, dễ bỏ sót
+- Không lây
+- Tự khỏi không cần điều trị
+- Chỉ lây qua đường máu
+= Lậu họng thường không triệu chứng nhưng lây.
+% Zona họng: bác sĩ dùng corticoid kèm acyclovir.
+? Mục đích corticoid?
++ Phòng đau sau zona kéo dài
+- Diệt virus
+- Kháng khuẩn
+- Hạ sốt
+= Corticoid phòng đau kéo dài.
+% Viêm họng cấp đặc hiệu theo phân loại Escat.
+? Nhóm nào thuộc nhiễm siêu vi?
++ Tăng bạch cầu đơn nhân, herpangina, herpes, zona
+- Bạch hầu, Vincent, lậu
+- Giang mai, lao
+- GERD, thuốc lá
+= Phân loại Escat.
+% Lao họng ở bệnh nhân lao phổi đang điều trị.
+? Phối hợp điều trị đúng?
++ Phác đồ chống lao toàn thân, chăm sóc tại chỗ giảm đau
+- Kháng sinh thường 7 ngày
+- Acyclovir
+- Phẫu thuật cắt amidan
+= Lao họng điều trị như lao.

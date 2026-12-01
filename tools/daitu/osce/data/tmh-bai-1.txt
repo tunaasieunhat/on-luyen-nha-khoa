@@ -1,0 +1,367 @@
+@cb
+% Nam 60 tuổi chảy máu mũi lần đầu, HA 190/110 mmHg, khám mũi không thấy u, không viêm.
+? Nguyên nhân nghĩ nhiều nhất?
++ Tăng huyết áp (không phải bệnh TMH)
+- U xơ vòm mũi họng
+- Viêm xoang
+- Ung thư vòm
+= Chảy máu mũi có thể do bệnh nội khoa như tăng huyết áp.
+% Bệnh nhân chảy máu mũi kèm sốt cao, xuất huyết dưới da, đang mùa dịch.
+? Cần nghĩ đến?
++ Sốt xuất huyết
+- Viêm mũi dị ứng
+- U máu ở mũi
+- Gai vách ngăn
+= Nguyên nhân ngoài TMH.
+% Bệnh nhân khạc ra máu, phim phổi có hang, ho kéo dài.
+? Nghĩ đến?
++ Lao phổi
+- Dãn tĩnh mạch đáy lưỡi
+- Viêm xoang
+- Chảy máu mũi sau
+= Khạc máu không do TMH.
+% Bệnh nhân "khạc ra máu", khám thấy máu chảy từ cửa mũi sau xuống họng.
+? Nguồn máu?
++ Chảy máu mũi sau (bệnh TMH)
+- Lao phổi
+- K phổi
+- Dãn phế quản
+= Phân biệt khạc máu.
+% Bệnh nhân đau họng kéo dài, ợ nóng, nặng hơn khi nằm sau ăn; họng không viêm rõ.
+? Nghĩ đến?
++ Trào ngược dạ dày thực quản (GERD)
+- Viêm amidan cấp
+- Bạch hầu
+- Viêm tai giữa
+= Đau họng không do TMH.
+% Bệnh nhân đau họng một bên khi nuốt, xoay cổ; sờ hố amidan thấy mỏm xương cứng.
+? Nghĩ đến?
++ Dài mỏm trâm
+- Viêm amidan
+- Viêm xoang
+- Herpes
+= Đau họng không do bệnh TMH thông thường.
+% Bệnh nhân nhức đầu, sốt cao, cứng gáy, dấu màng não dương tính.
+? Hướng nghĩ?
++ Viêm màng não (có thể biến chứng từ xoang, tai)
+- Gai vách ngăn đơn thuần
+- Điểm tiếp xúc
+- Viêm họng
+= Nhức đầu không phải bệnh TMH, nhưng có thể là biến chứng của TMH.
+% Bệnh nhân xơ gan nôn ra máu, đến khám họng.
+? Nguồn máu nghĩ đến?
++ Vỡ dãn tĩnh mạch thực quản
+- Viêm amidan
+- Chảy máu mũi trước
+- U máu lưỡi
+= Biểu hiện ở họng nhưng do xơ gan.
+% Bệnh nhân HIV, họng có mảng trắng, nuốt đau.
+? Nghĩ đến?
++ Nấm họng – thực quản
+- Bạch hầu
+- Herpangina
+- Vincent
+= Nhiễm HIV: nấm vùng TMH, Kaposi.
+% Bệnh nhân HIV có mảng tím đỏ ở khẩu cái.
+? Nghĩ đến?
++ Sarcome Kaposi
+- U máu bẩm sinh
+- Bầm do chấn thương
+- Ban xuất huyết
+= HIV và Kaposi.
+% Bệnh nhân viêm xoang polyp kèm dãn phế quản, không đảo phủ tạng.
+? Hội chứng?
++ Hội chứng Kuhn
+- Hội chứng Kartagener
+- Hội chứng Costen
+- Hội chứng Franchesti
+= Kuhn: viêm xoang polyp + dãn phế quản.
+% Trẻ viêm xoang polyp, dãn phế quản, tim nằm bên phải.
+? Hội chứng?
++ Hội chứng Kartagener
+- Hội chứng Kuhn
+- Hội chứng Costen
+- Hội chứng Horton
+= Kartagener có đảo phủ tạng.
+% Bệnh nhân đau khớp thái dương hàm, ù tai, nhức đầu, lệch khớp cắn.
+? Hội chứng?
++ Hội chứng Costen
+- Hội chứng Kuhn
+- Hội chứng Kartagener
+- Bệnh Horton
+= RHM liên quan TMH.
+% Bệnh nhân viêm xoang hàm một bên, khám có răng hàm trên sâu sát đáy xoang.
+? Nguồn gốc viêm xoang?
++ Do răng (sâu răng, u nang răng)
+- Do dị ứng
+- Do lao
+- Do giang mai
+= Sâu răng, u nang răng → viêm xoang.
+% Trẻ viêm xoang cấp, sưng nề quanh mắt, mắt đỏ, đau.
+? Biến chứng?
++ Áp xe quanh ổ mắt
+- Viêm tai giữa
+- Viêm họng
+- Chảy máu mũi
+= Viêm xoang và mắt.
+% Trẻ bị sởi, khó thở nặng kiểu thanh quản.
+? TMH có thể phải làm gì?
++ Mở khí quản
+- Cắt amidan
+- Nạo VA
+- Đặt ống thông khí tai
+= Khoa Nhiễm phối hợp TMH.
+% Bệnh nhân uốn ván, co thắt, khó thở nặng.
+? Vai trò BS TMH?
++ Mở khí quản
+- Nội soi mũi
+- Đo thính lực
+- Chọc xoang
+= Uốn ván, liệt hô hấp → mở khí quản.
+% Bệnh nhân lao phổi khàn tiếng kéo dài.
+? Soi thanh quản nhiều khả năng thấy?
++ Loét lao ở dây thanh
+- Hạt xơ dây thanh
+- Polyp dây thanh
+- Bình thường
+= Lao thanh quản phản ánh lao phổi.
+% Công nhân máy dệt nhiều năm nghe kém hai tai.
+? Nghĩ đến?
++ Điếc nghề nghiệp do tiếng ồn > 100 dB
+- Viêm tai giữa
+- Điếc bẩm sinh
+- Ráy tai
+= Vệ sinh công nghiệp.
+% Thợ lặn đau tai, chóng mặt sau khi lên nhanh.
+? Nguyên nhân?
++ Thay đổi áp lực lớn, đột ngột
+- Viêm họng
+- Dị ứng
+- Tiếng ồn
+= Áp lực hại tai.
+% Trẻ sinh ra có rò khí – thực quản.
+? Mức độ?
++ Dị dạng nguy hiểm tính mạng
+- Không nguy hiểm
+- Tự khỏi
+- Chỉ ảnh hưởng thẩm mỹ
+= Sản khoa: rò khí – thực quản nguy hiểm.
+% Trẻ sơ sinh viêm mũi mủ kèm viêm mắt mủ, mẹ nhiễm lậu.
+? Chẩn đoán?
++ Viêm mũi lậu
+- Viêm mũi dị ứng
+- Viêm VA
+- Bạch hầu mũi
+= Lây lúc sinh qua âm đạo mẹ.
+% Trẻ nhỏ viêm tai giữa chảy mủ, chàm ở mặt.
+? Xử trí chàm?
++ Điều trị khỏi chảy mủ tai thì chàm khỏi
+- Chỉ bôi corticoid
+- Cắt amidan
+- Kháng nấm
+= Chàm khỏi khi hết mủ tai.
+% Bệnh nhân phong, tổn thương vành tai và tháp mũi.
+? Chẩn đoán vi khuẩn?
++ Lấy chất nhầy mũi, nhuộm, soi kính hiển vi
+- Cấy máu
+- Monospot
+- Đo thính lực
+= Bệnh phong: vi khuẩn Hansen.
+% Trẻ điếc bẩm sinh, mẹ giang mai không điều trị.
+? Cơ chế?
++ Giang mai tấn công tai trong → viêm thần kinh mê nhĩ
+- Viêm tai giữa
+- Ráy tai
+- Thủng nhĩ
+= Giang mai bẩm sinh gây điếc trẻ em.
+% Người lớn tuổi đau thái dương, da đỏ bóng nóng, đè động mạch thái dương thì đau.
+? Bệnh?
++ Bệnh Horton (viêm ĐM thái dương nông)
+- Đau dây V
+- Viêm xoang trán
+- Viêm tai giữa
+= Horton, nặng có thể mù.
+% Bệnh nhân đau má từng cơn rất ngắn như điện giật khi ăn, nói.
+? Nghĩ đến?
++ Đau dây V
+- Viêm xoang hàm
+- Horton
+- Đau răng
+= Đau dây V.
+@vd
+% Bệnh nhân đau dây V, khám có viêm xoang hàm mủ cùng bên.
+? Chuyên khoa điều trị chính?
++ BS TMH (đau dây V thứ phát do xoang)
+- BS thần kinh
+- BS tâm thần
+- BS da liễu
+= Thứ phát do xoang → TMH; nguyên phát → thần kinh.
+% Bệnh nhân suy nhược: nhức đầu, mất ngủ, kém tập trung; CT thấy mờ xoang sàng sau, xoang bướm.
+? Hướng xử trí?
++ Điều trị viêm nhóm xoang sau, triệu chứng sẽ hết
+- Chỉ dùng thuốc ngủ
+- Chuyển tâm thần
+- Không cần điều trị
+= Viêm nhóm xoang sau gây suy nhược.
+% Bệnh nhân khó nuốt, nuốt sặc, liệt màn hầu, tự đến khám TMH; có tiền sử tai biến.
+? Nhận định?
++ Bệnh thần kinh (liệt IX, X, XI, liệt hành não) biểu hiện ở họng
+- Viêm amidan
+- Dị vật thực quản
+- Viêm họng mạn
+= Liệt hành não thật hoặc giả.
+% Bệnh nhân ho khạc như lao, nhưng BK đàm âm, IDR âm, phim phổi bình thường.
+? Chẩn đoán và cận lâm sàng?
++ Lao phổi giả do viêm xoang mạn; chụp Blondeau, Hirtz
+- Lao phổi thật; điều trị lao
+- K phổi; sinh thiết phổi
+- Hen; xịt thuốc
+= Lao phổi giả, thường xoang sàng.
+% Bệnh nhân ho, khạc ra BK nhưng phim phổi bình thường.
+? Cần làm gì?
++ Soi phế quản, sinh thiết vùng loét
+- Cho về
+- Chụp xoang
+- Đo thính lực
+= Lao phế quản.
+% Bệnh nhân khạc máu, nghi dãn phế quản thể khô, phim thường khó thấy.
+? Cận lâm sàng?
++ Soi phế quản, chụp phế quản có cản quang
+- Chụp Blondeau
+- Đo nhĩ lượng
+- Monospot
+= Dãn phế quản thể khô.
+% Bệnh nhân chóng mặt, nghe kém một bên tiến triển, ù tai.
+? Cần loại trừ?
++ U dây VIII
+- Viêm họng
+- Viêm amidan
+- Gai vách ngăn
+= Chóng mặt có thể do thần kinh.
+% Bệnh nhân lo âu nghĩ mình ung thư họng, khám nội soi bình thường nhiều lần.
+? Nhận định?
++ Hoang tưởng bệnh, cần phối hợp tâm thần
+- Ung thư họng
+- Viêm họng mạn cần kháng sinh
+- Lao họng
+= Tâm thần liên quan TMH.
+% Cô gái mất tiếng đột ngột sau xúc động mạnh, dây thanh không tổn thương.
+? Nghĩ đến?
++ Mất tiếng do tâm lý (xúc động)
+- Ung thư thanh quản
+- Liệt dây thanh do u
+- Lao thanh quản
+= Xúc động mạnh → mất tiếng, câm.
+% Bệnh nhân viêm tai xương chũm hồi viêm, sốt, cứng gáy.
+? Hướng xử trí?
++ TMH phối hợp khoa Nhiễm: điều trị viêm màng não và giải quyết ổ tai
+- Chỉ nhỏ thuốc tai
+- Cho về
+- Chỉ hạ sốt
+= Phối hợp TMH – Nhiễm.
+% Bệnh nhân áp xe não do viêm tai.
+? Ai chẩn đoán và mổ ổ nguyên phát?
++ BS TMH; nhờ ngoại thần kinh khi có bệnh thần kinh trung ương kèm
+- Chỉ nội thần kinh
+- Chỉ da liễu
+- Không cần mổ
+= Áp xe não do tai, xoang.
+% Bệnh nhân bóng nước ở da, niêm mạc miệng, họng, mắt.
+? Nghĩ đến?
++ Pemphigus
+- Herpangina
+- Zona
+- Bạch hầu
+= Da liễu liên quan TMH.
+% Bệnh nhân viêm xoang cấp, sốt cao, mắt lồi, sụp mi hai bên.
+? Biến chứng nặng?
++ Viêm tắc xoang tĩnh mạch hang
+- Viêm kết mạc
+- Lẹo mắt
+- Viêm họng
+= Viêm xoang và mắt.
+% Bệnh nhân dị ứng mũi kèm thở rít, khò khè về đêm.
+? Bệnh đi kèm cần lưu ý?
++ Hen phế quản
+- Viêm tai giữa
+- Lao phổi
+- Xơ gan
+= Dị ứng: hen, mày đay, chàm, phù Quincke.
+% Bệnh nhân sưng môi, lưỡi, thanh môn đột ngột sau ăn hải sản.
+? Nguy cơ?
++ Phù Quincke gây tắc đường thở
+- Viêm amidan
+- Herpes
+- Viêm xoang
+= Dị ứng biểu hiện TMH.
+@nc
+% Bệnh nhân chảy máu mũi tái phát, kèm vàng da, cổ trướng, tiểu cầu thấp.
+? Hướng xử trí đúng?
++ Cầm máu tại chỗ và điều trị bệnh nền (bệnh gan, rối loạn đông máu)
+- Chỉ nhét bấc lặp lại
+- Đốt điện nhiều lần, không cần xét nghiệm
+- Mổ thắt động mạch ngay
+= Chảy máu mũi do nguyên nhân toàn thân.
+% Bệnh nhân nhức đầu kéo dài, BS TMH thấy gai vách ngăn nhỏ, nhưng có dấu thần kinh khu trú.
+? Ưu tiên?
++ Chụp hình ảnh sọ não loại trừ khối choán chỗ
+- Mổ gai vách ngăn ngay
+- Chỉ giảm đau
+- Cho về
+= Nhức đầu: u, tụ máu.
+% Thanh niên ho mạn tính, khạc mủ nhiều; xoang sàng mờ, phim phổi dãn phế quản, tim bên phải.
+? Chẩn đoán và ý nghĩa?
++ Kartagener; cần phối hợp hô hấp – TMH điều trị cả xoang và phế quản
+- Lao phổi; điều trị lao
+- Viêm xoang đơn thuần
+- Hen
+= Hội chứng xoang – phế quản.
+% Công nhân nghiền đá nghe kém, viêm mũi họng mạn.
+? Biện pháp dự phòng ưu tiên?
++ Giảm ồn, bảo hộ tai, khẩu trang, xử lý bụi tại nguồn
+- Kháng sinh dự phòng
+- Cắt amidan
+- Chỉ đo thính lực khi điếc nặng
+= Vệ sinh công nghiệp.
+% Trẻ viêm tai giữa sau sởi, đồng thời khó thở thanh quản.
+? Ưu tiên xử trí?
++ Bảo đảm đường thở (mở khí quản nếu cần), rồi điều trị tai
+- Trích nhĩ trước
+- Đo thính lực trước
+- Chụp phim tai trước
+= Khó thở ưu tiên.
+% Bệnh nhân lớn tuổi đau thái dương, nhìn mờ thoáng qua.
+? Vì sao cần chẩn đoán nhanh?
++ Bệnh Horton nặng có thể gây mù
+- Không nguy hiểm
+- Chỉ gây đau
+- Tự khỏi
+= Horton.
+% Hai bệnh nhân đau họng: A hốc amidan có mủ, sốt; B họng sạch, ợ chua, ho đêm.
+? Hướng đúng?
++ A: viêm amidan; B: nghĩ GERD, phối hợp tiêu hóa
+- Cả hai dùng kháng sinh
+- A: GERD; B: viêm amidan
+- Cả hai cắt amidan
+= Tránh để bệnh nhân đi khoa này sang khoa khác.
+% Bệnh nhân lao phổi đang điều trị, khàn tiếng giảm dần theo tiến triển lao phổi.
+? Nhận định?
++ Lao thanh quản diễn biến song song lao phổi
+- Ung thư thanh quản chắc chắn
+- Do tâm lý
+- Không liên quan
+= Lao thanh quản phản ánh lao phổi.
+% Bệnh nhân suy nhược thần kinh, đã dùng thuốc an thần lâu không đỡ.
+? Bài học liên chuyên khoa?
++ Khám TMH tìm viêm xoang sau trước khi kết luận nguyên nhân tâm lý
+- Tăng liều an thần
+- Chuyển tâm thần nội trú
+- Không cần khám thêm
+= Điều trị tận gốc.
+% Ý nghĩa của việc học liên quan TMH – các chuyên khoa.
+? Đúng nhất?
++ Chẩn đoán đúng, điều trị tận gốc, nhanh, ít tốn kém, tránh chuyển khoa vòng vèo
+- Để TMH điều trị mọi bệnh
+- Để không cần chuyên khoa khác
+- Chỉ để thi
+= Đại cương bài.

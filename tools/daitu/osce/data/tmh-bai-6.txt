@@ -1,0 +1,353 @@
+@cb
+% Nam 30 tuổi đi xe máy vướng dây phơi ngang cổ, khàn tiếng, đau cổ, nuốt đau; khám cổ trầy, bầm.
+? Cơ chế chấn thương?
++ Chấn thương kín thanh quản kiểu "dây phơi" (clothesline)
+- Chấn thương hở do dao
+- Chấn thương trong do đặt nội khí quản
+- Bỏng hóa chất
+= Clothesline là chấn thương ngoài, kín.
+% Bệnh nhân chấn thương kín thanh quản, lúc vào khó thở nhẹ.
+? Lời dặn theo dõi quan trọng?
++ Khó thở có thể xuất hiện muộn sau nhiều giờ, cần theo dõi sát
+- Không bao giờ khó thở thêm
+- Cho về ngay
+- Chỉ cần uống giảm đau
+= Chấn thương kín: khó thở có thể đến muộn.
+% Chấn thương kín vùng cổ.
+? Dấu hiệu gợi ý tổn thương thanh quản quan trọng?
++ Khàn tiếng
+- Chảy máu mũi
+- Đau tai
+- Ù tai
+= Khàn tiếng là dấu hiệu gợi ý quan trọng.
+% Chấn thương cổ, sờ thấy lép bép dưới da.
+? Dấu hiệu gì?
++ Tràn khí dưới da
+- Phù nề đơn thuần
+- Tụ máu
+- Hạch cổ
+= Tràn khí dưới da gợi ý tổn thương đường thở.
+% Học sinh hỏi vị trí thanh quản.
+? Đáp án?
++ C4 đến C6
+- C1 đến C2
+- C7 đến T2
+- Ngang xương móng
+= Thanh quản C4–C6.
+% Khó thở thanh quản.
+? Đặc điểm?
++ Khó thở chậm, thì hít vào, rít thì thở vào, co lõm hõm ức
+- Khó thở nhanh thì thở ra, khò khè
+- Không co kéo
+- Chỉ ho khan
+= Khó thở thanh quản.
+% Trẻ nhỏ giai đoạn cuối khó thở thanh quản.
+? Đặc điểm khác người lớn?
++ Khó thở nhanh, cả hai thì
+- Khó thở chậm thì hít vào
+- Không khó thở
+- Chỉ khàn tiếng
+= Lưu ý trẻ nhỏ.
+% Bệnh nhân đa chấn thương có chấn thương thanh quản.
+? Ưu tiên đầu tiên?
++ Thiết lập đường thở, hồi sức, kiểm soát chảy máu, cố định cột sống cổ
+- Chụp CT ngay
+- Nội soi thực quản
+- Khâu vết thương da
+= Thứ tự cấp cứu đa chấn thương.
+% Người lớn chấn thương thanh quản dọa tắc đường thở.
+? Cách đảm bảo đường thở?
++ Mở khí quản dưới gây tê tại chỗ hoặc đặt ống qua nội soi phế quản ống cứng
+- Đặt nội khí quản mù bởi người ít kinh nghiệm
+- Chờ đến khi tím tái
+- Thở oxy mũi
+= Người lớn: mở khí quản dưới gây tê.
+% Trẻ em chấn thương thanh quản cần đường thở.
+? Cách làm?
++ Đặt ống qua nội soi phế quản ống cứng rồi mở khí quản
+- Mở khí quản dưới gây tê ngay
+- Đặt mask
+- Không can thiệp
+= Trẻ em.
+% Chấn thương thanh quản, đường thở ổn.
+? Thăm khám ban đầu?
++ Nội soi mũi ống mềm
+- Nội soi thực quản ống cứng ngay
+- Mở khí quản dự phòng
+- Không cần khám
+= Đường thở ổn → nội soi ống mềm.
+% Chấn thương cổ, chưa loại trừ chấn thương tủy cổ.
+? Nội soi nào phải hoãn?
++ Nội soi thực quản ống cứng
+- Nội soi mũi ống mềm
+- Soi thanh quản gián tiếp
+- Khám cổ
+= Ống cứng chỉ sau khi loại trừ chấn thương tủy cổ.
+% Chấn thương thanh quản nhóm I (tụ máu, rách nhỏ, không gãy).
+? Điều trị?
++ Bảo tồn: nghỉ nói, steroid, nằm đầu cao, khí ẩm, kháng sinh, chống trào ngược
+- Mở sụn giáp
+- Đặt stent
+- Nối tận – tận
+= Nhóm I, II bảo tồn.
+% Toa bảo tồn chấn thương thanh quản nhóm II.
+? Thành phần đúng?
++ Corticoid toàn thân, kháng sinh, thuốc chống trào ngược, khí dung ẩm
+- Chỉ thuốc ho
+- Thuốc co mạch mũi
+- Kháng virus
+= Bảo tồn theo bài.
+% Phân loại Schaefer – Fuhrman nhóm V.
+? Tổn thương?
++ Đứt rời hoàn toàn thanh – khí quản
+- Tụ máu nhỏ
+- Gãy không di lệch
+- Phù nề nhẹ
+= Nhóm V.
+% Bé uống nhầm hóa chất ăn mòn (kiềm), khó nuốt, đau họng, khó nói.
+? Thời gian theo dõi đường thở tối thiểu?
++ Ít nhất 24 giờ đầu
+- 1 giờ
+- Không cần
+- 1 tuần mới bắt đầu
+= Bỏng nhiệt, hóa chất: theo dõi sát ≥ 24 giờ.
+% Bỏng thanh quản do hóa chất.
+? Di chứng lâu dài cần lưu ý?
++ Sẹo hẹp đường thở kéo dài nhiều năm
+- Điếc
+- Mù
+- Liệt mặt
+= Chít hẹp kéo dài 16–25 năm.
+% Chấn thương cổ hở do dao, có tổn thương mạch nghi ngờ vùng Zone I.
+? Cận lâm sàng tiêu chuẩn vàng đánh giá mạch?
++ Chụp mạch đồ
+- Siêu âm tim
+- X-quang ngực đơn thuần
+- Nội soi mũi
+= Chụp mạch đồ nhạy, đặc hiệu > 90%.
+% Chấn thương thanh quản, X-quang cổ thấy khí quanh khí quản.
+? Ý nghĩa?
++ Dấu đầu tiên gợi ý tràn khí do tổn thương đường thở
+- Bình thường
+- Viêm phổi
+- Do máy chụp
+= X-quang gợi ý tràn khí.
+% Bệnh nhân sau đặt nội khí quản kéo dài, khó thở tăng dần sau rút ống.
+? Nghĩ đến?
++ Chấn thương trong do đặt nội khí quản gây sẹo hẹp
+- Hen
+- Viêm phổi
+- Dị ứng thuốc
+= Chấn thương do thầy thuốc.
+% Bác sĩ hỏi chấn thương thanh quản nguy hiểm thế nào.
+? Đúng?
++ Tử vong cao, chỉ sau chấn thương sọ não
+- Không nguy hiểm
+- Luôn tự khỏi
+- Chỉ ảnh hưởng giọng
+= Đặt vấn đề bài.
+% Giới hạn của thanh quản.
+? Đúng?
++ Trên: bờ trên sụn giáp; dưới: bờ dưới sụn nhẫn
+- Trên: xương móng; dưới: khí quản ngực
+- Trên: lưỡi gà; dưới: C7
+- Trên: amidan; dưới: sụn giáp
+= Giải phẫu.
+% Bệnh nhân chấn thương thanh quản kèm chấn thương khác.
+? Tổn thương phối hợp hay gặp?
++ Vết thương cổ hở, gãy xương hàm mặt, chấn thương nội sọ, gãy cột sống cổ
+- Gãy xương đùi
+- Thủng dạ dày
+- Gãy xương bàn chân
+= Tổn thương phối hợp theo ATLS.
+% Khám cổ sau chấn thương hở.
+? Lưu ý thời gian?
++ Khám cổ chỉ có giá trị trong những giờ đầu
+- Có giá trị mãi
+- Không cần khám cổ
+- Chỉ khám sau 1 tuần
+= Lâm sàng chấn thương hở.
+% Nữ bị bỏng hơi nóng trong hỏa hoạn, khàn tiếng, ho.
+? Nguy cơ?
++ Phù nề, co thắt thanh quản gây nghẹt thở
+- Không nguy cơ
+- Chỉ ho
+- Chỉ đau họng
+= Bỏng ngõ hô hấp.
+@vd
+% Nam 40 tuổi chấn thương thanh quản, nội soi bất thường, CT không chèn ép đường thở, khung sụn vững.
+? Hướng điều trị?
++ Bảo tồn, nội soi theo dõi
+- Mở sụn giáp và đặt stent ngay
+- Nối tận – tận
+- Mở khí quản bắt buộc
+= Phác đồ.
+% Chấn thương thanh quản, CT có chèn ép đường thở.
+? Xử trí?
++ Mở khí quản
+- Cho về
+- Chỉ corticoid
+- Nội soi dạ dày
+= Có chèn ép → mở khí quản.
+% Chấn thương: rách niêm mạc lớn, lộ sụn, gãy di lệch, dây thanh bất động.
+? Nhóm và xử trí?
++ Nhóm III; phẫu thuật nắn chỉnh cố định
+- Nhóm I; bảo tồn
+- Nhóm II; bảo tồn
+- Nhóm V; không cần mổ
+= Nhóm III: phẫu thuật.
+% Đứt sụn nhẫn – khí quản.
+? Phẫu thuật?
++ Cắt lọc, nối tận – tận
+- Đặt nội khí quản lâu dài
+- Chỉ khâu da
+- Mở sụn giáp
+= Đứt sụn nhẫn – khí quản.
+% Gãy sụn giáp vụn, mất biểu mô dây thanh hai bên đối xứng.
+? Cần đặt gì?
++ Stent thanh quản
+- Ống thông dạ dày
+- Ống thông khí tai
+- Không cần
+= Stent ngăn dải xơ mép trước.
+% Chấn thương lộ sụn, cần che phủ.
+? Mảnh ghép phù hợp nhất?
++ Niêm mạc (giống biểu mô thanh quản)
+- Da dày
+- Sụn sườn
+- Xương mào chậu
+= Niêm mạc phù hợp nhất.
+% Bệnh nhân treo cổ được cứu, khàn tiếng, nuốt đau.
+? Cơ chế tổn thương?
++ Lực ép thanh quản ngược về phía cột sống
+- Lực xoắn
+- Bỏng
+- Nhiễm trùng
+= Sinh bệnh học.
+% Nam 50 tuổi chấn thương cổ kín, sụn thanh quản vôi hóa.
+? Ảnh hưởng?
++ Sụn vôi hóa (sau 30 tuổi) dễ gãy hơn
+- Không ảnh hưởng
+- Khó bị chấn thương
+- Chỉ ở nữ
+= Vôi hóa sau 30 tuổi, nam > nữ.
+% Bệnh nhân hít khí clor, ho khan, khàn tiếng, khó thở, khạc đờm có mảnh hoại tử.
+? Xử trí?
++ Oxy, theo dõi đường thở sát, mở khí quản khi cần, chống sẹo hẹp
+- Cho về
+- Kháng sinh đơn thuần
+- Nội soi thực quản ngay
+= Bỏng hơi độc.
+% Bỏng do hóa chất đường tiêu hóa, bệnh nhân choáng.
+? Chống choáng?
++ Truyền dịch ngọt ưu trương
+- Không truyền dịch
+- Truyền máu thường quy
+- Cho ăn ngay
+= Chống choáng theo bài.
+% Chấn thương do đặt nội khí quản gây sẹo hẹp.
+? Hướng điều trị?
++ Cắt màng, khối xơ sẹo, chỉnh hình, ống nong, corticoid chống xơ
+- Không điều trị
+- Cắt amidan
+- Kháng virus
+= Chấn thương trong do đặt NKQ.
+% Bệnh nhân rối loạn phát âm muộn sau chấn thương thanh quản.
+? Nhận định?
++ Di chứng có thể muộn, khó hồi phục
+- Luôn hồi phục hoàn toàn
+- Không liên quan chấn thương
+- Do tâm lý
+= Biến chứng – di chứng.
+% Nội soi thanh quản sau chấn thương.
+? Chi tiết cần chú ý?
++ Vận động dây thanh, rung mép trước, sự thông thoáng đường thở
+- Màu răng
+- Lưỡi gà
+- Amidan
+= Nội soi thanh quản.
+% Bệnh nhân đa chấn thương nghi chấn thương thanh quản, bác sĩ ít kinh nghiệm muốn đặt nội khí quản.
+? Khuyến cáo?
++ Chỉ đặt khi người có kinh nghiệm và dùng ống nhỏ; ưu tiên mở khí quản dưới gây tê
+- Đặt ống to nhanh
+- Đặt nhiều lần đến khi được
+- Không cần đường thở
+= Nguy cơ làm nặng tổn thương.
+% Chấn thương thanh quản gây viêm tấy lan tỏa vùng cổ.
+? Biến chứng thứ phát nguy hiểm?
++ Viêm trung thất
+- Viêm tai giữa
+- Viêm xoang
+- Chảy máu mũi
+= Biến chứng thứ phát.
+@nc
+% Nữ 28 tuổi tai nạn, khàn tiếng, ấn đau thanh quản, mất gờ sụn giáp, nội soi rách niêm mạc nhỏ, gãy không di lệch, đường thở hẹp nhẹ.
+? Phân nhóm và hướng xử trí?
++ Nhóm II; bảo tồn có theo dõi sát, CT đánh giá khung sụn
+- Nhóm IV; mổ cấp
+- Nhóm V; nối tận – tận
+- Nhóm I; cho về
+= Nhóm II: phù nề, rách nhỏ không lộ sụn, gãy không di lệch.
+% Chấn thương rách niêm mạc nặng, tổn thương mép trước, ≥ 2 đường gãy, khung không vững.
+? Nhóm và điều trị?
++ Nhóm IV; phẫu thuật nắn chỉnh, cố định (ORIF), đặt stent
+- Nhóm II; bảo tồn
+- Nhóm I; nghỉ nói
+- Nhóm III; chỉ kháng sinh
+= Nhóm IV nặng hơn III.
+% Vết thương xuyên thấu cổ Zone III, chảy máu.
+? Ngoài chẩn đoán, chụp mạch đồ có vai trò?
++ Can thiệp thuyên tắc cầm máu
+- Không vai trò
+- Chỉ để xem xương
+- Đo thính lực
+= Chụp mạch dùng cả để thuyên tắc.
+% Bệnh nhân nghi chấn thương thanh quản, dọa tắc đường thở.
+? Trình tự đúng theo phác đồ?
++ Mở khí quản → CT → nội soi thanh quản, phế quản, thực quản
+- CT → nội soi → mở khí quản khi tím
+- Nội soi thực quản trước tiên
+- Cho về, hẹn khám
+= Phác đồ dọa tắc.
+% Nẹp vít tự tiêu dùng cố định sụn thanh quản.
+? Thời gian tiêu?
++ 1–2 năm
+- 1 tuần
+- 1 tháng
+- Không tiêu
+= Nẹp tự tiêu tiêu trong 1–2 năm.
+% Chấn thương thanh quản kín, ban đầu chỉ khàn nhẹ, 6 giờ sau khó thở tăng, rít.
+? Giải thích và xử trí?
++ Phù nề, tụ máu tiến triển; đảm bảo đường thở (mở khí quản)
+- Do lo lắng; trấn an
+- Do hen; xịt ventolin
+- Do dị ứng; kháng histamin
+= Khó thở muộn ở chấn thương kín.
+% Chấn thương trong do đặt NKQ kèm chấn thương khí quản.
+? Đặc điểm điều trị?
++ Phức tạp, kéo dài, dễ tái phát
+- Đơn giản, khỏi nhanh
+- Không cần điều trị
+- Chỉ nghỉ nói
+= Chấn thương do NKQ.
+% Bệnh nhân bỏng thanh quản do nuốt acid, sau 2 tháng khó thở.
+? Nguyên nhân và dự phòng?
++ Sẹo hẹp; dự phòng bằng stent nong thanh quản sớm
+- Hen; xịt thuốc
+- Viêm phổi; kháng sinh
+- Dị ứng; corticoid
+= Chống sẹo hẹp.
+% Hai bệnh nhân chấn thương: A hở cổ do dao, khó thở, tràn khí dưới da; B kín, khàn nhẹ, đường thở ổn.
+? Ưu tiên đúng?
++ A: đảm bảo đường thở ngay; B: nội soi ống mềm, theo dõi
+- A: chụp CT trước; B: mở khí quản
+- Cả hai cho về
+- Cả hai mổ mở ngay
+= Ưu tiên theo đường thở.
+% Nguyên tắc chung điều trị chấn thương thanh quản.
+? Mục tiêu?
++ Chẩn đoán sớm, phác đồ phù hợp, bảo tồn tối đa chức năng thanh quản
+- Cắt bỏ thanh quản
+- Chỉ cứu sống, không cần chức năng
+- Trì hoãn chẩn đoán
+= Nguyên tắc.

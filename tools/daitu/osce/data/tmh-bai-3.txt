@@ -1,0 +1,353 @@
+@cb
+% Nữ 25 tuổi sổ mũi, nghẹt mũi, đau họng 3 ngày sau dầm mưa, không sốt cao, đang đỡ dần.
+? Chẩn đoán theo EPOS?
++ Cảm thường (triệu chứng < 5 ngày hoặc đang cải thiện)
+- Viêm mũi xoang cấp do vi trùng
+- Viêm mũi xoang mạn
+- Viêm mũi xoang có biến chứng
+= EPOS: < 5 ngày hoặc cải thiện là cảm thường.
+% Nam 30 tuổi nghẹt mũi, chảy mũi đục 12 ngày sau cảm, chưa nặng lên, không sốt.
+? Chẩn đoán?
++ Viêm mũi xoang cấp sau siêu vi
+- Cảm thường
+- Viêm mũi xoang vi trùng chắc chắn
+- Viêm mũi xoang mạn
+= Kéo dài > 10 ngày hoặc nặng lên sau 5 ngày: VMX cấp sau siêu vi.
+% Bệnh nhân hỏi viêm mũi xoang cấp thường do gì.
+? Tác nhân chiếm tỷ lệ cao nhất?
++ Siêu vi, trong đó Rhinovirus chiếm khoảng một nửa
+- Vi khuẩn kỵ khí
+- Nấm
+- Tụ cầu vàng
+= Siêu vi là nguyên nhân tiên phát; vi trùng chỉ 0,5–2%.
+% VMX cấp do vi trùng được chẩn đoán.
+? Hai vi khuẩn thường gặp nhất?
++ S. pneumoniae và H. influenzae
+- S. aureus và Pseudomonas
+- E. coli và Klebsiella
+- Kỵ khí và nấm
+= S. pneumoniae 20–43%, H. influenzae 22–35%.
+% VMX cấp siêu vi, bệnh nhân đau mặt, nghẹt mũi nhiều.
+? Toa điều trị hỗ trợ phù hợp?
++ Rửa mũi nước muối ưu trương + steroid xịt mũi + paracetamol
+- Amoxicillin 10 ngày ngay
+- Steroid uống liều cao
+- Kháng nấm toàn thân
+= Siêu vi: điều trị hỗ trợ, tránh kháng sinh không cần thiết.
+% Bệnh nhân nghẹt mũi nhiều, muốn dùng thuốc co mạch xịt mũi.
+? Dặn dò đúng?
++ Không dùng quá 3 ngày
+- Dùng liên tục 1 tháng
+- Dùng 10 lần mỗi ngày
+- Không bao giờ được dùng
+= Co mạch không quá 3 ngày (nguy cơ viêm mũi do thuốc).
+% Bác sĩ kê kháng sinh cho VMX cấp vi trùng ở người lớn không dị ứng.
+? Lựa chọn đầu tay?
++ Amoxicillin
+- Ciprofloxacin
+- Vancomycin
+- Metronidazole đơn thuần
+= Amoxicillin đầu tay; nặng/nguy cơ: amoxicillin – clavulanate.
+% Bệnh nhân VMX cấp vi trùng, dị ứng penicillin.
+? Kháng sinh thay thế phù hợp?
++ Doxycycline hoặc fluoroquinolone hô hấp
+- Amoxicillin – clavulanate
+- Ampicillin
+- Penicillin V
+= Dị ứng penicillin: doxycycline, fluoroquinolone, hoặc clindamycin + cephalosporin III.
+% Bệnh nhân VMX cấp, bác sĩ hỏi có nên bắt đầu kháng sinh ngay khi > 10 ngày.
+? Theo hướng dẫn?
++ Có thể theo dõi chờ đợi; dùng khi không cải thiện sau 7 ngày hoặc nặng hơn
+- Bắt buộc dùng ngay ngày 1
+- Không bao giờ dùng kháng sinh
+- Dùng kháng sinh tĩnh mạch
+= Theo dõi chờ đợi kể cả khi ≥ 10 ngày.
+% Bệnh nhân VMX cấp vi trùng hỏi mục tiêu chính của điều trị.
+? Trả lời?
++ Giảm đau là mục tiêu chính, kèm steroid xịt, rửa mũi ưu trương
+- Kháng histamin là chính
+- Steroid toàn thân là chính
+- Guaifenesin là chính
+= Không khuyến khích kháng histamin, steroid toàn thân, guaifenesin.
+% Bé 3 tháng tuổi, mẹ hỏi chụp X-quang xoang hàm.
+? Nhận định?
++ Xoang hàm chưa thấy trên X-quang trước 4–5 tháng tuổi
+- Xoang hàm đã hoàn chỉnh
+- Không có xoang hàm ở trẻ
+- Chỉ xoang trán thấy được
+= Xoang hàm hình thành từ thai 3 tháng, chưa thấy X-quang trước 4–5 tháng.
+% Học sinh hỏi xoang nào hoàn thiện muộn với cấu trúc mê đạo.
+? Đáp án?
++ Xoang sàng, hoàn thiện 13–14 tuổi
+- Xoang hàm
+- Xoang trán
+- Xoang bướm
+= Xoang sàng cấu tạo phức tạp (mê đạo sàng).
+% Phẫu thuật viên tìm mốc tiếp cận các xoang khi nội soi.
+? Mốc quan trọng?
++ Cuốn mũi giữa
+- Cuốn mũi dưới
+- Vách ngăn
+- Lỗ vòi nhĩ
+= Cuốn mũi giữa là mốc giải phẫu để tiếp cận xoang.
+% Nam 35 tuổi nghẹt mũi, chảy mũi kéo dài 4 tháng, nội soi thấy polyp.
+? Chẩn đoán?
++ Viêm mũi xoang mạn có polyp
+- Cảm thường
+- VMX cấp sau siêu vi
+- Viêm mũi xoang cấp vi trùng
+= VMX mạn chia không polyp và có polyp.
+% VMX mạn có polyp, viêm eosinophil.
+? Thuốc đầu tiên?
++ Steroid xịt mũi (có thể phối hợp uống)
+- Kháng sinh 1 ngày
+- Thuốc co mạch kéo dài
+- Kháng nấm
+= Steroid là thuốc đầu tiên; uống + xịt giảm kích thước polyp.
+% VMX mạn, bác sĩ muốn dùng kháng sinh dài hạn có tác dụng kháng viêm.
+? Nhóm kháng sinh phù hợp?
++ Macrolide
+- Aminoglycoside
+- Penicillin G
+- Metronidazole
+= Macrolide: kháng viêm, điều hòa miễn dịch, giảm biofilm khi dùng kéo dài.
+% VMX mạn, đợt nhiễm trùng, bác sĩ kê kháng sinh.
+? Thời gian kháng sinh thường dùng?
++ 3–4 tuần
+- 1 ngày
+- 3 ngày
+- 1 năm
+= VMX mạn: kháng sinh 3–4 tuần (amoxicillin – clavulanate, clindamycin, TMP – SMX).
+% Bệnh nhân VMX mạn nghiện thuốc lá.
+? Lời khuyên dựa trên cơ chế?
++ Bỏ thuốc lá vì làm giảm quét lông chuyển, giảm tiết chloride
+- Hút thêm để thông mũi
+- Không liên quan
+- Chỉ cần đổi sang thuốc lá điện tử
+= Thuốc lá (kể cả thụ động) giảm quét lông chuyển.
+% VMX mạn nội khoa thất bại.
+? Phẫu thuật phổ biến nhất?
++ FESS (phẫu thuật nội soi chức năng mũi xoang)
+- Mở khí quản
+- Khoét chũm
+- Cắt amidan
+= FESS phổ biến nhất.
+% Bệnh nhân VMX mạn muốn rửa mũi đúng.
+? Dung dịch phù hợp?
++ Nước muối ưu trương 3–5%
+- Nước cất
+- Cồn 70 độ
+- Nước oxy già
+= Nước muối ưu trương kháng viêm, loãng nhầy, cải thiện quét lông chuyển.
+% Bệnh nhân VMX mạn kèm viêm mũi dị ứng.
+? Thuốc bổ sung có ích?
++ Kháng histamin, ức chế leukotriene
+- Kháng sinh mãi mãi
+- Thuốc co mạch hằng ngày
+- Thuốc ngủ
+= Kháng histamin khi kèm dị ứng; ức chế leukotriene giảm triệu chứng và polyp.
+% Bệnh nhân hỏi xoang có chức năng gì.
+? Chức năng đúng?
++ Cộng hưởng âm, làm ẩm, sưởi ấm khí, làm nhẹ khối xương mặt
+- Tạo máu
+- Tiêu hóa
+- Nghe
+= Chức năng xoang.
+% Bệnh nhân viêm xoang hàm một bên, mủ hôi, có răng hàm trên sâu nặng.
+? Nguyên nhân cần nghĩ?
++ Viêm xoang do răng
+- Dị ứng
+- Siêu vi
+- Polyp mũi
+= Sâu răng, u nang răng gây viêm xoang (liên quan RHM).
+% Thông khí qua mũi trung bình.
+? Giá trị?
++ Khoảng 6 lít/phút
+- 60 lít/phút
+- 0,6 lít/phút
+- 600 lít/phút
+= Thở qua mũi là sinh lý nhất; thông khí trung bình 6 lít/phút.
+% Bệnh nhân mất ngửi sau cảm.
+? Tế bào khứu giác là loại tế bào gì?
++ Tế bào thần kinh hai cực
+- Tế bào biểu mô vảy
+- Tế bào cơ trơn
+- Tế bào mỡ
+= Tế bào khứu giác là tế bào thần kinh 2 cực ở vùng ngửi hẹp.
+@vd
+% Nữ 28 tuổi viêm mũi họng 6 ngày, đang đỡ thì sốt lại 38,8°C, đau nhức má phải dữ dội, chảy mũi mủ, CRP tăng.
+? Chẩn đoán và xử trí?
++ VMX cấp do vi trùng; amoxicillin, giảm đau, rửa mũi, steroid xịt
+- Cảm thường; chỉ nghỉ ngơi
+- VMX mạn; phẫu thuật ngay
+- Dị ứng; kháng histamin đơn thuần
+= ≥ 3 dấu (mủ, đau khu trú, sốt, CRP tăng, nặng lên lần hai): vi trùng.
+% Trẻ 7 tuổi VMX cấp, sưng phù quanh mắt trái, đỏ mi, sốt.
+? Xử trí?
++ Chuyển chuyên khoa ngay vì biến chứng ổ mắt
+- Kháng sinh uống, hẹn 2 tuần
+- Chườm nóng tại nhà
+- Thuốc nhỏ mắt kháng sinh đơn thuần
+= Phù quanh ổ mắt là dấu hiệu chuyển chuyên khoa ngay.
+% Bệnh nhân VMX cấp, nhức đầu dữ dội, cổ cứng, sốt cao.
+? Nghĩ đến?
++ Biến chứng nội sọ (viêm màng não), chuyển cấp cứu
+- Cảm thường
+- Đau đầu căng cơ
+- Dị ứng thuốc
+= Dấu màng não là dấu chuyển chuyên khoa ngay.
+% VMX cấp vi trùng, bệnh nhân có nguy cơ (đã dùng kháng sinh tháng trước).
+? Kháng sinh phù hợp?
++ Amoxicillin – clavulanate liều cao (2 g × 2 lần/ngày hoặc 90 mg/kg/ngày)
+- Amoxicillin liều thấp 3 ngày
+- Không kháng sinh
+- Penicillin G tiêm
+= Theo bài: amoxicillin – clavulanate 2 g × 2 lần/ngày hoặc 90 mg/kg/ngày.
+% Bệnh nhân VMX cấp đòi kháng histamin và steroid uống để nhanh khỏi.
+? Tư vấn đúng?
++ Không khuyến khích kháng histamin, steroid toàn thân trong VMX cấp vi trùng
+- Đồng ý cả hai
+- Chỉ steroid uống
+- Chỉ kháng histamin liều cao
+= Không khuyến khích kháng histamin, steroid toàn thân, guaifenesin.
+% Bệnh nhân VMX mạn kháng trị, nuôi cấy có Pseudomonas tạo biofilm.
+? Biện pháp hỗ trợ phá biofilm?
++ Rửa mũi với 1% baby shampoo 4 tuần, macrolide kéo dài
+- Thuốc co mạch 1 tháng
+- Kháng histamin
+- Uống nhiều nước đá
+= Baby shampoo 1% cải thiện SNOT-22; macrolide giảm biofilm.
+% Bệnh nhân VMX mạn, nhiễm cả kỵ khí và hiếu khí.
+? Kháng sinh hiệu quả cả hai?
++ Clindamycin hoặc TMP – SMX
+- Amoxicillin đơn thuần
+- Penicillin V
+- Gentamicin
+= Clindamycin và bactrim hiệu quả cả kỵ khí lẫn hiếu khí.
+% Bệnh nhân suy nhược thần kinh, đau đầu, mất ngủ, kém tập trung, phim thấy mờ xoang sau.
+? Nhận định?
++ Viêm nhóm xoang sau; điều trị xoang thì triệu chứng hết
+- Bệnh tâm thần thuần túy
+- U não chắc chắn
+- Thiếu máu
+= Suy nhược thần kinh thường do viêm nhóm xoang sau.
+% Nam 50 tuổi, viêm xoang mạn, phim phổi bình thường, BK đàm âm, IDR âm nhưng ho khạc kéo dài.
+? Chẩn đoán hợp lý?
++ Lao phổi giả do viêm xoang mạn
+- Lao phổi chắc chắn
+- Ung thư phổi
+- Dãn phế quản thể khô
+= Lao phổi giả: viêm xoang mạn (hay xoang sàng) giống lao.
+% VMX cấp siêu vi, bệnh nhân hỏi có cần kháng sinh.
+? Trả lời?
++ Không, ưu tiên điều trị hỗ trợ và kiểm soát triệu chứng
+- Có, kháng sinh 14 ngày
+- Có, kháng sinh tĩnh mạch
+- Có, 2 loại kháng sinh
+= Hội TMH Hoa Kỳ 2020: tránh kháng sinh không cần thiết.
+% Phẫu thuật FESS, bệnh nhân hỏi mục tiêu.
+? Mục tiêu đúng?
++ Cải thiện thông khí xoang, phục hồi niêm mạc lông chuyển, hạn chế tổn thương niêm mạc
+- Lấy bỏ toàn bộ niêm mạc xoang
+- Đóng kín lỗ thông xoang
+- Cắt bỏ cuốn mũi giữa thường quy
+= Mục tiêu FESS: chức năng, bảo tồn niêm mạc.
+% Bệnh nhân VMX cấp, nhìn đôi, lệch nhãn cầu.
+? Xử trí?
++ Chuyển chuyên khoa ngay
+- Theo dõi tại nhà
+- Kháng histamin
+- Nhỏ mắt
+= Lệch nhãn cầu, nhìn đôi: chuyển ngay.
+% Bệnh nhân VMX mạn, steroid xịt không đủ, polyp lớn.
+? Phối hợp nào giảm kích thước polyp?
++ Steroid uống ngắn ngày + xịt
+- Kháng sinh 1 ngày
+- Co mạch kéo dài
+- Kháng nấm bôi
+= Phối hợp uống + xịt giảm kích thước polyp.
+% Bệnh nhân VMX cấp vi trùng ở trẻ 20 kg.
+? Liều amoxicillin – clavulanate liều cao?
++ 90 mg/kg/ngày ≈ 1.800 mg/ngày chia 2 lần
+- 9 mg/kg/ngày
+- 900 mg/kg/ngày
+- 1 viên duy nhất
+= 90 mg/kg/ngày theo bài.
+% Bệnh nhân nghi VMX do nấm, viêm mạn kháng trị.
+? Giả thuyết bệnh sinh nào liên quan VMX mạn?
++ Nấm, hàng rào miễn dịch, leukotriene, superantigen
+- Chỉ do siêu vi
+- Chỉ do dị ứng
+- Chỉ do chấn thương
+= Các giả thuyết bệnh sinh VMXM.
+@nc
+% Nữ 40 tuổi VMX mạn có polyp, hen, phản ứng với aspirin.
+? Thuốc có lợi đặc biệt?
++ Ức chế leukotriene kèm steroid
+- Aspirin liều cao
+- NSAID thường xuyên
+- Co mạch kéo dài
+= Ức chế leukotriene giảm triệu chứng và polyp; tránh NSAID ở người nhạy cảm.
+% VMX cấp vi trùng, không cải thiện sau 7 ngày amoxicillin.
+? Bước tiếp?
++ Đánh giá lại, đổi amoxicillin – clavulanate hoặc kháng sinh thay thế
+- Tiếp tục amoxicillin 1 tháng
+- Ngưng mọi thuốc
+- Thêm kháng histamin
+= Thất bại điều trị: đánh giá lại và đổi kháng sinh.
+% Bệnh nhân VMX mạn hỏi vì sao kháng sinh thông thường hay thất bại.
+? Giải thích đúng?
++ Biofilm tăng đề kháng kháng sinh > 1000 lần
+- Do vi khuẩn không có
+- Do kháng sinh hết hạn
+- Do bệnh nhân uống nước
+= Biofilm chiếm ~1% nhưng tăng đề kháng rất mạnh.
+% VMX cấp kèm sưng vùng trán, đau đầu dữ dội.
+? Nguy cơ?
++ Viêm xương trán, áp xe dưới màng xương, biến chứng nội sọ
+- Chỉ cảm thường
+- Đau răng
+- Viêm tai giữa
+= Sưng trán, đau đầu dữ dội là dấu cảnh báo.
+% Bệnh nhân hút thuốc lá thụ động, VMX mạn tái phát sau FESS.
+? Can thiệp quan trọng sau mổ?
++ Loại bỏ khói thuốc, rửa mũi, steroid xịt duy trì
+- Ngừng mọi thuốc sau mổ
+- Chỉ dùng kháng sinh
+- Mổ lại ngay
+= Yếu tố môi trường (thuốc lá) và chăm sóc sau mổ.
+% Bác sĩ phân biệt cảm thường và VMX cấp sau siêu vi.
+? Tiêu chí thời gian EPOS đúng?
++ < 5 ngày hoặc cải thiện: cảm; > 10 ngày hoặc nặng lên sau 5 ngày: sau siêu vi
+- < 10 ngày: sau siêu vi
+- > 3 tháng: cảm
+- Bất kỳ: vi trùng
+= Tiêu chí EPOS.
+% VMX mạn dùng macrolide kéo dài.
+? Cơ chế có lợi ngoài diệt khuẩn?
++ Kháng viêm, điều hòa miễn dịch, giảm biofilm
+- Co mạch
+- Kháng histamin
+- Tê niêm mạc
+= Macrolide kéo dài.
+% Bệnh nhân VMX mạn, nghẹt mũi dù đường thở thông.
+? Yếu tố ký chủ giải thích?
++ Đầu mút thần kinh V cảm nhận dòng khí
+- Thiếu vitamin C
+- Giảm thính lực
+- Tăng huyết áp
+= Thần kinh V cảm nhận dòng khí liên quan cảm giác nghẹt.
+% VMX cấp vi trùng ở người lớn, chọn giữa amoxicillin và amoxicillin – clavulanate.
+? Khi nào chọn amoxicillin – clavulanate?
++ Bệnh nặng, nguy cơ kháng thuốc, thất bại amoxicillin
+- Luôn luôn
+- Không bao giờ
+- Khi dị ứng penicillin
+= Lựa chọn theo mức độ và nguy cơ.
+% Bệnh nhân giảm thị lực đột ngột khi VMX sàng – bướm.
+? Xử trí đúng?
++ Cấp cứu, CT, kháng sinh tĩnh mạch, hội chẩn mắt
+- Kháng sinh uống tại nhà
+- Thuốc nhỏ mắt
+- Rửa mũi đơn thuần
+= Giảm thị lực là biến chứng nặng, chuyển ngay.

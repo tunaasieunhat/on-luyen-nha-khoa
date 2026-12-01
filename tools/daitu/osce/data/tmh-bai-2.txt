@@ -1,0 +1,367 @@
+@cb
+% Nam 9 tuổi, chảy máu mũi trái lượng ít, tự cầm, tái diễn nhiều lần về đêm; hay ngoáy mũi. Khám thấy mạch máu giãn ở vùng trước dưới vách ngăn.
+? Vị trí chảy máu nghĩ đến nhiều nhất?
++ Điểm mạch Kisselbach (vùng Little)
+- Đám rối Woodruff
+- Động mạch sàng sau
+- Động mạch bướm khẩu cái
+= Trẻ em chảy máu mũi trước, tái diễn, lượng ít: điểm mạch Kisselbach ở trước dưới vách ngăn.
+% Trẻ 8 tuổi đang chảy máu mũi một bên, máu nhỏ giọt ra cửa mũi trước, tỉnh, sinh hiệu ổn.
+? Động tác xử trí đầu tiên tại chỗ?
++ Bóp chặt hai cánh mũi (nghiệm pháp Hippocrate), cúi đầu ra trước
+- Ngửa đầu ra sau cho máu chảy xuống họng
+- Nhét meche mũi sau ngay
+- Chuyển ngay đi thắt động mạch
+= Ép điểm mạch bằng bóp chặt hai lỗ mũi là xử trí đầu tiên.
+% Nữ 15 tuổi chảy máu mũi tái diễn, lần nào cũng ít và tự cầm, không bệnh toàn thân, phòng ngủ dùng máy lạnh khô.
+? Loại chảy máu mũi này thuộc nhóm nào?
++ Nguyên phát (80–90%), thường do khô niêm mạc
+- Thứ phát do u ác vòm
+- Thứ phát do rối loạn đông máu
+- Thứ phát do tăng huyết áp
+= Chảy máu nguyên phát hay gặp ở trẻ, thanh thiếu niên, tự cầm, tái diễn, do khô niêm mạc.
+% Bác sĩ soi mũi trước thấy điểm chảy máu rõ ở vách ngăn bên phải, máu rỉ ít.
+? Phương pháp cầm máu phù hợp sau khi ép không hiệu quả?
++ Đốt nitrat bạc chấm đúng điểm chảy máu
+- Đốt nitrat bạc lan tỏa cả hai bên vách ngăn
+- Nhét meche mũi sau
+- Thắt động mạch hàm trong
+= Đốt hóa chất chỉ chấm đúng điểm, tránh đốt hai bên vì nguy cơ thủng vách ngăn.
+% Bệnh nhân vừa được đốt nitrat bạc điểm mạch vách ngăn.
+? Dặn dò, điều trị bổ sung hợp lý?
++ Bôi kem chlorhexidin – neomycin để ngừa tái phát, tránh ngoáy mũi
+- Đốt lại bên đối diện ngay hôm sau
+- Xì mũi mạnh mỗi ngày
+- Uống aspirin để dễ lành
+= Kem chlorhexidin – neomycin giúp ngừa tái phát và thúc đẩy lành.
+% Nam 50 tuổi chảy máu mũi nhiều, đốt điện không kiểm soát được, chảy từ phía trước.
+? Bước tiếp theo?
++ Nhét meche mũi trước (Merocel)
+- Thắt động mạch cảnh trong
+- Cho về nhà
+- Nhỏ thuốc co mạch và xuất viện
+= Đốt không kiểm soát, chảy nhiều: nhét meche mũi trước.
+% Kỹ thuật viên chuẩn bị đặt Merocel mũi trước.
+? Hướng đặt đúng của Merocel?
++ Nằm ngang, song song sàn khẩu cái cứng
+- Hướng thẳng lên trần mũi
+- Hướng chéo lên sọ
+- Đặt dọc theo sống mũi
+= Merocel đặt ngang, song song sàn khẩu cái cứng.
+% Bệnh nhân được nhét meche mũi trước.
+? Thời gian tối đa để meche và theo dõi?
++ Theo dõi sát 6 giờ đầu, để tối đa 48 giờ
+- Để 1 tuần
+- Không cần theo dõi
+- Rút sau 10 phút
+= Meche trước theo dõi 6 giờ đầu, lưu tối đa 48 giờ, rút chậm, nhẹ tay.
+% Bệnh nhân đang có meche mũi trước, nặng 20 kg (trẻ em).
+? Toa kháng sinh suốt thời gian còn meche?
++ Amoxicillin 50–100 mg/kg/ngày chia 3 lần (1.000–2.000 mg/ngày)
+- Không cần kháng sinh
+- Ciprofloxacin cho trẻ 20 kg
+- Gentamicin tiêm 1 tuần
+= Theo bài: amoxicillin 50–100 mg/kg/ngày chia 3 lần khi còn meche.
+% Rút meche mũi trước xong.
+? Việc cần làm ngay sau khi rút?
++ Kiểm tra thành sau họng xem còn chảy máu
+- Cho bệnh nhân về ngay
+- Xì mũi thật mạnh
+- Đặt lại meche mới
+= Rút xong kiểm tra thành sau họng để phát hiện chảy máu sau.
+% Bệnh nhân nam 55 tuổi đặt bóng hai van mũi sau.
+? Thời điểm tháo bóng và lý do?
++ Sau 24 giờ, để lâu gây viêm tai giữa
+- Sau 7 ngày, để cầm máu chắc
+- Sau 1 giờ
+- Không bao giờ tháo
+= Bóng mũi sau tháo sau 24 giờ; để lâu gây nhiễm khuẩn tai giữa.
+% Bệnh nhân hỏi vì sao mũi chảy máu nhiều vậy.
+? Mũi được cấp máu từ hệ nào?
++ Cả động mạch cảnh ngoài và cảnh trong
+- Chỉ động mạch cảnh ngoài
+- Chỉ động mạch cảnh trong
+- Chỉ động mạch đốt sống
+= Mũi nhận máu từ cảnh ngoài (hàm, mặt) và cảnh trong (sàng trước, sàng sau).
+% Nam 68 tuổi chảy máu mũi, nội soi thấy điểm chảy ở thành bên phía sau đuôi cuốn dưới.
+? Cấu trúc mạch máu liên quan?
++ Đám rối Woodruff
+- Điểm mạch Kisselbach
+- Động mạch môi trên
+- Động mạch khẩu cái lớn
+= Woodruff: đám rối tĩnh mạch thành bên, sau đuôi cuốn dưới.
+% Nữ 70 tuổi rung nhĩ dùng warfarin, chảy máu mũi tái diễn.
+? Nguyên nhân thứ phát cần nghĩ đến?
++ Thuốc chống đông (Coumadin)
+- Độ ẩm cao
+- Ngoáy mũi
+- Viêm tai giữa
+= Warfarin (Coumadin), NSAID, aspirin là nguyên nhân toàn thân của chảy máu mũi.
+% Thanh niên 16 tuổi chảy máu mũi một bên nhiều lần, nghẹt mũi tăng dần.
+? Bệnh lý TMH cần loại trừ?
++ U xơ vòm mũi họng
+- Viêm tai giữa
+- Viêm amidan
+- Viêm thanh quản
+= Nam thanh niên chảy máu mũi + nghẹt mũi tăng dần: nghĩ u xơ vòm mũi họng.
+% Bệnh nhân chảy máu mũi, cần xét nghiệm huyết học.
+? Bộ xét nghiệm cơ bản?
++ TS, tiểu cầu, TP, aPTT
+- Chỉ đường huyết
+- Chỉ men gan
+- Chỉ điện giải
+= Đánh giá cầm máu: TS, tiểu cầu, TP, aPTT.
+% Chảy máu mũi tái phát, soi mũi trước không thấy điểm chảy.
+? Thăm khám tiếp theo?
++ Nội soi mũi
+- Chụp X-quang ngực
+- Siêu âm bụng
+- Điện não đồ
+= Nội soi khi chảy cấp hoặc tái phát mà soi trước không thấy vị trí.
+% Nghi khối u mũi xoang gây chảy máu mũi.
+? Cận lâm sàng hình ảnh tìm nguyên nhân?
++ CT scan mũi xoang
+- Siêu âm tim
+- X-quang bàn tay
+- Đo thính lực
+= CT scan tìm nguyên nhân, nhất là khối u mũi xoang, chấn thương.
+% Bệnh nhân chấn thương mặt cách 2 tuần, nay chảy máu mũi ồ ạt từng đợt.
+? Cận lâm sàng cần nghĩ để tìm giả phình mạch?
++ Chụp mạch đồ
+- Đo nhãn áp
+- Nội soi dạ dày
+- Siêu âm tuyến giáp
+= Chụp mạch đồ phát hiện giả phình mạch do chấn thương, u mạch.
+% Mức độ chảy máu: chảy thành dòng đỏ tươi từ điểm mạch, kéo dài, toàn thân ít ảnh hưởng.
+? Xếp mức độ?
++ Trung bình
+- Nhẹ
+- Nặng
+- Không chảy máu
+= Trung bình: chảy thành dòng từ điểm mạch, kéo dài, toàn thân ít ảnh hưởng.
+% Chảy máu mũi nhỏ giọt, có xu hướng tự cầm.
+? Mức độ?
++ Nhẹ
+- Trung bình
+- Nặng
+- Nguy kịch
+= Nhẹ: ít, nhỏ giọt, tự cầm.
+% Bệnh nhân bệnh gan mạn, chảy máu mũi kéo dài.
+? Nhóm nguyên nhân?
++ Toàn thân (bệnh gan mật)
+- Tại chỗ do dị vật
+- Tại chỗ do lệch vách
+- Nguyên phát do khô niêm mạc
+= Bệnh gan mật là nguyên nhân toàn thân.
+% Bé 4 tuổi chảy máu mũi một bên kèm chảy mũi hôi một bên.
+? Nguyên nhân tại chỗ cần nghĩ?
++ Dị vật mũi
+- Tăng huyết áp
+- Bệnh gan
+- Thiếu vitamin K
+= Trẻ nhỏ chảy mũi hôi + máu một bên: dị vật mũi.
+% Thời điểm chảy máu mũi ở trẻ em.
+? Đặc điểm hay gặp?
++ Hay xảy ra ban đêm, nguyên phát, tái phát
+- Luôn do u ác
+- Luôn ồ ạt
+- Luôn ở phía sau
+= Trẻ em: chảy máu thường tái phát, nguyên phát, hay ban đêm.
+% Bệnh nhân hỏi vì sao chảy máu mũi người lớn khó cầm.
+? Giải thích?
++ Điểm mạch thường ở phía sau, nơi nối nhánh cảnh trong và cảnh ngoài
+- Do mũi người lớn không có mạch máu
+- Do người lớn không ngoáy mũi
+- Do điểm Little rộng hơn
+= Người lớn hay chảy máu phía sau trên vách ngăn, nối cảnh trong – cảnh ngoài.
+% Nhân viên y tế muốn đánh giá bệnh nhân chảy máu mũi cấp cứu.
+? Đánh giá ưu tiên trước khi tìm vị trí chảy?
++ Dấu sinh tồn, mức mất máu, đường thở
+- Chụp CT ngay
+- Hỏi tiền sử gia đình
+- Đo thính lực
+= Đánh giá toàn thân, dấu sinh tồn trước.
+@vd
+% Nam 62 tuổi, tăng huyết áp, chảy máu mũi ồ ạt chảy xuống họng 2 giờ, đã bóp mũi không cầm. Mạch 110 lần/phút, HA 170/100 mmHg.
+? Xử trí ban đầu phù hợp nhất?
++ Hồi sức, kiểm soát huyết áp, nhét meche mũi sau (bóng hai van)
+- Đốt nitrat bạc hai bên vách ngăn
+- Cho về theo dõi, chườm lạnh
+- Thắt động mạch cảnh trong ngay
+= Chảy máu mũi sau nặng: hồi sức + nhét meche sau; không thắt động mạch cảnh trong.
+% Bệnh nhân đã nhét meche trước nhưng máu vẫn chảy xuống họng.
+? Hướng xử trí?
++ Nhét meche mũi sau hoặc bóng hai van
+- Rút meche, cho về
+- Đốt nitrat bạc
+- Cho thuốc ngủ
+= Meche trước thất bại hoặc tổn thương sau trên: nhét meche sau.
+% Chảy máu mũi khó cầm, bác sĩ đặt meche.
+? Cách tăng hiệu quả khi lót?
++ Lót spongel (xốp tự tiêu) rồi nhét meche đè lên
+- Nhét bông khô không tẩm
+- Không cần lót
+- Lót bằng gạc tẩm cồn
+= Chảy khó cầm có thể lót spongel rồi nhét meche đè lên.
+% Bệnh nhân chảy máu từ động mạch bướm khẩu cái, thất bại với meche nhiều lần.
+? Phẫu thuật có tỷ lệ thành công cao nhất?
++ Thắt (clip) động mạch bướm – khẩu cái qua nội soi
+- Thắt động mạch cảnh trong
+- Ghép da vách ngăn
+- Chỉnh hình vách ngăn đơn thuần
+= Thắt động mạch bướm – khẩu cái thành công trên 95%.
+% Chảy máu phía trên cuốn mũi giữa, đốt và meche không cầm.
+? Động mạch cần thắt?
++ Động mạch sàng trước và sàng sau (đường ngoài)
+- Động mạch hàm trong
+- Động mạch mặt
+- Động mạch cảnh ngoài
+= Chảy phía trên cuốn giữa thuộc hệ sàng (cảnh trong).
+% Bệnh nhân giãn mao mạch xuất huyết di truyền, đã đốt hóa chất, điện, laser nhiều lần vẫn chảy máu.
+? Phương pháp phù hợp?
++ Ghép da vách ngăn
+- Thắt động mạch cảnh trong
+- Cắt amidan
+- Đặt ống thông khí tai
+= Giãn mao mạch xuất huyết di truyền: ghép da vách ngăn.
+% Bệnh nhân lệch vách ngăn nhiều, chảy máu sau mào vách, khó đặt meche.
+? Phẫu thuật hỗ trợ?
++ Chỉnh hình vách ngăn
+- Mở khí quản
+- Khoét chũm
+- Nạo V.A
+= Lệch vách cản trở cầm máu: chỉnh hình vách ngăn.
+% Bệnh nhân suy tim nặng, không thể gây mê, chảy máu mũi tái phát không cầm.
+? Lựa chọn can thiệp?
++ Thuyên tắc mạch qua chụp mạch
+- Thắt động mạch cảnh ngoài dưới gây mê
+- Phẫu thuật nội soi kéo dài
+- Không làm gì
+= Không gây mê được: thuyên tắc mạch, thành công 71–95%.
+% Bác sĩ trẻ định thắt động mạch cảnh trong để cầm máu mũi.
+? Nhận định?
++ Sai, không thắt động mạch cảnh trong để cầm máu mũi
+- Đúng, là chuẩn
+- Đúng nếu bệnh nhân trẻ
+- Chỉ cần thắt một bên là an toàn
+= Lưu ý bài: không thắt động mạch cảnh trong.
+% Xét nghiệm: TS kéo dài, tiểu cầu thấp.
+? Nghĩ đến?
++ Giảm tiểu cầu
+- Von Willebrand
+- Thiếu yếu tố VIII
+- Bình thường
+= TS tăng + tiểu cầu thấp: giảm tiểu cầu.
+% Xét nghiệm: TS bình thường, aPTT kéo dài đơn độc.
+? Nghĩ đến?
++ Thiếu yếu tố VIII, IX, XI hoặc XII
+- Giảm tiểu cầu
+- Von Willebrand
+- Tăng huyết áp
+= aPTT tăng đơn độc: thiếu yếu tố nội sinh.
+% Bệnh nhân đặt bóng mũi sau 3 ngày, nay đau tai, nghe kém.
+? Biến chứng gì?
++ Viêm tai giữa do để bóng lâu
+- Thủng vách ngăn
+- Viêm màng não do thuốc
+- Dị ứng latex
+= Để bóng mũi sau lâu gây nhiễm khuẩn tai giữa; tháo sau 24 giờ.
+% Bệnh nhân bị thủng vách ngăn sau nhiều lần đốt.
+? Nguyên nhân hay gặp?
++ Đốt nitrat bạc lan tỏa hoặc đốt hai bên
+- Do nhét meche đúng cách
+- Do xì mũi nhẹ
+- Do dùng nước muối
+= Đốt lan tỏa, hai bên gây viêm, nhiễm trùng, thủng vách.
+% Nam 45 tuổi chảy máu mũi tái diễn kèm nghẹt mũi một bên, ù tai một bên, hạch cổ.
+? Chẩn đoán cần loại trừ?
++ Ung thư vòm mũi họng
+- Viêm mũi dị ứng
+- Chảy máu nguyên phát
+- Viêm amidan
+= Chảy máu mũi + ù tai + hạch cổ: nghĩ ung thư vòm.
+% Bệnh nhân chảy máu mũi, sốt cao, xuất huyết dưới da, đang mùa dịch.
+? Nguyên nhân toàn thân cần nghĩ?
++ Sốt xuất huyết
+- U xơ vòm
+- Lệch vách ngăn
+- Dị vật mũi
+= Sốt xuất huyết là nguyên nhân không thuộc TMH.
+% Bác sĩ thắt động mạch cảnh ngoài.
+? Biến chứng cần lưu ý?
++ Nhồi máu não, thiếu máu não
+- Điếc vĩnh viễn
+- Mù mắt chắc chắn
+- Liệt mặt chắc chắn
+= Thắt cảnh ngoài có biến chứng nhồi máu, thiếu máu não.
+@nc
+% Nữ 45 tuổi chảy máu mũi tái diễn; xét nghiệm: TS kéo dài, tiểu cầu bình thường, aPTT kéo dài.
+? Nghĩ đến bệnh lý nào?
++ Bệnh Von Willebrand
+- Giảm tiểu cầu
+- Thiếu yếu tố VIII đơn thuần
+- Tăng huyết áp
+= TS tăng + tiểu cầu bình thường + aPTT tăng gợi ý Von Willebrand.
+% Nam 58 tuổi chảy máu mũi sau, đã nhét bóng hai van, sau 24 giờ tháo vẫn chảy, nội soi thấy chảy từ vùng động mạch bướm khẩu cái.
+? Chiến lược tối ưu?
++ Đốt hoặc clip động mạch bướm – khẩu cái qua nội soi
+- Đặt lại bóng thêm 1 tuần
+- Thắt động mạch cảnh trong
+- Cho tranexamic và về nhà
+= Can thiệp nội soi động mạch bướm – khẩu cái hiệu quả cao.
+% Bệnh nhân đang dùng aspirin và warfarin, chảy máu mũi trung bình.
+? Ngoài cầm máu tại chỗ cần làm gì?
++ Đánh giá đông máu (INR), phối hợp bác sĩ kê đơn điều chỉnh thuốc
+- Tự ý ngưng vĩnh viễn mọi thuốc
+- Tăng liều aspirin
+- Không cần quan tâm thuốc
+= Thuốc chống đông là nguyên nhân toàn thân; cần đánh giá và phối hợp.
+% Chảy máu mũi tái phát ở nam 17 tuổi, CT thấy khối ngấm thuốc mạnh ở vòm, lan hố chân bướm khẩu cái.
+? Trước phẫu thuật nên làm gì?
++ Chụp mạch và thuyên tắc mạch nuôi trước mổ
+- Sinh thiết rộng tại phòng khám
+- Nhét meche và cho về
+- Chỉ dùng kháng sinh
+= U xơ vòm là u mạch máu: chụp mạch, thuyên tắc trước mổ; sinh thiết dễ chảy máu ồ ạt.
+% Bệnh nhân có meche mũi trước 48 giờ, sốt, hạ huyết áp, ban đỏ.
+? Biến chứng nguy hiểm cần nghĩ?
++ Hội chứng sốc nhiễm độc do tụ cầu (meche lưu lâu)
+- Dị ứng thuốc tê
+- Viêm tai giữa đơn thuần
+- Thủng vách ngăn
+= Meche lưu lâu nguy cơ nhiễm khuẩn; kháng sinh dự phòng suốt thời gian còn meche.
+% Hai bệnh nhân: A trẻ 8 tuổi chảy máu nhẹ tự cầm; B nam 65 tuổi chảy nặng từ sau.
+? Phát biểu đúng?
++ A thường chảy trước, nhẹ; B thường chảy sau, nguy hiểm hơn
+- Cả hai đều chảy từ vùng Little
+- A cần thắt động mạch
+- B chỉ cần bóp mũi
+= Chảy trước: trẻ em, nhẹ; chảy sau: > 40 tuổi, nguy hiểm.
+% Bệnh nhân thất bại thắt động mạch hàm trong, vẫn chảy máu.
+? Lựa chọn tiếp theo hợp lý?
++ Chụp mạch đồ và thuyên tắc
+- Thắt động mạch cảnh trong
+- Đặt lại meche trước 1 tuần
+- Cắt cuốn mũi giữa
+= Phẫu thuật thất bại là chỉ định chụp mạch, thuyên tắc.
+% Bệnh nhân chảy máu mũi tái phát nhiều lần, nhiều điểm giãn mao mạch ở môi, lưỡi, ngón tay; mẹ cũng bị.
+? Chẩn đoán và hướng điều trị dài hạn?
++ Giãn mao mạch xuất huyết di truyền; đốt/laser, nặng thì ghép da vách ngăn
+- Viêm mũi dị ứng; xịt corticoid
+- Lệch vách ngăn; chỉnh hình
+- U xơ vòm; xạ trị
+= Bệnh di truyền gây giãn mao mạch niêm mạc, chảy máu tái phát.
+% Bệnh nhân chảy máu mũi, HA 200/110 mmHg, đau đầu.
+? Nhận định đúng?
++ Cầm máu tại chỗ đồng thời kiểm soát huyết áp
+- Chỉ hạ huyết áp, không cần cầm máu tại chỗ
+- Chỉ cầm máu, không quan tâm huyết áp
+- Cho thuốc co mạch toàn thân
+= Tăng huyết áp là nguyên nhân toàn thân; xử trí cả hai.
+% Bệnh nhân hỏi tại sao chỉ bôi nitrat bạc đúng điểm chảy máu.
+? Giải thích?
++ Bôi lan tỏa gây viêm, nhiễm trùng, thủng vách ngăn
+- Để tiết kiệm thuốc
+- Vì nitrat bạc vô hại
+- Vì chỉ có tác dụng khi bôi nhiều
+= Đốt hóa chất phải chính xác, tránh tổn thương vách ngăn.
