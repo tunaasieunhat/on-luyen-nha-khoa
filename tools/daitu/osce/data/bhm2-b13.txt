@@ -1,0 +1,710 @@
+@cb
+% Nữ 30 tuổi môi gồ ghề, bong vảy, mất nếp dọc, nứt đau.
+? Toa theo bài?
++ Betamethasone valerate 0,1% thuốc mỡ, tuýp 15 g – thoa sau mỗi bữa ăn và trước ngủ
+- Kháng sinh uống
+- Acyclovir uống
+- Fluconazole
+= Môi nứt nẻ.
+% Bệnh nhân môi nứt nẻ đã lành.
+? Duy trì?
++ Sáp môi, vaseline
+- Corticoid bôi kéo dài
+- Liếm môi thường xuyên
+- Kháng sinh
+= Tránh teo niêm mạc.
+% Corticosteroid bôi môi kéo dài.
+? Tác dụng phụ?
++ Teo niêm mạc
+- Phì đại môi
+- Sắc tố đen
+- Mụn nước
+= Lưu ý.
+% Ông 68 tuổi mang hàm giả mòn, khóe miệng đỏ, nứt, đóng vảy.
+? Toa theo bài?
++ Nystatin + triamcinolone acetonide thuốc mỡ, thoa sau mỗi bữa ăn và trước ngủ
+- Acyclovir
+- Kháng sinh uống 2 tuần
+- Betamethasone đơn thuần lâu dài
+= Chốc mép.
+% Toa ketoconazole kem cho chốc mép.
+? Cách dùng?
++ Ketoconazole kem 2%, tuýp 15 g – thoa trước khi ngủ
+- Uống 200 mg × 3 lần
+- Bôi 1 lần/tháng
+- Ngậm
+= Theo bài.
+% Chốc mép.
+? Tác nhân?
++ Candida albicans phối hợp tụ cầu, liên cầu
+- Virus herpes
+- Lao
+- Giang mai
+= Chốc mép.
+% Bệnh nhân chốc mép hay liếm môi.
+? Lời dặn đúng?
++ Tránh liếm môi, giữ ẩm bằng vaseline/sáp môi
+- Liếm môi thường xuyên
+- Bôi nước bọt
+- Không cần dặn
+= Mẹo nhớ.
+% Chốc mép do hàm giả giảm kích thước dọc.
+? Biện pháp nguyên nhân?
++ Làm lại hàm giả đúng kích thước dọc
+- Chỉ bôi thuốc
+- Nhổ răng
+- Kháng sinh
+= Yếu tố thuận lợi.
+% Nông dân môi dưới mất nếp dọc, mảng trắng, ranh giới môi đỏ – da mờ.
+? Chẩn đoán?
++ Viêm môi do ánh nắng
+- Môi nứt nẻ đơn thuần
+- Chốc mép
+- Herpes môi
+= Actinic cheilitis.
+% Viêm môi do ánh nắng.
+? Phòng ngừa?
++ Son chống nắng, đội mũ, làm ẩm môi
+- Phơi nắng nhiều
+- Liếm môi
+- Kháng sinh
+= Xử trí.
+% Viêm môi do ánh nắng có vùng loét, dày, cứng.
+? Hướng?
++ Sinh thiết (nguy cơ ung thư tế bào vảy môi)
+- Bôi corticoid lâu dài
+- Theo dõi 5 năm
+- Kháng sinh
+= Tiềm năng ác tính.
+% Nấm Candida miệng.
+? Thời gian điều trị theo bài?
++ Ít nhất 2 tuần (trung bình 10–15 ngày)
+- 1 ngày
+- 3 ngày
+- 3 tháng bắt buộc
+= Candida.
+% Toa nystatin hỗn dịch 100.000 IU/mL.
+? Cách dùng theo bài?
++ 2–5 mL × 4 lần/ngày, ngậm 2 phút rồi nuốt
+- 50 mL × 1 lần/tuần
+- Tiêm bắp
+- Bôi da
+= Nystatin.
+% Nystatin hỗn dịch.
+? Lưu ý?
++ Nhiều đường → tăng vệ sinh răng miệng
+- Gây khô miệng
+- Gây chảy máu
+- Gây dị ứng nặng thường xuyên
+= Nystatin.
+% Toa nystatin thuốc mỡ cho bệnh nhân mang hàm.
+? Cách dùng?
++ Thoa lớp mỏng lên mặt trong nền hàm và tổn thương sau mỗi bữa ăn
+- Uống
+- Thoa lên mặt ngoài hàm
+- Bôi da tay
+= Tránh tái nhiễm.
+% Toa nystatin viên ngậm 200.000 IU.
+? Cách dùng?
++ Ngậm 1 viên × 5 lần/ngày, không nhai
+- Nhai nuốt 10 viên
+- 1 viên/tuần
+- Pha nước uống
+= Nystatin viên.
+% Toa clotrimazole viên ngậm.
+? Cách dùng?
++ 10 mg, ngậm thường 5 lần/ngày
+- 100 mg nhai
+- 1 lần/tuần
+- Tiêm
+= Clotrimazole.
+% Clotrimazole nuốt vào.
+? Nguy cơ?
++ Tăng men gan
+- Suy thận
+- Chảy máu
+- Hạ đường
+= Bệnh gan nên dùng nystatin.
+% Toa fluconazole cho Candida lan rộng (AIDS).
+? Cách dùng theo bài?
++ Fluconazole 100 mg: ngày đầu 02 viên, sau đó 01 viên/ngày
+- 10 viên/ngày
+- 1 viên/tuần
+- 1/2 viên/ngày
+= Fluconazole.
+% Kháng fluconazole.
+? Lựa chọn theo bài?
++ Itraconazole 200 mg/ngày
+- Nystatin bôi
+- Kháng sinh
+- Acyclovir
+= Itraconazole.
+% Toa itraconazole 100 mg.
+? Cách dùng?
++ 1 viên × 2 lần/ngày (hoặc 2 viên 1 lần) trong bữa ăn/với nước cam
+- Lúc đói với thuốc kháng acid
+- 1 viên/tuần
+- Tiêm
+= Hấp thu tốt trong môi trường acid.
+% Toa ketoconazole 200 mg uống.
+? Cách dùng?
++ 1 viên/ngày trong bữa ăn hoặc với nước cam
+- Lúc đói
+- Với sữa
+- 5 viên/ngày
+= Ketoconazole.
+% Toa amphotericin B hỗn dịch 100 mg/mL tại chỗ.
+? Cách dùng?
++ 1 mL × 4 lần/ngày, ngậm 3–4 phút rồi nuốt
+- Tiêm tĩnh mạch 1 mL
+- Uống 50 mL
+- Bôi da
+= Theo bài.
+% Viêm dưới hàm giả.
+? Cách ngâm hàm theo bài?
++ Na hypochlorite 1% trong 15 phút, rửa vòi nước ≥ 2 phút
+- Ngâm cồn 90° qua đêm
+- Luộc nước sôi
+- Không ngâm
+= Vệ sinh hàm.
+% Bệnh nhân mang hàm giả cả đêm, niêm mạc dưới nền đỏ.
+? Lời dặn?
++ Tháo hàm ban đêm
+- Đeo 24/24
+- Không vệ sinh
+- Đeo thêm lớp đệm
+= Viêm dưới hàm giả.
+% Viêm dưới hàm giả thất bại mọi điều trị.
+? Thử?
++ Corticoid tại chỗ ngắn ngày để loại trừ viêm do tiếp xúc (dị ứng nhựa)
+- Kháng sinh toàn thân
+- Acyclovir
+- Phẫu thuật
+= Theo bài.
+% Toa amitriptyline cho hội chứng rát miệng.
+? Cách dùng theo bài?
++ 10–25 mg: 1 viên trước ngủ tuần 1 → 2 viên tuần 2 → 3 viên từ tuần 3
+- 3 viên ngày đầu
+- Uống buổi sáng
+- 1 viên/tháng
+= Tăng dần.
+% Toa diazepam cho rát miệng.
+? Theo bài?
++ Diazepam 2 mg: 1–2 viên × 3 lần/ngày
+- 50 mg/lần
+- 1 viên/tháng
+- Tiêm tĩnh mạch
+= Theo bài.
+% Rối loạn vị giác do thiếu kẽm.
+? Toa theo bài?
++ Viên kẽm 220 mg uống với sữa × 3 lần/ngày, ít nhất 1 tháng
+- Vitamin C
+- Kháng sinh
+- Kháng nấm
+= Rối loạn vị giác.
+% Bệnh nhân khô miệng.
+? Biện pháp không dùng thuốc?
++ Nước bọt nhân tạo, hớp nước, ngậm đá, kẹo không đường; tránh cà phê, nước có ga, súc có cồn
+- Súc nước có cồn
+- Uống nhiều cà phê
+- Kẹo có đường
+= Khô miệng.
+% Toa pilocarpine 5 mg cho khô miệng.
+? Theo bài?
++ 1 viên × 3 lần/ngày (21 viên)
+- 10 viên/lần
+- 1 viên/tuần
+- Bôi
+= Pilocarpine.
+% Toa gel SnF₂ 0,4% ngừa sâu răng cho khô miệng.
+? Cách dùng?
++ 1 giọt mỗi răng trong máng, đeo 5 phút, không ăn/súc trong 30 phút, không nuốt
+- Nuốt 10 mL
+- Đeo qua đêm không máng
+- Súc ngay sau bôi
+= Fluor.
+% Toa diphenhydramine 12,5 mg/5 mL cho khô miệng đau.
+? Cách dùng?
++ Ngậm 1 muỗng cà phê 2 phút trước bữa ăn rồi nhổ
+- Uống 50 mL
+- Tiêm
+- Bôi da
+= Tê, bảo vệ niêm mạc.
+% Áp-tơ nhẹ.
+? Điều trị đầu tay?
++ Chlorhexidine súc, thuốc tê/giảm đau tại chỗ, amlexanox, corticoid tại chỗ
+- Thalidomide
+- Cyclophosphamide
+- Infliximab
+= Áp-tơ.
+% Toa benzocaine cho áp-tơ.
+? Cách dùng?
++ Thoa 4 lần/ngày đến khi lành
+- Uống
+- Tiêm
+- 1 lần/tháng
+= Benzocaine.
+% Bệnh nhân áp-tơ tái phát.
+? Kem đánh răng nên tránh?
++ Có natri lauryl sulfat (SLS)
+- Có fluor
+- Không mùi
+- Dạng gel
+= SLS.
+% Áp-tơ trung bình.
+? Điều trị?
++ Corticoid tại chỗ mạnh, tiêm trong tổn thương, có thể toàn thân ngắn ngày
+- Chỉ súc nước muối
+- Infliximab đầu tay
+- Kháng sinh
+= Mức độ.
+% Hồng ban đa dạng.
+? Bước quan trọng nhất?
++ Xác định và loại bỏ thuốc/tác nhân gây bệnh
+- Kháng sinh
+- Phẫu thuật
+- Chỉ súc miệng
+= Hồng ban đa dạng.
+% Hồng ban đa dạng.
+? Súc miệng?
++ Chlorhexidine 0,12% (giảm đau, phòng bội nhiễm)
+- Cồn 70%
+- Oxy già đặc
+- Nước chanh
+= Hồng ban đa dạng.
+% Hồng ban đa dạng tái phát do HSV.
+? Toa dự phòng theo bài?
++ Acyclovir 400 mg (hoặc valacyclovir 500 mg, famciclovir 250 mg) dự phòng 6 tháng
+- Kháng sinh 6 tháng
+- Corticoid 6 tháng
+- Fluconazole
+= Dự phòng.
+% Lichen phẳng thể lưới không triệu chứng.
+? Điều trị?
++ Theo dõi, không cần thuốc
+- Corticoid toàn thân
+- Cắt bỏ
+- Kháng sinh
+= Lichen.
+% Lichen phẳng khu trú, nhẹ, đau.
+? Đầu tay?
++ Corticoid tại chỗ hiệu lực cao (gel, dung dịch súc)
+- Cyclosporin toàn thân
+- Rituximab
+- Kháng sinh
+= Lichen.
+% Lichen nướu (viêm nướu tróc vảy).
+? Cách dùng corticoid tốt?
++ Corticoid mạnh trong máng đeo
+- Uống liều cao
+- Bôi lên răng
+- Không điều trị
+= Máng.
+% Lichen loét nặng khu trú.
+? Điều trị?
++ Tiêm dưới niêm mạc triamcinolone acetonide
+- Kháng sinh
+- Acyclovir
+- Laser cắt bỏ
+= Lichen.
+% Lichen điều trị bằng corticoid.
+? Phối hợp?
++ Kháng nấm dự phòng
+- Kháng sinh dự phòng
+- Acyclovir dự phòng
+- Vitamin A liều cao
+= Dễ bội nhiễm Candida.
+% Lichen phẳng miệng.
+? Liên quan bệnh?
++ Viêm gan C mạn
+- Viêm gan A
+- Lao
+- Giang mai
+= Lichen.
+% Vị trí lichen phẳng miệng hay gặp nhất.
+? Đáp án?
++ Má
+- Khẩu cái
+- Môi
+- Sàn miệng
+= Má > nướu > lưỡi > môi > khẩu cái.
+% Nấm kèm lichen phẳng.
+? Toa?
++ Kháng nấm tại chỗ + corticoid tại chỗ
+- Chỉ corticoid
+- Chỉ kháng sinh
+- Acyclovir
+= Phối hợp.
+% Nguyên tắc trước khi ghi toa bệnh niêm mạc.
+? Đúng?
++ Chẩn đoán đúng, tìm nguyên nhân, đánh giá thể trạng (gan, thận, thai, thuốc đang dùng)
+- Kê ngay theo triệu chứng
+- Kê kháng sinh cho mọi loét
+- Kê corticoid cho mọi bệnh
+= Ghi nhớ đầu bài.
+% Azole uống hấp thu tốt hơn khi?
+? Đáp án?
++ Môi trường acid (trong bữa ăn, với nước cam)
+- Uống với thuốc kháng acid
+- Lúc đói với sữa
+- Pha nước kiềm
+= Mẹo nhớ.
+% Hội chứng đau rát miệng.
+? Trước khi kê thuốc?
++ Loại trừ nguyên nhân tại chỗ và toàn thân (khô miệng, nấm, thiếu máu, trào ngược…)
+- Kê ngay amitriptyline
+- Kê kháng sinh
+- Không cần khám
+= Rát miệng.
+@vd
+% Bệnh nhân nghiện rượu, bệnh gan, nấm miệng giả mạc.
+? Toa ưu tiên?
++ Nystatin súc miệng (tránh clotrimazole nuốt, tránh ketoconazole)
+- Ketoconazole uống
+- Clotrimazole viên ngậm nhiều
+- Itraconazole liều cao
+= Bệnh gan.
+% Bệnh nhân AIDS nấm miệng lan rộng.
+? Toa?
++ Fluconazole 100 mg: ngày đầu 02 viên, sau đó 01 viên/ngày × ≥ 14 ngày
+- Nystatin mỡ 3 ngày
+- Kháng sinh
+- Acyclovir
+= Toàn thân.
+% Bệnh nhân nấm miệng dùng warfarin.
+? Toa an toàn hơn?
++ Nystatin tại chỗ; tránh azole (kể cả miconazole gel), theo dõi INR nếu buộc dùng
+- Fluconazole liều cao
+- Miconazole gel thoải mái
+- Ketoconazole
+= Tương tác.
+% Trẻ 2 tuổi tưa miệng.
+? Toa?
++ Nystatin hỗn dịch 100.000 IU/mL, 1–2 mL bôi/ngậm × 4 lần/ngày, vệ sinh núm vú/bình
+- Fluconazole người lớn
+- Ketoconazole
+- Kháng sinh
+= Nystatin hợp trẻ em.
+% Bệnh nhân viêm dưới hàm giả, đái tháo đường kiểm soát kém.
+? Hướng toàn diện?
++ Kháng nấm, vệ sinh/ngâm hàm, tháo hàm ban đêm, kiểm soát đường huyết, làm hàm mới nếu cần
+- Chỉ kháng nấm
+- Chỉ làm hàm mới
+- Kháng sinh
+= Viêm dưới hàm giả.
+% Bệnh nhân rát miệng, xét nghiệm ferritin thấp.
+? Hướng?
++ Điều trị thiếu sắt trước, đánh giá lại triệu chứng
+- Kê ngay amitriptyline
+- Kháng sinh
+- Corticoid
+= Loại trừ nguyên nhân.
+% Bệnh nhân rát miệng vô căn, sợ ngầy ngật buổi sáng.
+? Lựa chọn liều?
++ Amitriptyline 10 mg trước ngủ, tăng dần
+- Amitriptyline 75 mg sáng
+- Diazepam 10 mg sáng
+- Opioid
+= Viên 10 mg ít ngầy ngật.
+% Bệnh nhân rát miệng dùng amitriptyline, có glaucoma góc đóng.
+? Lưu ý?
++ Thận trọng/tránh (kháng cholinergic) – phối hợp bác sĩ, cân nhắc clonazepam
+- Không lưu ý
+- Tăng liều
+- Thêm atropin
+= TCA.
+% Bệnh nhân sau xạ trị khô miệng, nhiều sâu cổ răng.
+? Toa?
++ Pilocarpine 5 mg × 3 (nếu không chống chỉ định), gel fluor trong máng, nước bọt nhân tạo
+- Kháng sinh
+- Súc nước có cồn
+- Kẹo có đường
+= Khô miệng.
+% Bệnh nhân áp-tơ nhẹ, đang chỉnh nha, loét do mắc cài.
+? Hướng?
++ Sáp chỉnh nha che mắc cài, chlorhexidine, thuốc tê tại chỗ, corticoid tại chỗ
+- Kháng sinh
+- Tháo mắc cài vĩnh viễn
+- Thalidomide
+= Tránh chấn thương.
+% Bệnh nhân Behçet có áp-tơ khổng lồ.
+? Điều trị?
++ Ức chế miễn dịch (thalidomide, azathioprine…) theo chuyên khoa
+- Chỉ chlorhexidine
+- Kháng sinh
+- Acyclovir
+= Mức nặng.
+% Áp-tơ kháng trị nhiều thuốc.
+? Lựa chọn?
++ Kháng TNF-α (pentoxifylline, infliximab…) theo chuyên khoa
+- Kháng nấm
+- Kháng sinh
+- Vitamin C
+= Kháng trị.
+% Bệnh nhân hồng ban đa dạng loét miệng nặng.
+? Toa theo bài?
++ Prednisolone 40–60 mg/ngày ngắn ngày rồi giảm dần; clobetasol 0,05% tại chỗ; súc dexamethasone
+- Kháng sinh 2 tuần
+- Acyclovir đơn thuần
+- Không điều trị
+= Hồng ban đa dạng nặng.
+% Bệnh nhân hồng ban đa dạng không đáp ứng dự phòng kháng virus.
+? Lựa chọn?
++ Điều hòa miễn dịch (azathioprine, dapsone, mycophenolate, cyclosporine)
+- Tăng acyclovir gấp 5
+- Kháng sinh
+- Fluconazole
+= Theo bài.
+% Bệnh nhân lichen trợt lan rộng, đau nhiều.
+? Điều trị?
++ Corticoid toàn thân ngắn (prednisolone) + kháng nấm dự phòng
+- Corticoid tại chỗ nhẹ đơn thuần
+- Kháng sinh
+- Không cần
+= Lichen lan rộng.
+% Lichen không đáp ứng corticoid.
+? Lựa chọn?
++ Cyclosporin, tacrolimus, mycophenolate, hydroxychloroquine…
+- Kháng sinh
+- Acyclovir
+- Vitamin C
+= Thay thế.
+% Bệnh nhân chốc mép thiếu máu thiếu sắt.
+? Hướng?
++ Thuốc bôi kháng nấm + corticoid nhẹ, đồng thời điều trị thiếu sắt
+- Chỉ bôi
+- Kháng sinh uống
+- Corticoid mạnh lâu dài
+= Yếu tố thuận lợi.
+% Bệnh nhân khô miệng dùng nước súc miệng có cồn.
+? Tư vấn?
++ Ngưng, dùng loại không cồn (cồn làm khô thêm)
+- Tiếp tục
+- Tăng nồng độ cồn
+- Súc 10 lần/ngày
+= Khô miệng.
+% Bệnh nhân rối loạn vị giác, có vị kim loại, khô miệng.
+? Giải thích?
++ Giảm nước bọt cô đặc điện giải → vị mặn/kim loại
+- Ngộ độc kim loại chắc chắn
+- Do răng
+- Không liên quan
+= Rối loạn vị giác.
+% Bệnh nhân mang hàm, nấm miệng tái phát dù uống fluconazole.
+? Vì sao?
++ Nền hàm là ổ chứa nấm – phải xử lý hàm (ngâm, bôi kháng nấm lên nền)
+- Thuốc yếu
+- Do virus
+- Do vi khuẩn
+= Tái nhiễm.
+% Bệnh nhân nấm miệng và đái tháo đường dùng sulfonylurea.
+? Lưu ý fluconazole?
++ Có thể gây hạ đường huyết – theo dõi
+- Không tương tác
+- Tăng đường
+- Chống chỉ định tuyệt đối
+= Tương tác.
+% Bệnh nhân hồng ban đa dạng do thuốc mới dùng.
+? Việc đầu tiên?
++ Ngưng thuốc nghi ngờ
+- Kê corticoid giữ thuốc
+- Kê thêm kháng sinh
+- Theo dõi tiếp tục thuốc
+= Bước quan trọng nhất.
+% Bệnh nhân viêm môi ánh nắng, làm ngoài trời.
+? Toa và lời dặn?
++ Vaseline/son chống nắng, kháng viêm tại chỗ ngắn ngày, đội mũ, tái khám, sinh thiết vùng nghi ngờ
+- Kháng sinh
+- Acyclovir
+- Không cần
+= Viêm môi ánh nắng.
+% Thai phụ bị nấm miệng.
+? Toa?
++ Nystatin tại chỗ; tránh azole toàn thân, miconazole
+- Fluconazole liều cao
+- Ketoconazole
+- Itraconazole
+= Thai kỳ.
+% Bệnh nhân lichen dùng corticoid máng 4 tuần, có mảng trắng cạo được.
+? Toa thêm?
++ Kháng nấm (nystatin/clotrimazole)
+- Tăng corticoid
+- Kháng sinh
+- Ngưng mọi điều trị
+= Bội nhiễm.
+% Bệnh nhân áp-tơ tái phát nhiều, ferritin thấp, B12 thấp.
+? Toa?
++ Bổ sung sắt, B12 + điều trị tại chỗ
+- Chỉ corticoid
+- Kháng sinh
+- Thalidomide
+= Kiểm tra thiếu hụt.
+% Bệnh nhân rát miệng kèm trào ngược dạ dày.
+? Hướng?
++ Điều trị trào ngược (PPI) phối hợp tiêu hóa, đánh giá lại trước khi dùng thuốc chống trầm cảm
+- Amitriptyline ngay
+- Kháng sinh
+- Corticoid
+= Loại trừ nguyên nhân.
+% Bệnh nhân hỏi cách ngậm nystatin viên.
+? Hướng dẫn?
++ Ngậm tan từ từ, không nhai, không nuốt nguyên viên, tránh ăn uống ngay sau
+- Nhai nát nuốt
+- Nuốt nguyên viên
+- Hòa nước uống
+= Tác dụng tại chỗ.
+% Bệnh nhân áp-tơ đau không ăn được.
+? Thuốc giúp ăn uống?
++ Thuốc tê tại chỗ (benzocaine/lidocaine gel) trước bữa ăn
+- Kháng sinh
+- Kháng nấm
+- Vitamin C liều cao
+= Giảm đau tại chỗ.
+% Bệnh nhân Candida tăng sản ở má, hút thuốc, không đáp ứng kháng nấm 2 tuần.
+? Hướng?
++ Sinh thiết loại trừ bạch sản/loạn sản; bỏ thuốc lá
+- Kéo dài kháng nấm 6 tháng
+- Corticoid
+- Kháng sinh
+= Không đáp ứng → xem lại chẩn đoán.
+@nc
+% Ông 72 tuổi mang hàm toàn bộ, nóng rát dưới nền hàm, chốc mép hai bên, đái tháo đường, bệnh gan, dùng warfarin.
+? Toa tổng hợp?
++ Nystatin hỗn dịch súc + nystatin mỡ bôi nền hàm; ngâm hàm Na hypochlorite 1%; tháo hàm ban đêm; nystatin + triamcinolone khóe miệng; kiểm soát đường huyết; tránh azole
+- Fluconazole 200 mg/ngày
+- Ketoconazole uống
+- Kháng sinh
+= Tổng hợp chống chỉ định.
+% Bệnh nhân lichen trợt có HCV, đang dùng thuốc kháng virus HCV.
+? Lưu ý khi kê thuốc?
++ Kiểm tra tương tác thuốc (corticoid, azole) và chức năng gan; phối hợp bác sĩ
+- Không cần hỏi
+- Ketoconazole uống
+- Corticoid toàn thân liều cao dài
+= Lichen và HCV.
+% Bệnh nhân SJS do thuốc tại phòng nha.
+? Việc của nha sĩ?
++ Ngừng thuốc nghi ngờ và chuyển cấp cứu; quyết định corticoid do hồi sức/da liễu
+- Kê prednisolone rồi cho về
+- Kê kháng sinh
+- Súc miệng rồi theo dõi tại nhà
+= Lưu ý bài.
+% Bệnh nhân rát miệng, có tiền sử nhồi máu cơ tim gần đây.
+? Thuốc?
++ Tránh amitriptyline/nortriptyline; cân nhắc clonazepam/biện pháp khác theo chuyên khoa
+- Amitriptyline liều cao
+- Nortriptyline
+- Venlafaxine
+= Chống chỉ định TCA.
+% Bệnh nhân Sjögren khô miệng, hen không kiểm soát, sâu răng nhiều.
+? Toa?
++ Nước bọt nhân tạo, kẹo không đường, gel fluor SnF₂/NaF trong máng; tránh pilocarpine
+- Pilocarpine 5 mg × 4
+- Kháng sinh
+- Súc cồn
+= Chống chỉ định.
+% Bệnh nhân lichen nướu, thất bại gel thường vì nước bọt rửa trôi.
+? Giải pháp?
++ Máng thuốc: corticoid mạnh không bị pha loãng, nuốt
+- Tăng số lần bôi lên 20
+- Kháng sinh
+- Corticoid toàn thân dài hạn
+= Máng.
+% Bệnh nhân hồng ban đa dạng tái phát 6 lần/năm sau herpes môi.
+? Kế hoạch?
++ Acyclovir 400 mg × 2 lần/ngày dự phòng 6 tháng; không đáp ứng → điều hòa miễn dịch
+- Corticoid toàn thân 6 tháng
+- Kháng sinh
+- Không cần
+= Dự phòng.
+% Bệnh nhân áp-tơ dùng corticoid tại chỗ lâu, Candida tái phát.
+? Hướng?
++ Thêm kháng nấm, giảm thời gian corticoid, rà nguyên nhân áp-tơ
+- Tăng corticoid
+- Kháng sinh
+- Bỏ qua
+= Tác dụng phụ.
+% Bệnh nhân rối loạn vị giác sau xạ trị.
+? Hướng?
++ Loại trừ thiếu hụt, khô miệng; kẽm ≥ 1 tháng, multivitamin, xử trí khô miệng
+- Kháng sinh
+- Corticoid
+- Không cần
+= Rối loạn vị giác.
+% Bệnh nhân nấm miệng kháng fluconazole, suy tim.
+? Lựa chọn?
++ Tránh itraconazole (suy tim); cân nhắc amphotericin B hỗn dịch tại chỗ hoặc thuốc khác theo chuyên khoa
+- Itraconazole liều cao
+- Ketoconazole
+- Nystatin 1 ngày
+= Itraconazole và suy tim.
+% Bệnh nhân lichen loét lan rộng, đái tháo đường, loét dạ dày.
+? Hướng?
++ Ưu tiên tại chỗ mạnh, máng, tiêm trong tổn thương; tránh corticoid toàn thân; thuốc thay thế theo chuyên khoa; kháng nấm dự phòng
+- Prednisolone 60 mg × 3 tháng
+- Không điều trị
+- Kháng sinh
+= Chống chỉ định.
+% Hai bệnh nhân mảng trắng: A cạo được dưới hàm giả; B vân trắng đối xứng hai má, không đau.
+? Toa đúng?
++ A: kháng nấm + xử lý hàm; B: lichen thể lưới – theo dõi
+- Cả hai corticoid
+- Cả hai kháng nấm
+- A: corticoid; B: kháng nấm
+= Chẩn đoán trước toa.
+% Bệnh nhân viêm dưới hàm giả kèm khô miệng.
+? Giảm cọ xát nền hàm?
++ Thoa nước bọt nhân tạo/gel làm trơn lên nền hàm
+- Dùng keo dán hàm nhiều
+- Đeo hàm 24/24
+- Không cần
+= Theo bài.
+% Bệnh nhân viêm môi ánh nắng sinh thiết có loạn sản.
+? Hướng?
++ Điều trị triệt để (cắt bỏ viền môi/laser) theo chuyên khoa, theo dõi
+- Chỉ son dưỡng
+- Kháng sinh
+- Bỏ qua
+= Tiềm năng ác tính.
+% Bệnh nhân rát miệng kèm lo âu nhiều, già yếu.
+? Lưu ý diazepam?
++ Giảm liều, nguy cơ té ngã, lệ thuộc – theo dõi
+- Liều cao
+- Kèm rượu
+- Không lưu ý
+= Người già.
+% Bệnh nhân áp-tơ dùng amlexanox.
+? Tác dụng?
++ Chống viêm, giảm đau, nhanh lành
+- Kháng nấm
+- Kháng virus
+- Kháng sinh
+= Amlexanox.
+% Bệnh nhân khô miệng do thuốc chống trầm cảm.
+? Hướng?
++ Phối hợp bác sĩ đổi thuốc ít kháng cholinergic, biện pháp không thuốc, fluor
+- Pilocarpine thay mọi thứ
+- Ngưng thuốc tự ý
+- Kháng sinh
+= Nguyên nhân.
+% Bệnh nhân nấm miệng tái phát mỗi khi dùng corticoid hít.
+? Dự phòng?
++ Súc miệng sau hít, dùng buồng đệm
+- Ngưng corticoid hít
+- Fluconazole dài hạn
+- Kháng sinh
+= Yếu tố thuận lợi.
+% Tổng hợp bảng toa bài 13.
+? Ghép đúng?
++ Môi nứt nẻ – betamethasone mỡ; chốc mép – nystatin + triamcinolone; rát miệng – amitriptyline; vị giác – kẽm
+- Môi nứt nẻ – kẽm; rát miệng – nystatin
+- Chốc mép – amitriptyline
+- Vị giác – betamethasone
+= Bảng tổng hợp.
+% Bệnh nhân khô miệng dùng pilocarpine, đang dùng chẹn beta và có bệnh tim.
+? Lưu ý?
++ Thận trọng tương tác (rối loạn dẫn truyền), phối hợp tim mạch; theo dõi
+- Không tương tác
+- Tăng liều
+- Kèm atropin
+= Pilocarpine.

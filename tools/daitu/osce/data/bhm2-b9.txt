@@ -1,0 +1,731 @@
+@cb
+% Nam 35 tuổi áp xe quanh chóp răng 46, sưng khu trú, không sốt.
+? Xử trí ưu tiên?
++ Xử lý nguyên nhân tại chỗ (rạch dẫn lưu, mở tủy/nhổ); kháng sinh chỉ hỗ trợ khi lan rộng
+- Chỉ uống kháng sinh 2 tuần
+- Chỉ giảm đau
+- Kháng nấm
+= Kháng sinh là hỗ trợ.
+% Kháng sinh điều trị.
+? Thời gian tối thiểu theo giáo trình?
++ Ít nhất 5 ngày liên tục
+- 1 ngày
+- 2 ngày
+- 30 ngày
+= Đủ liều, đủ thời gian.
+% Bệnh nhân hỏi khi nào ngưng kháng sinh.
+? Theo giáo trình?
++ Ngừng 72 giờ sau khi lâm sàng cải thiện rõ, không giảm liều dần
+- Ngừng ngay khi hết đau
+- Giảm liều dần trong 1 tuần
+- Dùng mãi
+= Nguyên tắc.
+% Nhóm penicillin.
+? Cơ chế?
++ Ức chế tổng hợp vách tế bào vi khuẩn – diệt khuẩn
+- Ức chế protein
+- Ức chế DNA
+- Gắn ergosterol
+= Beta-lactam.
+% Penicillin G.
+? Đường dùng?
++ Tiêm (không bền với acid dạ dày)
+- Uống
+- Ngậm
+- Bôi
+= Penicillin G.
+% Penicillin V.
+? Đặc điểm?
++ Bền với acid – uống, xa bữa ăn
+- Chỉ tiêm
+- Kháng penicillinase
+- Phổ rộng Gram âm
+= Penicillin V.
+% Toa penicillin V cho nhiễm khuẩn răng nhẹ ở người lớn.
+? Liều theo bài?
++ 250–500 mg × 3–4 lần/24 giờ
+- 2 g × 1 lần/tuần
+- 50 mg/ngày
+- 10 g/ngày
+= Liều người lớn.
+% Toa amoxicillin uống ở người lớn.
+? Liều theo bài?
++ 250–500 mg × 3 lần/24 giờ
+- 50 mg × 1 lần/ngày
+- 3 g × 4 lần/ngày
+- 100 mg/tuần
+= Amoxicillin.
+% Toa amoxicillin – clavulanic người lớn.
+? Liều theo bài?
++ 500 mg × 3 lần/24 giờ hoặc 1 g × 2 lần/24 giờ
+- 2 g × 4 lần/ngày
+- 100 mg/ngày
+- 1 g/tuần
+= Augmentin.
+% Penicillin kháng penicillinase.
+? Ví dụ?
++ Cloxacillin, flucloxacillin, methicillin
+- Amoxicillin
+- Penicillin V
+- Ampicillin
+= Chống tụ cầu tiết penicillinase.
+% Amoxicillin.
+? Ảnh hưởng của thức ăn?
++ Hấp thu tốt, không bị ảnh hưởng bởi thức ăn
+- Phải uống lúc đói
+- Không hấp thu khi ăn
+- Phải uống với sữa
+= Amoxicillin.
+% Tác dụng phụ quan trọng nhất của penicillin.
+? Đáp án?
++ Dị ứng, có thể sốc phản vệ
+- Nhiễm sắc răng
+- Viêm đại tràng giả mạc là chủ yếu
+- Vị kim loại
+= Penicillin.
+% Bệnh nhân tăng bạch cầu đơn nhân nhiễm khuẩn.
+? Tránh thuốc nào?
++ Ampicillin/amoxicillin (gây phát ban)
+- Paracetamol
+- Nystatin
+- Acyclovir
+= Chống chỉ định.
+% Cephalosporin thế hệ I.
+? Ví dụ?
++ Cephalexin, cefazolin
+- Cefotaxime
+- Cefepime
+- Ceftaroline
+= Tốt trên Gram dương.
+% Toa cephalexin cho phẫu thuật trong miệng ở người lớn (không dị ứng).
+? Liều theo bài?
++ 250–500 mg uống mỗi 6 giờ
+- 2 g × 1 lần/tuần
+- 50 mg/ngày
+- 5 g mỗi giờ
+= Cephalexin.
+% Bệnh nhân từng sốc phản vệ với penicillin.
+? Có thay bằng cephalosporin?
++ Không, vì nguy cơ phản ứng chéo
+- Có, an toàn hoàn toàn
+- Có, chỉ cần giảm liều
+- Có nếu uống
+= Lưu ý.
+% Macrolide.
+? Cơ chế?
++ Ức chế tổng hợp protein – kìm khuẩn
+- Ức chế vách
+- Ức chế DNA
+- Gắn ergosterol
+= Macrolide.
+% Erythromycin.
+? Cách uống?
++ Viên bao tan ở ruột, uống lúc đói
+- Uống với sữa
+- Nhai nát
+- Uống cùng thuốc kháng acid
+= Bị acid dạ dày phân hủy.
+% Toa erythromycin người lớn.
+? Liều theo bài?
++ 500 mg × 3–4 lần/24 giờ
+- 50 mg/ngày
+- 5 g × 1 lần
+- 100 mg/tuần
+= Erythromycin.
+% Toa azithromycin người lớn.
+? Liều chuẩn?
++ 500 mg × 1 lần/ngày, thường 3 ngày
+- 500 mg × 4 lần/ngày
+- 50 mg/ngày × 30 ngày
+- 2 g × 3 lần/ngày
+= Thời gian bán thải dài.
+% Toa roxithromycin người lớn.
+? Liều?
++ 150 mg × 2 lần/24 giờ
+- 1 g × 4 lần/ngày
+- 10 mg/ngày
+- 500 mg/tuần
+= Roxithromycin.
+% Toa Rodogyl người lớn.
+? Liều theo bài?
++ 4–6 viên/24 giờ
+- 1 viên/tuần
+- 20 viên/ngày
+- 1/2 viên/ngày
+= Spiramycin + metronidazole.
+% Kháng sinh an toàn nhất khi có thai, cho con bú, trẻ em.
+? Nhóm?
++ Macrolide
+- Tetracycline
+- Quinolone
+- Metronidazole (3 tháng đầu)
+= Theo bài.
+% Tetracycline.
+? Vì sao cấm ở trẻ < 8 tuổi, thai phụ?
++ Gây nhiễm sắc răng vĩnh viễn (gắn calci)
+- Gây phì đại nướu
+- Gây khô miệng
+- Gây lưỡi bản đồ
+= Tetracycline.
+% Tetracycline uống cùng sữa.
+? Hậu quả?
++ Giảm hấp thu mạnh do tạo phức chelate
+- Tăng hấp thu
+- Không ảnh hưởng
+- Gây dị ứng
+= Ca, Mg, Fe, Al.
+% Toa doxycycline người lớn theo bài.
+? Liều?
++ Ngày đầu 200 mg, sau đó 100 mg/ngày
+- 1 g/ngày
+- 10 mg/ngày
+- 500 mg × 4 lần
+= Doxycycline.
+% Súc miệng tetracycline cho áp-tơ tái phát.
+? Cách dùng theo bài?
++ 10 mL ngậm 2–3 phút × 3 lần/ngày, không quá 3 ngày
+- Uống 10 mL/ngày × 1 tháng
+- Súc 1 lần/tuần
+- Ngậm qua đêm
+= Tetracycline tại chỗ.
+% Metronidazole.
+? Phổ tác dụng?
++ Vi khuẩn kỵ khí (và đơn bào)
+- Chủ yếu Gram dương hiếu khí
+- Nấm
+- Virus
+= Metronidazole.
+% Toa metronidazole cho viêm nướu hoại tử lở loét theo bài.
+? Liều?
++ 200 mg × 3 lần/ngày × 3 ngày
+- 2 g × 3 lần/ngày × 30 ngày
+- 50 mg/ngày
+- 1 viên/tuần
+= Giảm đau sau 24 giờ.
+% Tác dụng phụ metronidazole.
+? Đặc trưng?
++ Vị kim loại, rối loạn tiêu hóa, nhức đầu
+- Nhiễm sắc răng
+- Phì đại nướu
+- Điếc
+= Metronidazole.
+% Clindamycin.
+? Ưu điểm?
++ Thấm tốt vào xương, không bị ảnh hưởng bởi thức ăn
+- Không có tác dụng phụ
+- Diệt nấm
+- Diệt virus
+= Lincosamide.
+% Toa clindamycin uống người lớn theo bài.
+? Liều?
++ 300 mg × 2 lần/24 giờ (viên 150, 300 mg)
+- 3 g × 4 lần/ngày
+- 10 mg/ngày
+- 1 viên/tuần
+= Clindamycin.
+% Bệnh nhân dùng clindamycin bị tiêu chảy nặng, dai dẳng.
+? Nghĩ đến?
++ Viêm đại tràng giả mạc (C. difficile) – ngưng thuốc ngay
+- Tiêu chảy thường, uống tiếp
+- Dị ứng nhẹ
+- Ngộ độc thức ăn
+= Clindamycin.
+% Ciprofloxacin.
+? Vì sao ít dùng trong nha khoa?
++ Hạn chế trên vi khuẩn kỵ khí vùng miệng
+- Không diệt Gram âm
+- Quá rẻ
+- Chỉ dùng tại chỗ
+= Quinolone.
+% Kháng sinh dự phòng theo giáo trình (penicillin V) cho người lớn.
+? Phác đồ?
++ 2 g uống 1 giờ trước, thêm 1 g 6 giờ sau
+- 500 mg × 3 ngày
+- 1 liều 50 mg
+- Không cần
+= Giáo trình.
+% Kháng sinh dự phòng theo hướng dẫn hiện hành (AHA) người lớn.
+? Phác đồ?
++ Amoxicillin 2 g uống một liều 30–60 phút trước thủ thuật
+- Amoxicillin 500 mg × 7 ngày sau thủ thuật
+- Penicillin G tiêm hằng ngày
+- Không bao giờ dự phòng
+= Không liều nhắc lại.
+% Trẻ 20 kg cần dự phòng viêm nội tâm mạc (AHA).
+? Liều amoxicillin?
++ 50 mg/kg = 1.000 mg một liều 30–60 phút trước
+- 2 g
+- 200 mg
+- 5 g
+= Trẻ em 50 mg/kg.
+% Trẻ < 40 kg cần amoxicillin điều trị.
+? Liều theo bài?
++ 20–40 mg/kg/ngày chia mỗi 8 giờ (hoặc 25–45 mg/kg/ngày chia mỗi 12 giờ)
+- 2 g/lần
+- 1 mg/kg/ngày
+- 100 mg/kg mỗi giờ
+= Liều trẻ em.
+% Trẻ < 16 tuổi cần azithromycin.
+? Liều?
++ 5–12 mg/kg × 1 lần/ngày (tối đa 500 mg/ngày)
+- 50 mg/kg × 4 lần/ngày
+- 1 g/ngày
+- 0,5 mg/kg
+= Azithromycin trẻ em.
+% Trẻ có sưng mặt lan tới mắt.
+? Xử trí?
++ Nhập viện, kháng sinh tĩnh mạch
+- Kháng sinh uống tại nhà
+- Không cần kháng sinh
+- Chỉ chườm
+= Trẻ em.
+% Trẻ hết sốt, không sưng mặt sau mở tủy.
+? Kháng sinh?
++ Không cần kê
+- Kê 2 tuần
+- Kê tĩnh mạch
+- Kê kháng nấm
+= Theo bài.
+% Nystatin.
+? Cơ chế?
++ Gắn ergosterol màng nấm → thoát ion → nấm chết
+- Ức chế CYP450 nấm
+- Ức chế vách vi khuẩn
+- Ức chế ADN polymerase virus
+= Polyene.
+% Toa nystatin hỗn dịch cho người lớn bị nấm miệng.
+? Theo bài?
++ 100.000 IU (1 mL) mỗi 6 giờ × 14–21 ngày (giáo trình: người lớn 500.000 IU/lần, ≥ 4 lần/ngày)
+- 1 lần/tuần
+- Tiêm tĩnh mạch
+- Uống 1 liều
+= Nystatin tại chỗ.
+% Nystatin.
+? Hấp thu qua ruột?
++ Hầu như không – chỉ tác dụng tại chỗ
+- Hấp thu hoàn toàn
+- Chỉ tiêm
+- Thải qua phổi
+= Nystatin.
+% Azole.
+? Cơ chế?
++ Ức chế CYP450 của nấm → ngăn tổng hợp ergosterol
+- Gắn ergosterol trực tiếp
+- Ức chế vách vi khuẩn
+- Ức chế protein vi khuẩn
+= Azole.
+% Toa fluconazole cho nấm miệng.
+? Liều theo bài?
++ 50–200 mg/ngày, ≥ 14 ngày
+- 2 g/ngày × 1 ngày
+- 5 mg/tuần
+- 1 g × 4 lần/ngày
+= Fluconazole.
+% Toa miconazole viên dán niêm mạc.
+? Liều?
++ 50 mg/ngày, 14–21 ngày
+- 500 mg × 4 lần/ngày
+- 1 viên/tuần
+- 5 g/ngày
+= Miconazole.
+% Itraconazole.
+? Cách uống?
++ Cùng bữa ăn
+- Lúc đói
+- Với thuốc kháng acid
+- Nhai nát
+= Itraconazole.
+% Thời gian điều trị nấm miệng.
+? Theo bài?
++ Trung bình 14 ngày, tiếp tục sau khi hết triệu chứng
+- 1 ngày
+- 3 ngày
+- Ngừng ngay khi hết đau
+= Giảm tái phát.
+% Acyclovir.
+? Cơ chế?
++ Ức chế ADN polymerase của virus herpes
+- Gắn ergosterol
+- Ức chế vách vi khuẩn
+- Ức chế protein
+= Kháng virus.
+% Toa acyclovir cho viêm nướu miệng herpes tiên phát người lớn theo bài.
+? Liều?
++ 100–200 mg × 5 lần/ngày × 7 ngày
+- 2 g × 1 lần
+- 50 mg/tuần
+- 800 mg × 1 lần/ngày × 30 ngày
+= HSV tiên phát.
+% Toa acyclovir cho zona người lớn.
+? Liều theo bài?
++ 400–800 mg × 5 lần/ngày × 7 ngày
+- 100 mg × 1 lần/ngày
+- 50 mg × 2 lần
+- 2 g/tuần
+= Zona.
+% Toa herpes môi tái phát.
+? Theo bài?
++ Kem acyclovir 5% thoa mỗi 4 giờ (4–5 lần/ngày) hoặc penciclovir 1% mỗi 2 giờ
+- Uống kháng sinh
+- Bôi corticoid mạnh
+- Kháng nấm
+= Tại chỗ, càng sớm càng tốt.
+% Thuốc kháng virus.
+? Hiệu quả tối đa khi?
++ Dùng sớm
+- Dùng muộn sau 2 tuần
+- Dùng khi đã lành
+- Không phụ thuộc thời điểm
+= Kháng virus.
+@vd
+% Bệnh nhân dị ứng penicillin (không phản vệ) bị áp xe quanh chóp lan rộng.
+? Lựa chọn thay thế?
++ Macrolide hoặc clindamycin
+- Amoxicillin
+- Ampicillin
+- Augmentin
+= Dị ứng penicillin.
+% Bệnh nhân viêm quanh thân răng khôn cấp, sưng, hôi.
+? Kháng sinh chọn lọc (người lớn, không dị ứng)?
++ Metronidazole (± amoxicillin) kèm xử lý tại chỗ
+- Tetracycline cho thai phụ
+- Fluconazole
+- Acyclovir
+= Kỵ khí.
+% Thai phụ 3 tháng đầu bị áp xe răng, không dị ứng.
+? Kháng sinh hợp lý?
++ Amoxicillin (penicillin); tránh metronidazole 3 tháng đầu, tránh tetracycline
+- Tetracycline
+- Metronidazole
+- Ciprofloxacin
+= Thai kỳ.
+% Thai phụ dị ứng penicillin cần kháng sinh.
+? Lựa chọn?
++ Macrolide (erythromycin, azithromycin)
+- Tetracycline
+- Doxycycline
+- Metronidazole 3 tháng đầu
+= Macrolide an toàn.
+% Bệnh nhân dùng penicillin V 72 giờ, nhiễm khuẩn không cải thiện.
+? Hướng?
++ Xem như không hiệu quả: đánh giá lại dẫn lưu, đổi hướng (thêm metronidazole hoặc đổi Augmentin/clindamycin)
+- Tiếp tục 2 tuần nữa
+- Giảm liều
+- Ngưng mọi thuốc
+= Theo bài.
+% Nhiễm khuẩn răng hỗn hợp ái khí + kỵ khí.
+? Phối hợp hợp lý?
++ Amoxicillin + metronidazole (hoặc spiramycin + metronidazole)
+- Amoxicillin + ampicillin
+- Tetracycline + sữa
+- Fluconazole + nystatin
+= Phối hợp.
+% Bệnh nhân dùng warfarin cần điều trị nấm miệng.
+? Lưu ý?
++ Azole (kể cả miconazole gel) tăng tác dụng warfarin – ưu tiên nystatin, theo dõi INR
+- Miconazole gel an toàn tuyệt đối
+- Fluconazole liều cao
+- Ketoconazole
+= Tương tác azole – warfarin.
+% Bệnh nhân dùng thuốc tránh thai được kê miconazole.
+? Tư vấn?
++ Có thể giảm hiệu quả tránh thai – dùng biện pháp bổ sung
+- Không ảnh hưởng
+- Tăng hiệu quả tránh thai
+- Phải ngưng thuốc tránh thai
+= Miconazole.
+% Bệnh nhân khô miệng nặng dùng clotrimazole viên ngậm.
+? Vấn đề?
++ Viên khó tan khi khô miệng, có đường sucrose (nguy cơ sâu răng)
+- Không vấn đề
+- Gây khô hơn
+- Gây chảy máu
+= Clotrimazole.
+% Bệnh nhân suy tim bị nấm miệng cần thuốc toàn thân.
+? Tránh thuốc nào?
++ Itraconazole
+- Nystatin
+- Clotrimazole
+- Fluconazole luôn cấm
+= Itraconazole tránh khi suy tim.
+% Bệnh nhân đái tháo đường dùng sulfonylurea cần fluconazole.
+? Lưu ý?
++ Tương tác gây hạ đường huyết – theo dõi đường máu
+- Không tương tác
+- Tăng đường huyết
+- Ngưng thuốc đái tháo đường
+= Fluconazole.
+% Bệnh nhân nấm miệng mang hàm giả.
+? Ngoài thuốc?
++ Vệ sinh, ngâm hàm giả, tháo ban đêm, điều trị cả hàm giả
+- Đeo 24/24
+- Không cần
+- Thay răng giả mỗi tuần
+= Yếu tố thuận lợi.
+% Bệnh nhân suy thận cần acyclovir.
+? Lưu ý?
++ Chỉnh liều theo chức năng thận, uống đủ nước
+- Tăng liều
+- Không cần chỉnh
+- Đổi sang kháng sinh
+= Thận trọng.
+% Trẻ 4 tuổi viêm nướu miệng herpes tiên phát, bú kém, ngày thứ 2.
+? Toa hợp lý?
++ Acyclovir hỗn dịch theo cân nặng (giáo trình: 100–200 mg × 5 lần/ngày × 7 ngày), bù nước, giảm đau
+- Amoxicillin
+- Fluconazole
+- Corticoid
+= HSV tiên phát.
+% Bệnh nhân dùng clindamycin ngày 5, tiêu chảy 6 lần/ngày, đau bụng, sốt.
+? Xử trí?
++ Ngưng clindamycin, khám ngay, xét nghiệm C. difficile
+- Uống tiếp, thêm thuốc cầm tiêu chảy
+- Tăng liều
+- Bỏ qua
+= Viêm đại tràng giả mạc.
+% Bệnh nhân viêm nha chu tấn công ở người trẻ.
+? Kháng sinh nhóm có thể dùng theo bài?
++ Doxycycline/tetracycline (người lớn, không thai)
+- Fluconazole
+- Acyclovir
+- Nystatin
+= Tetracycline.
+% Bệnh nhân uống doxycycline cùng viên sắt.
+? Lưu ý?
++ Uống cách xa ≥ 2–3 giờ (chelate làm giảm hấp thu)
+- Uống cùng lúc tốt hơn
+- Không ảnh hưởng
+- Phải ngưng sắt vĩnh viễn
+= Tetracycline.
+% Bệnh nhân viêm xương hàm do tụ cầu, dị ứng penicillin.
+? Kháng sinh?
++ Clindamycin (thấm xương tốt)
+- Amoxicillin
+- Nystatin
+- Acyclovir
+= Lincosamide.
+% Bệnh nhân viêm mô tế bào sàn miệng (Ludwig), khó thở.
+? Xử trí?
++ Nhập viện, bảo đảm đường thở, kháng sinh tĩnh mạch, rạch dẫn lưu
+- Kháng sinh uống tại nhà
+- Chỉ chườm
+- Kháng nấm
+= Cấp cứu.
+% Bệnh nhân đã xạ trị xương hàm cần nhổ răng.
+? Kháng sinh dự phòng?
++ Có chỉ định dự phòng theo giáo trình, phối hợp kế hoạch phòng hoại tử xương
+- Không bao giờ
+- Chỉ kháng nấm
+- Chỉ acyclovir
+= Nhóm cần dự phòng.
+% Bệnh nhân dị ứng penicillin cần dự phòng viêm nội tâm mạc (AHA).
+? Lựa chọn?
++ Azithromycin/clarithromycin 500 mg hoặc doxycycline 100 mg, một liều trước 30–60 phút
+- Amoxicillin 2 g
+- Cefalexin khi tiền sử phản vệ
+- Không cần
+= Hướng dẫn hiện hành.
+% Nhiễm virus herpes ở người suy giảm miễn dịch.
+? Đặc điểm?
++ Có thể nặng, lan rộng, dai dẳng → điều trị tích cực, cảnh giác kháng thuốc
+- Tự khỏi nhanh
+- Không cần thuốc
+- Dùng kháng sinh
+= Kháng virus.
+% Bệnh nhân hỏi vì sao acyclovir uống 5 lần/ngày.
+? Giải thích?
++ Thời gian bán thải ngắn, sinh khả dụng thấp → cần dùng nhiều lần
+- Để tăng doanh thu
+- Vì thuốc độc
+- Không cần
+= Dược động học.
+% Bệnh nhân bị viêm ổ răng khô sau nhổ, không sốt.
+? Xử trí?
++ Bơm rửa, đặt thuốc tại chỗ, giảm đau; kháng sinh chỉ khi có dấu nhiễm khuẩn lan
+- Kháng sinh 2 tuần là chính
+- Kháng nấm
+- Không xử trí
+= Xử lý tại chỗ.
+% Bệnh nhân dùng statin cần macrolide.
+? Lựa chọn ít tương tác hơn?
++ Azithromycin (ít ức chế CYP3A4) thay vì clarithromycin/erythromycin
+- Clarithromycin
+- Erythromycin
+- Không có lựa chọn
+= Tương tác.
+% Bệnh nhân viêm quanh implant có mủ.
+? Hướng?
++ Làm sạch, khử nhiễm bề mặt; kháng sinh (ví dụ amoxicillin + metronidazole) hỗ trợ khi cần
+- Chỉ kháng sinh
+- Kháng nấm
+- Tháo implant ngay mọi trường hợp
+= Chỉ định.
+% Trẻ 30 kg cần clindamycin.
+? Liều theo bài?
++ 8–20 mg/kg/ngày chia mỗi 8 giờ (khoảng 240–600 mg/ngày)
+- 2,4 g/ngày
+- 30 mg/ngày
+- 1 g/lần
+= Clindamycin trẻ em.
+% Bệnh nhân dùng nystatin hỗn dịch hỏi cách dùng.
+? Hướng dẫn đúng?
++ Ngậm súc giữ trong miệng vài phút rồi nuốt/nhổ, sau ăn, ít nhất 4 lần/ngày
+- Nuốt ngay
+- Pha vào sữa uống
+- Bôi da
+= Tác dụng tại chỗ.
+% Bệnh nhân suy giảm miễn dịch (ghép tạng) có áp xe răng.
+? Thái độ dùng kháng sinh?
++ Chỉ định rộng hơn: xử lý tại chỗ + kháng sinh sớm, theo dõi sát
+- Không bao giờ dùng
+- Chỉ kháng nấm
+- Đợi tự khỏi
+= Bệnh nhân suy yếu.
+% Bệnh nhân viêm tủy không hồi phục, đau dữ dội, không sưng, không sốt.
+? Kháng sinh?
++ Không chỉ định; điều trị tủy + giảm đau
+- Amoxicillin 7 ngày
+- Clindamycin
+- Metronidazole
+= Kháng sinh không giảm đau tủy.
+@nc
+% Bệnh nhân áp xe lan tỏa, sốt 39°C, đã rạch dẫn lưu; dùng amoxicillin 48 giờ không đỡ.
+? Hướng?
++ Đổi sang amoxicillin–clavulanate hoặc thêm metronidazole; cấy mủ làm kháng sinh đồ; cân nhắc tĩnh mạch
+- Tiếp tục amoxicillin 3 tuần
+- Ngưng kháng sinh
+- Kháng nấm
+= Vi khuẩn tiết β-lactamase, kỵ khí.
+% Bệnh nhân dùng warfarin cần điều trị viêm nướu hoại tử.
+? Lưu ý với metronidazole?
++ Metronidazole tăng tác dụng warfarin – theo dõi INR, phối hợp bác sĩ, hoặc ưu tiên làm sạch tại chỗ
+- Không tương tác
+- Ngưng warfarin tự ý
+- Tăng liều metronidazole
+= Tương tác.
+% Bệnh nhân AIDS nấm miệng – thực quản.
+? Toa?
++ Fluconazole toàn thân ≥ 14 ngày; kháng trị → itraconazole/voriconazole/amphotericin B
+- Nystatin bôi 3 ngày
+- Kháng sinh
+- Acyclovir
+= Nấm sâu/lan.
+% Bệnh nhân nấm sâu cần amphotericin B.
+? Theo dõi?
++ Chức năng thận, điện giải, loạn nhịp, phản vệ
+- Không cần
+- Chỉ đường huyết
+- Chỉ thị lực
+= Amphotericin B độc.
+% Bệnh nhân viêm nội tâm mạc nguy cơ cao, dị ứng penicillin, đang dùng statin.
+? Lựa chọn dự phòng?
++ Azithromycin 500 mg một liều (hoặc doxycycline 100 mg); tránh clarithromycin
+- Amoxicillin 2 g
+- Clarithromycin
+- Cefalexin khi tiền sử phản vệ
+= Tổng hợp.
+% Bệnh nhân dùng clindamycin dự phòng thường xuyên.
+? Lý do hướng dẫn hiện hành không còn ưu tiên clindamycin?
++ Nguy cơ viêm đại tràng giả mạc cao
+- Không thấm xương
+- Đắt
+- Không hiệu quả trên Gram dương
+= Clindamycin.
+% Bệnh nhân viêm gan nặng cần kháng sinh.
+? Tránh?
++ Erythromycin estolate (viêm gan ứ mật), ketoconazole, tetracycline liều cao
+- Amoxicillin luôn bị cấm
+- Nystatin tại chỗ
+- Acyclovir tại chỗ
+= Độc gan.
+% Bệnh nhân zona hàm trên, 65 tuổi, khởi phát 24 giờ, chức năng thận bình thường.
+? Toa?
++ Acyclovir 800 mg × 5 lần/ngày × 7 ngày (hoặc valacyclovir), giảm đau
+- Acyclovir kem đơn thuần
+- Amoxicillin
+- Fluconazole
+= Dùng sớm.
+% Bệnh nhân có nhiễm khuẩn răng và đang uống rượu nhiều mỗi ngày.
+? Lựa chọn tránh tương tác?
++ Tránh metronidazole; dùng amoxicillin ± clavulanate hoặc clindamycin
+- Metronidazole liều cao
+- Rodogyl
+- Tinidazole
+= Disulfiram.
+% Bệnh nhân viêm khóe miệng hỗn hợp tụ cầu – nấm.
+? Toa tại chỗ?
++ Kem phối hợp kháng nấm (miconazole) + kháng khuẩn ± hydrocortisone
+- Chỉ kháng sinh uống
+- Acyclovir
+- Corticoid mạnh đơn thuần
+= Viêm khóe.
+% Trẻ 6 tuổi bị nhiễm khuẩn răng, mẹ đề nghị dùng doxycycline vì còn ở nhà.
+? Tư vấn?
++ Không dùng – nhiễm sắc răng vĩnh viễn ở trẻ < 8 tuổi; dùng amoxicillin theo cân nặng
+- Được dùng
+- Dùng nửa liều
+- Dùng kèm sữa
+= Tetracycline.
+% Bệnh nhân bị phát ban sau amoxicillin, có đau họng, hạch cổ, lách to.
+? Giải thích?
++ Tăng bạch cầu đơn nhân nhiễm khuẩn – phát ban do amoxicillin; không nhất thiết là dị ứng thật
+- Dị ứng chắc chắn
+- Sởi
+- Herpes
+= Chống chỉ định.
+% Bệnh nhân viêm xương hàm mạn cần kháng sinh dài ngày.
+? Lựa chọn và theo dõi?
++ Kháng sinh thấm xương (clindamycin/amoxicillin–clavulanate) theo kháng sinh đồ, kèm phẫu thuật lấy xương chết; theo dõi tác dụng phụ
+- Kháng nấm
+- Acyclovir
+- 3 ngày là đủ
+= Viêm xương.
+% Bệnh nhân nấm miệng tái phát sau 7 ngày fluconazole.
+? Lý do thường gặp?
++ Thời gian quá ngắn, yếu tố thuận lợi chưa xử lý (hàm giả, đường huyết, corticoid hít)
+- Thuốc giả
+- Do virus
+- Do vi khuẩn lao
+= Điều trị đủ 14 ngày.
+% Bệnh nhân dùng corticoid hít bị nấm miệng.
+? Lời dặn dự phòng?
++ Súc miệng nước sau mỗi lần hít
+- Ngưng corticoid hít
+- Uống kháng sinh
+- Không cần
+= Yếu tố thuận lợi.
+% Bệnh nhân gãy xương hàm phức tạp.
+? Kháng sinh?
++ Có chỉ định dự phòng/điều trị (phẫu thuật hàm mặt, gãy phức tạp)
+- Không bao giờ
+- Chỉ kháng nấm
+- Chỉ acyclovir
+= Nhóm cần dự phòng.
+% Bệnh nhân có 2 toa: Rodogyl và metronidazole riêng.
+? Vấn đề?
++ Trùng metronidazole – nguy cơ quá liều
+- Không vấn đề
+- Tăng hiệu quả có lợi
+- Chỉ vấn đề giá
+= Rà soát toa.
+% Tổng hợp chọn kháng sinh đầu tay trong nhiễm khuẩn răng.
+? Đúng?
++ Amoxicillin (± clavulanic, ± metronidazole); dị ứng: macrolide/clindamycin
+- Ciprofloxacin
+- Tetracycline cho mọi người
+- Kháng nấm
+= Tóm tắt.
+% Bệnh nhân thay khớp háng cần nhổ răng.
+? Thái độ dự phòng kháng sinh?
++ Đánh giá từng ca (theo giáo trình, phối hợp chỉnh hình); không dự phòng thường quy
+- Luôn dùng 2 tuần
+- Không bao giờ hỏi
+- Chỉ kháng nấm
+= Theo đánh giá từng ca.
+% Bệnh nhân dùng bisphosphonate lâu năm cần nhổ răng.
+? Lưu ý?
++ Nguy cơ hoại tử xương hàm; kế hoạch phẫu thuật ít sang chấn, kháng sinh dự phòng theo giáo trình, theo dõi
+- Không nguy cơ
+- Nhổ nhiều răng cùng lúc
+- Ngưng bisphosphonate 1 ngày là đủ
+= Nhóm cần dự phòng.

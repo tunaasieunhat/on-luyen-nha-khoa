@@ -1,0 +1,710 @@
+@cb
+% NSAID.
+? Cơ chế?
++ Ức chế COX → giảm prostaglandin và thromboxan
+- Ức chế phospholipase A2 qua lipocortin
+- Ức chế ADN polymerase
+- Gắn ergosterol
+= NSAID.
+% COX-1.
+? Vai trò?
++ Bảo vệ niêm mạc dạ dày, tưới máu thận, kết tập tiểu cầu
+- Chỉ gây viêm
+- Chỉ gây sốt
+- Không có vai trò
+= Enzym "giữ nhà".
+% COX-2.
+? Vai trò?
++ Chủ yếu xuất hiện khi viêm, gây viêm, đau, sốt
+- Bảo vệ dạ dày
+- Kết tập tiểu cầu
+- Tưới máu thận chính
+= COX-2.
+% Bốn tác dụng của NSAID.
+? Đúng?
++ Giảm đau, hạ sốt, chống viêm, chống kết tập tiểu cầu
+- Kháng khuẩn, kháng nấm, kháng virus, giảm đau
+- Ức chế miễn dịch, chống dị ứng, chống viêm, an thần
+- Gây ngủ
+= NSAID.
+% Aspirin liều thấp.
+? Vì sao chống huyết khối?
++ Ức chế COX-1 không hồi phục → giảm thromboxan A2
+- Ức chế COX-2 chọn lọc
+- Ức chế vitamin K
+- Hòa tan cục máu
+= Aspirin.
+% Ibuprofen thuộc nhóm?
+? Đáp án?
++ Dẫn xuất acid propionic
+- Oxicam
+- Fenamat
+- Coxib
+= Phân loại.
+% Diclofenac thuộc nhóm?
+? Đáp án?
++ Dẫn xuất acid acetic
+- Salicylate
+- Oxicam
+- Propionic
+= Phân loại.
+% Meloxicam thuộc nhóm?
+? Đáp án?
++ Oxicam
+- Propionic
+- Acetic
+- Fenamat
+= Phân loại.
+% Acid mefenamic thuộc nhóm?
+? Đáp án?
++ Fenamat
+- Oxicam
+- Salicylate
+- Coxib
+= Phân loại.
+% Toa ibuprofen đau răng người lớn khỏe.
+? Liều theo bài?
++ 400 mg × 4 lần/ngày (hoặc 600 mg × 3–4 lần/ngày) trong 4 ngày; tối đa 2.400 mg/ngày
+- 2 g × 4 lần/ngày
+- 50 mg/ngày
+- 1 viên/tuần
+= Ibuprofen.
+% Ibuprofen cho trẻ.
+? Dùng được từ tuổi nào?
++ Từ 6 tháng tuổi
+- Từ sơ sinh
+- Từ 12 tuổi
+- Chỉ người lớn
+= Ibuprofen.
+% Toa naproxen người lớn.
+? Liều theo bài?
++ 500 mg × 2 lần/ngày × 4 ngày (tối đa 1.250 mg/ngày)
+- 500 mg × 6 lần/ngày
+- 50 mg/ngày
+- 2 g/lần
+= Naproxen bán thải dài.
+% Toa celecoxib đau răng.
+? Liều theo bài?
++ 400 mg lúc đầu, sau đó 200 mg mỗi 12 giờ × 4 ngày
+- 50 mg/ngày
+- 2 g × 4 lần
+- 1 viên/tuần
+= Celecoxib.
+% Celecoxib.
+? Chống chỉ định khi?
++ Dị ứng sulfonamid
+- Dị ứng penicillin
+- Dị ứng latex
+- Dị ứng nickel
+= Celecoxib.
+% Toa diclofenac người lớn.
+? Liều theo bài?
++ 50 mg × 3 lần/ngày, lúc no
+- 500 mg × 3 lần
+- 5 mg/ngày
+- 1 g/lần
+= Diclofenac.
+% NSAID nên uống khi nào?
+? Đúng?
++ Sau ăn (bụng no)
+- Lúc đói
+- Với rượu
+- Trước ngủ khi đói
+= Giảm kích ứng dạ dày.
+% Tác dụng phụ tiêu hóa NSAID.
+? Đúng?
++ Khó tiêu, loét, chảy máu, thủng dạ dày – ruột
+- Táo bón đơn thuần
+- Không có
+- Tăng cảm giác ngon miệng
+= NSAID.
+% NSAID trên thận.
+? Tác dụng phụ?
++ Giảm tưới máu thận, suy thận cấp
+- Tăng lọc cầu thận
+- Không ảnh hưởng
+- Sỏi thận
+= NSAID.
+% Thai phụ 24 tuần đau răng.
+? NSAID?
++ Tránh (từ tuần 20: thiểu ối; từ tuần 30: đóng sớm ống động mạch)
+- Dùng thoải mái
+- Ưu tiên NSAID
+- Dùng liều cao
+= Thai kỳ.
+% Bệnh nhân hen do aspirin đau răng.
+? Thuốc giảm đau?
++ Tránh NSAID (co thắt phế quản); dùng paracetamol
+- Ibuprofen liều cao
+- Aspirin
+- Diclofenac
+= Thận trọng hen.
+% Bệnh nhân loét dạ dày đang tiến triển.
+? NSAID?
++ Tránh
+- Dùng liều cao
+- Dùng lúc đói
+- Ưu tiên aspirin
+= Thận trọng.
+% Bệnh nhân vừa phẫu thuật bắc cầu động mạch vành.
+? NSAID?
++ Chống chỉ định
+- An toàn
+- Ưu tiên celecoxib
+- Liều cao
+= Chống chỉ định.
+% NSAID + furosemide.
+? Tương tác?
++ Giảm tác dụng lợi tiểu, hạ áp
+- Tăng tác dụng hạ áp
+- Không tương tác
+- Gây hạ đường
+= Tương tác.
+% NSAID + SSRI (fluoxetine).
+? Nguy cơ?
++ Tăng chảy máu
+- Hạ đường huyết
+- Không tương tác
+- Tăng huyết áp
+= Tương tác.
+% NSAID + quinolone.
+? Nguy cơ?
++ Tăng tác dụng phụ thần kinh (co giật)
+- Giảm hiệu quả kháng sinh
+- Không tương tác
+- Gây dị ứng
+= Tương tác.
+% Corticosteroid.
+? Cơ chế chống viêm?
++ Qua lipocortin-1 ức chế phospholipase A2 → giảm prostaglandin và leukotrien; ức chế cytokine
+- Ức chế COX-2 chọn lọc
+- Ức chế vách vi khuẩn
+- Ức chế ADN polymerase
+= Tác dụng "phía trên" NSAID.
+% Ba tác dụng điều trị của corticosteroid.
+? Đúng?
++ Chống dị ứng, chống viêm, ức chế miễn dịch
+- Giảm đau, hạ sốt, chống kết tập
+- Kháng khuẩn, kháng nấm, kháng virus
+- An thần, gây ngủ, giãn cơ
+= Corticoid.
+% Corticosteroid có giảm đau trực tiếp không?
+? Đúng?
++ Không có tác dụng giảm đau trực tiếp
+- Giảm đau mạnh như morphin
+- Giảm đau như paracetamol
+- Chỉ giảm đau răng
+= So sánh.
+% Corticosteroid tác dụng ngắn.
+? Ví dụ?
++ Hydrocortisone, cortisone
+- Dexamethasone
+- Betamethasone
+- Prednisolone
+= 8–12 giờ.
+% Corticosteroid tác dụng dài.
+? Ví dụ?
++ Dexamethasone, betamethasone
+- Hydrocortisone
+- Cortisone
+- Prednisone
+= 36–72 giờ.
+% Corticosteroid tác dụng trung bình.
+? Ví dụ?
++ Prednisolone, methylprednisolone
+- Hydrocortisone
+- Dexamethasone
+- Betamethasone
+= 18–36 giờ.
+% Corticosteroid toàn thân dùng 10 ngày.
+? Cách ngừng?
++ Giảm liều dần
+- Ngừng đột ngột
+- Tăng liều trước khi ngừng
+- Không cần quan tâm
+= Tránh suy thượng thận cấp.
+% Toa prednisone ví dụ trong bài.
+? Cách dùng?
++ Prednisone 5 mg, mỗi lần 02 viên × 3 lần/ngày (hoặc tổng liều buổi sáng), lúc no, đợt ~5 ngày
+- 50 viên/ngày
+- 01 viên/tuần
+- Uống lúc đói buổi tối
+= Ví dụ bài.
+% Corticosteroid toàn thân.
+? Thời điểm uống tổng liều?
++ Buổi sáng, lúc no
+- Nửa đêm
+- Lúc đói buổi tối
+- Bất kỳ
+= Theo nhịp sinh lý.
+% Tác dụng phụ corticosteroid trên chuyển hóa.
+? Đúng?
++ Tăng đường huyết, béo phì, tăng lipid
+- Hạ đường huyết
+- Sụt cân
+- Giảm lipid
+= Corticoid.
+% Tác dụng phụ corticoid trên xương.
+? Đúng?
++ Loãng xương, hoại tử xương vô mạch, chậm tăng trưởng
+- Tăng mật độ xương
+- Không ảnh hưởng
+- Sỏi thận
+= Corticoid.
+% Tác dụng phụ corticoid trên mắt.
+? Đúng?
++ Tăng nhãn áp, đục thủy tinh thể
+- Cận thị
+- Viêm kết mạc
+- Mù màu
+= Corticoid.
+% Corticosteroid tại chỗ dùng > 1 tháng.
+? Coi chừng?
++ Nấm Candida
+- Herpes
+- Sâu răng
+- Lưỡi bản đồ
+= Cân nhắc thêm kháng nấm.
+% Cách dùng corticoid tại chỗ trong miệng.
+? Đúng?
++ Giữ thuốc tiếp xúc ≥ 3 phút; không ăn uống 30 phút sau
+- Súc rồi ăn ngay
+- Nuốt ngay
+- Bôi lên răng
+= Cách dùng.
+% Toa corticoid tại chỗ mức vừa.
+? Ví dụ?
++ Triamcinolone acetonide 0,1% thoa 4–5 lần/ngày
+- Hydrocortisone 0,5%
+- Fluocinonide 0,05%
+- Dexamethasone tiêm
+= Mức vừa.
+% Toa corticoid tại chỗ mạnh dạng súc.
+? Ví dụ?
++ Dexamethasone elixir 0,5 mg/5 mL súc 1 muỗng cà phê 1 phút, 4–5 lần/ngày
+- Hydrocortisone 0,5%
+- Triamcinolone 0,1%
+- Betamethasone uống
+= Tổn thương rộng.
+% Viêm nướu tróc vảy.
+? Dạng corticoid tiện lợi?
++ Máng (khay) chứa thuốc đeo qua đêm
+- Viên uống liều cao
+- Tiêm tĩnh mạch
+- Xịt mũi
+= Máng thuốc.
+% Tiêm corticoid trong tổn thương.
+? Chỉ định?
++ Lichen phẳng khó trị, viêm môi u hạt, áp-tơ lớn; tiêm nội khớp không do nhiễm khuẩn
+- Áp xe răng
+- Viêm mô tế bào
+- Herpes cấp
+= Tiêm tại chỗ.
+% Liều triamcinolone acetonide tiêm trong tổn thương theo bài.
+? Đáp án?
++ 2–3 mg
+- 200 mg
+- 50 mg
+- 1 g
+= Tiêm trong tổn thương.
+% Chỉ định corticoid trong RHM.
+? Đúng?
++ Loét miễn dịch, dị ứng, phù nề sau phẫu thuật lớn, khớp thái dương hàm
+- Áp xe răng có mủ
+- Nấm miệng
+- Herpes cấp
+= Chỉ định.
+% Phản vệ.
+? Thuốc chính?
++ Epinephrine (corticoid chỉ hỗ trợ)
+- Corticoid uống
+- NSAID
+- Kháng sinh
+= Dị ứng.
+% Theo giáo trình, không dùng corticoid toàn thân cho?
+? Đáp án?
++ Loét dạ dày, đái tháo đường, ung thư máu, viêm gan, thai, cho con bú
+- Áp-tơ nhẹ
+- Lichen nhẹ
+- Sau nhổ răng khôn
+= Chống chỉ định theo giáo trình.
+% Ngừng NSAID.
+? Đúng?
++ Ngừng ngay được, không cần giảm dần
+- Phải giảm dần 2 tuần
+- Không bao giờ ngừng
+- Phải tăng liều trước
+= So sánh.
+% Corticoid toàn thân kéo dài.
+? Ức chế trục nào?
++ Hạ đồi – tuyến yên – thượng thận
+- Tuyến giáp
+- Tụy
+- Sinh dục duy nhất
+= Ức chế thượng thận.
+% Bệnh nhân dùng corticoid lâu ngừng đột ngột, mệt lả, tụt huyết áp.
+? Nghĩ đến?
++ Suy thượng thận cấp
+- Hạ đường huyết
+- Dị ứng
+- Nhiễm trùng
+= Không ngừng đột ngột.
+% Mức tác dụng hydrocortisone acetate 0,5% tại chỗ.
+? Đáp án?
++ Nhẹ
+- Vừa
+- Mạnh
+- Rất mạnh
+= Bảng.
+@vd
+% Bệnh nhân 30 tuổi khỏe, đau sau nhổ răng khôn.
+? Toa giảm đau phối hợp hợp lý?
++ Ibuprofen 400 mg mỗi 6 giờ sau ăn + paracetamol 500 mg mỗi 6 giờ, 3–4 ngày
+- Ibuprofen + diclofenac
+- Aspirin + ibuprofen
+- Corticoid toàn thân 2 tuần
+= NSAID + paracetamol.
+% Bệnh nhân 55 tuổi có tiền sử nhồi máu cơ tim, đau răng.
+? Tránh thuốc nào?
++ Celecoxib (coxib tăng nguy cơ tim mạch)
+- Paracetamol
+- Ibuprofen liều thấp ngắn ngày luôn cấm tuyệt đối
+- Thuốc tê
+= Coxib.
+% Bệnh nhân viêm dạ dày, đau sau phẫu thuật, cần chống viêm.
+? Lựa chọn ít hại dạ dày?
++ Celecoxib (nếu không có bệnh tim mạch) hoặc NSAID + PPI
+- Aspirin liều cao
+- Indomethacin lúc đói
+- Diclofenac lúc đói
+= COX-2.
+% Bệnh nhân dùng warfarin đau răng.
+? Toa?
++ Paracetamol; tránh NSAID
+- Ibuprofen
+- Naproxen
+- Aspirin
+= Chảy máu.
+% Bệnh nhân suy thận đau răng.
+? Toa?
++ Paracetamol liều phù hợp; tránh NSAID
+- Ibuprofen liều tối đa
+- Naproxen
+- Diclofenac
+= Thận.
+% Bệnh nhân tăng huyết áp dùng lisinopril cần giảm đau 7 ngày.
+? Lưu ý?
++ NSAID làm giảm tác dụng hạ áp, hại thận – ưu tiên paracetamol, NSAID ngắn nhất nếu cần
+- Không tương tác
+- Tăng liều NSAID
+- Ngưng thuốc hạ áp
+= Tương tác.
+% Bệnh nhân lichen trợt đau, không bệnh toàn thân.
+? Toa?
++ Corticoid tại chỗ (triamcinolone 0,1% hoặc fluocinonide 0,05% gel) 4–5 lần/ngày, giữ ≥ 3 phút
+- Prednisone toàn thân 3 tháng
+- Kháng sinh
+- NSAID
+= Tại chỗ là chính.
+% Bệnh nhân áp-tơ nhỏ đau.
+? Toa tại chỗ?
++ Triamcinolone acetonide 0,1% bôi niêm mạc 4–5 lần/ngày, không ăn 30 phút sau
+- Dexamethasone tiêm tĩnh mạch
+- Kháng sinh
+- Acyclovir
+= Áp-tơ.
+% Bệnh nhân nhiều loét áp-tơ rải rác khắp miệng.
+? Dạng corticoid phù hợp?
++ Súc miệng (dexamethasone elixir 0,5 mg/5 mL)
+- Gel bôi từng điểm
+- Tiêm từng ổ
+- Viên uống liều cao
+= Tổn thương rộng.
+% Bệnh nhân sau phẫu thuật răng khôn lệch ngầm khó, dự kiến sưng nhiều.
+? Corticoid có thể dùng?
++ Dexamethasone liều ngắn quanh phẫu thuật (theo chỉ định) để giảm phù nề
+- Prednisone 1 tháng
+- Hydrocortisone bôi
+- Không bao giờ
+= Phù nề sau phẫu thuật.
+% Bệnh nhân đái tháo đường cần corticoid sau phẫu thuật.
+? Lưu ý?
++ Tăng đường huyết – cân nhắc lợi ích, theo dõi đường máu, phối hợp bác sĩ
+- Không ảnh hưởng
+- Hạ đường huyết
+- Dùng liều cao kéo dài
+= Corticoid.
+% Bệnh nhân dùng prednisolone 20 mg/ngày 3 tháng cần nhổ răng.
+? Lưu ý?
++ Nguy cơ suy thượng thận khi stress, nhiễm trùng, chậm lành – phối hợp bác sĩ về liều
+- Ngưng prednisolone trước 1 ngày
+- Không lưu ý
+- Tăng liều gấp 10 cho mọi bệnh nhân
+= Corticoid kéo dài.
+% Bệnh nhân lichen dùng corticoid tại chỗ 6 tuần, xuất hiện mảng trắng cạo được.
+? Toa thêm?
++ Kháng nấm (nystatin/miconazole)
+- Tăng corticoid
+- Kháng sinh
+- Acyclovir
+= Bội nhiễm Candida.
+% Trẻ 8 tuổi 25 kg đau răng.
+? NSAID phù hợp và liều?
++ Ibuprofen 5–10 mg/kg/lần (125–250 mg), mỗi 6–8 giờ, sau ăn
+- Aspirin
+- Diclofenac 50 mg × 3
+- Celecoxib 400 mg
+= Ibuprofen trẻ em; tránh aspirin (Reye).
+% Bệnh nhân đau khớp thái dương hàm không do nhiễm khuẩn, kéo dài, không đáp ứng.
+? Có thể?
++ Tiêm corticoid nội khớp
+- Kháng sinh
+- Kháng nấm
+- Nhổ răng
+= Chỉ định.
+% Bệnh nhân bị hồng ban đa dạng nặng ở miệng.
+? Corticoid?
++ Tại chỗ; toàn thân ngắn ngày theo chuyên khoa khi nặng
+- Không bao giờ
+- Chỉ kháng sinh
+- Chỉ acyclovir
+= Chỉ định.
+% Bệnh nhân dùng NSAID kéo dài bị đi ngoài phân đen.
+? Nghĩ đến?
++ Chảy máu tiêu hóa – ngưng NSAID, khám ngay
+- Do ăn uống
+- Do kháng sinh
+- Bình thường
+= Tác dụng phụ.
+% Bệnh nhân 60 tuổi tiền sử loét dạ dày, cần NSAID ngắn ngày.
+? Kê kèm?
++ Thuốc bảo vệ dạ dày (PPI, ví dụ omeprazole 20 mg/ngày)
+- Aspirin
+- Rượu
+- Không cần
+= Giảm nguy cơ.
+% Bệnh nhân pemphigoid nướu.
+? Dạng corticoid phù hợp?
++ Clobetasol/fluocinonide gel trong máng đeo
+- Hydrocortisone 0,5%
+- Tiêm tĩnh mạch
+- Không dùng
+= Mạnh, tại chỗ.
+% Bệnh nhân viêm môi u hạt.
+? Điều trị corticoid?
++ Tiêm trong tổn thương (triamcinolone)
+- Bôi hydrocortisone nhẹ
+- Uống kháng sinh
+- Không điều trị
+= Tiêm tại chỗ.
+% Bệnh nhân hỏi vì sao kháng sinh không giảm liều dần nhưng corticoid lại phải giảm.
+? Giải thích?
++ Corticoid kéo dài ức chế thượng thận, ngừng đột ngột gây suy thượng thận cấp
+- Vì corticoid đắt
+- Vì kháng sinh độc hơn
+- Không khác
+= So sánh.
+% Bệnh nhân cao tuổi đau răng, tiền sử xuất huyết tiêu hóa, đang dùng aspirin.
+? Toa?
++ Paracetamol; tránh NSAID khác
+- Ibuprofen + aspirin
+- Naproxen
+- Diclofenac
+= Nhiều nguy cơ.
+% Bệnh nhân dùng naproxen hỏi sao chỉ uống 2 lần/ngày.
+? Giải thích?
++ Thời gian bán thải dài 12–17 giờ
+- Vì thuốc yếu
+- Vì độc
+- Vì đắt
+= Naproxen.
+% Bệnh nhân hỏi uống ibuprofen trước thủ thuật có lợi không.
+? Tư vấn?
++ Có thể dùng trước để giảm đau sau thủ thuật (giảm đau dự phòng) nếu không chống chỉ định
+- Tuyệt đối cấm
+- Phải uống 2 g trước
+- Chỉ dùng corticoid
+= Kiểm soát đau.
+% Bệnh nhân lupus dùng corticoid lâu bị nấm miệng, loãng xương.
+? Nhận định?
++ Tác dụng phụ corticoid; điều trị nấm, phối hợp bác sĩ, dự phòng
+- Không liên quan
+- Tăng liều
+- Ngưng đột ngột
+= Tác dụng phụ.
+% Bệnh nhân lo lắng về corticoid bôi miệng.
+? Tư vấn?
++ Hấp thu toàn thân ít khi dùng đúng, ngắn hạn; theo dõi nấm khi dùng lâu
+- Rất độc, không bao giờ dùng
+- Gây Cushing chắc chắn
+- Gây nghiện
+= Tại chỗ.
+% Bệnh nhân nữ 25 tuổi khỏe, đau sau phẫu thuật nha chu.
+? Toa ngắn ngày?
++ Ibuprofen 400 mg × 4 lần/ngày sau ăn × 3–4 ngày
+- Prednisone 1 tháng
+- Aspirin trước phẫu thuật
+- Kháng sinh 2 tuần đơn thuần
+= NSAID.
+% Bệnh nhân dùng NSAID hỏi có thể uống kèm rượu.
+? Tư vấn?
++ Không; tăng nguy cơ loét, chảy máu dạ dày
+- Có, giúp giảm đau
+- Có, nếu ít
+- Không ảnh hưởng
+= Tác dụng phụ tiêu hóa.
+% Bệnh nhân hỏi tại sao ibuprofen có hạn 2.400 mg/ngày.
+? Giải thích?
++ Vượt liều tăng độc tính dạ dày, thận, tim mạch mà không tăng hiệu quả giảm đau đáng kể
+- Để tiết kiệm
+- Không có lý do
+- Vì thuốc yếu
+= Liều tối đa.
+% Bệnh nhân dùng corticoid súc miệng cho áp-tơ hỏi có nuốt được không.
+? Tư vấn?
++ Súc 1 phút rồi nhổ, không nuốt (giảm hấp thu toàn thân)
+- Nuốt hết
+- Nuốt nửa
+- Uống thay nước
+= Tại chỗ.
+@nc
+% Bệnh nhân hen, loét dạ dày, đang dùng warfarin, đau sau nhổ răng.
+? Toa giảm đau tối ưu?
++ Paracetamol liều chuẩn (± codeine ngắn ngày nếu cần), tránh mọi NSAID
+- Ibuprofen + PPI
+- Celecoxib
+- Aspirin
+= Tổng hợp chống chỉ định.
+% Bệnh nhân suy tim, phù, dùng furosemide; đau răng.
+? Vì sao tránh NSAID?
++ Giữ muối nước, làm nặng suy tim, giảm tác dụng lợi tiểu, hại thận
+- Không ảnh hưởng
+- Gây hạ huyết áp có lợi
+- Chỉ đau dạ dày
+= Tim mạch, thận.
+% Bệnh nhân dùng prednisone 30 mg/ngày 14 ngày cho pemphigus, nay muốn tự ngừng.
+? Tư vấn?
++ Không tự ngừng; giảm liều dần theo bác sĩ
+- Ngừng ngay
+- Giảm còn 0 trong 1 ngày
+- Đổi sang NSAID
+= Suy thượng thận.
+% Bệnh nhân đái tháo đường, loét dạ dày; lichen phẳng trợt nặng.
+? Hướng corticoid?
++ Ưu tiên tại chỗ mạnh/tiêm trong tổn thương; tránh toàn thân; nếu bắt buộc do chuyên khoa cân nhắc
+- Prednisone liều cao 3 tháng
+- Không điều trị
+- NSAID
+= Chống chỉ định tương đối.
+% Thai phụ 32 tuần đau răng dữ dội.
+? Toa giảm đau?
++ Paracetamol; tránh NSAID (đóng sớm ống động mạch); xử lý nguyên nhân
+- Ibuprofen
+- Diclofenac
+- Aspirin liều cao
+= Thai kỳ.
+% Bệnh nhân dị ứng sulfonamid, loét dạ dày; cần chống viêm sau phẫu thuật.
+? Lựa chọn?
++ Tránh celecoxib; dùng NSAID không chọn lọc kèm PPI ngắn ngày hoặc paracetamol
+- Celecoxib
+- Aspirin
+- Không giảm đau
+= Celecoxib và sulfonamid.
+% Bệnh nhân dùng sertraline và ibuprofen, chảy máu kéo dài sau nhổ.
+? Giải thích?
++ SSRI + NSAID tăng nguy cơ chảy máu
+- Do thuốc tê
+- Do răng
+- Không liên quan
+= Tương tác.
+% Bệnh nhân dùng corticoid kéo dài có áp xe răng.
+? Lưu ý?
++ Triệu chứng viêm có thể bị che lấp; nhiễm trùng lan nhanh – dẫn lưu sớm, kháng sinh, theo dõi sát
+- Không nguy cơ
+- Tăng corticoid
+- Chờ tự khỏi
+= Ức chế miễn dịch.
+% Bệnh nhân lichen dùng fluocinonide gel nhưng nuốt ngay sau bôi, không đỡ.
+? Hướng dẫn?
++ Lau khô niêm mạc, bôi, giữ ≥ 3 phút, không ăn uống 30 phút
+- Tăng lên uống
+- Bôi lên răng
+- Dùng 1 lần/tuần
+= Cách dùng.
+% Bệnh nhân suy gan nặng cần giảm đau.
+? Hướng?
++ Paracetamol liều giảm; tránh NSAID (nguy cơ chảy máu, thận)
+- Ibuprofen liều cao
+- Paracetamol 4 g/ngày
+- Aspirin
+= Gan.
+% Bệnh nhân dùng ciprofloxacin, nha sĩ thêm diclofenac.
+? Nguy cơ?
++ Co giật (NSAID tăng độc thần kinh quinolone)
+- Giảm đau tốt hơn
+- Không tương tác
+- Hạ đường huyết
+= Tương tác.
+% Bệnh nhân hen nặng đau răng, hỏi có dùng ibuprofen được không vì từng dùng an toàn.
+? Tư vấn?
++ Nếu chưa từng co thắt với NSAID có thể thận trọng; người hen do aspirin tuyệt đối tránh – ưu tiên paracetamol
+- Mọi bệnh nhân hen đều dùng thoải mái
+- Không bao giờ dùng paracetamol
+- Dùng aspirin
+= Hen do aspirin.
+% Bệnh nhân pemphigus dùng corticoid liều cao, đường huyết tăng.
+? Hướng?
++ Phối hợp bác sĩ: theo dõi, điều chỉnh, cân nhắc thuốc tiết kiệm corticoid
+- Ngưng corticoid đột ngột
+- Bỏ qua
+- Tăng corticoid
+= Tác dụng phụ.
+% Bệnh nhân phản vệ do thuốc, nha sĩ cho uống prednisone rồi theo dõi.
+? Nhận định?
++ Sai; epinephrine tiêm bắp là chính, corticoid chỉ hỗ trợ
+- Đúng
+- Nên thêm NSAID
+- Nên cho về
+= Phản vệ.
+% Trẻ 10 tuổi bị sốt siêu vi, đau răng; mẹ cho uống aspirin.
+? Nguy cơ?
++ Hội chứng Reye – tránh aspirin ở trẻ em
+- Không nguy cơ
+- Chỉ đau dạ dày
+- Tăng hiệu quả
+= Trẻ em.
+% So sánh NSAID và corticoid khi chọn cho đau sau nhổ răng đơn giản.
+? Lựa chọn hợp lý?
++ NSAID ± paracetamol (giảm đau trực tiếp); corticoid không phải lựa chọn đầu
+- Corticoid toàn thân
+- Kháng sinh
+- Kháng nấm
+= So sánh.
+% Bệnh nhân lichen trợt kháng trị với corticoid tại chỗ mạnh.
+? Lựa chọn tiếp?
++ Tiêm trong tổn thương, corticoid toàn thân ngắn hoặc tacrolimus (chuyên khoa)
+- Kháng sinh
+- NSAID
+- Phẫu thuật cắt rộng
+= Lichen.
+% Bệnh nhân dùng methylprednisolone 4 mg/ngày lâu năm cần phẫu thuật lớn.
+? Phối hợp?
++ Đánh giá trục thượng thận, bổ sung corticoid quanh phẫu thuật theo bác sĩ nếu cần
+- Ngưng thuốc
+- Không cần
+- Thay bằng NSAID
+= Stress.
+% Tổng hợp: thuốc nào giảm liều dần, thuốc nào ngừng ngay?
+? Đúng?
++ Corticoid toàn thân > 5 ngày: giảm dần; NSAID, kháng sinh: ngừng không cần giảm dần
+- Tất cả đều giảm dần
+- Kháng sinh giảm dần
+- NSAID giảm dần
+= So sánh.
+% Bệnh nhân phẫu thuật xương hàm lớn, sưng nề, có đái tháo đường kiểm soát tốt.
+? Dùng corticoid giảm phù nề?
++ Có thể dùng ngắn ngày (dexamethasone) sau khi cân nhắc, theo dõi đường máu sát
+- Tuyệt đối cấm
+- Dùng prednisone 3 tháng
+- Dùng thay kháng sinh
+= Cân nhắc lợi ích – nguy cơ.

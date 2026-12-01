@@ -1,0 +1,703 @@
+@cb
+% Vitamin tan trong dầu.
+? Gồm?
++ A, D, E, K
+- B, C
+- B1, B6, B12
+- C, PP
+= Dự trữ được, dễ tích lũy.
+% Vitamin tan trong nước.
+? Gồm?
++ Nhóm B, C
+- A, D
+- E, K
+- A, E
+= Thải qua nước tiểu.
+% Thiếu vitamin D khi răng đang phát triển.
+? Hậu quả?
++ Thiểu sản men – ngà, sinh men/ngà bất toàn; còi xương
+- Phì đại nướu
+- Lưỡi to
+- Răng to
+= Vitamin D.
+% Thiếu vitamin C.
+? Biểu hiện nướu?
++ Sưng, chảy máu (scorbut)
+- Phì đại do thuốc
+- Teo nướu
+- Mảng trắng
+= Vitamin C.
+% Thiếu nhóm B.
+? Biểu hiện miệng?
++ Áp-tơ tái phát, viêm môi, viêm khóe, viêm lưỡi, teo gai
+- Phì đại nướu
+- Răng to
+- Sắc tố nâu
+= Nhóm B.
+% Toa vitamin C điều trị scorbut người lớn.
+? Liều theo bài?
++ 250–500 mg/ngày chia nhiều lần, ≥ 2 tuần
+- 5 g/lần
+- 10 mg/ngày
+- 1 lần/tháng
+= Vitamin C.
+% Vitamin C.
+? Chống chỉ định?
++ Thiếu G6PD, sỏi thận, tăng oxalat niệu, thalassemia
+- Tăng huyết áp
+- Đái tháo đường
+- Hen
+= Vitamin C.
+% Vitamin B1 tiêm tĩnh mạch.
+? Nguy cơ?
++ Sốc phản vệ – hạn chế, nếu tiêm thì chậm trong 10 phút
+- Không nguy cơ
+- Gây chảy máu
+- Gây sỏi
+= B1.
+% Toa B1 thiếu nhẹ.
+? Liều?
++ 10–25 mg/ngày, uống cùng bữa ăn
+- 3 g/ngày
+- 1 mg/tuần
+- 300 mg/lần mỗi giờ
+= B1.
+% Toa B2 điều trị viêm khóe do thiếu B2.
+? Liều tối đa theo bài?
++ Tối đa 30 mg/ngày
+- 3 g/ngày
+- 0,1 mg/ngày
+- 300 mg/lần
+= B2.
+% Vitamin B6 liều cao kéo dài.
+? Tác dụng phụ?
++ Viêm dây thần kinh ngoại biên, lệ thuộc pyridoxin
+- Phì đại nướu
+- Sỏi thận
+- Chảy máu
+= B6.
+% Bệnh nhân lao dùng isoniazid.
+? Vitamin bổ sung phòng viêm dây thần kinh?
++ B6
+- C
+- K
+- A
+= Isoniazid.
+% Toa PP điều trị pellagra người lớn.
+? Liều?
++ 300–500 mg/ngày chia nhiều lần
+- 1 mg/ngày
+- 10 g/lần
+- 1 lần/tháng
+= PP.
+% PP liều cao.
+? Tác dụng phụ?
++ Đỏ bừng mặt, rát, buồn nôn, loét dạ dày, độc gan, tăng đường huyết
+- Phì đại nướu
+- Sỏi thận
+- Răng đổi màu
+= PP.
+% Vitamin A bôi.
+? Chỉ định trong RHM theo bài?
++ Điều trị bạch sản
+- Sâu răng
+- Áp xe
+- Herpes
+= Vitamin A.
+% Vitamin E dự phòng.
+? Liều?
++ 10–20 mg/ngày
+- 1 g/ngày
+- 100 mg/giờ
+- 0,1 mg/ngày
+= Vitamin E.
+% Viên phối hợp B1 + B6 + B12.
+? Chỉ định?
++ Dự phòng thiếu nhóm B, đau dây thần kinh, viêm loét miệng
+- Nhiễm khuẩn
+- Nấm
+- Áp xe
+= 3B.
+% Bệnh nhân dùng viên B1-B6-B12, nước tiểu hồng.
+? Tư vấn?
++ Bình thường, do vitamin
+- Tiểu máu, cấp cứu
+- Nhiễm trùng tiểu
+- Ngưng thuốc ngay
+= 3B.
+% Thuốc chống trầm cảm.
+? Thời gian có tác dụng chống trầm cảm?
++ 3–4 tuần
+- 1 giờ
+- 1 ngày
+- 1 năm
+= Chống trầm cảm.
+% TCA (amitriptyline).
+? Tác dụng phụ kháng cholinergic?
++ Khô miệng, buồn ngủ, mờ mắt, táo bón, bí tiểu
+- Tăng tiết nước bọt
+- Tiêu chảy
+- Mất ngủ
+= TCA.
+% Toa amitriptyline cho đau mạn vùng mặt.
+? Liều theo bài?
++ 25–75 mg/ngày chia nhiều lần (bắt đầu thấp)
+- 1 g/ngày
+- 5 mg/tuần
+- 500 mg/lần
+= Amitriptyline.
+% Fluoxetine.
+? Liều thường dùng?
++ 20 mg/ngày
+- 200 mg/ngày
+- 2 mg/tuần
+- 1 g/ngày
+= SSRI.
+% Kê thuốc chống trầm cảm.
+? Lưu ý số lượng?
++ Số lượng hạn chế (nguy cơ tự sát)
+- Kê nhiều cho tiện
+- Không giới hạn
+- Kê 1 năm
+= Chống trầm cảm.
+% Benzodiazepine hay dùng trước điều trị nha.
+? Toa?
++ Diazepam 5 mg, 1 viên 2 giờ trước làm răng
+- Diazepam 50 mg sau làm răng
+- Morphine
+- Amitriptyline
+= Lo âu.
+% Bệnh nhân uống diazepam trước khi làm răng.
+? Dặn dò?
++ Có người đi cùng, không lái xe, không uống rượu
+- Tự lái xe về
+- Uống rượu cho thư giãn
+- Không cần dặn
+= Benzodiazepine.
+% Benzodiazepine.
+? Tránh ở bệnh nhân?
++ Tăng nhãn áp
+- Sâu răng
+- Viêm nướu
+- Áp-tơ
+= Thận trọng.
+% Buspirone.
+? Đặc điểm?
++ Chống lo âu không phải benzodiazepine
+- Opioid
+- NSAID
+- Kháng sinh
+= Buspirone.
+% Pilocarpine.
+? Cơ chế?
++ Chủ vận cholinergic
+- Kháng cholinergic
+- Ức chế COX
+- Kháng histamine
+= Tăng tiết nước bọt.
+% Toa pilocarpine cho khô miệng sau xạ trị.
+? Liều theo bài?
++ 5 mg × 3 lần/ngày, uống 1 giờ trước ăn
+- 50 mg × 3 lần
+- 5 mg/tuần
+- 500 mg/ngày
+= Pilocarpine.
+% Toa pilocarpine cho Sjögren.
+? Liều?
++ 5 mg × 4 lần/ngày
+- 50 mg × 4 lần
+- 1 mg/tuần
+- 100 mg/ngày
+= Sjögren.
+% Pilocarpine.
+? Chống chỉ định?
++ Hen không kiểm soát, glaucoma góc đóng, viêm mống mắt cấp
+- Sâu răng
+- Khô miệng
+- Tăng huyết áp đã kiểm soát
+= Pilocarpine.
+% Tác dụng phụ pilocarpine.
+? Đúng?
++ Vã mồ hôi, chảy nước bọt, tiểu nhiều, đỏ mặt
+- Khô miệng
+- Táo bón
+- Bí tiểu
+= Cholinergic.
+% Toa cevimeline cho Sjögren.
+? Liều?
++ 30 mg × 3 lần/ngày
+- 300 mg × 3 lần
+- 3 mg/tuần
+- 1 g/ngày
+= Cevimeline.
+% Thuốc tăng tiết nước bọt.
+? Điều kiện hiệu quả?
++ Tuyến còn mô chức năng
+- Tuyến đã xơ hóa hoàn toàn
+- Không phụ thuộc
+- Chỉ khi có sỏi
+= Mẹo nhớ.
+% Đau dây V.
+? Thuốc trụ cột?
++ Carbamazepine, oxcarbazepine
+- Paracetamol
+- Ibuprofen
+- Morphine
+= Đau dây V.
+% Carbamazepine.
+? Cơ chế?
++ Chẹn kênh Na⁺ phụ thuộc điện thế, ổn định màng thần kinh
+- Ức chế COX
+- Chủ vận opioid
+- Kháng histamine
+= Carbamazepine.
+% Toa carbamazepine khởi đầu cho đau dây V.
+? Liều?
++ 100 mg × 1–2 lần/ngày, tăng dần, uống trong/sau ăn
+- 1.200 mg ngay ngày đầu
+- 10 mg/tuần
+- 2 g/ngày
+= Khởi đầu thấp.
+% Carbamazepine.
+? Tác dụng phụ cần theo dõi xét nghiệm?
++ Suy tủy – công thức máu 3 tháng đầu; hạ natri
+- Đường huyết
+- Lipid
+- Thị lực
+= Carbamazepine.
+% Người mang HLA-B*15:02 dùng carbamazepine.
+? Nguy cơ?
++ Stevens–Johnson/TEN
+- Phì đại nướu
+- Táo bón
+- Mất ngủ
+= Gen châu Á.
+% Phenytoin.
+? Tác dụng phụ răng miệng?
++ Phì đại nướu (~50%)
+- Khô miệng
+- Mòn răng
+- Lưỡi bản đồ
+= Phenytoin.
+% Toa gabapentin đau thần kinh.
+? Liều theo bài?
++ 300 mg, đến 3 lần/ngày
+- 3 g/lần
+- 3 mg/ngày
+- 1 lần/tháng
+= Gabapentin.
+% Liều tối đa lidocaine (có adrenaline).
+? Đáp án?
++ 4,4 mg/kg, tổng ≤ 300 mg
+- 20 mg/kg
+- 1 mg/kg
+- 1.000 mg
+= Lidocaine.
+% Liều tối đa articaine 4%.
+? Đáp án?
++ 7 mg/kg, tổng ≤ 500 mg
+- 2 mg/kg
+- 20 mg/kg
+- 1.000 mg
+= Articaine.
+% Liều tối đa prilocaine 4%.
+? Đáp án?
++ 6 mg/kg, tổng ≤ 400 mg
+- 2 mg/kg
+- 20 mg/kg
+- 100 mg
+= Prilocaine.
+% Liều tối đa mepivacaine 3%.
+? Đáp án?
++ 4,4 mg/kg, tổng ≤ 300 mg
+- 10 mg/kg
+- 1 mg/kg
+- 1.000 mg
+= Mepivacaine.
+% 1 ống lidocaine 2% 1,8 mL.
+? Chứa bao nhiêu mg?
++ 36 mg
+- 3,6 mg
+- 360 mg
+- 18 mg
+= 20 mg/mL × 1,8.
+% 1 ống articaine 4% 1,8 mL.
+? Chứa bao nhiêu mg?
++ 72 mg
+- 7,2 mg
+- 720 mg
+- 36 mg
+= 40 mg/mL × 1,8.
+% Articaine.
+? Không dùng cho?
++ Trẻ < 4 tuổi
+- Người lớn khỏe
+- Phụ nữ không mang thai
+- Người 30 tuổi
+= Articaine.
+% Prilocaine.
+? Thận trọng?
++ Methemoglobin huyết, thiếu máu hồng cầu hình liềm
+- Tăng huyết áp nhẹ
+- Sâu răng
+- Viêm nướu
+= Prilocaine.
+% Mepivacaine 3% không co mạch.
+? Phù hợp với?
++ Người cần hạn chế adrenaline
+- Phẫu thuật dài cần cầm máu
+- Không bao giờ dùng
+- Chỉ trẻ sơ sinh
+= Mepivacaine.
+@vd
+% Bệnh nhân 60 kg cần gây tê lidocaine 2% có adrenaline.
+? Số ống tối đa?
++ Khoảng 7 ống (264 mg)
+- 15 ống
+- 2 ống
+- 20 ống
+= 4,4 × 60 = 264 mg ÷ 36.
+% Bệnh nhân 60 kg dùng articaine 4%.
+? Số ống tối đa?
++ Khoảng 5 ống (420 mg)
+- 10 ống
+- 2 ống
+- 15 ống
+= 7 × 60 = 420 mg ÷ 72.
+% Trẻ 20 kg cần lidocaine 2%.
+? Liều tối đa?
++ 88 mg (khoảng 2,4 ống)
+- 300 mg
+- 36 mg
+- 500 mg
+= 4,4 × 20.
+% Bệnh nhân lo âu nhiều trước nhổ răng khôn.
+? Toa?
++ Diazepam 5 mg uống 2 giờ trước; người đi cùng, không lái xe
+- Diazepam 5 mg × 30 viên
+- Morphine
+- Rượu
+= Kê tối thiểu.
+% Bệnh nhân 75 tuổi lo âu cần an thần.
+? Lưu ý?
++ Giảm liều benzodiazepine (nguy cơ lú lẫn, té ngã)
+- Liều người trẻ
+- Gấp đôi liều
+- Kèm rượu
+= Người già.
+% Bệnh nhân khô miệng sau xạ trị, hen kiểm soát kém.
+? Pilocarpine?
++ Chống chỉ định (hen không kiểm soát) – dùng nước bọt nhân tạo, fluor, kẹo không đường
+- Dùng liều cao
+- Dùng kèm chẹn beta
+- Không cần lưu ý
+= Pilocarpine.
+% Bệnh nhân Sjögren đang dùng chẹn beta, bệnh tim.
+? Lưu ý cevimeline?
++ Thận trọng (tim, hen, chẹn beta)
+- Không lưu ý
+- Tăng liều
+- Ưu tiên tuyệt đối
+= Cevimeline.
+% Bệnh nhân đau dây V, người Việt, chuẩn bị dùng carbamazepine.
+? Nên làm?
++ Xét nghiệm HLA-B*15:02 nếu có điều kiện
+- Không cần
+- Dùng liều cao ngay
+- Phối hợp phenytoin luôn
+= Phòng SJS.
+% Bệnh nhân dùng carbamazepine 2 tháng, sốt, đau họng, loét miệng.
+? Nghĩ đến?
++ Giảm bạch cầu hạt/suy tủy – xét nghiệm công thức máu ngay
+- Áp-tơ đơn thuần
+- Herpes
+- Cảm cúm
+= Theo dõi.
+% Bệnh nhân dùng carbamazepine, nha sĩ định kê clarithromycin.
+? Nguy cơ?
++ Tăng nồng độ carbamazepine (độc)
+- Giảm nồng độ
+- Không tương tác
+- Hạ đường huyết
+= Tương tác.
+% Bệnh nhân đau dây V không đáp ứng carbamazepine.
+? Lựa chọn?
++ Oxcarbazepine, gabapentin, baclofen hoặc phối hợp phenytoin; chuyển thần kinh
+- Kháng sinh
+- NSAID liều cao
+- Nhổ răng
+= Thay thế.
+% Bệnh nhân rát miệng mạn, không tổn thương, xét nghiệm bình thường.
+? Hướng thuốc?
++ Thuốc chống trầm cảm liều thấp (amitriptyline) hoặc clonazepam theo chuyên khoa
+- Kháng sinh
+- Corticoid toàn thân
+- Opioid
+= Rát miệng.
+% Bệnh nhân dùng amitriptyline than khô miệng.
+? Hướng?
++ Tác dụng kháng cholinergic; tư vấn uống nước, fluor, phối hợp bác sĩ điều chỉnh
+- Tăng liều
+- Thêm atropin
+- Bỏ qua
+= TCA.
+% Bệnh nhân dùng TCA cần gây tê có adrenaline.
+? Lưu ý?
++ Liều nha khoa thông thường an toàn; dùng adrenaline tối thiểu, hút ngược
+- Cấm tuyệt đối
+- Tăng adrenaline
+- Không cần hút ngược
+= Theo bài.
+% Bệnh nhân scorbut chảy máu nướu.
+? Toa?
++ Vitamin C 250–500 mg/ngày chia nhiều lần ≥ 2 tuần + điều trị nha chu, cải thiện ăn uống
+- Vitamin K tiêm
+- Kháng sinh dài
+- Corticoid
+= Scorbut.
+% Bệnh nhân viêm khóe miệng do thiếu B2, ăn uống kém, nghiện rượu.
+? Toa?
++ Phối hợp vitamin nhóm B (thiếu B2 hay kèm thiếu B khác) + chế độ ăn
+- Chỉ kháng nấm
+- Vitamin A liều cao
+- Vitamin D
+= B2.
+% Bệnh nhân thalassemia muốn uống vitamin C liều cao.
+? Tư vấn?
++ Tránh – tăng hấp thu sắt, nặng quá tải sắt
+- Uống thoải mái
+- Uống gấp đôi
+- Không ảnh hưởng
+= Chống chỉ định.
+% Bệnh nhân sỏi thận hỏi uống vitamin C 2 g/ngày.
+? Tư vấn?
++ Tránh liều cao (sỏi oxalat)
+- Tốt, nên uống
+- Không ảnh hưởng
+- Uống 5 g
+= Vitamin C.
+% Bệnh nhân uống B6 200 mg/ngày 3 tháng, tê bì chân.
+? Nghĩ đến?
++ Viêm dây thần kinh ngoại biên do B6 liều cao
+- Thiếu B6
+- Đái tháo đường chắc chắn
+- Thiếu canxi
+= B6.
+% Bệnh nhân pellagra kèm loét dạ dày tiến triển.
+? Lưu ý PP liều cao?
++ Chống chỉ định khi loét dạ dày tiến triển – cân nhắc, phối hợp bác sĩ
+- Không lưu ý
+- Tăng liều
+- Uống lúc đói
+= PP.
+% Bệnh nhân thiếu G6PD.
+? Tránh vitamin nào liều cao?
++ Vitamin C (tan máu)
+- Vitamin B1
+- Vitamin E liều thấp
+- Vitamin D liều thường
+= Chống chỉ định.
+% Bệnh nhân lo âu, có thai, cần thuốc an thần.
+? Hướng?
++ Ưu tiên biện pháp không thuốc; tránh buspirone; thuốc nếu cần do sản khoa cân nhắc
+- Diazepam liều cao
+- Buspirone
+- Zopiclone
+= Thai kỳ.
+% Bệnh nhân động kinh có rát miệng, nha sĩ định kê fluoxetine.
+? Lưu ý?
++ Thận trọng ở động kinh (hạ ngưỡng co giật) – phối hợp bác sĩ
+- Không lưu ý
+- Tăng liều
+- Kèm tramadol
+= Fluoxetine.
+% Bệnh nhân viêm dây thần kinh do isoniazid.
+? Toa B6 điều trị?
++ 25–50 mg/lần, ≤ 3 lần/ngày
+- 1 g/ngày
+- 0,1 mg/ngày
+- Tiêm liều cao kéo dài
+= B6.
+% Bệnh nhân Sjögren, suy gan.
+? Liều pilocarpine?
++ 5 mg × 2 lần/ngày
+- 5 mg × 4 lần/ngày
+- 10 mg × 4 lần
+- Không dùng được
+= Suy gan.
+% Bệnh nhân thiếu máu hồng cầu hình liềm cần gây tê.
+? Tránh thuốc?
++ Prilocaine
+- Lidocaine
+- Articaine liều đúng
+- Mepivacaine
+= Methemoglobin.
+% Bệnh nhân 3 tuổi cần gây tê.
+? Tránh?
++ Articaine (trẻ < 4 tuổi)
+- Lidocaine liều đúng
+- Không gây tê
+- Mọi thuốc tê
+= Articaine.
+% Bệnh nhân cần hạn chế adrenaline (bệnh tim chưa ổn định nhẹ).
+? Thuốc tê?
++ Mepivacaine 3% không co mạch (liều tối thiểu), phối hợp tim mạch
+- Lidocaine adrenaline 1:50.000 nhiều ống
+- Articaine liều tối đa
+- Cocaine
+= Mepivacaine.
+% Bệnh nhân dùng zopiclone mất ngủ, có COPD.
+? Lưu ý?
++ Tránh khi bệnh hô hấp
+- An toàn tuyệt đối
+- Tăng liều
+- Kèm opioid
+= Zopiclone.
+% Bệnh nhân dùng phenytoin, phì đại nướu.
+? Hướng?
++ Kiểm soát mảng bám; phối hợp bác sĩ cân nhắc đổi thuốc
+- Cắt nướu mỗi tháng
+- Kháng sinh dài
+- Ngưng phenytoin tự ý
+= Phenytoin.
+@nc
+% Bệnh nhân 50 kg cần nhổ nhiều răng, đã tiêm 4 ống lidocaine 2%.
+? Còn được tiêm thêm tối đa?
++ Khoảng 2 ống (tối đa 220 mg ≈ 6 ống; đã dùng 144 mg)
+- 10 ống
+- 0 ống
+- 6 ống
+= 4,4 × 50 = 220 mg.
+% Trẻ 15 kg, nha sĩ định dùng 2 ống lidocaine 2%.
+? Đánh giá?
++ Vượt liều tối đa (66 mg ≈ 1,8 ống) – nguy cơ ngộ độc
+- An toàn
+- Quá ít
+- Phải dùng 4 ống
+= 4,4 × 15.
+% Bệnh nhân co giật sau tiêm 8 ống lidocaine, 55 kg.
+? Nghĩ đến?
++ Ngộ độc thuốc tê do quá liều (tối đa ~242 mg ≈ 6,7 ống)
+- Dị ứng
+- Động kinh không liên quan
+- Hạ đường huyết
+= Tính liều.
+% Bệnh nhân người Việt dùng carbamazepine 3 tuần, sốt, bong da, loét miệng.
+? Nghĩ đến và xử trí?
++ SJS/TEN (liên quan HLA-B*15:02) – ngừng thuốc, cấp cứu
+- Áp-tơ
+- Herpes
+- Dị ứng nhẹ, tiếp tục
+= Phòng bằng xét nghiệm gen.
+% Bệnh nhân đang dùng IMAO, cần carbamazepine.
+? Lưu ý?
++ Chống chỉ định khi đang dùng IMAO; cách nhau ≥ 2 tuần
+- Dùng cùng lúc
+- Không tương tác
+- Tăng liều
+= Chống chỉ định.
+% Bệnh nhân lo âu, đang dùng opioid giảm đau mạn; nha sĩ định thêm diazepam.
+? Nguy cơ?
++ Suy hô hấp, an thần sâu
+- Không tương tác
+- Giảm hiệu quả
+- Tăng huyết áp
+= Benzodiazepine + opioid.
+% Bệnh nhân xạ trị đầu cổ, khô miệng nặng, glaucoma góc đóng.
+? Hướng?
++ Tránh pilocarpine; dùng nước bọt nhân tạo, fluor, kiểm soát đường, khám định kỳ
+- Pilocarpine liều cao
+- Cevimeline liều cao
+- Atropin
+= Chống chỉ định.
+% Bệnh nhân suy thận, đau dây thần kinh.
+? Lưu ý gabapentin?
++ Thận trọng, chỉnh liều theo chức năng thận
+- Tăng liều
+- Không lưu ý
+- Thay bằng NSAID
+= Gabapentin.
+% Bệnh nhân trầm cảm có ý tưởng tự sát, đau mạn vùng mặt.
+? Kê TCA?
++ Số lượng hạn chế, phối hợp tâm thần, theo dõi sát
+- Kê 3 tháng
+- Không cần hỏi
+- Kê kèm benzodiazepine nhiều
+= Nguy cơ tự sát.
+% Bệnh nhân thiếu nhiều vitamin do nghiện rượu: viêm lưỡi, viêm khóe, viêm dây thần kinh.
+? Toa hợp lý?
++ B1 + B6 + B12 phối hợp, PP/B2 nếu cần, dinh dưỡng; phối hợp cai rượu
+- Chỉ vitamin C liều cao
+- Vitamin A liều cao
+- Kháng sinh
+= Nhóm B.
+% Bệnh nhân tự uống vitamin A liều cao lâu dài, đau đầu, nôn.
+? Nghĩ đến?
++ Thừa vitamin A (tích lũy vì tan trong dầu)
+- Thiếu vitamin A
+- Viêm màng não
+- Không liên quan
+= Tan trong dầu.
+% Bệnh nhân có thai dùng vitamin A liều cao.
+? Nguy cơ?
++ Quái thai
+- Không nguy cơ
+- Tốt cho thai
+- Chỉ gây buồn nôn
+= Liên hệ Bài 7.
+% Bệnh nhân đau dây V dùng carbamazepine, natri máu 125 mmol/L, lú lẫn.
+? Nghĩ đến?
++ Hạ natri do carbamazepine
+- Đột quỵ chắc chắn
+- Hạ đường huyết
+- Không liên quan
+= Tác dụng phụ.
+% Bệnh nhân 70 kg cần phẫu thuật dài, dùng articaine 4%.
+? Tổng liều tối đa?
++ 490 mg (≈ 6,8 ống)
+- 700 mg
+- 300 mg
+- 1.000 mg
+= 7 × 70 = 490 (≤ 500).
+% Bệnh nhân lo âu, nha sĩ kê 30 viên diazepam "dùng dần".
+? Nhận định?
++ Không hợp lý – benzodiazepine gây nghiện; kê tối thiểu cho thủ thuật
+- Hợp lý
+- Nên kê 60 viên
+- Nên kê kèm rượu
+= Lạm dụng.
+% Bệnh nhân có thai đau dây V.
+? Lưu ý carbamazepine?
++ Có nguy cơ cho thai – phối hợp thần kinh, sản khoa cân nhắc
+- An toàn tuyệt đối
+- Tăng liều
+- Không cần hỏi
+= Thận trọng.
+% Bệnh nhân Sjögren dùng pilocarpine, vã mồ hôi nhiều, tiểu nhiều.
+? Hướng?
++ Tác dụng phụ cholinergic; điều chỉnh liều/đổi cevimeline
+- Tăng liều
+- Thêm atropin liều cao
+- Bỏ qua
+= Pilocarpine.
+% Bệnh nhân dị ứng carbamazepine cần thuốc đau dây V.
+? Lưu ý oxcarbazepine?
++ Thận trọng vì phản ứng chéo
+- An toàn tuyệt đối
+- Tăng liều
+- Không liên quan
+= Oxcarbazepine.
+% Bệnh nhân suy dinh dưỡng, áp-tơ tái phát, viêm lưỡi, thiếu máu hồng cầu to.
+? Toa?
++ B12, folate (± nhóm B) sau xét nghiệm, điều trị nguyên nhân
+- Vitamin C
+- Vitamin D
+- Kháng sinh
+= Nhóm B.
+% Tổng hợp liều tối đa thuốc tê.
+? Đúng?
++ Lidocaine 4,4 mg/kg (300), articaine 7 (500), prilocaine 6 (400), mepivacaine 4,4 (300)
+- Tất cả 10 mg/kg
+- Lidocaine 7, articaine 4,4
+- Không giới hạn
+= Tóm tắt.

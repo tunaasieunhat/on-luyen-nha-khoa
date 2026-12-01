@@ -1,0 +1,703 @@
+@cb
+% Sinh viên viết toa: "Amoxicillin 500 mg – 21 viên – uống 1 viên × 3 lần/ngày × 7 ngày".
+? Lỗi theo quy định ghi số?
++ Số < 10 phải có số 0 phía trước (01 viên, 07 ngày)
+- Phải ghi 0,5 g thay 500 mg
+- Phải viết tắt Amox
+- Không lỗi
+= Quy tắc số 0 phía trước.
+% Toa ghi "Paracetamol 0,5 g".
+? Cách ghi đúng?
++ Paracetamol 500 mg
+- Paracetamol ,5 g
+- Paracetamol 0,50 g
+- Para 500
+= Lượng < 1 g viết bằng mg.
+% Toa ghi "Dung dịch X ,5 mL".
+? Nguy cơ?
++ Dễ đọc thành 5 mL (gấp 10 lần)
+- Không nguy cơ
+- Đọc thành 0,05 mL
+- Đọc thành 50 mL
+= Luôn có số 0 trước dấu phẩy.
+% Toa ghi "Thuốc Y 5,0 mg".
+? Nguy cơ?
++ Dễ đọc thành 50 mg
+- Không nguy cơ
+- Đọc thành 0,5 mg
+- Đọc thành 500 mg
+= Không có số 0 thừa phía sau.
+% Bệnh nhân 3 tuổi.
+? Ghi tuổi trên toa?
++ Ghi tuổi bằng tháng (36 tháng)
+- Ghi "trẻ nhỏ"
+- Không cần ghi
+- Ghi năm sinh của mẹ
+= < 5 tuổi ghi tháng.
+% Bệnh nhân 9 tuổi.
+? Ghi trên toa?
++ Ghi rõ tuổi hoặc ngày sinh
+- Không cần ghi tuổi
+- Ghi tuổi bằng tháng bắt buộc
+- Ghi "học sinh"
+= < 12 tuổi.
+% Tên bệnh nhân trên toa.
+? Cách viết?
++ IN HOA, kèm địa chỉ
+- Viết thường, viết tắt
+- Chỉ ghi tên gọi
+- Chỉ ghi số điện thoại
+= Quy định.
+% Toa in máy xong còn khoảng giấy trống phía trên chữ ký.
+? Xử lý?
++ Gạch chéo phần trống rồi ký, ghi họ tên
+- Để trống
+- Viết thêm thuốc bổ
+- Cắt bỏ phần trống
+= Chống thêm thuốc.
+% Bác sĩ muốn sửa một dòng toa.
+? Đúng?
++ Hạn chế sửa; nếu sửa phải rõ ràng, có chữ ký xác nhận
+- Dùng bút xóa
+- Viết đè
+- Tẩy bằng gôm
+= Quy định.
+% Toa viết bằng bút chì.
+? Nhận định?
++ Sai; phải viết bằng mực không tẩy xóa
+- Đúng
+- Đúng nếu chữ đẹp
+- Đúng với toa ngắn
+= Hình thức.
+% Thuốc một hoạt chất paracetamol.
+? Cách ghi tên?
++ Tên chung quốc tế (INN) + hàm lượng, có thể kèm tên thương mại trong ngoặc
+- Chỉ tên thương mại
+- Viết tắt
+- Ghi "thuốc giảm đau"
+= INN.
+% Thuốc phối hợp spiramycin + metronidazole.
+? Cách ghi?
++ Ghi theo tên thương mại (Rodogyl)
+- Chỉ ghi "kháng sinh"
+- Viết tắt S+M
+- Không được kê
+= Thuốc nhiều hoạt chất.
+% Toa ghi "Amox 500".
+? Lỗi?
++ Viết tắt, thiếu đơn vị
+- Không lỗi
+- Thiếu tên thương mại
+- Thiếu màu thuốc
+= Không viết tắt.
+% Nội dung bắt buộc cho mỗi thuốc.
+? Đủ thông tin?
++ Tên, hàm lượng, số lượng, đường dùng, liều, thời gian điều trị
+- Chỉ tên thuốc
+- Tên và giá
+- Tên và màu
+= Quy định.
+% Hấp thu thuốc.
+? Định nghĩa?
++ Thuốc đi từ nơi dùng vào hệ tuần hoàn
+- Thuốc ra khỏi cơ thể
+- Thuốc biến đổi ở gan
+- Thuốc gắn protein
+= Dược động học.
+% Thải trừ thuốc.
+? Gồm?
++ Chuyển hóa + bài tiết
+- Hấp thu + phân bố
+- Chỉ bài tiết qua thận
+- Chỉ qua mồ hôi
+= Mẹo nhớ.
+% Cơ quan chuyển hóa thuốc chủ yếu.
+? Đáp án?
++ Gan
+- Thận
+- Phổi
+- Da
+= Chuyển hóa.
+% Bài tiết thuốc chủ yếu.
+? Qua?
++ Thận (nước tiểu)
+- Gan duy nhất
+- Tóc
+- Móng
+= Bài tiết.
+% Bệnh nhân suy thận.
+? Nguy cơ khi dùng thuốc thải qua thận?
++ Tích lũy thuốc → giảm liều hoặc đổi thuốc
+- Thuốc mất tác dụng
+- Không ảnh hưởng
+- Tăng hấp thu
+= Thải trừ.
+% Bệnh nhân xơ gan.
+? Nguy cơ khi dùng thuốc chuyển hóa ở gan?
++ Tích lũy thuốc → giảm liều hoặc chọn thuốc khác
+- Không ảnh hưởng
+- Thuốc thải nhanh hơn
+- Tăng hiệu quả có lợi
+= Bệnh gan.
+% Ba kiểu phân bố thuốc.
+? Đúng?
++ Huyết tương; huyết tương + gian bào; huyết tương + gian bào + trong tế bào
+- Gan; thận; phổi
+- Máu; nước tiểu; mồ hôi
+- Uống; tiêm; bôi
+= Phân bố.
+% Thuốc có thể thải qua sữa.
+? Ý nghĩa?
++ Thận trọng khi kê cho phụ nữ cho con bú
+- Không ý nghĩa
+- Tăng hiệu quả
+- Chỉ ảnh hưởng mẹ
+= Bài tiết qua tuyến.
+% Ba điều tuân thủ khi kê toa.
+? Đúng?
++ Chẩn đoán đúng → chọn thuốc phù hợp → ghi toa khi có chỉ định, rõ ràng
+- Kê nhiều thuốc cho chắc
+- Kê theo yêu cầu bệnh nhân
+- Kê theo quảng cáo
+= Nguyên tắc.
+% Tương tác thuốc.
+? Định nghĩa?
++ Một thuốc làm thay đổi cường độ tác dụng của thuốc khác khi dùng đồng thời
+- Thuốc tác dụng lên vi khuẩn
+- Thuốc hết hạn
+- Thuốc dị ứng
+= Tương tác.
+% Tương tác nguy hiểm nhất.
+? Ở thuốc nào?
++ Độc tính cao, chỉ số điều trị hẹp; người bệnh nặng
+- Vitamin
+- Nước muối
+- Kem đánh răng
+= Tương tác.
+% Paracetamol + codeine.
+? Mục đích phối hợp?
++ Tăng tác dụng giảm đau (2 cơ chế)
+- Kháng khuẩn
+- Kháng nấm
+- Chống đông
+= Phối hợp có lợi.
+% Amoxicillin + acid clavulanic.
+? Vai trò clavulanic?
++ Ức chế β-lactamase, giúp amoxicillin không bị phá hủy
+- Giảm đau
+- Kháng nấm
+- Chống viêm
+= Phối hợp có lợi.
+% Rodogyl.
+? Mục đích phối hợp?
++ Phổ rộng: vi khuẩn ái khí + kỵ khí vùng miệng
+- Giảm đau
+- Chống viêm
+- Kháng virus
+= Spiramycin + metronidazole.
+% NSAID + paracetamol.
+? Lợi ích?
++ Giảm đau tốt hơn, có thể giảm liều từng thuốc
+- Tăng độc gan
+- Kháng khuẩn
+- Không lợi ích
+= Phối hợp.
+% Bệnh nhân dùng warfarin, nha sĩ định kê ibuprofen.
+? Nguy cơ?
++ Tăng chảy máu
+- Giảm đau kém
+- Hạ đường huyết
+- Không tương tác
+= NSAID + chống đông.
+% Bệnh nhân uống metronidazole và rượu.
+? Phản ứng?
++ Kiểu disulfiram: đỏ mặt, buồn nôn, nôn, tim nhanh
+- Không phản ứng
+- Buồn ngủ nhẹ
+- Tăng hiệu quả kháng sinh
+= Metronidazole + rượu.
+% Bệnh nhân dùng statin, nha sĩ định kê clarithromycin.
+? Nguy cơ?
++ Tăng độc tính statin (tiêu cơ vân)
+- Giảm hiệu quả kháng sinh
+- Không tương tác
+- Hạ huyết áp
+= Macrolide + statin.
+% Bệnh nhân tăng huyết áp dùng lợi tiểu, nha sĩ định kê NSAID dài ngày.
+? Nguy cơ?
++ Giảm tác dụng hạ áp, hại thận
+- Tăng tác dụng hạ áp
+- Không tương tác
+- Hạ đường huyết
+= NSAID + hạ áp.
+% Tổn thương miệng tại chỗ do thuốc.
+? Ví dụ?
++ Ngậm aspirin cạnh răng gây bỏng niêm mạc
+- Phì đại nướu do phenytoin
+- Khô miệng do amitriptyline
+- SJS do carbamazepine
+= Tại chỗ.
+% Tổn thương miệng do phản ứng toàn thân với thuốc.
+? Ví dụ?
++ Lichen, hồng ban đa dạng, hoại tử thượng bì nhiễm độc
+- Bỏng aspirin tại chỗ
+- Mòn răng
+- Sâu răng
+= Toàn thân.
+% Trước khi kê đơn.
+? Việc phải kiểm tra?
++ Tiền sử dị ứng, liều, chống chỉ định, thuốc đang dùng
+- Giá thuốc
+- Màu viên thuốc
+- Nhà thuốc gần nhà
+= Trước kê đơn.
+% Bệnh nhân hỏi có cần kể thuốc bổ, thực phẩm chức năng.
+? Tư vấn?
++ Có, vì có thể tương tác
+- Không cần
+- Chỉ kể thuốc kê đơn
+- Chỉ kể thuốc tiêm
+= Kể cả không kê đơn.
+% Nhóm cần thận trọng đặc biệt khi kê thuốc.
+? Đúng?
++ Trẻ em, phụ nữ có thai, cho con bú, người cao tuổi, bệnh gan, thận, tim, cơ địa dị ứng
+- Thanh niên khỏe
+- Vận động viên
+- Người không bệnh
+= Nhóm nguy cơ.
+% Toa mẫu áp xe quanh chóp răng 36 ở người lớn.
+? Kháng sinh trong ví dụ?
++ Amoxicillin 500 mg – 21 viên – uống 01 viên × 3 lần/ngày × 07 ngày
+- Amoxicillin 500 mg – 03 viên – 01 ngày
+- Ciprofloxacin
+- Fluconazole
+= Ví dụ bài.
+% Toa mẫu paracetamol.
+? Cách dùng trong ví dụ?
++ 01 viên 500 mg/lần khi đau, cách ≥ 4–6 giờ, không quá 08 viên/ngày
+- 05 viên/lần
+- Uống liên tục mỗi giờ
+- 20 viên/ngày
+= Ví dụ bài.
+% Lời dặn trong toa kháng sinh.
+? Đúng?
++ Uống đủ liều kể cả khi hết đau; ngưng và quay lại nếu mẩn ngứa, khó thở
+- Hết đau thì ngưng
+- Uống gấp đôi nếu quên
+- Chia cho người nhà
+= Lời dặn.
+% Lời dặn khi kê NSAID.
+? Đúng?
++ Uống sau ăn
+- Uống lúc đói
+- Uống với rượu
+- Nhai nát
+= Giảm kích ứng dạ dày.
+% Mục đích ghi toa trong nha khoa.
+? Đúng?
++ Phòng/điều trị nhiễm khuẩn, điều trị bệnh hàm mặt, kiểm soát đau, giảm lo lắng
+- Tăng doanh thu
+- Bồi bổ sức khỏe
+- Theo yêu cầu bệnh nhân
+= Đại cương.
+% Toa thuốc có giá trị gì?
+? Đúng?
++ Mệnh lệnh điều trị có giá trị pháp lý
+- Chỉ là gợi ý
+- Không giá trị
+- Chỉ để thống kê
+= Hiểu nhanh.
+% Nếu xuất hiện tác dụng không mong muốn khi dùng nhiều thuốc.
+? Nghĩ đến?
++ Tương tác thuốc – rà soát toàn bộ thuốc, ngưng thuốc không cần
+- Bệnh nhân giả vờ
+- Thuốc giả
+- Không liên quan
+= Tương tác.
+% Ghi "3,0 g".
+? Đúng hay sai?
++ Sai – tránh dấu thập phân không cần thiết, ghi 3 g
+- Đúng
+- Đúng nếu chữ rõ
+- Đúng với kháng sinh
+= Quy tắc.
+% Ghi "0,50 mL".
+? Đúng hay sai?
++ Sai – không có số 0 thừa cuối; ghi 0,5 mL
+- Đúng
+- Đúng với trẻ em
+- Đúng với thuốc tiêm
+= Quy tắc.
+% Thông tin người kê trên đơn.
+? Bắt buộc?
++ Họ tên, trình độ chuyên môn, chữ ký, ngày tháng năm
+- Chỉ chữ ký
+- Chỉ tên phòng khám
+- Không cần
+= Hình thức.
+% Sau khi kê đơn.
+? Việc cần làm?
++ Tư vấn tác dụng phụ, khuyến khích báo lại, xử trí kịp thời
+- Không cần theo dõi
+- Cấm bệnh nhân gọi lại
+- Chỉ thu tiền
+= Sau kê đơn.
+% Thuốc chuyển hóa chủ yếu ở gan, bệnh nhân viêm gan cấp.
+? Nguyên tắc chung?
++ Tránh hoặc giảm liều thuốc độc gan/chuyển hóa ở gan; phối hợp bác sĩ
+- Tăng liều để đủ tác dụng
+- Không ảnh hưởng
+- Kê nhiều thuốc bổ gan là đủ
+= Thải trừ.
+@vd
+% Bệnh nhân 70 tuổi suy thận, viêm quanh chóp, cần kháng sinh.
+? Hướng kê?
++ Chọn kháng sinh phù hợp, chỉnh liều theo chức năng thận
+- Liều người trẻ
+- Gấp đôi liều
+- Không kê, để tự khỏi
+= Người già, bệnh thận.
+% Bệnh nhân đang dùng warfarin đau sau nhổ răng.
+? Thuốc giảm đau hợp lý?
++ Paracetamol liều thường, tránh NSAID
+- Ibuprofen liều cao
+- Aspirin
+- Diclofenac
+= Tương tác.
+% Bệnh nhân nghiện rượu cần điều trị nhiễm khuẩn kỵ khí.
+? Lưu ý khi chọn metronidazole?
++ Dặn không uống rượu trong và ≥ 48 giờ sau; nếu không tuân thủ cân nhắc thuốc khác
+- Không cần dặn
+- Uống với bia cho dễ
+- Tăng liều
+= Disulfiram.
+% Bệnh nhân dùng clarithromycin và simvastatin, đau cơ, nước tiểu sẫm.
+? Nghĩ đến?
++ Tiêu cơ vân do tương tác macrolide – statin
+- Cảm cúm
+- Dị ứng
+- Đau do răng
+= Tương tác.
+% Toa cho trẻ 4 tuổi.
+? Ghi tuổi đúng?
++ 48 tháng
+- 4 tuổi là đủ
+- Không cần
+- "Mẫu giáo"
+= < 5 tuổi ghi tháng.
+% Toa có chữ viết khó đọc, dược sĩ hỏi lại.
+? Bài học?
++ Viết rõ ràng, không viết tắt; ưu tiên in máy
+- Dược sĩ tự đoán
+- Bệnh nhân tự chọn
+- Bỏ qua
+= Hình thức.
+% Bệnh nhân hỏi vì sao không ngưng kháng sinh khi hết đau.
+? Giải thích?
++ Ngưng sớm dễ tái phát, kháng thuốc
+- Hết đau là khỏi
+- Kháng sinh gây nghiện
+- Để tiết kiệm
+= Lời dặn.
+% Sinh viên kê toa cho phụ nữ đang cho con bú.
+? Nguyên tắc?
++ Chọn thuốc an toàn khi cho con bú, liều thấp nhất hiệu quả, thời gian ngắn
+- Kê như bình thường
+- Ngưng cho con bú mọi trường hợp
+- Kê nhiều thuốc
+= Thải qua sữa.
+% Bệnh nhân đau răng nhiều, sinh viên kê paracetamol 1 g × 6 lần/ngày.
+? Lỗi?
++ Vượt liều tối đa (thường ≤ 4 g/ngày ở người lớn khỏe)
+- Liều thấp
+- Không lỗi
+- Phải kê 2 g/lần
+= Liều tối đa.
+% Bệnh nhân dị ứng penicillin, toa ghi amoxicillin.
+? Lỗi?
++ Chưa kiểm tra tiền sử dị ứng – amoxicillin cùng nhóm penicillin
+- Không lỗi
+- Chỉ lỗi hàm lượng
+- Chỉ lỗi chữ viết
+= Kiểm tra dị ứng.
+% Toa giảm đau phối hợp hợp lý cho đau sau phẫu thuật răng khôn (người lớn khỏe).
+? Đúng?
++ Ibuprofen 400 mg mỗi 6–8 giờ sau ăn + paracetamol 500 mg mỗi 6 giờ khi cần
+- Ibuprofen + diclofenac
+- Paracetamol 2 loại biệt dược cùng lúc
+- Aspirin + ibuprofen
+= NSAID + paracetamol.
+% Bệnh nhân dùng 2 biệt dược đều chứa paracetamol.
+? Nguy cơ?
++ Quá liều paracetamol, độc gan
+- Không nguy cơ
+- Tăng hiệu quả có lợi
+- Chỉ đau dạ dày
+= Rà soát thuốc.
+% Bệnh nhân viêm loét dạ dày cần giảm đau.
+? Lựa chọn hợp lý?
++ Paracetamol; tránh NSAID (hoặc kèm bảo vệ dạ dày nếu bắt buộc)
+- Ibuprofen liều cao lúc đói
+- Aspirin
+- Diclofenac
+= Thận trọng.
+% Bệnh nhân suy gan cần giảm đau.
+? Hướng?
++ Paracetamol liều giảm, theo dõi; tránh thuốc độc gan
+- Paracetamol 4 g/ngày
+- Không cần giảm liều
+- Codeine liều cao
+= Bệnh gan.
+% Toa ghi thời gian "uống đến khi hết".
+? Nhận định?
++ Thiếu cụ thể – phải ghi rõ số ngày điều trị
+- Đúng
+- Đúng với giảm đau
+- Đúng với kháng sinh
+= Quy định.
+% Toa ghi đường dùng "dùng".
+? Nhận định?
++ Không rõ; phải ghi uống/ngậm/bôi/súc
+- Đủ
+- Không cần ghi
+- Ghi "theo ý"
+= Đường dùng.
+% Bệnh nhân bị tiêu chảy khi dùng amoxicillin–clavulanate.
+? Tư vấn?
++ Tác dụng phụ thường gặp; uống đầu bữa ăn; nặng/kéo dài thì quay lại khám
+- Uống gấp đôi
+- Ngưng ngay tự ý
+- Bình thường, không cần quan tâm
+= Tác dụng phụ.
+% Bệnh nhân mang thai 3 tháng đầu cần thuốc.
+? Nguyên tắc?
++ Chỉ kê khi thật cần, chọn thuốc an toàn đã biết, phối hợp sản khoa
+- Kê như người thường
+- Kê nhiều để chắc
+- Không bao giờ được kê
+= Thai kỳ.
+% Bệnh nhân bị nổi mẩn ngứa ngày thứ 2 dùng kháng sinh.
+? Hướng?
++ Ngưng thuốc, khám lại, ghi nhận dị ứng, đổi nhóm khác
+- Uống thêm cho quen
+- Tăng liều
+- Bỏ qua
+= Xử trí tác dụng phụ.
+% Toa ghi "Paracetamol (Panadol) 500 mg".
+? Đúng hay sai?
++ Đúng: tên chung + tên thương mại trong ngoặc + hàm lượng
+- Sai, chỉ được ghi Panadol
+- Sai, phải ghi 0,5 g
+- Sai, phải viết tắt
+= Ghi tên thuốc.
+% Trẻ 20 kg cần amoxicillin.
+? Nguyên tắc ghi liều?
++ Tính theo cân nặng (mg/kg), ghi rõ mL/lần nếu dạng hỗn dịch
+- Liều người lớn
+- Nửa liều người lớn bất kể cân
+- Theo tuổi mẹ
+= Trẻ em.
+% Bệnh nhân người già đang dùng 8 loại thuốc.
+? Nguy cơ chính?
++ Tương tác thuốc, tác dụng phụ – rà soát kỹ, kê tối thiểu
+- Không nguy cơ
+- Tăng hấp thu có lợi
+- Không cần hỏi
+= Người cao tuổi.
+% Bệnh nhân bỏ uống thuốc buổi trưa.
+? Lời dặn hợp lý?
++ Uống liều kế tiếp đúng giờ, không gấp đôi; dặn cách chia liều phù hợp sinh hoạt
+- Uống gấp đôi tối
+- Ngưng hẳn
+- Uống cả 3 liều buổi tối
+= Tuân thủ.
+% Bệnh nhân đang dùng thuốc chống trầm cảm, nha sĩ định kê codeine.
+? Lưu ý?
++ Nguy cơ tăng an thần/tác dụng thần kinh – thận trọng, liều thấp, phối hợp bác sĩ
+- Không tương tác
+- Tăng liều
+- Phối hợp rượu
+= Tương tác.
+% Toa có nhiều thuốc không cần thiết (vitamin, men tiêu hóa) cho nhổ răng đơn giản.
+? Nhận định?
++ Không hợp lý – chỉ kê khi cần thiết
+- Hợp lý
+- Bắt buộc
+- Tăng hiệu quả
+= Nguyên tắc.
+% Bệnh nhân hỏi uống thuốc với sữa có được không.
+? Nguyên tắc chung?
++ Tùy thuốc; một số kháng sinh (tetracycline) giảm hấp thu khi uống với sữa – hướng dẫn cụ thể
+- Luôn được
+- Luôn cấm
+- Không quan trọng
+= Hấp thu.
+% Bệnh nhân dùng thuốc kháng acid và doxycycline cùng lúc.
+? Vấn đề?
++ Giảm hấp thu doxycycline – uống cách xa ≥ 2–3 giờ
+- Tăng hấp thu
+- Không vấn đề
+- Gây dị ứng
+= Tương tác hấp thu.
+% Toa ghi "Ibuprofen 400 mg – 10 viên – uống khi đau".
+? Thiếu thông tin gì?
++ Khoảng cách giữa các lần, liều tối đa/ngày, uống sau ăn
+- Không thiếu
+- Thiếu tên thương mại
+- Thiếu màu thuốc
+= Ghi đủ liều và cách dùng.
+% Bệnh nhân hỏi có thể dùng chung toa của người nhà.
+? Tư vấn?
++ Không; toa kê riêng theo chẩn đoán, cân nặng, bệnh kèm, dị ứng của từng người
+- Được nếu cùng bệnh
+- Được nếu cùng tuổi
+- Được với kháng sinh
+= Toa cá nhân.
+% Bệnh nhân hen dùng theophylline, nha sĩ định kê erythromycin.
+? Nguy cơ?
++ Tăng nồng độ theophylline (độc: loạn nhịp, co giật) – chọn kháng sinh khác
+- Giảm tác dụng theophylline
+- Không tương tác
+- Hạ đường huyết
+= Macrolide.
+@nc
+% Toa: "NGUYỄN VĂN B – 4 tuổi – Amoxicillin 250 mg/5 mL – uống 5 mL × 3 lần/ngày × 7 ngày".
+? Lỗi cần sửa?
++ Tuổi < 5 phải ghi tháng; số < 10 viết 05 mL, 07 ngày; ghi tổng số lượng (lọ)
+- Không lỗi
+- Phải ghi 0,25 g
+- Phải viết tắt
+= Nhiều quy tắc.
+% Bệnh nhân suy thận nặng đang chạy thận, cần giảm đau sau nhổ.
+? Lựa chọn?
++ Paracetamol liều phù hợp; tránh NSAID
+- Ibuprofen liều cao
+- Diclofenac
+- Aspirin
+= NSAID hại thận.
+% Bệnh nhân dùng warfarin cần kháng sinh, nha sĩ chọn clarithromycin.
+? Nguy cơ và hướng?
++ Macrolide tăng tác dụng warfarin → chảy máu; chọn kháng sinh khác hoặc theo dõi INR, phối hợp bác sĩ
+- Không nguy cơ
+- Giảm tác dụng warfarin
+- Ngưng warfarin tự ý
+= Tương tác.
+% Bệnh nhân bị phản ứng nặng sau khi nha sĩ kê metronidazole; bệnh nhân uống bia tối đó.
+? Bài học?
++ Lời dặn không uống rượu là bắt buộc, ghi rõ trên toa và giải thích
+- Không liên quan
+- Do dị ứng
+- Do ăn uống
+= Disulfiram.
+% Bệnh nhân lớn tuổi, suy thận, dùng lợi tiểu và ACE inhibitor; nha sĩ kê ibuprofen 7 ngày.
+? Nguy cơ?
++ Suy thận cấp ("bộ ba" NSAID + lợi tiểu + ACE inhibitor)
+- Không nguy cơ
+- Hạ đường huyết
+- Dị ứng
+= Tương tác nguy hiểm.
+% Bệnh nhân nghiện rượu, suy gan; đau răng.
+? Toa giảm đau?
++ Paracetamol liều thấp (≤ 2 g/ngày), ngắn ngày, theo dõi
+- Paracetamol 4 g/ngày
+- Ibuprofen liều cao
+- Không cần giảm liều
+= Độc gan.
+% Bệnh nhân động kinh dùng carbamazepine, nha sĩ định kê erythromycin.
+? Nguy cơ?
++ Erythromycin ức chế chuyển hóa → tăng nồng độ carbamazepine (độc)
+- Giảm nồng độ
+- Không tương tác
+- Gây hạ đường huyết
+= Chỉ số điều trị hẹp.
+% Đơn thuốc bị bệnh nhân viết thêm thuốc vào chỗ trống.
+? Phòng ngừa?
++ Gạch chéo phần trống từ dưới nội dung đến trên chữ ký
+- Viết to hơn
+- Dùng bút chì
+- Không cần
+= Quy định.
+% Phân tích toa sai: "Rodogyl 2 viên × 3 lần, 5 ngày" cho bệnh nhân có thai.
+? Vấn đề?
++ Thiếu số 0 (02 viên, 03 lần, 05 ngày); cần cân nhắc an toàn thai kỳ (metronidazole, spiramycin) và phối hợp sản khoa
+- Không vấn đề
+- Chỉ thiếu tên gốc
+- Chỉ sai giờ uống
+= Kiểm tra cả hình thức và chỉ định.
+% Bệnh nhân dùng thuốc chống kết tập (clopidogrel) cần nhổ 1 răng.
+? Hướng hợp lý?
++ Không tự ý ngưng; cầm máu tại chỗ tốt; tránh NSAID; phối hợp tim mạch khi cần
+- Ngưng 7 ngày tự ý
+- Kê aspirin thêm
+- Từ chối nhổ
+= Thuốc chống kết tập.
+% Bệnh nhân bị khô miệng do thuốc, sâu răng nhiều.
+? Hướng xử trí liên quan toa?
++ Rà thuốc gây khô miệng, phối hợp bác sĩ; kê fluor tăng cường, nước bọt nhân tạo
+- Kê thêm thuốc kháng cholinergic
+- Kháng sinh
+- Không cần
+= Tác dụng phụ thuốc.
+% Trẻ 18 kg cần paracetamol.
+? Liều mỗi lần?
++ Khoảng 10–15 mg/kg/lần (180–270 mg), cách 4–6 giờ
+- 1.000 mg/lần
+- 50 mg/lần
+- 500 mg × 6 lần/ngày
+= Liều trẻ em theo cân nặng.
+% Toa cho trẻ 18 kg dùng paracetamol hỗn dịch 160 mg/5 mL.
+? Thể tích mỗi lần gần đúng với 240 mg?
++ 7,5 mL
+- 75 mL
+- 0,75 mL
+- 2,5 mL
+= 240/160 × 5 = 7,5 mL.
+% Bệnh nhân dị ứng penicillin dạng phản vệ cần kháng sinh áp xe răng.
+? Lựa chọn thay thế?
++ Clindamycin (hoặc macrolide), tránh cả cephalosporin
+- Amoxicillin
+- Amoxicillin–clavulanate
+- Cefalexin
+= Dị ứng phản vệ.
+% Bệnh nhân hỏi sao bác sĩ không kê kháng sinh cho viêm tủy không biến chứng.
+? Giải thích?
++ Kháng sinh không giảm đau viêm tủy; điều trị là lấy tủy, giảm đau
+- Bác sĩ quên
+- Kháng sinh đắt
+- Kháng sinh nguy hiểm mọi lúc
+= Chỉ kê khi cần thiết.
+% Nha sĩ kê thuốc mới, bệnh nhân xuất hiện lichen dạng trợt sau 1 tháng.
+? Hướng?
++ Nghĩ phản ứng thuốc, ngừng/thay thuốc nghi ngờ, theo dõi
+- Kê thêm corticoid lâu dài, giữ thuốc
+- Không liên quan
+- Sinh thiết không cần ngừng thuốc
+= Tổn thương miệng do thuốc.
+% Bệnh nhân bệnh gan và thận cùng lúc.
+? Vì sao đặc biệt nguy hiểm?
++ Giảm cả chuyển hóa và bài tiết → tích lũy thuốc
+- Tăng thải trừ
+- Không ảnh hưởng
+- Tăng hấp thu
+= Mẹo nhớ.
+% Bệnh nhân đái tháo đường dùng sulfonylurea, nha sĩ định kê kháng sinh nhóm macrolide/fluoroquinolone.
+? Nguy cơ?
++ Rối loạn đường huyết (hạ đường huyết) – theo dõi, phối hợp bác sĩ
+- Không tương tác
+- Tăng đường huyết có lợi
+- Dị ứng
+= Tương tác.
+% Bệnh nhân nhận toa in máy nhưng thiếu chữ ký bác sĩ.
+? Giá trị?
++ Chưa hợp lệ – phải có chữ ký, ngày tháng, họ tên người kê
+- Hợp lệ
+- Hợp lệ nếu có dấu
+- Không cần
+= Hình thức.
+% Tổng hợp quy tắc ghi số.
+? Đúng?
++ Số 0 phía trước số < 10 và trước dấu phẩy; không số 0 thừa phía sau; < 1 g ghi mg
+- Luôn ghi thập phân
+- Ghi gram cho mọi thuốc
+- Viết tắt đơn vị tùy ý
+= Tóm tắt.
