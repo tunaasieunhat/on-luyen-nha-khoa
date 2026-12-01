@@ -1,0 +1,723 @@
+@cb
+@img f43
+% Thanh niên da sẫm, nướu dính có dải nâu đối xứng hai hàm, có từ nhỏ, không đổi (hình).
+? Chẩn đoán?
++ Tăng sắc tố sinh lý
+- Melanoma
+- Addison
+- Hình xăm amalgam
+= Đối xứng, ổn định, nướu dính.
+@img f44
+% Nữ 40 tuổi hút thuốc 20 năm, dát nâu ở nướu mặt môi vùng răng trước hàm dưới (hình).
+? Chẩn đoán?
++ Tăng sắc tố do hút thuốc lá
+- Melanoma
+- Peutz–Jeghers
+- Hình xăm than chì
+= Giảm dần sau bỏ thuốc.
+@img f45
+% Bệnh nhân lupus dùng hydroxychloroquine lâu năm, nướu và khẩu cái xanh xám (hình).
+? Nghĩ đến?
++ Tăng sắc tố do thuốc
+- Melanoma
+- Addison
+- Kim loại nặng nghề nghiệp
+= Thuốc chống sốt rét.
+@img f46
+% Nữ 35 tuổi có dát nâu 4 mm, giới hạn rõ ở viền môi đỏ môi dưới, nhiều năm không đổi (hình).
+? Chẩn đoán?
++ Dát hắc tố niêm mạc miệng
+- Melanoma
+- Nốt ruồi xanh
+- Tàn nhang
+= Dát hắc tố.
+@img f47
+% Bệnh nhân có nốt xanh đen nhỏ 5 mm ở khẩu cái, bề mặt nhẵn (hình).
+? Nghĩ đến?
++ Nốt ruồi xanh
+- Hình xăm amalgam chắc chắn
+- U máu
+- Kaposi
+= Nốt ruồi ở khẩu cái; sinh thiết cắt bỏ.
+@img f48
+% Nữ trẻ da sẫm có mảng nâu đen 2 cm ở niêm mạc má lớn nhanh trong 2 tuần (hình).
+? Nghĩ đến (sau khi sinh thiết loại trừ melanoma)?
++ U hắc tố gai (melanoacanthoma)
+- Melanoma
+- Dát hắc tố
+- Tăng sắc tố sinh lý
+= Phản ứng lành tính, tự thoái lui sau sinh thiết.
+@img f49
+% Ông 65 tuổi có mảng nhiều màu nâu – đen – xám, nổi gồ ở nướu hàm trên, răng lung lay (hình).
+? Nghĩ đến?
++ U hắc tố ác tính (melanoma)
+- Tăng sắc tố sinh lý
+- Hình xăm amalgam
+- Dát hắc tố
+= Khẩu cái cứng, nướu hàm trên.
+@img f50
+% Bệnh nhân mệt, sụt cân, huyết áp thấp, buồn nôn, sắc tố nâu đen ở nướu (hình).
+? Nghĩ đến?
++ Bệnh Addison
+- Hút thuốc
+- Peutz–Jeghers
+- Hemochromatosis
+= ACTH tăng → melanin tăng.
+@img f51
+% Bệnh nhân có nốt đỏ tím ở lưỡi, ấn kính nhạt màu (hình).
+? Chẩn đoán?
++ U máu
+- Melanoma
+- Bầm máu
+- Hình xăm amalgam
+= Mạch máu.
+@img f52
+% Ông 70 tuổi có nhiều nốt xanh tím ngoằn ngoèo mặt dưới lưỡi, không triệu chứng (hình).
+? Chẩn đoán?
++ Giãn tĩnh mạch dưới lưỡi
+- Kaposi
+- Melanoma
+- Hình xăm
+= Người lớn tuổi.
+@img f53
+% Bệnh nhân có dát xám xanh 6 mm ở nướu cạnh răng trám amalgam (hình).
+? Chẩn đoán?
++ Hình xăm amalgam
+- Melanoma
+- Nốt ruồi xanh
+- Tăng sắc tố sinh lý
+= Sắc tố ngoại sinh hay gặp nhất.
+@img f54
+% X-quang vùng dát xám ở sống hàm (sau nhổ răng trám amalgam) như hình.
+? Hình ảnh gợi ý?
++ Mảnh cản quang trong mô mềm – hình xăm amalgam
+- Sỏi tuyến nước bọt
+- Chân răng sót
+- Vôi hóa hạch
+= X-quang hỗ trợ.
+@img f55
+% Công nhân nhà máy ắc quy có dải xám xanh dọc viền nướu, rõ hơn ở vùng viêm (hình).
+? Nghĩ đến?
++ Nhiễm chì (đường Burton)
+- Tăng sắc tố sinh lý
+- Hút thuốc
+- Addison
+= Kim loại nặng.
+% Nguồn gốc sắc tố nội sinh.
+? Đúng?
++ Melanin, hemoglobin và hemosiderin
+- Amalgam
+- Than chì
+- Kim loại nặng
+= Nội sinh.
+% Nguồn sắc tố ngoại sinh.
+? Đúng?
++ Amalgam, than chì, kim loại nặng
+- Melanin
+- Hemosiderin
+- Bilirubin
+= Ngoại sinh.
+% Trình tự tiếp cận sang thương sắc tố.
+? Đúng?
++ Mô tả → phân loại → chẩn đoán phân biệt → quyết định
+- Sinh thiết → mô tả
+- Kê thuốc → theo dõi
+- Laser → sinh thiết
+= Không chẩn đoán chỉ dựa màu sắc.
+% Mô học tăng sắc tố sinh lý.
+? Đặc điểm?
++ Tăng melanin lớp đáy, không tăng số lượng tế bào hắc tố
+- Tăng số tế bào nevus
+- Hạt kim loại
+- Hemosiderin
+= Sinh lý.
+% Bệnh nhân hút thuốc hỏi sắc tố nướu có mất không.
+? Tư vấn?
++ Giảm dần sau khi bỏ thuốc (vài tháng – vài năm)
+- Không bao giờ mất
+- Sẽ hóa ung thư
+- Cần cắt bỏ
+= Tăng sắc tố do thuốc lá.
+% Tỷ lệ người hút thuốc có tăng sắc tố miệng.
+? Khoảng?
++ 25%
+- 1%
+- 90%
+- 100%
+= Ghi nhận nhiều ở nữ.
+% Người hút tẩu.
+? Vị trí sắc tố hay gặp?
++ Má, khẩu cái
+- Nướu răng cửa dưới
+- Bụng lưỡi
+- Môi trên
+= Hút tẩu.
+% Tăng sắc tố sau viêm.
+? Mô học?
++ Melanin rơi xuống lớp đệm, đại thực bào chứa melanin
+- Tăng tế bào nevus
+- Hạt graphite
+- Hạt amalgam
+= Sau viêm.
+% Bệnh nhân lichen phẳng có mảng nâu quanh vằn trắng ở má.
+? Nghĩ đến?
++ Tăng sắc tố sau viêm
+- Melanoma
+- Amalgam
+- Addison
+= Giảm khi kiểm soát viêm.
+% Bệnh nhân trứng cá dùng minocycline lâu, nướu và xương ổ xanh xám.
+? Nguyên nhân?
++ Tăng sắc tố do minocycline
+- Nhiễm chì
+- Addison
+- Melanoma
+= Thuốc.
+% Bệnh nhân tăng sắc tố do thuốc hỏi có nên tự ngưng thuốc.
+? Tư vấn?
++ Không tự ý ngừng; trao đổi bác sĩ kê đơn
+- Ngưng ngay
+- Giảm nửa liều
+- Đổi thuốc tự mua
+= Lưu ý.
+% Dát hắc tố niêm mạc miệng.
+? Kích thước điển hình?
++ Vài mm, thường < 1,5 cm
+- > 5 cm
+- Luôn > 2 cm
+- Chiếm toàn bộ miệng
+= Dát hắc tố.
+% Dát hắc tố điển hình, ổn định.
+? Xử trí?
++ Theo dõi; sinh thiết khi chưa chắc hoặc có dấu nghi ngờ
+- Cắt rộng ngay
+- Xạ trị
+- Laser bắt buộc
+= Dát hắc tố.
+% Nốt ruồi trong miệng.
+? Loại thường gặp nhất?
++ Nốt ruồi trong niêm mạc
+- Nốt ruồi tiếp nối
+- Nốt ruồi hỗn hợp
+- Nốt ruồi khổng lồ bẩm sinh
+= Phân loại nevus.
+% Nốt ruồi xanh.
+? Vị trí tế bào nevus?
++ Nằm sâu trong mô liên kết
+- Ở chỗ nối biểu mô
+- Chỉ ở lớp sừng
+- Trong xương
+= Nốt ruồi xanh.
+% Nốt ruồi trong miệng.
+? Xử trí khuyến cáo?
++ Sinh thiết cắt bỏ (vừa chẩn đoán vừa điều trị)
+- Theo dõi suốt đời
+- Đốt laser không sinh thiết
+- Bôi kem
+= Khó phân biệt melanoma sớm.
+% Melanoma miệng.
+? Tuổi và vị trí điển hình?
++ 60–70 tuổi; khẩu cái cứng và nướu hàm trên
+- Trẻ em; lưỡi
+- 20 tuổi; sàn miệng
+- Mọi tuổi; môi dưới
+= Melanoma.
+% Quy tắc ABCDE.
+? "C" là gì?
++ Màu không đồng nhất
+- Cứng
+- Chảy máu
+- Có từ nhỏ
+= Color.
+% Quy tắc ABCDE.
+? "E" là gì?
++ Thay đổi (tăng kích thước, nổi gồ, loét…)
+- Đều màu
+- Đối xứng
+- Nhỏ hơn 6 mm
+= Evolving.
+% Quy tắc ABCDE.
+? "D" thường là?
++ Đường kính > 6 mm
+- < 1 mm
+- Đúng 1 cm
+- Không quan trọng
+= Diameter.
+% Dấu ấn hóa mô miễn dịch melanoma.
+? Đáp án?
++ S-100, HMB-45, Melan-A
+- CD30
+- c-ANCA
+- p16 duy nhất
+= Melanoma.
+% Melanoma miệng.
+? Điều trị nền tảng?
++ Phẫu thuật cắt rộng bờ âm tính ± xạ trị; miễn dịch/nhắm trúng đích
+- Laser bề mặt
+- Corticoid
+- Theo dõi
+= Tiên lượng xấu do phát hiện muộn.
+% Bệnh Addison.
+? Cơ chế tăng sắc tố?
++ Giảm cortisol → tăng ACTH (cùng tiền chất MSH) → tăng melanin
+- Lắng đọng sắt
+- Lắng đọng kim loại
+- Tăng số tế bào hắc tố
+= Addison.
+% Peutz–Jeghers.
+? Polyp loại gì và biến chứng?
++ Polyp hamartoma ruột non; xuất huyết, lồng ruột, tăng nguy cơ ung thư
+- Polyp tuyến đại tràng; không biến chứng
+- Polyp mũi
+- Polyp dây thanh
+= Peutz–Jeghers.
+% Trẻ có 7 dát cà phê sữa lớn trên da.
+? Gợi ý?
++ U sợi thần kinh type 1 (NF1)
+- Peutz–Jeghers
+- Addison
+- Dát hắc tố
+= ≥ 6 dát.
+% Dát cà phê sữa bờ "bờ biển Maine", một bên, loạn sản xơ xương, dậy thì sớm.
+? Hội chứng?
++ McCune–Albright
+- NF1
+- Peutz–Jeghers
+- Gardner
+= McCune–Albright.
+% Hemochromatosis.
+? Nhuộm mô học?
++ Perls (hemosiderin) dương tính
+- Đỏ Congo
+- Fite
+- GMS
+= Melanin + hemosiderin.
+% Hemochromatosis.
+? Xét nghiệm?
++ Ferritin, độ bão hòa transferrin
+- TSH
+- c-ANCA
+- VDRL
+= Quá tải sắt.
+% Nghiệm pháp ấn kính.
+? Nhạt màu khi ấn nghĩa là?
++ Máu còn trong lòng mạch (u máu, giãn mạch)
+- Xuất huyết thoát mạch
+- Melanin
+- Amalgam
+= Ấn kính.
+% Bầm máu niêm mạc khi ấn kính.
+? Kết quả?
++ Không nhạt màu (máu đã thoát mạch)
+- Nhạt màu hoàn toàn
+- Chuyển trắng
+- Phát sáng
+= Xuất huyết.
+% Hình xăm amalgam.
+? Mô học?
++ Hạt kim loại dọc sợi collagen, màng đáy, quanh mạch
+- Tế bào nevus
+- Tế bào hắc tố hình nhánh
+- Hemosiderin
+= Không tiềm năng ác tính.
+% Hình xăm amalgam chắc chắn (tiền sử, X-quang cản quang, ổn định).
+? Xử trí?
++ Không cần điều trị, theo dõi
+- Cắt rộng
+- Xạ trị
+- Hóa trị
+= Amalgam.
+% Học sinh bị bút chì đâm khẩu cái, nay có dát xám đen.
+? Chẩn đoán?
++ Hình xăm than chì
+- Melanoma chắc chắn
+- Amalgam
+- Nốt ruồi
+= Hạt graphite.
+% Kim loại nặng.
+? Vì sao đường kim loại rõ hơn ở vùng viêm nướu?
++ Vi khuẩn tạo sulfide kim loại lắng đọng
+- Do máu nhiều
+- Do melanin
+- Do thuốc lá
+= Cơ chế.
+% Bệnh nhân dải xám viền nướu, nghi kim loại.
+? Cần làm?
++ Khai thác nghề nghiệp, thuốc, nguồn phơi nhiễm; xét nghiệm nồng độ kim loại
+- Sinh thiết ngay
+- Cạo vôi rồi về
+- Kháng sinh
+= Kim loại nặng.
+% Sang thương sắc tố lan tỏa, đối xứng.
+? Hướng nghĩ?
++ Sinh lý, thuốc lá, thuốc, Addison, kim loại
+- Melanoma
+- Amalgam đơn độc
+- Nốt ruồi
+= Lan tỏa.
+% Sang thương sắc tố khu trú đơn độc.
+? Danh sách cần nghĩ?
++ Dát hắc tố, nốt ruồi, amalgam, melanoma
+- Sinh lý
+- Addison
+- Hút thuốc
+= Khu trú.
+% Ghi nhớ tóm tắt bài.
+? Đúng?
++ Dát đơn độc luôn phải đánh giá khả năng melanoma
+- Mọi dát đều lành
+- Không cần sinh thiết dát sắc tố
+- Màu sắc đủ chẩn đoán
+= Tóm tắt.
+@vd
+% Bệnh nhân có dát đen 8 mm ở khẩu cái, mới xuất hiện 3 tháng, bờ không đều.
+? Xử trí?
++ Sinh thiết ngay (nghi melanoma)
+- Theo dõi 1 năm
+- Đốt laser
+- Bôi kem làm trắng
+= ABCDE.
+% Dát xám xanh ở khẩu cái, bệnh nhân chưa từng trám amalgam, X-quang không cản quang.
+? Hướng?
++ Sinh thiết loại trừ melanoma, nốt ruồi xanh
+- Kết luận amalgam
+- Không cần làm gì
+- Laser
+= Không tiền sử amalgam → sinh thiết.
+% Dát xám cạnh răng trám amalgam, X-quang không thấy cản quang.
+? Nhận định?
++ Không thấy cản quang không loại trừ amalgam (mảnh nhỏ); nếu điển hình, ổn định có thể theo dõi
+- Chắc chắn melanoma
+- Chắc chắn không phải amalgam
+- Phải cắt rộng
+= Lưu ý.
+% Bệnh nhân Addison cần nhổ răng khôn phẫu thuật.
+? Phối hợp?
++ Đánh giá kiểm soát bệnh, phối hợp nội tiết về liều corticoid khi stress
+- Ngưng hydrocortisone
+- Không cần hỏi
+- Luôn tăng liều gấp 10 cho mọi bệnh nhân
+= Không phải ai cũng cần tăng liều.
+% Bệnh nhân Addison có sắc tố nướu, hỏi có cần laser.
+? Tư vấn?
++ Sắc tố không cần điều trị riêng; điều trị nền là thay thế hormon
+- Laser ngay
+- Cắt nướu
+- Bôi corticoid
+= Addison.
+% Bệnh nhân Peutz–Jeghers.
+? Vai trò nha sĩ?
++ Nhận diện sắc tố, chuyển tiêu hóa/di truyền tầm soát lâu dài
+- Laser sắc tố là đủ
+- Không liên quan
+- Sinh thiết mọi dát
+= Peutz–Jeghers.
+% U hắc tố gai lớn nhanh.
+? Vì sao vẫn phải sinh thiết?
++ Lớn nhanh có thể giống melanoma; mô học mới phân biệt
+- Không cần
+- Để điều trị bắt buộc
+- Vì là ung thư
+= Melanoacanthoma.
+% U hắc tố gai.
+? Mô học?
++ Tế bào hắc tố hình nhánh rải rác trong biểu mô, không bất thường
+- Tế bào nevus thành ổ
+- Tế bào hắc tố không điển hình xâm lấn
+- Hạt kim loại
+= Melanoacanthoma.
+% Phân biệt cơ chế sắc tố trên mô học.
+? Hai cơ chế chính?
++ Tăng sản xuất melanin (số tế bào bình thường) vs tăng số tế bào hắc tố
+- Viêm vs nhiễm trùng
+- Máu vs dịch
+- Biểu mô vs xương
+= Chìa khóa mô học.
+% Bệnh nhân truyền máu nhiều (thalassemia), da màu đồng, đái tháo đường.
+? Nghĩ đến?
++ Hemochromatosis mắc phải
+- Addison
+- Peutz–Jeghers
+- Hút thuốc
+= "Đái tháo đường đồng".
+% Bệnh nhân dùng warfarin có mảng tím đen ở má sau cắn.
+? Hướng?
++ Tụ máu do chống đông; ấn kính không nhạt; theo dõi tự hết, kiểm tra INR nếu nhiều
+- Melanoma
+- Amalgam
+- Sinh thiết ngay
+= Xuất huyết.
+% Bệnh nhân có nhiều mảng tím ở khẩu cái và nướu, HIV dương.
+? Hướng?
++ Nghĩ Kaposi; sinh thiết
+- U máu
+- Melanoma
+- Amalgam
+= Kaposi đa ổ.
+% Bệnh nhân có u máu nhỏ ở môi, không triệu chứng.
+? Xử trí?
++ Theo dõi; điều trị khi ảnh hưởng chức năng, thẩm mỹ, chảy máu
+- Sinh thiết rạch rộng
+- Kháng sinh
+- Xạ trị
+= U máu.
+% Nha sĩ thấy dát đen ở nướu, bệnh nhân không biết có từ khi nào.
+? Bước tiếp?
++ Chụp ảnh, ghi kích thước, khai thác tiền sử, X-quang; sinh thiết nếu không điển hình
+- Kết luận sinh lý
+- Không cần ghi
+- Laser
+= Lưu hồ sơ theo dõi.
+% Bệnh nhân hút thuốc có dát nâu, hỏi có liên quan ung thư.
+? Tư vấn?
++ Sắc tố không phải tiền ung thư nhưng thuốc lá tăng nguy cơ ung thư; khuyên bỏ thuốc, khám định kỳ
+- Sắc tố là ung thư
+- Không liên quan gì
+- Phải cắt bỏ
+= Tư vấn.
+% Dát nâu đơn độc ở môi, bệnh nhân muốn xóa vì thẩm mỹ.
+? Trước khi laser?
++ Sinh thiết hoặc khẳng định lành tính trước khi phá hủy mô
+- Laser luôn không cần chẩn đoán
+- Bôi acid
+- Xạ trị
+= Không mất mẫu chẩn đoán.
+% Nốt ruồi khẩu cái nhỏ, bệnh nhân không muốn mổ.
+? Tư vấn?
++ Khuyến khích sinh thiết cắt bỏ vì khó phân biệt melanoma sớm; nếu từ chối phải theo dõi sát có ảnh chụp
+- Không bao giờ cần
+- Bôi thuốc
+- Laser
+= Nốt ruồi miệng.
+% Trẻ nhiễm chì có đường Burton.
+? Xử trí?
++ Tìm và loại bỏ nguồn chì, xét nghiệm chì máu, chuyển nhi khoa
+- Cạo vôi
+- Laser nướu
+- Kháng sinh
+= Kim loại nặng.
+% Bệnh nhân dùng thuốc chứa bismuth, dải đen viền nướu.
+? Nghĩ đến?
++ Đường bismuth
+- Melanoma
+- Addison
+- Hút thuốc
+= Kim loại.
+% Bệnh nhân lupus dùng thuốc sốt rét có sắc tố khẩu cái.
+? Hướng?
++ Ghi nhận do thuốc, trao đổi bác sĩ, theo dõi; sinh thiết nếu khu trú không điển hình
+- Ngưng thuốc ngay
+- Cắt bỏ
+- Hóa trị
+= Thuốc.
+% Bệnh nhân lo lắng về dát nâu đối xứng nướu từ nhỏ.
+? Tư vấn?
++ Tăng sắc tố sinh lý, lành tính; có thể làm hồng nướu thẩm mỹ nếu muốn
+- Cần hóa trị
+- Là Addison chắc chắn
+- Là melanoma
+= Sinh lý.
+% Bệnh nhân bị dát nâu nhiều ở môi, đầu ngón tay; mẹ có tiền sử lồng ruột.
+? Xét nghiệm gen?
++ STK11
+- BRCA1
+- RET
+- ELANE
+= Peutz–Jeghers.
+% Bệnh nhân có mảng tím đỏ ở lưỡi, ấn kính không nhạt.
+? Hướng?
++ Xuất huyết hoặc sắc tố; xem tiền sử chấn thương, đông máu; sinh thiết nếu không rõ
+- Chắc chắn u máu
+- Bỏ qua
+- Laser
+= Ấn kính.
+% Ấn kính u máu dương.
+? Có thay sinh thiết?
++ Không; chỉ hỗ trợ định hướng
+- Có
+- Luôn thay
+- Chỉ ở trẻ em
+= Mẹo nhớ.
+% Bệnh nhân hút thuốc có dát đen 1 cm, bờ không đều ở khẩu cái (không phải vùng hút thuốc điển hình).
+? Hướng?
++ Sinh thiết loại trừ melanoma
+- Kết luận do thuốc lá
+- Bỏ thuốc rồi xem
+- Laser
+= Khu trú, không điển hình.
+% Bệnh nhân có dát hắc tố đã theo dõi 2 năm, nay nổi gồ, loét.
+? Hướng?
++ Sinh thiết khẩn (dấu E – thay đổi)
+- Tiếp tục theo dõi
+- Bôi corticoid
+- Kháng sinh
+= Evolving.
+% Bệnh nhân có dát xanh đen ở nướu, nha sĩ dùng ấn kính không nhạt, X-quang có cản quang, có răng trám amalgam cũ đã tháo.
+? Kết luận hợp lý?
++ Hình xăm amalgam; ghi hồ sơ, theo dõi
+- Melanoma; cắt rộng
+- U máu; tiêm xơ
+- Addison
+= Kết hợp tiền sử và X-quang.
+% Bệnh nhân dát nâu đồng đều ở môi, đầu ngón tay, có polyp ruột non.
+? Hội chứng?
++ Peutz–Jeghers
+- Addison
+- NF1
+- McCune–Albright
+= Polyp + sắc tố.
+% Nha sĩ định sinh thiết dát sắc tố nghi ngờ nhỏ 4 mm.
+? Kiểu sinh thiết phù hợp?
++ Sinh thiết cắt bỏ toàn bộ (excisional)
+- Nạo bề mặt
+- Đốt laser lấy mẫu
+- Chọc hút kim nhỏ
+= Tổn thương nhỏ cắt bỏ trọn.
+% Bệnh nhân hỏi melanoma niêm mạc khác melanoma da thế nào.
+? Đúng?
++ Niêm mạc hiếm hơn, thường phát hiện muộn, tiên lượng xấu hơn
+- Niêm mạc luôn lành tính
+- Niêm mạc do ánh nắng
+- Không khác
+= Phát hiện sớm có ý nghĩa quyết định.
+@nc
+% Bệnh nhân melanoma khẩu cái đã sinh thiết.
+? Bước đánh giá tiếp?
++ Đánh giá xâm lấn, hạch, di căn (CT, MRI, PET/CT), hội chẩn ung bướu
+- Laser rồi theo dõi
+- Chỉ phẫu thuật nhỏ
+- Không cần chẩn đoán hình ảnh
+= Melanoma.
+% Melanoma miệng tiên lượng xấu.
+? Vì sao?
++ Phát hiện muộn, xâm lấn mạnh, khó cắt rộng bờ âm tính do giải phẫu
+- Không di căn
+- Luôn lành tính
+- Đáp ứng tốt mọi điều trị
+= Tiên lượng.
+% Bệnh nhân có nhiều dát nâu lan tỏa mới xuất hiện, mệt, sụt cân, hạ huyết áp, hạ natri.
+? Hướng?
++ Nghĩ Addison; chuyển nội tiết làm cortisol, ACTH
+- Sinh thiết tất cả dát
+- Laser
+- Melanoma đa ổ
+= Toàn thân.
+% Bệnh nhân Addison đang phẫu thuật nha thì lơ mơ, tụt huyết áp.
+? Nghĩ đến?
++ Cơn suy thượng thận cấp; cấp cứu, hydrocortisone tĩnh mạch
+- Hạ đường huyết
+- Ngất phế vị đơn thuần chắc chắn
+- Dị ứng thuốc tê
+= Stress.
+% Dát xám xanh ở sống hàm, X-quang cản quang; nhưng dát lớn dần, nổi gồ.
+? Hướng?
++ Thay đổi bất thường → sinh thiết dù có cản quang
+- Chắc chắn amalgam, bỏ qua
+- Laser
+- Kháng sinh
+= Không điển hình.
+% Bệnh nhân có dát nâu nhỏ đơn độc ở môi, nữ trẻ, ổn định; và dát đen khẩu cái mới, 1 cm, bờ khía.
+? Hướng đúng?
++ Môi: theo dõi; khẩu cái: sinh thiết ngay
+- Cả hai theo dõi
+- Cả hai cắt rộng
+- Môi sinh thiết; khẩu cái theo dõi
+= Phân biệt.
+% Sinh thiết dát sắc tố khẩu cái báo tế bào hắc tố không điển hình xâm lấn.
+? Chẩn đoán?
++ Melanoma
+- Dát hắc tố
+- Nốt ruồi trong niêm mạc
+- U hắc tố gai
+= Mô học.
+% Sinh thiết cho thấy tế bào nevus thành ổ trong mô liên kết, không bất thường.
+? Chẩn đoán?
++ Nốt ruồi trong niêm mạc
+- Melanoma
+- Dát hắc tố
+- Amalgam
+= Mô học.
+% Bệnh nhân dùng hóa trị có sắc tố niêm mạc mới; tiền sử melanoma da.
+? Hướng?
++ Không quy kết thuốc; sinh thiết loại trừ melanoma di căn/tái phát
+- Chắc chắn do thuốc
+- Laser
+- Bỏ qua
+= Bệnh sử quan trọng.
+% Bệnh nhân hemochromatosis cần phẫu thuật nha.
+? Lưu ý?
++ Có thể kèm xơ gan, đái tháo đường, bệnh tim → đánh giá đông máu, đường huyết, tim
+- Không có nguy cơ
+- Chỉ lo thẩm mỹ
+- Dùng sắt bổ sung
+= Bệnh toàn thân.
+% Bệnh nhân có tăng sắc tố sau viêm ở lichen phẳng.
+? Hướng điều trị?
++ Kiểm soát viêm (corticoid tại chỗ), sắc tố giảm dần; sinh thiết nếu thay đổi bất thường
+- Laser sắc tố
+- Cắt bỏ niêm mạc
+- Kháng sinh
+= Sau viêm.
+% Trẻ có hình xăm than chì khẩu cái, tiền sử rõ, ổn định.
+? Xử trí?
++ Theo dõi; sinh thiết khi tiền sử không rõ hoặc thay đổi
+- Cắt rộng ngay
+- Hóa trị
+- Kháng sinh
+= Than chì.
+% Bệnh nhân dải xanh đen viền nướu, làm việc ở xưởng mạ bạc.
+? Nghĩ đến?
++ Nhiễm sắc do bạc (argyria) – kim loại nặng
+- Addison
+- Melanoma
+- Hút thuốc
+= Nghề nghiệp.
+% Bệnh nhân có mảng xanh đen lan nhanh ở nướu, đau, chảy máu, tiêu xương.
+? Ưu tiên?
++ Sinh thiết khẩn, chuyển ung bướu
+- Theo dõi 3 tháng
+- Laser
+- Kháng sinh
+= Dấu ác tính muộn.
+% Nha sĩ phát hiện dát nâu khu trú ở bệnh nhân HIV dùng zidovudine.
+? Hướng?
++ Nghĩ do thuốc nếu điển hình; khu trú không điển hình → sinh thiết loại trừ melanoma
+- Chắc chắn do thuốc
+- Kaposi chắc chắn
+- Ngưng ART
+= Bài 1 & 4.
+% Bệnh nhân hỏi vì sao dát cà phê sữa quan trọng với nha sĩ.
+? Đáp án?
++ Gợi ý hội chứng (NF1, McCune–Albright) có biểu hiện hàm mặt
+- Không quan trọng
+- Là melanoma
+- Cần laser
+= Hội chứng.
+% Bệnh nhân Peutz–Jeghers đau bụng dữ dội, nôn.
+? Nghĩ đến?
++ Lồng ruột do polyp – cấp cứu ngoại khoa
+- Viêm dạ dày
+- Ngộ độc
+- GERD
+= Biến chứng.
+% Bệnh nhân có nhiều sang thương: sắc tố lan tỏa nướu (hút thuốc) + 1 dát đen mới ở khẩu cái.
+? Ưu tiên?
++ Sinh thiết dát khẩu cái; tư vấn bỏ thuốc
+- Kết luận tất cả do hút thuốc
+- Laser toàn bộ
+- Không làm gì
+= Dát đơn độc.
+% Melanoma niêm mạc có tổn thương vệ tinh.
+? Ý nghĩa?
++ Bệnh lan rộng, tiên lượng xấu hơn
+- Lành tính
+- Đáp ứng tốt
+- Không ý nghĩa
+= Evolving.
+% Ghi nhớ cuối bài.
+? Đúng?
++ Mô tả đúng – nhận diện dấu hiệu đỏ – sinh thiết đúng lúc
+- Màu sắc đủ chẩn đoán
+- Mọi sắc tố đều lành
+- Không cần bệnh sử
+= Tóm tắt.

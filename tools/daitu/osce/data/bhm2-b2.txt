@@ -1,0 +1,755 @@
+@cb
+@img f12
+% Nam 45 tuổi ợ nóng, ho mạn về đêm; mặt khẩu cái răng trước hàm trên nhẵn, bóng, lõm, lộ ngà vàng (hình).
+? Chẩn đoán?
++ Mòn răng do trào ngược dạ dày – thực quản
+- Sâu răng
+- Thiểu sản men
+- Mòn răng do chải răng sai
+= Mòn mặt khẩu cái răng trên gợi ý acid nội sinh.
+@img f13
+% Thanh niên sưng môi dai dẳng, niêm mạc má dày tạo rãnh "đá lát", tiêu chảy, sụt cân (hình).
+? Nghĩ đến?
++ Bệnh Crohn
+- Phù mạch
+- Viêm môi do dị ứng
+- Lichen phẳng
+= Biểu hiện miệng Crohn có thể đi trước triệu chứng ruột.
+@img f14
+% Bệnh nhân viêm loét đại tràng có mụn mủ vàng trắng xếp ngoằn ngoèo "vết ốc sên" trên nền đỏ ở khẩu cái (hình).
+? Chẩn đoán?
++ Viêm miệng mủ dạng sùi (pyostomatitis vegetans)
+- Herpes
+- Candida giả mạc
+- Pemphigus
+= Liên quan viêm loét đại tràng.
+@img f15
+% Bé 8 tuổi có nhiều dát nâu nhỏ ở môi và quanh miệng từ nhỏ, đau bụng từng cơn (hình).
+? Hội chứng?
++ Peutz–Jeghers
+- Addison
+- Tàn nhang đơn thuần
+- McCune–Albright
+= Dát nâu quanh miệng + polyp ruột.
+@img f16
+% Nữ 30 tuổi kinh nguyệt nhiều, mệt, da xanh; lưỡi đỏ, nhẵn, bóng, mất gai (hình).
+? Nghĩ đến?
++ Thiếu máu thiếu sắt (viêm teo lưỡi)
+- Lưỡi bản đồ
+- Candida tăng sản
+- Lichen
+= Lưỡi nhẵn, cố định do thiếu sắt.
+@img f17
+% Trẻ thiếu máu bẩm sinh, nhô hàm trên, răng thưa; X-quang sọ như hình.
+? Dấu hiệu và bệnh?
++ "Tóc dựng đứng" – Thalassemia
+- "Đục lỗ" – đa u tủy
+- "Kính mờ" – cường cận giáp
+- "Răng nổi" – Langerhans
+= Tủy tăng sinh.
+@img f18
+% Bệnh nhân có bọng máu dưới niêm mạc má, chấm xuất huyết, chảy máu nướu không tương xứng viêm (hình).
+? Nghĩ đến?
++ Giảm tiểu cầu
+- Hemophilia
+- Hemangioma
+- Kaposi
+= Rối loạn cầm máu ban đầu.
+@img f19
+% Nam 20 tuổi sốt, mệt; nướu phì đại, mềm, đỏ tím, chảy máu dễ (hình).
+? Nghĩ đến và cần làm?
++ Bệnh bạch cầu cấp; làm công thức máu, chuyển huyết học
+- Phì đại nướu do thuốc; cắt nướu
+- Viêm nướu mảng bám; cạo vôi
+- Scorbut; uống vitamin C
+= Dấu hiệu cảnh báo bệnh bạch cầu.
+@img f20
+% Bé 3 tuổi rụng răng sữa sớm không sâu, X-quang tiêu xương quanh chân răng (hình).
+? Nghĩ đến?
++ Bệnh mô bào tế bào Langerhans ("răng nổi")
+- Viêm nha chu tiến triển thông thường
+- Thalassemia
+- Còi xương
+= Răng nổi.
+@img f21
+% Bệnh nhân đa u tủy có lưỡi to, dấu ấn răng, nốt ở bờ lưỡi (hình).
+? Nghĩ đến và cách chẩn đoán?
++ Thoái hóa tinh bột; sinh thiết nhuộm đỏ Congo
+- Suy giáp; xét nghiệm TSH
+- Hemangioma; siêu âm
+- Lymphangioma; MRI
+= Amyloid lưỡng chiết xanh lục.
+@img f22
+% Bệnh nhân đái tháo đường HbA1c 10%, túi nha chu sâu, áp xe tái phát (hình).
+? Nhận định?
++ Bệnh nha chu tiến triển do đái tháo đường kiểm soát kém
+- Viêm nha chu không liên quan đường huyết
+- Bệnh bạch cầu
+- Phì đại nướu do thuốc
+= Đái tháo đường và nha chu.
+@img f23
+% Bé chậm phát triển, chậm mọc răng, môi dày, lưỡi to (hình).
+? Nghĩ đến?
++ Suy giáp bẩm sinh
+- To đầu chi
+- Down đơn thuần
+- Thoái hóa tinh bột
+= Suy giáp: lưỡi to, chậm mọc răng.
+@img f24
+% Bệnh nhân mệt, sụt cân, huyết áp thấp, da sạm; nướu có mảng sắc tố nâu (hình).
+? Nghĩ đến?
++ Bệnh Addison
+- Hội chứng Cushing
+- Tàn nhang
+- Hình xăm amalgam
+= Tăng sắc tố da – niêm mạc.
+@img f25
+% Bệnh nhân suy thận giai đoạn cuối, hơi thở mùi amoniac, mảng trắng nóng rát, loét (hình).
+? Chẩn đoán?
++ Viêm miệng do urê huyết
+- Candida giả mạc
+- Bạch sản
+- Lichen phẳng
+= Viêm miệng urê huyết.
+@img f26
+% Bệnh nhân ho kéo dài, loét mạn bờ lưỡi không đau, đáy lổn nhổn (hình).
+? Nghĩ đến?
++ Lao thứ phát
+- Áp-tơ lớn
+- Loét chấn thương
+- Săng giang mai
+= Loét lưỡi mạn không đau → lao.
+@img f27
+% Nữ 55 tuổi khô mắt, khô miệng, phải uống nước liên tục; lưỡi khô, đỏ, nứt "đá lát" (hình).
+? Nghĩ đến?
++ Hội chứng Sjögren
+- Thiếu sắt
+- Lưỡi nứt bẩm sinh
+- Đái tháo đường đơn thuần
+= Sjögren.
+@img f28
+% Bệnh nhân động kinh dùng phenytoin 6 tháng, nướu nhú kẽ phì đại dạng nốt (hình).
+? Chẩn đoán?
++ Phì đại nướu do thuốc
+- Bệnh bạch cầu
+- Xơ nướu di truyền
+- Scorbut
+= P – N – C.
+% Tiếp cận tổn thương miệng nghi bệnh toàn thân.
+? Trình tự 4 bước?
++ Dấu hiệu miệng → bệnh sử → khám toàn thân → xét nghiệm/phối hợp
+- Xét nghiệm → kê thuốc → khám
+- Kê thuốc thử → theo dõi
+- Sinh thiết mọi tổn thương
+= Dấu hiệu miệng chỉ gợi ý.
+% Bệnh nhân GERD mòn răng, ê buốt.
+? Toa điều trị nguyên nhân (phối hợp bác sĩ tiêu hóa)?
++ PPI, ví dụ omeprazole 20 mg uống trước ăn sáng 30 phút
+- Kháng sinh
+- Kháng nấm
+- Corticoid
+= PPI, kháng H2.
+% Bệnh nhân hỏi mô răng mòn có tự hồi phục.
+? Trả lời?
++ Không tự hồi phục; phát hiện sớm, phục hồi khi cần
+- Có, sau 6 tháng
+- Có, khi dùng PPI
+- Có, khi súc fluor
+= Mô răng mất không hồi phục.
+% Bệnh nhân GERD hỏi có nên chải răng ngay sau ợ chua.
+? Tư vấn?
++ Súc nước (hoặc fluor), chờ khoảng 30–60 phút mới chải
+- Chải mạnh ngay
+- Dùng kem tẩy trắng
+- Súc giấm
+= Tránh mài mòn men đã khử khoáng.
+% Mô học tổn thương miệng Crohn.
+? Đặc điểm?
++ U hạt không hoại tử bã đậu
+- U hạt hoại tử bã đậu
+- Vi áp xe bạch cầu ái toan
+- Tế bào Tzanck
+= Crohn.
+% Viêm miệng mủ dạng sùi.
+? Mô học?
++ Vi áp-xe trong biểu mô nhiều bạch cầu ái toan
+- U hạt bã đậu
+- Tế bào khổng lồ nhiều nhân
+- Amyloid
+= Pyostomatitis vegetans.
+% Peutz–Jeghers.
+? Đột biến và nguy cơ?
++ STK11/LKB1; polyp ruột, tăng nguy cơ ung thư suốt đời
+- BRCA1; ung thư vú
+- APC; u xương
+- RET; ung thư giáp
+= Di truyền trội.
+% Bệnh nhân vàng da.
+? Vị trí niêm mạc dễ thấy vàng?
++ Dưới lưỡi, khẩu cái mềm
+- Nướu dính
+- Lưng lưỡi
+- Môi đỏ
+= Vàng da.
+% Bệnh nhân xơ gan cần nhổ răng.
+? Chuẩn bị?
++ Đánh giá đông máu, tiểu cầu; cầm máu kỹ; chỉnh thuốc chuyển hóa qua gan
+- Nhổ như bình thường
+- Dùng aspirin giảm đau
+- Paracetamol liều tối đa 4 g/ngày
+= Bệnh gan.
+% Toa giảm đau sau nhổ răng ở bệnh nhân xơ gan.
+? Hợp lý?
++ Paracetamol liều giảm (thường ≤ 2 g/ngày), tránh NSAID
+- Ibuprofen 400 mg × 4 lần/ngày
+- Aspirin
+- Paracetamol 4 g/ngày kéo dài
+= Thận trọng thuốc qua gan và nguy cơ chảy máu.
+% Bệnh nhân thiếu máu thiếu sắt có viêm teo lưỡi.
+? Xét nghiệm?
++ Công thức máu, sắt huyết thanh, ferritin
+- TSH
+- Đường huyết
+- Đỏ Congo
+= Thiếu sắt.
+% Toa thiếu máu thiếu sắt (phối hợp nội khoa).
+? Hợp lý?
++ Sắt nguyên tố uống (ví dụ sắt sulfat), kèm tìm và điều trị nguyên nhân mất máu
+- Chỉ súc chlorhexidine
+- Vitamin K
+- Kháng nấm
+= Bổ sung sắt + nguyên nhân.
+% Phân biệt viêm teo lưỡi do thiếu sắt với lưỡi bản đồ.
+? Điểm khác?
++ Thiếu sắt: vùng mất gai cố định; lưỡi bản đồ: vị trí thay đổi
+- Cả hai cố định
+- Lưỡi bản đồ luôn đau
+- Thiếu sắt luôn có mảng trắng
+= Phân biệt.
+% Nữ thiếu máu thiếu sắt, khó nuốt, có màng hầu – thực quản.
+? Hội chứng và nguy cơ?
++ Plummer–Vinson; tăng nguy cơ ung thư tế bào vảy
+- Sjögren; lymphoma
+- Peutz–Jeghers; polyp
+- Cushing; loãng xương
+= Plummer–Vinson.
+% Bệnh nhân thiếu yếu tố nội tại, lưỡi đỏ nhẵn đau rát.
+? Chẩn đoán và điều trị?
++ Thiếu máu ác tính (viêm lưỡi Hunter); bổ sung B12
+- Thiếu sắt; uống sắt
+- Pellagra; niacin
+- Scorbut; vitamin C
+= Thiếu B12.
+% Thiếu máu bất sản.
+? Biểu hiện miệng?
++ Chấm xuất huyết, niêm mạc nhợt, loét do giảm bạch cầu trung tính
+- Phì đại nướu do thuốc
+- Mòn răng
+- Lưỡi to
+= Giảm cả 3 dòng.
+% Bệnh nhân hemophilia A cần nhổ răng.
+? Kế hoạch?
++ Phối hợp huyết học bù yếu tố VIII + cầm máu tại chỗ
+- Nhổ như bình thường
+- Chỉ dùng aspirin
+- Không bao giờ được nhổ
+= Hemophilia.
+% Toa cầm máu tại chỗ sau nhổ răng ở bệnh nhân rối loạn đông máu (theo phối hợp huyết học).
+? Hợp lý?
++ Súc acid tranexamic 5%, 10 ml × 4 lần/ngày trong vài ngày, kèm khâu và vật liệu cầm máu
+- Súc nước nóng
+- Aspirin
+- Ibuprofen liều cao
+= Thuốc chống tiêu sợi huyết tại chỗ.
+% Bệnh nhân chảy máu kéo dài > 24 giờ sau nhổ răng.
+? Nguyên nhân hay gặp?
++ Tại chỗ hoặc rối loạn đông máu nhẹ (hemophilia A, von Willebrand, thiếu vitamin K, thuốc chống đông)
+- Do thuốc tê
+- Do răng khôn
+- Do HIV
+= Theo bài.
+% Bệnh nhân bạch cầu cấp, tiểu cầu 15.000/mm³.
+? Nguy cơ?
++ Chảy máu nướu tự phát
+- Phì đại nướu do thuốc
+- Mòn răng
+- Lưỡi to
+= Tiểu cầu < 10.000–20.000.
+% Đa u tủy.
+? Hình ảnh X-quang?
++ Nhiều ổ tiêu xương "đục lỗ" ở sọ và hàm
+- "Tóc dựng đứng"
+- "Kính mờ"
+- "Răng nổi"
+= Punched-out.
+% Bệnh mô bào Langerhans.
+? Mô học?
++ Tế bào nhân hạt cà phê, hạt Birbeck
+- Tế bào Reed–Sternberg
+- Tế bào Tzanck
+- Amyloid
+= Langerhans.
+% Trẻ tiêu xương hàm, đái tháo nhạt, lồi mắt.
+? Thể bệnh?
++ Hand–Schüller–Christian
+- Letterer–Siwe
+- U hạt ái toan đơn ổ
+- Thalassemia
+= Bộ ba.
+% Bệnh nhân đái tháo đường dùng insulin hẹn nhổ răng.
+? Lịch hẹn và chuẩn bị?
++ Hẹn buổi sáng sau ăn, chuẩn bị đường uống
+- Nhịn ăn trước nhổ
+- Hẹn chiều muộn, kéo dài
+- Bỏ insulin
+= Phòng hạ đường huyết.
+% Bệnh nhân run, vã mồ hôi, lơ mơ trên ghế nha, đã tiêm insulin không ăn sáng.
+? Xử trí?
++ Hạ đường huyết: cho uống đường ngay nếu còn tỉnh
+- Tiêm thêm insulin
+- Cho thở oxy rồi tiếp tục
+- Chờ tự hết
+= Cấp cứu hạ đường huyết.
+% Suy cận giáp sau mổ tuyến giáp.
+? Dấu hiệu khám?
++ Gõ dây VII làm co môi trên (dấu Chvostek)
+- Lồi mắt
+- Run tay
+- Mặt trăng
+= Chvostek.
+% Cường cận giáp.
+? Biểu hiện hàm?
++ Mất lá cứng, xương "kính mờ", u nâu
+- Đục lỗ
+- Tóc dựng đứng
+- Răng to toàn bộ
+= Cường cận giáp.
+% To đầu chi.
+? Biểu hiện miệng?
++ Hàm dưới nhô, cắn hở trước, răng thưa, lưỡi to
+- Hàm nhỏ, mọc răng chậm
+- Răng to toàn bộ thực sự
+- Mất răng sữa sớm
+= Tăng GH sau đóng sụn.
+% Bệnh nhân chạy thận nhân tạo cần nhổ răng.
+? Thời điểm?
++ Ngày không chạy thận (tránh ảnh hưởng heparin)
+- Ngay sau chạy thận
+- Trong lúc chạy thận
+- Bất kỳ lúc nào
+= Chạy thận.
+% Bệnh nhân chạy thận có fistula tay trái.
+? Lưu ý khi đo huyết áp?
++ Không đo ở tay có fistula
+- Đo tay có fistula
+- Không cần đo
+- Garô chặt
+= Bảo vệ fistula.
+% Bệnh nhân đau hàm dưới cấp, vã mồ hôi, khó thở, không có nguyên nhân răng.
+? Cần nghĩ?
++ Thiếu máu cơ tim/nhồi máu cơ tim – đánh giá cấp cứu
+- Viêm tủy
+- Viêm xoang
+- Đau dây V
+= Đau hàm do tim.
+% Bệnh nhân Sjögren.
+? Sinh thiết chẩn đoán?
++ Tuyến nước bọt phụ môi dưới
+- Tuyến mang tai toàn bộ
+- Hạch cổ
+- Lưỡi
+= Sjögren.
+% Bệnh nhân scorbut.
+? Biểu hiện miệng?
++ Sưng nướu toàn bộ, chảy máu tự phát, loét, lung lay răng
+- Lưỡi to
+- Mòn răng
+- Dát nâu
+= "C – Chảy máu nướu".
+% Pellagra.
+? Bộ ba?
++ Viêm da – tiêu chảy – mất trí
+- Sốt – ho – khó thở
+- Tiểu nhiều – uống nhiều – sụt cân
+- Lồi mắt – run – sụt cân
+= "B3 – 3D".
+% Bệnh nhân viêm khóe miệng hai bên, viêm lưỡi, ăn uống kém.
+? Thiếu vitamin nghĩ đến?
++ B2 (riboflavin)
+- Vitamin C
+- Vitamin D
+- Vitamin A
+= "B2 – 2 khóe miệng".
+% Bệnh nhân lao dùng isoniazid lâu, viêm môi, viêm lưỡi.
+? Thiếu?
++ Vitamin B6
+- Vitamin C
+- Vitamin K
+- Vitamin D
+= Isoniazid gây thiếu B6.
+% Bệnh nhân dùng methamphetamine.
+? Biểu hiện răng?
++ "Meth mouth": sâu lan rộng, đổi màu, gãy răng
+- Răng to toàn bộ
+- Thiểu sản men
+- Răng Hutchinson
+= Chất gây nghiện.
+% Bệnh nhân dùng nifedipine, nướu phì đại.
+? Bước đầu?
++ Kiểm soát mảng bám, phối hợp bác sĩ đổi thuốc nếu được
+- Cắt nướu ngay rồi tiếp tục thuốc
+- Kháng sinh dài hạn
+- Không làm gì
+= Phì đại nướu do thuốc.
+@vd
+% Bệnh nhân viêm loét miệng giống áp-tơ tái phát, kèm tiêu chảy kéo dài, thiếu máu, chưa chẩn đoán bệnh ruột.
+? Hướng xử trí?
++ Điều trị triệu chứng và chuyển khám tiêu hóa
+- Kê corticoid toàn thân lâu dài
+- Kết luận áp-tơ đơn thuần
+- Kháng sinh
+= Tổn thương miệng có thể đi trước bệnh ruột.
+% Tổn thương miệng Crohn dai dẳng, bệnh ruột đã ổn.
+? Điều trị tại chỗ?
++ Corticosteroid tại chỗ hoặc tiêm nội tổn thương
+- Kháng nấm
+- Cắt bỏ niêm mạc
+- Acyclovir
+= Theo bài.
+% Toa corticoid tại chỗ cho loét miệng không nhiễm trùng.
+? Ví dụ hợp lý?
++ Triamcinolone acetonide 0,1% dạng bôi niêm mạc, 2–3 lần/ngày sau ăn và trước ngủ
+- Prednisolon 60 mg/ngày × 3 tháng
+- Hydrocortisone tiêm tĩnh mạch
+- Dexamethasone nhỏ mắt
+= Corticoid tại chỗ.
+% Bệnh nhân viêm loét đại tràng có viêm miệng mủ dạng sùi.
+? Điều trị chính?
++ Kiểm soát bệnh ruột (5-ASA, sulfasalazine, corticoid); corticoid tại chỗ khi có triệu chứng
+- Kháng nấm
+- Acyclovir
+- Cắt bỏ
+= Pyostomatitis vegetans.
+% Bé Peutz–Jeghers, bố mẹ hỏi dát nâu ở môi có nguy hiểm.
+? Tư vấn đúng?
++ Dát không ác tính nhưng là dấu hiệu hội chứng; cần khám tiêu hóa và theo dõi ung thư suốt đời
+- Chỉ là tàn nhang
+- Cần laser ngay
+- Là melanoma
+= Nguy cơ là ở polyp và ung thư.
+% Bệnh nhân xơ gan có sưng tuyến mang tai hai bên không đau.
+? Giải thích?
++ Phì đại tuyến mang tai liên quan bệnh gan mạn
+- Quai bị
+- U tuyến
+- Sỏi tuyến
+= Bệnh gan mạn.
+% Bệnh nhân viêm gan C có vằn trắng ở má.
+? Nghĩ đến?
++ Lichen phẳng miệng
+- Candida
+- Bạch sản dạng lông
+- Hình xăm
+= Lichen liên quan viêm gan C.
+% Bệnh nhân thalassemia truyền máu nhiều.
+? Hệ quả ở miệng?
++ Quá tải sắt, sạm da, có thể giảm tiết nước bọt
+- Phì đại nướu
+- Răng to
+- Lưỡi bản đồ
+= Thalassemia.
+% Bệnh nhân giảm tiểu cầu cần cạo vôi.
+? Phối hợp?
++ Biết số lượng và nguyên nhân giảm tiểu cầu; phối hợp bác sĩ khi giảm đáng kể
+- Cạo bình thường
+- Từ chối điều trị mọi lúc
+- Dùng aspirin
+= Giảm tiểu cầu.
+% Bệnh nhân nhổ răng không chảy máu ngay, 2 ngày sau chảy máu nhiều, cậu ruột hay chảy máu.
+? Nghĩ đến?
++ Hemophilia
+- Giảm tiểu cầu
+- Thiếu sắt
+- Viêm xương ổ răng
+= Chảy máu muộn, tiền sử gia đình.
+% Bệnh nhân bạch cầu cấp đang hóa trị, cần nhổ răng đau.
+? Trước thủ thuật?
++ Đánh giá tiểu cầu và bạch cầu trung tính, phối hợp huyết học
+- Nhổ ngay
+- Hoãn vô thời hạn không giảm đau
+- Kháng sinh rồi nhổ không cần xét nghiệm
+= Nguy cơ chảy máu, nhiễm trùng.
+% Bệnh nhân bạch cầu đang hóa trị viêm niêm mạc miệng.
+? Chăm sóc?
++ Vệ sinh nhẹ nhàng, súc nước muối/bicarbonat, giảm đau tại chỗ, theo dõi nấm, virus
+- Súc cồn mạnh
+- Cạo vôi sâu
+- Corticoid toàn thân liều cao
+= Chăm sóc viêm niêm mạc.
+% Bệnh nhân ≥ 50 tuổi tê môi cằm, đau xương, thiếu máu, tăng calci.
+? Nghĩ đến?
++ Đa u tủy
+- Viêm tủy răng
+- Đau dây V
+- Langerhans
+= Đa u tủy.
+% Bệnh nhân khối mềm không đau ở vòng Waldeyer, răng lung lay, thấu quang bờ không rõ.
+? Bước tiếp?
++ Sinh thiết (nghi lymphoma)
+- Nhổ răng
+- Kháng sinh
+- Theo dõi 1 năm
+= Lymphoma phải sinh thiết.
+% Bệnh nhân Graves chưa kiểm soát, cần nhổ răng khôn không cấp.
+? Xử trí?
++ Hoãn thủ thuật không cấp thiết đến khi kiểm soát (nguy cơ cơn bão giáp)
+- Nhổ ngay với nhiều adrenaline
+- Không cần hỏi bệnh
+- Dùng aspirin
+= Cơn bão giáp.
+% Bệnh nhân cường giáp chưa kiểm soát cần tê.
+? Lưu ý thuốc tê?
++ Hạn chế adrenaline, phối hợp nội tiết
+- Dùng adrenaline liều cao
+- Không dùng thuốc tê
+- Dùng cocaine
+= Cường giáp nhạy catecholamin.
+% Bệnh nhân bệnh thận mạn có khối thấu quang nhiều tế bào khổng lồ ở hàm dưới.
+? Nghĩ đến?
++ U nâu cường cận giáp thứ phát
+- Ameloblastoma
+- Đa u tủy
+- Nang chân răng
+= Cường cận giáp thứ phát.
+% Bệnh nhân dùng corticosteroid kéo dài, mặt tròn, bướu trâu.
+? Lưu ý khi phẫu thuật nha?
++ Nguy cơ chậm lành, nhiễm trùng, loãng xương; có thể suy thượng thận khi stress – phối hợp bác sĩ
+- Không có nguy cơ
+- Ngưng corticoid đột ngột
+- Tăng adrenaline
+= Cushing do thuốc.
+% Bệnh nhân suy thận cần kháng sinh.
+? Nguyên tắc?
++ Chỉnh liều theo chức năng thận, tránh thuốc độc thận (NSAID)
+- Liều gấp đôi
+- Dùng NSAID giảm đau
+- Không cần chỉnh
+= Bệnh thận.
+% Bệnh nhân ghép thận dùng cyclosporine, phì đại nướu.
+? Nhận định?
++ Phì đại nướu do cyclosporine; kiểm soát mảng bám, phối hợp đổi thuốc nếu được
+- Bệnh bạch cầu
+- Scorbut
+- Xơ nướu di truyền
+= Cyclosporine.
+% Bệnh nhân có van tim nhân tạo cần nhổ răng.
+? Toa kháng sinh dự phòng viêm nội tâm mạc (không dị ứng penicillin, người lớn)?
++ Amoxicillin 2 g uống một liều 30–60 phút trước thủ thuật
+- Amoxicillin 500 mg × 3 lần/ngày × 7 ngày sau nhổ
+- Không cần
+- Metronidazole 250 mg
+= Theo hướng dẫn hiện hành.
+% Bệnh nhân van tim nhân tạo dị ứng penicillin cần nhổ răng.
+? Kháng sinh dự phòng thay thế?
++ Azithromycin/clarithromycin 500 mg uống 30–60 phút trước (hoặc doxycycline 100 mg)
+- Amoxicillin 2 g
+- Ampicillin
+- Cefalexin khi dị ứng phản vệ
+= Thay thế khi dị ứng.
+% Bệnh nhân tăng huyết áp than khô miệng, sưng tuyến nước bọt.
+? Thuốc nghĩ đến?
++ Clonidine
+- Amlodipine gây phì đại nướu, không gây sưng tuyến
+- Paracetamol
+- Vitamin C
+= Clonidine.
+% Bệnh nhân Sjögren nhiều sâu cổ răng.
+? Toa dự phòng?
++ Kem fluor cao, vecni fluor, nước bọt nhân tạo, kiểm soát đường, khám định kỳ
+- Kháng sinh dài hạn
+- Corticoid toàn thân
+- Không cần
+= Chăm sóc Sjögren.
+% Bệnh nhân Sjögren khô miệng nhiều, tuyến còn chức năng.
+? Thuốc kích thích tiết nước bọt (theo chỉ định bác sĩ)?
++ Pilocarpine (hoặc cevimeline) uống
+- Atropin
+- Amitriptyline
+- Furosemide
+= Thuốc cholinergic.
+% Bệnh nhân viêm khớp dạng thấp, cắn hở trước tiến triển.
+? Nguyên nhân?
++ Phá hủy lồi cầu hai bên
+- Mút ngón tay
+- Lưỡi to
+- Đa u tủy
+= Viêm khớp dạng thấp ở khớp thái dương hàm.
+% Bệnh nhân viêm khớp dạng thấp dùng methotrexate có loét miệng.
+? Nhận định?
++ Có thể do methotrexate (thiếu folate), phối hợp bác sĩ điều trị
+- Áp-tơ đơn thuần
+- Do răng
+- Do lao
+= Tác dụng phụ thuốc.
+% Bệnh nhân dùng kháng sinh phổ rộng kéo dài, chảy máu sau nhổ răng.
+? Thiếu vitamin nghĩ đến?
++ Vitamin K
+- Vitamin C
+- Vitamin B2
+- Vitamin A
+= Thiếu K.
+% Bệnh nhân cai nghiện opioid có viêm nướu hoại tử.
+? Thái độ và xử trí?
++ Không phán xét, điều trị tại chỗ, phối hợp chương trình cai nghiện
+- Từ chối điều trị
+- Báo công an
+- Kê opioid giảm đau liều cao
+= Thái độ đúng.
+% Bệnh nhân dùng amitriptyline, furosemide, morphine; sâu răng tăng nhiều.
+? Cơ chế chung?
++ Khô miệng do thuốc
+- Thiếu sắt
+- GERD
+- Đái tháo đường
+= Thuốc gây khô miệng.
+@nc
+% Nam 25 tuổi nướu phì đại, chảy máu, niêm mạc nhợt, loét tái diễn, không dùng thuốc gây phì đại nướu.
+? Nhận định và hành động?
++ Tổ hợp cảnh báo bệnh bạch cầu: làm công thức máu, chuyển huyết học trước mọi thủ thuật
+- Cạo vôi, cắt nướu
+- Kê vitamin C
+- Kê kháng sinh rồi hẹn 1 tháng
+= Dấu hiệu cảnh báo.
+% Bệnh nhân lưỡi đỏ nhẵn, viêm khóe, Candida tái phát; xét nghiệm hồng cầu to.
+? Nguyên nhân và xử trí?
++ Thiếu B12/folate; bổ sung và tìm nguyên nhân kém hấp thu (Crohn, thiếu yếu tố nội tại)
+- Thiếu sắt; uống sắt
+- Candida đơn thuần; fluconazole
+- Lưỡi bản đồ; không điều trị
+= Thiếu máu hồng cầu to.
+% Bệnh nhân bị "mặt sóc", X-quang xương hàm "muối tiêu", vỏ xương mỏng; cần nhổ răng.
+? Lưu ý?
++ Xương mỏng dễ gãy, nguy cơ chảy máu, nhiễm trùng (sau cắt lách); phối hợp huyết học
+- Nhổ như bình thường
+- Không bao giờ nhổ
+- Dùng aspirin
+= Thalassemia.
+% Bệnh nhân INR 2,5 dùng warfarin cần nhổ 1 răng.
+? Hướng hợp lý?
++ Không tự ý ngưng; INR trong ngưỡng điều trị → nhổ với cầm máu tại chỗ, phối hợp bác sĩ
+- Ngưng warfarin 1 tuần tự ý
+- Dùng ibuprofen giảm đau
+- Từ chối nhổ
+= Thuốc chống đông.
+% Bệnh nhân bệnh thận mạn, hơi thở mùi urê, có chấm xuất huyết.
+? Cơ chế chảy máu?
++ Rối loạn chức năng tiểu cầu do urê huyết
+- Thiếu vitamin C
+- Hemophilia
+- Thalassemia
+= Suy thận.
+% Bệnh nhân suy thượng thận đang dùng hydrocortisone cần phẫu thuật nha lớn.
+? Lưu ý?
++ Nguy cơ cơn suy thượng thận cấp khi stress; phối hợp bác sĩ về liều bổ sung
+- Ngưng hydrocortisone
+- Không cần lưu ý
+- Tăng adrenaline
+= Addison.
+% Bệnh nhân có khối thấu quang ở hàm dưới, xương "kính mờ", Ca máu tăng, PTH tăng.
+? Hướng xử trí?
++ Cường cận giáp: điều trị nguyên nhân (u tuyến); sinh thiết khối nếu cần, u nâu có thể thoái lui
+- Cắt đoạn hàm ngay
+- Xạ trị
+- Nạo không cần xét nghiệm
+= Cường cận giáp.
+% Bệnh nhân lưỡi to, hàm dưới nhô ngày càng tăng, phải đổi hàm giả nhiều lần.
+? Chẩn đoán xác định?
++ Nghiệm pháp dung nạp glucose (GH không bị ức chế) và MRI tuyến yên
+- Đo TSH
+- Sinh thiết lưỡi
+- Đỏ Congo
+= To đầu chi.
+% Bệnh nhân tim bẩm sinh tím, nhiều sâu răng, cần nhổ.
+? Kế hoạch?
++ Đánh giá chỉ định kháng sinh dự phòng theo hướng dẫn, phối hợp tim mạch, dự phòng sâu răng
+- Nhổ ngay, không hỏi
+- Không bao giờ nhổ
+- Kháng sinh 2 tuần trước
+= Tim bẩm sinh.
+% Bệnh nhân Sjögren lâu năm, tuyến mang tai sưng một bên, cứng, lớn dần.
+? Nghĩ đến?
++ Lymphoma vùng rìa (MALT)
+- Viêm tuyến mủ đơn thuần
+- Quai bị
+- Sỏi
+= Nguy cơ lymphoma.
+% Bệnh nhân động kinh dùng phenytoin, đã cắt nướu nhưng tái phát.
+? Bài học?
++ Dễ tái phát nếu vẫn dùng thuốc; phối hợp đổi thuốc và kiểm soát mảng bám
+- Cắt lại mỗi tháng
+- Kháng sinh dài hạn
+- Ngưng phenytoin tự ý
+= Phì đại nướu do thuốc.
+% Bệnh nhân dùng cocaine qua mũi, có lỗ thủng khẩu cái.
+? Hướng đúng?
++ Thủng vách ngăn/khẩu cái do cocaine; loại trừ nguyên nhân khác (u, giang mai), phối hợp cai nghiện
+- Chắc chắn ung thư
+- Dị tật bẩm sinh
+- Do răng
+= Chất gây nghiện.
+% Bệnh nhân bổ sung vitamin liều cao tự ý, đau đầu, nôn.
+? Nghĩ đến?
++ Thừa vitamin A
+- Thiếu B12
+- Thừa vitamin C
+- Thiếu vitamin K
+= Thừa A: đau đầu, nôn.
+% Hai bệnh nhân lưỡi đỏ nhẵn: A ferritin thấp, B MCV tăng, tê bì chân.
+? Hướng đúng?
++ A: bổ sung sắt; B: bổ sung B12 và tìm nguyên nhân
+- Cả hai uống sắt
+- Cả hai uống B12
+- Cả hai kháng nấm
+= Phân biệt hồng cầu nhỏ – to.
+% Bệnh nhân lao lưỡi đang điều trị rifampicin cần thuốc nha khoa.
+? Lưu ý?
++ Rifampicin cảm ứng men gan, giảm tác dụng nhiều thuốc; kiểm tra tương tác
+- Không có tương tác
+- Tăng liều mọi thuốc gấp đôi
+- Ngưng thuốc lao
+= Tương tác thuốc lao.
+% Bệnh nhân đái tháo đường, áp xe nha chu, sốt.
+? Xử trí đúng?
++ Dẫn lưu, làm sạch; kháng sinh khi có toàn thân; kiểm tra đường huyết, phối hợp nội tiết
+- Chỉ kháng sinh, không dẫn lưu
+- Nhổ răng không kiểm tra đường
+- Corticoid
+= Nhiễm trùng ở đái tháo đường.
+% Bệnh nhân có vết loét lưỡi mạn, ho, sụt cân; nha sĩ định bôi corticoid.
+? Nhận định?
++ Sai; cần xét nghiệm lao, sinh thiết trước
+- Đúng
+- Kê kháng nấm
+- Cắt bỏ loét
+= Loét mạn không đau → lao.
+% Bệnh nhân scorbut điều trị vitamin C.
+? Toa thường dùng (phối hợp dinh dưỡng)?
++ Vitamin C uống (ví dụ 500–1.000 mg/ngày) và cải thiện chế độ ăn; điều trị nha chu
+- Vitamin K tiêm
+- Sắt
+- Kháng nấm
+= Thiếu C.
+% Bệnh nhân bệnh gan, nha sĩ định dùng thuốc tê.
+? Lưu ý?
++ Amide chuyển hóa ở gan: giảm tổng liều, theo dõi
+- Không cần lưu ý
+- Tăng liều
+- Chỉ dùng cocaine
+= Bệnh gan.
+% Bệnh nhân đái tháo đường, khô miệng, nóng rát, mảng đỏ ở khẩu cái dưới hàm giả.
+? Nhận định và toa?
++ Candida liên quan hàm giả và đường huyết kém; kháng nấm tại chỗ, vệ sinh hàm, kiểm soát đường huyết
+- Lichen; corticoid
+- Ung thư; sinh thiết ngay không điều trị
+- Dị ứng nhựa; kháng histamin
+= Candida tăng khi đường huyết kém.

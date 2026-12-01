@@ -1,0 +1,763 @@
+@cb
+@img f64
+% Bé 5 tuổi có mảng đỏ quanh mũi miệng, mụn nước vỡ để lại vảy vàng mật ong, hạch cổ (hình).
+? Chẩn đoán?
++ Chốc
+- Herpes môi
+- Viêm da quanh miệng
+- Viêm quầng
+= Vảy vàng mật ong.
+@img f65
+% Ông 70 tuổi mang hàm giả mòn, nứt đỏ hai bên khóe miệng, hay liếm môi (hình).
+? Chẩn đoán?
++ Viêm khóe miệng
+- Săng giang mai
+- Herpes
+- Chốc
+= Nhiễm hỗn hợp S. aureus và Candida.
+@img f66
+% Bệnh nhân sau nhổ răng khôn hàm dưới, sưng cứng như gỗ, nhiều đường rò ra da cổ, mủ có hạt vàng (hình).
+? Chẩn đoán?
++ Actinomyces cổ – mặt
+- Viêm mô tế bào thường
+- Lao hạch
+- Ung thư
+= Hạt lưu huỳnh.
+@img f67
+% Bệnh nhân 50 tuổi trợt loét nông, bờ không đều ở má và môi nhiều tháng, chà nhẹ niêm mạc lành bị bong (hình).
+? Nghĩ đến?
++ Pemphigus thông thường
+- Áp-tơ
+- Herpes
+- Hồng ban đa dạng
+= Nikolsky dương, miệng bị trước da.
+@img f68
+% Tiêu bản sinh thiết niêm mạc miệng như hình: tách trên lớp đáy, tế bào đáy còn bám màng đáy.
+? Đặc điểm và bệnh?
++ "Hàng bia mộ" – pemphigus vulgaris
+- Vi áp xe Munro – vảy nến
+- Thể Civatte – lichen
+- U hạt – sarcoidosis
+= Ly gai trên lớp đáy.
+@img f69
+% Nữ 60 tuổi nướu đỏ, bong biểu mô, đau khi chải răng, bọng căng có máu (hình).
+? Nghĩ đến?
++ Pemphigoid niêm mạc (viêm nướu bong tróc)
+- Viêm nướu mảng bám
+- Phì đại nướu
+- Scorbut
+= Tách dưới biểu mô.
+@img f70
+% Bệnh nhân pemphigoid niêm mạc, mắt đỏ, dính kết mạc như hình.
+? Biến chứng và hành động?
++ Dính kết mạc (symblepharon) – nguy cơ mù, chuyển khám mắt ngay
+- Viêm kết mạc dị ứng – nhỏ kháng histamine
+- Lẹo – chườm ấm
+- Bình thường
+= Luôn chuyển khám mắt.
+@img f71
+% Nữ 45 tuổi có vân trắng đan lưới hai bên má, không đau (hình).
+? Chẩn đoán?
++ Lichen phẳng thể lưới
+- Bạch sản
+- Candida
+- Nốt ruồi bọt biển trắng
+= Vân Wickham.
+@img f72
+% Nữ 28 tuổi sốt, đau khớp, ban đỏ hai má hình cánh bướm chừa nếp mũi má (hình).
+? Nghĩ đến?
++ Lupus ban đỏ hệ thống
+- Viêm da tiết bã
+- Trứng cá đỏ
+- Vảy nến
+= Ban cánh bướm.
+@img f73
+% Bệnh nhân SLE có vùng đỏ trung tâm, vệt trắng tỏa tia ở khẩu cái, không đối xứng (hình).
+? Nghĩ đến?
++ Tổn thương lupus miệng
+- Lichen phẳng thể lưới đối xứng
+- Candida
+- Bạch sản
+= Lupus hay ở khẩu cái, vệt tỏa tia.
+@img f74
+% Thanh niên vừa bị mụn rộp môi 1 tuần, nay nổi tổn thương hình bia ở bàn tay (hình).
+? Chẩn đoán?
++ Hồng ban đa dạng (khởi phát do HSV)
+- SJS do thuốc
+- Mề đay
+- Vảy nến
+= Hình bia.
+@img f75
+% Bệnh nhân trẻ sốt nhẹ, môi sưng, loét, đóng vảy xuất huyết, loét miệng lan rộng, không dùng thuốc mới (hình).
+? Chẩn đoán?
++ Hồng ban đa dạng
+- Pemphigus
+- Áp-tơ
+- Lichen
+= Vảy xuất huyết ở môi.
+@img f76
+% Bệnh nhân dùng carbamazepine 2 tuần, bong da > 30% diện tích, loét môi, mắt, sinh dục (hình).
+? Chẩn đoán?
++ Hoại tử thượng bì nhiễm độc (TEN)
+- Hồng ban đa dạng
+- Pemphigus
+- Chốc lan rộng
+= Cấp cứu, tử vong 25–30%.
+@img f77
+% Bệnh nhân sau ghép tủy đồng loại 6 tháng, vệt trắng dạng lưới, loét đau, khô miệng (hình).
+? Chẩn đoán?
++ Bệnh ghép chống chủ mạn
+- Lichen phẳng nguyên phát
+- Candida
+- Herpes
+= GVHD.
+@img f78
+% Nữ 45 tuổi da mặt căng như mặt nạ, môi mỏng, há miệng hạn chế, rãnh tỏa tia quanh miệng, Raynaud (hình).
+? Chẩn đoán?
++ Xơ cứng hệ thống
+- Lupus
+- Viêm đa cơ
+- Sarcoidosis
+= "Miệng túi thuốc lá".
+@img f79
+% Bé trai 6 tuổi không chịu nóng, tóc thưa, thiếu nhiều răng, răng hình nón (hình).
+? Chẩn đoán?
++ Loạn sản ngoại bì
+- Giang mai bẩm sinh
+- Down
+- Incontinentia pigmenti
+= Thường liên kết X.
+@img f80
+% Bé 10 tuổi có mảng trắng dày, gấp nếp, mềm xốp hai bên má từ nhỏ; bố cũng bị (hình).
+? Chẩn đoán?
++ Nốt ruồi bọt biển trắng
+- Bạch sản
+- Lichen
+- Candida tăng sản
+= Di truyền, lành tính.
+@img f81
+% Bệnh nhân chảy máu cam tái phát, thiếu máu, nhiều điểm đỏ tím ở môi, lưỡi, khẩu cái (hình).
+? Chẩn đoán?
++ Giãn mao mạch xuất huyết di truyền (Rendu–Osler–Weber)
+- Giảm tiểu cầu
+- Kaposi
+- Scorbut
+= Hỏi dị dạng động tĩnh mạch phổi, não.
+% Viêm quầng.
+? Tác nhân?
++ Liên cầu
+- Tụ cầu kháng methicillin luôn luôn
+- Virus
+- Nấm
+= Viêm quầng.
+% Chốc khu trú quanh miệng ở trẻ.
+? Toa tại chỗ?
++ Vệ sinh + mupirocin 2% (hoặc acid fusidic) bôi 3 lần/ngày × 5–7 ngày
+- Corticoid mạnh
+- Acyclovir
+- Kháng nấm đơn thuần
+= Chốc.
+% Nhọt quanh môi trên.
+? Lời dặn quan trọng?
++ Không nặn (vùng tam giác nguy hiểm – nguy cơ huyết khối xoang hang)
+- Nặn sạch mủ
+- Chích kim tại nhà
+- Chườm đá
+= Tam giác nguy hiểm.
+% Viêm khóe miệng ở người mang hàm giả.
+? Ổ chứa tái nhiễm Candida?
++ Mặt trong hàm giả trên
+- Răng hàm dưới
+- Tuyến mang tai
+- Amidan
+= Hàm giả.
+% Toa viêm khóe miệng.
+? Hợp lý?
++ Kem kháng nấm + kháng khuẩn tại chỗ (ví dụ miconazole) ± hydrocortisone, 2–3 lần/ngày
+- Kháng sinh uống 3 tuần
+- Acyclovir
+- Corticoid mạnh đơn thuần
+= Tại chỗ.
+% Actinomyces.
+? Đặc điểm vi khuẩn?
++ Gram dương, kỵ khí, thường trú, không lây người – người
+- Gram âm hiếu khí
+- Virus
+- Lây qua giọt bắn
+= Actinomyces israelii.
+% Toa Actinomyces cổ – mặt.
+? Nguyên tắc?
++ Penicillin liều cao, kéo dài + dẫn lưu, nạo mô nhiễm
+- Kháng sinh 3 ngày
+- Kháng nấm
+- Corticoid
+= Thay thế tetracycline, erythromycin.
+% Pemphigus vulgaris.
+? Đích kháng thể?
++ Desmoglein 3 ± desmoglein 1
+- BP180
+- Laminin 332
+- dsDNA
+= Desmosome.
+% Pemphigus.
+? DIF?
++ IgG ± C3 giữa các tế bào biểu mô (mắt lưới)
+- IgG, C3 dạng đường thẳng màng đáy
+- Dải lupus
+- Âm tính
+= Pemphigus.
+% Pemphigoid niêm mạc.
+? DIF?
++ IgG, C3 dạng đường thẳng dọc màng đáy
+- Mắt lưới gian bào
+- Dải hạt
+- Âm tính
+= Pemphigoid.
+% Sinh thiết nghi bệnh bọng nước.
+? Lấy mẫu?
++ Mô quanh tổn thương còn biểu mô cho mô học và DIF
+- Giữa ổ loét
+- Mô hoại tử
+- Chỉ phết tế bào
+= Lấy mẫu đúng.
+% Pemphigus.
+? Dấu Asboe–Hansen?
++ Ấn lên bọng làm bọng lan rộng ra xung quanh
+- Cạo vảy thấy chấm máu
+- Gõ dây VII co môi
+- Lè lưỡi chạm mũi
+= Dấu bọng nước.
+% Pemphigus vulgaris.
+? Điều trị nền tảng?
++ Corticosteroid toàn thân ± thuốc ức chế miễn dịch; rituximab khi kháng trị
+- Kháng sinh
+- Acyclovir
+- Chỉ súc miệng
+= Pemphigus.
+% Pemphigoid khu trú ở miệng.
+? Toa?
++ Corticoid tại chỗ mạnh (clobetasol 0,05% gel, có thể dùng máng) 2–3 lần/ngày
+- Corticoid toàn thân liều cao luôn luôn
+- Kháng nấm
+- Acyclovir
+= Khu trú → tại chỗ mạnh.
+% Lichen phẳng.
+? Cơ chế?
++ Lympho T gây độc tế bào đáy
+- Kháng thể chống desmoglein
+- Nhiễm nấm
+- Virus HPV
+= Lichen.
+% Lichen phẳng da.
+? Đặc điểm?
++ Sẩn tím, phẳng, ngứa, đa giác, vân Wickham
+- Mảng vảy bạc
+- Hình bia
+- Vảy vàng mật ong
+= 4P.
+% Mô học lichen phẳng.
+? Đặc điểm?
++ Mào răng cưa, thoái hóa lớp đáy, thể Civatte, thâm nhiễm lympho dạng dải
+- Ly gai
+- Vi áp xe Munro
+- U hạt
+= Lichen.
+% Lichen phẳng thể lưới không triệu chứng.
+? Xử trí?
++ Không cần thuốc, theo dõi định kỳ
+- Corticoid toàn thân
+- Cắt bỏ
+- Laser
+= Thể lưới.
+% Lichen phẳng thể trợt đau.
+? Toa?
++ Corticoid tại chỗ (ví dụ clobetasol 0,05% hoặc triamcinolone 0,1% bôi niêm mạc)
+- Kháng sinh
+- Acyclovir
+- Không cần
+= Trợt/loét.
+% Lichen phẳng miệng.
+? Tiềm năng ác tính?
++ Có (tỷ lệ nhỏ) → theo dõi định kỳ
+- Không bao giờ
+- Luôn hóa ác
+- Là ung thư
+= Rối loạn có tiềm năng ác tính.
+% Lupus.
+? Kháng thể rất đặc hiệu?
++ Kháng Sm
+- ANA
+- Kháng centromere
+- c-ANCA
+= Sm ~30%, rất đặc hiệu.
+% Lupus.
+? DIF?
++ Dải lupus: IgM/IgG/C3 dạng hạt/dải ở màng đáy
+- Mắt lưới
+- Đường thẳng IgA
+- Âm tính
+= Dải lupus.
+% Lupus thể nhẹ.
+? Điều trị?
++ Tránh nắng, NSAID + hydroxychloroquine
+- Kháng sinh
+- Kháng nấm
+- Chỉ corticoid tại chỗ
+= Lupus nhẹ.
+% Hồng ban đa dạng.
+? Yếu tố khởi phát hay gặp nhất?
++ HSV
+- Thuốc
+- Nấm
+- Lao
+= HSV, Mycoplasma.
+% SJS.
+? Diện tích da bong?
++ < 10%
+- 10–30%
+- > 30%
+- 100%
+= Phổ SJS/TEN.
+% SJS/TEN.
+? Nguyên nhân chính?
++ Thuốc
+- HSV
+- Nấm
+- Ánh nắng
+= Allopurinol, carbamazepine, sulfonamide…
+% Vảy nến.
+? Dấu Auspitz?
++ Cạo vảy thấy chấm máu
+- Chà niêm mạc bong
+- Ấn bọng lan
+- Gõ dây VII
+= Vảy nến.
+% Vảy nến.
+? Mô học?
++ Á sừng, vi áp-xe Munro
+- Ly gai
+- U hạt
+- Thể Civatte
+= Vảy nến.
+% Người vảy nến.
+? Biểu hiện lưỡi hay gặp hơn?
++ Lưỡi bản đồ
+- Lưỡi lông đen
+- Lưỡi to
+- Lưỡi teo
+= Liên quan.
+% GVHD.
+? Gặp ở loại ghép nào?
++ Ghép tế bào gốc tạo máu đồng loại
+- Ghép tự thân
+- Ghép thận tự thân
+- Ghép giác mạc
+= Tế bào người cho tấn công.
+% CREST.
+? Chữ R là?
++ Hiện tượng Raynaud
+- Rối loạn nhịp
+- Răng lung lay
+- Rụng tóc
+= CREST.
+% Xơ cứng hệ thống.
+? X-quang răng?
++ Giãn rộng đều khoảng dây chằng nha chu ở nhiều răng
+- Đục lỗ
+- Tóc dựng đứng
+- Răng nổi
+= Xơ cứng bì.
+% Xơ cứng hệ thống thể giới hạn.
+? Kháng thể?
++ Kháng centromere
+- Scl-70
+- dsDNA
+- Desmoglein
+= Thể lan tỏa: Scl-70.
+% Ehlers–Danlos.
+? Dấu Gorlin?
++ Lè lưỡi chạm chóp mũi
+- Gõ dây VII co môi
+- Chà da bong
+- Cạo vảy chấm máu
+= ~50%.
+% Loạn sừng bẩm sinh.
+? Tam chứng?
++ Tăng sắc tố dạng lưới + loạn dưỡng móng + bạch sản niêm mạc
+- Răng Hutchinson + điếc + viêm giác mạc
+- Loét miệng + sinh dục + mắt
+- Calci hóa + Raynaud + telangiectasia
+= Bệnh telomere.
+% Bệnh Darier.
+? Biểu hiện miệng?
++ Sẩn trắng nhỏ hợp thành "đá lát" ở khẩu cái cứng, sống hàm
+- Mảng tím
+- Loét sâu
+- Bọng máu
+= Darier.
+% Bệnh gai đen khởi phát đột ngột ở người gầy.
+? Ý nghĩa?
++ Tầm soát ung thư nội tạng (adenocarcinoma dạ dày)
+- Béo phì
+- Không ý nghĩa
+- Nhiễm nấm
+= Thể ác tính.
+% Viêm nướu bong tróc.
+? Ba bệnh chính?
++ Lichen phẳng trợt, pemphigoid niêm mạc, pemphigus vulgaris
+- Viêm nướu mảng bám, scorbut, bệnh bạch cầu
+- Herpes, Candida, HPV
+- Phì đại do thuốc
+= Sinh thiết + DIF.
+@vd
+% Bệnh nhân pemphigus đang dùng prednisolon 1 mg/kg/ngày, cần cạo vôi.
+? Lưu ý?
++ Thao tác nhẹ, tránh sang chấn; phối hợp bác sĩ về nguy cơ nhiễm trùng, chậm lành, suy thượng thận khi stress
+- Cạo mạnh để làm sạch nhanh
+- Ngưng corticoid trước 1 tuần
+- Không bao giờ điều trị nha
+= Chăm sóc pemphigus.
+% Bệnh nhân pemphigus chỉ có kháng Dsg3.
+? Biểu hiện?
++ Thiên về niêm mạc (miệng)
+- Chỉ da
+- Không tổn thương
+- Chỉ mắt
+= Dsg3 ± Dsg1.
+% Bệnh nhân dùng penicillamine xuất hiện bọng nước miệng.
+? Nghĩ đến?
++ Pemphigus liên quan thuốc
+- Áp-tơ
+- Herpes
+- Lichen
+= Penicillamine, ức chế men chuyển.
+% Bệnh nhân pemphigoid miệng, nha sĩ điều trị xong.
+? Việc bắt buộc tiếp theo?
++ Chuyển khám mắt (và các niêm mạc khác)
+- Không cần
+- Chỉ hẹn 1 năm
+- Kê thuốc nhỏ mắt
+= Nguy cơ mù.
+% Pemphigoid niêm mạc mức nhẹ – vừa, không tổn thương mắt.
+? Lựa chọn toàn thân nhẹ?
++ Dapsone hoặc tetracycline/doxycycline ± nicotinamide
+- Rituximab đầu tay
+- Acyclovir
+- Kháng nấm
+= Pemphigoid.
+% Bệnh nhân pemphigoid dùng máng chứa thuốc.
+? Mục đích?
++ Giữ corticoid tại chỗ tiếp xúc nướu lâu hơn
+- Chống nghiến
+- Chỉnh nha
+- Tẩy trắng
+= Máng thuốc.
+% Bệnh nhân lichen trợt dùng corticoid tại chỗ lâu, nay có mảng trắng cạo được.
+? Nhận định và xử trí?
++ Bội nhiễm Candida; thêm kháng nấm
+- Lichen nặng hơn, tăng corticoid
+- Ung thư
+- Bạch sản
+= Phát hiện bội nhiễm.
+% Lichen phẳng có mảng trắng dày, thay đổi, khu trú.
+? Bước?
++ Sinh thiết loại trừ loạn sản
+- Theo dõi 5 năm
+- Tăng corticoid
+- Kháng sinh
+= Thể mảng, thay đổi.
+% Phân biệt lichen phẳng và lupus miệng.
+? Gợi ý lupus?
++ Không đối xứng, hay ở khẩu cái, vân trắng tỏa tia quanh vùng đỏ
+- Đối xứng hai má
+- Chỉ ở lưỡi
+- Không bao giờ có vân trắng
+= Mẹo nhớ.
+% Bệnh nhân lupus dùng hydroxychloroquine.
+? Theo dõi cần biết?
++ Khám mắt định kỳ (độc võng mạc), có thể gây tăng sắc tố niêm mạc
+- Gây phì đại nướu
+- Gây lưỡi to
+- Không tác dụng phụ
+= Hydroxychloroquine.
+% Bệnh nhân lupus có viêm thận cần nhổ răng.
+? Lưu ý?
++ Đánh giá chức năng thận, tiểu cầu, thuốc ức chế miễn dịch; chỉnh liều; nguy cơ nhiễm trùng
+- Không có lưu ý
+- Dùng NSAID liều cao
+- Ngưng mọi thuốc
+= Lupus.
+% Hồng ban đa dạng tái phát nhiều lần sau herpes môi.
+? Toa dự phòng?
++ Acyclovir uống dự phòng (ví dụ 400 mg × 2 lần/ngày) kéo dài theo chuyên khoa
+- Corticoid toàn thân dài hạn
+- Kháng sinh
+- Kháng nấm
+= Dự phòng tái phát.
+% Hồng ban đa dạng đau miệng nhiều, ăn uống kém.
+? Điều trị hỗ trợ?
++ Giảm đau, bù dịch, súc miệng (thuốc tê tại chỗ, nước muối)
+- Phẫu thuật
+- Kháng nấm
+- Hóa trị
+= Tự giới hạn 2–6 tuần.
+% Phân biệt hồng ban đa dạng và SJS/TEN.
+? Điểm khác?
++ HBĐD do nhiễm trùng, hình bia, chủ yếu miệng; SJS/TEN do thuốc, bong da rộng, ≥ 2 niêm mạc
+- Như nhau
+- HBĐD do thuốc
+- SJS luôn nhẹ
+= Bảng so sánh.
+% Bệnh nhân bắt đầu allopurinol 3 tuần, sốt, ban đỏ, loét miệng và mắt.
+? Việc đầu tiên?
++ Ngừng ngay thuốc nghi ngờ, chuyển hồi sức/khoa bỏng
+- Tiếp tục thuốc, kê kháng histamine
+- Súc miệng rồi về
+- Chờ 1 tuần
+= SJS/TEN cấp cứu.
+% Bệnh nhân vảy nến có đau khớp thái dương hàm.
+? Nghĩ đến?
++ Viêm khớp vảy nến ở khớp thái dương hàm
+- Không liên quan
+- Gãy lồi cầu
+- U
+= 25–30% viêm khớp.
+% Bệnh nhân GVHD khô miệng nhiều.
+? Toa?
++ Fluor dự phòng sâu răng, pilocarpine (nếu phù hợp), nước bọt nhân tạo
+- Kháng sinh
+- Atropin
+- Không cần
+= GVHD.
+% Bệnh nhân GVHD có mảng đỏ khu trú, không dạng lichen ở lưỡi.
+? Hướng?
++ Sinh thiết (nguy cơ ung thư tế bào vảy tăng)
+- Corticoid tại chỗ rồi bỏ qua
+- Theo dõi 2 năm
+- Laser
+= GVHD.
+% Bệnh nhân xơ cứng hệ thống khó vệ sinh do há miệng hạn chế, tay cứng.
+? Giải pháp?
++ Bàn chải điện, fluor, bài tập há miệng, hẹn ngắn
+- Nhổ toàn bộ răng
+- Không cần quan tâm
+- Kháng sinh
+= Nha khoa.
+% Bệnh nhân Ehlers–Danlos cần nhổ răng.
+? Lưu ý?
++ Thao tác nhẹ, nguy cơ chảy máu, lành chậm, trật khớp hàm; đánh giá tim mạch
+- Há miệng tối đa lâu
+- Không lưu ý
+- Dùng aspirin
+= Ehlers–Danlos.
+% Bé gái có mụn nước → sùi → tăng sắc tố dạng xoáy trên da, thiếu răng, răng hình nón.
+? Nghĩ đến?
++ Incontinentia pigmenti
+- Loạn sản ngoại bì
+- Peutz–Jeghers
+- NF1
+= Trội liên kết X, gần như chỉ nữ.
+% Loạn sừng bẩm sinh có bạch sản lưỡi tăng dần.
+? Xử trí?
++ Theo dõi sát, sinh thiết vùng thay đổi (nguy cơ ung thư tế bào vảy)
+- Không cần
+- Cắt bỏ toàn bộ lưỡi
+- Kháng nấm
+= Loạn sừng.
+% Nốt ruồi bọt biển trắng.
+? Điều trị?
++ Lành tính, không cần điều trị
+- Cắt bỏ
+- Laser
+- Hóa trị
+= Mẹo nhớ.
+% Bệnh nhân Rendu–Osler–Weber cần nhổ răng.
+? Lưu ý?
++ Hỏi dị dạng động tĩnh mạch phổi, não; chuẩn bị cầm máu (đốt điện, laser)
+- Không lưu ý
+- Dùng aspirin
+- Tiêm tê nhiều adrenaline vào tổn thương
+= Rendu–Osler.
+% Bệnh nhân Actinomyces đã dẫn lưu.
+? Toa kháng sinh hợp lý?
++ Penicillin (ví dụ amoxicillin) liều cao kéo dài nhiều tuần – tháng; nặng bắt đầu tĩnh mạch
+- Amoxicillin 3 ngày
+- Metronidazole đơn thuần
+- Fluconazole
+= Kéo dài.
+% Trẻ chốc lan rộng nhiều vùng, sốt.
+? Toa?
++ Kháng sinh toàn thân (ví dụ cefalexin hoặc amoxicillin–clavulanate theo cân nặng) + vệ sinh
+- Chỉ mupirocin
+- Corticoid
+- Acyclovir
+= Chốc lan rộng.
+% Viêm quầng ở mặt, sốt cao.
+? Xử trí?
++ Kháng sinh (penicillin, macrolide, cephalosporin), chuyển bác sĩ
+- Chỉ chườm
+- Corticoid
+- Rạch dẫn lưu
+= Viêm quầng.
+% Bệnh nhân lupus dạng đĩa.
+? Nguy cơ tiến triển SLE?
++ 5–15%
+- 90%
+- 0%
+- 100%
+= Lupus da mạn.
+% Bệnh nhân xơ cứng bì có tiêu xương góc hàm, lồi cầu.
+? Nhận định?
++ Tiêu xương hàm gặp 10–20% xơ cứng hệ thống
+- Ung thư di căn chắc chắn
+- Viêm xương tủy
+- Bình thường
+= X-quang.
+% Bệnh nhân pemphigus không đáp ứng corticoid và azathioprine.
+? Lựa chọn?
++ Rituximab
+- Kháng sinh
+- Acyclovir
+- Tăng corticoid mãi
+= Kháng trị.
+@nc
+% Bệnh nhân 55 tuổi loét miệng 4 tháng, nay xuất hiện bọng nhũn ở thân mình; Nikolsky dương.
+? Chẩn đoán và cận lâm sàng?
++ Pemphigus vulgaris; sinh thiết quanh tổn thương + DIF, ELISA Dsg1/Dsg3
+- Hồng ban đa dạng; không cần xét nghiệm
+- Pemphigoid; IIF
+- Herpes; Tzanck đủ
+= Miệng bị trước da.
+% Pemphigus nặng chưa điều trị.
+? Tiên lượng?
++ Có thể tử vong (lan rộng, mất dịch, nhiễm trùng)
+- Tự khỏi
+- Không nguy hiểm
+- Chỉ ảnh hưởng thẩm mỹ
+= Trước corticoid tử vong ~90%.
+% Bệnh nhân viêm nướu bong tróc, chưa rõ bệnh.
+? Cách sinh thiết tối ưu?
++ Hai mẫu: mô học (có biểu mô) và mô quanh tổn thương cho DIF (gửi môi trường Michel/tươi)
+- Một mẫu trong formol cho tất cả
+- Phết tế bào
+- Không sinh thiết, điều trị thử
+= DIF cần mẫu tươi/Michel.
+% Bệnh nhân pemphigoid có khàn tiếng, khó nuốt.
+? Nhận định?
++ Tổn thương thanh quản/thực quản, nguy cơ hẹp – điều trị toàn thân, chuyển TMH/tiêu hóa
+- Viêm họng thường
+- Không quan trọng
+- Chỉ súc miệng
+= Vị trí nguy cơ cao.
+% Bệnh nhân lichen trợt nhiều năm, nay có vùng loét cứng, bờ gồ.
+? Hướng?
++ Sinh thiết ngay loại trừ ung thư tế bào vảy
+- Tăng corticoid
+- Theo dõi 6 tháng
+- Laser
+= Tiềm năng ác tính.
+% Bệnh nhân dùng carbamazepine có SJS, đã hồi phục; nay cần thuốc chống động kinh khác.
+? Lưu ý?
++ Không dùng lại thuốc nghi ngờ; ghi rõ dị ứng; cảnh giác thuốc cùng nhóm (phản ứng chéo)
+- Dùng lại liều thấp
+- Không cần ghi
+- Phenytoin chắc chắn an toàn
+= Thuốc chống động kinh có thể phản ứng chéo.
+% Bệnh nhân TEN có loét miệng nặng.
+? Vai trò nha khoa?
++ Chăm sóc niêm mạc (súc nhẹ, giảm đau, chống dính môi), phối hợp hồi sức; thuốc toàn thân theo bỏng/hồi sức (IVIG, ciclosporin)
+- Corticoid tại chỗ là đủ
+- Cạo vôi
+- Nhổ răng
+= Cấp cứu đa chuyên khoa.
+% Bệnh nhân SLE có ban cánh bướm, thiếu máu tán huyết, viêm thận; cần phẫu thuật nha.
+? Ưu tiên?
++ Phối hợp thấp khớp – thận; đánh giá huyết học, chức năng thận, corticoid; hoãn thủ thuật chọn lọc khi bệnh hoạt động
+- Phẫu thuật ngay
+- Dùng NSAID
+- Không cần hỏi
+= Lupus nặng.
+% Bệnh nhân lichen phẳng thể lưới đối xứng, đang dùng thuốc hạ áp mới; tổn thương xuất hiện sau thuốc.
+? Hướng?
++ Nghĩ phản ứng dạng lichen do thuốc; phối hợp bác sĩ đổi thuốc, theo dõi
+- Lichen nguyên phát chắc chắn
+- Ung thư
+- Candida
+= Phân biệt.
+% Hai bệnh nhân bọng nước: A nam 45 tuổi bọng mỏng vỡ ngay, da cũng bị; B nữ 65 tuổi bọng căng có máu ở nướu, mắt đỏ.
+? Hướng đúng?
++ A: pemphigus; B: pemphigoid, chuyển mắt
+- A: pemphigoid; B: pemphigus
+- Cả hai herpes
+- Cả hai hồng ban đa dạng
+= So sánh.
+% Bệnh nhân Ehlers–Danlos thể mạch máu cần phẫu thuật.
+? Nguy cơ nghiêm trọng?
++ Vỡ động mạch lớn – đánh giá tim mạch trước
+- Không nguy cơ
+- Chỉ bầm da
+- Chỉ trật khớp
+= Thể mạch máu.
+% Bệnh nhân bệnh gai đen mới xuất hiện, sụt cân, sần dạng nhú ở lưỡi, môi.
+? Hướng?
++ Tầm soát ung thư nội tạng (dạ dày)
+- Kem bôi
+- Laser
+- Không cần
+= Thể ác tính.
+% Bệnh nhân loạn sản ngoại bì 18 tuổi thiếu nhiều răng.
+? Phục hình?
++ Phục hình tháo lắp/cấy ghép theo tăng trưởng, cải thiện chiều cao tầng mặt dưới
+- Không cần
+- Nhổ hết răng còn lại
+- Chỉ trám
+= Loạn sản ngoại bì.
+% Bệnh nhân Actinomyces tái phát sau 2 tuần kháng sinh.
+? Nguyên nhân thường gặp?
++ Thời gian kháng sinh quá ngắn, chưa dẫn lưu/nạo hết mô nhiễm
+- Kháng thuốc penicillin phổ biến
+- Do virus
+- Do nấm
+= Cần kéo dài.
+% Bệnh nhân pemphigus có loét miệng dai dẳng dù toàn thân đã ổn.
+? Điều trị tại chỗ?
++ Corticoid tại chỗ hoặc tacrolimus
+- Kháng sinh
+- Laser
+- Không cần
+= Pemphigus.
+% Bệnh nhân lichen trợt nặng, không đáp ứng tại chỗ.
+? Lựa chọn tiếp?
++ Corticoid toàn thân ngắn ngày hoặc tiêm nội tổn thương; tacrolimus, cyclosporine
+- Kháng sinh
+- Acyclovir
+- Phẫu thuật
+= Lichen nặng.
+% Bệnh nhân có bọng nước miệng sau dùng thuốc ức chế men chuyển; ngưng thuốc không đỡ.
+? Bước?
++ Sinh thiết + DIF xác định pemphigus, điều trị theo chuyên khoa
+- Tiếp tục chờ
+- Kháng sinh
+- Kết luận dị ứng
+= Pemphigus do thuốc.
+% Bệnh nhân Darier có sẩn trắng khẩu cái.
+? Xử trí?
++ Lành tính, theo dõi; phối hợp da liễu
+- Cắt bỏ rộng
+- Hóa trị
+- Kháng sinh
+= Darier.
+% Bệnh nhân Rendu–Osler–Weber chảy máu cam liên tục, Hb thấp.
+? Liên hệ nha khoa?
++ Thiếu máu thiếu sắt; điều chỉnh trước thủ thuật, chuẩn bị cầm máu
+- Không liên quan
+- Dùng aspirin
+- Tăng adrenaline
+= Toàn thân.
+% Bốn nguyên tắc thực hành trong bệnh ngoài da biểu hiện miệng.
+? Đúng?
++ Khám rộng – mô tả đúng – lấy mẫu đúng – nhận diện nguy cơ
+- Kê corticoid cho tất cả
+- Sinh thiết giữa ổ loét
+- Chỉ khám miệng
+= Tóm tắt.

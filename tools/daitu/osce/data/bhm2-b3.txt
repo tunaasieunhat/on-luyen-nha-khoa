@@ -1,0 +1,724 @@
+@cb
+@img f29
+% Nam 50 tuổi có ổ loét sâu đơn độc 15 mm ở bờ lưỡi, bờ gồ, cứng, xuất hiện 4 tuần (hình); sinh thiết thấy rất nhiều bạch cầu ái toan lan tới cơ.
+? Chẩn đoán?
++ Loét tăng bạch cầu ái toan
+- Ung thư biểu mô tế bào vảy
+- Áp-tơ lớn
+- Lao lưỡi
+= Thường tự lành sau sinh thiết.
+@img f30
+% Trẻ 2 tháng có răng cửa sơ sinh, loét mặt bụng lưỡi, bú kém (hình).
+? Chẩn đoán?
++ Riga–Fede
+- Áp-tơ
+- Herpes nguyên phát
+- Candida
+= Răng sơ sinh cọ xát khi bú.
+@img f31
+% Nam 45 tuổi hút thuốc, sau đặt nội khí quản xuất hiện ổ loét sâu, giới hạn rõ 2 cm ở vùng nối khẩu cái cứng – mềm, ít đau (hình).
+? Nghĩ đến?
++ Viêm tuyến nước bọt hoại tử
+- Ung thư tế bào vảy chắc chắn
+- Gôm giang mai
+- Mucormycosis
+= Thiếu máu tuyến phụ, tự lành 6–10 tuần.
+@img f32
+% Thanh niên có ổ loét môi không đau, bờ nổi cứng, hạch dưới hàm chắc không đau, quan hệ miệng – sinh dục (hình).
+? Chẩn đoán?
++ Săng giang mai kỳ I
+- Herpes môi
+- Áp-tơ
+- Ung thư môi
+= Săng không đau, hạch vùng.
+@img f33
+% Bệnh nhân sốt, hạch toàn thân, ban dát sẩn lòng bàn tay; miệng có mảng nhầy xám, sẩn nứt khóe môi (hình).
+? Chẩn đoán?
++ Giang mai kỳ II
+- Candida
+- Lichen
+- Hồng ban đa dạng
+= Kỳ II rất dễ lây.
+@img f34
+% Trẻ 9 tuổi răng cửa trên hình tuốc nơ vít, khuyết rìa cắn, nghe kém, viêm giác mạc (hình).
+? Chẩn đoán?
++ Giang mai bẩm sinh (bộ ba Hutchinson)
+- Thiểu sản men do sốt
+- Nhiễm fluor
+- Sinh men bất toàn
+= Răng Hutchinson.
+@img f35
+% Bệnh nhân ho kéo dài, loét mạn ở lưng lưỡi bờ không đều, đáy u hạt (hình).
+? Nghĩ đến?
++ Lao miệng
+- Áp-tơ lớn
+- Loét chấn thương
+- Săng
+= Thường thứ phát sau lao phổi.
+@img f36
+% Trẻ 4 tuổi suy dinh dưỡng vừa bị sởi; loét nướu lan nhanh, hoại tử má, mùi hôi, da xanh đen (hình).
+? Chẩn đoán?
++ Noma (cam tẩu mã)
+- Viêm mô tế bào thường
+- Ung thư má
+- Herpes
+= Hoại tử lan nhanh, đa vi khuẩn kỵ khí.
+@img f37
+% Sinh viên căng thẳng mùa thi, 2 ổ loét tròn 5 mm, đáy vàng, quầng đỏ ở niêm mạc môi, tái phát nhiều lần (hình).
+? Chẩn đoán?
++ Áp-tơ nhỏ
+- Áp-tơ lớn
+- Herpes
+- Săng
+= 80–90% áp-tơ là thể nhỏ.
+@img f38
+% Bệnh nhân có ổ loét sâu 2 cm ở khẩu cái mềm, bờ không đều, lành 5 tuần để sẹo, tái phát (hình).
+? Chẩn đoán?
++ Áp-tơ lớn
+- Áp-tơ nhỏ
+- Ung thư
+- Lao
+= Áp-tơ lớn > 1 cm, có thể để sẹo.
+@img f39
+% Bệnh nhân hàng chục ổ loét nhỏ 1–3 mm hợp thành mảng, không có mụn nước trước, không sốt, tái phát (hình).
+? Chẩn đoán?
++ Áp-tơ dạng herpes
+- Herpes nguyên phát
+- Herpangina
+- Zona
+= "Dạng herpes" chỉ là hình thái.
+@img f40
+% Bệnh nhân viêm mũi xoang, ho ra máu, tiểu máu; nướu đỏ, tăng sinh dạng hạt, dễ chảy máu (hình).
+? Nghĩ đến?
++ Bệnh u hạt kèm viêm mạch (Wegener) – viêm nướu "dâu tây"
+- Bệnh bạch cầu
+- Phì đại nướu do thuốc
+- Scorbut
+= GPA, xét nghiệm c-ANCA.
+@img f41
+% Nam 60 tuổi hút thuốc, loét bờ lưỡi 2 tháng, bờ cuộn, đáy cứng, hạch cổ cứng (hình).
+? Nghĩ đến và cần làm?
++ Ung thư biểu mô tế bào vảy; sinh thiết
+- Loét chấn thương; mài răng rồi hẹn 6 tháng
+- Áp-tơ; corticoid
+- Lao; điều trị thử
+= Sinh thiết là chẩn đoán.
+@img f42
+% Ông 70 tuổi làm ruộng, sẩn bóng như ngọc trai ở cánh mũi, mạch máu giãn, loét trung tâm đóng vảy (hình).
+? Chẩn đoán?
++ Ung thư tế bào đáy (BCC)
+- Ung thư tế bào vảy da
+- Melanoma
+- Dày sừng tiết bã
+= BCC hầu như không di căn.
+% Phân biệt loét và trợt.
+? Đúng?
++ Loét mất toàn bộ biểu mô, lộ mô liên kết; trợt chỉ mất một phần
+- Như nhau
+- Trợt sâu hơn loét
+- Loét chỉ ở da
+= Định nghĩa.
+% Bốn nhóm nguyên nhân loét miệng.
+? Đúng?
++ Chấn thương – phản ứng, nhiễm trùng, miễn dịch, tân sinh
+- Virus, vi khuẩn, nấm, ký sinh trùng
+- Bẩm sinh, mắc phải, thuốc, tâm lý
+- Răng, nướu, xương, tuyến
+= 4 nhóm.
+% Dấu hiệu báo động của ổ loét.
+? Đúng?
++ Kéo dài > 2 tuần không rõ nguyên nhân, chai cứng, hoại tử, phá hủy xương, hạch cứng dính
+- Đau, lành 7 ngày
+- Có quầng đỏ
+- Đáy vàng
+= Sinh thiết, chuyển tuyến.
+% Bệnh nhân loét má đau, đáy vàng, quầng đỏ, cạnh răng sắc tương ứng.
+? Xử trí theo 3 bước?
++ Mài nhẵn cạnh răng, chăm sóc tại chỗ, ghi kích thước, tái khám sau 2 tuần
+- Sinh thiết ngay
+- Kê kháng sinh 7 ngày
+- Corticoid toàn thân
+= Giả thuyết – can thiệp – kiểm chứng.
+% Loét chấn thương sau khi loại bỏ nguyên nhân 2 tuần không lành.
+? Bước tiếp?
++ Mở lại chẩn đoán và sinh thiết
+- Tiếp tục theo dõi 6 tháng
+- Corticoid toàn thân
+- Kháng sinh
+= Kiểm chứng.
+% Bệnh nhân ngậm viên aspirin cạnh răng đau, niêm mạc trắng, bong, loét.
+? Nguyên nhân?
++ Bỏng hóa chất do aspirin ngậm tại chỗ
+- Candida
+- Lichen
+- Bạch sản
+= Hóa chất.
+% Bệnh nhân rối loạn hành vi có loét nướu vùng trước kéo dài, hình dạng lạ.
+? Nghĩ đến?
++ Loét giả tạo (tự gây)
+- Ung thư
+- Lao
+- Áp-tơ
+= Vùng dễ với tới.
+% Riga–Fede.
+? Xử trí?
++ Mài nhẵn, che phủ răng, bảo tồn chức năng bú
+- Nhổ tất cả răng
+- Kháng sinh
+- Ngưng cho bú
+= Riga–Fede.
+% Viêm tuyến nước bọt hoại tử.
+? Thời gian tự lành?
++ Khoảng 6–10 tuần
+- 3 ngày
+- 1 năm
+- Không tự lành
+= Diễn tiến.
+% Tác nhân giang mai.
+? Đáp án?
++ Treponema pallidum
+- Neisseria gonorrhoeae
+- Mycobacterium leprae
+- Fusobacterium
+= Giang mai.
+% Giang mai kỳ III ở khẩu cái.
+? Tổn thương?
++ Gôm hoại tử → thủng khẩu cái
+- Săng
+- Mảng nhầy
+- Răng Hutchinson
+= Kỳ III.
+% Xét nghiệm đặc hiệu giang mai.
+? Đáp án?
++ TPHA, FTA-ABS
+- VDRL đơn thuần
+- c-ANCA
+- NBT
+= VDRL/RPR không đặc hiệu.
+% Toa giang mai kỳ I ở người lớn, không dị ứng.
+? Thường dùng?
++ Benzathine penicillin G 2,4 triệu UI tiêm bắp 1 liều
+- Amoxicillin 500 mg × 3 ngày
+- Acyclovir
+- Fluconazole
+= Penicillin lựa chọn chính.
+% Lậu ở miệng.
+? Xét nghiệm?
++ Nhuộm Gram, cấy Thayer–Martin, PCR
+- Đỏ Congo
+- KOH
+- Ziehl–Neelsen
+= Không chẩn đoán từ hình thái.
+% Mô học lao miệng.
+? Đặc điểm?
++ U hạt hoại tử bã đậu, tế bào dạng biểu mô, tế bào khổng lồ Langhans
+- U hạt không hoại tử
+- Vi áp xe ái toan
+- Tế bào Tzanck
+= Nhuộm Ziehl–Neelsen.
+% Lao miệng.
+? Điều trị?
++ Phác đồ chống lao do chuyên khoa (isoniazid, rifampin, pyrazinamide, ethambutol)
+- Corticoid tại chỗ
+- Penicillin
+- Fluconazole
+= Lành khi kiểm soát toàn thân.
+% Bệnh phong thể u.
+? Mô học?
++ Nhiều đại thực bào bọt chứa vi khuẩn (nhuộm Fite)
+- U hạt bã đậu
+- Tế bào khổng lồ Langhans ưu thế
+- Thể vùi virus
+= Phong.
+% Bệnh phong.
+? Điều trị?
++ Đa hóa trị liệu rifampin, dapsone, clofazimine
+- Penicillin
+- Acyclovir
+- Itraconazole
+= Phong.
+% Noma.
+? Tác nhân chính?
++ Đa vi khuẩn kỵ khí (Fusobacterium necrophorum)
+- HSV
+- Candida
+- Treponema
+= Noma.
+% Toa kháng sinh noma ở trẻ.
+? Phối hợp đúng?
++ Amoxicillin + metronidazole, kèm bù dịch, dinh dưỡng, chlorhexidine
+- Chỉ nystatin
+- Acyclovir
+- Corticoid toàn thân
+= Theo bài.
+% Nhiễm nấm sâu.
+? Nhuộm đặc biệt?
++ PAS, GMS
+- Ziehl–Neelsen
+- Gram
+- Đỏ Congo
+= Nấm sâu.
+% Người làm vườn bị gai hoa hồng đâm, nốt rồi loét lan theo bạch huyết.
+? Nghĩ đến?
++ Sporotrichosis
+- Histoplasmosis
+- Mucormycosis
+- Lao
+= "Bệnh người làm vườn hoa hồng".
+% Sporotrichosis kinh điển.
+? Điều trị cổ điển?
++ Kali iodua bão hòa
+- Penicillin
+- Acyclovir
+- Corticoid
+= Theo bài.
+% Áp-tơ tái phát.
+? Yếu tố thuận lợi?
++ Di truyền, chấn thương, căng thẳng, kinh nguyệt, thiếu sắt/folate/B12
+- Virus herpes
+- Vi khuẩn lao
+- Nấm
+= Không do virus/vi khuẩn.
+% Áp-tơ nhỏ.
+? Vị trí ưu thế?
++ Niêm mạc không sừng hóa (má, môi, bụng lưỡi)
+- Nướu dính
+- Khẩu cái cứng
+- Lưng lưỡi
+= Áp-tơ.
+% Toa áp-tơ nhỏ đau nhiều.
+? Hợp lý?
++ Corticoid tại chỗ (triamcinolone 0,1% bôi niêm mạc 2–4 lần/ngày) + súc chlorhexidine 0,12%
+- Acyclovir uống
+- Kháng sinh toàn thân
+- Fluconazole
+= Điều trị áp-tơ.
+% Áp-tơ tái phát nhiều.
+? Xét nghiệm nên làm?
++ Sắt, ferritin, B12, folate (tìm thiếu hụt)
+- c-ANCA
+- VDRL
+- NBT
+= Điều chỉnh thiếu hụt.
+% Behçet.
+? Bộ ba?
++ Loét miệng tái phát + loét sinh dục + viêm màng bồ đào
+- Viêm khớp + viêm niệu đạo + viêm kết mạc
+- Viêm giác mạc + điếc + răng Hutchinson
+- Tiêu xương + đái tháo nhạt + lồi mắt
+= Behçet.
+% Behçet.
+? Xét nghiệm hỗ trợ?
++ Test pathergy
+- Test NBT
+- c-ANCA
+- Monospot
+= Pathergy.
+% Reiter.
+? Bộ ba?
++ Viêm khớp + viêm niệu đạo + viêm kết mạc
+- Loét miệng + sinh dục + mắt
+- Sốt + ban + hạch
+- Ho + sốt + sụt cân
+= "Không nhìn, không tiểu, không leo cây".
+% Viêm loét miệng mạn tính.
+? Thuốc quan trọng?
++ Hydroxychloroquine
+- Corticoid luôn đáp ứng tốt
+- Penicillin
+- Acyclovir
+= Corticoid đáp ứng kém.
+% Bệnh nhân dùng kem đánh răng hương quế, niêm mạc má đỏ, trợt ở vị trí tiếp xúc.
+? Xử trí?
++ Ngưng sản phẩm nghi ngờ, lành sau 1–2 tuần
+- Sinh thiết ngay
+- Kháng sinh
+- Kháng nấm
+= Dị ứng tiếp xúc.
+% Bệnh nhân sưng môi, mặt, cổ đột ngột sau uống thuốc ức chế men chuyển.
+? Nguy cơ chính?
++ Phù mạch gây tắc đường thở
+- Viêm môi
+- Herpes
+- Áp-tơ
+= Bảo đảm đường thở.
+% Giảm bạch cầu trung tính theo chu kỳ.
+? Điều trị?
++ G-CSF
+- Corticoid
+- Kháng nấm
+- Penicillin
+= Đột biến ELANE.
+% Trẻ nam nhiễm trùng tái phát, loét miệng sâu dai dẳng.
+? Xét nghiệm?
++ NBT (bệnh u hạt mạn tính)
+- c-ANCA
+- VDRL
+- Đỏ Congo
+= Khiếm khuyết NADPH oxidase.
+% Ung thư biểu mô tế bào vảy khoang miệng.
+? Vị trí nguy cơ cao?
++ Bờ bên, mặt bụng lưỡi và sàn miệng
+- Lưng lưỡi
+- Nướu dính trước
+- Khẩu cái cứng giữa
+= Vị trí nguy cơ.
+% Ung thư tế bào vảy của da.
+? Khác BCC?
++ Có thể di căn hạch vùng và xa
+- Không bao giờ di căn
+- Chỉ ở niêm mạc
+- Luôn lành tính
+= SCC da.
+@vd
+% Bệnh nhân loét má mạn, đáy vàng, bờ gồ, dày sừng, nền chai, không nhớ chấn thương, cạnh răng sắc.
+? Nhận định?
++ Có thể loét chấn thương mạn, nhưng phải loại bỏ tác nhân và sinh thiết nếu không lành sau 2 tuần
+- Chắc chắn ung thư, mổ rộng
+- Chắc chắn chấn thương, không theo dõi
+- Áp-tơ; corticoid
+= Không quy kết, không trấn an vội.
+% Viêm tuyến nước bọt hoại tử, giải phẫu bệnh báo nghi ung thư nhầy – biểu bì.
+? Xử trí đúng?
++ Đối chiếu lâm sàng – mô học – diễn tiến, theo dõi; không phẫu thuật triệt để vội vàng
+- Cắt bỏ rộng khẩu cái ngay
+- Xạ trị
+- Hóa trị
+= Dễ nhầm ung thư.
+% Loét tăng bạch cầu ái toan có tế bào lympho lớn CD30+.
+? Lưu ý?
++ Dễ nhầm lymphoma; cần đối chiếu lâm sàng, theo dõi diễn tiến
+- Chắc chắn lymphoma, hóa trị
+- Là lao
+- Là nấm
+= Mô học.
+% Bệnh nhân săng tự lành sau 6 tuần, nghĩ đã khỏi.
+? Tư vấn?
++ Vẫn còn nhiễm, cần xét nghiệm và điều trị penicillin, quản lý bạn tình
+- Đã khỏi, không cần
+- Chỉ cần súc miệng
+- Chờ kỳ II
+= Săng tự lành nhưng vẫn nhiễm.
+% Bệnh nhân giang mai dị ứng penicillin (không có thai).
+? Lựa chọn thay thế thường dùng (theo chuyên khoa)?
++ Doxycycline 100 mg × 2 lần/ngày × 14 ngày
+- Amoxicillin
+- Ampicillin
+- Acyclovir
+= Thay thế khi dị ứng; thai kỳ cần giải mẫn cảm penicillin.
+% Nha sĩ khám bệnh nhân giang mai kỳ II.
+? Lưu ý an toàn?
++ Tổn thương rất dễ lây – phòng ngừa chuẩn, hoãn thủ thuật không cấp cứu đến khi điều trị
+- Không lây
+- Chỉ lây qua máu
+- Không cần găng
+= Kỳ II rất dễ lây.
+% Bệnh nhân lao miệng không đáp ứng phác đồ chuẩn.
+? Nghĩ đến?
++ Lao đa kháng
+- Ung thư chắc chắn
+- Áp-tơ
+- Dị ứng thuốc
+= Lưu ý lao đa kháng.
+% Bệnh nhân lao miệng đang điều trị.
+? Nha sĩ cần làm?
++ Phòng lây nhiễm qua đường hô hấp, hoãn thủ thuật chọn lọc khi còn lây, phối hợp chuyên khoa
+- Điều trị như bình thường không bảo hộ
+- Sinh thiết lại mỗi tuần
+- Dùng corticoid tại chỗ
+= Lao lây đường hô hấp.
+% Trẻ noma đã ổn định 3 tháng, khuyết hổng má.
+? Thời điểm tái tạo?
++ Sau 6–18 tháng ổn định
+- Ngay lập tức
+- Sau 10 năm
+- Không bao giờ
+= Theo bài.
+% Bệnh nhân đái tháo đường nhiễm toan ceton, loét hoại tử khẩu cái, đen, lan nhanh.
+? Nghĩ đến và xử trí?
++ Mucormycosis; cắt mô hoại tử + amphotericin B, kiểm soát đường huyết
+- Áp-tơ; corticoid
+- Lao; thuốc lao
+- Candida; nystatin
+= Nấm cơ hội tiến triển nhanh.
+% Ông 72 tuổi loét sâu khóe miệng 1 tháng, sụt cân, kháng sinh không đỡ; sinh thiết GMS thấy nấm men Histoplasma.
+? Toa?
++ Itraconazole 100 mg × 2 lần/ngày
+- Nystatin
+- Penicillin
+- Corticoid
+= Ca lâm sàng trong bài.
+% Áp-tơ dạng herpes và herpes thật.
+? Điểm phân biệt?
++ Herpes có mụn nước trước, ở niêm mạc sừng hóa, có thể sốt
+- Áp-tơ dạng herpes do HSV
+- Herpes không đau
+- Không phân biệt được
+= Phân biệt.
+% Áp-tơ lớn kháng trị.
+? Hướng?
++ Corticoid tiêm nội tổn thương hoặc toàn thân/ức chế miễn dịch dưới theo dõi chuyên khoa; loại trừ bệnh toàn thân
+- Kháng sinh
+- Acyclovir
+- Cắt bỏ
+= Thể nặng.
+% Bệnh nhân loét miệng tái phát + loét sinh dục để sẹo + mờ mắt.
+? Ưu tiên?
++ Chuyển khám mắt, phối hợp đa chuyên khoa vì nguy cơ mù
+- Chỉ bôi corticoid miệng
+- Kháng sinh
+- Theo dõi 1 năm
+= Tiên lượng phụ thuộc mắt.
+% Bệnh nhân Reiter sau nhiễm Chlamydia.
+? Điều trị?
++ NSAID, điều trị nhiễm khuẩn; nặng dùng corticoid
+- Acyclovir
+- Penicillin benzathin
+- Kháng nấm
+= Reiter.
+% Bệnh nhân viêm khớp, viêm niệu đạo, viêm kết mạc, lưỡi giống lưỡi bản đồ.
+? Gen liên quan?
++ HLA-B27
+- HLA-B51
+- HLA-DR4
+- BRCA1
+= Reiter – B27; Behçet – B51.
+% Bệnh nhân lichen dạng trợt mới xuất hiện sau dùng thuốc hạ áp.
+? Xử trí?
++ Rà soát thuốc, phối hợp bác sĩ thay thuốc nghi ngờ; corticoid tại chỗ
+- Không đổi thuốc
+- Tự ý dùng lại thuốc để thử
+- Cắt bỏ
+= Phản ứng dạng lichen do thuốc.
+% Bệnh nhân viêm nướu "dâu tây", c-ANCA dương.
+? Điều trị?
++ Corticoid + ức chế miễn dịch, phối hợp chuyên khoa
+- Cạo vôi đơn thuần
+- Kháng sinh
+- Cắt nướu
+= GPA.
+% Bệnh nhân loét hoại tử mũi – hầu tiến triển, thủng khẩu cái, EBV dương.
+? Nghĩ đến?
++ U lympho NK/T ngoại hạch thể mũi (u hạt độc đường giữa)
+- Wegener
+- Giang mai III
+- Lao
+= Điều trị xạ ± hóa.
+% Trẻ sốt, loét miệng đau lặp lại mỗi 3 tuần.
+? Cách chẩn đoán?
++ Công thức máu nhiều lần (theo chu kỳ)
+- Một lần công thức máu
+- Sinh thiết loét
+- c-ANCA
+= Giảm bạch cầu theo chu kỳ.
+% Bệnh nhân đau răng hàm trên sau không rõ nguyên nhân, răng lung lay, dị cảm má, ổ nhổ không lành.
+? Nghĩ đến?
++ Ung thư xoang hàm; CT/MRI + sinh thiết
+- Viêm xoang; kháng sinh
+- Viêm xương ổ răng; súc miệng
+- Đau dây V
+= Dấu báo động với nha sĩ.
+% Ổ nhổ răng hàm trên không lành sau 4 tuần, mô sùi.
+? Bước đúng?
++ Sinh thiết mô ổ nhổ
+- Nạo lại, không gửi giải phẫu bệnh
+- Kháng sinh thêm 2 tuần
+- Khâu kín
+= Loại trừ ác tính.
+% Nghi ung thư lưỡi, bệnh nhân hỏi sinh thiết có làm lan bệnh.
+? Tư vấn?
++ Sinh thiết là bắt buộc để chẩn đoán và lập kế hoạch điều trị
+- Không cần sinh thiết, cứ mổ
+- Sinh thiết luôn làm lan bệnh
+- Chỉ cần chụp phim
+= Sinh thiết.
+% Bệnh nhân BCC mũi.
+? Điều trị phù hợp?
++ Cắt bỏ, phẫu thuật Mohs (hoặc áp lạnh, đốt điện, xạ trị)
+- Hóa trị toàn thân
+- Kháng sinh
+- Theo dõi suốt đời không can thiệp
+= BCC.
+% Bệnh nhân loét lưỡi, chưa rõ nguyên nhân; nha sĩ kê corticoid 3 tháng.
+? Nhận định?
++ Sai; loét > 2 tuần không rõ nguyên nhân phải sinh thiết
+- Đúng
+- Nên thêm kháng sinh
+- Nên tăng liều
+= Báo động.
+% Bệnh nhân phong thể u, tiêu xương trước hàm trên, răng lung lay.
+? Đúng?
++ Phong thể u có thể gây tiêu xương vùng trước hàm trên, tăng sản nướu
+- Không liên quan phong
+- Do giang mai
+- Do lao
+= Phong.
+% Bệnh nhân viêm miệng lậu.
+? Điều trị và quản lý?
++ Kháng sinh toàn thân theo hướng dẫn hiện hành và kháng thuốc (ví dụ ceftriaxone), quản lý bạn tình
+- Penicillin V uống
+- Acyclovir
+- Kháng nấm
+= Lậu.
+% Bệnh nhân loét giả tạo nghi do tự gây.
+? Cách chẩn đoán?
++ Loại trừ bệnh thực thể, đối chiếu hình dạng tổn thương với khả năng tự gây
+- Sinh thiết mọi lần
+- Kết luận ngay
+- Kháng sinh thử
+= Loét giả tạo.
+% Bệnh nhân Behçet có loét miệng đau.
+? Điều trị tổn thương miệng?
++ Điều trị tại chỗ (corticoid tại chỗ, súc chlorhexidine, thuốc tê); toàn thân theo chuyên khoa
+- Kháng sinh dài hạn
+- Acyclovir
+- Cắt bỏ loét
+= Behçet.
+% Bệnh nhân loét do nấm sâu, nuôi cấy cần môi trường gì?
+? Đáp án?
++ Thạch Sabouraud
+- Thayer–Martin
+- Loeffler
+- Lowenstein
+= Nuôi cấy nấm.
+@nc
+% Bệnh nhân loét lưỡi 6 tuần, bờ cứng, sinh thiết lần 1 viêm không đặc hiệu, lâm sàng vẫn nghi ác tính.
+? Bước đúng?
++ Sinh thiết lại (rộng, sâu hơn), hội chẩn
+- Kết luận lành tính
+- Theo dõi 1 năm
+- Corticoid toàn thân
+= Lâm sàng không phù hợp → sinh thiết lại.
+% Bệnh nhân loét khẩu cái thủng, VDRL dương, TPHA dương, có tiền sử nhiều năm.
+? Giai đoạn và toa?
++ Giang mai kỳ III; penicillin phác đồ giai đoạn muộn (benzathine 2,4 triệu UI/tuần × 3 tuần nếu không có thần kinh), đánh giá tim mạch – thần kinh
+- Kỳ I; 1 liều
+- Không cần điều trị
+- Acyclovir
+= Kỳ III.
+% Trẻ có răng Hutchinson, mẹ chưa từng xét nghiệm.
+? Hướng xử trí?
++ Chuyển nhi khoa – da liễu xét nghiệm, điều trị; khám mắt, tai; xét nghiệm cho mẹ
+- Chỉ phục hồi răng
+- Nhổ răng
+- Không cần làm gì
+= Giang mai bẩm sinh.
+% Bệnh nhân AIDS có loét mạn ở khẩu cái; nhuộm thấy nấm men; ho, gan lách to.
+? Hướng?
++ Nấm sâu lan tỏa (Histoplasma): amphotericin B rồi itraconazole, phối hợp HIV
+- Nystatin
+- Corticoid
+- Penicillin
+= Nấm sâu.
+% Trẻ noma có sốt cao, mạch nhanh, huyết áp tụt.
+? Ưu tiên?
++ Hồi sức, bù dịch, kháng sinh tĩnh mạch (nhiễm trùng huyết), sàng lọc HIV, sau đó cắt lọc
+- Phẫu thuật tạo hình ngay
+- Chỉ súc miệng
+- Corticoid
+= Noma.
+% Bệnh nhân áp-tơ lớn kèm ban mụn mủ, viêm tắc tĩnh mạch, loét sinh dục.
+? Tiếp cận?
++ Nghĩ Behçet; phối hợp đa chuyên khoa (mắt, mạch, thần kinh); điều trị toàn thân
+- Áp-tơ đơn thuần
+- Herpes
+- Lậu
+= Behçet đa cơ quan.
+% Bệnh nhân nữ lớn tuổi loét nông, trợt giống lichen, corticoid không đáp ứng; DIF IgG quanh nhân lớp đáy.
+? Chẩn đoán và điều trị?
++ Viêm loét miệng mạn tính; hydroxychloroquine
+- Lichen; tăng corticoid
+- Pemphigus; rituximab
+- Áp-tơ; colchicine
+= CUS.
+% Bệnh nhân phù mạch tái phát sau thuốc, có khàn tiếng, khó thở.
+? Ưu tiên?
++ Bảo đảm đường thở, cấp cứu (adrenaline khi phản vệ), ngừng thuốc nghi ngờ
+- Chỉ uống kháng histamin rồi về
+- Thử lại thuốc
+- Chờ tự hết
+= An toàn đường thở.
+% Hai ổ loét khẩu cái: A sau gây tê, ranh giới rõ, ít đau, nam hút thuốc; B cứng, sùi, lan rộng, răng lung lay, dị cảm.
+? Hướng đúng?
++ A: theo dõi viêm tuyến nước bọt hoại tử (sinh thiết nếu nghi); B: nghi ác tính, sinh thiết và chẩn đoán hình ảnh
+- Cả hai mổ rộng
+- Cả hai theo dõi
+- A: ung thư; B: lành tính
+= Phân biệt.
+% Bệnh nhân dùng corticoid liều cao, ghép tạng, sưng mũi – má, loét khẩu cái đen.
+? Ưu tiên?
++ Cấp cứu: CT/MRI, sinh thiết khẩn, cắt lọc + amphotericin B
+- Chờ kết quả nuôi cấy 2 tuần
+- Kháng sinh thường
+- Corticoid tăng liều
+= Mucormycosis có thể tử vong.
+% Bệnh nhân giang mai kỳ I đồng nhiễm HIV.
+? Lưu ý?
++ Theo dõi huyết thanh sát hơn, đánh giá giang mai thần kinh khi có triệu chứng
+- Không cần điều trị
+- Chỉ điều trị HIV
+- Dùng acyclovir
+= Đồng nhiễm.
+% Bệnh nhân loét do giảm bạch cầu trung tính cần nhổ răng.
+? Lưu ý?
++ Phối hợp huyết học, nhổ khi bạch cầu hồi phục; cân nhắc kháng sinh dự phòng
+- Nhổ ngay
+- Không cần
+- Corticoid
+= Nguy cơ nhiễm trùng.
+% Ung thư môi dưới ở nông dân.
+? Yếu tố và hướng?
++ Ánh nắng mạn (SCC môi); sinh thiết, phẫu thuật, khám hạch
+- Dị ứng son; kháng histamin
+- Herpes; acyclovir
+- Áp-tơ; corticoid
+= SCC da/môi.
+% Bệnh nhân có loét lưỡi, phim phổi bình thường, nhuộm Ziehl–Neelsen âm, sinh thiết u hạt không hoại tử.
+? Hướng nghĩ?
++ Cân nhắc nguyên nhân u hạt khác (Crohn, sarcoidosis, nấm), làm thêm nhuộm/nuôi cấy
+- Chắc chắn lao
+- Chắc chắn ung thư
+- Áp-tơ
+= U hạt không hoại tử.
+% Bệnh nhân Reiter loét miệng không đau, nha sĩ định chỉ bôi corticoid.
+? Đánh giá thêm?
++ Hỏi viêm khớp, niệu đạo, kết mạc; tìm nhiễm khuẩn trước đó; phối hợp chuyên khoa
+- Không cần hỏi
+- Sinh thiết ngay
+- Penicillin
+= Bệnh toàn thân.
+% Bệnh nhân lao miệng dùng rifampin, nha sĩ kê thuốc khác.
+? Lưu ý?
++ Rifampin cảm ứng men, giảm tác dụng nhiều thuốc (azole, thuốc tránh thai…)
+- Không tương tác
+- Tăng tác dụng mọi thuốc
+- Chỉ tương tác với vitamin
+= Tương tác.
+% Loét miệng do phản ứng thuốc nghiêm trọng (dạng hồng ban đa dạng).
+? Nguyên tắc?
++ Ngừng thuốc nghi ngờ, không tự ý dùng lại để thử
+- Dùng lại liều thấp để xác nhận
+- Tăng liều
+- Không cần ghi nhận dị ứng
+= Phản ứng thuốc.
+% Bệnh nhân ung thư lưỡi đã sinh thiết, chờ điều trị, răng sâu nhiều.
+? Vai trò nha sĩ?
++ Khám, điều trị ổ nhiễm, nhổ răng không giữ được trước xạ trị; dự phòng fluor
+- Không cần làm gì
+- Nhổ toàn bộ răng
+- Hoãn mọi điều trị 2 năm
+= Chuẩn bị trước xạ trị.
+% Tổng hợp 4 nguyên tắc thực hành với ổ loét.
+? Đúng?
++ Mô tả – kiểm chứng – xác nhận – an toàn
+- Kê thuốc – chờ – mổ – xạ
+- Sinh thiết mọi loét ngay
+- Chỉ dùng corticoid
+= Theo bài.
+% Bệnh nhân áp-tơ tái phát nặng, nghi bệnh toàn thân: thiếu máu, tiêu chảy, loét sinh dục âm tính.
+? Hướng tiếp cận đúng?
++ Xét nghiệm huyết học (sắt, B12, folate), tầm soát bệnh ruột (Crohn, celiac), điều trị nguyên nhân kèm tại chỗ
+- Chỉ corticoid toàn thân lâu dài
+- Kháng sinh
+- Acyclovir
+= Áp-tơ thứ phát bệnh toàn thân.

@@ -1,0 +1,753 @@
+@cb
+@img f56
+% Bé 6 tuổi sốt nhẹ, đau lưỡi, nhiều nhú dạng nấm sưng đỏ ở đầu và bờ lưỡi, hạch dưới hàm (hình).
+? Chẩn đoán?
++ Viêm gai lưỡi thoáng qua dạng lan tỏa
+- Lưỡi dâu tây do tinh hồng nhiệt chắc chắn
+- Lưỡi bản đồ
+- Herpes
+= Khỏi khoảng 7 ngày, có thể tái phát.
+@img f57
+% Nữ 22 tuổi viêm mũi dị ứng phấn hoa, ăn táo sống vài phút thì ngứa, sưng môi, tự hết sau 20 phút (hình).
+? Chẩn đoán?
++ Hội chứng dị ứng miệng (phấn hoa – thực phẩm)
+- Phù mạch do ACE inhibitor
+- Viêm môi tiếp xúc
+- Herpes môi
+= Phản ứng chéo type I.
+@img f58
+% Bệnh nhân sưng môi và mặt lan tỏa, không ngứa, không mề đay, đang dùng enalapril (hình A).
+? Cơ chế phù?
++ Qua bradykinin (ACE inhibitor)
+- Qua histamine
+- Type IV
+- Nhiễm trùng
+= Không đáp ứng kháng histamine.
+@img f59
+% Phụ tá nha khoa có da tay đỏ, bong vảy, ngứa sau nhiều tháng đeo găng (hình).
+? Chẩn đoán?
++ Viêm da tiếp xúc do găng (thường type IV do hóa chất gia công cao su)
+- Phản vệ
+- Nấm da
+- Chàm thể tạng không liên quan
+= Dị ứng latex/hóa chất.
+@img f60
+% Bệnh nhân nhai kẹo cao su vị quế mỗi ngày, mảng trắng lởm chởm trên nền đỏ ở bờ lưỡi, rát (hình).
+? Chẩn đoán?
++ Viêm miệng tiếp xúc do hương quế
+- Bạch sản
+- Ung thư tế bào vảy
+- Candida
+= Ngừng sản phẩm → hết khoảng 1 tuần.
+@img f61
+% Nữ dùng son mới, môi khô, đỏ, bong vảy, nứt kéo dài (hình).
+? Chẩn đoán?
++ Viêm môi tiếp xúc dị ứng
+- Herpes môi
+- Viêm khóe do Candida
+- Viêm môi ánh nắng
+= Test áp da khi kéo dài.
+@img f62
+% Nữ 30 tuổi bôi kem corticoid lên mặt nhiều tháng; sẩn đỏ, mụn mủ quanh miệng, chừa dải da sát viền môi (hình).
+? Chẩn đoán?
++ Viêm da quanh miệng
+- Trứng cá thường
+- Viêm môi tiếp xúc
+- Chốc
+= Chừa dải da sát viền môi.
+@img f63
+% Bệnh nhân có vệt trắng dạng lưới khu trú ở bờ lưỡi đúng chỗ tiếp xúc phục hồi amalgam lớn (hình).
+? Chẩn đoán?
++ Phản ứng dạng lichen do vật liệu nha khoa
+- Lichen phẳng hai bên
+- Bạch sản
+- Candida
+= Khu trú đúng chỗ tiếp xúc.
+% Phân biệt dị ứng và kích ứng.
+? Đúng?
++ Dị ứng qua miễn dịch, cần mẫn cảm trước; kích ứng là tổn thương trực tiếp, ai tiếp xúc đủ cũng bị
+- Như nhau
+- Kích ứng cần mẫn cảm
+- Dị ứng không qua miễn dịch
+= Định nghĩa.
+% Vì sao dị ứng tiếp xúc ở niêm mạc miệng ít hơn da?
+? Đúng?
++ Nước bọt pha loãng, rửa trôi; niêm mạc nhiều mạch máu làm dị nguyên đi nhanh
+- Niêm mạc không có tế bào miễn dịch
+- Niêm mạc dày hơn da
+- Miệng vô trùng
+= Hiểu nhanh.
+% Quá mẫn type I.
+? Trung gian?
++ IgE, dưỡng bào, bạch cầu ái kiềm (histamine)
+- Lympho T
+- Phức hợp miễn dịch
+- Bổ thể
+= Type I tức thì.
+% Quá mẫn type IV.
+? Thời gian khởi phát?
++ 24–72 giờ
+- Vài giây
+- Vài phút
+- Vài tháng
+= Type IV muộn.
+% Xét nghiệm cho type IV.
+? Đáp án?
++ Test áp da (patch test)
+- IgE đặc hiệu
+- Test lẩy da
+- Công thức máu
+= Patch test.
+% Xét nghiệm cho type I.
+? Đáp án?
++ Test lẩy da, IgE đặc hiệu
+- Patch test
+- Sinh thiết
+- Nuôi cấy
+= Type I.
+% Thuốc tê có adrenaline.
+? Chất bảo quản có thể gây dị ứng?
++ Metabisulfite
+- Lidocaine
+- Nước cất
+- Natri clorua
+= Phụ gia.
+% Viêm gai lưỡi thoáng qua dạng khu trú.
+? Diễn tiến?
++ Khỏi trong vài ngày
+- Kéo dài nhiều năm
+- Hóa ác
+- Lan toàn thân
+= Lành tính.
+% Hội chứng dị ứng miệng.
+? Đối tượng hay gặp?
++ Người viêm mũi dị ứng phấn hoa, trẻ, cơ địa dị ứng
+- Người lớn tuổi không dị ứng
+- Trẻ sơ sinh
+- Bệnh nhân suy thận
+= OAS.
+% Bệnh nhân OAS hỏi có ăn táo nấu chín được không.
+? Tư vấn?
++ Nhiều thực phẩm ăn được khi đã nấu chín (protein không bền nhiệt)
+- Tuyệt đối không
+- Chỉ ăn được khi đông lạnh
+- Chỉ ăn vỏ
+= PR-10, profilin.
+% Protein chuyển lipid.
+? Đặc điểm?
++ Bền nhiệt, bền tiêu hóa, có thể gây phản ứng nặng
+- Bị phá hủy khi nấu
+- Chỉ gây ngứa nhẹ
+- Không gây dị ứng
+= LTP.
+% OAS độ IV.
+? Biểu hiện?
++ Phù thanh quản hoặc sốc
+- Chỉ ngứa miệng
+- Miệng + tiêu hóa
+- Mề đay
+= Phân độ.
+% Toa OAS triệu chứng vừa, người lớn.
+? Hợp lý?
++ Kháng histamine H1 (ví dụ cetirizine 10 mg uống khi cần) + tránh thực phẩm gây phản ứng
+- Kháng sinh
+- Corticoid tiêm hằng ngày
+- Kháng nấm
+= Điều trị OAS.
+% Bệnh nhân OAS từng phản ứng nặng.
+? Cần mang theo?
++ Bút tiêm epinephrine
+- Viên ngậm bạc hà
+- Nước súc miệng
+- Thuốc giảm đau
+= Dự phòng phản vệ.
+% Phản vệ ở người lớn 70 kg.
+? Liều epinephrine?
++ 0,5 mg (0,5 mL dung dịch 1 mg/mL) tiêm bắp mặt trước – ngoài đùi
+- 5 mg tĩnh mạch nhanh
+- 0,05 mg dưới lưỡi
+- 1 mg uống
+= 0,01 mg/kg, tối đa 0,5 mg.
+% Phản vệ ở trẻ 20 kg.
+? Liều epinephrine tiêm bắp?
++ 0,2 mg (0,01 mg/kg)
+- 0,5 mg
+- 1 mg
+- 0,02 mg
+= Trẻ < 12 tuổi tối đa 0,3 mg.
+% Phản vệ chưa đáp ứng sau mũi epinephrine đầu.
+? Nhắc lại khi nào?
++ Sau 5–15 phút
+- Sau 2 giờ
+- Sau 24 giờ
+- Không nhắc lại
+= Xử trí phản vệ.
+% Phản vệ trên ghế nha.
+? Biện pháp kèm epinephrine?
++ Gọi cấp cứu, cho nằm, thở oxy, bù dịch
+- Cho ngồi dậy đi lại
+- Cho uống nước
+- Tiếp tục thủ thuật
+= Phản vệ.
+% Phù mạch qua histamine.
+? Đặc điểm?
++ Kèm mề đay, ngứa, đáp ứng kháng histamine
+- Không mề đay, không đáp ứng kháng histamine
+- Do ACE inhibitor
+- Do thiếu C1-INH
+= Phù mạch histamine.
+% Phù mạch di truyền.
+? Cơ chế?
++ Thiếu/rối loạn C1-INH (qua bradykinin)
+- IgE
+- Type IV
+- Nhiễm trùng
+= HAE.
+% Phù mạch do bradykinin.
+? Điều trị đặc hiệu?
++ C1-INH, icatibant, ecallantide
+- Kháng histamine đơn thuần
+- Kháng sinh
+- Acyclovir
+= Bradykinin.
+% Phù mạch.
+? Dấu hiệu đe dọa đường thở?
++ Giọng trầm, khàn tiếng, mất tiếng, khó thở
+- Môi sưng nhẹ
+- Ngứa da
+- Đỏ mắt
+= Cấp cứu.
+% Bệnh nhân phù mạch, đang dùng captopril.
+? Xử trí lâu dài?
++ Ngừng và tránh ACE inhibitor, phối hợp bác sĩ đổi thuốc
+- Tiếp tục thuốc
+- Tăng liều
+- Thêm kháng histamine là đủ
+= ACE inhibitor.
+% Nguồn latex trong nha khoa.
+? Đáp án?
++ Găng tay, đê cao su, cốc đánh bóng, bát trộn alginate
+- Gương nha khoa kim loại
+- Mũi khoan thép
+- Composite
+= Nguồn latex.
+% Dị ứng latex.
+? Phản ứng chéo với trái cây?
++ Chuối, dứa, kiwi, bơ, hạt dẻ, xoài
+- Táo, lê
+- Cam, chanh
+- Dưa hấu
+= Hội chứng latex – trái cây.
+% Bệnh nhân dị ứng latex type I.
+? Găng thay thế?
++ Nitrile hoặc vinyl
+- Găng latex không bột
+- Găng latex 2 lớp
+- Không đeo găng
+= Tránh tiếp xúc.
+% Bệnh nhân dị ứng latex nặng.
+? Xếp lịch hẹn?
++ Đầu ngày, phòng hoàn toàn không latex
+- Cuối ngày
+- Giữa trưa
+- Bất kỳ
+= Giảm bụi latex trong không khí.
+% Bệnh nhân tật nứt đốt sống, mổ nhiều lần khi nhỏ.
+? Nguy cơ cần hỏi?
++ Dị ứng latex
+- Dị ứng amalgam
+- Dị ứng fluor
+- Dị ứng nước
+= Đối tượng nguy cơ.
+% Dị ứng thuốc tê thật.
+? Tỷ lệ?
++ Rất hiếm (khoảng ≤ 1%)
+- 50%
+- 30%
+- 90%
+= Phần lớn phản ứng không phải dị ứng.
+% Bệnh nhân ngất sau tiêm tê, mạch chậm, tái, vã mồ hôi, không mề đay.
+? Nghĩ đến?
++ Ngất phản xạ phế vị (lo âu)
+- Phản vệ
+- Dị ứng amid
+- Ngộ độc
+= Không do dị ứng.
+% Bệnh nhân tim nhanh, hồi hộp ngay sau tiêm tê có adrenaline, không mề đay, không tụt áp.
+? Nghĩ đến?
++ Tác dụng adrenaline (có thể tiêm nhầm mạch)
+- Phản vệ
+- Dị ứng thật
+- Hen
+= Không dị ứng.
+% Bệnh nhân nghi dị ứng metabisulfite.
+? Thuốc tê chọn?
++ Thuốc tê không có adrenaline (ví dụ mepivacaine 3%)
+- Lidocaine có adrenaline
+- Articaine có adrenaline
+- Không gây tê
+= Metabisulfite trong ống có adrenaline.
+% Viêm miệng tiếp xúc dị ứng.
+? Thể mạn có đặc điểm?
++ Dày sừng tại vùng tiếp xúc
+- Mụn nước lớn
+- Sốt cao
+- Hạch toàn thân
+= Mạn tính.
+% Viêm môi tiếp xúc dị ứng.
+? Dị nguyên điển hình?
++ Nickel, balsam Peru, paraben
+- Nước
+- Muối
+- Đường
+= Viêm môi.
+% Viêm môi mạn.
+? Tỷ lệ có thể do tiếp xúc dị ứng?
++ Khoảng 25%
+- 1%
+- 90%
+- 100%
+= Theo bài.
+% Viêm da quanh miệng.
+? Liên quan chặt nhất?
++ Lạm dụng corticosteroid bôi mặt
+- Herpes
+- Nấm
+- Thiếu sắt
+= Viêm da quanh miệng.
+% Toa viêm da quanh miệng ở người lớn không mang thai.
+? Hợp lý?
++ Ngừng corticoid bôi; doxycycline (nhóm tetracycline) 100 mg/ngày uống vài tuần
+- Tăng corticoid bôi
+- Kháng nấm
+- Acyclovir
+= Tetracycline tiêu chuẩn.
+% Sarcoidosis.
+? Mô học?
++ U hạt không hoại tử
+- U hạt hoại tử bã đậu
+- Vi áp xe ái toan
+- Tế bào Tzanck
+= Sarcoidosis.
+% Hội chứng Heerfordt.
+? Thành phần?
++ Sưng mang tai hai bên + viêm màng bồ đào + sốt + liệt dây VII
+- Loét miệng + sinh dục + mắt
+- Viêm khớp + niệu đạo + kết mạc
+- Khô mắt + khô miệng
+= Sarcoidosis.
+% Sarcoidosis.
+? Xét nghiệm huyết thanh tăng ở ~60%?
++ Men chuyển (ACE)
+- c-ANCA
+- VDRL
+- IgE
+= ACE huyết thanh.
+% Sarcoidosis tuyến nước bọt.
+? Vị trí sinh thiết nên chọn?
++ Tuyến nước bọt phụ (môi)
+- Tuyến mang tai
+- Tuyến dưới hàm
+- Lưỡi
+= Tránh rò, tổn thương dây VII.
+% Sarcoidosis.
+? Điều trị ban đầu?
++ Corticosteroid
+- Kháng sinh
+- Kháng nấm
+- Acyclovir
+= Thay thế: methotrexate, kháng TNF.
+% Phản ứng dạng lichen do vật liệu.
+? Cơ chế chủ yếu?
++ Quá mẫn type IV (ion kim loại gắn protein biểu mô)
+- Type I
+- Nhiễm virus
+- Nấm
+= Dạng lichen.
+% Xác nhận phản ứng dạng lichen do amalgam.
+? Bằng chứng mạnh nhất?
++ Thoái triển sau khi thay phục hồi
+- Test lẩy da
+- IgE
+- X-quang
+= Xác nhận.
+% Vật liệu thay thế ưu tiên khi thay amalgam do phản ứng dạng lichen.
+? Đáp án?
++ Glass ionomer, sứ
+- Amalgam mới
+- Hợp kim nickel
+- Vàng có nickel
+= Theo bài.
+% Phản vệ.
+? Vị trí tiêm epinephrine?
++ Mặt trước – ngoài giữa đùi
+- Cơ delta
+- Dưới lưỡi
+- Tĩnh mạch nhanh
+= Tiêm bắp đùi.
+% Nguyên tắc ưu tiên khi bệnh nhân có phản ứng.
+? Đúng?
++ Nhận diện mức độ nặng trước, xác định dị nguyên sau
+- Tìm dị nguyên trước
+- Làm test ngay
+- Chờ xem
+= Lưu ý đầu bài.
+@vd
+% Bệnh nhân vừa súc nước súc miệng mới, 2 ngày sau niêm mạc đỏ, rát lan tỏa.
+? Hướng?
++ Nghi viêm miệng tiếp xúc; ngừng sản phẩm, theo dõi; patch test nếu tái diễn
+- Sinh thiết ngay
+- Kháng sinh
+- Corticoid toàn thân
+= Loại bỏ dị nguyên.
+% Bệnh nhân mảng trắng lởm chởm ở má, nhai kẹo quế; nha sĩ lo bạch sản.
+? Cách xác nhận tốt nhất?
++ Ngừng sản phẩm và theo dõi 1–2 tuần; tổn thương hết là xác nhận
+- Sinh thiết ngay lập tức
+- Cắt bỏ rộng
+- Laser
+= Thử ngừng.
+% Bệnh nhân dị ứng type I nghi với thuốc tê.
+? Bước đúng?
++ Chuyển dị ứng học làm test xác định tác nhân; chọn thuốc tê thay thế
+- Ghi "dị ứng mọi thuốc tê" vào hồ sơ
+- Không bao giờ gây tê
+- Gây mê toàn thân cho mọi thủ thuật
+= Hầu như luôn tìm được thuốc phù hợp.
+% Nha sĩ định ghi "dị ứng thuốc tê" sau khi bệnh nhân ngất.
+? Nhận định?
++ Không nên; ngất không phải dị ứng, ghi sai làm bệnh nhân mất cơ hội gây tê đúng
+- Nên ghi để an toàn
+- Nên ghi dị ứng cả nhóm
+- Nên ghi dị ứng adrenaline
+= Mẹo nhớ.
+% Bệnh nhân co giật sau tiêm tê liều lớn, hút ngược không làm.
+? Nghĩ đến?
++ Ngộ độc thuốc tê do tiêm nhầm mạch
+- Dị ứng type IV
+- Phản vệ chắc chắn
+- Động kinh không liên quan
+= Sửa kỹ thuật (hút ngược).
+% Bệnh nhân phù mạch tái phát kèm đau bụng từng đợt, gia đình có người tương tự.
+? Nghĩ đến và xét nghiệm?
++ Phù mạch di truyền; định lượng C1-INH
+- OAS; test lẩy da
+- Dị ứng latex
+- Sarcoidosis
+= HAE.
+% Bệnh nhân phù mạch di truyền cần nhổ răng.
+? Kế hoạch?
++ Dự phòng trước thủ thuật (C1-INH…), phối hợp chuyên khoa, theo dõi sau vì cơn có thể muộn
+- Nhổ như bình thường
+- Chỉ uống kháng histamine
+- Không bao giờ nhổ
+= HAE và nha khoa.
+% Phù mạch có mề đay, ngứa, không ảnh hưởng đường thở.
+? Toa?
++ Kháng histamine uống (ví dụ cetirizine 10 mg), tránh dị nguyên; theo dõi đường thở
+- Epinephrine tĩnh mạch
+- Icatibant
+- Kháng sinh
+= Nhẹ.
+% Phù mạch có khàn tiếng, khó thở.
+? Xử trí?
++ Epinephrine tiêm bắp, corticosteroid và kháng histamine tĩnh mạch, sẵn sàng đặt nội khí quản/mở khí quản
+- Chỉ kháng histamine uống
+- Chờ tự hết 72 giờ
+- Cho về
+= Phù thanh quản.
+% Phụ tá nha khoa nổi mề đay, khó thở khi đeo găng latex.
+? Nhận định?
++ Dị ứng latex type I – nguy cơ phản vệ; đổi găng nitrile, khám dị ứng
+- Viêm da type IV đơn thuần
+- Do xà phòng
+- Không nghiêm trọng
+= Type I.
+% Bệnh nhân dị ứng latex hỏi uống kháng histamine trước có an toàn.
+? Tư vấn?
++ Thuốc dự phòng không ngăn hoàn toàn phản ứng; tránh tiếp xúc mới quan trọng nhất
+- Uống là đủ an toàn
+- Uống corticoid là đủ
+- Không cần tránh
+= Phòng ngừa.
+% Bệnh nhân viêm da quanh miệng ngưng corticoid, thấy nặng hơn.
+? Tư vấn?
++ Có thể nặng tạm thời sau khi ngừng; tiếp tục ngừng, dùng điều trị thay thế
+- Bôi lại corticoid
+- Tăng corticoid mạnh hơn
+- Ngưng mọi điều trị
+= Hiện tượng bùng phát.
+% Viêm da quanh miệng ở phụ nữ mang thai.
+? Lưu ý toa?
++ Tránh tetracycline; chọn điều trị phù hợp thai kỳ (theo da liễu)
+- Doxycycline liều cao
+- Isotretinoin
+- Corticoid mạnh
+= Tránh tetracycline ở thai, trẻ em.
+% Viêm da quanh miệng kháng trị.
+? Lựa chọn?
++ Isotretinoin (theo da liễu)
+- Corticoid mạnh
+- Kháng nấm
+- Acyclovir
+= Kháng trị.
+% Phản ứng dạng lichen ở má đối diện răng mão vàng có nickel.
+? Xử trí đầu?
++ Vệ sinh, làm nhẵn; thay vật liệu khi liên quan rõ và không cải thiện
+- Thay toàn bộ phục hồi trong miệng
+- Corticoid toàn thân
+- Không làm gì
+= Không thay hàng loạt.
+% Bệnh nhân lichen hai bên má đối xứng, nhiều phục hồi amalgam; muốn thay tất cả.
+? Tư vấn?
++ Phân bố đối xứng gợi lichen phẳng; không thay hàng loạt khi chưa rõ liên hệ
+- Thay toàn bộ ngay
+- Chỉ thay một bên
+- Nhổ răng
+= Phân biệt.
+% Patch test amalgam âm tính nhưng tổn thương khu trú đúng chỗ tiếp xúc.
+? Kết luận?
++ Âm tính không loại trừ; có thể thay phục hồi và theo dõi thoái triển
+- Loại trừ chắc chắn
+- Là ung thư
+- Là Candida
+= Test áp da hỗ trợ.
+% Phản ứng dạng lichen có vùng loét, không cải thiện.
+? Bước?
++ Sinh thiết loại trừ loạn sản/bệnh khác
+- Theo dõi suốt đời
+- Laser
+- Kháng sinh
+= Sinh thiết khi cần.
+% Bệnh nhân sưng mang tai hai bên, viêm màng bồ đào, liệt mặt.
+? Nghĩ đến?
++ Sarcoidosis (Heerfordt)
+- Quai bị
+- Sjögren
+- Lymphoma
+= Heerfordt.
+% Bệnh nhân sarcoidosis đang dùng corticosteroid kéo dài cần nhổ răng.
+? Lưu ý?
++ Nguy cơ chậm lành, nhiễm trùng, ức chế trục thượng thận – phối hợp bác sĩ
+- Không nguy cơ
+- Ngưng corticoid đột ngột
+- Tăng adrenaline
+= Corticoid.
+% Bệnh nhân OAS độ III ăn đào sống.
+? Biểu hiện?
++ Miệng + mề đay, phù, triệu chứng mũi hoặc hen
+- Chỉ ngứa miệng
+- Sốc
+- Chỉ tiêu hóa
+= Độ III.
+% Bệnh nhân hỏi có nên kiêng tất cả trái cây vì OAS.
+? Tư vấn?
++ Cá thể hóa, tránh thực phẩm gây phản ứng, không kiêng quá mức
+- Kiêng toàn bộ
+- Ăn nhiều để quen
+- Chỉ ăn đồ sống
+= Giáo dục.
+% Bệnh nhân đỏ rát niêm mạc 30 phút sau làm composite.
+? Rà soát?
++ Vật liệu, thuốc tê, găng tay đã dùng
+- Thức ăn hôm trước
+- Thuốc huyết áp 10 năm
+- Không cần
+= Phản ứng sau làm răng.
+% Phân biệt viêm miệng tiếp xúc dị ứng và kích ứng.
+? Điểm khác?
++ Kích ứng phụ thuộc nồng độ/thời gian, ai cũng bị; dị ứng cần mẫn cảm, chỉ một số người
+- Không phân biệt
+- Dị ứng luôn nặng hơn
+- Kích ứng cần patch test
+= Định nghĩa.
+% Bệnh nhân dị ứng cả ester và amid được báo trước đây.
+? Nhận định?
++ Cực hiếm; cần xác minh bằng test dị ứng học
+- Thường gặp
+- Không bao giờ gây tê
+- Dùng cocaine
+= Hầu như luôn tìm được thuốc.
+% Bệnh nhân viêm môi do kem đánh răng hương bạc hà.
+? Toa hỗ trợ ngắn ngày sau khi ngừng sản phẩm?
++ Corticoid tại chỗ nhẹ ngắn ngày (theo chỉ định) + dưỡng ẩm không hương liệu
+- Corticoid mạnh bôi lâu dài
+- Kháng sinh uống
+- Kháng nấm
+= Loại bỏ dị nguyên là nền tảng.
+% Viêm gai lưỡi thoáng qua đau nhiều.
+? Xử trí?
++ Loại bỏ kích thích, giảm đau hoặc corticoid tại chỗ khi cần
+- Sinh thiết
+- Kháng sinh
+- Cắt nhú
+= Lành tính.
+% Bệnh nhân OAS hỏi vì sao bị dị ứng trái cây khi chỉ dị ứng phấn hoa.
+? Giải thích?
++ Protein phấn hoa và trái cây sống có cấu trúc tương tự → IgE phản ứng chéo
+- Do trái cây có thuốc trừ sâu
+- Do nhiễm khuẩn
+- Do dị ứng type IV
+= Cơ chế OAS.
+% Bệnh nhân sưng môi tái phát mỗi khi làm răng, không mề đay, đau bụng từng đợt.
+? Cần hỏi thêm?
++ Tiền sử gia đình sưng tái phát (phù mạch di truyền), thuốc ACE inhibitor
+- Ăn trái cây
+- Dùng son
+- Hút thuốc
+= Khai thác.
+% Bệnh nhân viêm miệng tiếp xúc do kem đánh răng, hỏi chọn loại nào.
+? Tư vấn?
++ Kem không hương liệu mạnh (không quế, không bạc hà nặng), ít phụ gia; theo dõi đáp ứng
+- Kem làm trắng mạnh
+- Dùng muối hột
+- Không đánh răng
+= Loại bỏ dị nguyên.
+@nc
+% Bệnh nhân 60 kg đang nhổ răng thì nổi mề đay, khó thở, khò khè, HA 80/50.
+? Xử trí đầu tiên?
++ Epinephrine 0,5 mg tiêm bắp đùi ngay, gọi cấp cứu, nằm, oxy, bù dịch
+- Kháng histamine uống rồi theo dõi
+- Corticoid uống
+- Cho ngồi dậy đi lại
+= Phản vệ.
+% Bệnh nhân phù lưỡi, sàn miệng sau dùng ACE inhibitor; đã tiêm kháng histamine không đỡ.
+? Giải thích và hướng?
++ Phù qua bradykinin không đáp ứng kháng histamine; đảm bảo đường thở, cân nhắc icatibant/C1-INH, ngừng ACE inhibitor
+- Tăng liều kháng histamine
+- Cho về
+- Kháng sinh
+= Bradykinin.
+% Bệnh nhân dị ứng latex type I cần điều trị tủy, dùng đê cao su.
+? Giải pháp?
++ Dùng đê không latex, găng nitrile, kiểm tra nút ống thuốc tê, môi trường không latex
+- Dùng đê latex bình thường
+- Bỏ đê, dùng găng latex
+- Kháng histamine là đủ
+= Môi trường không latex.
+% Bệnh nhân dị ứng latex hay bị ngứa miệng khi ăn chuối, kiwi.
+? Giải thích?
++ Phản ứng chéo latex – trái cây
+- OAS phấn hoa
+- Dị ứng tiếp xúc type IV
+- Kích ứng acid
+= Latex – trái cây.
+% Trẻ 10 tuổi 30 kg phản vệ do thuốc.
+? Liều epinephrine tiêm bắp?
++ 0,3 mg
+- 0,5 mg
+- 0,03 mg
+- 3 mg
+= 0,01 mg/kg, tối đa 0,3 mg ở trẻ < 12 tuổi.
+% Bệnh nhân tự kể "dị ứng thuốc tê": lần trước tê môi lâu, nhìn đôi tạm thời.
+? Nhận định?
++ Không phải dị ứng (tác dụng phụ/kỹ thuật); có thể gây tê lại với kỹ thuật đúng
+- Dị ứng thật, không gây tê
+- Phản vệ
+- Dị ứng latex
+= Phân biệt.
+% Bệnh nhân hen nặng nghi dị ứng sulfite.
+? Lưu ý gây tê?
++ Tránh thuốc tê có adrenaline (chứa metabisulfite)
+- Dùng nhiều adrenaline
+- Không cần lưu ý
+- Gây mê toàn thân
+= Sulfite.
+% Bệnh nhân mảng trắng ở bờ lưỡi giống bạch sản, nhai kẹo quế; ngừng 2 tuần vẫn còn.
+? Bước tiếp?
++ Sinh thiết loại trừ bạch sản/loạn sản
+- Tiếp tục chờ 1 năm
+- Kết luận do quế
+- Laser
+= Không hết → sinh thiết.
+% Bệnh nhân sưng mang tai hai bên, khô mắt, khô miệng; X-quang phổi hạch rốn phổi hai bên.
+? Nghĩ đến và phân biệt?
++ Sarcoidosis (giống Sjögren); sinh thiết tuyến phụ thấy u hạt không hoại tử
+- Sjögren chắc chắn
+- Lao
+- Lymphoma chắc chắn
+= Phân biệt.
+% Bệnh nhân u hạt môi, sưng môi dai dẳng; sinh thiết u hạt không hoại tử.
+? Danh sách phân biệt?
++ Sarcoidosis, Crohn, u hạt mặt – miệng; loại trừ lao, nấm
+- Chỉ lao
+- Chỉ ung thư
+- Chỉ dị ứng
+= Mẹo nhớ.
+% Bệnh nhân bị phản vệ đã ổn sau epinephrine tại phòng nha.
+? Tiếp theo?
++ Chuyển viện theo dõi (nguy cơ phản ứng hai pha), ghi hồ sơ, tư vấn test dị ứng
+- Cho về ngay
+- Tiếp tục nhổ răng
+- Không ghi hồ sơ
+= Theo dõi.
+% Bệnh nhân có phản ứng dạng lichen đúng chỗ amalgam, thay bằng glass ionomer.
+? Đánh giá hiệu quả?
++ Theo dõi thoái triển trong vài tuần – tháng
+- Đánh giá sau 1 ngày
+- Không cần đánh giá
+- Sinh thiết ngay sau thay
+= Xác nhận.
+% Bệnh nhân ngất vs phản vệ trên ghế nha.
+? Dấu hiệu phân biệt?
++ Ngất: mạch chậm, da tái, hồi phục khi nằm; phản vệ: mề đay, khó thở, mạch nhanh, tụt áp kéo dài
+- Không phân biệt
+- Ngất có mề đay
+- Phản vệ mạch chậm
+= Phân biệt.
+% Bệnh nhân viêm môi mạn, đã ngừng son, vẫn tái phát.
+? Hướng tiếp?
++ Patch test tìm dị nguyên (kem đánh răng, kem chống nắng, nickel…)
+- Kháng sinh
+- Sinh thiết ngay
+- Corticoid mạnh lâu dài
+= Test áp da.
+% Viêm gai lưỡi thoáng qua dạng sẩn sừng.
+? Đặc điểm?
++ Nhiều sẩn trắng – vàng không triệu chứng, kéo dài
+- Đau, khỏi vài ngày
+- Sốt cao
+- Loét sâu
+= Thể sẩn sừng.
+% Hai bệnh nhân sưng môi: A có mề đay, ngứa sau ăn tôm; B không mề đay, dùng lisinopril.
+? Hướng đúng?
++ A: phù mạch histamine – kháng histamine; B: bradykinin – ngừng ACE inhibitor
+- Cả hai kháng histamine
+- A: icatibant; B: kháng histamine
+- Cả hai kháng sinh
+= Phân biệt cơ chế.
+% Nhân viên nha khoa viêm da tay do găng.
+? Hướng?
++ Patch test xác định hóa chất gia công; đổi găng không chứa chất đó; chăm sóc da
+- Tiếp tục găng cũ
+- Đeo 2 lớp găng latex
+- Kháng sinh
+= Type IV.
+% Bệnh nhân dị ứng paraben cần gây tê.
+? Lựa chọn?
++ Thuốc tê không chứa paraben (ống dùng một lần)
+- Lọ đa liều có paraben
+- Không gây tê
+- Cocaine
+= Paraben.
+% Bệnh nhân sarcoidosis cần sinh thiết chẩn đoán qua miệng.
+? Chọn vị trí?
++ Tuyến nước bọt phụ môi dưới
+- Tuyến mang tai
+- Lưỡi
+- Hạch cổ qua miệng
+= An toàn.
+% Bệnh nhân OAS độ IV trước đây hỏi có cần bút epinephrine.
+? Tư vấn?
++ Có; mang theo, biết cách tiêm, có kế hoạch cấp cứu
+- Không cần
+- Chỉ cần kháng histamine
+- Chỉ cần tránh ăn đêm
+= Phản ứng nặng.
+% Tổng hợp bài: dị ứng latex, thuốc tê, phản vệ.
+? Nguyên tắc chung?
++ Khai thác tiền sử, tránh dị nguyên, sẵn sàng epinephrine, test xác định tác nhân
+- Không cần tiền sử
+- Kháng histamine cho mọi người
+- Gây mê mọi thủ thuật
+= Tóm tắt.
