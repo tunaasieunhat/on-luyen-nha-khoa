@@ -1,0 +1,77 @@
+# bài | file bài giảng (số đầu tên file) | trang | vùng cắt (auto hoặc x0,y0,x1,y1 theo tỉ lệ trang) | mục (số thứ tự h3) | chú thích
+1 | 1 | 12 | 0,0.54,0.39,1 | 2 | Viêm amidan cấp: amidan khẩu cái sưng đỏ, có chất xuất tiết – đau họng do bệnh TMH
+1 | 1 | 13 | 0.05,0.53,0.94,1 | 2 | Dị vật đường thở (trái) và áp xe phổi (phải) – hai nguyên nhân khạc ra mủ
+1 | 1 | 16 | 0.55,0.28,0.98,0.97 | 2 | Sarcoma Kaposi ở da bệnh nhân nhiễm HIV
+1 | 1 | 19 | 0.1,0.57,0.62,1 | 3 | Tắc cửa mũi sau bẩm sinh (phải) so với bình thường (trái) – dị dạng không nguy hiểm tính mạng
+1 | 1 | 20 | auto | 4 | Liên quan răng – xoang: nhiễm trùng chân răng hàm trên lan vào xoang hàm
+1 | 1 | 21 | auto | 4 | Viêm xoang biến chứng mắt: mi mắt sưng nề, đỏ do áp xe quanh ổ mắt
+1 | 1 | 23 | auto | 5 | Mở khí quản: ống mở khí quản có bóng chèn đặt vào khí quản
+1 | 1 | 29 | 0.66,0.2,1,1 | 6 | Bệnh Horton – viêm động mạch thái dương nông
+1 | 1 | 30 | 0.475,0.45,1,0.92 | 6 | Vùng chi phối ba nhánh dây V và các điểm đau
+1 | 1 | 32 | 0.58,0.28,1,0.93 | 6 | Tư thế dây thanh bình thường và các kiểu liệt dây thanh
+1 | 1 | 40 | 0.18,0.52,0.8,1 | 8 | Lao thanh quản thể loét (trái) và thể viêm dây thanh (phải)
+2 | 2 | 5 | auto | 2 | Hệ động mạch cấp máu cho mũi: nhánh của ĐM cảnh trong (ĐM mắt → ĐM sàng) và ĐM cảnh ngoài
+2 | 2 | 8 | auto | 2 | Đám rối Kisselbach (vùng Little) ở phần trước dưới vách ngăn
+2 | 2 | 9 | auto | 2 | Đám rối Woodruff ở thành bên hốc mũi, sau đuôi cuốn mũi dưới
+2 | 2 | 11 | 0.235,0.2,0.7,0.97 | 3 | Chảy máu mũi trước (máu ra cửa mũi) và chảy máu mũi sau (máu chảy xuống họng)
+2 | 2 | 17 | auto | 4 | Nguyên nhân tại chỗ: (A) giãn mao mạch xuất huyết di truyền ở vách ngăn; (B) u hạt sinh mủ ở phụ nữ có thai; (C) u nhú đảo ngược
+2 | 2 | 25 | auto | 6 | Hình ảnh nội soi (A) và CT scan (B) của một khối u mạch máu mũi xoang
+2 | 2 | 27 | 0.08,0.15,0.96,0.99 | 6 | Chụp mạch đồ: giả phình mạch (trái) và u xơ vòm mũi họng tăng sinh mạch (phải)
+2 | 2 | 31 | auto | 7 | Ép điểm mạch (nghiệm pháp Hippocrate): bóp chặt hai cánh mũi, thở qua miệng
+2 | 2 | 33 | auto | 7 | Đốt điểm chảy máu ở đám rối Kisselbach bằng que nitrat bạc, có hút máu
+2 | 2 | 34 | auto | 7 | Đốt điện đơn cực qua nội soi cầm máu nhánh ĐM bướm khẩu cái
+2 | 2 | 35 | auto | 7 | Nhét meche mũi trước: xếp gạc từng lớp theo hướng nằm ngang
+2 | 2 | 38 | auto | 7 | Nhét meche mũi sau: kéo cục gạc từ họng lên chèn cửa mũi sau
+2 | 2 | 39 | auto | 7 | Bóng 2 van: bóng sau chèn cửa mũi sau, bóng trước chèn kín hốc mũi trước
+2 | 2 | 54 | auto | 8 | Thuyên tắc mạch: chụp mạch chọn lọc ĐM bướm khẩu cái hai bên trước (A) và sau thuyên tắc (B)
+3 | 3 | 6 | auto | 1 | Cấu tạo ngoài của mũi: xương mũi và các sụn
+3 | 3 | 7 | 0.12,0.2,1,0.86 | 1 | Cấu tạo trong hốc mũi: ba xoăn mũi và các ngách mũi
+3 | 3 | 10 | 0,0.2,1,0.68 | 1 | Bốn nhóm xoang cạnh mũi: trán, sàng, bướm, hàm trên
+3 | 3 | 11 | 0.12,0.26,0.88,0.86 | 1 | Lát cắt đứng ngang: xoang sàng, xoang hàm, vách ngăn và các xoăn mũi
+3 | 3 | 18 | 0.06,0.19,1,0.86 | 1 | Mạch máu thành ngoài hốc mũi
+3 | 3 | 20 | 0.1,0.24,0.95,0.87 | 1 | Thần kinh của mũi: hành khứu, nhánh TK hàm trên, hạch chân bướm khẩu cái
+3 | 3 | 22 | auto | 2 | Niêm mạc hô hấp phủ các cuốn mũi – nơi làm ấm, làm ẩm và lọc không khí
+3 | 3 | 25 | 0,0,1,0.97 | 2 | Vùng khứu giác: biểu mô khứu, hành khứu và đường khứu
+3 | 3 | 34 | auto | 3 | Sinh bệnh học: từ cảm lạnh do virus đến viêm mũi xoang cấp vi khuẩn
+3 | 3 | 35 | auto | 3 | Phức hợp lỗ ngách bị phù nề làm tắc dẫn lưu xoang
+3 | 3 | 38 | auto | 4 | Ba nhóm yếu tố gây viêm: vật chủ, vi sinh, môi trường
+3 | 3 | 43 | auto | 4 | Vòng xoắn bệnh lý: phù niêm mạc → tắc lỗ thông xoang → ứ đọng nhầy → nhiễm khuẩn
+4 | 5 | 4 | auto | 1 | Màng nhĩ, hệ thống xương con của tai giữa và tai trong
+4 | 4 | 5 | 0.02,0.15,1,1 | 1 | Tai giữa và liên quan: vòi nhĩ thông với vòm mũi họng, phía sau là xương chũm
+4 | 4 | 6 | 0.33,0.2,1,0.98 | 1 | Sơ đồ sáu thành của hòm nhĩ
+4 | 4 | 13 | 0.03,0.2,0.97,1 | 1 | Màng nhĩ bình thường: phần chùng, phần căng, nếp búa trước – sau, nón sáng
+4 | 4 | 14 | 0.25,0.17,0.92,0.9 | 1 | Chuỗi xương con: xương búa (cán, cổ, chỏm), xương đe (thân, trụ ngắn, trụ dài) và xương bàn đạp (chỏm, nền)
+4 | 4 | 16 | auto | 1 | Vòi nhĩ ở trẻ nhỏ ngắn, rộng và nằm ngang hơn người lớn – dễ viêm tai giữa
+4 | 5 | 8 | auto | 1 | Đường dẫn truyền âm thanh qua tai ngoài, tai giữa vào ốc tai
+4 | 4 | 29 | auto | 3 | Viêm tai giữa cấp xuất tiết dịch thấm: màng nhĩ thấy mức dịch, bóng khí
+4 | 4 | 31 | auto | 3 | Viêm tai giữa cấp xung huyết: màng nhĩ hồng đỏ, mạch máu giãn dọc cán búa
+4 | 4 | 34 | auto | 3 | Viêm tai giữa cấp mủ: màng nhĩ phồng đỏ (trên) và chảy mủ sau khi vỡ (dưới)
+4 | 4 | 43 | 0.43,0.08,1,0.68 | 3 | Vị trí chích rạch màng nhĩ (A, B) ở nửa sau màng nhĩ
+4 | 4 | 47 | auto | 4 | Viêm tai giữa mạn xuất tiết – xơ nhĩ: mảng vôi hóa trong hòm nhĩ
+4 | 4 | 51 | auto | 4 | Viêm tai giữa mạn nhầy mủ: lỗ thủng nhỏ, tròn ở góc trước – dưới màng nhĩ
+4 | 4 | 55 | 0.69,0.05,1,1 | 4 | Viêm tai giữa mủ mạn: hòm tai đọng mủ (trên) và cholesteatoma – khối trắng như bã đậu (dưới)
+4 | 4 | 56 | auto | 4 | CT xương thái dương: cholesteatoma ăn mòn vào ốc tai và xương chũm (mũi tên)
+4 | 4 | 62 | 0,0,1,1 | 4 | Quá trình bệnh: tắc vòi → viêm tai thanh dịch → viêm tai nhầy → xẹp nhĩ → cholesteatoma
+5 | 6 | 4 | auto | 1 | Giải phẫu họng: họng mũi, họng miệng, họng thanh quản
+5 | 6 | 7 | 0.02,0.235,1,0.97 | 1 | Vòng Waldeyer: V.A, amidan vòi, amidan khẩu cái, amidan lưỡi
+5 | 6 | 19 | auto | 2 | Viêm họng do vi khuẩn (trái) và do virus (phải)
+5 | 6 | 22 | auto | 3 | Bạch hầu họng: màng giả xám dày, hạch cổ sưng to gây cổ bạnh (bull-neck)
+5 | 6 | 29 | auto | 4 | Viêm họng Vincent: màng giả xám, loét một bên amidan
+5 | 6 | 35 | auto | 4 | Viêm họng do lậu cầu: niêm mạc phù nề đỏ, amidan có xuất tiết
+5 | 6 | 39 | auto | 5 | Tăng bạch cầu đơn nhân nhiễm trùng: tế bào lympho không điển hình, amidan phủ xuất tiết trắng
+5 | 6 | 46 | auto | 5 | Herpangina (Coxsackie): mụn nước nhỏ ở khẩu cái mềm và trụ trước amidan
+5 | 6 | 50 | auto | 5 | Viêm lợi miệng cấp do Herpes
+5 | 6 | 54 | 0.53,0.24,0.98,0.9 | 5 | Zona họng: mụn nước, vết loét một bên, dừng ở ranh giới giữa khẩu cái
+5 | 6 | 58 | auto | 6 | Giang mai thời kỳ I: săng giang mai ở lưỡi
+5 | 6 | 59 | auto | 6 | Giang mai thời kỳ II: mảng nhầy ở họng
+5 | 6 | 68 | auto | 6 | Viêm họng do HIV/AIDS: amidan và khẩu cái phủ mảng trắng
+6 | 11 | 4 | auto | 2 | Khung sụn thanh quản: nhìn trước (A) và nhìn sau (B)
+6 | 11 | 5 | auto | 2 | Các màng và dây chằng của thanh quản
+6 | 11 | 6 | auto | 2 | Mạch máu và thần kinh của thanh quản
+6 | 11 | 10 | auto | 4 | Lực tác động vào cổ trước ép thanh quản về phía cột sống
+6 | 11 | 17 | 0.5,0.24,1,0.93 | 6 | Nội soi thanh quản sau chấn thương
+6 | 11 | 22 | auto | 6 | Gãy sụn giáp: CT (A), nội soi (B) và CT dựng hình 3D (C)
+6 | 11 | 27 | auto | 7 | Nội soi và CT: tách rời sụn nhẫn – khí quản (nhóm V)
+6 | 11 | 32 | 0.52,0.2,0.9,0.91 | 8 | Phục hồi sụn gãy bằng chỉ khâu, nẹp vít
+6 | 11 | 35 | 0.545,0.23,1,0.98 | 8 | Phục hồi sụn gãy bằng đặt stent thanh quản
+6 | 11 | 41 | auto | 9 | Di chứng sau chấn thương: biến dạng sụn giáp, hẹp đường thở

@@ -1,0 +1,1370 @@
+[
+{
+"b": 1,
+"n": 1,
+"sec": 2,
+"cap": "Viêm amidan cấp: amidan khẩu cái sưng đỏ, có chất xuất tiết – đau họng do bệnh TMH",
+"img": "f00.webp",
+"size": [
+1000,
+662
+],
+"src": "1-p12",
+"box": [
+0.0,
+0.54,
+0.39,
+1.0
+]
+},
+{
+"b": 1,
+"n": 2,
+"sec": 2,
+"cap": "Dị vật đường thở (trái) và áp xe phổi (phải) – hai nguyên nhân khạc ra mủ",
+"img": "f01.webp",
+"size": [
+1000,
+297
+],
+"src": "1-p13",
+"box": [
+0.05,
+0.53,
+0.94,
+1.0
+]
+},
+{
+"b": 1,
+"n": 3,
+"sec": 2,
+"cap": "Sarcoma Kaposi ở da bệnh nhân nhiễm HIV",
+"img": "f02.webp",
+"size": [
+1000,
+893
+],
+"src": "1-p16",
+"box": [
+0.55,
+0.28,
+0.98,
+0.97
+]
+},
+{
+"b": 1,
+"n": 4,
+"sec": 3,
+"cap": "Tắc cửa mũi sau bẩm sinh (phải) so với bình thường (trái) – dị dạng không nguy hiểm tính mạng",
+"img": "f03.webp",
+"size": [
+1000,
+462
+],
+"src": "1-p19",
+"box": [
+0.1,
+0.57,
+0.62,
+1.0
+]
+},
+{
+"b": 1,
+"n": 5,
+"sec": 4,
+"cap": "Liên quan răng – xoang: nhiễm trùng chân răng hàm trên lan vào xoang hàm",
+"img": "f04.webp",
+"size": [
+1000,
+1053
+],
+"src": "1-p20",
+"box": [
+0.624,
+0.215,
+0.997,
+0.918
+]
+},
+{
+"b": 1,
+"n": 6,
+"sec": 4,
+"cap": "Viêm xoang biến chứng mắt: mi mắt sưng nề, đỏ do áp xe quanh ổ mắt",
+"img": "f05.webp",
+"size": [
+1000,
+374
+],
+"src": "1-p21",
+"box": [
+0.2,
+0.552,
+0.808,
+0.953
+]
+},
+{
+"b": 1,
+"n": 7,
+"sec": 5,
+"cap": "Mở khí quản: ống mở khí quản có bóng chèn đặt vào khí quản",
+"img": "f06.webp",
+"size": [
+1000,
+419
+],
+"src": "1-p23",
+"box": [
+0.197,
+0.426,
+0.919,
+0.962
+]
+},
+{
+"b": 1,
+"n": 8,
+"sec": 6,
+"cap": "Bệnh Horton – viêm động mạch thái dương nông",
+"img": "f07.webp",
+"size": [
+923,
+1209
+],
+"src": "1-p29",
+"box": [
+0.66,
+0.2,
+1.0,
+1.0
+]
+},
+{
+"b": 1,
+"n": 9,
+"sec": 6,
+"cap": "Vùng chi phối ba nhánh dây V và các điểm đau",
+"img": "f08.webp",
+"size": [
+1000,
+510
+],
+"src": "1-p30",
+"box": [
+0.475,
+0.45,
+1.0,
+0.92
+]
+},
+{
+"b": 1,
+"n": 10,
+"sec": 6,
+"cap": "Tư thế dây thanh bình thường và các kiểu liệt dây thanh",
+"img": "f09.webp",
+"size": [
+1000,
+873
+],
+"src": "1-p32",
+"box": [
+0.58,
+0.28,
+1.0,
+0.93
+]
+},
+{
+"b": 1,
+"n": 11,
+"sec": 8,
+"cap": "Lao thanh quản thể loét (trái) và thể viêm dây thanh (phải)",
+"img": "f10.webp",
+"size": [
+1000,
+433
+],
+"src": "1-p40",
+"box": [
+0.18,
+0.52,
+0.8,
+1.0
+]
+},
+{
+"b": 2,
+"n": 1,
+"sec": 2,
+"cap": "Hệ động mạch cấp máu cho mũi: nhánh của ĐM cảnh trong (ĐM mắt → ĐM sàng) và ĐM cảnh ngoài",
+"img": "f11.webp",
+"size": [
+1000,
+877
+],
+"src": "2-p5",
+"box": [
+0.101,
+0.179,
+0.797,
+1.0
+]
+},
+{
+"b": 2,
+"n": 2,
+"sec": 2,
+"cap": "Đám rối Kisselbach (vùng Little) ở phần trước dưới vách ngăn",
+"img": "f12.webp",
+"size": [
+1000,
+499
+],
+"src": "2-p8",
+"box": [
+0.125,
+0.524,
+0.82,
+0.983
+]
+},
+{
+"b": 2,
+"n": 3,
+"sec": 2,
+"cap": "Đám rối Woodruff ở thành bên hốc mũi, sau đuôi cuốn mũi dưới",
+"img": "f13.webp",
+"size": [
+1000,
+524
+],
+"src": "2-p9",
+"box": [
+0.09,
+0.463,
+0.856,
+0.997
+]
+},
+{
+"b": 2,
+"n": 4,
+"sec": 3,
+"cap": "Chảy máu mũi trước (máu ra cửa mũi) và chảy máu mũi sau (máu chảy xuống họng)",
+"img": "f14.webp",
+"size": [
+955,
+1173
+],
+"src": "2-p11",
+"box": [
+0.235,
+0.2,
+0.7,
+0.97
+]
+},
+{
+"b": 2,
+"n": 5,
+"sec": 4,
+"cap": "Nguyên nhân tại chỗ: (A) giãn mao mạch xuất huyết di truyền ở vách ngăn; (B) u hạt sinh mủ ở phụ nữ có thai; (C) u nhú đảo ngược",
+"img": "f15.webp",
+"size": [
+1000,
+846
+],
+"src": "2-p17",
+"box": [
+0.056,
+0.04,
+0.878,
+0.969
+]
+},
+{
+"b": 2,
+"n": 6,
+"sec": 6,
+"cap": "Hình ảnh nội soi (A) và CT scan (B) của một khối u mạch máu mũi xoang",
+"img": "f16.webp",
+"size": [
+1000,
+472
+],
+"src": "2-p25",
+"box": [
+0.024,
+0.353,
+0.957,
+0.936
+]
+},
+{
+"b": 2,
+"n": 7,
+"sec": 6,
+"cap": "Chụp mạch đồ: giả phình mạch (trái) và u xơ vòm mũi họng tăng sinh mạch (phải)",
+"img": "f17.webp",
+"size": [
+1000,
+717
+],
+"src": "2-p27",
+"box": [
+0.08,
+0.15,
+0.96,
+0.99
+]
+},
+{
+"b": 2,
+"n": 8,
+"sec": 7,
+"cap": "Ép điểm mạch (nghiệm pháp Hippocrate): bóp chặt hai cánh mũi, thở qua miệng",
+"img": "f18.webp",
+"size": [
+1000,
+698
+],
+"src": "2-p31",
+"box": [
+0.161,
+0.406,
+0.794,
+1.0
+]
+},
+{
+"b": 2,
+"n": 9,
+"sec": 7,
+"cap": "Đốt điểm chảy máu ở đám rối Kisselbach bằng que nitrat bạc, có hút máu",
+"img": "f19.webp",
+"size": [
+1000,
+640
+],
+"src": "2-p33",
+"box": [
+0.03,
+0.18,
+0.97,
+0.98
+]
+},
+{
+"b": 2,
+"n": 10,
+"sec": 7,
+"cap": "Đốt điện đơn cực qua nội soi cầm máu nhánh ĐM bướm khẩu cái",
+"img": "f20.webp",
+"size": [
+1000,
+896
+],
+"src": "2-p34",
+"box": [
+0.234,
+0.26,
+0.773,
+0.907
+]
+},
+{
+"b": 2,
+"n": 11,
+"sec": 7,
+"cap": "Nhét meche mũi trước: xếp gạc từng lớp theo hướng nằm ngang",
+"img": "f21.webp",
+"size": [
+1000,
+422
+],
+"src": "2-p35",
+"box": [
+0.011,
+0.46,
+0.964,
+0.991
+]
+},
+{
+"b": 2,
+"n": 12,
+"sec": 7,
+"cap": "Nhét meche mũi sau: kéo cục gạc từ họng lên chèn cửa mũi sau",
+"img": "f22.webp",
+"size": [
+1000,
+772
+],
+"src": "2-p38",
+"box": [
+0.256,
+0.446,
+0.781,
+0.987
+]
+},
+{
+"b": 2,
+"n": 13,
+"sec": 7,
+"cap": "Bóng 2 van: bóng sau chèn cửa mũi sau, bóng trước chèn kín hốc mũi trước",
+"img": "f23.webp",
+"size": [
+871,
+737
+],
+"src": "2-p39",
+"box": [
+0.303,
+0.515,
+0.727,
+1.0
+]
+},
+{
+"b": 2,
+"n": 14,
+"sec": 8,
+"cap": "Thuyên tắc mạch: chụp mạch chọn lọc ĐM bướm khẩu cái hai bên trước (A) và sau thuyên tắc (B)",
+"img": "f24.webp",
+"size": [
+1000,
+499
+],
+"src": "2-p54",
+"box": [
+0.016,
+0.375,
+0.953,
+1.0
+]
+},
+{
+"b": 3,
+"n": 1,
+"sec": 1,
+"cap": "Cấu tạo ngoài của mũi: xương mũi và các sụn",
+"img": "f25.webp",
+"size": [
+1000,
+873
+],
+"src": "3-p6",
+"box": [
+0.241,
+0.252,
+0.738,
+0.832
+]
+},
+{
+"b": 3,
+"n": 2,
+"sec": 1,
+"cap": "Cấu tạo trong hốc mũi: ba xoăn mũi và các ngách mũi",
+"img": "f26.webp",
+"size": [
+1000,
+569
+],
+"src": "3-p7",
+"box": [
+0.12,
+0.2,
+1.0,
+0.86
+]
+},
+{
+"b": 3,
+"n": 3,
+"sec": 1,
+"cap": "Bốn nhóm xoang cạnh mũi: trán, sàng, bướm, hàm trên",
+"img": "f27.webp",
+"size": [
+1000,
+369
+],
+"src": "3-p10",
+"box": [
+0.0,
+0.2,
+1.0,
+0.68
+]
+},
+{
+"b": 3,
+"n": 4,
+"sec": 1,
+"cap": "Lát cắt đứng ngang: xoang sàng, xoang hàm, vách ngăn và các xoăn mũi",
+"img": "f28.webp",
+"size": [
+1000,
+594
+],
+"src": "3-p11",
+"box": [
+0.12,
+0.26,
+0.88,
+0.86
+]
+},
+{
+"b": 3,
+"n": 5,
+"sec": 1,
+"cap": "Mạch máu thành ngoài hốc mũi",
+"img": "f29.webp",
+"size": [
+1000,
+541
+],
+"src": "3-p18",
+"box": [
+0.06,
+0.19,
+1.0,
+0.86
+]
+},
+{
+"b": 3,
+"n": 6,
+"sec": 1,
+"cap": "Thần kinh của mũi: hành khứu, nhánh TK hàm trên, hạch chân bướm khẩu cái",
+"img": "f30.webp",
+"size": [
+1000,
+559
+],
+"src": "3-p20",
+"box": [
+0.1,
+0.24,
+0.95,
+0.87
+]
+},
+{
+"b": 3,
+"n": 7,
+"sec": 2,
+"cap": "Niêm mạc hô hấp phủ các cuốn mũi – nơi làm ấm, làm ẩm và lọc không khí",
+"img": "f31.webp",
+"size": [
+1000,
+754
+],
+"src": "3-p22",
+"box": [
+0.147,
+0.244,
+0.853,
+0.954
+]
+},
+{
+"b": 3,
+"n": 8,
+"sec": 2,
+"cap": "Vùng khứu giác: biểu mô khứu, hành khứu và đường khứu",
+"img": "f32.webp",
+"size": [
+1000,
+732
+],
+"src": "3-p25",
+"box": [
+0.0,
+0.0,
+1.0,
+0.97
+]
+},
+{
+"b": 3,
+"n": 9,
+"sec": 3,
+"cap": "Sinh bệnh học: từ cảm lạnh do virus đến viêm mũi xoang cấp vi khuẩn",
+"img": "f33.webp",
+"size": [
+1000,
+640
+],
+"src": "3-p34",
+"box": [
+0.03,
+0.18,
+0.97,
+0.98
+]
+},
+{
+"b": 3,
+"n": 10,
+"sec": 3,
+"cap": "Phức hợp lỗ ngách bị phù nề làm tắc dẫn lưu xoang",
+"img": "f34.webp",
+"size": [
+829,
+751
+],
+"src": "3-p35",
+"box": [
+0.592,
+0.233,
+1.0,
+0.722
+]
+},
+{
+"b": 3,
+"n": 11,
+"sec": 4,
+"cap": "Ba nhóm yếu tố gây viêm: vật chủ, vi sinh, môi trường",
+"img": "f35.webp",
+"size": [
+1000,
+563
+],
+"src": "3-p38",
+"box": [
+0.117,
+0.244,
+0.95,
+0.867
+]
+},
+{
+"b": 3,
+"n": 12,
+"sec": 4,
+"cap": "Vòng xoắn bệnh lý: phù niêm mạc → tắc lỗ thông xoang → ứ đọng nhầy → nhiễm khuẩn",
+"img": "f36.webp",
+"size": [
+1000,
+547
+],
+"src": "3-p43",
+"box": [
+0.108,
+0.244,
+0.967,
+0.867
+]
+},
+{
+"b": 4,
+"n": 1,
+"sec": 1,
+"cap": "Màng nhĩ, hệ thống xương con của tai giữa và tai trong",
+"img": "f37.webp",
+"size": [
+1000,
+678
+],
+"src": "5-p4",
+"box": [
+0.087,
+0.128,
+0.912,
+0.872
+]
+},
+{
+"b": 4,
+"n": 2,
+"sec": 1,
+"cap": "Tai giữa và liên quan: vòi nhĩ thông với vòm mũi họng, phía sau là xương chũm",
+"img": "f38.webp",
+"size": [
+1000,
+652
+],
+"src": "4-p5",
+"box": [
+0.02,
+0.15,
+1.0,
+1.0
+]
+},
+{
+"b": 4,
+"n": 3,
+"sec": 1,
+"cap": "Sơ đồ sáu thành của hòm nhĩ",
+"img": "f39.webp",
+"size": [
+1000,
+879
+],
+"src": "4-p6",
+"box": [
+0.33,
+0.2,
+1.0,
+0.98
+]
+},
+{
+"b": 4,
+"n": 4,
+"sec": 1,
+"cap": "Màng nhĩ bình thường: phần chùng, phần căng, nếp búa trước – sau, nón sáng",
+"img": "f40.webp",
+"size": [
+1000,
+635
+],
+"src": "4-p13",
+"box": [
+0.03,
+0.2,
+0.97,
+1.0
+]
+},
+{
+"b": 4,
+"n": 5,
+"sec": 1,
+"cap": "Chuỗi xương con: xương búa (cán, cổ, chỏm), xương đe (thân, trụ ngắn, trụ dài) và xương bàn đạp (chỏm, nền)",
+"img": "f41.webp",
+"size": [
+1000,
+816
+],
+"src": "4-p14",
+"box": [
+0.25,
+0.17,
+0.92,
+0.9
+]
+},
+{
+"b": 4,
+"n": 6,
+"sec": 1,
+"cap": "Vòi nhĩ ở trẻ nhỏ ngắn, rộng và nằm ngang hơn người lớn – dễ viêm tai giữa",
+"img": "f42.webp",
+"size": [
+1000,
+584
+],
+"src": "4-p16",
+"box": [
+0.0,
+0.227,
+1.0,
+1.0
+]
+},
+{
+"b": 4,
+"n": 7,
+"sec": 1,
+"cap": "Đường dẫn truyền âm thanh qua tai ngoài, tai giữa vào ốc tai",
+"img": "f43.webp",
+"size": [
+1000,
+544
+],
+"src": "5-p8",
+"box": [
+0.009,
+0.144,
+1.0,
+0.856
+]
+},
+{
+"b": 4,
+"n": 8,
+"sec": 3,
+"cap": "Viêm tai giữa cấp xuất tiết dịch thấm: màng nhĩ thấy mức dịch, bóng khí",
+"img": "f44.webp",
+"size": [
+1000,
+345
+],
+"src": "4-p29",
+"box": [
+0.154,
+0.668,
+0.846,
+0.98
+]
+},
+{
+"b": 4,
+"n": 9,
+"sec": 3,
+"cap": "Viêm tai giữa cấp xung huyết: màng nhĩ hồng đỏ, mạch máu giãn dọc cán búa",
+"img": "f45.webp",
+"size": [
+736,
+919
+],
+"src": "4-p31",
+"box": [
+0.638,
+0.394,
+0.996,
+1.0
+]
+},
+{
+"b": 4,
+"n": 10,
+"sec": 3,
+"cap": "Viêm tai giữa cấp mủ: màng nhĩ phồng đỏ (trên) và chảy mủ sau khi vỡ (dưới)",
+"img": "f46.webp",
+"size": [
+674,
+1300
+],
+"src": "4-p34",
+"box": [
+0.669,
+0.098,
+1.0,
+0.953
+]
+},
+{
+"b": 4,
+"n": 11,
+"sec": 3,
+"cap": "Vị trí chích rạch màng nhĩ (A, B) ở nửa sau màng nhĩ",
+"img": "f47.webp",
+"size": [
+1000,
+797
+],
+"src": "4-p43",
+"box": [
+0.43,
+0.08,
+1.0,
+0.68
+]
+},
+{
+"b": 4,
+"n": 12,
+"sec": 4,
+"cap": "Viêm tai giữa mạn xuất tiết – xơ nhĩ: mảng vôi hóa trong hòm nhĩ",
+"img": "f48.webp",
+"size": [
+1000,
+393
+],
+"src": "4-p47",
+"box": [
+0.07,
+0.469,
+0.937,
+0.917
+]
+},
+{
+"b": 4,
+"n": 13,
+"sec": 4,
+"cap": "Viêm tai giữa mạn nhầy mủ: lỗ thủng nhỏ, tròn ở góc trước – dưới màng nhĩ",
+"img": "f49.webp",
+"size": [
+869,
+879
+],
+"src": "4-p51",
+"box": [
+0.572,
+0.295,
+1.0,
+0.869
+]
+},
+{
+"b": 4,
+"n": 14,
+"sec": 4,
+"cap": "Viêm tai giữa mủ mạn: hòm tai đọng mủ (trên) và cholesteatoma – khối trắng như bã đậu (dưới)",
+"img": "f50.webp",
+"size": [
+633,
+1434
+],
+"src": "4-p55",
+"box": [
+0.69,
+0.05,
+1.0,
+1.0
+]
+},
+{
+"b": 4,
+"n": 15,
+"sec": 4,
+"cap": "CT xương thái dương: cholesteatoma ăn mòn vào ốc tai và xương chũm (mũi tên)",
+"img": "f51.webp",
+"size": [
+1000,
+996
+],
+"src": "4-p56",
+"box": [
+0.166,
+0.055,
+0.834,
+0.945
+]
+},
+{
+"b": 4,
+"n": 16,
+"sec": 4,
+"cap": "Quá trình bệnh: tắc vòi → viêm tai thanh dịch → viêm tai nhầy → xẹp nhĩ → cholesteatoma",
+"img": "f52.webp",
+"size": [
+1000,
+750
+],
+"src": "4-p62",
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+]
+},
+{
+"b": 5,
+"n": 1,
+"sec": 1,
+"cap": "Giải phẫu họng: họng mũi, họng miệng, họng thanh quản",
+"img": "f53.webp",
+"size": [
+1000,
+750
+],
+"src": "6-p4",
+"box": [
+0.342,
+0.311,
+0.994,
+0.964
+]
+},
+{
+"b": 5,
+"n": 2,
+"sec": 1,
+"cap": "Vòng Waldeyer: V.A, amidan vòi, amidan khẩu cái, amidan lưỡi",
+"img": "f54.webp",
+"size": [
+1000,
+568
+],
+"src": "6-p7",
+"box": [
+0.02,
+0.235,
+1.0,
+0.97
+]
+},
+{
+"b": 5,
+"n": 3,
+"sec": 2,
+"cap": "Viêm họng do vi khuẩn (trái) và do virus (phải)",
+"img": "f55.webp",
+"size": [
+1000,
+567
+],
+"src": "6-p19",
+"box": [
+0.0,
+0.233,
+1.0,
+0.977
+]
+},
+{
+"b": 5,
+"n": 4,
+"sec": 3,
+"cap": "Bạch hầu họng: màng giả xám dày, hạch cổ sưng to gây cổ bạnh (bull-neck)",
+"img": "f56.webp",
+"size": [
+951,
+1461
+],
+"src": "6-p22",
+"box": [
+0.235,
+0.028,
+0.698,
+0.99
+]
+},
+{
+"b": 5,
+"n": 5,
+"sec": 4,
+"cap": "Viêm họng Vincent: màng giả xám, loét một bên amidan",
+"img": "f57.webp",
+"size": [
+1000,
+750
+],
+"src": "6-p29",
+"box": [
+0.242,
+0.431,
+0.8,
+0.99
+]
+},
+{
+"b": 5,
+"n": 6,
+"sec": 4,
+"cap": "Viêm họng do lậu cầu: niêm mạc phù nề đỏ, amidan có xuất tiết",
+"img": "f58.webp",
+"size": [
+1000,
+538
+],
+"src": "6-p35",
+"box": [
+0.0,
+0.289,
+1.0,
+1.0
+]
+},
+{
+"b": 5,
+"n": 7,
+"sec": 5,
+"cap": "Tăng bạch cầu đơn nhân nhiễm trùng: tế bào lympho không điển hình, amidan phủ xuất tiết trắng",
+"img": "f59.webp",
+"size": [
+1000,
+461
+],
+"src": "6-p39",
+"box": [
+0.033,
+0.333,
+0.969,
+0.904
+]
+},
+{
+"b": 5,
+"n": 8,
+"sec": 5,
+"cap": "Herpangina (Coxsackie): mụn nước nhỏ ở khẩu cái mềm và trụ trước amidan",
+"img": "f60.webp",
+"size": [
+1000,
+757
+],
+"src": "6-p46",
+"box": [
+0.158,
+0.233,
+0.877,
+0.96
+]
+},
+{
+"b": 5,
+"n": 9,
+"sec": 5,
+"cap": "Viêm lợi miệng cấp do Herpes",
+"img": "f61.webp",
+"size": [
+1000,
+677
+],
+"src": "6-p50",
+"box": [
+0.1,
+0.3,
+0.858,
+0.982
+]
+},
+{
+"b": 5,
+"n": 10,
+"sec": 5,
+"cap": "Zona họng: mụn nước, vết loét một bên, dừng ở ranh giới giữa khẩu cái",
+"img": "f62.webp",
+"size": [
+924,
+1008
+],
+"src": "6-p54",
+"box": [
+0.53,
+0.24,
+0.98,
+0.9
+]
+},
+{
+"b": 5,
+"n": 11,
+"sec": 6,
+"cap": "Giang mai thời kỳ I: săng giang mai ở lưỡi",
+"img": "f63.webp",
+"size": [
+1000,
+819
+],
+"src": "6-p58",
+"box": [
+0.466,
+0.3,
+0.996,
+0.878
+]
+},
+{
+"b": 5,
+"n": 12,
+"sec": 6,
+"cap": "Giang mai thời kỳ II: mảng nhầy ở họng",
+"img": "f64.webp",
+"size": [
+1000,
+841
+],
+"src": "6-p59",
+"box": [
+0.433,
+0.311,
+0.967,
+0.911
+]
+},
+{
+"b": 5,
+"n": 13,
+"sec": 6,
+"cap": "Viêm họng do HIV/AIDS: amidan và khẩu cái phủ mảng trắng",
+"img": "f65.webp",
+"size": [
+1000,
+888
+],
+"src": "6-p68",
+"box": [
+0.214,
+0.292,
+0.783,
+0.967
+]
+},
+{
+"b": 6,
+"n": 1,
+"sec": 2,
+"cap": "Khung sụn thanh quản: nhìn trước (A) và nhìn sau (B)",
+"img": "f66.webp",
+"size": [
+1000,
+563
+],
+"src": "11-p4",
+"box": [
+0.167,
+0.422,
+0.933,
+1.0
+]
+},
+{
+"b": 6,
+"n": 2,
+"sec": 2,
+"cap": "Các màng và dây chằng của thanh quản",
+"img": "f67.webp",
+"size": [
+1000,
+840
+],
+"src": "11-p5",
+"box": [
+0.15,
+0.144,
+0.908,
+1.0
+]
+},
+{
+"b": 6,
+"n": 3,
+"sec": 2,
+"cap": "Mạch máu và thần kinh của thanh quản",
+"img": "f68.webp",
+"size": [
+924,
+1226
+],
+"src": "11-p6",
+"box": [
+0.525,
+0.189,
+0.975,
+1.0
+]
+},
+{
+"b": 6,
+"n": 4,
+"sec": 4,
+"cap": "Lực tác động vào cổ trước ép thanh quản về phía cột sống",
+"img": "f69.webp",
+"size": [
+1000,
+1138
+],
+"src": "11-p10",
+"box": [
+0.25,
+0.167,
+0.792,
+1.0
+]
+},
+{
+"b": 6,
+"n": 5,
+"sec": 6,
+"cap": "Nội soi thanh quản sau chấn thương",
+"img": "f70.webp",
+"size": [
+1000,
+1041
+],
+"src": "11-p17",
+"box": [
+0.5,
+0.24,
+1.0,
+0.93
+]
+},
+{
+"b": 6,
+"n": 6,
+"sec": 6,
+"cap": "Gãy sụn giáp: CT (A), nội soi (B) và CT dựng hình 3D (C)",
+"img": "f71.webp",
+"size": [
+1000,
+442
+],
+"src": "11-p22",
+"box": [
+0.0,
+0.289,
+0.997,
+0.867
+]
+},
+{
+"b": 6,
+"n": 7,
+"sec": 7,
+"cap": "Nội soi và CT: tách rời sụn nhẫn – khí quản (nhóm V)",
+"img": "f72.webp",
+"size": [
+1000,
+563
+],
+"src": "11-p27",
+"box": [
+0.0,
+0.256,
+1.0,
+1.0
+]
+},
+{
+"b": 6,
+"n": 8,
+"sec": 8,
+"cap": "Phục hồi sụn gãy bằng chỉ khâu, nẹp vít",
+"img": "f73.webp",
+"size": [
+784,
+1083
+],
+"src": "11-p32",
+"box": [
+0.52,
+0.2,
+0.9,
+0.91
+]
+},
+{
+"b": 6,
+"n": 9,
+"sec": 8,
+"cap": "Phục hồi sụn gãy bằng đặt stent thanh quản",
+"img": "f74.webp",
+"size": [
+922,
+1143
+],
+"src": "11-p35",
+"box": [
+0.545,
+0.23,
+1.0,
+0.98
+]
+},
+{
+"b": 6,
+"n": 10,
+"sec": 9,
+"cap": "Di chứng sau chấn thương: biến dạng sụn giáp, hẹp đường thở",
+"img": "f75.webp",
+"size": [
+1000,
+677
+],
+"src": "11-p41",
+"box": [
+0.052,
+0.156,
+0.968,
+0.98
+]
+}
+]
