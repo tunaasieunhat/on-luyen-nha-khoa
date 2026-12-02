@@ -1,0 +1,725 @@
+@cb
+? Theo hướng, vận động hàm dưới gồm:
++ Há – ngậm, ra trước – lùi sau, sang bên
+- Xoay – trượt – xoắn
+- Biên – tiếp xúc – tự do
+- Đối xứng – không đối xứng
+= Phân loại theo hướng.
+? Theo tính chất, vận động đối xứng là:
++ Há và đưa hàm ra trước
+- Sang bên
+- Ra trước bên
+- Lui sau một bên
+= Sang bên là không đối xứng.
+? Theo động học cắn khớp, vận động hàm dưới gồm:
++ Vận động biên, vận động tiếp xúc, vận động tự do
+- Xoay, trượt, bản lề
+- Há, ngậm, nhai
+- Đối xứng, không đối xứng
+= Ba loại theo động học cắn khớp.
+? Vận động biên là:
++ Vận động đưa hàm đến những vị trí tối đa có thể
+- Vận động răng không chạm nhau
+- Vận động trong chu kỳ nhai
+- Vận động khi nói
+= Vận động biên vạch hình bao.
+? Đặc điểm của vận động biên:
++ Lặp lại được; mọi vận động khác nằm bên trong hình bao
+- Không lặp lại được
+- Nằm ngoài hình bao
+- Chỉ xảy ra khi ngủ
+= Biên là giới hạn ngoài, lặp lại được.
+? Vận động tiếp xúc (vận động trượt) là:
++ Răng hai hàm giữ tiếp xúc, răng dưới trượt trên răng trên
+- Răng không chạm
+- Đưa hàm đến tối đa không có răng
+- Hàm ở tư thế nghỉ
+= Vận động trượt có răng chạm.
+? Vận động tự do là:
++ Điểm khảo sát không đạt tới biên và răng không chạm nhau
+- Vận động biên ra trước
+- Vận động trượt trên răng
+- Vận động bản lề có hướng dẫn
+= Phần lớn chu kỳ nhai, nói.
+? Lồi cầu có hai kiểu vận động là:
++ Xoay và tịnh tiến (trượt)
+- Xoay và xoắn
+- Trượt và gập
+- Nâng và hạ
+= Xoay và trượt.
+? Vận động xoay của lồi cầu xảy ra chủ yếu ở:
++ Buồng khớp dưới
+- Buồng khớp trên
+- Mô sau đĩa
+- Ngoài bao khớp
+= Xoay giữa lồi cầu và đĩa.
+? Vận động trượt (tịnh tiến) xảy ra chủ yếu ở:
++ Buồng khớp trên
+- Buồng khớp dưới
+- Trong đĩa khớp
+- Ở răng
+= Trượt giữa phức hợp lồi cầu – đĩa và xương thái dương.
+? Há nhẹ ban đầu chủ yếu là vận động:
++ Xoay đơn thuần
+- Trượt đơn thuần
+- Xoay và trượt mạnh
+- Không vận động
+= Đầu há là xoay.
+? Há tối đa là sự kết hợp:
++ Xoay và tịnh tiến
+- Chỉ xoay
+- Chỉ trượt
+- Không có xoay
+= Há lớn cần thêm trượt.
+? Vị trí cơ bản của hàm dưới gồm:
++ Vị trí nghỉ, lồng múi tối đa, tiếp xúc lui sau
+- Đối đầu, há tối đa, ra trước tối đa
+- Sang bên tối đa
+- Vị trí Bennett
+= Ba vị trí cơ bản.
+? Tham chiếu chiều ngang trong khám và điều trị là:
++ Các vị trí trên đường vận động bản lề
+- Vị trí nghỉ
+- Há tối đa
+- Ra trước tối đa
+= Đường bản lề tham chiếu chiều ngang.
+? Tham chiếu chiều đứng là:
++ Vị trí nghỉ
+- Vị trí bản lề
+- Lồng múi tối đa
+- Đối đầu
+= Vị trí nghỉ tham chiếu chiều đứng.
+? Sơ đồ Posselt được ghi năm:
++ 1957
+- 1910
+- 1890
+- 2005
+= Posselt 1957.
+? Posselt ghi vận động biên bằng cách:
++ Gắn bút vào răng cửa dưới, ghi lên giấy song song mặt phẳng dọc giữa
+- Chụp phim cắt lớp
+- Ghi điện cơ
+- Dùng giấy cắn
+= Ghi trên mặt phẳng dọc giữa.
+? Điểm S trong sơ đồ Posselt là:
++ Tiếp xúc lui sau
+- Lồng múi tối đa
+- Há tối đa
+- Vị trí nghỉ
+= S: tiếp xúc lui sau.
+? Điểm L trong sơ đồ Posselt là:
++ Lồng múi tối đa
+- Tiếp xúc lui sau
+- Ra trước tối đa
+- Đối đầu
+= L: LMTĐ.
+? Điểm D trong sơ đồ Posselt là:
++ Đối đầu răng cửa
+- Đỉnh vận động bản lề
+- Há tối đa
+- Vị trí nghỉ
+= D: đối đầu.
+? Điểm T trong sơ đồ Posselt là:
++ Tiếp xúc ra trước tối đa
+- Tiếp xúc lui sau
+- Điểm uốn
+- Há tối đa
+= T: ra trước tối đa.
+? Điểm B trong sơ đồ Posselt là:
++ Điểm tận cùng vận động bản lề (điểm uốn)
+- Lồng múi tối đa
+- Ra trước tối đa
+- Vị trí nghỉ
+= B: điểm uốn.
+? Điểm H trong sơ đồ Posselt là:
++ Há tối đa
+- Đối đầu
+- Lồng múi tối đa
+- Tiếp xúc lui sau
+= H: há tối đa.
+? Điểm N trong sơ đồ Posselt là:
++ Vị trí nghỉ
+- Đối đầu
+- Lồng múi tối đa
+- Há tối đa
+= N: nghỉ.
+? Đoạn S – B trong sơ đồ Posselt là:
++ Vận động bản lề tận cùng, lồi cầu chỉ xoay
+- Vận động trượt ra trước
+- Sự trượt trung tâm
+- Vận động tự do
+= S–B: bản lề tận cùng.
+? Biên độ vận động bản lề ở răng cửa (người Việt) trung bình khoảng:
++ 20 mm
+- 5 mm
+- 40 mm
+- 60 mm
+= Người Việt 17–23 mm, trung bình ~20 mm.
+? Vận động bản lề thực hiện được khi:
++ Có hướng dẫn và cơ thư giãn
+- Bệnh nhân tự há thật lớn
+- Bệnh nhân nghiến răng
+- Hàm ra trước tối đa
+= Cần hướng dẫn, cơ thư giãn.
+? Biên độ vận động bản lề do cấu trúc nào quyết định?
++ Dây chằng thái dương hàm
+- Dây chằng trâm hàm
+- Răng cửa
+- Cơ cắn
+= Phần xiên dây chằng TDH.
+? Đoạn B – H trong sơ đồ Posselt:
++ Lồi cầu rời hõm khớp, trượt ra trước – xuống đến trước dưới lồi khớp
+- Lồi cầu chỉ xoay
+- Răng trượt trên răng
+- Hàm ở vị trí nghỉ
+= B–H: xoay + trượt.
+? Há tối đa bình thường ở răng cửa khoảng:
++ 40–60 mm
+- 10–20 mm
+- 70–90 mm
+- 25–30 mm
+= Bình thường ≥ 40 mm.
+? Tương quan trung tâm là tương quan:
++ Hàm – sọ, không phụ thuộc răng
+- Răng – răng
+- Răng – môi
+- Lưỡi – vòm miệng
+= TQTT do khớp quyết định.
+? Theo quan niệm hiện nay, ở tương quan trung tâm lồi cầu ở vị trí:
++ Trên nhất, trước nhất, tựa sườn sau lồi khớp, đĩa đặt đúng
+- Sau nhất, thấp nhất
+- Trước lồi khớp
+- Dưới đỉnh lồi khớp
+= Định nghĩa hiện đại (Okeson, Dawson).
+? Đặc điểm quan trọng nhất làm TQTT trở thành vị trí tham chiếu là:
++ Lặp lại được ở hệ thống nhai lành mạnh
+- Thay đổi liên tục
+- Do răng quyết định
+- Chỉ có ở người trẻ
+= Lặp lại được.
+? Tương quan trung tâm là tư thế chức năng:
++ Sau nhất của hàm dưới
+- Trước nhất
+- Thấp nhất
+- Sang bên nhất
+= Tư thế chức năng sau nhất.
+? Đoạn H – T trong sơ đồ Posselt:
++ Hàm đóng đồng thời ra trước đến khi răng chạm, cung lõm ra sau không phân đoạn
+- Vận động bản lề
+- Trượt trung tâm
+- Vận động tự do
+= H–T: đóng ra trước.
+? Điểm T nằm trước điểm S khoảng:
++ 10–12 mm
+- 1–2 mm
+- 30 mm
+- 50 mm
+= Biên độ ra trước 10–12 mm.
+? Đoạn S – L – D – T do yếu tố nào quyết định?
++ Răng (mặt nhai, bờ cắn)
+- Dây chằng
+- Cơ hạ hàm
+- Đĩa khớp
+= Đoạn tiếp xúc do răng.
+? Sự trượt trung tâm là:
++ Hàm trượt ngắn lên trên và ra trước từ tiếp xúc lui sau đến lồng múi tối đa
+- Hàm trượt từ LMTĐ ra đối đầu
+- Hàm há tối đa
+- Hàm sang bên
+= S → L.
+? Độ dài trượt trung tâm ở người Âu (Posselt) khoảng:
++ 1,25 ± 1 mm
+- 0,1 mm
+- 5 mm
+- 10 mm
+= Người Âu ~1,25 mm.
+? Độ dài trượt trung tâm ở người Việt trẻ khoảng:
++ 0,72 ± 0,43 mm
+- 1,25 ± 1 mm
+- 3 mm
+- 0 mm
+= Người Việt ngắn hơn.
+? Lồng múi tối đa là:
++ Tiếp xúc tối đa giữa mặt nhai hai hàm, tư thế đóng khít nhất
+- Vị trí lồi cầu trên – trước nhất
+- Vị trí hàm treo lỏng
+- Vị trí đối đầu
+= LMTĐ ổn định cơ học cao nhất.
+? Lồng múi tối đa là tương quan:
++ Răng – răng, thay đổi trong đời
+- Hàm – sọ, không đổi
+- Không phụ thuộc răng
+- Chỉ có ở người mất răng
+= LMTĐ thay đổi do mòn, mất răng.
+? Tên khác của lồng múi tối đa là:
++ Khớp cắn trung tâm, vị trí răng hướng dẫn
+- Vị trí bản lề
+- Vị trí dây chằng
+- Vị trí nghỉ
+= LMTĐ = KCTT.
+? Ở vị trí nghỉ, đặc điểm là:
++ Hàm treo lỏng lẻo, hoạt động cơ thấp, răng không chạm
+- Răng chạm tối đa
+- Lồi cầu trước lồi khớp
+- Cơ co mạnh
+= Hàm "treo".
+? Khoảng hở nghỉ ở người Việt trung bình khoảng:
++ 2,2 mm
+- 0,5 mm
+- 8 mm
+- 15 mm
+= Người Việt 1,3–3,2 mm.
+? Chu kỳ nhai trên sơ đồ Posselt có dạng:
++ Giọt nước, nằm trong hình bao
+- Hình thoi ngoài hình bao
+- Đường thẳng
+- Hình tròn ngoài hình bao
+= Vận động chức năng nằm trong hình bao.
+? "Vị trí cơ" (muscular position) là:
++ Tiếp xúc đầu tiên khi đóng nhẹ từ vị trí nghỉ, phụ thuộc trí nhớ cơ
+- Vị trí bản lề tận cùng
+- Há tối đa
+- Sang bên tối đa
+= Thường trùng hoặc gần LMTĐ.
+? Bên làm việc là:
++ Bên mà hàm dưới di chuyển tới
+- Bên đối diện hướng di chuyển
+- Bên có răng mất
+- Bên lồi cầu trượt nhiều
+= Ví dụ sang trái → trái là bên LV.
+? Lồi cầu bên làm việc vận động chủ yếu:
++ Xoay, dịch chuyển nhẹ ra ngoài
+- Trượt ra trước – xuống – vào trong nhiều
+- Không vận động
+- Trượt ra sau nhiều
+= Lồi cầu LV xoay.
+? Lồi cầu bên không làm việc vận động:
++ Trượt ra trước, xuống dưới và vào trong
+- Xoay tại chỗ
+- Ra ngoài
+- Ra sau
+= Lồi cầu KLV trượt.
+? Vận động Bennett là:
++ Sự dịch chuyển ngang toàn khối hàm dưới, đo bằng dịch chuyển ra ngoài của lồi cầu làm việc
+- Góc của lồi cầu KLV
+- Vận động bản lề
+- Vận động ra trước
+= Bennett: dịch ngang.
+? Vận động Bennett thường có biên độ:
++ Dưới 1,5 mm (có thể đến 3 mm)
+- Khoảng 10 mm
+- 0 mm
+- 20 mm
+= Lundeen < 1,5 mm; Guichet đến 3 mm.
+? Góc Bennett là:
++ Góc giữa đường đi lồi cầu KLV chiếu trên mặt phẳng ngang và mặt phẳng dọc giữa
+- Góc giữa đường đi lồi cầu khi ra trước và mặt phẳng ngang
+- Góc hai trục lồi cầu
+- Góc hướng dẫn răng cửa
+= Góc Bennett = độ nghiêng bên.
+? Hai thành phần của dịch chuyển sang bên là:
++ Dịch chuyển tức thì và dịch chuyển tăng tiến
+- Xoay và trượt
+- Ra trước và lui sau
+- Nâng và hạ
+= Immediate và progressive side shift.
+? Đồ hình Gysi được ghi lần đầu năm:
++ 1910
+- 1957
+- 1890
+- 1728
+= Gysi 1910.
+? Đồ hình Gysi có dạng:
++ Hình thoi (cung Gothic), góc trước – sau tù, góc phải – trái nhọn
+- Hình tròn
+- Hình khiên
+- Hình giọt nước
+= Hình thoi.
+? Đỉnh sau ("mũi tên") của đồ hình Gysi ứng với:
++ Tiếp xúc lui sau (lồi cầu ở TQTT)
+- Lồng múi tối đa
+- Ra trước tối đa
+- Há tối đa
+= Đỉnh mũi tên = TQTT.
+? Ứng dụng của đồ hình Gysi là:
++ Ghi tương quan trung tâm ở người mất răng toàn bộ
+- Đo độ há miệng
+- Đo lực cắn
+- Đánh giá đường cong Spee
+= Ghi cung Gothic.
+? Trên mặt phẳng đứng ngang, điểm răng cửa vạch hình:
++ Khiên
+- Thoi
+- Giọt nước ngang
+- Tròn
+= Đỉnh trên là LMTĐ.
+? Hình bao Posselt là:
++ Khối không gian kết hợp ba hình chiếu, mọi vận động chức năng nằm bên trong
+- Một đường thẳng
+- Chỉ mặt phẳng ngang
+- Đường đi lồi cầu
+= Hình bao 3 chiều.
+@vd
+? Bác sĩ hướng dẫn bệnh nhân há – ngậm nhẹ quanh trục bản lề và ghi được biên độ 18 mm ở răng cửa trước khi lồi cầu bắt đầu trượt. Đánh giá:
++ Bình thường, nằm trong khoảng 16–20 mm
+- Hạn chế nặng
+- Quá mức bệnh lý
+- Do trật đĩa
+= Biên độ bản lề bình thường.
+? Bệnh nhân có S và L trùng nhau (không có trượt trung tâm). Nhận định:
++ Gặp ở một tỷ lệ nhỏ người khỏe mạnh (~5–10%)
+- Chắc chắn bệnh lý
+- Không thể xảy ra
+- Do mài chỉnh sai
+= S trùng L có ở một số người.
+? Bệnh nhân có trượt trung tâm 1 mm thẳng ra trước, không triệu chứng. Đánh giá:
++ Bình thường, không cần điều trị
+- Phải mài chỉnh ngay
+- Bất thường nặng
+- Cần phẫu thuật
+= Trượt ngắn thẳng ra trước là sinh lý.
+? Bệnh nhân trượt trung tâm 0,8 mm nhưng lệch sang trái 1 mm. Nhận định:
++ Trượt lệch ngang ít được dung nạp, cần đánh giá tiếp xúc sớm
+- Hoàn toàn bình thường
+- Không quan trọng
+- Do vị trí nghỉ
+= Trượt ngang là bất thường.
+? Khi làm hàm giả toàn bộ, bác sĩ ghi tương quan hai hàm ở TQTT chứ không dựa vào răng. Lý do:
++ Người mất răng không còn LMTĐ; TQTT là tương quan hàm – sọ lặp lại được
+- Vì LMTĐ không tồn tại ở người có răng
+- Vì TQTT thay đổi liên tục
+- Vì dễ ghi hơn
+= TQTT là tham chiếu khi không có răng.
+? Bệnh nhân mòn răng nặng, LMTĐ thay đổi so với trước. Đặc điểm nào được minh họa?
++ LMTĐ là tương quan răng – răng, thay đổi trong đời
+- TQTT thay đổi theo răng
+- Vị trí nghỉ không đổi
+- Đồ hình Gysi đổi
+= LMTĐ thay đổi khi răng thay đổi.
+? Khi bệnh nhân há được 32 mm, đau khớp. Đánh giá:
++ Hạn chế há (dưới 40 mm)
+- Bình thường
+- Há quá mức
+- Không đánh giá được
+= Bình thường ≥ 40 mm.
+? Khi đưa hàm sang phải, lồi cầu bên trái di chuyển:
++ Ra trước, xuống dưới và vào trong
+- Xoay tại chỗ
+- Ra ngoài
+- Ra sau
+= Trái là bên KLV.
+? Khi đưa hàm sang phải, lồi cầu phải:
++ Chủ yếu xoay, dịch nhẹ ra ngoài (vận động Bennett)
+- Trượt ra trước nhiều
+- Trượt vào trong
+- Không vận động
+= Phải là bên làm việc.
+? Bệnh nhân có vận động Bennett lớn và tức thì. Khi làm phục hình răng sau cần:
++ Làm múi thấp, rãnh rộng để tránh va chạm khi sang bên
+- Làm múi cao, rãnh hẹp
+- Không cần thay đổi
+- Tăng đường cong Spee
+= Bennett lớn làm múi dễ va.
+? Khi ghi cung Gothic cho người mất răng, điểm đặt khóa ghi tương quan là:
++ Đỉnh mũi tên (đỉnh sau) của đồ hình
+- Góc trước
+- Góc phải
+- Trung tâm hình thoi
+= Đỉnh mũi tên = TQTT.
+? Một bệnh nhân khi nói và nhai ít khi chạm răng. Loại vận động chiếm ưu thế là:
++ Vận động tự do
+- Vận động biên
+- Vận động bản lề
+- Vận động tiếp xúc
+= Phần lớn chu kỳ nhai, nói là tự do.
+? Bệnh nhân có khoảng hở nghỉ 6 mm sau khi bị mòn răng và làm phục hình thấp. Nhận định:
++ Lớn hơn bình thường (1–4 mm), có thể đã mất kích thước dọc
+- Bình thường
+- Nhỏ hơn bình thường
+- Không liên quan
+= Khoảng hở nghỉ lớn gợi ý KTD cắn khớp giảm.
+? Bệnh nhân làm phục hình cao, khoảng hở nghỉ còn 0,5 mm. Nguy cơ:
++ Cơ không được nghỉ, răng chạm khi nói, quá tải
+- Không ảnh hưởng
+- Tăng thẩm mỹ
+- Giảm tải khớp
+= Mất khoảng tự do gây quá tải.
+? Khi khám, bác sĩ thấy bệnh nhân ra trước tối đa được 5 mm (từ LMTĐ). Đánh giá:
++ Hạn chế, bình thường khoảng 8–12 mm
+- Bình thường
+- Quá mức
+- Không đo được
+= T trước S khoảng 10–12 mm.
+? Bệnh nhân đưa hàm sang trái được 10 mm, sang phải 4 mm. Gợi ý:
++ Hạn chế trượt lồi cầu trái (bên KLV khi sang phải)
+- Hạn chế ở lồi cầu phải
+- Bình thường
+- Do răng cửa
+= Sang phải cần lồi cầu trái trượt.
+? Một sinh viên lên giá khớp mẫu hàm dưới ở TQTT rồi đóng giá khớp, thấy chỉ một cặp răng chạm. Điều này tương ứng điểm nào trên sơ đồ Posselt?
++ S (tiếp xúc lui sau)
+- L
+- D
+- T
+= Đóng ở TQTT → TXLS.
+? Từ TXLS, sinh viên cho giá khớp trượt lên – ra trước đến khi răng khớp khít. Đây là:
++ Sự trượt trung tâm đến LMTĐ
+- Vận động Bennett
+- Vận động ra trước tối đa
+- Vận động bản lề
+= S → L.
+? Bác sĩ muốn kiểm tra vận động bản lề, cần bệnh nhân ở trạng thái nào?
++ Cơ thư giãn, bác sĩ hướng dẫn hàm
+- Bệnh nhân tự há thật lớn
+- Bệnh nhân cắn chặt
+- Bệnh nhân ra trước tối đa
+= Vận động bản lề có hướng dẫn.
+? Khi há rất lớn, tâm quay của hàm dưới dời xuống gần:
++ Lỗ hàm (lỗ ống răng dưới)
+- Đỉnh lồi cầu
+- Cằm
+- Xương móng
+= Đoạn B–H.
+? Bệnh nhân có đồ hình Gysi với đỉnh mũi tên tù và không rõ. Gợi ý:
++ Có thể cơ không thư giãn hoặc khớp có vấn đề, ghi TQTT không chính xác
+- Bình thường tuyệt đối
+- Do răng giả quá cao
+- Do giấy ghi
+= Đỉnh rõ khi khớp – cơ bình thường.
+? Khi đưa hàm ra trước từ LMTĐ đến đối đầu, đường đi do yếu tố nào quyết định?
++ Hướng dẫn răng trước (mặt trong răng cửa trên)
+- Dây chằng trâm hàm
+- Vị trí nghỉ
+- Cơ hàm móng
+= Đoạn L–D do răng.
+? Bệnh nhân đau khớp có điểm uốn B ở 12 mm thay vì ~20 mm. Gợi ý:
++ Vận động xoay bị hạn chế (co thắt cơ hoặc bất thường khớp)
+- Bình thường
+- Dây chằng dài bất thường
+- Răng cửa ngắn
+= Biên độ bản lề giảm.
+? Bệnh nhân há miệng thẳng nhưng khi gần tối đa lệch sang phải. Gợi ý:
++ Lồi cầu phải bị hạn chế trượt ở giai đoạn cuối
+- Lồi cầu trái hạn chế
+- Bình thường
+- Do răng
+= Bên hạn chế trượt, hàm lệch về bên đó.
+? Khi nhai bên trái kiểu ly tâm, bên làm việc là:
++ Bên trái (bên nhai)
+- Bên phải
+- Cả hai
+- Không có
+= Sang bên ly tâm: bên nhai là bên LV.
+? Trong vận động sang bên hướng tâm, lồi cầu trụ là:
++ Lồi cầu bên không làm việc
+- Lồi cầu bên làm việc
+- Cả hai
+- Không có trụ
+= Hướng tâm: KLV là trụ.
+? Một sinh viên nói: "TQTT là vị trí lồi cầu sau nhất, cao nhất". Nhận xét:
++ Đó là định nghĩa cũ; quan niệm hiện nay là trên nhất – trước nhất, tựa sườn sau lồi khớp
+- Hoàn toàn đúng theo quan niệm hiện nay
+- Sai hoàn toàn vì TQTT là LMTĐ
+- TQTT là vị trí nghỉ
+= Chọn định nghĩa hiện đại.
+? Bác sĩ đặt giá khớp mô phỏng vận động: chỉ mở – đóng bản lề. Vận động nào trên sơ đồ Posselt được mô phỏng?
++ Đoạn S – B (vận động bản lề)
+- Đoạn B – H
+- Đoạn L – T
+- Đoạn H – T
+= Giá khớp bản lề chỉ mô phỏng xoay.
+? Đặt bệnh nhân nằm ngửa đầu ra sau, vị trí nghỉ thay đổi thế nào?
++ Thay đổi theo tư thế đầu (đầu ngửa → hàm hơi lùi sau)
+- Không đổi
+- Răng chạm tối đa
+- Hàm ra trước
+= Vị trí nghỉ phụ thuộc tư thế đầu.
+? Khi ghi Posselt, nếu bệnh nhân không thư giãn và tự đưa hàm ra trước, điểm S ghi được sẽ:
++ Sai lệch ra trước so với TXLS thực
+- Chính xác hơn
+- Trùng H
+- Trùng T
+= Cần cơ thư giãn để ghi đúng.
+@nc
+? Phân tích tại sao vận động bản lề có giá trị lâm sàng hơn vận động há tự do:
++ Vì lặp lại được, quanh trục cố định, dùng làm tham chiếu để ghi tương quan và lên giá khớp
+- Vì biên độ lớn hơn
+- Vì không cần dây chằng
+- Vì bệnh nhân tự thực hiện được
+= Bản lề = tham chiếu ổn định.
+? Phân tích ý nghĩa sự trượt trung tâm thẳng ra trước so với lệch ngang:
++ Trượt thẳng là hài hòa giữa TQTT và LMTĐ; lệch ngang đẩy lồi cầu sang bên, tạo lực căng dây chằng
+- Hai kiểu như nhau
+- Lệch ngang tốt hơn
+- Trượt thẳng là bệnh lý
+= Khớp thích nghi kém với lệch ngang.
+? Vì sao người Việt có độ dài trượt trung tâm ngắn hơn người Âu và điều này có ý nghĩa gì khi đọc tài liệu?
++ Khác biệt chủng tộc, hình thái; cần dùng chuẩn tham chiếu phù hợp dân số khi đánh giá
+- Do sai số đo
+- Không có ý nghĩa
+- Người Việt không có trượt trung tâm
+= Dùng chuẩn của người Việt.
+? Vận động Bennett tức thì lớn ảnh hưởng đến thiết kế khớp cắn thế nào?
++ Làm giảm chiều cao múi cho phép và đòi hỏi rãnh rộng; hướng dẫn trước cần đủ để nhả khớp răng sau
+- Cho phép múi cao hơn
+- Không ảnh hưởng
+- Làm đường cong Spee sâu hơn
+= Bennett lớn → múi thấp.
+? Vì sao đồ hình Gysi phản ánh "tiềm năng cơ – khớp" hơn là vận động chức năng?
++ Vì ghi vận động biên tối đa, trong khi chức năng (nhai, nói) diễn ra bên trong hình bao
+- Vì Gysi ghi chu kỳ nhai
+- Vì đồ hình ghi khi ngủ
+- Vì không liên quan khớp
+= Vận động biên ≠ chức năng.
+? Bệnh nhân có LMTĐ cách TQTT 3 mm ra trước, kèm đau cơ. Giải thích theo cơ – khớp:
++ Mỗi lần cắn vào LMTĐ, cơ phải kéo lồi cầu ra khỏi vị trí ổn định, gây căng cơ và tải bất lợi
+- Không liên quan
+- Khoảng cách này là bình thường
+- Do vị trí nghỉ
+= Bất hài hòa TQTT – LMTĐ.
+? Tại sao chu kỳ nhai lại kết thúc gần LMTĐ chứ không ở TQTT?
++ Vì LMTĐ là vị trí ổn định cơ học cao nhất, nơi nghiền thức ăn hiệu quả nhất
+- Vì TQTT không tồn tại
+- Vì cơ không thể đưa hàm đến TQTT
+- Vì TQTT là há tối đa
+= Nhai kết thúc ở LMTĐ.
+? So sánh vị trí nghỉ và TQTT về giá trị tham chiếu:
++ Vị trí nghỉ thay đổi theo tư thế, stress (tham chiếu đứng tương đối); TQTT lặp lại tốt (tham chiếu ngang)
+- Vị trí nghỉ ổn định hơn TQTT
+- Hai vị trí như nhau
+- TQTT thay đổi theo tư thế đầu
+= Mỗi vị trí có vai trò tham chiếu riêng.
+? Vì sao trục xoay khi há thông thường không cố định?
++ Vì lồi cầu vừa xoay vừa trượt, trục tức thời di chuyển (xuống gần lỗ hàm khi há lớn)
+- Vì lồi cầu chỉ xoay
+- Vì răng quyết định trục
+- Vì khớp không có trục
+= Xoay + trượt đồng thời.
+? Khi mài chỉnh hoặc làm phục hình, vì sao phải kiểm tra cả vận động sang bên chứ không chỉ LMTĐ?
++ Vì tiếp xúc trong vận động biên/tiếp xúc có thể gây cản trở, quá tải dù LMTĐ tốt
+- Vì LMTĐ không quan trọng
+- Vì vận động sang bên luôn có tiếp xúc bên KLV
+- Vì quy định
+= Khớp cắn phải hài hòa mọi vận động.
+? Một bệnh nhân bị gãy lồi cầu một bên, sau lành, sang bên đối diện bị hạn chế. Giải thích:
++ Lồi cầu bên gãy là bên KLV khi sang bên đối diện, không trượt ra trước – xuống – vào trong được
+- Lồi cầu bên gãy là bên LV
+- Do cơ hạ hàm
+- Không liên quan
+= Sang bên đối diện cần lồi cầu bên gãy trượt.
+? Đoạn L–D–T trên Posselt thay đổi ra sao ở bệnh nhân cắn hở răng cửa?
++ Không có hướng dẫn răng cửa, đường đi do răng sau quyết định
+- Vẫn do răng cửa
+- Biến mất hoàn toàn khỏi sơ đồ
+- Trùng đoạn S–B
+= Đoạn tiếp xúc phụ thuộc răng có tiếp xúc.
+? Tại sao vị trí nghỉ không phải là tư thế "tĩnh hoàn toàn"?
++ Vì được duy trì bởi trương lực cơ và phản xạ căng cơ cân bằng với trọng lực
+- Vì cơ hoàn toàn không hoạt động
+- Vì răng chạm nhau
+- Vì dây chằng giữ hàm
+= Tư thế nghỉ là cân bằng động.
+? Phân tích lý do vận động biên lặp lại được, còn vận động chức năng thì không hoàn toàn:
++ Vận động biên bị giới hạn bởi cấu trúc cố định (dây chằng, răng, xương); chức năng do cơ điều khiển thay đổi theo thức ăn, thói quen
+- Vận động chức năng lặp lại tốt hơn
+- Cả hai không lặp lại
+- Vận động biên do thức ăn quyết định
+= Giới hạn giải phẫu tạo sự lặp lại.
+? Ứng dụng góc Bennett trên giá khớp bán điều chỉnh là gì?
++ Cài đặt để mô phỏng đường đi lồi cầu bên KLV, giúp làm múi và rãnh không cản trở khi sang bên
+- Đo khoảng hở nghỉ
+- Đo trượt trung tâm
+- Đo há tối đa
+= Góc L trên giá khớp.
+? Bệnh nhân có độ dốc lồi khớp lớn. Ảnh hưởng đến hình dạng múi răng sau cho phép:
++ Cho phép múi cao hơn vì lồi cầu đi xuống nhiều, răng sau nhả khớp dễ hơn
+- Bắt buộc múi thấp
+- Không ảnh hưởng
+- Không thể nhả khớp
+= Hướng dẫn lồi cầu dốc → nhả khớp nhiều hơn.
+? Vì sao TQTT là vị trí "tư thế chức năng sau nhất" quan trọng trong nuốt?
++ Khi nuốt, răng thường chạm ở LMTĐ hoặc gần TQTT, hàm được cố định phía sau để cơ trên móng hoạt động
+- Vì nuốt xảy ra khi há tối đa
+- Vì nuốt không có răng chạm
+- Vì nuốt ở vị trí nghỉ
+= Ổn định hàm khi nuốt.
+? Nếu một phục hình làm mất sự nhả khớp răng sau khi ra trước, trên Posselt đoạn nào bị ảnh hưởng và hậu quả?
++ Đoạn L–T: răng sau chạm khi ra trước, tạo lực ngang và cản trở
+- Đoạn S–B
+- Đoạn B–H
+- Vị trí nghỉ
+= Đoạn tiếp xúc ra trước.
+? Vì sao đo vận động Bennett bằng lồi cầu làm việc, còn góc Bennett bằng lồi cầu không làm việc?
++ Lồi cầu LV dịch ngang phản ánh dịch chuyển toàn khối; lồi cầu KLV có quỹ đạo dài thể hiện góc nghiêng bên
+- Do quy ước ngẫu nhiên
+- Vì lồi cầu KLV không di chuyển
+- Vì lồi cầu LV trượt nhiều nhất
+= Mỗi đại lượng đo ở lồi cầu thể hiện rõ nhất.
+? Một bệnh nhân không thực hiện được vận động bản lề dù được hướng dẫn, hàm luôn bị đẩy ra trước. Nguyên nhân có thể:
++ Cơ chân bướm ngoài không thư giãn (co thắt bảo vệ), cần làm thư giãn cơ trước
+- Dây chằng quá dài
+- Răng cửa mất
+- Bình thường
+= TQTT chỉ đạt khi cơ thư giãn.
+? Hình bao Posselt nhỏ lại ở người lớn tuổi hoặc bệnh khớp phản ánh:
++ Giảm biên độ vận động do thay đổi cơ – khớp – dây chằng
+- Tăng chức năng
+- Không ý nghĩa
+- Răng dài ra
+= Hình bao phản ánh tiềm năng vận động.
+? Tại sao trong phục hình toàn hàm, cung Gothic có ưu điểm hơn ghi TQTT bằng tay ở một số bệnh nhân?
++ Đỉnh mũi tên xác định khách quan vị trí sau nhất, ít phụ thuộc kỹ năng hướng dẫn tay
+- Vì không cần bệnh nhân hợp tác
+- Vì đo được lực cắn
+- Vì ghi được khoảng hở nghỉ
+= Ghi đồ thị khách quan.
+@vd
+? Bác sĩ cần ghi tương quan trung tâm nhưng bệnh nhân căng cơ, hàm luôn bị đẩy ra trước. Biện pháp hợp lý trước khi ghi:
++ Làm thư giãn cơ (jig, máng, bài tập) rồi mới hướng dẫn hàm
+- Ép mạnh cằm ra sau
+- Cho bệnh nhân cắn chặt răng
+- Ghi ngay ở vị trí bệnh nhân tự cắn
+= TQTT cần cơ thư giãn.
+? Khi kiểm tra một phục hình, bác sĩ cho bệnh nhân trượt từ LMTĐ ra đối đầu thấy răng cối chạm mạnh. Vận động đang khảo sát thuộc loại:
++ Vận động tiếp xúc (trượt) ra trước
+- Vận động tự do
+- Vận động bản lề
+- Vận động biên há tối đa
+= Răng chạm khi trượt là vận động tiếp xúc.
+? Bệnh nhân có đường há hình chữ S (lệch rồi trở về giữa). Gợi ý:
++ Mất phối hợp lồi cầu – đĩa ở một bên (thường trật đĩa có hồi phục)
+- Bình thường tuyệt đối
+- Gãy xương hàm
+- Liệt dây VII
+= Đường há lệch rồi về giữa gợi ý rối loạn đĩa có hồi phục.
+? Một sinh viên đo khoảng hở nghỉ bằng cách đánh dấu mũi – cằm ở tư thế nghỉ và khi cắn. Hiệu số 3 mm. Nhận định:
++ Nằm trong giới hạn bình thường
+- Quá nhỏ
+- Quá lớn
+- Không thể đo được
+= Khoảng hở nghỉ 1–4 mm.
+? Khi ghi Posselt, biên độ S–B chỉ 10 mm nhưng há tối đa vẫn 45 mm. Giải thích hợp lý:
++ Bệnh nhân không thư giãn nên lồi cầu trượt sớm, không đạt bản lề thuần túy
+- Dây chằng TDH quá dài
+- Bất thường không thể có
+- Do răng cửa mòn
+= Bản lề cần thư giãn và hướng dẫn tốt.
+? Bệnh nhân nhai bên phải, vận động sang phải có lồi cầu trái là bên:
++ Không làm việc, trượt ra trước – xuống – vào trong
+- Làm việc, xoay tại chỗ
+- Không vận động
+- Ra sau
+= Sang phải: trái là KLV.
+@nc
+? Vì sao người ta dùng TQTT chứ không dùng vị trí nghỉ để lên giá khớp mẫu hàm dưới khi cần thay đổi khớp cắn?
++ TQTT lặp lại được và nằm trên trục bản lề, cho phép thay đổi kích thước dọc trên giá khớp mà không sai cung đóng
+- Vị trí nghỉ chính xác hơn
+- TQTT do răng quyết định
+- Vị trí nghỉ là tương quan răng – răng
+= Trục bản lề cho phép mở – đóng chính xác.
+? Bệnh nhân sau phục hình toàn hàm than đau khớp; LMTĐ mới tạo cách TQTT 2 mm và lệch ngang. Đánh giá:
++ Phục hình không hài hòa TQTT – LMTĐ, đặc biệt lệch ngang, cần điều chỉnh
+- Phục hình đạt chuẩn
+- Đau do vị trí nghỉ
+- Đau do Bennett
+= Cần trượt ngắn, thẳng hoặc trùng.

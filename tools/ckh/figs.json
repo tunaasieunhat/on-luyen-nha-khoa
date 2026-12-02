@@ -1,0 +1,1152 @@
+[
+{
+"b": 1,
+"n": 1,
+"cap": "Hệ thống nhai: khớp thái dương hàm, hệ cơ và bộ răng là một thể thống nhất (theo Dawson)",
+"img": "fig/f000.webp",
+"size": [
+795,
+716
+]
+},
+{
+"b": 1,
+"n": 2,
+"cap": "Sự ăn khớp của hai cung răng: mỗi răng tiếp xúc với hai răng đối diện",
+"img": "fig/f001.webp",
+"size": [
+340,
+327
+]
+},
+{
+"b": 1,
+"n": 3,
+"cap": "Lực cơ nâng hàm, khớp thái dương hàm và răng cùng tham gia khi hàm đóng",
+"img": "fig/f002.webp",
+"size": [
+390,
+320
+]
+},
+{
+"b": 2,
+"n": 1,
+"cap": "Các xương sọ mặt nhìn thẳng (tô màu từng xương)",
+"img": "fig/f003.webp",
+"size": [
+381,
+417
+]
+},
+{
+"b": 2,
+"n": 2,
+"cap": "Các xương sọ nhìn nghiêng",
+"img": "fig/f004.webp",
+"size": [
+409,
+346
+]
+},
+{
+"b": 2,
+"n": 3,
+"cap": "Các trụ xương dẫn truyền lực nhai từ răng lên sọ",
+"img": "fig/f005.webp",
+"size": [
+446,
+381
+]
+},
+{
+"b": 2,
+"n": 4,
+"cap": "Xương hàm dưới nhìn nghiêng: thân, cành, mỏm vẹt, lồi cầu",
+"img": "fig/f006.webp",
+"size": [
+416,
+336
+]
+},
+{
+"b": 2,
+"n": 5,
+"cap": "Gờ chéo ngoài, gờ chéo trong, lỗ cằm và mỏm xương ổ răng",
+"img": "fig/f007.webp",
+"size": [
+226,
+180
+]
+},
+{
+"b": 2,
+"n": 6,
+"cap": "Dây chằng thái dương hàm và bao khớp nhìn ngoài",
+"img": "fig/f008.webp",
+"size": [
+310,
+304
+]
+},
+{
+"b": 2,
+"n": 7,
+"cap": "Dây chằng bướm hàm và trâm hàm (dây chằng phụ)",
+"img": "fig/f009.webp",
+"size": [
+403,
+442
+]
+},
+{
+"b": 3,
+"n": 1,
+"cap": "Cơ thái dương và cơ cắn – hai cơ nâng hàm nông",
+"img": "fig/f010.webp",
+"size": [
+340,
+411
+]
+},
+{
+"b": 3,
+"n": 2,
+"cap": "Cơ cắn: bó nông và bó sâu",
+"img": "fig/f011.webp",
+"size": [
+392,
+392
+]
+},
+{
+"b": 3,
+"n": 3,
+"cap": "Cơ chân bướm trong và cơ cắn ôm góc hàm như một \"dây đai\" (mặt cắt đứng ngang)",
+"img": "fig/f012.webp",
+"size": [
+325,
+279
+]
+},
+{
+"b": 3,
+"n": 4,
+"cap": "Cơ thái dương hình quạt: bó trước đứng, bó sau gần nằm ngang",
+"img": "fig/f013.webp",
+"size": [
+566,
+678
+]
+},
+{
+"b": 3,
+"n": 5,
+"cap": "Cơ chân bướm ngoài (bó trên, bó dưới) và cơ chân bướm trong",
+"img": "fig/f014.webp",
+"size": [
+500,
+422
+]
+},
+{
+"b": 3,
+"n": 6,
+"cap": "Cơ nhị thân: bụng trước và bụng sau",
+"img": "fig/f015.webp",
+"size": [
+561,
+615
+]
+},
+{
+"b": 3,
+"n": 7,
+"cap": "Cơ hàm móng tạo sàn miệng (nhìn từ trên)",
+"img": "fig/f016.webp",
+"size": [
+521,
+446
+]
+},
+{
+"b": 3,
+"n": 8,
+"cap": "Hàm dưới trong vận động sang bên (xanh: vị trí ban đầu)",
+"img": "fig/f017.webp",
+"size": [
+315,
+294
+]
+},
+{
+"b": 4,
+"n": 1,
+"cap": "Hàm dưới là đòn bẩy loại III: điểm tựa ở khớp (R), lực cơ (E) ở giữa, lực cản (F) ở răng",
+"img": "fig/f018.webp",
+"size": [
+365,
+495
+]
+},
+{
+"b": 4,
+"n": 2,
+"cap": "Trục dài hai lồi cầu hợp nhau một góc 150–170°",
+"img": "fig/f019.webp",
+"size": [
+272,
+232
+]
+},
+{
+"b": 4,
+"n": 3,
+"cap": "Lồi khớp (articular tubercle) của xương thái dương",
+"img": "fig/f020.webp",
+"size": [
+712,
+480
+]
+},
+{
+"b": 4,
+"n": 4,
+"cap": "Mặt cắt khớp thái dương hàm: lồi cầu, đĩa khớp, hõm khớp, lồi khớp",
+"img": "fig/f021.webp",
+"size": [
+432,
+472
+]
+},
+{
+"b": 4,
+"n": 5,
+"cap": "Ba vùng của đĩa khớp: dải trước, vùng trung gian (mỏng nhất), dải sau",
+"img": "fig/f022.webp",
+"size": [
+400,
+254
+]
+},
+{
+"b": 4,
+"n": 6,
+"cap": "Đĩa khớp xoay về phía sau trên lồi cầu khi lồi cầu trượt ra trước",
+"img": "fig/f023.webp",
+"size": [
+360,
+240
+]
+},
+{
+"b": 4,
+"n": 7,
+"cap": "Khớp trên (trượt) và khớp dưới (bản lề), cơ chân bướm ngoài kéo ra trước",
+"img": "fig/f024.webp",
+"size": [
+536,
+504
+]
+},
+{
+"b": 4,
+"n": 8,
+"cap": "Sụn sợi phủ mặt khớp; màng hoạt dịch lót các mặt không chịu lực",
+"img": "fig/f025.webp",
+"size": [
+424,
+312
+]
+},
+{
+"b": 4,
+"n": 9,
+"cap": "Dây chằng bướm hàm và dây chằng trâm hàm",
+"img": "fig/f026.webp",
+"size": [
+576,
+447
+]
+},
+{
+"b": 4,
+"n": 10,
+"cap": "Dây chằng thái dương hàm: phần chéo ngoài (OOP) giới hạn vận động há",
+"img": "fig/f027.webp",
+"size": [
+296,
+168
+]
+},
+{
+"b": 5,
+"n": 1,
+"cap": "Vận động xoay quanh một điểm cố định ở lồi cầu",
+"img": "fig/f028.webp",
+"size": [
+454,
+534
+]
+},
+{
+"b": 5,
+"n": 2,
+"cap": "Vận động tịnh tiến của hàm dưới",
+"img": "fig/f029.webp",
+"size": [
+450,
+512
+]
+},
+{
+"b": 5,
+"n": 3,
+"cap": "Sơ đồ Posselt: 1. bờ há sau; 2. bờ há trước; 3. bờ tiếp xúc trên; 4. vận động chức năng",
+"img": "fig/f030.webp",
+"size": [
+376,
+359
+]
+},
+{
+"b": 5,
+"n": 4,
+"cap": "Há bản lề thuần túy ở tương quan trung tâm",
+"img": "fig/f031.webp",
+"size": [
+366,
+372
+]
+},
+{
+"b": 5,
+"n": 5,
+"cap": "Bờ tiếp xúc trên khi tương quan trung tâm trùng lồng múi tối đa (CR = ICP)",
+"img": "fig/f032.webp",
+"size": [
+458,
+277
+]
+},
+{
+"b": 5,
+"n": 6,
+"cap": "Vận động biên sang trái ghi trên mặt phẳng ngang",
+"img": "fig/f033.webp",
+"size": [
+376,
+360
+]
+},
+{
+"b": 5,
+"n": 7,
+"cap": "Vận động Bennett và góc Bennett",
+"img": "fig/f034.webp",
+"size": [
+886,
+796
+]
+},
+{
+"b": 5,
+"n": 8,
+"cap": "Đồ hình Gysi (cung Gothic) trên mặt phẳng ngang",
+"img": "fig/f035.webp",
+"size": [
+839,
+521
+]
+},
+{
+"b": 5,
+"n": 9,
+"cap": "Vận động biên trên mặt phẳng đứng ngang (ICP: lồng múi tối đa; PP: tư thế nghỉ)",
+"img": "fig/f036.webp",
+"size": [
+350,
+359
+]
+},
+{
+"b": 5,
+"n": 10,
+"cap": "Mô hình hình bao vận động ba chiều của hàm dưới",
+"img": "fig/f037.webp",
+"size": [
+288,
+401
+]
+},
+{
+"b": 6,
+"n": 1,
+"cap": "Lưỡi và má giữ thức ăn trên mặt nhai răng sau",
+"img": "fig/f038.webp",
+"size": [
+272,
+320
+]
+},
+{
+"b": 6,
+"n": 2,
+"cap": "Chu kỳ nhai nhìn thẳng: pha há, pha đóng nghiền nát, pha đóng nghiền nhỏ",
+"img": "fig/f039.webp",
+"size": [
+362,
+322
+]
+},
+{
+"b": 6,
+"n": 3,
+"cap": "Hình dạng chu kỳ nhai thay đổi theo thức ăn (phô mai, cà rốt, kẹo cao su)",
+"img": "fig/f040.webp",
+"size": [
+725,
+465
+]
+},
+{
+"b": 6,
+"n": 4,
+"cap": "Chu kỳ nhai ở người lớn (24 tuổi) và trẻ em (4 tuổi)",
+"img": "fig/f041.webp",
+"size": [
+444,
+418
+]
+},
+{
+"b": 6,
+"n": 5,
+"cap": "Vòng phản hồi cảm thụ bản thể điều khiển hoạt động nhai",
+"img": "fig/f042.webp",
+"size": [
+331,
+261
+]
+},
+{
+"b": 6,
+"n": 6,
+"cap": "Bú: phản xạ có trước khi sinh, diễn ra trong một khoang kín",
+"img": "fig/f043.webp",
+"size": [
+900,
+508
+]
+},
+{
+"b": 6,
+"n": 7,
+"cap": "Các giai đoạn của động tác nuốt",
+"img": "fig/f044.webp",
+"size": [
+850,
+450
+]
+},
+{
+"b": 6,
+"n": 8,
+"cap": "Vị trí lưỡi, môi, răng khi phát các âm khác nhau",
+"img": "fig/f045.webp",
+"size": [
+481,
+513
+]
+},
+{
+"b": 7,
+"n": 1,
+"cap": "Đơn vị vận động: tế bào thần kinh vận động và các sợi cơ nó chi phối",
+"img": "fig/f046.webp",
+"size": [
+700,
+711
+]
+},
+{
+"b": 7,
+"n": 2,
+"cap": "Các đơn vị vận động xen kẽ nhau trong một cơ",
+"img": "fig/f047.webp",
+"size": [
+376,
+431
+]
+},
+{
+"b": 7,
+"n": 3,
+"cap": "Co cơ đẳng trương: cơ ngắn lại, trương lực không đổi",
+"img": "fig/f048.webp",
+"size": [
+726,
+320
+]
+},
+{
+"b": 7,
+"n": 4,
+"cap": "Các nhân của dây thần kinh sinh ba (V) ở thân não",
+"img": "fig/f049.webp",
+"size": [
+371,
+462
+]
+},
+{
+"b": 7,
+"n": 5,
+"cap": "Đường điều hòa hoạt động cơ: thụ thể → đường hướng tâm → trung ương → đường ly tâm → cơ hàm",
+"img": "fig/f050.webp",
+"size": [
+400,
+345
+]
+},
+{
+"b": 7,
+"n": 6,
+"cap": "Phản xạ căng cơ (phản xạ myotatic) của cơ nâng hàm",
+"img": "fig/f051.webp",
+"size": [
+396,
+420
+]
+},
+{
+"b": 7,
+"n": 7,
+"cap": "Phản xạ gấp (phản xạ cảm thụ đau): ức chế cơ nâng, kích thích cơ hạ",
+"img": "fig/f052.webp",
+"size": [
+456,
+252
+]
+},
+{
+"b": 7,
+"n": 8,
+"cap": "Trung tâm nhai ở thân não (bộ phát nhịp) và các thụ thể ngoại biên",
+"img": "fig/f053.webp",
+"size": [
+620,
+447
+]
+},
+{
+"b": 7,
+"n": 9,
+"cap": "Từ khỏe mạnh – thích nghi – mất bù (bệnh lý) và vai trò của điều trị",
+"img": "fig/f054.webp",
+"size": [
+536,
+264
+]
+},
+{
+"b": 8,
+"n": 1,
+"cap": "Khớp cắn ở lồng múi tối đa: răng sau tiếp xúc đều hai bên, răng trước tiếp xúc nhẹ",
+"img": "fig/f055.webp",
+"size": [
+600,
+390
+]
+},
+{
+"b": 8,
+"n": 2,
+"cap": "Các điểm chịu cắn khớp trên mặt nhai răng sau hai hàm ở lồng múi tối đa",
+"img": "fig/f056.webp",
+"size": [
+384,
+779
+]
+},
+{
+"b": 8,
+"n": 3,
+"cap": "Mòn răng nặng – dấu hiệu loạn năng ở răng",
+"img": "fig/f057.webp",
+"size": [
+900,
+487
+]
+},
+{
+"b": 8,
+"n": 4,
+"cap": "Loạn năng ở cơ hàm và khớp thái dương hàm",
+"img": "fig/f058.webp",
+"size": [
+363,
+322
+]
+},
+{
+"b": 8,
+"n": 5,
+"cap": "Khớp cắn thăng bằng được áp dụng cho phục hình toàn hàm",
+"img": "fig/f059.webp",
+"size": [
+275,
+183
+]
+},
+{
+"b": 8,
+"n": 6,
+"cap": "Trượt trung tâm, trung tâm điểm và trường ăn khớp tự do (freedom in centric)",
+"img": "fig/f060.webp",
+"size": [
+515,
+386
+]
+},
+{
+"b": 9,
+"n": 1,
+"cap": "Sự tăng kích thước xương hàm dưới từ sơ sinh đến trưởng thành",
+"img": "fig/f061.webp",
+"size": [
+824,
+731
+]
+},
+{
+"b": 9,
+"n": 2,
+"cap": "Cơ chế \"nón – phễu\": răng trên dịch chuyển vào trũng răng dưới để lồng múi",
+"img": "fig/f062.webp",
+"size": [
+716,
+754
+]
+},
+{
+"b": 9,
+"n": 3,
+"cap": "Khe hở linh trưởng ở bộ răng sữa",
+"img": "fig/f063.webp",
+"size": [
+671,
+348
+]
+},
+{
+"b": 9,
+"n": 4,
+"cap": "Ba kiểu mặt phẳng tận cùng răng cối sữa II: phẳng, bậc gần, bậc xa",
+"img": "fig/f064.webp",
+"size": [
+900,
+460
+]
+},
+{
+"b": 9,
+"n": 5,
+"cap": "Kiểu nhai ở người lớn và trẻ em (Proffit)",
+"img": "fig/f065.webp",
+"size": [
+900,
+764
+]
+},
+{
+"b": 9,
+"n": 6,
+"cap": "Mặt phẳng tận cùng răng cối sữa II và tương quan răng cối lớn 1 sau này",
+"img": "fig/f066.webp",
+"size": [
+759,
+860
+]
+},
+{
+"b": 9,
+"n": 7,
+"cap": "\"Giai đoạn vịt con xấu xí\": khe hở giữa hai răng cửa giữa trên",
+"img": "fig/f067.webp",
+"size": [
+560,
+335
+]
+},
+{
+"b": 9,
+"n": 8,
+"cap": "Khoảng leeway: chênh lệch kích thước răng sữa và răng thay thế",
+"img": "fig/f068.webp",
+"size": [
+549,
+1082
+]
+},
+{
+"b": 9,
+"n": 9,
+"cap": "Mất sớm răng cối sữa II dưới làm răng cối lớn 1 di gần, giảm chiều dài cung răng",
+"img": "fig/f069.webp",
+"size": [
+895,
+403
+]
+},
+{
+"b": 9,
+"n": 10,
+"cap": "Mỗi răng tiếp xúc với hai răng đối diện (trừ răng cửa giữa dưới và răng cối lớn 3 trên)",
+"img": "fig/f070.webp",
+"size": [
+900,
+588
+]
+},
+{
+"b": 9,
+"n": 11,
+"cap": "Các điểm tiếp xúc của múi chịu ở lồng múi tối đa",
+"img": "fig/f071.webp",
+"size": [
+900,
+607
+]
+},
+{
+"b": 9,
+"n": 12,
+"cap": "Sự xoay của hàm dưới và tái định vị răng cửa dưới về phía lưỡi trong tăng trưởng",
+"img": "fig/f072.webp",
+"size": [
+465,
+654
+]
+},
+{
+"b": 10,
+"n": 1,
+"cap": "Phá hủy mô răng trong bệnh lý khớp cắn: mòn, nứt, vỡ",
+"img": "fig/f073.webp",
+"size": [
+900,
+610
+]
+},
+{
+"b": 10,
+"n": 2,
+"cap": "Cọ mòn (attrition) do nghiến răng",
+"img": "fig/f074.webp",
+"size": [
+261,
+193
+]
+},
+{
+"b": 10,
+"n": 3,
+"cap": "Mài mòn cổ răng do chải răng (abrasion)",
+"img": "fig/f075.webp",
+"size": [
+900,
+585
+]
+},
+{
+"b": 10,
+"n": 4,
+"cap": "Xói mòn (erosion) mặt trong răng trên",
+"img": "fig/f076.webp",
+"size": [
+900,
+599
+]
+},
+{
+"b": 10,
+"n": 5,
+"cap": "Tiêu ngót cổ răng (abfraction)",
+"img": "fig/f077.webp",
+"size": [
+900,
+594
+]
+},
+{
+"b": 10,
+"n": 6,
+"cap": "Mất răng sau: răng trước mòn và di chuyển ra trước, có khe hở",
+"img": "fig/f078.webp",
+"size": [
+604,
+278
+]
+},
+{
+"b": 10,
+"n": 7,
+"cap": "Đau cơ hàm khi mất sự phối hợp hài hòa của hoạt động cơ",
+"img": "fig/f079.webp",
+"size": [
+415,
+330
+]
+},
+{
+"b": 11,
+"n": 1,
+"cap": "Ba kiểu mặt nhìn thẳng: mặt rộng, trung bình, hẹp dài",
+"img": "fig/f080.webp",
+"size": [
+900,
+518
+]
+},
+{
+"b": 11,
+"n": 2,
+"cap": "Mặt nhìn nghiêng: lồi, thẳng, lõm",
+"img": "fig/f081.webp",
+"size": [
+900,
+425
+]
+},
+{
+"b": 11,
+"n": 3,
+"cap": "Độ cắn phủ: bình thường, cắn sâu, cắn phủ ít, cắn đối đầu, cắn hở",
+"img": "fig/f082.webp",
+"size": [
+770,
+448
+]
+},
+{
+"b": 11,
+"n": 4,
+"cap": "Đường cong Spee",
+"img": "fig/f083.webp",
+"size": [
+460,
+359
+]
+},
+{
+"b": 11,
+"n": 5,
+"cap": "Đường cong Wilson ở các răng sau",
+"img": "fig/f084.webp",
+"size": [
+660,
+508
+]
+},
+{
+"b": 11,
+"n": 6,
+"cap": "Giấy cắn và kẹp Miller",
+"img": "fig/f085.webp",
+"size": [
+426,
+236
+]
+},
+{
+"b": 11,
+"n": 7,
+"cap": "Vạch đường tham chiếu dọc trên răng cửa giữa ở lồng múi tối đa",
+"img": "fig/f086.webp",
+"size": [
+306,
+174
+]
+},
+{
+"b": 11,
+"n": 8,
+"cap": "Khám rung động răng (fremitus) bằng ngón tay",
+"img": "fig/f087.webp",
+"size": [
+408,
+218
+]
+},
+{
+"b": 11,
+"n": 9,
+"cap": "Tiếp xúc đỉnh múi – trũng (A) và tiếp xúc ba điểm (B)",
+"img": "fig/f088.webp",
+"size": [
+333,
+272
+]
+},
+{
+"b": 11,
+"n": 10,
+"cap": "Dấu giấy cắn ở lồng múi tối đa trên bệnh nhân",
+"img": "fig/f089.webp",
+"size": [
+515,
+791
+]
+},
+{
+"b": 11,
+"n": 11,
+"cap": "Tìm tương quan trung tâm bằng phương pháp hai tay (Dawson)",
+"img": "fig/f090.webp",
+"size": [
+420,
+256
+]
+},
+{
+"b": 11,
+"n": 12,
+"cap": "Phương pháp một tay: cổ tay thẳng hàng với cẳng tay, xoay ở khuỷu",
+"img": "fig/f091.webp",
+"size": [
+416,
+328
+]
+},
+{
+"b": 11,
+"n": 13,
+"cap": "Sai biệt trung tâm theo chiều ngang giữa lồng múi tối đa (ICP) và tiếp xúc lui sau (RCP)",
+"img": "fig/f092.webp",
+"size": [
+900,
+494
+]
+},
+{
+"b": 11,
+"n": 14,
+"cap": "Tiếp xúc bên làm việc khi hàm trượt sang bên",
+"img": "fig/f093.webp",
+"size": [
+595,
+376
+]
+},
+{
+"b": 11,
+"n": 15,
+"cap": "Tiếp xúc bên không làm việc khi hàm trượt sang bên",
+"img": "fig/f094.webp",
+"size": [
+707,
+405
+]
+},
+{
+"b": 11,
+"n": 16,
+"cap": "Vận động ra trước được hướng dẫn bởi răng cửa giữa",
+"img": "fig/f095.webp",
+"size": [
+758,
+396
+]
+},
+{
+"b": 11,
+"n": 17,
+"cap": "Các diện mòn trên lộ trình vận động",
+"img": "fig/f096.webp",
+"size": [
+900,
+685
+]
+},
+{
+"b": 12,
+"n": 1,
+"cap": "Tay khoan, mũi khoan mịn, giấy cắn và kẹp Miller",
+"img": "fig/f097.webp",
+"size": [
+900,
+613
+]
+},
+{
+"b": 12,
+"n": 2,
+"cap": "Mài chỉnh thử trên mẫu hàm đã lên giá khớp",
+"img": "fig/f098.webp",
+"size": [
+900,
+698
+]
+},
+{
+"b": 12,
+"n": 3,
+"cap": "Tiếp xúc sớm ở tiếp xúc lui sau làm hàm trượt về lồng múi tối đa",
+"img": "fig/f099.webp",
+"size": [
+394,
+277
+]
+},
+{
+"b": 12,
+"n": 4,
+"cap": "Các bước mài: thu hẹp sườn nghiêng múi chịu, giữ đỉnh múi",
+"img": "fig/f100.webp",
+"size": [
+900,
+362
+]
+},
+{
+"b": 12,
+"n": 5,
+"cap": "Cản trở bên không làm việc khi hàm trượt sang bên",
+"img": "fig/f101.webp",
+"size": [
+428,
+183
+]
+},
+{
+"b": 12,
+"n": 6,
+"cap": "Dấu cản trở bên làm việc trên mặt nhai",
+"img": "fig/f102.webp",
+"size": [
+403,
+489
+]
+},
+{
+"b": 13,
+"n": 1,
+"cap": "Giá khớp mô phỏng vận động hàm dưới",
+"img": "fig/f103.webp",
+"size": [
+608,
+488
+]
+},
+{
+"b": 13,
+"n": 2,
+"cap": "Giá khớp bán điều chỉnh đã lên hai mẫu hàm",
+"img": "fig/f104.webp",
+"size": [
+422,
+358
+]
+},
+{
+"b": 13,
+"n": 3,
+"cap": "Đường đi của lồi cầu trong vận động ra trước (góc H)",
+"img": "fig/f105.webp",
+"size": [
+255,
+188
+]
+},
+{
+"b": 13,
+"n": 4,
+"cap": "Góc Bennett và vận động Bennett",
+"img": "fig/f106.webp",
+"size": [
+900,
+647
+]
+},
+{
+"b": 13,
+"n": 5,
+"cap": "Cây răng cửa tựa trên mâm răng cửa",
+"img": "fig/f107.webp",
+"size": [
+236,
+312
+]
+},
+{
+"b": 13,
+"n": 6,
+"cap": "Giá khớp bản lề",
+"img": "fig/f108.webp",
+"size": [
+500,
+500
+]
+},
+{
+"b": 13,
+"n": 7,
+"cap": "Giá khớp bán điều chỉnh",
+"img": "fig/f109.webp",
+"size": [
+285,
+285
+]
+},
+{
+"b": 13,
+"n": 8,
+"cap": "Trục bản lề bệnh nhân (PHA) khác trục bản lề giá khớp (AHA) làm cung đóng khác nhau",
+"img": "fig/f110.webp",
+"size": [
+293,
+230
+]
+},
+{
+"b": 13,
+"n": 9,
+"cap": "Cung mặt chuyển vị trí hàm trên so với trục bản lề sang giá khớp",
+"img": "fig/f111.webp",
+"size": [
+527,
+451
+]
+},
+{
+"b": 13,
+"n": 10,
+"cap": "Cung mặt có mũ tai (Quick)",
+"img": "fig/f112.webp",
+"size": [
+467,
+404
+]
+},
+{
+"b": 13,
+"n": 11,
+"cap": "Bàn lên mẫu theo tam giác Bonwill",
+"img": "fig/f113.webp",
+"size": [
+660,
+754
+]
+},
+{
+"b": 13,
+"n": 12,
+"cap": "Khóa cắn liên hàm ở tương quan trung tâm với jig",
+"img": "fig/f114.webp",
+"size": [
+389,
+256
+]
+}
+]

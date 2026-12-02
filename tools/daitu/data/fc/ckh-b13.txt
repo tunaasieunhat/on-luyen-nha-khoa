@@ -1,0 +1,17 @@
+D Giá khớp | Khí cụ cơ học đại diện khớp TDH và hai hàm, mô phỏng một số hoặc tất cả chuyển động hàm dưới với các mẫu hàm.
+D Cung mặt | Dụng cụ ghi vị trí tương đối của hàm trên so với trục bản lề bệnh nhân để chuyển sang giá khớp.
+D Góc H | Độ nghiêng đứng của lồi cầu: góc giữa đường đi lồi cầu (dọc sườn sau lồi khớp) khi ra trước và mặt phẳng nằm ngang.
+D Góc L (góc Bennett) | Độ nghiêng bên: góc giữa đường đi lồi cầu KLV khi sang bên (chiếu mặt phẳng ngang) và mặt phẳng đứng dọc.
+D Axiography | Ghi đường đi lồi cầu của bệnh nhân để cài đặt giá khớp điều chỉnh hoàn toàn.
+N ARCON và NON-ARCON | ARCON: bi lồi cầu ở cành dưới, hộp ở cành trên (Quick Master, Whip Mix, Denar). // NON-ARCON: bi ở cành trên, khe ở cành dưới (Hanau H2, Dentatus).
+N Cung mặt đơn giản và cung mặt động | Đơn giản: trục bản lề tự ý (có hoặc không mũ tai). // Động: trục bản lề thật, dùng cho giá khớp điều chỉnh hoàn toàn.
+N Lên mẫu dưới ở LMTĐ hay TQTT | LMTĐ: khi LMTĐ ổn định (vị trí răng). // TQTT: mất hết răng, LMTĐ không ổn định, cần khoảng phục hình (khóa cắn mỏng + jig).
+N Vận động trên giá khớp | Mẫu hàm trên (cành trên) di chuyển ngược chiều vận động thật của hàm dưới trên người.
+T Chức năng giá khớp | Chẩn đoán (nhìn mọi phía, không phản xạ bảo vệ); lập kế hoạch (wax-up); điều trị thử và thực hiện phục hồi; tư vấn bệnh nhân.
+T Cấu tạo chung giá khớp | Bộ phận khớp (bi lồi cầu, hộp/khe hướng dẫn); cành trên; cành dưới; hướng dẫn trước (cây – mâm răng cửa).
+T Phân loại giá khớp | Đơn giản (bản lề; góc định trước nhỏ H30 L15 / lớn 110 mm) → bán điều chỉnh (chỉnh H, L, cung mặt) → điều chỉnh hoàn toàn (cung mặt động, axiography).
+T Giá khớp nhỏ | Rẻ, đơn giản; trục bản lề khác bệnh nhân, cung đóng sai; chỉ đáng tin ở LMTĐ; không lên bằng sáp TQTT.
+T Mặt phẳng tham chiếu cung mặt | 2 điểm sau (trục bản lề – mũ tai) + 1 điểm trước (dưới ổ mắt/cây chống mũi).
+T Chức năng hướng dẫn trước của giá khớp | Sao chép hướng dẫn chức năng; giữ hoặc thay đổi KTD; tránh mòn răng, biến dạng mẫu sáp.
+T Quy trình lên giá khớp bán điều chỉnh ở TQTT | Vô cung mặt – lên hàm trên (H=0, L=0); lên hàm dưới bằng khóa cắn + jig (H=45, L=15, kéo dài cây răng cửa); đánh giá; cài góc H, L.
+T Không đưa được mẫu về LMTĐ như bệnh nhân | Khóa TQTT sai (cơ chưa thư giãn, kỹ thuật, sáp); khóa không khít (bọt, chạm khẩu cái); mẫu lỗi; chuyển cung mặt sai.

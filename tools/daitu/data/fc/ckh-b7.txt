@@ -1,0 +1,17 @@
+D Đơn vị vận động | 1 neuron vận động + các sợi cơ do nó chi phối; thân neuron cơ hàm ở nhân vận động dây V (thân não).
+D Co cơ đẳng trương | Cơ ngắn lại dưới tải hằng định (cắn xuyên qua thức ăn).
+D Co cơ đẳng trường | Cơ co chống lực, không đổi chiều dài, trương lực tăng (siết răng, giữ vật cứng).
+D Co cơ ly tâm | Cơ bị kéo dài trong khi vẫn co (cơ nâng khi há: phanh để hàm hạ êm); ít sợi cơ, ít oxy.
+D CPG (bộ phát nhịp trung ương) | Nhóm neuron ở thân não kiểm soát hoạt động theo nhịp (thở, nhai); CPG nhai ở cầu não; có thể hoạt động độc lập vỏ não.
+D Thích nghi và mất bù | Thích nghi: bù trừ để vẫn thực hiện chức năng dù cấu trúc không lý tưởng. // Mất bù: vượt khả năng thích nghi → đau cơ, thay đổi khớp, mòn, lung lay.
+N Thoi cơ và cơ quan gân Golgi | Thoi cơ: chiều dài sợi cơ (khởi phát phản xạ đóng hàm). // Golgi: sức căng gân, ức chế cơ khi căng quá mức.
+N Phản xạ đóng hàm và há hàm | Đóng hàm (căng cơ): thoi cơ, đơn synap, giữ tư thế nghỉ. // Há hàm (cảm thụ đau): thụ thể nha chu, đa synap, bảo vệ răng.
+N Tỉ lệ sợi cơ/neuron | Thấp (chân bướm ngoài): điều chỉnh tinh tế. // Cao (cơ cắn): lực lớn, thô.
+N Thân não và vỏ não | Thân não: chỉ huy (CPG). // Vỏ não: quyết định chính, đánh giá thông tin.
+T Các thụ thể của hệ thống nhai | Cơ: thoi cơ, Golgi. Răng: thụ thể nha chu (áp lực, hướng lực, đau; rất nhạy). Khớp: Ruffini, Pacini, đầu tự do. Niêm mạc: nóng lạnh, xúc giác, đau.
+T Đường điều hòa 6 thành phần | Thụ thể → cảm giác dây V (hạch Gasser; thoi cơ ở nhân trung não V) → thân não (CPG) → vỏ não → ly tâm (nhân vận động V) → cơ hàm.
+T Tác hại co đẳng trường kéo dài | Cản trở máu lưu thông, ứ sản phẩm chuyển hóa → mỏi, đau, co thắt (siết, nghiến răng).
+T Khi há miệng có đủ 3 kiểu co | Cơ hạ hàm: đẳng trương; cơ nâng: ly tâm; cơ cổ: đẳng trường.
+T Ức chế đối vận | Khi một nhóm cơ co, nhóm đối vận được ức chế → vận động trơn tru.
+T Engram tránh né | Cản trở cắn khớp kích thích thụ thể nha chu → hàm né điểm chạm; lặp lại thành engram mới; lâu dài cơ làm việc lệch → mỏi, đau.
+T Khả năng thích nghi | Có giới hạn, khác nhau theo người, tuổi, stress; chỉ can thiệp khi có mất bù hoặc khi phục hình lớn.

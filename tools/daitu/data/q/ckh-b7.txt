@@ -1,0 +1,725 @@
+@cb
+? Đơn vị vận động gồm:
++ Một neuron vận động và các sợi cơ do nó chi phối
+- Một sợi cơ và nhiều neuron
+- Một cơ và một dây thần kinh
+- Một thụ thể và một neuron cảm giác
+= Thành phần cơ bản của hệ thần kinh – cơ.
+? Một cơ có bao nhiêu đơn vị vận động?
++ Hàng trăm đến hàng nghìn
+- Chỉ một
+- Khoảng 5
+- Hàng triệu
+= Cơ gồm nhiều đơn vị vận động.
+? Thân neuron vận động của cơ hàm nằm ở:
++ Nhân vận động dây V thuộc thân não
+- Tủy sống cổ
+- Hạch Gasser
+- Nhân trung não dây V
+= Nhân vận động V ở thân não.
+? Chất dẫn truyền ở tấm tận cùng vận động là:
++ Acetylcholine
+- Adrenalin
+- Serotonin
+- Dopamin
+= Acetylcholine gây khử cực sợi cơ.
+? Cơ có tỉ lệ sợi cơ/neuron thấp, điều chỉnh tinh tế là:
++ Cơ chân bướm ngoài
+- Cơ cắn
+- Cơ thái dương
+- Cơ nhị thân
+= Tỉ lệ thấp → kiểm soát tinh tế.
+? Cơ có tỉ lệ sợi cơ/neuron cao, tạo lực lớn là:
++ Cơ cắn
+- Cơ chân bướm ngoài
+- Cơ lưỡi
+- Cơ vòng môi
+= Tỉ lệ cao → chức năng thô, lực lớn.
+? Ba chức năng của cơ là:
++ Tạo vận động, duy trì tư thế, góp phần làm vững ổn khớp
+- Tạo máu, dự trữ mỡ, bài tiết
+- Cảm giác, tiêu hóa, hô hấp
+- Tiết nước bọt, nuốt, nói
+= Ba chức năng của cơ.
+? Co cơ đẳng trương là:
++ Cơ ngắn lại dưới một tải hằng định
+- Cơ không đổi chiều dài, trương lực tăng
+- Cơ bị kéo dài khi vẫn co
+- Cơ không co
+= Isotonic.
+? Co cơ đẳng trường (đẳng cự) là:
++ Cơ co chống lại lực, không đổi chiều dài, trương lực tăng
+- Cơ ngắn lại
+- Cơ bị kéo dài
+- Cơ nghỉ hoàn toàn
+= Isometric.
+? Co cơ ly tâm là:
++ Cơ bị kéo dài trong khi vẫn co, do lực bên ngoài lớn hơn lực cơ
+- Cơ ngắn lại tối đa
+- Cơ không đổi chiều dài
+- Cơ hoàn toàn nghỉ
+= Eccentric.
+? Ví dụ co đẳng trương ở hệ thống nhai:
++ Cơ cắn co nâng hàm, răng cắn xuyên qua viên thức ăn
+- Siết chặt răng
+- Cơ nâng khi há miệng
+- Giữ vật cứng giữa răng
+= Cơ ngắn lại khi cắn xuyên.
+? Ví dụ co đẳng trường ở hệ thống nhai:
++ Siết chặt răng
+- Cắn xuyên qua thức ăn mềm
+- Cơ nâng khi há
+- Hạ hàm
+= Siết răng: cơ không đổi dài.
+? Ví dụ co ly tâm ở hệ thống nhai:
++ Cơ nâng hàm khi há, kìm hãm để hàm hạ êm
+- Siết răng
+- Cắn xuyên thức ăn
+- Cơ hạ hàm khi há
+= Cơ nâng làm "phanh".
+? So với các kiểu co khác, co ly tâm:
++ Huy động ít sợi cơ hơn và tiêu thụ ít oxy hơn
+- Tiêu thụ nhiều oxy nhất
+- Không tiêu thụ oxy
+- Huy động nhiều sợi cơ nhất
+= Co ly tâm hiệu quả năng lượng.
+? Khi há miệng, cơ hạ hàm co kiểu:
++ Đẳng trương
+- Đẳng trường
+- Ly tâm
+- Không co
+= Hạ hàm ngắn lại.
+? Khi há miệng, cơ cổ giữ tư thế đầu co kiểu:
++ Đẳng trường
+- Đẳng trương
+- Ly tâm
+- Không co
+= Cơ cổ giữ đầu.
+? Co đẳng trường kéo dài gây hậu quả:
++ Cản trở máu lưu thông, ứ sản phẩm chuyển hóa, mỏi – đau – co thắt
+- Tăng lưu lượng máu
+- Không ảnh hưởng
+- Làm cơ dài ra
+= Siết, nghiến kéo dài gây đau cơ.
+? Thông tin cảm giác của hệ thống nhai chủ yếu truyền qua dây thần kinh:
++ Dây V (sinh ba)
+- Dây VII
+- Dây IX
+- Dây XII
+= Dây V cảm giác.
+? Thoi cơ là thụ thể báo:
++ Chiều dài sợi cơ và tốc độ thay đổi
+- Sức căng của gân
+- Nhiệt độ
+- Áp lực lên răng
+= Thoi cơ = chiều dài.
+? Cơ quan gân Golgi nằm ở và báo:
++ Chỗ nối cơ – gân, báo sức căng của gân
+- Dây chằng nha chu, báo áp lực
+- Niêm mạc, báo nóng lạnh
+- Khớp, báo vị trí
+= Golgi = sức căng.
+? Vai trò bảo vệ của cơ quan gân Golgi là:
++ Ức chế cơ khi căng quá mức
+- Kích thích cơ co mạnh hơn
+- Báo nhiệt độ
+- Tiết dịch
+= Golgi ức chế khi căng quá.
+? Thụ thể nha chu nằm ở:
++ Dây chằng nha chu
+- Tủy răng
+- Men răng
+- Đĩa khớp trung tâm
+= Thụ thể nha chu báo áp lực, hướng lực, đau.
+? Thụ thể nha chu có đặc điểm:
++ Rất nhạy, phân biệt được vật rất mỏng đặt giữa răng
+- Không nhạy
+- Chỉ báo nhiệt độ
+- Chỉ có ở răng sữa
+= Cảm nhận vật dày vài chục micromet.
+? Thụ thể ở khớp thái dương hàm gồm:
++ Tiểu thể Ruffini, Pacini và đầu thần kinh tự do
+- Thoi cơ
+- Cơ quan gân Golgi
+- Thụ thể nha chu
+= Khớp báo áp lực, vị trí, đau.
+? Thụ thể khớp TDH cung cấp thông tin:
++ Áp lực, vận động và vị trí hàm dưới (cảm giác bản thể), đau
+- Vị giác
+- Thính giác
+- Nhiệt độ thức ăn
+= Cảm giác bản thể.
+? Vùng nào của khớp không có thụ cảm đau?
++ Trung tâm đĩa khớp
+- Mô sau đĩa
+- Bao khớp
+- Dây chằng đĩa
+= Trung tâm đĩa không có thần kinh.
+? Đường điều hòa hoạt động cơ có bao nhiêu thành phần?
++ 6
+- 3
+- 4
+- 10
+= Thụ thể, cảm giác V, thân não, vỏ não, ly tâm, cơ.
+? Thân neuron hướng tâm thứ nhất (đa số) của dây V nằm ở:
++ Hạch Gasser
+- Nhân vận động V
+- Vỏ não
+- Tủy sống
+= Hạch Gasser.
+? Thân neuron cảm giác của thoi cơ nằm ở:
++ Nhân trung não dây V
+- Hạch Gasser
+- Nhân vận động V
+- Đồi thị
+= Ngoại lệ: thoi cơ ở nhân trung não V.
+? Neuron hướng tâm thứ 1 synap với neuron thứ 2 ở:
++ Nhân cảm giác dây V (thân não)
+- Vỏ não
+- Tủy sống thắt lưng
+- Tiểu não
+= Nhân cảm giác V.
+? Vai trò của thân não trong điều hòa hoạt động cơ là:
++ Chỉ huy, chứa bộ phát nhịp trung ương (CPG)
+- Quyết định chính
+- Nhận kích thích ngoại vi
+- Co cơ
+= Thân não chỉ huy.
+? Vai trò của vỏ não trong điều hòa hoạt động cơ là:
++ Quyết định chính, giải thích và đánh giá thông tin
+- Nhận kích thích trực tiếp
+- Co cơ trực tiếp
+- Chỉ chứa CPG
+= Vỏ não quyết định.
+? CPG là viết tắt của:
++ Central Pattern Generator – bộ phát nhịp trung ương
+- Central Pain Generator
+- Cortical Pattern Gate
+- Cranial Peripheral Gland
+= Bộ phát nhịp.
+? CPG kiểm soát các hoạt động:
++ Theo nhịp như thở, nhai, đi
+- Chỉ phát âm
+- Chỉ tiết nước bọt
+- Chỉ cảm giác đau
+= Hoạt động nhịp nhàng.
+? CPG nhai nằm ở:
++ Cầu não (thể lưới)
+- Vỏ não trán
+- Tủy sống
+- Hạch Gasser
+= Cầu não.
+? Đặc điểm của CPG:
++ Chịu chi phối vỏ não nhưng có thể hoạt động độc lập
+- Hoàn toàn phụ thuộc vỏ não
+- Không chịu ảnh hưởng ngoại vi
+- Chỉ hoạt động khi thức
+= CPG bán độc lập.
+? CPG được hoạt hóa từ:
++ Vỏ não và thông tin cảm giác ngoại vi
+- Chỉ từ tủy sống
+- Chỉ từ hormone
+- Chỉ từ thính giác
+= Hai nguồn hoạt hóa.
+? Phản xạ là:
++ Đáp ứng từ một kích thích qua cung phản xạ hướng tâm – ly tâm
+- Hoạt động có ý thức hoàn toàn
+- Hoạt động không cần thần kinh
+- Chỉ có ở cơ trơn
+= Định nghĩa phản xạ.
+? Phản xạ đóng hàm còn gọi là:
++ Phản xạ căng cơ (myotatic)
+- Phản xạ cảm thụ đau
+- Phản xạ nhai
+- Phản xạ nuốt
+= Myotatic.
+? Kích thích của phản xạ đóng hàm là:
++ Cơ nâng hàm bị kéo dãn đột ngột
+- Cắn phải vật cứng
+- Thức ăn trong miệng
+- Nước bọt
+= Kéo dãn đột ngột cơ nâng.
+? Thụ thể khởi phát phản xạ đóng hàm là:
++ Thoi cơ
+- Thụ thể nha chu
+- Cơ quan Golgi
+- Thụ thể niêm mạc
+= Thoi cơ.
+? Phản xạ đóng hàm có số synap:
++ Đơn synap
+- Đa synap
+- Không có synap
+- Ba synap cố định
+= Thoi cơ → nhân vận động V trực tiếp.
+? Ý nghĩa của phản xạ đóng hàm là:
++ Giữ vị trí nghỉ chống trọng lực và bảo vệ cơ không bị duỗi quá mức
+- Bảo vệ răng khi cắn vật cứng
+- Tạo nhịp nhai
+- Nuốt
+= Duy trì tư thế nghỉ.
+? Phản xạ há hàm còn gọi là:
++ Phản xạ cảm thụ đau (nociceptive)
+- Phản xạ căng cơ
+- Phản xạ nhai
+- Phản xạ Golgi
+= Nociceptive.
+? Kích thích của phản xạ há hàm là:
++ Cắn phải vật cứng đột ngột
+- Kéo dãn cơ nâng
+- Thức ăn mềm
+- Âm thanh lớn
+= Kích thích đau ở răng.
+? Phản xạ há hàm có số synap:
++ Đa synap (qua neuron trung gian)
+- Đơn synap
+- Không có synap
+- Một synap trực tiếp vỏ não
+= Qua neuron trung gian.
+? Đáp ứng của phản xạ há hàm là:
++ Co cơ hạ hàm, ức chế cơ nâng
+- Co cơ nâng
+- Ức chế cơ hạ
+- Không đáp ứng
+= Hạ hàm để bảo vệ.
+? Ý nghĩa của phản xạ há hàm là:
++ Bảo vệ răng và mô nâng đỡ
+- Giữ vị trí nghỉ
+- Phát âm
+- Tạo nhịp thở
+= Bảo vệ.
+? Phản xạ nhai do cấu trúc nào điều khiển?
++ CPG nhai
+- Thoi cơ đơn thuần
+- Cơ quan Golgi
+- Hạch Gasser
+= Nhai tự động do CPG.
+? Phản xạ đóng hàm và há hàm:
++ Độc lập với vỏ não
+- Hoàn toàn do vỏ não
+- Do CPG nhai
+- Không có thật
+= Phản xạ cấp thấp.
+? Ức chế đối vận (reciprocal inhibition) là:
++ Khi một nhóm cơ co, nhóm đối vận được ức chế tương ứng
+- Hai nhóm cơ cùng co tối đa
+- Cơ bị liệt
+- Thụ thể bị ức chế
+= Giúp vận động trơn tru.
+? Engram là:
++ Kiểu phối hợp hoạt động cơ không ý thức, như chương trình trong não
+- Một loại thụ thể
+- Một dây thần kinh
+- Một loại co cơ
+= Bộ nhớ vận động.
+? Nhai là quá trình:
++ Học được, ghi nhớ ở vỏ não rồi tái lập tự động
+- Bẩm sinh hoàn toàn không đổi
+- Ngẫu nhiên
+- Chỉ do răng quyết định
+= Nhai học được.
+? Khi khớp cắn thay đổi, engram:
++ Mới được hình thành để thích nghi
+- Không thay đổi
+- Biến mất vĩnh viễn
+- Chỉ thay đổi ở trẻ em
+= Engram thích nghi.
+? Thích nghi (adaptation) là:
++ Cơ chế bù trừ cho phép vẫn thực hiện chức năng dù cấu trúc không lý tưởng
+- Khi vượt quá khả năng bù
+- Bệnh lý khớp
+- Mất chức năng
+= Định nghĩa thích nghi.
+? Mất bù (decompensation) xảy ra khi:
++ Vượt quá khả năng thích nghi
+- Có thích nghi tốt
+- Khớp cắn lý tưởng
+- Không có stress
+= Mất bù → triệu chứng.
+? Biểu hiện mất bù ở hệ thống nhai gồm:
++ Đau cơ, thay đổi khớp, mòn răng, lung lay răng
+- Nhai tốt hơn
+- Tăng tiết nước bọt
+- Không có triệu chứng
+= Mất bù gây triệu chứng.
+? Khả năng thích nghi thay đổi theo:
++ Từng người, tuổi, stress cảm xúc
+- Chỉ nhóm máu
+- Chỉ màu răng
+- Không thay đổi
+= Khả năng thích nghi có giới hạn.
+? Ví dụ thích nghi ở hệ thống nhai:
++ Có cản trở khớp cắn nhưng hàm né tránh, vẫn nhai được
+- Đau cơ cắn dữ dội
+- Trật đĩa khớp
+- Răng gãy
+= Thích nghi giữ chức năng.
+? Nguyên tắc can thiệp theo khái niệm thích nghi – mất bù là:
++ Chỉ can thiệp khi có dấu hiệu mất bù hoặc khi làm phục hình lớn
+- Mọi bất thường đều phải điều trị
+- Không bao giờ điều trị
+- Chỉ điều trị trẻ em
+= Không điều trị khi đang thích nghi tốt.
+@vd
+? Bệnh nhân cắn phải hạt sạn khi ăn, hàm mở ra ngay lập tức. Phản xạ xảy ra là:
++ Phản xạ há hàm (cảm thụ đau)
+- Phản xạ đóng hàm
+- Phản xạ nhai
+- Phản xạ nuốt
+= Bảo vệ răng.
+? Khi bác sĩ gõ nhẹ xuống cằm, cơ cắn co làm hàm đóng lại. Phản xạ được khảo sát là:
++ Phản xạ đóng hàm (căng cơ)
+- Phản xạ há hàm
+- Phản xạ nhai
+- Phản xạ Golgi
+= Gõ cằm kéo dãn cơ nâng đột ngột.
+? Bệnh nhân siết răng cả đêm, sáng dậy mỏi cơ cắn. Giải thích sinh lý:
++ Co đẳng trường kéo dài gây thiếu máu, ứ sản phẩm chuyển hóa trong cơ
+- Co ly tâm quá mức
+- Co đẳng trương khi nhai
+- Do thoi cơ bị tổn thương
+= Siết răng: đẳng trường.
+? Bệnh nhân mới bọc mão cao 50 µm, cảm nhận ngay "cộm". Thụ thể giúp phát hiện là:
++ Thụ thể nha chu
+- Thoi cơ
+- Cơ quan gân Golgi
+- Thụ thể khớp
+= Thụ thể nha chu rất nhạy.
+? Sau khi được gây tê răng, bệnh nhân cắn mạnh hơn bình thường khi nhai thử. Giải thích:
++ Mất phản hồi từ thụ thể nha chu nên không điều chỉnh, giới hạn lực
+- Cơ mạnh hơn do thuốc tê
+- Thoi cơ bị kích thích
+- Do khớp
+= Phản hồi nha chu giới hạn lực.
+? Khi há miệng chậm rãi, cơ nâng hàm "phanh" chuyển động. Kiểu co là:
++ Ly tâm
+- Đẳng trương
+- Đẳng trường
+- Không co
+= Cơ nâng bị kéo dài khi co.
+? Bệnh nhân có tiếp xúc sớm, khám thấy hàm "né" khi đóng, cơ thái dương mỏi. Cơ chế:
++ Phản xạ từ thụ thể nha chu làm hàm né điểm chạm, lặp lại thành engram tránh né
+- Thoi cơ bị liệt
+- Golgi ức chế hoàn toàn cơ
+- Không liên quan thần kinh
+= Engram tránh né.
+? Hai bệnh nhân có cùng tiếp xúc sớm; người A đang căng thẳng công việc thì đau cơ, người B không. Giải thích:
++ Stress làm giảm khả năng thích nghi, A mất bù
+- B có khớp cắn khác hoàn toàn
+- A không có thụ thể
+- Do nhóm máu
+= Thích nghi phụ thuộc stress.
+? Bệnh nhân giữ một hạt điều cứng giữa răng mà không cắn vỡ. Cơ cắn co kiểu:
++ Đẳng trường
+- Đẳng trương
+- Ly tâm
+- Không co
+= Không đổi chiều dài.
+? Bệnh nhân cắn vỡ quả nho dễ dàng. Cơ cắn co kiểu:
++ Đẳng trương
+- Đẳng trường
+- Ly tâm
+- Không co
+= Cơ ngắn lại.
+? Khi bệnh nhân ngồi đọc sách, hàm treo ở vị trí nghỉ không bị trọng lực kéo xuống. Cơ chế duy trì:
++ Phản xạ căng cơ (myotatic) qua thoi cơ duy trì trương lực cơ nâng
+- Cơ hạ hàm co
+- Dây chằng giữ hàm
+- Răng chạm nhau
+= Phản xạ đóng hàm giữ tư thế nghỉ.
+? Bệnh nhân rối loạn chức năng thân não (tổn thương cầu não) có thể bị rối loạn:
++ Nhịp nhai tự động (CPG nhai)
+- Cảm giác răng ngoại vi
+- Tiết nước bọt hoàn toàn
+- Thính giác
+= CPG nhai ở cầu não.
+? Một người vừa nói chuyện vừa nhai mà không phải chú ý. Điều này nhờ:
++ CPG và engram nhai hoạt động tự động
+- Vỏ não tập trung hoàn toàn vào nhai
+- Thoi cơ đơn thuần
+- Phản xạ há hàm
+= Nhai tự động.
+? Bệnh nhân làm phục hình toàn hàm mới, ban đầu nhai vụng, sau vài tuần nhai tốt. Giải thích:
++ Hình thành engram mới thích nghi với khớp cắn mới
+- Phục hình tự mòn
+- Răng thật mọc lại
+- Khớp tự thay đổi hoàn toàn
+= Học vận động mới.
+? Khi mài chỉnh khớp cắn, bác sĩ nhận thấy cơ thái dương giảm đau sau vài ngày. Giải thích thần kinh – cơ:
++ Loại bỏ kích thích từ thụ thể nha chu, cơ hoạt động lại cân bằng
+- Mài làm cơ ngắn lại
+- Mài làm tổn thương thần kinh V
+- Không liên quan
+= Giảm phản hồi bất thường.
+? Bệnh nhân bị đau răng cấp, khi khám thấy hạn chế há và co cứng cơ. Cơ chế:
++ Đau kích thích phản xạ bảo vệ, cơ co cứng (co bảo vệ) hạn chế vận động
+- Trật khớp
+- Gãy xương
+- Liệt dây VII
+= Co bảo vệ.
+? Bệnh nhân bị tổn thương hạch Gasser. Cảm giác nào ở răng bị mất?
++ Cảm giác áp lực và đau từ răng, nha chu (trừ thông tin thoi cơ)
+- Cảm giác từ thoi cơ
+- Vận động cơ nhai
+- Vị giác
+= Hạch Gasser chứa thân neuron cảm giác V (trừ thoi cơ).
+? Khi há miệng thật nhanh, cơ nâng bị kéo dãn đột ngột và có thể phản xạ co lại. Phản xạ là:
++ Phản xạ căng cơ
+- Phản xạ cảm thụ đau
+- Phản xạ nuốt
+- Phản xạ nhai
+= Kéo dãn đột ngột → co.
+? Bác sĩ dùng giấy cắn rất mỏng (~8 µm) để kiểm tra tiếp xúc; bệnh nhân vẫn cảm nhận được. Điều này minh chứng:
++ Độ nhạy cao của thụ thể nha chu
+- Thoi cơ rất nhạy
+- Golgi nhạy với giấy
+- Thụ thể khớp nhạy
+= Nha chu phân biệt vật rất mỏng.
+? Một bệnh nhân mất toàn bộ răng, đeo hàm giả. So với người có răng, khả năng kiểm soát lực cắn:
++ Kém hơn vì mất thụ thể nha chu, chỉ còn thụ thể niêm mạc, cơ, khớp
+- Tốt hơn
+- Như nhau
+- Không kiểm soát được hoàn toàn
+= Mất nha chu giảm phản hồi.
+? Bệnh nhân bị đau cơ cắn mạn tính khi nhai, nhưng khám không thấy bất thường khớp cắn. Yếu tố cần tìm thêm:
++ Stress, cận chức năng (siết, nghiến), giảm khả năng thích nghi
+- Màu răng
+- Số răng sâu
+- Độ cong Spee
+= Mất bù có nhiều yếu tố.
+? Bệnh nhân có một răng lung lay và đau; khi nhai cơ hoạt động giảm ở bên đó. Cơ chế:
++ Phản hồi đau từ thụ thể nha chu ức chế cơ nâng bên đó
+- Cơ teo do lười
+- Thoi cơ hoạt hóa cơ nâng
+- Không liên quan
+= Phản xạ bảo vệ.
+? Khi bệnh nhân cắn chặt một miếng bông giữa răng cối và tăng lực dần, đến một mức cơ tự giảm lực. Cơ chế có thể liên quan:
++ Cơ quan gân Golgi và thụ thể nha chu ức chế khi căng/áp lực quá mức
+- Thoi cơ kích thích tăng lực
+- Không có cơ chế
+- Do khớp bị trật
+= Bảo vệ khỏi quá tải.
+? Sinh viên thấy bệnh nhân há nhẹ khi nhai miếng cơm có sạn rồi tiếp tục nhai thận trọng. Giải thích:
++ Phản xạ há hàm rồi vỏ não điều chỉnh kiểu nhai để tránh
+- Chỉ có CPG
+- Không liên quan thần kinh
+- Phản xạ đóng hàm
+= Phối hợp phản xạ và vỏ não.
+? Bệnh nhân có mão răng cao, sau vài tháng hết cảm giác cộm nhưng cơ thái dương vẫn đau. Giải thích:
++ Hàm đã thích nghi bằng cách né (engram mới) nhưng cơ làm việc lệch, bắt đầu mất bù
+- Mão đã tự mòn hết
+- Do thoi cơ hỏng
+- Không liên quan mão
+= Thích nghi có giá phải trả.
+? Bệnh nhân sợ hãi, căng thẳng khi khám răng, cơ nhai co cứng, khó hướng dẫn hàm. Liên hệ:
++ Vỏ não và hệ thần kinh trung ương (cảm xúc) ảnh hưởng hoạt động cơ
+- Không liên quan cảm xúc
+- Do thoi cơ hỏng
+- Do khớp trật
+= Trung ương điều chỉnh trương lực.
+? Bệnh nhân siết răng, bác sĩ khuyên nhai kẹo cao su nhẹ nhàng thay vì siết. Lý do sinh lý:
++ Co – duỗi luân phiên giúp máu lưu thông, khác với co đẳng trường kéo dài
+- Kẹo cao su tăng siết
+- Không khác biệt
+- Để tăng lực cắn
+= Co nhịp nhàng ít gây hại hơn.
+? Bệnh nhân bị tổn thương nhân vận động dây V một bên. Biểu hiện:
++ Liệt cơ nhai bên đó, hàm lệch về bên liệt khi há
+- Mất cảm giác răng
+- Liệt mặt
+- Mất vị giác
+= Nhân vận động V chi phối cơ nhai.
+? Một trẻ học nhai thức ăn rắn dần dần qua thời gian. Đây là ví dụ:
++ Hình thành engram nhai qua học tập
+- Phản xạ bẩm sinh không đổi
+- Phản xạ há hàm
+- Phản xạ căng cơ
+= Nhai là học được.
+? Bệnh nhân có tiếp xúc sớm nhưng không triệu chứng nhiều năm. Theo khái niệm thích nghi, xử trí:
++ Theo dõi, không can thiệp nếu không có mất bù hay nhu cầu phục hình lớn
+- Mài ngay
+- Nhổ răng
+- Bọc mão toàn hàm
+= Không điều trị khi thích nghi tốt.
+? Bệnh nhân được tiêm botulinum vào cơ cắn để giảm siết răng. Cơ chế liên quan đến tấm tận cùng vận động:
++ Ức chế giải phóng acetylcholine, giảm co cơ
+- Tăng acetylcholine
+- Kích thích thoi cơ
+- Phá hủy hạch Gasser
+= Liên quan synap thần kinh – cơ.
+? Khi đo điện cơ, cơ chân bướm ngoài có nhiều đơn vị vận động nhỏ. Ý nghĩa chức năng:
++ Cho phép điều chỉnh vị trí hàm tinh tế, đặc biệt theo chiều ngang
+- Tạo lực nghiền lớn
+- Không có ý nghĩa
+- Giúp nuốt
+= Tỉ lệ thấp → tinh tế.
+? Một bệnh nhân bị viêm khớp TDH, khi vận động đau, cơ quanh khớp co cứng. Thụ thể khởi phát đau là:
++ Đầu thần kinh tự do ở bao khớp, mô sau đĩa
+- Trung tâm đĩa khớp
+- Men răng
+- Cơ quan Golgi ở răng
+= Thụ cảm đau ở khớp.
+@nc
+? Phân tích vì sao phản xạ đóng hàm đơn synap còn phản xạ há hàm đa synap, và ý nghĩa:
++ Đóng hàm cần nhanh, đơn giản để giữ tư thế; há hàm cần phối hợp co nhóm hạ và ức chế nhóm nâng qua neuron trung gian
+- Không có khác biệt
+- Há hàm đơn synap nhanh hơn
+- Đóng hàm cần vỏ não
+= Cấu trúc cung phản xạ phù hợp chức năng.
+? Vì sao một tiếp xúc sớm rất nhỏ cũng có thể gây thay đổi hoạt động cơ đáng kể?
++ Thụ thể nha chu cực nhạy, phản hồi lên trung ương làm thay đổi đường đóng hàm và hoạt động cơ
+- Vì cơ rất yếu
+- Vì khớp không có thụ thể
+- Vì răng không chịu lực
+= Vòng phản hồi nhạy.
+? Phân tích mối liên quan giữa stress và đau cơ nhai theo mô hình thích nghi – mất bù:
++ Stress tăng hoạt động cơ (siết, nghiến) và giảm khả năng thích nghi, đẩy hệ thống qua ngưỡng mất bù
+- Stress làm cơ thư giãn
+- Stress không ảnh hưởng hệ thống nhai
+- Stress chỉ ảnh hưởng răng
+= Yếu tố tâm lý quan trọng.
+? Vì sao người mang hàm giả toàn bộ thường dễ làm gãy, mòn hàm giả hoặc gây đau niêm mạc khi cắn mạnh?
++ Thiếu phản hồi nha chu, kiểm soát lực kém, lực tập trung lên niêm mạc
+- Vì cơ yếu hơn
+- Vì hàm giả không chịu lực
+- Vì không có khớp
+= Mất thụ thể nha chu.
+? Giải thích vai trò của co ly tâm trong việc bảo vệ khớp khi há miệng:
++ Cơ nâng kìm hãm làm hàm hạ êm, tránh lồi cầu bị kéo đột ngột, giảm tải dây chằng
+- Co ly tâm làm hàm hạ nhanh hơn
+- Co ly tâm không liên quan khớp
+- Co ly tâm gây trật khớp
+= Kiểm soát vận động.
+? Vì sao CPG có thể hoạt động độc lập vỏ não là lợi thế?
++ Giúp nhai, thở diễn ra tự động, giải phóng vỏ não cho hoạt động khác; vẫn điều chỉnh được khi cần
+- Vì vỏ não không liên quan
+- Vì CPG không cần thụ thể
+- Không có lợi thế
+= Tự động hóa hiệu quả.
+? Phân tích tại sao mài chỉnh sai (tạo tiếp xúc mới bất lợi) có thể làm triệu chứng nặng hơn:
++ Tạo kích thích mới cho thụ thể nha chu, buộc hình thành engram tránh né mới, tăng tải cơ
+- Mài luôn có lợi
+- Thụ thể không phản ứng với tiếp xúc mới
+- Không ảnh hưởng cơ
+= Can thiệp sai làm nặng thêm.
+? Vì sao co đẳng trường kéo dài gây đau còn nhai (đẳng trương xen kẽ) thì không?
++ Co đẳng trường liên tục ép mạch máu, thiếu oxy, ứ acid lactic; nhai có pha duỗi cho máu lưu thông
+- Nhai tiêu thụ ít năng lượng hơn tuyệt đối
+- Đẳng trường không tiêu thụ oxy
+- Không có khác biệt
+= Tuần hoàn trong cơ.
+? Giải thích tại sao bệnh nhân có ngưỡng thích nghi thấp cần thiết kế khớp cắn "chuẩn" hơn khi làm phục hình:
++ Họ dễ mất bù với kích thích nhỏ, nên cần tiếp xúc đều, không cản trở để giảm tải thích nghi
+- Vì họ có lực cắn mạnh nhất
+- Vì họ không có thụ thể
+- Không cần khác biệt
+= Cá thể hóa theo khả năng thích nghi.
+? Phân tích vai trò của ức chế đối vận trong vận động sang bên:
++ Khi cơ bên KLV kéo, các cơ đối vận được ức chế phù hợp để vận động trơn tru, tránh co cứng đồng thời
+- Mọi cơ co tối đa cùng lúc
+- Không có ức chế
+- Chỉ cơ hạ hàm hoạt động
+= Phối hợp đối vận.
+? Một bệnh nhân bị đau cơ do co bảo vệ (protective co-contraction) sau chấn thương. Vì sao không nên ép há miệng mạnh ngay?
++ Co bảo vệ là đáp ứng của TKTW để tránh tổn thương; ép mạnh tăng đau và kéo dài vòng đau – co cơ
+- Vì cơ đã liệt
+- Vì khớp không vận động
+- Không có lý do
+= Tôn trọng cơ chế bảo vệ.
+? Vì sao thụ thể khớp (Ruffini, Pacini) quan trọng trong định vị hàm dưới khi nhắm mắt?
++ Cung cấp cảm giác bản thể về vị trí, vận động lồi cầu để hàm về đúng vị trí mà không cần nhìn
+- Vì khớp có vị giác
+- Vì thị giác không liên quan
+- Không quan trọng
+= Cảm giác bản thể.
+? Phân tích hệ quả nếu bệnh nhân mất cảm giác thoi cơ (rất hiếm):
++ Mất phản xạ đóng hàm, khó giữ tư thế nghỉ, hàm dễ trễ xuống, kiểm soát vận động kém
+- Mất cảm giác răng
+- Mất vị giác
+- Tăng lực cắn có kiểm soát
+= Thoi cơ duy trì tư thế.
+? Vì sao vỏ não có vai trò "quyết định chính" còn thân não "chỉ huy"?
++ Vỏ não tích hợp, đánh giá thông tin và chọn kiểu vận động; thân não (CPG) tổ chức chi tiết nhịp vận động
+- Vỏ não co cơ trực tiếp
+- Thân não không liên quan
+- Hai vai trò như nhau
+= Phân cấp điều khiển.
+? Một bệnh nhân bị trầm cảm, đau cơ nhai lan tỏa, không có cản trở khớp cắn. Hướng tiếp cận:
++ Điều trị đa yếu tố, phối hợp chuyên khoa tâm thần, tránh can thiệp khớp cắn không cần thiết
+- Mài chỉnh toàn bộ
+- Nhổ răng
+- Phục hình toàn hàm
+= Yếu tố trung ương.
+? Vì sao bệnh nhân làm phục hình lớn cần kiểm tra khớp cắn lại sau vài tuần?
++ Engram và cơ thích nghi dần, có thể bộc lộ tiếp xúc bất lợi mới hoặc dấu hiệu mất bù
+- Vì phục hình tự mòn hết
+- Không cần kiểm tra
+- Vì răng mọc dài ra
+= Theo dõi thích nghi.
+? Phân tích lý do tỉ lệ sợi cơ/neuron cao ở cơ cắn phù hợp chức năng:
++ Mỗi xung huy động nhiều sợi, tạo lực lớn cần cho nghiền, độ tinh tế không cao
+- Để điều chỉnh tinh tế
+- Để cảm giác
+- Không có ý nghĩa
+= Lực > tinh tế.
+? Vì sao người bị đau răng mạn tính có thể phát triển đau cơ nhai?
++ Engram tránh né lâu dài làm cơ làm việc lệch, kèm co bảo vệ, dẫn đến mất bù ở cơ
+- Vì vi khuẩn lan vào cơ
+- Vì răng đau làm cơ teo
+- Không có liên quan
+= Đau răng ảnh hưởng cơ qua vòng phản hồi.
+? Phân tích ưu điểm của việc có nhiều loại thụ thể (nha chu, khớp, cơ, niêm mạc) trong hệ thống nhai:
++ Phản hồi đa nguồn giúp điều khiển chính xác, bảo vệ đa lớp và bù trừ khi một nguồn mất
+- Gây nhiễu thông tin
+- Không có ưu điểm
+- Chỉ để cảm giác đau
+= Dư thừa có lợi.
+? Vì sao co ly tâm của cơ nâng khi há lại tiêu thụ ít oxy nhưng có thể gây đau cơ sau tập luyện lạ?
++ Co ly tâm ít đơn vị vận động nhưng mỗi sợi chịu sức căng lớn, dễ vi tổn thương khi chưa quen
+- Vì co ly tâm tiêu thụ nhiều oxy
+- Không gây đau
+- Vì co ly tâm là đẳng trường
+= Đặc điểm sinh lý co ly tâm.
+? Bệnh nhân có ngưỡng đau thấp và lo âu cao, sau trám răng than cộm dù kiểm tra không thấy cao. Giải thích:
++ Yếu tố trung ương làm tăng nhận cảm (tăng nhạy cảm), cần đánh giá toàn diện trước khi mài
+- Miếng trám chắc chắn cao
+- Thụ thể nha chu hỏng
+- Không cần quan tâm
+= Cảm nhận chịu ảnh hưởng trung ương.
+? Một sinh viên cho rằng phản xạ há hàm là bất lợi vì làm rơi thức ăn. Phản biện:
++ Phản xạ ưu tiên bảo vệ răng và mô nâng đỡ khỏi lực bất ngờ có thể gây gãy, tổn thương
+- Đúng, phản xạ bất lợi
+- Phản xạ không tồn tại
+- Phản xạ chỉ để nuốt
+= Ý nghĩa bảo vệ.
+? Vì sao trong khám chức năng, đánh giá hoạt động cơ hai bên (sờ, điện cơ) giúp phát hiện cản trở khớp cắn?
++ Cản trở tạo phản hồi bất đối xứng, cơ hoạt động không cân bằng giữa hai bên
+- Vì cản trở không liên quan cơ
+- Vì cơ luôn cân bằng
+- Vì chỉ có một bên cơ
+= Bất đối xứng cơ gợi ý cản trở.
+@vd
+? Bệnh nhân há miệng khám lâu, cơ hạ hàm co và cơ nâng duỗi ra. Khi bác sĩ bảo ngậm lại, cơ nâng chuyển từ co ly tâm sang:
++ Co đẳng trương
+- Co đẳng trường
+- Không co
+- Co ly tâm mạnh hơn
+= Ngậm: cơ nâng ngắn lại.
+? Bệnh nhân bị tê lưỡi, môi sau gây tê, cắn phải má khi nhai. Giải thích:
++ Mất phản hồi cảm giác từ niêm mạc làm hệ thần kinh không điều chỉnh vị trí mô mềm
+- Cơ cắn mạnh hơn
+- Do khớp
+- Do thoi cơ
+= Phản hồi niêm mạc bảo vệ mô mềm.
+? Một người lần đầu nhai thức ăn rất dai, cơ mỏi nhanh; sau nhiều lần ăn thì quen. Giải thích:
++ Cơ và engram thích nghi với tải mới
+- Thức ăn mềm đi
+- Răng mọc thêm
+- Khớp thay đổi hoàn toàn
+= Thích nghi chức năng.
+@nc
+? Vì sao điều trị đau cơ nhai thường bắt đầu bằng biện pháp bảo tồn (giải thích, nghỉ ngơi, nhiệt, máng) thay vì mài răng?
++ Vì nhiều yếu tố trung ương và thích nghi tham gia; biện pháp bảo tồn có thể hồi phục, mài thì không
+- Vì mài không có tác dụng gì
+- Vì máng làm liệt cơ
+- Vì đau cơ tự hết không cần gì
+= Ưu tiên can thiệp có thể hồi phục.

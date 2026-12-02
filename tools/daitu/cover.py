@@ -12,7 +12,7 @@ def strip(h):
     h = re.sub(r'(\nh1\{position:absolute;left:46px;top:)\d+px', r'\g<1>176px', h)
     return h
 
-SRC = {'avcn3-gt': 'tools/avcn3/cover/cover.html', 'bhm2-gt': 'tools/bhm2/cover/cover.html', 'dl-gt': 'tools/rebuild-da-lieu/cover.html'}
+SRC = {'avcn3-gt': 'tools/avcn3/cover/cover.html', 'bhm2-gt': 'tools/bhm2/cover/cover.html', 'dl-gt': 'tools/rebuild-da-lieu/cover.html', 'ckh-gt': 'tools/ckh/cover/cover.html'}
 
 TPL = open(R + '/tools/bhm2/cover/cover.html', encoding='utf8').read()
 HEAD = TPL.split('<div class="card">')[0]

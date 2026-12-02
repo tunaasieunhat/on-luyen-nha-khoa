@@ -1,0 +1,15 @@
+D Trụ xương mặt | Các dầm xương (mũi – trán, gò má…) giúp khối xương mặt bền vững và dẫn truyền lực nhai lên nền sọ, nơi lực yếu dần và tan biến.
+D Mỏm xương ổ răng | Phần xương mang răng, hình thành cùng sự phát triển của răng và bị tiêu khi mất răng.
+D Ống răng dưới | Ống trong xương hàm dưới từ lỗ ống răng dưới (mặt trong cành lên) đến lỗ cằm, chứa thần kinh – mạch máu răng dưới.
+N Sọ não 8 xương và sọ mặt 13 xương | Sọ não: trán, 2 đỉnh, chẩm, 2 thái dương, bướm, sàng. // Sọ mặt: 6 đôi (hàm trên, gò má, mũi, lệ, khẩu cái, xoăn mũi dưới) + lá mía; không tính hàm dưới.
+N Mỏm vẹt và lồi cầu | Mỏm vẹt (mỏm quạ) ở trước – bám cơ thái dương. // Lồi cầu ở sau – khớp với sọ, cổ lồi cầu bám cơ chân bướm ngoài. Giữa là khuyết sigma.
+N Lỗ cằm và lỗ hàm | Lỗ cằm: mặt ngoài thân xương. // Lỗ hàm (lỗ ống răng dưới): mặt trong cành lên, cạnh gai Spix.
+N Tiêu xương hướng tâm và ly tâm | Hàm trên mất răng: cung nhỏ lại (hướng tâm). // Hàm dưới: cung rộng ra so với hàm trên (ly tâm) → dễ cắn chéo khi làm hàm giả.
+N Cung xương ổ và cung nền hàm | Hàm trên: cung xương ổ > cung nền. // Hàm dưới vùng răng cối: cung xương ổ < cung nền.
+T Hình ảnh búa – đe | Sọ và cung răng trên cố định như cái đe; hàm dưới mang cung răng dưới di động như cái búa.
+T Đường dẫn truyền lực nhai hàm trên | Răng trước, cối nhỏ, chân ngoài răng cối lớn → thành ngoài (trụ mũi – trán, gò má). // Chân trong răng cối lớn → vòm miệng cứng.
+T Chỗ bám cơ trên xương hàm dưới | Mỏm vẹt: thái dương. Cổ lồi cầu: chân bướm ngoài. Mặt ngoài góc hàm: cắn. Mặt trong góc hàm: chân bướm trong. Đường chéo trong: hàm móng. Gai cằm: cằm lưỡi, cằm móng. Hố nhị thân: bụng trước nhị thân.
+T Dây chằng phụ của hàm dưới | Bướm hàm: gai bướm → gai Spix (ít giới hạn). // Trâm hàm: mỏm trâm → góc hàm (giới hạn ra trước quá mức). // Chân bướm hàm: móc chân bướm → vùng răng cối lớn 2, 3.
+T Ý nghĩa lỗ hàm gần trục quay | Trục quay khi há thông thường đi gần đường nối hai lỗ hàm → vùng này ít di động, bảo vệ bó mạch – thần kinh.
+T Trục răng hai hàm | Răng sau trên nghiêng từ trong ra ngoài; răng cối dưới nghiêng từ ngoài vào trong → ăn khớp thuận lợi và tạo khoang chứa lưỡi.
+T Khớp động duy nhất của sọ | Hai khớp thái dương hàm; các xương sọ khác nối bằng khớp bất động (khớp khâu).

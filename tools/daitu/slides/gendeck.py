@@ -10,9 +10,10 @@ SRC = open(R + '/index.html', encoding='utf8').read()
 J = lambda i: json.loads(re.search(r'<script type="application/json" id="%s">(.*?)</script>' % i, SRC, re.S).group(1).replace('<\\/', '</'))
 T, F = J('theory-data'), J('fixed-data')
 COURSE = {'vlnk': ('Vật liệu nha khoa', 21, 'vlnk'), 'bhm2': ('Bệnh học miệng – Hàm mặt 2', 13, 'bhm2'), 'nhi': ('Nhi khoa', 9, 'nhi'),
-          'mat': ('Mắt', 5, 'mat'), 'tmh': ('Tai – Mũi – Họng', 6, 'tmh')}
+          'mat': ('Mắt', 5, 'mat'), 'tmh': ('Tai – Mũi – Họng', 6, 'tmh'), 'ckh': ('Cắn khớp học', 13, 'ckh')}
 TARGET = [f'vlnk-bai-{n}' for n in range(12, 22)] + [f'bhm2-b{n}' for n in range(1, 14)] + [f'nhi-bai-{n}' for n in range(1, 10)] + \
-         [f'mat-bai-{n}' for n in range(1, 6)] + [f'tmh-bai-{n}' for n in range(1, 7)]
+         [f'mat-bai-{n}' for n in range(1, 6)] + [f'tmh-bai-{n}' for n in range(1, 7)] + [f'ckh-b{n}' for n in range(1, 14)]
+if os.environ.get('ONLY'): TARGET = [t for t in TARGET if t.startswith(os.environ['ONLY'])]
 TITLE = {l['id']: l for s in F['subjects'] for l in s['lessons']}
 QS = {}
 for q in F['questions']: QS.setdefault(q['bank'], []).append(q)

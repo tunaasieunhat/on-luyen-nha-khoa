@@ -1,0 +1,725 @@
+@cb
+? Theo Okeson, điều chỉnh khớp cắn là:
++ Bất kỳ phương pháp điều trị nào làm thay đổi tình trạng khớp cắn nhằm cải thiện chức năng hệ thống nhai
+- Chỉ là mài răng
+- Chỉ là chỉnh nha
+- Chỉ là phục hình
+= Khái niệm rộng.
+? Nhóm biện pháp "lấy bớt" trong điều chỉnh khớp cắn gồm:
++ Mài điều chỉnh, nhổ răng
+- Trám, phục hình
+- Chỉnh hình răng
+- Phẫu thuật chỉnh hình
+= Lấy bớt.
+? Nhóm biện pháp "thêm vào" gồm:
++ Đắp composite, trám, phục hình
+- Mài răng
+- Nhổ răng
+- Chỉnh nha
+= Thêm vào.
+? Mài điều chỉnh phù hợp khi:
++ Thay đổi trên mặt nhai nhỏ, trong phạm vi lớp men
+- Tương quan hai cung răng lệch lạc nhiều
+- Cần thay đổi xương hàm
+- Răng mất nhiều
+= Phạm vi men.
+? Khi tương quan hai cung răng lệch lạc nhiều, nên dùng:
++ Phục hồi, chỉnh hình hoặc phẫu thuật chỉnh hình
+- Chỉ mài chỉnh
+- Không điều trị
+- Nhổ toàn bộ răng
+= Phương pháp phù hợp.
+? Nguyên tắc chọn phương pháp điều chỉnh khớp cắn:
++ Chọn phương pháp thay đổi trên răng ít nhất mà vẫn đạt mục tiêu
+- Chọn phương pháp nhanh nhất
+- Chọn phương pháp rẻ nhất
+- Luôn mài trước
+= Bảo tồn tối đa.
+? Theo Okeson, mài điều chỉnh khớp cắn là:
++ Thay đổi chính xác bề mặt nhai, lấy đi chọn lọc cấu trúc răng đến khi tiếp xúc đáp ứng mục tiêu
+- Mài toàn bộ mặt nhai
+- Đắp thêm vật liệu
+- Di chuyển răng
+= Lấy đi chọn lọc.
+? Tính chất quan trọng nhất của mài chỉnh khớp cắn là:
++ Không hoàn nguyên
+- Có thể hoàn nguyên dễ dàng
+- Không ảnh hưởng răng
+- Tạm thời
+= Cần chỉ định đúng.
+? Chỉ định mài điều chỉnh (Okeson) gồm:
++ Một phương thức điều trị RLTDH, chấn thương khớp cắn, khớp cắn không ổn định, có cản trở, hỗ trợ điều trị khác
+- Mọi bệnh nhân khám định kỳ
+- Bệnh nhân không triệu chứng muốn răng đẹp
+- Trẻ em có răng sữa
+= Chỉ định.
+? Chỉ định mài chỉnh theo giáo trình Hoàng Tử Hùng gồm:
++ Tiếp xúc sớm ở TQTT, tiếp xúc quá mức ở LMTĐ, cản trở trong vận động trượt
+- Sâu răng
+- Viêm nướu
+- Răng đổi màu
+= Chỉ định theo giáo trình.
+? Chống chỉ định mài chỉnh là:
++ Bệnh nhân đang có rối loạn khớp thái dương hàm, load test (+)
+- Bệnh nhân có tiếp xúc sớm
+- Bệnh nhân có cản trở bên KLV
+- Bệnh nhân chuẩn bị phục hình
+= Ổn định khớp trước.
+? Khi có chống chỉ định do rối loạn khớp, cần làm gì trước khi mài?
++ Làm máng nhai ổn định, tối ưu vị trí khớp
+- Mài ngay
+- Nhổ răng
+- Phẫu thuật khớp
+= Ổn định khớp trước.
+? Mục tiêu (1) của mài chỉnh là:
++ Cho hàm dưới trượt từ TQTT đến LMTĐ không cản trở
+- Tăng kích thước dọc
+- Làm răng trắng
+- Tạo tiếp xúc bên KLV
+= Mục tiêu.
+? Mục tiêu (2) của mài chỉnh là:
++ LMTĐ ổn định với tiếp xúc điểm tối đa, đồng thời, cùng cường độ
+- LMTĐ có tiếp xúc diện rộng
+- Chỉ răng trước tiếp xúc
+- Không có tiếp xúc
+= Mục tiêu.
+? Mục tiêu (3) của mài chỉnh là:
++ Vận động trượt mọi hướng trơn tru, không cản trở
+- Tạo thăng bằng hai bên
+- Tăng chiều cao múi
+- Giảm há miệng
+= Mục tiêu.
+? Câu "điểm phía sau – đường phía trước" (Dawson) mô tả:
++ Răng sau có điểm chặn ở trung tâm, răng trước có đường hướng dẫn trượt
+- Răng sau hướng dẫn, răng trước chịu lực
+- Cả hai đều là điểm
+- Cả hai đều là đường
+= Mục tiêu khớp cắn.
+? Dụng cụ mài chỉnh gồm:
++ Mũi khoan mịn, tay khoan có nước phun, giấy cắn và kẹp Miller
+- Mũi khoan thô, không nước
+- Đá mài phòng lab duy nhất
+- Kìm nhổ răng
+= Dụng cụ.
+? Khi mài, mũi khoan cần:
++ Tạo góc thích hợp với sườn nghiêng để không đổi hình dạng cơ bản của múi
+- Vuông góc mặt nhai, mài phẳng
+- Song song trục răng luôn
+- Không quan tâm góc
+= Góc cắt.
+? Sau mài cần đánh bóng bằng:
++ Mũi cao su, đĩa mịn, kèm NaF 2% hoặc gel fluor
+- Không cần đánh bóng
+- Giấy nhám thô
+- Acid
+= Đánh bóng.
+? Khi giải thích cho bệnh nhân trước mài, nên dùng từ:
++ Phổ thông như "vướng, cộm"
+- Thuật ngữ chuyên môn "cản trở bên KLV"
+- Không cần giải thích
+- Tiếng Latin
+= Giao tiếp.
+? Bệnh nhân cần được biết mài chỉnh:
++ Thường chỉ trong men, không gây sâu răng, có thể cần bọc mão
+- Sẽ gây sâu răng
+- Không ảnh hưởng gì
+- Làm răng dài ra
+= Thông tin cần thiết.
+? Ca khó trước mài chỉnh nên:
++ Lên giá khớp hai mẫu hàm ở TQTT, mài thử trên mẫu
+- Mài ngay trên bệnh nhân
+- Chụp X quang thay giá khớp
+- Không cần chuẩn bị
+= Giá khớp.
+? Khoảng cách giữa hai lần hẹn mài chỉnh:
++ 7–10 ngày
+- 1 giờ
+- 1 năm
+- Không cần nhiều lần
+= Thời gian thích ứng.
+? Nguyên tắc 1 khi mài các tiếp xúc ở các tư thế:
++ Mài múi hướng dẫn trước khi mài múi chịu
+- Mài múi chịu trước
+- Mài cả hai cùng lúc
+- Không mài múi hướng dẫn
+= Nguyên tắc.
+? Nguyên tắc 2 khi mài:
++ Mài sâu trũng răng đối diện trước khi mài thấp múi chịu
+- Mài thấp múi chịu trước
+- Không mài trũng
+- Mài mặt ngoài
+= Nguyên tắc.
+? Nguyên tắc 4 khi mài:
++ Tôn trọng các điểm chịu cắn khớp
+- Mài bỏ điểm chịu
+- Mài mọi tiếp xúc
+- Không quan tâm điểm chịu
+= Nguyên tắc.
+? Lý do không hạ thấp đỉnh múi chịu khi mài là:
++ Múi chịu và điểm chịu giữ kích thước dọc và sự ổn định
+- Vì múi chịu cứng
+- Vì đỉnh múi không có men
+- Không có lý do
+= Giữ KTD.
+? Mài điều chỉnh sơ khởi gồm bao nhiêu công việc?
++ 7
+- 3
+- 5
+- 10
+= 7 công việc.
+? Mục đích mài răng trồi là:
++ Tái lập đường cong Spee và Wilson
+- Làm răng ngắn cho đẹp
+- Tăng kích thước dọc
+- Tạo khe hở
+= Răng trồi.
+? Răng trồi do mất răng đối diện còn được gọi (trường phái Xô viết) là:
++ Hiện tượng Popov
+- Hiện tượng Christensen
+- Hiện tượng Bennett
+- Hiện tượng Spee
+= Popov.
+? Múi chui (múi nhồi) là:
++ Múi nhô cao bất thường chui vào kẽ răng đối diện, gây nhồi nhét thức ăn
+- Múi thấp
+- Múi bị mòn
+- Múi bị gãy
+= Plunger cusp.
+? Công việc mài sơ khởi khó và tinh tế nhất là:
++ Điều chỉnh gờ bên
+- Mài cạnh sắc
+- Mài thẩm mỹ
+- Mài răng trồi
+= Gờ bên là nơi múi chịu đặt vào.
+? Mục tiêu điều chỉnh gờ bên:
++ Gờ bên hai răng kề ngang nhau, mặt bên tạo mái đối xứng
+- Mài mất gờ bên
+- Làm gờ bên cao hơn
+- Tạo khe hở
+= Vùng gờ bên – kẽ răng đúng.
+? Bản nhai mở rộng quá mức do nghiến làm:
++ Mất độ phủ ngang, hay cắn má, giảm hiệu quả nhai, quá tải
+- Tăng hiệu quả nhai
+- Bảo vệ má tốt hơn
+- Không ảnh hưởng
+= Thu hẹp bản nhai.
+? Mài chỉnh bắt đầu ở TQTT vì:
++ TQTT là chìa khóa chính của các tương quan cắn khớp
+- Dễ nhất
+- Bệnh nhân thích
+- Không có lý do
+= Tham chiếu.
+? Mục tiêu mài ở TQTT:
++ Loại bỏ tiếp xúc sớm ở TXLS, cho hàm trượt thẳng về LMTĐ
+- Loại bỏ tiếp xúc quá mức ở LMTĐ
+- Loại cản trở sang bên
+- Tăng KTD
+= TXLS.
+? Khi trượt trung tâm thẳng ra trước, tiếp xúc sớm ở:
++ Sườn gần múi trong răng trên và sườn xa múi ngoài răng dưới
+- Nội phần múi trong trên và nội phần múi ngoài dưới
+- Múi ngoài trên và múi ngoài dưới
+- Răng cửa
+= Cặp múi chịu.
+? Quy tắc MUDL nghĩa là:
++ Mài sườn gần của múi răng trên và/hoặc sườn xa của múi răng dưới
+- Mài sườn xa răng trên, sườn gần răng dưới
+- Mài múi ngoài trên, múi trong dưới
+- Mài mặt ngoài răng
+= Mesial Upper – Distal Lower.
+? Khi trượt trung tâm lệch về phía má, tiếp xúc sớm ở:
++ Nội phần múi trong trên và nội phần múi ngoài dưới (cặp múi chịu)
+- Sườn gần múi trong trên và sườn xa múi ngoài dưới
+- Múi hướng dẫn
+- Răng cửa
+= Lệch má.
+? Khi trượt trung tâm lệch về phía lưỡi, tiếp xúc sớm thường giữa:
++ Múi hướng dẫn và múi chịu (cặp múi ngoài hoặc cặp múi trong)
+- Hai múi chịu
+- Hai múi hướng dẫn
+- Răng cửa
+= Lệch lưỡi.
+? Khi trượt lệch về phía lưỡi, nguyên tắc mài:
++ Mài ngoại phần múi chịu có dấu cản trở trước, không hạ đỉnh múi; có thể kết hợp mài nội phần múi hướng dẫn
+- Hạ thấp đỉnh múi chịu
+- Mài mặt ngoài răng
+- Không mài
+= Giữ đỉnh múi.
+? Mục tiêu mài ở LMTĐ:
++ Loại bỏ tiếp xúc quá mức, thu hẹp tiếp xúc xấu, LMTĐ ổn định với tiếp xúc điểm đồng thời cùng cường độ
+- Tạo tiếp xúc diện rộng
+- Loại bỏ mọi tiếp xúc răng trước
+- Tăng KTD
+= LMTĐ.
+? Ở răng sau, tại tiếp xúc quá mức/xấu nên:
++ Mài sườn nghiêng thu hẹp múi chịu, không làm thấp múi chịu
+- Hạ thấp đỉnh múi chịu
+- Mài mặt ngoài
+- Đắp thêm
+= Hướng đỉnh múi về trũng.
+? Tiếp xúc quá mức trên múi của răng trồi:
++ Mài múi răng trồi
+- Mài trũng răng đối diện
+- Không mài
+- Mài răng kế bên
+= Đường cong Spee.
+? Tiếp xúc quá mức trên múi của răng sụt:
++ Mài trũng răng đối diện
+- Mài múi răng sụt
+- Nhổ răng sụt
+- Không mài
+= Đường cong Spee.
+? Tiếp xúc quá mức trên nội phần múi trong răng dưới quá cao:
++ Mài nội phần răng dưới để điều hòa đường cong Wilson
+- Mài múi trong răng trên
+- Mài mặt ngoài răng dưới
+- Không mài
+= Wilson.
+? Khi tiếp xúc quá mức giữa múi chịu dưới và trũng trên, đường cong bình thường, ưu tiên:
++ Mài sâu trũng răng trên
+- Mài thấp múi chịu dưới
+- Mài cả hai mạnh
+- Không mài
+= Ưu tiên trũng.
+? Chỉ mài thấp múi chịu răng dưới khi:
++ Tiếp xúc này gây cản trở cả bên LV lẫn bên KLV
+- Luôn luôn
+- Không bao giờ
+- Chỉ khi có cản trở bên LV
+= Ngoại lệ.
+? Ở răng trước khi mài tại LMTĐ, cần tránh:
++ Mài tạo lõm ở mặt trong răng trên
+- Mài nhẹ mặt trong
+- Kiểm tra lại bằng giấy cắn
+- Đánh bóng
+= Lõm gây vướng.
+? Mục tiêu mài chỉnh trong vận động sang bên:
++ Loại bỏ cản trở bên KLV và LV, vận động sang bên trơn tru
+- Tạo tiếp xúc bên KLV
+- Tăng chiều cao múi
+- Loại bỏ hướng dẫn răng nanh
+= Sang bên.
+? Trong vận động sang bên, mài cản trở nào trước?
++ Cản trở bên không làm việc
+- Cản trở bên làm việc
+- Cả hai cùng lúc
+- Không mài
+= KLV trước.
+? Cản trở bên KLV thường ở:
++ Nội phần hai múi chịu trên và dưới
+- Ngoại phần múi hướng dẫn
+- Răng nanh
+- Răng cửa
+= Hai múi chịu.
+? Khi mài cản trở bên KLV, cần:
++ Mài sườn nghiêng nội phần múi chịu răng trên (và dưới nếu cần), giữ điểm chịu LMTĐ
+- Hạ thấp toàn bộ múi chịu
+- Mài mặt ngoài
+- Mài răng nanh
+= Giữ điểm chịu.
+? Khi mài cản trở bên LV, nguyên tắc:
++ Dự kiến hướng dẫn sau mài; mài sườn nghiêng múi hướng dẫn; giữ điểm chịu
+- Mài múi chịu trước
+- Mài răng nanh ngắn đi
+- Tạo tiếp xúc KLV
+= Mài múi hướng dẫn.
+? Quy tắc BULL nghĩa là:
++ Mài múi ngoài răng trên (Buccal Upper) và múi trong răng dưới (Lingual Lower) – các múi hướng dẫn
+- Mài múi trong trên và múi ngoài dưới
+- Mài sườn gần trên, sườn xa dưới
+- Mài răng cửa
+= BULL.
+? Sau loại bỏ cản trở bên LV thường đạt được:
++ Chức năng nhóm
+- Khớp cắn thăng bằng
+- Không có hướng dẫn
+- Tiếp xúc KLV
+= Group function.
+? Mục tiêu mài chỉnh trong vận động ra trước:
++ Loại cản trở vùng răng sau và răng trước; hướng dẫn tối thiểu bởi hai răng cửa trên, tốt nhất hai răng cửa giữa
+- Tạo tiếp xúc răng sau khi ra trước
+- Một răng cửa hướng dẫn
+- Không có hướng dẫn
+= Ra trước.
+? Trong vận động ra trước, mài cản trở vùng nào trước?
++ Vùng răng sau
+- Vùng răng trước
+- Cả hai cùng lúc
+- Không mài
+= Răng sau trước.
+? Khi mài cản trở ra trước vùng răng trước:
++ Mài mặt trong răng cửa trên, không mài rìa cắn răng cửa dưới
+- Mài rìa cắn răng cửa dưới
+- Mài mặt ngoài răng cửa trên
+- Mài răng nanh dưới
+= Giữ điểm chịu răng dưới.
+? Nếu mài răng cửa có thể gây cản trở ở răng sau, nên:
++ Đắp composite mặt trong răng cửa trên cần tham gia hướng dẫn
+- Mài thêm nhiều
+- Không làm gì
+- Nhổ răng cửa
+= Thêm vào thay vì lấy bớt.
+@vd
+? Bệnh nhân đau khớp cấp, load test (+), có tiếp xúc sớm. Bác sĩ định mài chỉnh ngay. Nhận xét:
++ Sai; cần ổn định khớp bằng máng nhai trước khi mài
+- Đúng, mài sớm tốt hơn
+- Nên nhổ răng
+- Nên phục hình toàn hàm
+= Chống chỉ định.
+? Trượt trung tâm thẳng, tiếp xúc sớm ở răng 14 (sườn gần múi trong) và 44. Hướng mài:
++ Mài sườn gần múi trong răng 14 trước, thêm sườn xa múi ngoài răng 44 nếu cần (MUDL)
+- Mài sườn xa răng 14
+- Mài mặt ngoài 44
+- Hạ thấp đỉnh múi 14
+= MUDL.
+? Trượt trung tâm lệch về phía má do tiếp xúc ở răng 17. Hướng mài:
++ Mài nội phần múi trong răng trên và/hoặc nội phần múi ngoài răng dưới, hướng đỉnh múi chịu về trũng
+- Mài ngoại phần múi ngoài
+- Mài mặt ngoài răng
+- Mài răng cửa
+= Cặp múi chịu.
+? Trượt trung tâm lệch về phía lưỡi do tiếp xúc giữa nội phần múi ngoài 16 và ngoại phần múi ngoài 46. Hướng mài:
++ Mài ngoại phần múi chịu (múi ngoài 46) có dấu trước, không hạ đỉnh; có thể mài nội phần múi ngoài 16
+- Hạ thấp đỉnh múi ngoài 46
+- Mài múi trong 16
+- Không mài
+= Lệch lưỡi.
+? Tiếp xúc quá mức giữa múi chịu 26 và trũng 36, răng 26 trồi do mất răng đối diện trước đó. Hướng xử trí:
++ Mài múi răng trồi 26
+- Mài trũng 36
+- Không mài
+- Nhổ 36
+= Răng trồi.
+? Tiếp xúc quá mức ở múi chịu 46 đã sụt thấp. Hướng mài:
++ Mài trũng răng đối diện
+- Mài múi 46 thấp hơn
+- Nhổ 46
+- Đắp 46 cao lên rồi mài
+= Răng sụt.
+? Tiếp xúc quá mức giữa múi chịu 36 và trũng 26, không có cản trở LV hay KLV. Hướng mài:
++ Mài sâu trũng răng trên (26)
+- Mài thấp múi chịu 36
+- Mài cả hai mạnh
+- Không mài
+= Ưu tiên trũng.
+? Tiếp xúc quá mức giữa múi chịu dưới và trũng trên, đồng thời gây cản trở cả LV và KLV. Hướng mài:
++ Mài thấp múi chịu răng dưới
+- Mài sâu trũng trên
+- Không mài
+- Đắp thêm
+= Ngoại lệ.
+? Khi sang phải, cản trở bên KLV ở 27 và cản trở bên LV ở 16. Trình tự mài:
++ Mài cản trở KLV (27) trước rồi cản trở LV (16)
+- Mài 16 trước
+- Mài cả hai cùng lúc
+- Không mài
+= KLV trước.
+? Khi ra trước, cản trở ở 27 (vùng sau) và 21 (vùng trước). Trình tự:
++ Mài cản trở vùng sau (27) trước, rồi vùng trước (21) để hướng dẫn trên 11 và 21 cùng cường độ
+- Mài 21 trước
+- Chỉ mài 21
+- Không mài
+= Răng sau trước.
+? Bệnh nhân lớn tuổi đã chuyển từ chức năng răng nanh sang chức năng nhóm do mòn, không triệu chứng. Bác sĩ muốn mài để có lại hướng dẫn răng nanh. Nhận xét:
++ Không nên; nên tạo chức năng sang bên càng gần phía trước càng tốt và tôn trọng thích nghi
+- Nên mài
+- Bắt buộc
+- Nên đắp răng nanh rất dài
+= Tôn trọng thích nghi.
+? Bệnh nhân nghiến răng, răng sau mòn nhiều, cản trở sang bên trên 17, 27. Kế hoạch hợp lý:
++ Mài một phần cản trở và đắp composite mặt trong 13, 23 để chuyển hướng dẫn ra trước
+- Mài hết múi răng sau
+- Nhổ 17, 27
+- Không làm gì
+= Kết hợp lấy bớt và thêm vào.
+? Mài cản trở ra trước ở răng 21, sinh viên mài rìa cắn răng 31. Sai ở chỗ:
++ Mất điểm chịu ở rìa cắn răng cửa dưới; nên mài mặt trong răng cửa trên
+- Không sai
+- Phải mài cả hai
+- Phải nhổ 31
+= Giữ điểm chịu.
+? Khi mài, sinh viên dùng mũi khoan vuông góc mặt nhai mài phẳng đỉnh múi. Hậu quả:
++ Mất hình dạng giải phẫu, mất điểm chịu, giảm hiệu quả nhai và ổn định
+- Tốt hơn
+- Không ảnh hưởng
+- Tăng KTD
+= Mài sườn nghiêng.
+? Mài xong không đánh bóng, bệnh nhân than răng nhám, cắn má. Khắc phục:
++ Đánh bóng bằng mũi cao su, đĩa mịn, kèm fluor
+- Mài thêm
+- Không cần
+- Bôi vaseline
+= Đánh bóng.
+? Bệnh nhân hỏi "mài răng có làm răng sâu không?". Trả lời phù hợp:
++ Mài trong phạm vi men và được đánh bóng, fluor hóa không khởi phát sâu răng
+- Chắc chắn sẽ sâu
+- Không biết
+- Có, nên trám lại ngay
+= Tư vấn.
+? Ca khó: bệnh nhân nhiều cản trở, nghi ngờ phải mài nhiều. Bước tiếp theo:
++ Lên giá khớp ở TQTT, phân tích và mài thử trên mẫu, cho bệnh nhân xem
+- Mài ngay trên miệng
+- Bỏ qua
+- Phục hình toàn hàm
+= Tiên đoán kết quả.
+? Răng 26 trồi nhiều do mất 36 lâu năm, cần làm cầu 35–37. Bước trước:
++ Mài sơ khởi răng 26 để tái lập đường cong; nếu mài nhiều có thể cần điều trị tủy, bọc mão
+- Làm cầu ngay
+- Nhổ 26
+- Không cần
+= Mài sơ khởi trước phục hồi.
+? Bệnh nhân hay giắt thức ăn kẽ 46–47, khám thấy múi ngoài xa răng 16 nhô cao chui vào kẽ. Xử trí:
++ Mài thấp, mài tròn múi chui, điều chỉnh vùng kẽ và gờ bên
+- Nhổ 16
+- Trám kẽ 46–47
+- Không cần
+= Múi chui.
+? Bệnh nhân có gờ bên 34 và 35 chênh lệch độ cao, giắt thức ăn. Xử trí:
++ Điều chỉnh gờ bên để ngang nhau, cân nhắc múi chịu đối diện
+- Mài mất gờ bên
+- Không cần
+- Nhổ 35
+= Gờ bên.
+? Bệnh nhân nghiến răng, bản nhai rộng, hay cắn má. Mài sơ khởi phù hợp:
++ Thu hẹp bản nhai, tạo lại độ phủ ngang và đường thoát thức ăn
+- Mài thấp toàn bộ
+- Không làm gì
+- Đắp rộng thêm
+= Thu hẹp bản nhai.
+? Răng 37 nghiêng gần sau mất 36, cản trở khi ra trước. Trước làm cầu, xử trí:
++ Mài điều chỉnh hoặc chỉnh hình dựng răng, tùy mức độ
+- Làm cầu ngay
+- Nhổ 37
+- Bỏ qua
+= Răng nghiêng.
+? Sau một buổi mài chỉnh, bệnh nhân hẹn lại sau 1 tuần. Lý do:
++ Cho thời gian thích ứng, kiểm tra lại cản trở mới xuất hiện
+- Để mài thêm cho nhiều
+- Không cần lý do
+- Để chờ răng mọc
+= Nhiều lần hẹn.
+? Bệnh nhân có tiếp xúc sớm, sau mài thấy "thoải mái" ngay. Bác sĩ cần lưu ý:
++ Cảm giác có thể có yếu tố giả dược, cần đánh giá khách quan và theo dõi
+- Chắc chắn khỏi bệnh
+- Không cần theo dõi
+- Mài thêm cho chắc
+= Đánh giá khách quan.
+? Khi mài cản trở bên KLV nằm ở đỉnh múi chịu răng trên. Nguyên tắc:
++ Mài điểm chịu ở nội phần hoặc ngoại phần răng trên, cố gắng giữ điểm chịu răng dưới
+- Mài mất cả múi
+- Mài răng dưới trước
+- Không mài
+= Tôn trọng điểm chịu răng dưới.
+? Răng cửa 21 mọc lệch ra ngoài nhiều, là răng duy nhất hướng dẫn ra trước. Xử trí phù hợp:
++ Chỉnh hình đưa răng về vị trí, thay vì mài nhiều
+- Mài ngắn 21 nhiều
+- Nhổ 21
+- Không làm gì
+= Sai vị trí nhiều → chỉnh hình.
+? Bác sĩ trẻ mài chỉnh mà không ghi điểm chịu LMTĐ bằng màu khác. Rủi ro:
++ Mài nhầm điểm chịu, mất ổn định LMTĐ
+- Không rủi ro
+- Mài ít hơn
+- Bệnh nhân thích hơn
+= Hai màu giấy cắn.
+? Bệnh nhân hỏi tại sao không mài một lần cho xong. Trả lời:
++ Mài thận trọng từng bước, cho mô thích ứng, kiểm tra lại để tránh mài quá mức không hoàn nguyên
+- Vì bác sĩ muốn thu thêm tiền
+- Vì không đủ thời gian
+- Vì dụng cụ hỏng
+= Nguyên tắc.
+? Bệnh nhân hàm trên có tiếp xúc quá mức ở múi trong 16, cả 16 và 46 đều ở mức bình thường. Ưu tiên:
++ Xét trong vận động sang bên rồi quyết định; thường ưu tiên mài trũng răng đối diện hoặc thu hẹp sườn nghiêng
+- Hạ thấp múi trong 16 ngay
+- Nhổ 16
+- Không làm gì
+= Phân tích trước khi mài.
+? Sinh viên mài sườn nghiêng nội phần múi ngoài răng trên khi có cản trở bên LV. Đây là áp dụng quy tắc:
++ BULL (mài múi hướng dẫn)
+- MUDL
+- Mài múi chịu trước
+- Mài trũng trước
+= Bên LV.
+? Bệnh nhân không có hướng dẫn trước do cắn hở; khi ra trước răng 14, 24 hướng dẫn. Mài chỉnh nên:
++ Tạo hướng dẫn trên các răng phía trước nhất hai bên, cân xứng
+- Mài hết tiếp xúc răng sau
+- Tạo hướng dẫn trên răng cối lớn
+- Không cần
+= Răng phía trước nhất.
+@nc
+? Phân tích vì sao mài chỉnh bắt đầu ở TQTT chứ không ở LMTĐ:
++ TQTT là tham chiếu lặp lại được; loại tiếp xúc sớm trước giúp LMTĐ mới hài hòa TQTT, tránh mài lại nhiều lần
+- Vì LMTĐ không quan trọng
+- Vì TQTT dễ mài hơn
+- Không có lý do
+= Logic trình tự.
+? Vì sao mài cản trở bên KLV trước bên LV?
++ Cản trở KLV liên quan hai múi chịu, gây rối loạn nhiều hơn; loại bỏ trước giúp xác định đúng hướng dẫn bên LV
+- Vì KLV dễ mài hơn
+- Không có lý do
+- Vì bên LV không quan trọng
+= Trình tự hợp lý.
+? Phân tích vì sao ưu tiên mài trũng hơn mài múi chịu:
++ Mài trũng giữ chiều cao múi chịu và KTD, giữ ổn định; mài múi chịu làm mất điểm chặn, răng có thể trồi
+- Mài trũng dễ hơn
+- Không khác biệt
+- Mài múi luôn tốt hơn
+= Bảo tồn KTD.
+? Vì sao mài răng trên trước răng dưới?
++ Răng dưới chứa nhiều điểm chịu quan trọng (múi ngoài dưới, rìa cắn răng cửa dưới); mài răng trên giữ được chúng
+- Vì răng trên mềm hơn
+- Vì răng dưới không có điểm chịu
+- Không có lý do
+= Tôn trọng điểm chịu.
+? Phân tích vì sao máng nhai phải đi trước mài chỉnh ở bệnh nhân rối loạn khớp:
++ Khi lồi cầu chưa ổn định, vị trí hàm thay đổi; mài theo vị trí sai sẽ không bền và có thể làm nặng thêm
+- Vì máng thay thế mài vĩnh viễn
+- Vì mài làm khớp đau
+- Không cần
+= Ổn định trước.
+? Vì sao kết hợp nhiều phương pháp (mài, đắp, chỉnh nha) thường cho kết quả tốt hơn chỉ mài?
++ Giảm lượng mô răng bị lấy đi, giải quyết được cả sai vị trí và thiếu tiếp xúc
+- Mài luôn đủ
+- Kết hợp tốn kém không cần thiết
+- Không khác biệt
+= Bảo tồn tối đa.
+? Phân tích nguy cơ mài loại cản trở ra trước quá mức ở răng cửa:
++ Có thể tạo cản trở ở răng khác hoặc mất hướng dẫn ra trước, xuất hiện cản trở răng sau
+- Không nguy cơ
+- Tăng hướng dẫn
+- Răng mọc lại
+= Mài từ từ.
+? Vì sao ở người lớn tuổi không nên mài để chuyển về chức năng răng nanh?
++ Chức năng nhóm là thích nghi với mòn sinh lý; mài thêm làm mất mô và phá vỡ cân bằng đã thích nghi
+- Vì người già không có răng nanh
+- Vì chức năng nhóm là bệnh
+- Không có lý do
+= Tôn trọng thích nghi.
+? Phân tích vì sao mài răng trồi là thủ thuật cơ bản trước mọi phục hồi:
++ Răng trồi phá vỡ đường cong, gây cản trở và hạn chế hình thể phục hình tương lai
+- Chỉ vì thẩm mỹ
+- Không cần
+- Để tăng KTD
+= Chuẩn bị phục hồi.
+? Vì sao thu hẹp bản nhai ở người nghiến có lợi?
++ Giảm diện tiếp xúc và lực, tạo đường thoát thức ăn, phục hồi độ phủ ngang bảo vệ má lưỡi
+- Tăng lực nhai
+- Không có lợi
+- Làm răng yếu đi
+= Cải tạo diện mòn.
+? Phân tích vai trò của mài thử trên giá khớp:
++ Tiên đoán lượng mô cần mài, phát hiện ca không nên mài (cần chỉnh nha, phục hình), giải thích cho bệnh nhân
+- Thay thế khám lâm sàng
+- Không có giá trị
+- Chỉ dùng trong nghiên cứu
+= Can thiệp không hoàn nguyên cần tiên đoán.
+? Vì sao khi mài cản trở bên LV cần dự kiến răng hướng dẫn sau mài?
++ Để không làm mất hoàn toàn hướng dẫn hoặc chuyển hướng dẫn ra răng sau bất lợi
+- Không cần dự kiến
+- Để mài nhiều hơn
+- Để tạo tiếp xúc KLV
+= Kế hoạch mài.
+? Phân tích hệ quả nếu mài mất điểm chịu ở nhiều răng sau:
++ Giảm KTD, mất ổn định LMTĐ, răng trồi/di chuyển, lồi cầu thay đổi vị trí
+- Không hậu quả
+- Tăng ổn định
+- Tăng KTD
+= Nguyên tắc tôn trọng điểm chịu.
+? Vì sao mài chỉnh không được xem là điều trị đặc hiệu cho nghiến răng?
++ Nghiến chủ yếu do yếu tố trung ương; bằng chứng về vai trò cản trở chưa đủ
+- Mài chữa khỏi nghiến
+- Vì mài quá khó
+- Vì máng không có tác dụng
+= Bằng chứng hiện nay.
+? Phân tích vì sao quy tắc MUDL áp dụng cho trượt thẳng ra trước:
++ Khi hàm trượt ra trước từ TXLS, sườn gần răng trên va sườn xa răng dưới; mài đúng các sườn đó cho phép trượt mà giữ đỉnh múi
+- Vì sườn xa răng trên chạm
+- Không liên quan
+- Vì răng cửa chạm
+= Hình học tiếp xúc.
+? Vì sao cần hướng dẫn ra trước bởi các răng càng gần đường giữa càng tốt?
++ Cân xứng, trượt thẳng, xa điểm tựa nên lực nhỏ, giảm hoạt động cơ
+- Vì răng cửa giữa yếu nhất
+- Không quan trọng
+- Để tăng lực
+= Sinh cơ học.
+? Phân tích tại sao đắp composite đôi khi ưu việt hơn mài trong điều chỉnh hướng dẫn:
++ Không mất mô răng, có thể điều chỉnh/hoàn nguyên, tạo hướng dẫn ở vị trí mong muốn
+- Composite luôn bền hơn men
+- Không có ưu điểm
+- Vì rẻ hơn
+= Thêm vào thay vì lấy bớt.
+? Vì sao theo dõi vài tháng sau mài chỉnh là cần thiết?
++ Hệ thống thích nghi, có thể xuất hiện tiếp xúc mới, cần đảm bảo bệnh nhân ổn định, thoải mái
+- Không cần theo dõi
+- Để răng mọc lại
+- Để mài tiếp toàn hàm
+= Đánh giá kết quả.
+? Phân tích ý nghĩa câu "mài điều chỉnh sơ khởi có thể thực hiện ngay sau lần khám đầu":
++ Các công việc như mài cạnh sắc, múi chui, răng trồi ít liên quan TQTT, giải quyết sớm khó chịu và chuẩn bị phục hồi
+- Có thể mài mọi thứ ngay
+- Không cần khám
+- Chỉ áp dụng cho trẻ em
+= Mài sơ khởi.
+? Vì sao răng trồi nhiều đôi khi phải lấy tủy trước khi mài?
++ Lượng mài cần thiết vượt quá men – ngà an toàn, có nguy cơ lộ tủy, cần điều trị tủy và bọc mão
+- Vì tủy cản trở mài
+- Không bao giờ cần
+- Để giảm đau khi mài
+= Mài nhiều.
+? Phân tích tại sao "tiếp xúc điểm, đồng thời, cùng cường độ" là mục tiêu thay vì "tiếp xúc diện":
++ Tiếp xúc điểm ở múi – trũng hướng lực theo trục, ít ma sát, dễ kiểm soát; tiếp xúc diện tăng lực ngang và mòn
+- Tiếp xúc diện tốt hơn
+- Không khác biệt
+- Vì giấy cắn in điểm
+= Sinh cơ học.
+? Vì sao cần giải thích kỹ và có sự đồng ý trước khi mài?
++ Thủ thuật không hoàn nguyên, ảnh hưởng lâu dài; bệnh nhân có quyền quyết định và cần hợp tác
+- Chỉ vì thủ tục
+- Không cần
+- Để bệnh nhân trả tiền
+= Đạo đức – pháp lý.
+? Phân tích ưu điểm của chỉnh hình so với mài khi răng cửa sai vị trí nhiều:
++ Đưa răng về đúng vị trí, tạo hướng dẫn tự nhiên mà không mất mô răng
+- Mài luôn tốt hơn
+- Chỉnh hình làm hỏng răng
+- Không có ưu điểm
+= Lựa chọn phương pháp.
+@vd
+? Răng 15 có tiếp xúc quá mức ở LMTĐ và cũng chạm khi sang phải (bên KLV). Trước khi mài, bác sĩ nên:
++ Khám chức năng sang bên để quyết định mài trũng hay múi, giữ điểm chịu
+- Mài thấp múi chịu ngay
+- Nhổ răng 15
+- Không mài
+= Phân tích trong vận động.
+? Bệnh nhân có tiếp xúc sớm ở TXLS trên răng cối nhỏ trên, trượt thẳng 1,5 mm. Sau mài sườn gần múi trong răng trên, kiểm tra thấy hai bên có tiếp xúc cùng cường độ trên răng cối nhỏ. Đánh giá:
++ Đạt mục tiêu mài ở TQTT
+- Chưa đạt, mài thêm đến khi mất tiếp xúc
+- Sai kỹ thuật
+- Cần nhổ răng
+= Mỗi bên ít nhất một cặp.
+? Sinh viên mài thấp toàn bộ múi trong răng 16 để loại tiếp xúc quá mức. Hậu quả có thể:
++ Mất điểm chặn, răng 46 có thể trồi, giảm ổn định LMTĐ
+- Tăng ổn định
+- Không hậu quả
+- Tăng KTD
+= Tôn trọng múi chịu.
+? Bệnh nhân lo lắng khi nghe "mài răng". Cách giải thích phù hợp:
++ Dùng từ dễ hiểu ("chỗ vướng, cộm"), nêu lý do, lợi ích, giới hạn trong men và kế hoạch theo dõi
+- Không cần giải thích
+- Dùng thuật ngữ chuyên môn cho chính xác
+- Nói không đau là đủ
+= Giao tiếp.
+? Bác sĩ mài xong một vùng, kiểm tra lại bằng giấy cắn thấy xuất hiện tiếp xúc mới ở răng khác. Xử trí:
++ Tiếp tục đánh giá và điều chỉnh từ từ theo trình tự, không mài dồn một lần
+- Mài hết mọi tiếp xúc
+- Dừng hẳn
+- Nhổ răng mới chạm
+= Mài từng bước.
+@nc
+? Phân tích tại sao mài chỉnh có thể là "điều trị hỗ trợ" trong nha chu:
++ Loại bỏ lực quá mức, chấn thương khớp cắn giúp mô nha chu hồi phục sau điều trị viêm
+- Mài chữa khỏi viêm nha chu
+- Không liên quan
+- Mài làm tiêu xương
+= Hỗ trợ nha chu.

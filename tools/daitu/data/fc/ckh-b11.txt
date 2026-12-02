@@ -1,0 +1,18 @@
+D Tiếp xúc quá mức | Ở LMTĐ, dấu giấy cắn đậm hơn trên một hoặc vài cặp răng (dạng điểm hoặc diện) – là cản trở.
+D Tiếp xúc xấu | Dấu diện – diện nhưng cùng cường độ với các răng khác; hậu quả nghiến/siết; không phải cản trở.
+D Tiếp xúc sớm | Ở tiếp xúc lui sau (TXLS) chỉ một cặp răng chạm – cản trở ở TQTT.
+D Cản trở bên làm việc | Tiếp xúc bất thường bên LV làm trở ngại trượt hài hòa, gây đau, lung lay hoặc rối loạn cơ – khớp.
+D Cản trở bên không làm việc | Tiếp xúc bên KLV làm nhả khớp bên LV, hoặc đậm hơn tiếp xúc bên LV.
+D Fremitus | Rung động răng cảm nhận dưới ngón tay khi bệnh nhân bập/siết ở LMTĐ – gợi ý tiếp xúc quá mức.
+N Tiếp xúc quá mức và tiếp xúc xấu | Quá mức: đậm hơn → cản trở, cần xử lý. // Xấu: diện đều cường độ → dấu vết nghiến, không mài.
+N Tiếp xúc sớm và tiếp xúc quá mức | Sớm: ở TXLS (một cặp răng). // Quá mức: ở LMTĐ (dấu đậm hơn).
+N Phương pháp Dawson và một tay | Dawson: BN nằm, BS sau 11 giờ, hai tay hình chữ C (ngón cái khe cằm). // Một tay: BS trước 9 giờ, cổ tay thẳng hàng khuỷu.
+N Spee và Wilson khi khám | Spee (1–2 mm) đều → ra trước hài hòa; trồi/nghiêng → cản trở ra trước. // Wilson đều → sang bên hài hòa; cong nhiều → cản trở KLV.
+T Trình tự khám TXCK | LMTĐ → tiếp xúc lui sau → sang bên → ra trước → diện mòn.
+T 4 bước khám ở LMTĐ | Quan sát đường đóng hàm, ổn định (jig 5–10 phút); nghe tiếng chạm khớp; khám fremitus; ghi dấu giấy cắn (lau khô).
+T Tiếp xúc bình thường ở LMTĐ | Dạng điểm, đồng thời, cùng cường độ; múi chịu – trũng/gờ bên; răng trước chạm nhẹ.
+T Tiếp xúc bình thường ở TXLS | Răng sau hai bên, ít nhất 1 cặp mỗi bên (lý tưởng cối nhỏ), giữa sườn gần múi trong trên và sườn xa múi ngoài dưới; răng trước không chạm.
+T Sai biệt trung tâm | Người Việt trẻ 0,72 ± 0,43 mm; trước – sau, đứng ≤ 2 mm dung nạp tốt; ngang nên ≤ 0,5 mm.
+T Ba trường hợp cản trở bên LV | Răng hướng dẫn đau, lung lay hoặc có rối loạn cơ – khớp; răng sau đậm hơn răng trước; tiếp xúc ngoại phần múi trong trên – nội phần múi trong dưới.
+T Hướng dẫn ra trước tốt | Trượt thẳng, hướng dẫn liên tục bởi hai răng cửa giữa trên, nhả khớp lập tức, toàn bộ răng sau.
+T Đánh giá chung khi khám khớp cắn | Ngoài miệng: mặt thẳng, nghiêng, chức năng môi – má – lưỡi, hô hấp. // Trong miệng: răng – nha chu, tương quan 3 chiều, Spee, Wilson.

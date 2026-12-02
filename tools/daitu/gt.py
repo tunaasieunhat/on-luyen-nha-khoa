@@ -20,6 +20,7 @@ INFO = {}
 for s in F['subjects']:
     for l in s['lessons']: INFO[l['id']] = (l.get('name', ''), l['title'], l.get('file', ''))
 for i, n, t in re.findall(r"\{ id: '([\w-]+)', name: '([^']*)', title: '([^']*)'", H): INFO[i] = (n, t, '')
+CKH = {f'ckh-b{m["b"]}': m['src'] for m in json.load(open(R + '/tools/ckh/meta.json', encoding='utf8'))}
 
 # book id, tên môn, màu chữ, file giáo trình, danh sách bài
 BOOKS = {
@@ -27,6 +28,7 @@ BOOKS = {
     'avcn3-gt': ('Anh văn chuyên ngành 3', '#3A2F8C'), 'nhi-gt': ('Nhi khoa', '#9E3249'),
     'mat-gt': ('Mắt', '#0B554C'), 'tmh-gt': ('Tai Mũi Họng', '#8A3B12'),
     'dl-gt': ('Da Liễu', '#8E3449'), 'bhm2-gt': ('Bệnh học miệng – Hàm mặt 2', '#174A63'),
+    'ckh-gt': ('Cắn khớp học', '#1F5C43'),
 }
 if 'tmh-gt' not in T['books']:
     T['books']['tmh-gt'] = {'name': 'Tai - Mũi - Họng', 'prefix': 'tmh-bai-', 'unit': 'bài', 'file': 'GiaoTrinh-Tai-Mui-Hong.pdf',
@@ -73,6 +75,8 @@ def source(book, lid):
         m = re.search(r'bài (\d+), trang ([\d–-]+)', sl); return f'Giáo trình lý thuyết Da liễu, bài {m.group(1)}, tr. {m.group(2)}'
     if book == 'bhm2-gt':
         m = re.search(r'bài (\d+), trang ([\d–-]+)', sl); return f'Giáo trình Bệnh học miệng – Hàm mặt tập 2, bài {m.group(1)}, tr. {m.group(2)}; bài giảng của bộ môn'
+    if book == 'ckh-gt':
+        return CKH[lid]
     if book == 'nhi-gt':
         return f'Tài liệu học tập “{lecture_name(fn)}” ({pages_of(sl)} trang)'
     if book == 'mat-gt':
@@ -94,6 +98,11 @@ def references(book, ids):
     if book == 'bhm2-gt': return ['Giáo trình Bệnh học miệng – Hàm mặt, tập 2 (phần bệnh lý vùng hàm mặt và điều trị nội khoa).',
                                   'Bài giảng của bộ môn cho 13 bài tương ứng.',
                                   'Các chỗ giáo trình khác hướng dẫn hiện hành được ghi rõ trong khung lưu ý của từng bài (ví dụ khuyến cáo AHA về kháng sinh dự phòng viêm nội tâm mạc nhiễm khuẩn).']
+    if book == 'ckh-gt': return ['Hoàng Tử Hùng (2005). Cắn khớp học. Nhà xuất bản Y học, chi nhánh TP. Hồ Chí Minh.',
+                                 'Bài giảng môn Cắn khớp học của bộ môn (13 bài).',
+                                 'Okeson J.P. (2019). Management of Temporomandibular Disorders and Occlusion, 8th ed. Elsevier.',
+                                 'Dawson P.E. (2007). Functional Occlusion: From TMJ to Smile Design. Mosby.',
+                                 'Duminil G., Laplanche O. (2016). Occlusion Made Easy. Corlet Imprimeur.']
     if book == 'avcn2-gt': return ['Glossary môn Anh văn chuyên ngành 2 (177 từ, 15 Unit).']
     if book == 'avcn3-gt':
         seen = []

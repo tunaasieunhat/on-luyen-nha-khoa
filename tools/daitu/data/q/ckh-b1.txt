@@ -1,0 +1,725 @@
+@cb
+? Hệ thống nhai được định nghĩa là:
++ Một tổng thể, một đơn vị chức năng gồm răng – nha chu, xương hàm, khớp thái dương hàm, cơ hàm, môi – má – lưỡi, tuyến nước bọt cùng thần kinh – mạch máu
+- Tập hợp các răng trên hai cung hàm
+- Khớp thái dương hàm và các cơ nâng hàm
+- Bộ răng và mô nha chu của hai hàm
+= Hệ thống nhai là một đơn vị chức năng đa thành phần, không chỉ có răng.
+? Tên gọi khác của hệ thống nhai, hay dùng ở châu Âu và trường phái hàm học là:
++ Hệ thống hàm miệng, bộ máy nhai
+- Hệ thống tiêu hóa trên
+- Bộ máy phát âm
+- Hệ thống sọ não
+= Hệ thống nhai còn gọi là hệ thống hàm miệng hay bộ máy nhai.
+? Thành phần nào sau đây KHÔNG thuộc hệ thống nhai?
++ Thanh quản
+- Tuyến nước bọt
+- Khớp thái dương hàm
+- Hệ thống môi – má – lưỡi
+= Thanh quản không nằm trong định nghĩa hệ thống nhai.
+? Ba chức năng nguyên thủy của hệ thống nhai là:
++ Nhai, bú, nuốt
+- Nói, thở, nuốt
+- Nhai, nói, thẩm mỹ
+- Bú, nói, biểu cảm
+= Nhai, bú, nuốt là các chức năng nguyên thủy.
+? Ngoài nhai, bú, nuốt, hệ thống nhai còn có chức năng:
++ Phát âm, thẩm mỹ – biểu cảm và tư thế
+- Điều hòa thân nhiệt
+- Tạo máu
+- Lọc không khí là chính
+= Hệ thống nhai còn tham gia nói, thẩm mỹ, biểu cảm, tư thế, một phần hô hấp và vị giác.
+? Vì sao một răng riêng lẻ không tự thực hiện được chức năng nhai?
++ Vì chỉ khi các răng ở tương quan đúng với nhau và với các thành phần khác thì mới có hiệu quả nhai
+- Vì răng không có thụ thể cảm giác
+- Vì răng không có mạch máu
+- Vì răng không được gắn vào xương
+= Hiệu quả nhai đòi hỏi tương quan đúng giữa các răng và các thành phần của hệ thống nhai.
+? Phía trước, hàm dưới "khớp" với hàm trên qua bộ phận nào?
++ Răng
+- Lồi cầu
+- Đĩa khớp
+- Dây chằng bướm hàm
+= Phía trước hàm dưới khớp với hàm trên qua răng; phía sau qua lồi cầu.
+? Phía sau, hàm dưới khớp với sọ qua:
++ Lồi cầu trong khớp thái dương hàm
+- Răng cối lớn thứ ba
+- Mỏm vẹt
+- Xương móng
+= Phía sau hàm dưới khớp với sọ qua lồi cầu ở khớp thái dương hàm.
+? Thuật ngữ "ăn khớp" (articulation, contact) chỉ:
++ Sự tiếp xúc giữa các răng hai hàm ở bất kỳ tư thế nào
+- Tiếp xúc ở một vị trí đặc biệt duy nhất
+- Mối quan hệ giữa mọi thành phần của hệ thống nhai
+- Tương quan giữa lồi cầu và hõm khớp
+= Ăn khớp là tiếp xúc răng ở bất kỳ tư thế nào.
+? Thuật ngữ "khớp cắn" thường chỉ:
++ Tiếp xúc ở một vị trí đặc biệt (thường là lồng múi tối đa) hoặc tương quan răng hai hàm, ở trạng thái tĩnh
+- Mọi tiếp xúc răng trong mọi vận động
+- Mối quan hệ động giữa cơ, khớp, răng
+- Hoạt động của các cơ hàm
+= Khớp cắn mô tả trạng thái tĩnh ở một vị trí.
+? Thuật ngữ "cắn khớp" (occlusion) mang nghĩa:
++ Rộng, động: tiếp xúc răng hai hàm và các mối quan hệ qua lại giữa mọi thành phần của hệ thống nhai
+- Hẹp, tĩnh: tiếp xúc răng ở lồng múi tối đa
+- Chỉ tiếp xúc giữa các răng cửa
+- Chỉ vận động của lồi cầu
+= Cắn khớp là khái niệm động, rộng nhất.
+? "Khớp cắn trung tâm", "phân loại Angle", "cắn chéo" là ví dụ của thuật ngữ:
++ Khớp cắn
+- Ăn khớp
+- Cắn khớp
+- Cận chức năng
+= Đây là các mô tả tĩnh về một vị trí hoặc tương quan, thuộc "khớp cắn".
+? "Cản trở cắn khớp gây co thắt cơ, đau khớp" là ví dụ dùng thuật ngữ:
++ Cắn khớp
+- Ăn khớp
+- Khớp cắn
+- Tiếp xúc tĩnh
+= Mối quan hệ giữa tiếp xúc răng và cơ – khớp thuộc khái niệm cắn khớp.
+? "Tiếp xúc sang bên, tiếp xúc ra trước" là ví dụ của thuật ngữ:
++ Ăn khớp
+- Khớp cắn
+- Loạn chức năng
+- Cắn khớp học
+= Tiếp xúc ở các tư thế vận động là ăn khớp.
+? Theo định nghĩa, các mối quan hệ cắn khớp:
++ Tích lũy theo thời gian, trong điều kiện thể chất và tinh thần nhất định của mỗi cá thể
+- Cố định suốt đời, không đổi
+- Chỉ phụ thuộc hình thái răng
+- Giống nhau ở mọi người
+= Cắn khớp có yếu tố thời gian và đặc trưng cá thể.
+? Tác giả nhấn mạnh cắn khớp "không chỉ giới hạn vào việc nghiên cứu các răng ăn khớp với nhau như thế nào" là:
++ Kaplan
+- Fauchard
+- Bonwill
+- Gysi
+= Kaplan mở rộng khái niệm cắn khớp ra toàn bộ cấu trúc và chức năng hệ thống nhai.
+? Mẹo nhớ "khớp cắn = ảnh chụp, cắn khớp = phim" nhằm nhấn mạnh:
++ Khớp cắn là tĩnh, cắn khớp là động có yếu tố thời gian
+- Khớp cắn quan trọng hơn cắn khớp
+- Cắn khớp chỉ thấy trên phim X quang
+- Hai thuật ngữ đồng nghĩa
+= Khớp cắn mô tả một thời điểm; cắn khớp là quá trình động.
+? Các mối quan hệ trong hệ thống nhai thể hiện chủ yếu trên ba thành phần chính:
++ Răng – nha chu, khớp thái dương hàm, hệ thần kinh – cơ
+- Răng, lưỡi, tuyến nước bọt
+- Xương hàm trên, xương hàm dưới, xương móng
+- Môi, má, lưỡi
+= Ba thành phần chính: răng – nha chu, khớp TDH, thần kinh – cơ.
+? Ba loại quan hệ trong hệ thống nhai là:
++ Chức năng, cận chức năng, loạn chức năng
+- Tĩnh, động, hỗn hợp
+- Sinh lý, lý tưởng, thăng bằng
+- Trung tâm, lệch tâm, lui sau
+= Ba loại quan hệ: chức năng, cận chức năng, loạn chức năng.
+? Quan hệ chức năng là quan hệ:
++ Để thực hiện chức năng bình thường như nhai, nuốt, bú, nói
+- Có đau và khó chịu
+- Răng tiếp xúc nhưng không nhằm chức năng
+- Chỉ xảy ra khi ngủ
+= Quan hệ chức năng phục vụ các chức năng bình thường.
+? Hoạt động cận chức năng là:
++ Răng hai hàm tiếp xúc lặp đi lặp lại, có hoặc không ý thức, nhưng không để thực hiện chức năng
+- Hoạt động nhai thức ăn cứng
+- Mọi hoạt động có đau
+- Hoạt động nuốt nước bọt
+= Cận chức năng: lặp lại, không nhằm chức năng (nghiến, siết, cắn bút…).
+? Ví dụ của hoạt động cận chức năng:
++ Nghiến răng, siết chặt răng, cắn móng tay
+- Nhai cơm
+- Nuốt nước bọt
+- Phát âm /f/, /v/
+= Nghiến, siết, cắn vật lạ là cận chức năng.
+? Quan hệ loạn chức năng biểu hiện chủ yếu bằng:
++ Đau và/hoặc khó chịu
+- Tiếp xúc răng nhiều điểm
+- Lồng múi tối đa ổn định
+- Tăng tiết nước bọt
+= Loạn chức năng là bất thường, bệnh lý, biểu hiện đau – khó chịu.
+? Ví dụ của loạn chức năng:
++ Rối loạn thái dương hàm (loạn năng hàm sọ)
+- Nghiến răng chưa có triệu chứng
+- Nhai bên phải nhiều hơn
+- Nuốt kiểu người lớn
+= RLTDH là biểu hiện loạn chức năng.
+? Hoạt động cận chức năng chuyển thành loạn chức năng khi:
++ Vượt quá khả năng thích nghi của cá thể
+- Xảy ra vào ban ngày
+- Có tiếp xúc răng
+- Bệnh nhân nhận biết được
+= Khi tải vượt khả năng thích nghi, cận chức năng gây loạn năng.
+? Nhận định đúng về hoạt động cận chức năng:
++ Không phải là bệnh nhưng tạo lực lớn, kéo dài, theo hướng bất lợi
+- Luôn là bệnh cần điều trị ngay
+- Không bao giờ gây hại
+- Chỉ gặp ở trẻ em
+= Cận chức năng tự nó chưa là bệnh nhưng là nguy cơ.
+? Nhiều người có khớp cắn "không hoàn hảo" vẫn không có triệu chứng là nhờ:
++ Khả năng thích nghi của cá thể
+- Không có thụ thể đau
+- Khớp thái dương hàm không chịu lực
+- Răng không có dây chằng nha chu
+= Khả năng thích nghi rất khác nhau giữa các cá thể.
+? Cắn khớp học nghiên cứu:
++ Quy luật chung, đáp ứng thường gặp và tính đa dạng của các mối quan hệ trong hệ thống nhai
+- Chỉ hình thái răng
+- Chỉ bệnh lý khớp thái dương hàm
+- Chỉ kỹ thuật lên giá khớp
+= Cắn khớp học quan tâm cả quy luật chung lẫn tính đa dạng cá thể.
+? Khái niệm môn cắn khớp học là:
++ Khoa học về cấu trúc, chức năng hệ thống nhai và các quan niệm, nguyên lý về quan hệ giữa các thành phần cũng như với toàn cơ thể
+- Khoa học về vật liệu phục hồi
+- Khoa học về chỉnh hình răng mặt
+- Khoa học về phẫu thuật khớp
+= Cắn khớp học là nền tảng hình thái – chức năng của hệ thống nhai.
+? Vai trò của cắn khớp học trong Răng Hàm Mặt là:
++ Nền tảng và căn cứ cho giải pháp, thủ thuật lâm sàng của mọi chuyên ngành RHM
+- Chỉ dành cho phục hình toàn hàm
+- Chỉ dành cho chỉnh hình
+- Chỉ phục vụ nghiên cứu
+= Cắn khớp học là "sợi chỉ xuyên suốt" mọi thực hành nha khoa.
+? Phần "cắn khớp cơ sở" của chương trình gồm:
++ Giải phẫu – chức năng các thành phần, động học hàm dưới, hoạt động chức năng, sinh lý thần kinh – cơ
+- Mài chỉnh khớp cắn và máng nhai
+- Lên giá khớp mẫu hàm
+- Khám bệnh nhân rối loạn thái dương hàm
+= Cắn khớp cơ sở là phần nền về cấu trúc – chức năng.
+? Phần "mô phỏng lâm sàng" của chương trình cắn khớp học gồm:
++ Giá khớp, cung mặt, lên giá khớp mẫu hàm, phân tích khớp cắn trên giá khớp
+- Mài chỉnh và máng nhai
+- Động học hàm dưới
+- Khám khớp cắn trên bệnh nhân
+= Mô phỏng lâm sàng dựa trên giá khớp và cung mặt.
+? Phần "điều trị cắn khớp" gồm:
++ Mài điều chỉnh khớp cắn, máng nhai, điều trị bệnh nhân RLTDH
+- Giải phẫu cơ hàm
+- Phân loại vận động hàm dưới
+- Lịch sử cắn khớp học
+= Điều trị cắn khớp: mài chỉnh, máng nhai, điều trị RLTDH.
+? Phần "cắn khớp lâm sàng" gồm:
++ Các vấn đề về khớp cắn, rối loạn thái dương hàm, khám khớp cắn
+- Giải phẫu xương sọ
+- Giá khớp và cung mặt
+- Sinh lý thần kinh – cơ
+= Cắn khớp lâm sàng: vấn đề khớp cắn, RLTDH, khám khớp cắn.
+? Trong thực hành môn cắn khớp học, sinh viên tự đánh giá kỹ năng bằng:
++ Bảng kiểm (checklist)
+- Phim X quang
+- Thang điểm đau VAS
+- Điện cơ đồ
+= Kỹ năng thực hành được tự đánh giá theo bảng kiểm.
+? Giáo trình tiếng Việt chính của môn cắn khớp học là:
++ Cắn khớp học – Hoàng Tử Hùng (2005)
+- Giải phẫu răng – Lê Văn Tuyến
+- Mô phôi răng miệng
+- Bệnh học miệng
+= Tài liệu chính: Cắn khớp học, Hoàng Tử Hùng, 2005.
+? Sách "Functional Occlusion – From TMJ to Smile Design" là của tác giả:
++ Peter E. Dawson
+- Jeffrey P. Okeson
+- Gérard Duminil
+- Arne Posselt
+= Functional Occlusion là của Dawson (2007).
+? Sách "Management of Temporomandibular Disorders and Occlusion" là của:
++ Jeffrey P. Okeson
+- Peter E. Dawson
+- Hoàng Tử Hùng
+- Clyde Schuyler
+= Okeson là tác giả Management of TMD and Occlusion.
+? Mốc mở đầu nha khoa hiện đại là năm 1728, khi:
++ Pierre Fauchard xuất bản "Người nha sĩ hay thủ thuật nha khoa"
+- Gariot lên giá khớp đầu tiên
+- Bonwill mô tả tam giác đều
+- Spee mô tả đường cong
+= Fauchard 1728 được xem là cha đẻ nha khoa hiện đại.
+? Cắn khớp học hình thành từ khoảng:
++ Giữa thế kỷ 19
+- Thế kỷ 16
+- Đầu thế kỷ 21
+- Năm 1980
+= Cắn khớp học hình thành từ giữa thế kỷ 19, chia 3 giai đoạn.
+? Lịch sử cắn khớp học được chia thành mấy giai đoạn?
++ Ba
+- Hai
+- Bốn
+- Năm
+= Ba giai đoạn: đến 1930, 1930–1980, 1980 đến nay.
+? Người lấy dấu hai hàm bằng sáp ong năm 1756 là:
++ P. Pfaff
+- J.B. Gariot
+- W.G. Bonwill
+- C. Christensen
+= Pfaff 1756 – tiền thân lấy dấu cắn đóng miệng.
+? Người lên giá khớp mẫu hàm đầu tiên (1805) là:
++ J.B. Gariot
+- J. Cameron
+- A. Gysi
+- R.L. Hanau
+= Gariot 1805: giá khớp thạch cao, sau là giá khớp bản lề.
+? Bằng sáng chế giá khớp đầu tiên (1840) thuộc về:
++ J. Cameron
+- J.B. Gariot
+- F.H. Balkwill
+- G.S. Monson
+= Cameron 1840 – bằng sáng chế giá khớp đầu tiên.
+? Tam giác Bonwill là:
++ Tam giác đều cạnh khoảng 10 cm nối hai tâm lồi cầu và điểm răng cửa
+- Tam giác vuông nối ba điểm trên mặt nhai
+- Tam giác cạnh 5 cm nối hai răng nanh và răng cửa
+- Tam giác nối hai lỗ tai và mũi
+= Bonwill: tam giác đều cạnh 10 cm.
+? Người mô tả đường cong Spee (1890) là:
++ F.G. von Spee
+- G.S. Monson
+- G.H. Wilson
+- W.G. Bennett
+= Von Spee mô tả đường cong mang tên ông năm 1890.
+? Hiện tượng Christensen là:
++ Hở răng sau khi đưa hàm dưới ra trước
+- Lồi cầu dịch ngang khi sang bên
+- Tiếng kêu khớp khi há
+- Mòn răng do nghiến
+= Christensen 1901: khi hàm ra trước, răng sau hở ra.
+? Người mô tả sự dịch chuyển ngang của hàm dưới (1907) là:
++ W.G. Bennett
+- C. Christensen
+- A. Gysi
+- B.B. McCollum
+= Vận động Bennett, 1907.
+? Thuyết chỏm cầu (1918) với tâm cầu cách đều hai lồi cầu 10 cm là của:
++ G.S. Monson
+- F.G. von Spee
+- W.G. Bonwill
+- R.L. Hanau
+= Monson 1918 – thuyết chỏm cầu.
+? Bộ năm Hanau là:
++ Năm yếu tố tạo khớp cắn thăng bằng
+- Năm thành phần của hệ thống nhai
+- Năm dấu hiệu ổn định khớp cắn
+- Năm bước lên giá khớp
+= Hanau nêu 5 yếu tố tạo khớp cắn thăng bằng.
+? Người sáng lập trường phái hàm học (gnathology) và lý thuyết trục bản lề là:
++ B.B. McCollum
+- C.H. Schuyler
+- A. Posselt
+- P.E. Dawson
+= McCollum 1926 – trường phái hàm học.
+? Năm 1929, Schuyler cho rằng khớp cắn trung tâm cần đạt khi:
++ Lồi cầu ở tương quan trung tâm
+- Lồi cầu ở vị trí ra trước tối đa
+- Hàm dưới ở tư thế nghỉ
+- Răng cửa đối đầu
+= Schuyler: KCTT phải đạt khi lồi cầu ở TQTT.
+? Năm 1935, Schuyler đề xuất kỹ thuật:
++ Mài chỉnh có chọn lọc từng sườn nghiêng
+- Lên giá khớp bằng cung mặt động
+- Ghi điện cơ cơ hàm
+- Làm máng nhai mềm
+= Mài chọn lọc thay cho mài "may rủi".
+? Posselt (1957) nổi tiếng với nghiên cứu:
++ Vận động biên của điểm răng cửa
+- Đường cong bù trừ
+- Giá khớp điều chỉnh hoàn toàn
+- Phân loại khớp cắn
+= Sơ đồ Posselt mô tả vận động biên.
+? Trong giai đoạn 1930–1980, hai quan niệm lớn về hướng dẫn sang bên là:
++ Khớp cắn lý tưởng (hướng dẫn răng nanh) và khớp cắn tối ưu (chức năng nhóm)
+- Khớp cắn sinh lý và không sinh lý
+- Khớp cắn hạng I và hạng II
+- Khớp cắn hở và khớp cắn sâu
+= Hai quan niệm: răng nanh và chức năng nhóm.
+? Quan điểm thắng thế từ năm 1980 đến nay là:
++ Cắn khớp phù hợp với chức năng, tôn trọng đặc trưng cá thể
+- Mài răng thật cho giống răng giả
+- Áp dụng một khuôn mẫu khớp cắn lý tưởng cho mọi người
+- Chỉ dựa vào hình thái răng
+= Điều trị từng bệnh nhân, không theo khuôn mẫu.
+? Mẹo "3 cái 10 cm" liên quan đến:
++ Tam giác Bonwill cạnh 10 cm và chỏm cầu Monson bán kính 10 cm
+- Độ há miệng, độ cắn chìa, độ cắn phủ
+- Ba trụ xương mặt
+- Ba đường cong bù trừ
+= Bonwill và Monson cùng dùng con số 10 cm.
+? Đường cong Spee là đường cong nhìn từ:
++ Bên (theo chiều trước – sau)
+- Trước (theo chiều ngang)
+- Trên (mặt phẳng ngang)
+- Dưới
+= Spee nhìn từ bên; Wilson nhìn từ trước.
+? Đường cong Wilson là đường cong nhìn từ:
++ Phía trước (theo chiều ngang)
+- Phía bên (trước – sau)
+- Mặt phẳng ngang
+- Phía sau đầu
+= Wilson là đường cong ngang giữa răng sau hai bên.
+? Tuyến nước bọt thuộc hệ thống nhai vì:
++ Tham gia chức năng nhai, nuốt (tạo viên thức ăn, bôi trơn)
+- Tạo ra lực nhai
+- Chi phối thần kinh cơ hàm
+- Là nơi bám của cơ cắn
+= Nước bọt giúp nhào trộn, tạo viên, nuốt.
+@vd
+? Một bệnh nhân được trám một răng cối hơi cao. Vài ngày sau bệnh nhân mỏi hàm, đau vùng trước tai. Điều này minh họa:
++ Mối quan hệ hai chiều giữa tiếp xúc mặt nhai và cơ – khớp (khái niệm cắn khớp)
+- Khái niệm ăn khớp ở tư thế sang bên
+- Khớp cắn hạng II Angle
+- Hiện tượng Christensen
+= Thay đổi mặt nhai ảnh hưởng đến cơ và khớp – nội dung của cắn khớp.
+? Bệnh nhân đang co thắt cơ chân bướm ngoài, khi cắn thấy "răng chạm không như mọi khi". Giải thích phù hợp nhất:
++ Rối loạn cơ làm hàm dưới không đạt tương quan vốn có, gây tiếp xúc răng bất thường
+- Răng bị trồi do mất răng đối diện
+- Do mòn răng sinh lý
+- Do nghiến răng ban đêm làm mòn
+= Quan hệ hai chiều: cơ – khớp rối loạn cũng làm thay đổi tiếp xúc răng.
+? Sinh viên mô tả "bệnh nhân cắn chéo răng 26". Thuật ngữ phù hợp để gọi tình trạng này là:
++ Khớp cắn (mô tả tương quan tĩnh)
+- Cắn khớp
+- Ăn khớp sang bên
+- Loạn chức năng
+= Cắn chéo là mô tả tương quan tĩnh – khớp cắn.
+? Khi khám bệnh nhân trượt hàm sang phải và ghi nhận răng nanh hai bên chạm nhau, sinh viên đang khảo sát:
++ Ăn khớp (tiếp xúc ở tư thế lệch tâm)
+- Khớp cắn trung tâm
+- Cắn khớp toàn bộ
+- Tư thế nghỉ
+= Tiếp xúc trong vận động là ăn khớp.
+? Một sinh viên nghiến răng nhiều trong mùa thi nhưng không đau, không mỏi. Phân loại quan hệ phù hợp:
++ Cận chức năng
+- Chức năng
+- Loạn chức năng
+- Khớp cắn lý tưởng
+= Nghiến không triệu chứng là cận chức năng.
+? Một người nghiến răng lâu năm, nay đau cơ cắn và há miệng hạn chế. Quan hệ đã chuyển sang:
++ Loạn chức năng do vượt khả năng thích nghi
+- Chức năng bình thường
+- Cận chức năng không triệu chứng
+- Khớp cắn thăng bằng
+= Có đau, giới hạn vận động → loạn chức năng.
+? Hai bệnh nhân có cùng mức độ sai khớp cắn, một người đau khớp, một người không. Giải thích hợp lý nhất:
++ Khả năng thích nghi khác nhau giữa các cá thể
+- Một người không có khớp thái dương hàm
+- Một người không có thụ thể đau ở răng
+- Do khác nhóm máu
+= Đáp ứng phụ thuộc khả năng thích nghi cá thể.
+? Một bác sĩ định mài răng mọi bệnh nhân để đạt hướng dẫn răng nanh dù họ không có triệu chứng. Quan điểm này vi phạm nguyên tắc:
++ Tôn trọng đặc trưng cá thể, không áp đặt một khuôn mẫu khớp cắn lý tưởng
+- Mài chọn lọc từng sườn nghiêng
+- Lên giá khớp trước khi mài
+- Ghi điện cơ trước điều trị
+= Điều trị cắn khớp không áp đặt khuôn mẫu.
+? Bác sĩ chỉnh hình làm thay đổi vị trí răng toàn hàm. Vì sao cần kiến thức cắn khớp học?
++ Vì thay đổi răng làm thay đổi tư thế lồng múi và vị trí lồi cầu, ảnh hưởng cơ – khớp
+- Vì chỉnh hình không liên quan khớp
+- Vì chỉ cần thẩm mỹ là đủ
+- Vì răng chỉnh hình không tiếp xúc nhau
+= Mọi chuyên ngành làm thay đổi mặt nhai đều cần cắn khớp học.
+? Thói quen cắn bút khi học bài thuộc loại quan hệ nào?
++ Cận chức năng không tiếp xúc răng trực tiếp
+- Chức năng phát âm
+- Loạn chức năng
+- Chức năng nhai
+= Cắn vật lạ là cận chức năng.
+? Một nha sĩ chỉ quan tâm "răng này có lỗ sâu" mà không xét các răng, khớp, cơ còn lại. Cách nhìn này trái với quan niệm:
++ Hệ thống nhai là một đơn vị chức năng, nha khoa toàn diện
+- Khớp cắn là trạng thái tĩnh
+- Ăn khớp ở mọi tư thế
+- Lịch sử trường phái hàm học
+= Mỗi can thiệp cần đặt trong toàn bộ hệ thống nhai.
+? Phục hình toàn hàm trước đây hay áp dụng khớp cắn thăng bằng. Việc mài răng thật cho giống răng giả (giai đoạn 1930–1980) nay bị xem là:
++ Không phù hợp, vì răng thật cần tôn trọng chức năng và đặc trưng cá thể
+- Bắt buộc với mọi bệnh nhân
+- Phương pháp duy nhất đúng
+- Chỉ áp dụng cho trẻ em
+= Quan điểm hiện nay không mài răng thật theo khuôn mẫu răng giả.
+? Bệnh nhân có đau đầu, đau mặt kéo dài khi có tiếp xúc sớm ở răng mới bọc mão. Nhóm thuật ngữ nào mô tả đúng nhất vấn đề?
++ Cản trở cắn khớp gây loạn chức năng
+- Ăn khớp sang bên bình thường
+- Khớp cắn lý tưởng
+- Cận chức năng không triệu chứng
+= Cản trở gây đau là vấn đề cắn khớp – loạn chức năng.
+? Khi lên giá khớp mẫu hàm để phân tích khớp cắn, sinh viên đang học phần nào của chương trình?
++ Mô phỏng lâm sàng
+- Cắn khớp cơ sở
+- Điều trị cắn khớp
+- Lịch sử cắn khớp học
+= Giá khớp, cung mặt thuộc mô phỏng lâm sàng.
+? Khi làm máng nhai cho bệnh nhân RLTDH, sinh viên đang thực hiện nội dung:
++ Điều trị cắn khớp
+- Cắn khớp cơ sở
+- Mô phỏng lâm sàng
+- Khám ngoài miệng
+= Máng nhai thuộc điều trị cắn khớp.
+? Một bệnh nhân mất răng sau, khó phát âm và mặt có vẻ "già đi". Chức năng nào của hệ thống nhai bị ảnh hưởng ngoài nhai?
++ Phát âm và thẩm mỹ – biểu cảm
+- Tạo máu
+- Điều hòa nhiệt
+- Bài tiết
+= Hệ thống nhai còn có chức năng phát âm và thẩm mỹ.
+? Trên mẫu hàm, sinh viên đo khoảng cách hai lồi cầu và điểm răng cửa xấp xỉ bằng nhau, khoảng 10 cm. Đây là:
++ Tam giác Bonwill
+- Chỏm cầu Monson
+- Đường cong Spee
+- Góc Bennett
+= Tam giác đều cạnh ~10 cm là tam giác Bonwill.
+? Khi bệnh nhân đưa hàm ra trước, sinh viên thấy răng sau tách xa nhau. Hiện tượng này mang tên:
++ Hiện tượng Christensen
+- Vận động Bennett
+- Hiện tượng Popov
+- Đường cong Wilson
+= Christensen mô tả răng sau hở khi đưa hàm ra trước.
+? Khi sang bên, hàm dưới có dịch chuyển ngang một đoạn ngắn. Đây là vận động mang tên:
++ Bennett
+- Christensen
+- Spee
+- Posselt
+= Dịch ngang hàm dưới khi sang bên là vận động Bennett.
+? Nhìn mẫu hàm từ phía bên, sinh viên thấy các đỉnh múi răng sau dưới tạo đường cong lõm lên. Đường cong đó là:
++ Đường cong Spee
+- Đường cong Wilson
+- Chỏm cầu Monson
+- Tam giác Bonwill
+= Nhìn từ bên là đường cong Spee.
+? Nhìn từ phía trước, các múi răng cối dưới hai bên tạo đường cong lõm lên. Đây là:
++ Đường cong Wilson
+- Đường cong Spee
+- Đường Frankfort
+- Đường cắn khớp trung tâm
+= Đường cong ngang là Wilson.
+? Một sinh viên nói: "Khớp cắn là mối quan hệ động giữa mọi thành phần hệ thống nhai". Câu này sai ở chỗ:
++ Đó là định nghĩa của cắn khớp; khớp cắn là trạng thái tĩnh
+- Đó là định nghĩa của ăn khớp
+- Khớp cắn không liên quan răng
+- Không có chỗ sai
+= Nhầm khớp cắn với cắn khớp.
+? Bệnh nhân siết chặt răng khi tập tạ nặng, không triệu chứng. Bác sĩ nên hiểu đây là:
++ Hoạt động cận chức năng cần theo dõi, chưa phải bệnh
+- Bệnh lý phải mài chỉnh ngay
+- Chức năng nhai bình thường
+- Loạn năng khớp nặng
+= Cận chức năng là nguy cơ, cần theo dõi khả năng thích nghi.
+? Một bác sĩ phục hình làm cầu răng mà không kiểm tra tiếp xúc khi sang bên. Rủi ro chính là:
++ Tạo cản trở trong vận động, ảnh hưởng cơ – khớp
+- Không ảnh hưởng gì vì chỉ cần tiếp xúc ở lồng múi
+- Cầu răng sẽ đổi màu
+- Giảm tiết nước bọt
+= Phục hồi phải hài hòa cả trong các vận động.
+? Một bệnh nhân lệch hàm do co thắt cơ, khi đóng hàm chạm sớm một răng. Bác sĩ mài ngay răng đó. Sai lầm là:
++ Bỏ qua chiều ngược lại: rối loạn cơ làm thay đổi tiếp xúc, cần xử lý cơ – khớp trước
+- Mài sai dụng cụ
+- Không lấy dấu trước
+- Không chụp phim răng
+= Mài răng khi hàm chưa ổn định là sai, vì quan hệ là hai chiều.
+? Trong số các mốc sau, mốc nào thể hiện bước chuyển từ tiếp cận hình thái sang nghiên cứu chức năng?
++ Posselt nghiên cứu vận động biên, ghi điện cơ và ghi vận động
+- Gariot lên giá khớp thạch cao
+- Pfaff lấy dấu sáp ong
+- Cameron cấp bằng sáng chế giá khớp
+= Posselt và kỹ thuật ghi chức năng giúp thoát khỏi tiếp cận hình thái đơn thuần.
+? Hai sinh viên tranh luận về hướng dẫn răng nanh và chức năng nhóm. Theo quan điểm hiện nay, nên:
++ Chọn theo đặc điểm và chức năng của từng bệnh nhân
+- Luôn chọn hướng dẫn răng nanh
+- Luôn chọn chức năng nhóm
+- Mài để không còn hướng dẫn
+= Không áp đặt một kiểu hướng dẫn cho mọi người.
+? Một bệnh nhân có tiếp xúc răng trong lúc nuốt nước bọt nhiều lần trong ngày. Đây là quan hệ:
++ Chức năng (nuốt)
+- Cận chức năng
+- Loạn chức năng
+- Bệnh lý
+= Nuốt là chức năng bình thường.
+? Bác sĩ nhổ răng cối lớn và không phục hồi; vài năm sau răng đối diện trồi, răng kế bên nghiêng. Điều này cho thấy:
++ Thay đổi một thành phần kéo theo thay đổi các thành phần khác của hệ thống nhai
+- Răng không liên quan với nhau
+- Nhổ răng không cần cân nhắc cắn khớp
+- Chỉ do sâu răng
+= Các thành phần tác động qua lại theo thời gian.
+? Khi khám, bác sĩ hỏi thêm về stress, giấc ngủ, công việc của bệnh nhân đau hàm. Lý do phù hợp với định nghĩa cắn khớp là:
++ Quan hệ cắn khớp tích lũy theo thời gian trong điều kiện thể chất và tinh thần của mỗi cá thể
+- Bác sĩ muốn kéo dài thời gian khám
+- Stress không liên quan
+- Chỉ để ghi bệnh án đủ mục
+= Yếu tố tinh thần là một phần của định nghĩa cắn khớp.
+? Một sinh viên học thuộc lòng các mốc lịch sử nhưng không đọc trước bài. Theo phương pháp học được khuyến nghị, nên:
++ Đọc bài trước, thảo luận, đặt câu hỏi trên lớp và thực hành theo bảng kiểm
+- Chỉ nghe giảng
+- Chỉ đọc sách tiếng Anh
+- Chỉ thực hành, không cần lý thuyết
+= Phương pháp học chủ động gồm lý thuyết và thực hành.
+? Một nha sĩ trám xong răng, hỏi bệnh nhân "có cộm không?" và cho cắn giấy cắn. Việc này thể hiện:
++ Ứng dụng cắn khớp học trong chữa răng hằng ngày
+- Thủ thuật lên giá khớp
+- Thủ thuật làm máng nhai
+- Khám thần kinh sọ
+= Kiểm tra tiếp xúc sau trám là ứng dụng cắn khớp.
+? Bệnh nhân há miệng lệch, có tiếng kêu khớp và đau khi nhai. Theo ba loại quan hệ, đây là:
++ Loạn chức năng
+- Chức năng
+- Cận chức năng
+- Khớp cắn lý tưởng
+= Có triệu chứng bệnh lý → loạn chức năng.
+? Bác sĩ dùng giá khớp để thử mài trên mẫu trước khi mài trên bệnh nhân. Ý nghĩa chính là:
++ Tiên đoán kết quả của can thiệp không hoàn nguyên
+- Để bệnh nhân không cần đến khám
+- Để không cần giấy cắn
+- Để thay thế khám lâm sàng
+= Mài thử trên mẫu giúp lường trước kết quả.
+@nc
+? Bệnh nhân A có khớp cắn hạng II, không đau, nhai tốt; bệnh nhân B có khớp cắn hạng I đẹp nhưng đau khớp, mỏi cơ. Nhận định đúng nhất:
++ Hình thái khớp cắn không quyết định trực tiếp chức năng; B mới cần được điều trị
+- A cần điều trị trước vì sai khớp cắn
+- Cả hai đều khỏe vì không mất răng
+- B không cần điều trị vì khớp cắn đẹp
+= Đánh giá theo chức năng và triệu chứng, không theo hình thái đơn thuần.
+? Một bệnh nhân đến vì nghiến răng, chưa có triệu chứng, răng mòn nhẹ. Hướng xử trí phù hợp quan điểm hiện đại:
++ Giải thích, theo dõi, bảo vệ răng nếu cần, tìm yếu tố stress; không mài chỉnh hàng loạt
+- Mài toàn bộ răng cho thăng bằng
+- Nhổ răng khôn để hết nghiến
+- Bọc mão toàn hàm ngay
+= Cận chức năng chưa gây bệnh: theo dõi, bảo vệ, tránh can thiệp không hoàn nguyên.
+? Vì sao định nghĩa cắn khớp nhấn mạnh "tích lũy theo thời gian"?
++ Vì tác động nhỏ, lặp lại (như cận chức năng, tiếp xúc cao) có thể gây biến đổi dần ở răng, cơ, khớp
+- Vì răng chỉ mọc vào một thời điểm
+- Vì khớp thái dương hàm không thay đổi
+- Vì cắn khớp chỉ có ở người già
+= Hệ thống nhai thích nghi – mất bù theo thời gian.
+? Một bác sĩ nói: "Bệnh nhân bị đau khớp, chắc chắn do khớp cắn sai, cứ mài cho đúng là hết." Phân tích đúng:
++ Sai, vì loạn năng là đa yếu tố (cơ, khớp, tâm lý, thích nghi); mài là không hoàn nguyên, cần chẩn đoán đầy đủ
+- Đúng, vì mọi đau khớp do khớp cắn
+- Đúng nếu mài nhiều răng
+- Sai vì nên nhổ răng thay cho mài
+= Không quy giản loạn năng về một nguyên nhân duy nhất.
+? So sánh tiếp cận "giai đoạn đến 1930" và "từ 1980 đến nay", điểm khác biệt cốt lõi là:
++ Từ cơ học – hình thái (dụng cụ, công thức) chuyển sang chức năng và đặc trưng cá thể
+- Từ chức năng chuyển sang hình thái
+- Không có khác biệt
+- Từ răng giả chuyển sang chỉ nghiên cứu răng sữa
+= Hiện nay ưu tiên chức năng và cá thể hóa.
+? Vì sao bác sĩ nha chu cũng cần cắn khớp học?
++ Vì lực khớp cắn bất lợi (chấn thương khớp cắn) làm nặng thêm tổn thương mô nâng đỡ, và việc điều trị nha chu có thể cần điều chỉnh khớp cắn hỗ trợ
+- Vì nha chu chỉ liên quan vi khuẩn
+- Vì nha chu không liên quan lực nhai
+- Vì cắn khớp học dạy cạo vôi
+= Lực khớp cắn ảnh hưởng mô nha chu.
+? Một bệnh nhân phục hình toàn hàm được thiết kế khớp cắn thăng bằng, trong khi bệnh nhân răng thật được giữ hướng dẫn răng nanh. Cách làm này:
++ Hợp lý vì nhu cầu ổn định hàm giả khác với bộ răng tự nhiên
+- Mâu thuẫn, phải dùng một kiểu cho cả hai
+- Sai, răng thật cũng phải thăng bằng
+- Sai, hàm giả phải hướng dẫn răng nanh
+= Thăng bằng giúp hàm giả không bập bênh; răng thật thường không cần.
+? Một sinh viên lập luận: "Nghiến răng là cận chức năng nên không cần quan tâm." Phản biện đúng:
++ Cận chức năng tạo lực lớn, kéo dài, hướng bất lợi; khi vượt khả năng thích nghi sẽ gây loạn năng nên cần phát hiện và theo dõi
+- Đúng, vì cận chức năng vô hại
+- Cận chức năng chỉ ở trẻ em
+- Cận chức năng luôn đau nên dễ phát hiện
+= Cận chức năng là yếu tố nguy cơ quan trọng.
+? Trong ba thành phần chính (răng – nha chu, khớp TDH, thần kinh – cơ), thành phần nào điều phối và có vai trò "thích nghi" quan trọng nhất?
++ Hệ thần kinh – cơ, nhờ các phản xạ và chương trình vận động
+- Răng, vì cứng nhất
+- Khớp TDH, vì không thay đổi
+- Tuyến nước bọt
+= Thần kinh – cơ điều hòa và giúp thích nghi.
+? Bệnh nhân có răng trám cao, sau vài tuần tự hết cộm, nhưng răng đó lung lay nhẹ và ê. Giải thích theo cắn khớp học:
++ Hệ thống thích nghi bằng cách dời răng/đổi đường đóng hàm, nhưng trả giá bằng chấn thương ở răng – nha chu
+- Miếng trám tự mòn hết mà không hậu quả
+- Răng tự dài ra
+- Do nước bọt hòa tan miếng trám
+= Thích nghi có thể kèm tổn thương ở thành phần yếu nhất.
+? Một sinh viên giải thích hiện tượng Christensen là do lồi cầu trượt xuống dốc lồi khớp khi ra trước. Ý nghĩa lâm sàng của hiện tượng này là:
++ Giúp răng sau nhả khớp khi ra trước; cần tính đến khi làm phục hình để tránh cản trở
+- Gây đau khớp bắt buộc
+- Chứng tỏ khớp cắn bệnh lý
+- Không có ý nghĩa
+= Lồi cầu đi xuống làm hở răng sau – cơ sở của sự nhả khớp.
+? Bác sĩ phẫu thuật gãy xương hàm cố định hai hàm ở tư thế răng ăn khớp. Vì sao cần nắm lồng múi tối đa trước chấn thương của bệnh nhân?
++ Vì cố định sai tương quan làm sai khớp cắn, ảnh hưởng chức năng và khớp TDH lâu dài
+- Vì chỉ cần xương liền là đủ
+- Vì khớp cắn không quan trọng trong phẫu thuật
+- Vì răng sẽ tự về đúng chỗ
+= Phẫu thuật hàm mặt cũng dựa trên cắn khớp học.
+? Giả sử bệnh nhân có khớp cắn chéo một bên từ nhỏ, không triệu chứng. Bác sĩ chỉnh nha đề nghị điều trị chủ yếu vì lý do thẩm mỹ. Theo quan niệm hiện đại về cắn khớp, điều cần cân nhắc:
++ Lợi ích – nguy cơ, mong muốn bệnh nhân và khả năng thích nghi; không bắt buộc điều trị chỉ vì lệch khỏi chuẩn hình thái
+- Bắt buộc điều trị vì không đúng chuẩn lý tưởng
+- Không được điều trị
+- Mài chỉnh để hết cắn chéo
+= Quyết định điều trị dựa trên chức năng, nguyện vọng, nguy cơ.
+? Điểm chung giữa các mốc Bonwill, Monson, Hanau là:
++ Cố gắng hình học hóa, toán học hóa khớp cắn để chế tạo giá khớp và răng giả thăng bằng
+- Nghiên cứu điện cơ đồ
+- Đề cao tâm lý bệnh nhân
+- Nghiên cứu răng sữa
+= Đây là giai đoạn tiếp cận cơ học – hình thái.
+? Một bệnh nhân đau vùng mặt mạn tính, khám không thấy bất thường khớp cắn, cơ, khớp. Theo cách nhìn toàn diện, bác sĩ nên:
++ Nghĩ đến nguyên nhân ngoài hệ thống nhai và phối hợp chuyên khoa, tránh can thiệp khớp cắn không cần thiết
+- Mài chỉnh khớp cắn để thử
+- Nhổ răng nghi ngờ
+- Làm phục hình toàn hàm
+= Không phải mọi đau mặt đều do khớp cắn.
+? Bệnh nhân có "khớp cắn đẹp" theo phân loại Angle nhưng khi trượt sang trái có tiếp xúc mạnh ở răng cối bên phải. Phát biểu đúng:
++ Đánh giá khớp cắn tĩnh chưa đủ, phải đánh giá cả ăn khớp trong vận động và quan hệ cơ – khớp
+- Khớp cắn đẹp thì không thể có cản trở
+- Chỉ cần đánh giá lồng múi tối đa
+- Tiếp xúc bên phải khi sang trái là bình thường bắt buộc
+= Cắn khớp là khái niệm động, cần khám cả vận động.
+? Tại sao trong định nghĩa hệ thống nhai có cả "cơ cấu thần kinh – cơ và mạch máu"?
++ Vì chúng chi phối, nuôi dưỡng và duy trì chức năng của các cơ quan khác; rối loạn của chúng biểu hiện thành loạn năng hệ thống nhai
+- Vì chúng tạo hình dạng răng
+- Vì để đủ thành phần cho đẹp
+- Vì mạch máu tạo lực nhai
+= Thần kinh – mạch máu là phần không thể tách rời của đơn vị chức năng.
+? Lập luận "khớp cắn lý tưởng là chuẩn tham chiếu, không phải mục tiêu bắt buộc" có ý nghĩa thực hành:
++ Dùng để nhận diện bất thường và định hướng phục hồi lớn, nhưng không can thiệp chỉ để đạt chuẩn ở người khỏe
+- Mọi bệnh nhân phải đạt chuẩn lý tưởng
+- Không cần biết khớp cắn lý tưởng
+- Chỉ dùng cho răng sữa
+= Chuẩn lý tưởng là thước đo, không phải khuôn áp đặt.
+? Bệnh nhân lớn tuổi mòn răng đều, không triệu chứng, nhai tốt. Sinh viên đề nghị phục hồi toàn bộ "để nâng khớp cắn về chuẩn". Nhận xét:
++ Không có chỉ định nếu hệ thống đang thích nghi tốt; can thiệp lớn có thể phá vỡ sự cân bằng
+- Bắt buộc phục hồi toàn bộ
+- Phải mài thêm cho đều
+- Nên nhổ răng mòn
+= Tôn trọng sự thích nghi đã đạt được của cá thể.
+? Một nghiên cứu cho thấy nhiều người có khớp cắn sai nhưng không có RLTDH. Kết luận phù hợp nhất:
++ Mối liên quan giữa hình thái khớp cắn và RLTDH không trực tiếp; còn có yếu tố thích nghi, cận chức năng, tâm lý
+- Khớp cắn không bao giờ liên quan RLTDH
+- RLTDH chỉ do di truyền
+- Khớp cắn sai luôn gây RLTDH
+= Đây là cơ sở cho quan điểm đa yếu tố hiện nay.
+@vd
+? Bệnh nhân mất toàn bộ răng sau một bên, chỉ nhai bên còn lại. Sau vài năm thấy đau cơ cắn bên nhai. Giải thích theo quan niệm hệ thống nhai:
++ Mất cân bằng ở thành phần răng làm thay đổi hoạt động cơ và tải lên khớp
+- Do vi khuẩn từ răng mất lan sang cơ
+- Do tuyến nước bọt giảm tiết
+- Không liên quan đến mất răng
+= Các thành phần tác động qua lại; mất răng làm thay đổi chức năng cơ – khớp.
+? Một bác sĩ đánh giá "khớp cắn tốt" chỉ dựa vào phân loại Angle hạng I. Điều còn thiếu theo khái niệm cắn khớp là:
++ Đánh giá tiếp xúc trong vận động và tình trạng cơ – khớp
+- Đo màu răng
+- Chụp phim toàn cảnh bắt buộc
+- Đếm số răng sâu
+= Cắn khớp gồm cả vận động và cơ – khớp.
+@nc
+? Một sinh viên cho rằng hệ thống nhai chỉ cần răng đều và đẹp là đủ chức năng. Phản biện tốt nhất:
++ Chức năng phụ thuộc sự phối hợp răng – khớp – cơ – thần kinh; răng đẹp vẫn có thể loạn năng nếu phối hợp kém
+- Đúng, răng đẹp là đủ
+- Chỉ cần khớp tốt, răng không quan trọng
+- Chỉ cần nước bọt đủ
+= Hệ thống nhai là đơn vị chức năng đa thành phần.
+? Bệnh nhân đến phục hình toàn hàm có khớp TDH thoái hóa. Theo cắn khớp học, kế hoạch nên:
++ Đánh giá và ổn định khớp – cơ trước, rồi thiết kế khớp cắn phù hợp với tình trạng khớp
+- Làm phục hình ngay theo chuẩn lý tưởng
+- Bỏ qua khớp vì đã mất răng
+- Chỉ quan tâm thẩm mỹ
+= Phục hình phải hài hòa với khớp và cơ của bệnh nhân.
+? Vì sao lịch sử cắn khớp học cho thấy cần thận trọng với các "công thức" khớp cắn?
++ Vì các mô hình hình học (Bonwill, Monson) là giá trị trung bình, không phản ánh đúng sinh học từng cá thể
+- Vì các công thức đều sai hoàn toàn
+- Vì công thức chỉ dùng cho răng sữa
+- Vì công thức đã bị cấm
+= Giá trị trung bình chỉ là tham khảo.
+? Một bệnh nhân có tiếp xúc sớm nhưng hoàn toàn không triệu chứng nhiều năm. Quyết định hợp lý:
++ Theo dõi, giải thích; chỉ can thiệp khi có chỉ định như loạn năng hoặc chuẩn bị phục hồi lớn
+- Mài ngay để phòng bệnh
+- Bọc mão toàn bộ răng
+- Nhổ răng có tiếp xúc sớm
+= Không điều trị dự phòng bằng can thiệp không hoàn nguyên khi không cần.

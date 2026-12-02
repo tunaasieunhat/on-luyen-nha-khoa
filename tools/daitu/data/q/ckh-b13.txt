@@ -1,0 +1,727 @@
+@cb
+? Giá khớp là:
++ Khí cụ cơ học đại diện cho khớp thái dương hàm và hai hàm, mô phỏng một số hoặc tất cả chuyển động hàm dưới
+- Dụng cụ lấy dấu răng
+- Dụng cụ đo lực cắn
+- Máng nhai
+= Định nghĩa giá khớp.
+? Theo giáo trình, giá khớp là dụng cụ cho phép:
++ Mô phỏng sự liên hệ các mẫu hàm của hai cung hàm
+- Đo độ há miệng
+- Ghi điện cơ
+- Chụp phim khớp
+= Định nghĩa giáo trình.
+? Chức năng chẩn đoán của giá khớp là:
++ Quan sát tương quan răng dễ dàng, kể cả mặt trong, không bị phản xạ thần kinh – cơ che lấp
+- Làm máng nhai
+- Gây tê
+- Lấy cao răng
+= Chẩn đoán.
+? Wax-up trên giá khớp giúp:
++ Hình dung trước thẩm mỹ và chức năng của phục hồi, lập kế hoạch
+- Lấy dấu
+- Đo màu răng
+- Gây tê
+= Lập kế hoạch.
+? Điều trị thử trên giá khớp gồm:
++ Mài bớt, đắp thêm, di chuyển răng trên mẫu
+- Nhổ răng thật
+- Trám răng thật
+- Gây tê
+= Điều trị thử.
+? Cấu tạo chung của giá khớp gồm:
++ Bộ phận mô phỏng khớp, cành trên, cành dưới, bộ phận hướng dẫn trước
+- Chỉ cành trên và cành dưới
+- Đèn, ghế, tay khoan
+- Thìa lấy dấu và thạch cao
+= Bốn phần.
+? Bộ phận mô phỏng khớp TDH trên giá khớp gồm:
++ Bi lồi cầu và hộp/khe hướng dẫn lồi cầu
+- Cây răng cửa và mâm răng cửa
+- Nĩa cắn
+- Mũ tai
+= Mô phỏng khớp.
+? Hộp/khe hướng dẫn lồi cầu mô phỏng:
++ Sườn sau lồi khớp
+- Trần hõm khớp
+- Đĩa khớp
+- Mô sau đĩa
+= Đường đi lồi cầu.
+? Trên giá khớp, vận động của mẫu hàm trên:
++ Ngược với vận động thật trên người
+- Giống hoàn toàn
+- Không vận động
+- Chỉ ra trước
+= Cành trên di chuyển.
+? Góc H là:
++ Độ nghiêng đứng của lồi cầu – góc giữa đường đi lồi cầu khi ra trước và mặt phẳng nằm ngang
+- Góc Bennett
+- Góc hai trục lồi cầu
+- Góc hướng dẫn răng cửa
+= Horizontal condylar guidance.
+? Góc L là:
++ Góc Bennett – độ nghiêng bên của lồi cầu bên KLV so với mặt phẳng đứng dọc
+- Độ nghiêng đứng lồi cầu
+- Góc mặt phẳng nhai
+- Góc răng nanh
+= Lateral condylar guidance.
+? Góc L được đo trên:
++ Đường đi lồi cầu bên không làm việc khi sang bên, chiếu trên mặt phẳng ngang
+- Lồi cầu bên làm việc khi ra trước
+- Răng cửa khi ra trước
+- Lồi cầu khi há
+= Lồi cầu KLV.
+? Bộ phận hướng dẫn trước của giá khớp gồm:
++ Mâm răng cửa và cây răng cửa
+- Bi lồi cầu và hộp lồi cầu
+- Nĩa cắn và mũ tai
+- Cành trên và cành dưới
+= Hướng dẫn trước.
+? Chức năng của hướng dẫn trước trên giá khớp:
++ Sao chép hướng dẫn chức năng, giữ hoặc thay đổi KTD, tránh mòn răng/mẫu sáp
+- Mô phỏng lồi cầu
+- Ghi trục bản lề
+- Đo góc Bennett
+= Ba chức năng.
+? Mâm răng cửa cá nhân hóa dùng để:
++ Sao chép hướng dẫn trước của bệnh nhân (răng thật hoặc phục hồi tạm) sang phục hình
+- Đo há miệng
+- Cố định mẫu hàm
+- Ghi trục bản lề
+= Custom incisal table.
+? Giá khớp bản lề có đặc điểm:
++ Chỉ mở – đóng bản lề, không có góc H, L
+- Điều chỉnh được góc H, L
+- Dùng cung mặt động
+- Mô phỏng hoàn toàn
+= Giá khớp đơn giản.
+? Giá khớp có góc định trước kích thước nhỏ thường có:
++ Góc H khoảng 30°, L khoảng 15° (giá trị trung bình)
+- Góc điều chỉnh tùy ý
+- Không có góc
+- Góc H 90°
+= Góc trung bình.
+? Ưu điểm của giá khớp đơn giản kích thước nhỏ:
++ Rẻ tiền, kỹ thuật đơn giản
+- Mô phỏng chính xác nhất
+- Dùng cung mặt
+- Mô phỏng vận động Bennett
+= Ưu điểm.
+? Với giá khớp đơn giản kích thước nhỏ, vị trí chính xác lặp lại duy nhất là:
++ Lồng múi tối đa
+- Tương quan trung tâm
+- Ra trước tối đa
+- Sang bên tối đa
+= Hạn chế.
+? Khoảng cách giữa hai bi lồi cầu của giá khớp kích thước lớn khoảng:
++ 110 mm
+- 50 mm
+- 200 mm
+- 20 mm
+= Trung bình người.
+? Giá khớp có góc định trước kích thước lớn có ưu điểm:
++ Cung đóng gần giống bệnh nhân, kết hợp được cung mặt
+- Rẻ nhất
+- Điều chỉnh được mọi góc
+- Dùng cung mặt động
+= So với loại nhỏ.
+? Giá khớp bán điều chỉnh có đặc điểm:
++ Kích thước lớn, điều chỉnh được góc H và L, dùng cung mặt
+- Chỉ mở – đóng bản lề
+- Không dùng cung mặt
+- Điều chỉnh khoảng cách gian lồi cầu
+= Semi-adjustable.
+? Độ chính xác mô phỏng vận động lệch tâm của giá khớp bán điều chỉnh phụ thuộc:
++ Cách cài đặt (tự ý hay cá nhân hóa góc H, L)
+- Màu sắc giá khớp
+- Loại thạch cao
+- Không phụ thuộc
+= Cài đặt.
+? Giá khớp Quick Master có góc H điều chỉnh khoảng:
++ 0–70°
+- 0–10°
+- 90–180°
+- Cố định 30°
+= Quick Master.
+? Góc L trên Quick Master được điều chỉnh bằng:
++ Nút chêm Bennett (0, 10, 15, 20°)
+- Ốc vít trục bản lề
+- Cây răng cửa
+- Mũ tai
+= Nút chêm.
+? Giá khớp điều chỉnh "hoàn toàn" có đặc điểm:
++ Điều chỉnh khoảng cách gian lồi cầu, góc H, L, vận động lồi cầu bên LV; dùng cung mặt động
+- Chỉ mở – đóng
+- Không dùng cung mặt
+- Góc cố định
+= Full-adjustable.
+? Ghi đường đi lồi cầu để cài đặt giá khớp điều chỉnh hoàn toàn gọi là:
++ Axiography
+- Cephalometry
+- Panorama
+- Điện cơ
+= Axiography.
+? Nhược điểm của giá khớp điều chỉnh hoàn toàn:
++ Đắt nhất, kỹ thuật phức tạp nhất
+- Không chính xác
+- Không dùng được cung mặt
+- Không mô phỏng vận động
+= Nhược điểm.
+? Ash và Ramfjord gộp giá khớp bán thích ứng và thích ứng hoàn toàn vì:
++ Thực tế không có giá khớp nào thích ứng hoàn toàn
+- Hai loại giống hệt
+- Không có giá khớp bán thích ứng
+- Do giá thành
+= Phân loại.
+? Giá khớp ARCON có:
++ Bi lồi cầu ở cành dưới, hộp hướng dẫn ở cành trên
+- Bi lồi cầu ở cành trên
+- Khe hướng dẫn ở cành dưới
+- Không có bi lồi cầu
+= Giống giải phẫu.
+? Giá khớp NON-ARCON có:
++ Bi lồi cầu ở cành trên, khe hướng dẫn ở cành dưới
+- Bi lồi cầu ở cành dưới
+- Hộp hướng dẫn ở cành trên
+- Không có khe
+= Non-arcon.
+? Ví dụ giá khớp ARCON:
++ Quick Master, Whip Mix, Denar
+- Hanau H2, Dentatus
+- Giá khớp bản lề
+- Giá khớp Gysi simplex
+= ARCON.
+? Ví dụ giá khớp NON-ARCON:
++ Hanau H2, Dentatus
+- Quick Master
+- Whip Mix
+- Denar
+= NON-ARCON.
+? Sai lầm cơ bản của giá khớp đơn giản kích thước nhỏ:
++ Trục bản lề giá khớp khác trục bản lề bệnh nhân, cung đóng khác
+- Quá đắt
+- Quá nặng
+- Không cố định được mẫu
+= Hạn chế chính.
+? Không nên dùng sáp cắn ở TQTT để lên giá khớp đơn giản vì:
++ Khi bỏ sáp, mẫu đóng theo cung khác bệnh nhân, tiếp xúc răng sai
+- Sáp quá mềm
+- Giá khớp không có cành dưới
+- Vì TQTT không tồn tại
+= Cung đóng sai.
+? Cung mặt là dụng cụ:
++ Ghi lại vị trí tương đối của hàm trên so với trục bản lề bệnh nhân để chuyển sang giá khớp
+- Ghi tương quan hàm dưới
+- Đo lực cắn
+- Đo há miệng
+= Định nghĩa.
+? Mục đích vô cung mặt là:
++ Tạo tham chiếu chung (trục bản lề) giữa bệnh nhân và giá khớp
+- Đo màu răng
+- Gây tê
+- Lấy dấu
+= Trục bản lề.
+? Mặt phẳng tham chiếu để vô giá khớp hàm trên gồm:
++ 2 điểm phía sau (trục bản lề) và 1 điểm phía trước (thường dưới ổ mắt)
+- 3 điểm trên răng
+- 1 điểm phía sau
+- 4 điểm trên môi
+= 2 sau – 1 trước.
+? Cung mặt đơn giản ghi tương quan với:
++ Trục bản lề tự ý (ước lượng)
+- Trục bản lề thật
+- Đường cong Spee
+- Góc Bennett
+= Đơn giản.
+? Cung mặt động ghi tương quan với:
++ Trục bản lề thật
+- Trục bản lề tự ý
+- Răng cửa
+- Lưỡi
+= Động.
+? Cung mặt có mũ tai được đặt bằng cách:
++ Lồng mũ tai vào hai lỗ ống tai ngoài
+- Đặt lên cằm
+- Đặt lên trán
+- Cắm vào lồi cầu
+= Quick, Elite.
+? Bộ phận ghi dấu cung răng trên trong cung mặt là:
++ Nĩa cắn có sáp
+- Mũ tai
+- Cây chống mũi
+- Cây răng cửa
+= Nĩa cắn.
+? Cây chống mũi trong cung mặt Quick đóng vai trò:
++ Điểm tham chiếu thứ ba phía trước
+- Trục bản lề
+- Ghi dấu răng
+- Cố định mẫu dưới
+= Điểm tham chiếu.
+? Có hai cách lên mẫu hàm trên là:
++ Tự ý và nhờ cung mặt
+- Ở LMTĐ và ở TQTT
+- Bằng sáp và bằng silicone
+- Ra trước và sang bên
+= Hàm trên.
+? Lên giá khớp hàm trên tự ý với giá khớp bản lề:
++ Canh mặt phẳng nhai song song sàn nhà
+- Dùng cung mặt động
+- Dùng axiography
+- Dùng mũ tai
+= Tự ý.
+? Lên giá khớp bán điều chỉnh tự ý dùng:
++ Bàn lên mẫu với giá trị trung bình (tam giác Bonwill)
+- Cung mặt động
+- Mũ tai
+- Axiography
+= Bàn lên mẫu.
+? Hai vị trí tham chiếu để lên mẫu hàm dưới là:
++ Lồng múi tối đa và tương quan trung tâm
+- Vị trí nghỉ và há tối đa
+- Ra trước và sang bên
+- Đối đầu và bản lề
+= Hàm dưới.
+? Lên mẫu hàm dưới ở LMTĐ có chỉ định khi:
++ LMTĐ ổn định
+- Mất hết răng
+- LMTĐ không ổn định
+- Cần thay đổi KTD
+= Vị trí răng là tham chiếu.
+? Lên mẫu hàm dưới ở TQTT có chỉ định khi:
++ Mất hết răng, LMTĐ không ổn định, cần khoảng phục hình
+- LMTĐ ổn định và chỉ làm một mão
+- Không bao giờ
+- Bệnh nhân trẻ em
+= Vị trí khớp là tham chiếu.
+? Khóa cắn liên hàm ở TQTT được ghi với sự hỗ trợ của:
++ Jig (tấm chặn trước)
+- Mũ tai
+- Cây chống mũi
+- Mâm răng cửa
+= Jig.
+? Khóa cắn liên hàm ở TQTT nên:
++ Mỏng để giảm sai số do khác cung đóng
+- Dày để chắc
+- Không cần
+- Bằng thạch cao dày
+= Mỏng.
+? Khi lên giá khớp hàm trên với Quick Master, giá khớp được chuẩn hóa:
++ H = 0, L = 0, khóa vít hãm trung tâm
+- H = 45, L = 15
+- H = 90, L = 30
+- Không chuẩn hóa
+= Giai đoạn 1.
+? Khi lên mẫu hàm dưới ở TQTT với Quick Master, giá khớp đặt:
++ H = 45°, L = 15°, khóa vít hãm trung tâm, kéo dài cây răng cửa bù chiều dày khóa
+- H = 0, L = 0
+- H = 90°
+- Không cần cài đặt
+= Giai đoạn 2.
+? Bốn giai đoạn lên giá khớp bán điều chỉnh ở TQTT:
++ Vô cung mặt – lên hàm dưới ở TQTT – đánh giá – cài đặt góc H, L
+- Lấy dấu – đổ mẫu – mài – đánh bóng
+- Ghi cung Gothic – lên răng – thử – lắp
+- Cài đặt góc – lên hàm trên – lên hàm dưới – đánh giá
+= Quy trình.
+? Đánh giá nhanh việc lên giá khớp đúng khi:
++ Đưa hai mẫu hàm về LMTĐ giống LMTĐ bệnh nhân
+- Mẫu hàm không chạm
+- Mẫu hàm chạm một răng
+- Giá khớp không mở được
+= Đánh giá nhanh.
+? Nguyên nhân thường gặp nhất khi không đưa được mẫu về LMTĐ như bệnh nhân:
++ Khóa liên hàm ở TQTT sai (cơ không thư giãn, kỹ thuật, độ mềm sáp)
+- Giá khớp quá đắt
+- Thạch cao quá trắng
+- Răng bệnh nhân quá dài
+= Sai khóa cắn.
+? Cài đặt góc H, L cá nhân hóa bằng:
++ Ghi dấu cắn ra trước và sang bên, hoặc ghi đường đi lồi cầu
+- Dùng giá trị trung bình
+- Đo há miệng
+- Chụp phim panorama
+= Cá nhân hóa.
+? Tam giác Bonwill (bàn lên mẫu) có cạnh khoảng:
++ 10 cm (~101 mm)
+- 5 cm
+- 20 cm
+- 1 cm
+= Bonwill.
+? Định nghĩa cung mặt của Landa (1954) nhấn mạnh:
++ Xác định vị trí tương đối của sống hàm và răng trên so với điểm giữa hõm khớp theo ba chiều
+- Đo lực cắn
+- Ghi điện cơ
+- Đo màu răng
+= Landa.
+@vd
+? Phòng khám chỉ có giá khớp bản lề nhỏ, bác sĩ muốn làm mão răng cho bệnh nhân có LMTĐ ổn định. Cách lên mẫu phù hợp:
++ Chập hai mẫu ở LMTĐ và kiểm soát kỹ tiếp xúc lệch tâm trong miệng
+- Lên ở TQTT bằng sáp dày
+- Dùng cung mặt động
+- Không cần mẫu
+= Giới hạn của giá khớp nhỏ.
+? Bác sĩ cần làm phục hình toàn hàm có thay đổi KTD. Loại giá khớp tối thiểu nên dùng:
++ Giá khớp bán điều chỉnh với cung mặt, lên hàm dưới ở TQTT
+- Giá khớp bản lề nhỏ
+- Không cần giá khớp
+- Giá khớp góc định trước nhỏ
+= Thay đổi KTD cần trục bản lề.
+? Sau lên giá khớp, đưa mẫu về LMTĐ không khớp với bệnh nhân. Bước tiếp theo:
++ Kiểm tra lại khóa cắn, bọt trên mẫu, khóa chạm khẩu cái, việc chuyển cung mặt
+- Mài mẫu cho khớp
+- Bỏ qua
+- Lên lại bằng mắt
+= Tìm nguyên nhân.
+? Khi ghi khóa cắn TQTT, bệnh nhân căng cơ, sau đó mẫu lên không đúng. Biện pháp:
++ Dùng jig thư giãn cơ 5–10 phút, hướng dẫn hàm nhẹ nhàng, ghi lại
+- Ép mạnh cằm ra sau
+- Cho bệnh nhân tự cắn
+- Dùng sáp thật dày
+= Cơ thư giãn.
+? Khi lên mẫu hàm dưới ở TQTT, kỹ thuật viên quên kéo dài cây răng cửa bù chiều dày khóa cắn. Hậu quả:
++ Mẫu không đóng đúng KTD của khóa cắn, sai tương quan
+- Không ảnh hưởng
+- Mẫu chính xác hơn
+- Giá khớp hỏng
+= Bù chiều dày khóa.
+? Trên giá khớp, sinh viên muốn mô phỏng hàm dưới sang phải. Cần di chuyển cành trên:
++ Sang trái (ngược với vận động thật)
+- Sang phải
+- Ra trước
+- Lui sau
+= Ngược chiều.
+? Bệnh nhân có vận động Bennett lớn. Khi cài đặt giá khớp bán điều chỉnh, góc L nên:
++ Cài giá trị lớn hơn (theo ghi dấu cá nhân hóa)
+- Đặt 0
+- Không quan tâm
+- Đặt bằng góc H
+= Mô phỏng đúng.
+? Phục hình răng sau làm trên giá khớp có góc H đặt quá dốc so với bệnh nhân. Khi lắp, có thể:
++ Xuất hiện cản trở ra trước ở răng sau vì trên miệng lồi cầu đi xuống ít hơn
+- Không ảnh hưởng
+- Răng sau nhả khớp nhiều hơn
+- Hàm há lớn hơn
+= Cài đặt sai.
+? Khi vô cung mặt Quick, kỹ thuật viên đặt sai góc mặt phẳng nhai. Ảnh hưởng chính:
++ Sai độ nghiêng mẫu hàm trên so với trục bản lề, ảnh hưởng hướng dẫn và tiếp xúc lệch tâm
+- Không ảnh hưởng
+- Chỉ sai màu
+- Mẫu dưới bị vỡ
+= Lỗi chuyển cung mặt.
+? Bác sĩ muốn sao chép hướng dẫn trước của răng tạm đã được bệnh nhân chấp nhận sang mão sứ. Dụng cụ cần:
++ Mâm răng cửa cá nhân hóa
+- Mũ tai
+- Nĩa cắn
+- Bi lồi cầu
+= Custom incisal table.
+? Bệnh nhân mất toàn bộ răng cần làm hàm giả. Lên mẫu hàm dưới ở:
++ Tương quan trung tâm
+- LMTĐ cũ
+- Vị trí đối đầu
+- Vị trí nghỉ
+= Không còn LMTĐ.
+? Bệnh nhân có LMTĐ không ổn định do nhiều tiếp xúc sớm. Khi phân tích trên giá khớp nên lên mẫu dưới ở:
++ Tương quan trung tâm
+- LMTĐ
+- Ra trước tối đa
+- Vị trí nghỉ
+= LMTĐ không ổn định.
+? Sinh viên lên giá khớp ở TQTT, khi lấy khóa cắn ra và đóng giá khớp thấy chỉ răng 27 chạm. Nhận định:
++ Đây là TXLS – tiếp xúc sớm, cần phân tích trượt trung tâm
+- Lên giá khớp sai chắc chắn
+- Bình thường như LMTĐ
+- Mẫu hỏng
+= Không phải lỗi.
+? Phòng khám mới mua Quick Master, sinh viên hỏi ARCON hay NON-ARCON. Trả lời:
++ ARCON (bi lồi cầu ở cành dưới)
+- NON-ARCON
+- Không thuộc loại nào
+- Giá khớp bản lề
+= Quick Master là ARCON.
+? Ưu điểm giá khớp ARCON khi giảng dạy:
++ Cấu tạo giống giải phẫu (lồi cầu ở hàm dưới, hõm ở sọ), dễ hiểu vận động
+- Rẻ nhất
+- Không cần cài đặt
+- Không cần cung mặt
+= Giống giải phẫu.
+? Bác sĩ muốn đánh giá cản trở lệch tâm cho ca phục hình toàn hàm phức tạp, bệnh nhân có vận động lồi cầu bất thường. Nên dùng:
++ Giá khớp điều chỉnh hoàn toàn với cung mặt động và axiography (nếu có)
+- Giá khớp bản lề
+- Không dùng giá khớp
+- Giá khớp góc định trước nhỏ
+= Ca phức tạp.
+? Khi lên mẫu hàm dưới ở LMTĐ, bác sĩ chập hai mẫu nhưng mẫu bập bênh. Nguyên nhân có thể:
++ Bọt thạch cao trên mặt nhai hoặc LMTĐ không ổn định
+- Giá khớp quá lớn
+- Cung mặt sai
+- Góc Bennett sai
+= Kiểm tra mẫu.
+? Sinh viên chỉ dùng giá khớp bản lề để làm máng nhai cho bệnh nhân RLTDH, sau lắp máng có nhiều cản trở lệch tâm. Giải thích:
++ Giá khớp bản lề không mô phỏng vận động lệch tâm, cần điều chỉnh trên miệng hoặc dùng giá khớp bán điều chỉnh
+- Máng làm sai
+- Bệnh nhân cắn sai
+- Không thể xảy ra
+= Hạn chế giá khớp.
+? Khi ghi dấu cắn ra trước để cài đặt góc H, bác sĩ cho bệnh nhân đưa hàm ra trước khoảng 5 mm và ghi sáp. Mục đích:
++ Dùng vị trí lồi cầu ở tư thế ra trước để điều chỉnh độ dốc hộp lồi cầu trên giá khớp
+- Đo há miệng
+- Ghi TQTT
+- Đo khoảng nghỉ
+= Ghi dấu ra trước.
+? Khi ghi dấu cắn sang bên để cài góc L, lồi cầu được đo là:
++ Lồi cầu bên không làm việc
+- Lồi cầu bên làm việc
+- Cả hai như nhau
+- Không đo lồi cầu
+= Góc Bennett.
+? Bệnh nhân muốn xem trước kết quả phục hình mặt dán. Bác sĩ dùng:
++ Wax-up trên mẫu lên giá khớp, mock-up thử trong miệng
+- Chụp phim
+- Đo điện cơ
+- Lấy dấu lại
+= Lập kế hoạch thẩm mỹ – chức năng.
+? Khóa cắn TQTT chạm niêm mạc khẩu cái trên mẫu, không xuống khít. Hậu quả:
++ Mẫu dưới lên sai vị trí, không về được LMTĐ như bệnh nhân
+- Không ảnh hưởng
+- Chính xác hơn
+- Chỉ sai màu
+= Khóa không khít.
+? Sinh viên thấy trên giá khớp tiếp xúc lệch tâm khác trên bệnh nhân dù đã dùng cung mặt. Nguyên nhân có thể:
++ Góc H, L cài đặt giá trị trung bình khác bệnh nhân
+- Cung mặt luôn sai
+- Bệnh nhân không có khớp
+- Giá khớp quá lớn
+= Cài đặt cá nhân hóa.
+? Bác sĩ tư vấn bệnh nhân bằng cách cho xem mẫu lên giá khớp với các điểm cản trở. Lợi ích:
++ Bệnh nhân hiểu vấn đề và kế hoạch, dễ đồng ý điều trị
+- Không lợi ích
+- Gây sợ hãi
+- Thay thế khám
+= Tư vấn.
+? Khi vô cung mặt, mũ tai đặt lệch một bên. Hậu quả:
++ Mẫu hàm trên lệch so với trục bản lề, ảnh hưởng mô phỏng
+- Không ảnh hưởng
+- Mẫu dưới chính xác hơn
+- Chỉ ảnh hưởng thẩm mỹ
+= Đặt đúng mũ tai.
+? Phòng khám dùng giá khớp góc định trước kích thước lớn kèm cung mặt cho phục hình 3 đơn vị. Đánh giá:
++ Hợp lý: cung đóng gần đúng, lệch tâm gần đúng, chi phí vừa phải
+- Bắt buộc phải dùng giá khớp điều chỉnh hoàn toàn
+- Không thể dùng cung mặt
+- Sai hoàn toàn
+= Lựa chọn phù hợp.
+? Khi chọn jig ghi khóa cắn, jig cần tạo:
++ Một điểm tiếp xúc gần đường giữa với răng cửa giữa dưới, khoảng hở răng sau tối thiểu
+- Tiếp xúc nhiều răng sau
+- Há lớn
+- Không tiếp xúc
+= Điều chỉnh jig.
+? Sinh viên hỏi vì sao cần cung mặt khi lên giá khớp bán điều chỉnh. Trả lời:
++ Để trục bản lề giá khớp trùng/gần trục bệnh nhân, mẫu mở – đóng theo cung đóng giống bệnh nhân
+- Để mẫu đẹp hơn
+- Không cần
+- Để đo màu răng
+= Trục bản lề.
+? Bệnh nhân há rộng ít, khó vô nĩa cắn. Lựa chọn thay thế:
++ Lên hàm trên tự ý bằng bàn lên mẫu (giá trị trung bình)
+- Bỏ qua lên giá khớp
+- Dùng cung mặt động bắt buộc
+- Lên hàm dưới trước
+= Tự ý.
+? Sau khi lên giá khớp, sinh viên kiểm tra tiếp xúc sang bên trên mẫu và trên bệnh nhân, thấy diện mòn khớp nhau trên mẫu. Ý nghĩa:
++ Giá khớp mô phỏng tốt lộ trình nghiến của bệnh nhân
+- Giá khớp sai
+- Mẫu bị mòn khi đổ
+- Không có ý nghĩa
+= Đánh giá chi tiết.
+? Bác sĩ cần ghi tương quan trung tâm cho người mất răng toàn bộ với sai số thấp. Ngoài hướng dẫn tay, có thể dùng:
++ Ghi cung Gothic (đồ hình Gysi)
+- Panorama
+- Điện cơ
+- Phim cắn
+= Đỉnh mũi tên.
+@nc
+? Phân tích vì sao giá khớp nhỏ chỉ đáng tin ở LMTĐ:
++ Trục bản lề khác bệnh nhân làm cung đóng sai; mọi vị trí khác LMTĐ (TQTT, lệch tâm) bị biến dạng
+- Vì giá khớp nhỏ không có cành dưới
+- Vì LMTĐ không tồn tại
+- Không đúng
+= Hạn chế hình học.
+? Vì sao khóa cắn TQTT nên mỏng?
++ Khóa càng dày, khi bỏ khóa mẫu đóng một cung dài; nếu trục giá khớp lệch trục bệnh nhân, sai số tiếp xúc càng lớn
+- Vì sáp đắt
+- Vì dày dễ vỡ
+- Không quan trọng
+= Giảm sai số.
+? Phân tích vì sao TQTT dùng được làm tham chiếu lên giá khớp:
++ Lặp lại được, nằm trên trục bản lề, không phụ thuộc răng; cho phép thay đổi KTD trên giá khớp mà vẫn đúng cung đóng
+- Vì TQTT trùng LMTĐ ở mọi người
+- Vì dễ ghi nhất
+- Vì không cần cơ thư giãn
+= Đặc tính TQTT.
+? Vì sao không có giá khớp nào "thích ứng hoàn toàn"?
++ Vận động lồi cầu sinh học phức tạp, thay đổi theo cơ, mô mềm, tải; cơ học chỉ mô phỏng gần đúng
+- Vì công nghệ kém
+- Vì không ai sản xuất
+- Vì không cần
+= Giới hạn mô phỏng.
+? Phân tích lựa chọn giá khớp theo mức độ phục hồi:
++ Phục hồi nhỏ, LMTĐ ổn định: giá khớp đơn giản đủ; phục hình toàn hàm, thay đổi KTD: bán điều chỉnh trở lên với cung mặt
+- Luôn dùng giá khớp đắt nhất
+- Luôn dùng giá khớp rẻ nhất
+- Không cần giá khớp
+= Cân đối lợi ích – chi phí.
+? Vì sao góc H và L ảnh hưởng hình thái múi răng phục hình?
++ Quyết định mức răng sau nhả khớp khi ra trước, sang bên; cài sai làm múi quá cao (cản trở) hoặc quá thấp (kém hiệu quả)
+- Không ảnh hưởng
+- Chỉ ảnh hưởng màu
+- Chỉ ảnh hưởng răng cửa
+= Hướng dẫn lồi cầu.
+? Phân tích vì sao hướng dẫn trước trên giá khớp quan trọng khi làm mẫu sáp:
++ Giữ KTD, ngăn mẫu sáp và răng thạch cao bị mòn khi vận động, sao chép hướng dẫn chức năng
+- Không quan trọng
+- Chỉ trang trí
+- Để đo góc H
+= Bảo vệ mẫu và KTD.
+? So sánh lên mẫu dưới ở LMTĐ và TQTT về ưu nhược:
++ LMTĐ: đơn giản, chính xác khi ổn định nhưng không thấy TXLS; TQTT: thấy được trượt trung tâm, cần kỹ thuật và cung mặt
+- LMTĐ luôn tốt hơn
+- TQTT luôn tốt hơn
+- Như nhau
+= Chọn theo chỉ định.
+? Vì sao lỗi khóa cắn TQTT là nguyên nhân thường gặp nhất khi lên giá khớp sai?
++ Phụ thuộc thư giãn cơ, kỹ năng hướng dẫn, chất lượng vật liệu; sai số nhỏ ở khớp thành sai lớn ở răng
+- Vì cung mặt không bao giờ sai
+- Vì mẫu luôn đúng
+- Không đúng
+= Điểm yếu kỹ thuật.
+? Phân tích vai trò giá khớp trong mài chỉnh khớp cắn:
++ Mài thử trên mẫu giúp tiên đoán lượng mài, nhận ra ca nên chỉnh nha/phục hình, tránh mài sai trên răng thật
+- Không vai trò
+- Thay thế mài trên bệnh nhân
+- Chỉ để giảng dạy
+= Can thiệp không hoàn nguyên.
+? Vì sao cung mặt đơn giản dùng trục bản lề tự ý vẫn có giá trị lâm sàng?
++ Sai số trục tự ý nhỏ, ảnh hưởng tiếp xúc không đáng kể nếu không thay đổi KTD nhiều; chi phí và thời gian hợp lý
+- Vì trục tự ý luôn đúng tuyệt đối
+- Không có giá trị
+- Vì không dùng được
+= Cân đối chính xác – thực tế.
+? Phân tích tại sao khi thay đổi KTD trên giá khớp lại cần trục bản lề đúng:
++ Mở – đóng quanh trục sai làm điểm tiếp xúc dịch chuyển trước – sau, phục hình mới sẽ sai tiếp xúc
+- Không cần trục
+- KTD không liên quan trục
+- Chỉ cần góc H
+= Hình học cung đóng.
+? Vì sao trên giá khớp ARCON, góc H đọc trực tiếp tương ứng giải phẫu hơn NON-ARCON?
++ Hộp hướng dẫn gắn cành trên như hõm khớp gắn sọ, góc không thay đổi khi mở giá khớp
+- Vì ARCON không có góc
+- NON-ARCON chính xác hơn
+- Không khác biệt
+= Ưu điểm ARCON.
+? Phân tích vì sao phải đánh giá chi tiết (điểm chịu, lệch tâm, TXLS) sau khi lên giá khớp:
++ Đánh giá nhanh ở LMTĐ chưa đủ; sai lệch có thể chỉ biểu hiện ở vận động lệch tâm hoặc TXLS
+- Không cần
+- Chỉ cần đánh giá nhanh
+- Để mất thời gian
+= Kiểm soát chất lượng.
+? Vì sao giá khớp giúp chẩn đoán tốt hơn khám trong miệng ở một số trường hợp?
++ Không có phản xạ bảo vệ che lấp cản trở, nhìn được mặt trong và mọi góc độ
+- Vì miệng không quan sát được
+- Không đúng
+- Vì giá khớp tự chẩn đoán
+= Ưu điểm.
+? Phân tích hệ quả khi làm cầu dài trên giá khớp nhỏ, lên ở TQTT bằng sáp dày:
++ Tiếp xúc trên miệng sai nhiều, cần mài chỉnh lớn hoặc làm lại
+- Chính xác hoàn toàn
+- Không ảnh hưởng
+- Tốt hơn giá khớp lớn
+= Sai lầm cơ bản.
+? Vì sao ghi dấu cắn sang bên cài góc L lại cần đo ở lồi cầu bên KLV?
++ Lồi cầu KLV có quỹ đạo dài ra trước – xuống – vào trong, thể hiện rõ độ nghiêng bên
+- Vì lồi cầu LV trượt nhiều nhất
+- Vì lồi cầu KLV đứng yên
+- Không có lý do
+= Góc Bennett.
+? Phân tích ý nghĩa thực hành của việc mẫu hàm trên giá khớp vận động ngược chiều:
++ Người dùng phải quen để mô phỏng đúng hướng; nhầm hướng dẫn đến đánh giá sai bên LV/KLV
+- Không ý nghĩa
+- Giá khớp hỏng
+- Chỉ ảnh hưởng thẩm mỹ
+= Kỹ năng sử dụng.
+? Vì sao cung mặt động cần thiết cho giá khớp điều chỉnh hoàn toàn?
++ Xác định trục bản lề thật và ghi đường đi lồi cầu để cài đặt chính xác mọi thông số
+- Vì cung mặt đơn giản không vừa
+- Không cần
+- Vì rẻ hơn
+= Đồng bộ độ chính xác.
+? Phân tích khi nào giá khớp bán điều chỉnh cài đặt tự ý là đủ:
++ Khi bệnh nhân có hướng dẫn trước tốt, phục hồi vùng sau ít liên quan lệch tâm; hướng dẫn trước bảo vệ khỏi sai số
+- Không bao giờ đủ
+- Luôn đủ cho mọi ca
+- Chỉ đủ cho hàm giả
+= Hướng dẫn trước giảm phụ thuộc lồi cầu.
+? Vì sao kiểm tra lại phục hình trên miệng vẫn bắt buộc dù đã dùng giá khớp tốt?
++ Giá khớp chỉ mô phỏng gần đúng; mô mềm, độ đàn hồi xương, dây chằng nha chu và sai số kỹ thuật vẫn tồn tại
+- Không cần kiểm tra
+- Vì giá khớp luôn sai
+- Vì quy định
+= Giới hạn mô phỏng.
+? Phân tích vì sao cài đặt giá khớp sai góc L quá nhỏ có thể gây cản trở bên KLV trên phục hình:
++ Giá khớp mô phỏng lồi cầu KLV đi ít vào trong hơn thật, múi được làm cao hơn mức cho phép, chạm khi sang bên thật
+- Không ảnh hưởng
+- Gây cản trở ra trước
+- Làm múi thấp hơn
+= Sai số Bennett.
+? Phân tích vai trò của dữ liệu "khoảng cách 2 bi lồi cầu 110 mm" ở giá khớp lớn:
++ Gần với khoảng cách gian lồi cầu trung bình, giúp cung đóng và đường đi lệch tâm gần đúng bệnh nhân
+- Không ý nghĩa
+- Bằng chiều dài răng
+- Để giá khớp chắc
+= Giá trị trung bình.
+@cb
+? Cành trên và cành dưới của giá khớp lần lượt mang:
++ Mẫu hàm trên và mẫu hàm dưới
+- Mẫu hàm dưới và mẫu hàm trên
+- Bi lồi cầu và cây răng cửa
+- Mũ tai và nĩa cắn
+= Cấu tạo chung.
+@vd
+? Kỹ thuật viên lên mẫu dưới ở TQTT nhưng dùng sáp quá mềm, mẫu bị lún vào sáp. Hậu quả:
++ Tương quan ghi được sai, mẫu không về đúng LMTĐ
+- Chính xác hơn
+- Không ảnh hưởng
+- Chỉ sai màu
+= Độ mềm sáp.
+? Bệnh nhân làm hàm giả toàn bộ, bác sĩ muốn cài góc H cá nhân hóa. Cách làm:
++ Ghi dấu cắn ra trước bằng sáp rồi điều chỉnh hộp lồi cầu cho mẫu khớp vào dấu
+- Đặt góc 0
+- Dùng giá trị 90°
+- Không cần
+= Cá nhân hóa góc H.
+? Sau khi lắp mão sứ làm trên giá khớp bán điều chỉnh, có cản trở nhẹ bên KLV. Xử trí:
++ Điều chỉnh trên miệng, rà soát cài đặt góc L cho ca sau
+- Tháo bỏ mão
+- Bỏ qua
+- Mài răng đối diện nhiều
+= Kiểm soát trên miệng.
+? Sinh viên dùng cung mặt nhưng quên gắn cây chống mũi (điểm tham chiếu thứ 3). Hậu quả:
++ Mất điểm tham chiếu phía trước, mẫu hàm trên có thể nghiêng sai trong không gian
+- Không ảnh hưởng
+- Mẫu chính xác hơn
+- Chỉ ảnh hưởng mẫu dưới
+= Đủ 3 điểm.
+? Bác sĩ cần làm máng nhai ổn định cho bệnh nhân siết răng, phòng khám có giá khớp bán điều chỉnh. Cách lên mẫu dưới hợp lý:
++ Ở TQTT với khóa cắn mỏng và jig, cài góc trung bình rồi điều chỉnh máng trên miệng
+- Ở vị trí ra trước tối đa
+- Không cần mẫu dưới
+- Ở vị trí nghỉ
+= Máng ổn định thiết kế ở TQTT.
+@nc
+? Phân tích vì sao lên mẫu dưới ở LMTĐ không giúp phát hiện trượt trung tâm:
++ Mẫu chỉ được định vị ở vị trí răng – răng, không ghi lại vị trí lồi cầu ở TQTT nên không có TXLS để so sánh
+- Vì LMTĐ luôn trùng TQTT
+- Vì giá khớp không mở được
+- Không đúng
+= Giới hạn của tham chiếu LMTĐ.
+

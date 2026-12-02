@@ -15,7 +15,7 @@ os.makedirs(DATA + '/q', exist_ok=True)
 H = open(R + '/index.html', encoding='utf8').read()
 J = lambda i, s=H: json.loads(re.search(r'<script type="application/json" id="%s">(.*?)</script>' % i, s, re.S).group(1).replace('<\\/', '</'))
 jdump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-BIG = {'Vật liệu nha khoa': 120, 'Bệnh học miệng - Hàm mặt 2': 120}
+BIG = {'Vật liệu nha khoa': 120, 'Bệnh học miệng - Hàm mặt 2': 120, 'Cắn khớp học': 120}
 SHARE = {'cb': .5, 'vd': .3, 'nc': .2}
 
 

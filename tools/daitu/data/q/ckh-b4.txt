@@ -1,0 +1,725 @@
+@cb
+? Hàm dưới hoạt động theo loại đòn bẩy nào?
++ Đòn bẩy loại III
+- Đòn bẩy loại I
+- Đòn bẩy loại II
+- Không theo nguyên lý đòn bẩy
+= Lực cơ nằm giữa điểm tựa (khớp) và lực cản (răng).
+? Trong đòn bẩy của hệ sọ – hàm dưới, điểm tựa là:
++ Khớp thái dương hàm
+- Răng cửa
+- Cơ cắn
+- Xương móng
+= Khớp TDH là điểm tựa.
+? Trong đòn bẩy loại III của hàm dưới, lực tác động (cơ) nằm ở:
++ Giữa điểm tựa và lực cản
+- Ngoài cùng phía trước
+- Trùng điểm tựa
+- Sau khớp thái dương hàm
+= Đặc trưng đòn bẩy loại III.
+? Ví dụ dân gian minh họa đòn bẩy loại III là:
++ Cái kẹp gắp đá (kẹp gắp bánh)
+- Cái kéo
+- Xe cút kít
+- Cái bập bênh
+= Tay bóp ở giữa, điểm tựa ở cuối.
+? Hệ quả của đòn bẩy loại III đối với lực cắn:
++ Cắn ở răng cối lớn mạnh hơn ở răng cửa
+- Cắn ở răng cửa mạnh hơn răng cối
+- Lực như nhau ở mọi răng
+- Răng cối không chịu lực
+= Răng cối gần điểm tựa và cơ nên lực lớn hơn.
+? Há miệng tối đa được giới hạn chủ yếu bởi:
++ Dây chằng
+- Xương chạm xương
+- Răng
+- Lưỡi
+= Dây chằng giới hạn vận động biên.
+? Năng lượng cho các hoạt động hàm dưới do đâu cung cấp?
++ Cơ hàm và cơ môi – má – lưỡi
+- Khớp thái dương hàm
+- Dây chằng
+- Nước bọt
+= Cơ cung cấp năng lượng vận động.
+? Kích thước lồi cầu theo chiều ngoài – trong khoảng:
++ 15–20 mm
+- 8–10 mm
+- 30–35 mm
+- 5 mm
+= Lồi cầu thuôn dài theo chiều ngang.
+? Kích thước lồi cầu theo chiều trước – sau khoảng:
++ 8–10 mm
+- 15–20 mm
+- 2–3 mm
+- 25 mm
+= Trước – sau 8–10 mm.
+? Cực ngoài lồi cầu có đặc điểm:
++ Ngắn, tù, gần cổ lồi cầu, có củ cho dây chằng TDH bám
+- Dài, xa cổ lồi cầu
+- Không có chỗ bám dây chằng
+- Là nơi bám cơ chân bướm ngoài
+= Cực ngoài có củ bám dây chằng thái dương hàm.
+? Trục dài hai lồi cầu kéo dài vào trong và ra sau gặp nhau ở:
++ Bờ trước lỗ chẩm
+- Đỉnh cằm
+- Xương mũi
+- Mỏm chũm
+= Hai trục gặp nhau ở bờ trước lỗ chẩm.
+? Góc tạo bởi trục dài hai lồi cầu khoảng:
++ 145–160°
+- 90°
+- 180°
+- 45–60°
+= Góc 145–160° (bài giảng ghi 150–170°).
+? Diện làm việc của lồi cầu nằm ở:
++ Phía trước – trên
+- Phía sau
+- Phía dưới cổ lồi cầu
+- Cực trong
+= Mặt trước – trên tiếp xúc qua đĩa với sườn sau lồi khớp.
+? Khớp thái dương hàm hoàn chỉnh vào khoảng:
++ 20–25 tuổi
+- 6 tuổi
+- 12 tuổi
+- 40 tuổi
+= Lồi khớp đủ khoảng 12 tuổi; khớp hoàn chỉnh 20–25 tuổi.
+? Lồi khớp phát triển đầy đủ vào khoảng:
++ 12 tuổi
+- 2 tuổi
+- 25 tuổi
+- 6 tháng
+= Khi mới sinh khớp chưa có hình thể điển hình.
+? Diện khớp ở sọ thuộc xương:
++ Thái dương (phần trai)
+- Bướm
+- Chẩm
+- Gò má
+= Ngay trước ống tai ngoài.
+? Diện làm việc của sọ trong khớp thái dương hàm là:
++ Sườn sau lồi khớp
+- Trần hõm khớp
+- Phần nhĩ sau khe nhĩ – trai
+- Mỏm chũm
+= Sườn sau lồi khớp chịu lực.
+? So sánh hai sườn của lồi khớp:
++ Sườn sau thoải hơn sườn trước
+- Sườn trước thoải hơn sườn sau
+- Hai sườn dốc như nhau
+- Lồi khớp không có sườn
+= Sườn sau thoải hơn.
+? Trần hõm khớp có đặc điểm:
++ Mỏng (~3 mm), sát hố sọ giữa
+- Rất dày, chịu lực chính
+- Là diện làm việc chính
+- Phủ sụn trong dày
+= Trần hõm mỏng, không phải nơi chịu lực.
+? Phần sau hõm khớp (xương nhĩ) ngăn với phần trước bởi:
++ Khe nhĩ – trai
+- Khuyết sigma
+- Đường khớp bướm – trai
+- Lỗ ống tai
+= Phần sau khe nhĩ – trai không thuộc khớp.
+? Khớp thái dương hàm được gọi là khớp lưỡng lồi cầu vì:
++ Hai mặt khớp đối nhau đều lồi (lồi cầu và lồi khớp)
+- Có hai lồi cầu hai bên
+- Có hai đĩa khớp
+- Có hai bao khớp
+= Cần đĩa lõm hai mặt để hoàn thiện khớp.
+? Diện khớp của khớp thái dương hàm được phủ bởi:
++ Mô sợi dày đặc không mạch máu (sụn sợi)
+- Sụn trong
+- Niêm mạc
+- Màng xương có mạch
+= Khác phần lớn khớp hoạt dịch (sụn trong).
+? Ưu điểm của mô sợi phủ diện khớp so với sụn trong:
++ Chịu lực thay đổi hướng và có khả năng sửa chữa tốt hơn
+- Có nhiều mạch máu hơn
+- Không bao giờ bị tổn thương
+- Dày hơn nhiều
+= Mô sợi phù hợp với khớp trượt – xoay.
+? Nhìn từ trên, đĩa khớp có hình:
++ Oval/chữ nhật
+- Tròn
+- Tam giác
+- Hình sao
+= Có vạt tam giác hai bên bám cực lồi cầu.
+? Trên thiết đồ đứng dọc, đĩa khớp có hình:
++ Thấu kính lõm hai mặt
+- Thấu kính lồi hai mặt
+- Phẳng
+- Hình nêm
+= Lõm hai mặt.
+? Vùng mỏng nhất của đĩa khớp là:
++ Vùng trung gian (~1 mm)
+- Dải trước
+- Dải sau
+- Vạt ngoài
+= Vùng trung gian mỏng nhất.
+? Vùng dày nhất của đĩa khớp là:
++ Dải sau
+- Dải trước
+- Vùng trung gian
+- Vùng trung tâm
+= Dải sau dày nhất.
+? Khi cắn lại bình thường, dải sau của đĩa nằm:
++ Trên hoặc hơi trước mào lồi cầu (vị trí 12 giờ)
+- Trước lồi khớp
+- Sau lồi cầu (vị trí 9 giờ)
+- Dưới lồi cầu
+= Vị trí 12 giờ.
+? Khi hoạt động bình thường, vùng nằm giữa lồi cầu và sườn sau lồi khớp là:
++ Vùng trung gian của đĩa
+- Dải sau
+- Mô sau đĩa
+- Dải trước
+= Vùng trung gian là vùng chịu lực.
+? Vùng trung tâm đĩa khớp có đặc điểm:
++ Không có mạch máu và thần kinh
+- Giàu mạch máu
+- Giàu thần kinh cảm giác đau
+- Là mô xương
+= Vì vậy đĩa khó tự sửa chữa.
+? Đĩa khớp được cấu tạo chủ yếu từ:
++ Mô sợi collagen định hướng mật độ cao
+- Sụn trong
+- Mô mỡ
+- Mô cơ
+= Collagen, proteoglycan, ít sợi chun.
+? Vận động của đĩa khớp phần lớn là:
++ Thụ động, trượt vào chỗ vừa nhất khi khe khớp đổi hình
+- Chủ động do cơ riêng
+- Không vận động
+- Do dây chằng đẩy
+= Đĩa vận động thụ động.
+? Khi há tối đa, lồi cầu di chuyển khoảng:
++ 13–15 mm
+- 5–9 mm
+- 2 mm
+- 30 mm
+= Lồi cầu đi xa hơn đĩa.
+? Khi há tối đa, đĩa khớp di chuyển khoảng:
++ 5–9 mm
+- 13–15 mm
+- 1 mm
+- 20 mm
+= Đĩa đi ít hơn → xoay ra sau so với lồi cầu.
+? Buồng dưới khớp (đĩa – lồi cầu) thực hiện vận động:
++ Xoay
+- Trượt tịnh tiến
+- Không vận động
+- Xoắn
+= Xoay ở buồng dưới.
+? Buồng trên khớp (đĩa – xương thái dương) thực hiện vận động:
++ Trượt (tịnh tiến)
+- Xoay
+- Không vận động
+- Bản lề thuần túy
+= Trượt ở buồng trên.
+? Phức hợp lồi cầu – đĩa khớp nghĩa là:
++ Đĩa và lồi cầu phối hợp chặt, trượt như một khối so với xương thái dương
+- Đĩa dính liền xương thái dương
+- Lồi cầu không liên quan đĩa
+- Đĩa bám vào trần hõm khớp
+= Đĩa như cái mũ trên lồi cầu.
+? Mô sau đĩa còn được gọi là:
++ Vùng lá kép
+- Dải trước
+- Sụn chêm
+- Vùng trung gian
+= Mô sau đĩa = vùng lá kép.
+? Mô sau đĩa có đặc điểm:
++ Mô liên kết lỏng, giàu mạch máu và thần kinh
+- Không có mạch máu
+- Là mô sụn chịu lực
+- Là mô cơ
+= Giàu đám rối tĩnh mạch, thần kinh tai – thái dương.
+? Lá sau đĩa trên được cấu tạo chủ yếu từ:
++ Sợi đàn hồi
+- Collagen không đàn hồi
+- Mô mỡ
+- Sợi cơ
+= Lá trên đàn hồi.
+? Cấu trúc duy nhất có thể kéo đĩa ra sau là:
++ Lá sau đĩa trên
+- Lá sau đĩa dưới
+- Bó trên cơ chân bướm ngoài
+- Dây chằng trâm hàm
+= Lá sau trên kéo đĩa xoay ra sau.
+? Lá sau đĩa dưới có chức năng:
++ Giới hạn đĩa xoay ra trước quá mức trên lồi cầu
+- Kéo đĩa ra sau mạnh
+- Chịu lực nhai
+- Tiết dịch khớp chính
+= Lá dưới collagen giới hạn xoay trước.
+? Lá sau đĩa trên bám từ dải sau đến:
++ Khe nhĩ – trai
+- Cổ lồi cầu
+- Lồi khớp
+- Mỏm trâm
+= Lá trên bám xương thái dương ở khe nhĩ – trai.
+? Khi lồi cầu ra trước, mô đệm sau đĩa:
++ Giãn (gấp 4–5 lần) để lấp chỗ trống
+- Co lại
+- Không thay đổi
+- Bị chèn ép chịu tải
+= Đám rối tĩnh mạch đầy máu lấp chỗ trống.
+? Bình thường, mô sau đĩa:
++ Không chịu tải
+- Là vùng chịu tải chính
+- Không có mạch máu
+- Nằm trước lồi cầu
+= Mô sau đĩa không được thiết kế để chịu tải.
+? Bao khớp có hình:
++ Phễu, rộng ở sọ, thuôn ở lồi cầu
+- Hình trụ đều
+- Hình cầu kín
+- Hình tam giác
+= Bao khớp như cổ tay áo.
+? Thể tích dịch khớp ở buồng trên khoảng:
++ 1,2 ml
+- 0,9 ml
+- 5 ml
+- 0,1 ml
+= Buồng trên lớn hơn buồng dưới.
+? Thể tích dịch khớp ở buồng dưới khoảng:
++ 0,9 ml
+- 1,2 ml
+- 3 ml
+- 0,05 ml
+= Buồng dưới nhỏ hơn.
+? Vai trò của dịch khớp là:
++ Bôi trơn và dinh dưỡng các mặt khớp không có mạch máu
+- Tạo lực nâng hàm
+- Chống nhiễm khuẩn duy nhất
+- Cố định đĩa khớp
+= Dịch khớp bôi trơn và nuôi dưỡng.
+? Bôi trơn rỉ (weeping) xảy ra khi:
++ Vận động có chịu tải, áp lực ép dịch ra mặt tiếp xúc
+- Không vận động
+- Ngủ không siết răng
+- Há không chịu tải
+= Bôi trơn rỉ cần vận động có tải.
+? Bôi trơn màng (boundary) xảy ra khi:
++ Vận động ít hoặc không chịu tải, nhờ glycoprotein bám bề mặt
+- Siết răng mạnh
+- Nhai thức ăn cứng
+- Trật khớp
+= Lubricin bám bề mặt.
+? Đặc tính của dây chằng khớp thái dương hàm:
++ Gồm collagen, không co giãn; bị kéo dãn thì không trở về độ dài cũ
+- Đàn hồi như cơ
+- Co lại chủ động
+- Tự hồi phục độ dài sau dãn
+= Dây chằng là giới hạn thụ động.
+? Dây chằng đĩa (bên) ngoài và trong cho phép đĩa:
++ Xoay trước – sau trên lồi cầu nhưng không trượt khỏi lồi cầu
+- Trượt tự do ra khỏi lồi cầu
+- Không vận động
+- Xoay ngang
+= Dây chằng bên giữ đĩa với lồi cầu.
+? Phần xiên (ngoài) dây chằng thái dương hàm giới hạn:
++ Xoay bản lề ở đầu há (~20–25 mm), buộc lồi cầu chuyển sang trượt
+- Đưa hàm ra trước quá mức
+- Lồi cầu lùi ra sau
+- Đĩa trượt sang bên
+= Phần xiên giới hạn xoay thuần túy.
+? Phần ngang (trong) dây chằng thái dương hàm có tác dụng:
++ Chống lồi cầu – đĩa lùi ra sau, bảo vệ mô sau đĩa
+- Giới hạn há tối đa
+- Kéo đĩa ra trước
+- Giới hạn sang bên
+= Phần ngang chống lùi sau.
+? Khớp thái dương hàm là khớp loại:
++ Bản lề – trượt (ginglymoarthrodial)
+- Khớp cầu thuần túy
+- Khớp bất động
+- Khớp bán động
+= Vừa xoay vừa trượt.
+? Đặc trưng nào sau đây của khớp thái dương hàm là đúng?
++ Hai khớp hai bên không vận động độc lập được
+- Mỗi bên vận động hoàn toàn độc lập
+- Diện khớp phủ sụn trong
+- Không liên quan bộ răng
+= Hệ khớp hai bên.
+? Khi lồng múi tối đa, vị trí lồi cầu được quyết định bởi:
++ Bộ răng
+- Dây chằng trâm hàm
+- Lưỡi
+- Cơ cổ sau
+= Răng quyết định vị trí lồi cầu ở LMTĐ.
+? Thần kinh chi phối chủ yếu khớp thái dương hàm là:
++ Thần kinh tai – thái dương
+- Thần kinh mặt
+- Thần kinh hạ thiệt
+- Thần kinh lưỡi
+= Thêm nhánh thần kinh cắn, thái dương sâu (V3).
+? Khi há, phối hợp cơ bình thường là:
++ Bó dưới chân bướm ngoài co, bó trên giãn; lá sau trên xoay đĩa về đỉnh lồi cầu
+- Bó trên co, bó dưới giãn
+- Cả hai bó đều giãn
+- Cơ cắn co mạnh
+= Phối hợp luân phiên hai bó.
+@vd
+? Bệnh nhân bị trật đĩa ra trước, đau khi cắn chặt vùng trước tai. Vì sao đau?
++ Lồi cầu đè lên mô sau đĩa giàu mạch máu và thần kinh
+- Lồi cầu đè lên vùng trung gian đĩa
+- Do đĩa có nhiều thần kinh ở trung tâm
+- Do dây chằng trâm hàm căng
+= Mô sau đĩa không chịu tải được.
+? Bệnh nhân thủng vùng trung tâm đĩa khớp. Tiên lượng tự lành:
++ Kém, vì vùng trung tâm không có mạch máu
+- Tốt, vì nhiều mạch máu
+- Tự lành trong một tuần
+- Không ảnh hưởng chức năng
+= Không mạch máu → khó sửa chữa.
+? Người siết răng ban đêm thức dậy thấy cứng hàm, há khó lúc đầu, sau vài cử động thì đỡ. Giải thích:
++ Siết tĩnh kéo dài làm cạn bôi trơn rỉ, tăng ma sát, đĩa dính tạm thời
+- Trật khớp hai bên
+- Gãy lồi cầu
+- Liệt thần kinh mặt
+= Vận động lại phục hồi bôi trơn.
+? Khi đo há miệng, bệnh nhân há được 22 mm thì cảm thấy "khựng" rồi tiếp tục há thêm. Điểm khựng này tương ứng:
++ Lúc phần xiên dây chằng TDH căng, chuyển từ xoay sang trượt
+- Lúc đĩa trật
+- Lúc chạm xương
+- Lúc cơ cắn co
+= Điểm uốn trên đường há.
+? Bệnh nhân bị chấn thương làm dãn dây chằng khớp. Hậu quả lâu dài:
++ Khớp lỏng lẻo vì dây chằng không trở về độ dài cũ
+- Dây chằng tự co lại hoàn toàn
+- Khớp cứng hơn
+- Không ảnh hưởng
+= Dây chằng dãn không hồi phục.
+? Một bệnh nhân nhai bên trái nhưng đau khớp bên phải. Đặc trưng nào của khớp giải thích được?
++ Hai khớp không vận động độc lập; vận động bên này luôn kéo theo bên kia
+- Mỗi khớp độc lập hoàn toàn
+- Khớp phải không vận động khi nhai trái
+- Do răng bên phải
+= Hệ khớp hai bên.
+? Bệnh nhân mới bọc mão cao ở răng cối, sau đó đau khớp. Cơ chế theo đặc trưng của khớp:
++ Răng quyết định vị trí lồi cầu ở LMTĐ; tiếp xúc cao làm lồi cầu bị đẩy khỏi vị trí cơ – khớp mong muốn, gây quá tải
+- Mão răng chạm vào khớp
+- Do vật liệu mão gây dị ứng
+- Không liên quan
+= Bất hài hòa giữa răng và khớp.
+? Một bác sĩ muốn tăng lực cắn cho bệnh nhân khi nhai thức ăn dai. Lời khuyên dựa vào đòn bẩy loại III:
++ Nhai bằng răng cối, gần khớp và cơ hơn
+- Nhai bằng răng cửa
+- Há thật lớn khi nhai
+- Nhai bằng răng nanh
+= Lực ở răng cối lớn hơn.
+? Trên phim cắt lớp khi há tối đa, lồi cầu ở dưới đỉnh lồi khớp, đĩa nằm trên lồi cầu ở vị trí hơi sau. Nhận định:
++ Bình thường: đĩa xoay ra sau so với lồi cầu khi há tối đa
+- Trật đĩa ra trước
+- Trật khớp
+- Đĩa bị thủng
+= Đĩa đi ít hơn lồi cầu nên xoay ra sau.
+? Trên MRI ở tư thế ngậm, dải sau đĩa nằm trước lồi cầu (vị trí 9–10 giờ). Nhận định:
++ Đĩa bị di lệch ra trước
+- Bình thường
+- Đĩa di lệch ra sau
+- Lồi cầu trật ra trước
+= Bình thường dải sau ở 12 giờ.
+? Khi bị chấn thương mạnh vào cằm, cấu trúc nào ở khớp ngăn lồi cầu bị đẩy mạnh ra sau đè mô sau đĩa?
++ Phần ngang dây chằng thái dương hàm
+- Dây chằng trâm hàm
+- Dây chằng bướm hàm
+- Lá sau đĩa trên
+= Phần ngang chống lùi sau.
+? Chấn thương mạnh vào cằm có thể làm vỡ trần hõm khớp, lồi cầu vào hố sọ giữa. Đặc điểm giải phẫu liên quan:
++ Trần hõm khớp mỏng (~3 mm)
+- Trần hõm rất dày
+- Lồi khớp nằm sau hõm
+- Đĩa khớp quá dày
+= Trần hõm mỏng, sát hố sọ giữa.
+? Bệnh nhân há miệng có tiếng "cụp" khi há và khi ngậm (tiếng kêu tương hỗ). Cấu trúc liên quan chủ yếu là:
++ Đĩa khớp di lệch ra trước, nhảy lên lồi cầu khi há và trượt ra lại khi ngậm
+- Cơ cắn co thắt
+- Dây chằng trâm hàm
+- Răng khôn
+= Trật đĩa có hồi phục.
+? Sau thời gian dài trật đĩa, lá sau đĩa trên mất đàn hồi. Hệ quả:
++ Không còn lực kéo đĩa về sau, đĩa càng khó về vị trí
+- Đĩa tự về chỗ
+- Tăng đàn hồi
+- Không ảnh hưởng
+= Lá trên là cấu trúc duy nhất kéo đĩa ra sau.
+? Bệnh nhân hỏi tại sao khớp hàm "tự lành" tốt hơn khớp gối khi bị mòn nhẹ. Giải thích phù hợp:
++ Diện khớp phủ mô sợi có khả năng sửa chữa tốt hơn sụn trong
+- Khớp hàm có nhiều mạch máu ở diện khớp
+- Khớp hàm không bao giờ bị mòn
+- Vì khớp hàm nhỏ
+= Mô sợi thích nghi, sửa chữa tốt hơn.
+? Khi nghi đĩa khớp có vấn đề, bác sĩ sờ vùng trước tai khi bệnh nhân há – ngậm để cảm nhận:
++ Vận động lồi cầu và tiếng kêu, sự trơn tru của phức hợp lồi cầu – đĩa
+- Nhịp mạch
+- Độ cứng xương chũm
+- Hạch bạch huyết
+= Khám khớp bằng sờ trước tai.
+? Bệnh nhân bị viêm bao hoạt dịch khớp, đau khi vận động. Vùng mô hoạt dịch tập trung nhiều nhất ở:
++ Trên và dưới mô sau đĩa
+- Vùng trung tâm đĩa
+- Diện khớp lồi cầu
+- Sườn sau lồi khớp
+= Mô hoạt dịch giàu mạch, nhiều nhất ở mô sau đĩa.
+? Bệnh nhân há miệng lệch về bên phải ở cuối động tác. Khớp nào có thể bị hạn chế trượt?
++ Khớp bên phải
+- Khớp bên trái
+- Cả hai bình thường
+- Không liên quan khớp
+= Lồi cầu bên hạn chế không trượt, hàm lệch về bên đó.
+? Khi há thật lớn rồi ngậm lại, bó trên chân bướm ngoài co trong pha ngậm nhằm:
++ Giữ đĩa ở vị trí phía trước phù hợp khi lồi cầu trở về, chống lại lá sau trên
+- Kéo hàm ra trước
+- Hạ hàm
+- Kéo đĩa ra sau
+= Phối hợp trong pha ngậm.
+? Tại sao bác sĩ dặn bệnh nhân bị siết răng nên "để hàm thư giãn, răng không chạm" ban ngày?
++ Giảm tải tĩnh kéo dài lên khớp, duy trì bôi trơn và giảm quá tải mô khớp
+- Để răng mọc dài ra
+- Để tăng lực cắn
+- Để lồi cầu trượt ra trước
+= Tránh tải tĩnh kéo dài.
+? Bệnh nhân há lớn bị kẹt hàm, lồi cầu vượt ra trước lồi khớp không về được. Đây là:
++ Trật khớp thái dương hàm (lồi cầu ra trước lồi khớp)
+- Trật đĩa không hồi phục
+- Gãy lồi cầu
+- Co thắt cơ thái dương đơn thuần
+= Lồi cầu kẹt trước lồi khớp.
+? Sinh viên so sánh khớp thái dương hàm với khớp gối và nói "cả hai đều phủ sụn trong". Sai ở chỗ:
++ Khớp TDH phủ mô sợi (sụn sợi), không phải sụn trong
+- Khớp gối không có sụn
+- Khớp TDH không có diện khớp
+- Không có chỗ sai
+= Đặc trưng riêng của khớp TDH.
+? Trên phim panorama, lồi cầu hai bên có hình dạng khác nhau. Nhận định:
++ Có thể là biến thể do tái cấu trúc thích nghi, cần đối chiếu triệu chứng
+- Chắc chắn bệnh lý
+- Lỗi phim
+- Không thể xảy ra
+= Hình dạng lồi cầu thay đổi để thích nghi.
+? Bệnh nhân 14 tuổi đau khớp. Bác sĩ cần lưu ý điều gì về giai đoạn phát triển khớp?
++ Khớp chưa hoàn chỉnh (hoàn chỉnh khoảng 20–25 tuổi), còn đang tái cấu trúc
+- Khớp đã hoàn chỉnh từ 6 tuổi
+- Khớp không thay đổi sau sinh
+- Lồi khớp chưa có
+= Khớp còn phát triển đến 20–25 tuổi.
+? Khi há tối đa, mô sau đĩa giãn gấp 4–5 lần. Nếu bệnh nhân bị rối loạn đông máu, điều cần thận trọng khi chọc hút khớp:
++ Vùng sau đĩa giàu đám rối tĩnh mạch, dễ chảy máu
+- Vùng sau đĩa không có mạch máu
+- Vùng trung tâm đĩa giàu mạch
+- Không có nguy cơ
+= Mô sau đĩa giàu tĩnh mạch.
+? Bệnh nhân há được 25 mm, không trượt thêm được, đau khớp. Nghĩ đến:
++ Lồi cầu chỉ xoay, không trượt được (thường do đĩa trật không hồi phục chặn đường)
+- Bình thường
+- Co thắt cơ hạ hàm
+- Răng cửa quá dài
+= Há giới hạn ~25 mm gợi ý khóa đĩa.
+? Khi khám, bác sĩ ấn nhẹ cằm về sau thấy đau trước tai. Cấu trúc có thể bị kích thích là:
++ Mô sau đĩa
+- Vùng trung gian đĩa
+- Dải trước đĩa
+- Lồi khớp
+= Đẩy lồi cầu ra sau ép mô sau đĩa.
+? Bệnh nhân siết răng, đau khớp. Lực tải đi qua cấu trúc nào ở khớp bình thường?
++ Vùng trung gian đĩa giữa lồi cầu và sườn sau lồi khớp
+- Mô sau đĩa
+- Trần hõm khớp
+- Dây chằng trâm hàm
+= Vùng chịu tải bình thường.
+@nc
+? Vì sao đĩa khớp cần có dạng lõm hai mặt?
++ Để "hoàn thiện" khớp giữa hai mặt lồi, lấp khe và ổn định lồi cầu trong mọi pha
+- Để tăng ma sát
+- Vì đĩa không chịu lực
+- Để làm khớp cứng
+= Khớp lưỡng lồi cần đĩa lõm hai mặt.
+? Phân tích tại sao dải sau dày nhất nằm ở vị trí 12 giờ lại quan trọng cho sự ổn định:
++ Dải sau dày "chặn" lồi cầu không trượt ra sau khỏi vùng trung gian, giữ lồi cầu ở vị trí trung tâm của đĩa
+- Dải sau không có vai trò
+- Dải sau để bám cơ
+- Dải sau giúp lồi cầu trượt ra sau dễ hơn
+= Hình thể đĩa tự định vị lồi cầu.
+? Giải thích cơ chế đĩa tự định vị (tự xoay) khi áp lực nội khớp thay đổi:
++ Đĩa xoay để khe khớp ở vị trí hẹp nhất được lấp bởi phần đĩa mỏng (vùng trung gian) và phần dày lấp chỗ rộng
+- Đĩa được cơ kéo chủ động hoàn toàn
+- Đĩa không xoay
+- Dây chằng đẩy đĩa
+= Đĩa trượt vào chỗ vừa nhất.
+? Bệnh nhân có dây chằng đĩa bên dãn, phối hợp với bó trên chân bướm ngoài co quá mức. Hậu quả dễ gặp:
++ Đĩa trượt ra trước – vào trong khỏi lồi cầu (trật đĩa)
+- Đĩa trượt ra sau
+- Lồi cầu cứng khớp
+- Không ảnh hưởng
+= Dây chằng dãn mất giữ đĩa, cơ kéo đĩa ra trước – trong.
+? So sánh vai trò của răng và khớp trong định vị hàm dưới ở LMTĐ, kết luận đúng:
++ Răng quyết định vị trí cuối; nếu vị trí đó không trùng vị trí ổn định cơ – xương của lồi cầu, khớp bị tải bất lợi
+- Khớp luôn quyết định, răng không ảnh hưởng
+- Răng và khớp không liên quan
+- Chỉ cơ quyết định
+= Cơ sở cho khái niệm ổn định chỉnh hình.
+? Vì sao điều trị trật đĩa lâu năm thường không đặt mục tiêu "đưa đĩa về chỗ" mà là giảm đau, cải thiện chức năng?
++ Vì dây chằng và lá sau đĩa đã dãn, đĩa biến dạng không hồi phục; mô sau đĩa có thể thích nghi thành "giả đĩa"
+- Vì đĩa luôn tự về chỗ
+- Vì không có cách điều trị
+- Vì đĩa không quan trọng
+= Thích nghi mô sau đĩa là mục tiêu thực tế.
+? Giải thích tại sao khớp TDH có thể tái cấu trúc (thích nghi) nhưng cũng có thể thoái hóa:
++ Khi tải trong giới hạn thích nghi, mô sợi tái cấu trúc; khi vượt quá, xảy ra thoái hóa (tiêu xương, mòn diện khớp)
+- Khớp không bao giờ thay đổi
+- Chỉ thoái hóa ở người trẻ
+- Chỉ do di truyền
+= Cân bằng tải – thích nghi.
+? Vì sao lực cắn ở răng cửa nhỏ hơn lực cơ thực sự sinh ra?
++ Vì cánh tay đòn lực cản (khớp → răng cửa) dài hơn cánh tay đòn lực cơ (khớp → điểm bám cơ)
+- Vì răng cửa có ít chân
+- Vì cơ không hoạt động khi cắn răng cửa
+- Vì khớp không là điểm tựa
+= Đòn bẩy loại III bất lợi về lực ở đầu xa.
+? Bệnh nhân mất toàn bộ răng sau, chỉ cắn bằng răng trước. Phân tích tải lên khớp:
++ Lực cắn ở xa điểm tựa, đồng thời mất chặn răng sau làm lồi cầu dễ lên trên – ra sau, tăng tải khớp
+- Không thay đổi tải khớp
+- Giảm tải khớp hoàn toàn
+- Khớp chuyển sang đòn bẩy loại I
+= Mất nâng đỡ răng sau làm khớp chịu tải bất lợi.
+? Tại sao các diện khớp không chạm trực tiếp ngay cả khi cắn chặt, và ý nghĩa của việc này?
++ Đĩa và mô liên kết lấp khoảng; giúp phân tán lực, giảm ma sát, bảo vệ diện khớp
+- Vì lồi cầu không chạm sọ là bệnh lý
+- Vì không có lực
+- Vì răng chịu hết lực
+= Đĩa là bộ đệm phân tán lực.
+? Phân tích vai trò thụ thể bản thể ở bao khớp:
++ Cung cấp thông tin vị trí, vận động, đau cho hệ thần kinh trung ương để điều chỉnh hoạt động cơ, bảo vệ khớp
+- Tạo lực vận động
+- Tiết dịch khớp
+- Không có vai trò
+= Bao khớp giàu thụ thể cảm giác bản thể.
+? Vì sao vị trí ổn định nhất về cơ – xương của lồi cầu là trên – trước, tựa vào sườn sau lồi khớp, chứ không phải ra sau?
++ Vùng trên – trước có xương dày, đĩa phần trung gian đệm; phía sau là mô sau đĩa giàu mạch thần kinh không chịu tải
+- Vì phía sau xương dày hơn
+- Vì phía sau là vùng chịu tải chính
+- Vì cơ nâng kéo lồi cầu ra sau
+= Cơ sở cho định nghĩa TQTT hiện đại.
+? Bệnh nhân có dây chằng khớp lỏng (hội chứng tăng động khớp) dễ bị trật khớp TDH. Giải thích:
++ Dây chằng không giới hạn đủ, lồi cầu dễ vượt lồi khớp khi há lớn
+- Dây chằng quá ngắn
+- Cơ hạ hàm yếu
+- Đĩa quá dày
+= Dây chằng là giới hạn thụ động.
+? Trong điều trị khóa đĩa cấp, kỹ thuật nắn (manipulation) kéo hàm xuống và ra trước nhằm:
++ Tăng khe khớp để đĩa có thể trượt lại lên đỉnh lồi cầu
+- Ép lồi cầu ra sau
+- Làm rách dây chằng
+- Kéo dãn lá sau đĩa dưới
+= Mở khe khớp giúp đĩa tái định vị.
+? Vì sao người có lồi khớp dốc (sườn sau dốc) dễ bị rối loạn đĩa hơn theo một số giả thuyết?
++ Đĩa phải xoay nhiều hơn khi lồi cầu trượt dốc, tăng yêu cầu phối hợp và tải trên dây chằng
+- Lồi khớp dốc không ảnh hưởng
+- Vì lồi cầu không trượt
+- Vì đĩa không xoay
+= Hình thái lồi khớp liên quan cơ học đĩa.
+? Phân tích tại sao ở người lớn tuổi mòn răng nhiều, độ dốc lồi khớp có thể giảm:
++ Khớp tái cấu trúc thích nghi với khớp cắn thay đổi (hướng dẫn răng giảm)
+- Lồi khớp không bao giờ thay đổi
+- Do lồi khớp mọc thêm
+- Do xương sọ teo đều
+= Răng và khớp thích nghi qua lại.
+? Giải thích vì sao siết răng (tĩnh) có hại cho khớp hơn nhai (động) cùng mức lực:
++ Tải tĩnh kéo dài làm cạn dịch bôi trơn và ép liên tục cùng một vùng, trong khi nhai có chu kỳ tải – nghỉ
+- Nhai có hại hơn
+- Hai hình thức như nhau
+- Siết không tác động lên khớp
+= Bôi trơn rỉ cần chu kỳ.
+? Bệnh nhân đau khớp mạn tính, bác sĩ đề nghị máng nhai ổn định. Cơ sở về khớp là:
++ Tạo vị trí hàm cho lồi cầu ở vị trí ổn định, phân tán lực đều, giảm tải mô sau đĩa
+- Máng làm lồi cầu lùi ra sau
+- Máng làm đĩa mọc lại
+- Máng làm liệt cơ
+= Máng giảm tải khớp.
+? Vì sao khi đánh giá khớp phải xét cả hai bên dù bệnh nhân chỉ đau một bên?
++ Hai khớp là một hệ, rối loạn bên này ảnh hưởng vận động và tải bên kia
+- Vì bên không đau chắc chắn bệnh
+- Vì quy định hành chính
+- Không cần xét bên kia
+= Hệ khớp hai bên.
+? Tại sao bao khớp được thiết kế lỏng ở phía trước – trong nhưng được tăng cường ở phía ngoài bởi dây chằng TDH?
++ Cho phép lồi cầu trượt ra trước rộng, đồng thời ngoài cùng ngăn lồi cầu trật ra ngoài/ra sau
+- Để khớp cứng toàn bộ
+- Để đĩa trượt ra sau
+- Không có ý nghĩa
+= Cấu trúc phù hợp với chức năng trượt.
+? Một bệnh nhân bị viêm khớp dạng thấp có tổn thương khớp TDH hai bên, cắn hở răng cửa tiến triển. Giải thích:
++ Tiêu lồi cầu hai bên làm ngắn cành lên, hàm dưới xoay ra sau, răng sau chạm sớm, răng trước hở
+- Răng cửa tự ngắn lại
+- Lưỡi lớn ra
+- Cơ hạ hàm co thắt
+= Thay đổi khớp làm thay đổi khớp cắn.
+? Lá sau đĩa dưới và dây chằng đĩa bên đều là collagen. Nếu chúng bị dãn, điều gì xảy ra với phức hợp lồi cầu – đĩa?
++ Đĩa mất gắn kết với lồi cầu, dễ trượt quá mức và trật
+- Đĩa gắn chặt hơn
+- Lồi cầu trượt ít hơn
+- Không thay đổi
+= Collagen dãn không hồi phục.
+? Vì sao đau khớp TDH có thể lan ra tai?
++ Chung chi phối thần kinh tai – thái dương và gần ống tai ngoài
+- Vì khớp nằm trong tai giữa
+- Vì do thần kinh mặt
+- Vì đĩa nối với màng nhĩ trực tiếp
+= Liên quan giải phẫu và thần kinh.
+@vd
+? Bệnh nhân há miệng có tiếng kêu ở giữa động tác, sờ thấy lồi cầu "nhảy". Bác sĩ nghĩ tới bất thường ở:
++ Phức hợp lồi cầu – đĩa khớp
+- Cơ hàm móng
+- Dây chằng trâm hàm
+- Tuyến mang tai
+= Tiếng kêu thường do đĩa – lồi cầu mất phối hợp.
+? Bệnh nhân trẻ bị chấn thương cằm, sau đó cằm lệch dần khi lớn. Giải thích:
++ Tổn thương vùng tăng trưởng lồi cầu ảnh hưởng phát triển cành lên bên đó
+- Răng mọc lệch
+- Do cơ cắn phì đại
+- Do dây chằng trâm hàm
+= Lồi cầu là trung tâm tăng trưởng hàm dưới.
+? Khi khám, bác sĩ yêu cầu bệnh nhân cắn trên một que gỗ ở răng cối bên phải và thấy đau khớp bên trái. Giải thích:
++ Cắn một bên làm lồi cầu bên đối diện bị nâng lên tải nhiều hơn
+- Khớp bên trái không chịu lực
+- Đau do răng bên trái
+- Đau do cơ hàm móng
+= Cắn một bên thay đổi tải hai khớp.
+? Bệnh nhân há được 45 mm, không đau, không tiếng kêu. Đánh giá:
++ Biên độ há bình thường
+- Hạn chế há
+- Há quá mức bệnh lý
+- Trật đĩa
+= Há ≥ 40 mm là bình thường.
+? Sau phẫu thuật hàm, bác sĩ khuyên bệnh nhân tập há – ngậm nhẹ nhàng nhiều lần. Một lý do về khớp là:
++ Vận động giúp bôi trơn và dinh dưỡng diện khớp không mạch máu qua dịch khớp
+- Để dây chằng dài ra vĩnh viễn
+- Để đĩa mọc dày lên
+- Không liên quan khớp
+= Dịch khớp nuôi dưỡng nhờ vận động.
+? Bệnh nhân đau khớp khi siết răng nhưng không đau khi nhai nhẹ. Theo cơ chế bôi trơn, giải thích phù hợp:
++ Siết tĩnh làm giảm bôi trơn, tăng ma sát và tải; nhai nhẹ có chu kỳ giúp bôi trơn
+- Nhai làm tổn thương nhiều hơn
+- Khớp không bôi trơn
+- Do răng cửa
+= Tải tĩnh bất lợi cho khớp.
+? Khi lên giá khớp, sinh viên chỉnh độ dốc khe hướng dẫn lồi cầu. Cấu trúc giải phẫu mà khe này mô phỏng là:
++ Sườn sau lồi khớp
+- Trần hõm khớp
+- Mô sau đĩa
+- Ống tai ngoài
+= Đường đi lồi cầu dọc sườn sau lồi khớp.
+? Bệnh nhân có tiếng lạo xạo (crepitus) khi vận động khớp, phim thấy diện khớp gồ ghề. Gợi ý:
++ Thoái hóa diện khớp, tổn thương mô sợi và xương dưới sụn
+- Đĩa bình thường
+- Co thắt cơ đơn thuần
+- Viêm tuyến mang tai
+= Lạo xạo gợi ý thoái hóa.
+@nc
+? Vì sao khi bị trật đĩa không hồi phục, bệnh nhân lại há lệch về bên bệnh?
++ Lồi cầu bên bệnh bị đĩa chặn không trượt được, bên lành trượt bình thường nên hàm lệch về bên bệnh
+- Bên lành bị chặn
+- Cơ bên bệnh mạnh hơn
+- Không liên quan đĩa
+= Bên không trượt kéo hàm lệch về phía đó.

@@ -1,0 +1,17 @@
+D Hệ thống nhai | Một tổng thể, một đơn vị chức năng: răng – nha chu, xương hàm, khớp thái dương hàm, cơ hàm, môi – má – lưỡi, tuyến nước bọt, cùng thần kinh – mạch máu chi phối và nuôi dưỡng.
+D Cắn khớp (occlusion) | Mối quan hệ (động) giữa các thành phần của hệ thống nhai, liên quan đến tiếp xúc mặt nhai răng hai hàm; tích lũy theo thời gian trong điều kiện thể chất, tinh thần của mỗi người.
+D Cắn khớp học | Khoa học về cấu trúc, chức năng hệ thống nhai và các nguyên lý về quan hệ giữa các thành phần, giữa hệ thống nhai với toàn cơ thể; nền tảng cho mọi chuyên ngành RHM.
+D Hoạt động cận chức năng | Răng tiếp xúc lặp đi lặp lại, có hoặc không ý thức, nhưng không nhằm thực hiện chức năng: nghiến, siết răng, cắn móng tay, cắn bút.
+D Loạn chức năng (loạn năng) | Quan hệ bất thường, bệnh lý trong hệ thống nhai, biểu hiện bằng đau và/hoặc khó chịu (ví dụ rối loạn thái dương hàm).
+N Ăn khớp – khớp cắn – cắn khớp | Ăn khớp: tiếp xúc răng ở bất kỳ tư thế nào. // Khớp cắn: một vị trí, trạng thái tĩnh (LMTĐ, Angle). // Cắn khớp: mối quan hệ động giữa mọi thành phần.
+N Khớp cắn ≠ cắn khớp | Mẹo: khớp cắn = ảnh chụp (tĩnh); cắn khớp = phim (động, có thời gian, có cơ – khớp – thần kinh).
+N Cận chức năng ≠ loạn chức năng | Cận chức năng chưa phải bệnh (nghiến không triệu chứng); chỉ thành loạn chức năng khi vượt khả năng thích nghi, gây đau, khó chịu.
+N Đường cong Spee và Wilson | Spee: nhìn từ bên, theo chiều trước – sau. // Wilson: nhìn từ trước, theo chiều ngang.
+N Tam giác Bonwill và chỏm cầu Monson | Bonwill: tam giác đều cạnh 10 cm nối 2 lồi cầu và điểm răng cửa. // Monson: chỏm cầu bán kính 10 cm.
+T Ba thành phần chính của các mối quan hệ | Răng – nha chu; khớp thái dương hàm; hệ thần kinh – cơ.
+T Ba loại quan hệ trong hệ thống nhai | Chức năng (nhai, nuốt, bú, nói); cận chức năng (nghiến, siết); loạn chức năng (đau, khó chịu).
+T Chức năng của hệ thống nhai | Nhai, bú, nuốt (nguyên thủy); phát âm; thẩm mỹ – biểu cảm; tư thế; một phần hô hấp, vị giác.
+T Quan hệ hai chiều trong cắn khớp | Thay đổi mặt nhai → đổi LMTĐ, vị trí lồi cầu; ngược lại, rối loạn cơ – khớp → hàm không về đúng tương quan, đổi tiếp xúc răng.
+T Nguyên tắc điều trị cắn khớp hiện nay | Tôn trọng đặc trưng cá thể và khả năng thích nghi; không áp đặt khuôn mẫu "khớp cắn lý tưởng" cho mọi người.
+T Mốc lịch sử chính | Fauchard 1728; Gariot 1805 (giá khớp đầu tiên); Bonwill; Spee 1890; Christensen 1901; Bennett 1907; Monson 1918; Hanau; McCollum 1926 (hàm học); Schuyler 1929–1935; Posselt 1957.
+T Hiện tượng Christensen | Khi đưa hàm ra trước, răng sau tách xa nhau (do lồi cầu đi xuống dốc lồi khớp).

@@ -1,0 +1,724 @@
+@cb
+? Khám khớp cắn gồm hai nội dung:
++ Đánh giá chung về răng miệng và khám tiếp xúc cắn khớp
+- Chụp phim và lấy dấu
+- Khám nha chu và khám tủy
+- Đo điện cơ và đo há miệng
+= Hai nội dung chính.
+? Khám ngoài miệng gồm ba nội dung:
++ Mặt nhìn thẳng, mặt nhìn nghiêng, chức năng môi – má – lưỡi và hô hấp
+- Răng, nướu, xương
+- Khớp, cơ, răng
+- Màu da, tóc, mắt
+= Ba nội dung khám ngoài miệng.
+? Mặt rộng, ngắn thường có đặc điểm:
++ Lực cơ nhai mạnh, răng nhiều diện mòn mặt nhai
+- Lực cơ nhai yếu
+- Hay cắn hở
+- Răng không mòn
+= Kiểu mặt và lực nhai.
+? Mặt nhìn nghiêng lồi thường đi kèm:
++ Khớp cắn hạng II
+- Khớp cắn hạng III
+- Khớp cắn hạng I bắt buộc
+- Cắn ngược răng cửa
+= Mặt lồi – hạng II.
+? Mặt nhìn nghiêng lõm thường đi kèm:
++ Khớp cắn hạng III
+- Khớp cắn hạng II
+- Cắn chìa lớn
+- Hạng II chi 2
+= Mặt lõm – hạng III.
+? Đặc điểm khớp cắn hạng II chi 1:
++ Mặt lồi, hàm dưới lùi, môi không khép, răng cửa trên chìa
+- Răng cửa trên ngả sau, cắn sâu
+- Mặt lõm, cằm nhô
+- Mặt thẳng
+= Hạng II chi 1.
+? Thở miệng mãn tính có thể gây:
++ Mặt dài hẹp, hàm trên kém phát triển, vòm miệng hẹp sâu, cung răng trên hình chữ V
+- Mặt rộng ngắn
+- Cung răng trên rộng
+- Cắn sâu
+= Hậu quả thở miệng.
+? Thói quen đẩy lưỡi/chêm lưỡi thường gây:
++ Cắn hở
+- Cắn sâu
+- Cắn chéo răng cửa
+- Hạng III
+= Lực lưỡi.
+? Quá sản lồi cầu một bên có thể gây:
++ Mặt mất cân xứng, hàm dưới lệch, cắn chéo một bên
+- Mặt cân xứng hoàn toàn
+- Cắn hở hai bên
+- Không ảnh hưởng
+= Bất cân xứng.
+? Khám trong miệng gồm:
++ Đánh giá răng – mô nha chu và tương quan giữa các răng
+- Chỉ đếm số răng
+- Chỉ khám lưỡi
+- Chỉ khám khớp
+= Hai nội dung.
+? Diện mòn dạng "ổ khóa – chìa khóa" gợi ý:
++ Lực quá mức do nghiến/siết hoặc cản trở cắn khớp
+- Sâu răng
+- Xói mòn hóa học
+- Răng mọc lệch
+= Diện mòn khớp nhau.
+? Tương quan khớp cắn ở LMTĐ được đánh giá theo:
++ Ba chiều: trước – sau, đứng, ngang
+- Một chiều
+- Chỉ chiều đứng
+- Chỉ chiều ngang
+= Ba chiều.
+? Chiều trước – sau đánh giá:
++ Phân loại Angle và độ cắn chìa
+- Độ cắn phủ
+- Cắn chéo
+- Đường cong Wilson
+= Chiều trước – sau.
+? Chiều ngang đánh giá:
++ Cắn chéo răng sau, cắn kéo
+- Độ cắn phủ
+- Phân loại Angle
+- Cắn chìa
+= Chiều ngang.
+? Độ cắn phủ bình thường khoảng:
++ 2–3 mm
+- 6–8 mm
+- 0 mm
+- 10 mm
+= Overbite.
+? Ý nghĩa của độ cắn phủ và cắn chìa trong cắn khớp:
++ Quyết định khả năng hướng dẫn của răng trước khi ra trước và sang bên
+- Chỉ thẩm mỹ
+- Quyết định màu răng
+- Không ý nghĩa
+= Hướng dẫn trước.
+? Độ sâu đường cong Spee bình thường:
++ 1–2 mm
+- 5 mm
+- 0 mm
+- 10 mm
+= Phẳng < 1 mm, sâu > 2 mm.
+? Đường cong Spee đều đặn giúp:
++ Vận động ra trước hài hòa
+- Vận động sang bên hài hòa
+- Nuốt dễ
+- Phát âm rõ
+= Spee – ra trước.
+? Đường cong Wilson đều đặn giúp:
++ Vận động sang bên hài hòa
+- Vận động ra trước hài hòa
+- Tăng cắn phủ
+- Giảm cắn chìa
+= Wilson – sang bên.
+? Đường cong Wilson cong nhiều khi:
++ Răng sau trên nghiêng ngoài, răng sau dưới nghiêng trong nhiều
+- Răng sau dựng thẳng
+- Răng sau trên nghiêng trong
+- Mất răng cửa
+= Nguy cơ cản trở KLV.
+? Trình tự khám tiếp xúc cắn khớp đúng:
++ LMTĐ → TXLS → sang bên → ra trước → diện mòn
+- TXLS → LMTĐ → ra trước → sang bên
+- Diện mòn → sang bên → LMTĐ
+- Ra trước → sang bên → LMTĐ
+= Trình tự chuẩn.
+? Phương tiện thường dùng để ghi dấu tiếp xúc cắn khớp:
++ Giấy cắn khoảng 40 µm và kẹp Miller
+- Sáp nha khoa dày 5 mm
+- Thạch cao
+- Bút lông
+= Giấy cắn.
+? Mục tiêu khám TXCK ở LMTĐ gồm:
++ LMTĐ hài hòa và vững ổn, răng thiếu tiếp xúc, tiếp xúc quá mức, tiếp xúc xấu
+- Đo há tối đa
+- Đo góc Bennett
+- Đo khoảng hở nghỉ
+= Bốn mục tiêu.
+? Khi khám LMTĐ, vạch đường tham chiếu ở đâu?
++ Đường thẳng đứng trên răng cửa giữa trên và dưới gần đường giữa
+- Trên răng cối lớn
+- Trên nướu
+- Trên môi
+= Đường tham chiếu.
+? Thời gian mang tấm chặn trước (jig) để thư giãn cơ:
++ 5–10 phút
+- 1 giây
+- 2 giờ
+- 1 ngày
+= Jig 5–10 phút.
+? Bình thường, đoạn trượt từ tiếp xúc đầu tiên về LMTĐ khi đóng từ tư thế nghỉ:
++ Nhỏ hoặc bằng 0, thẳng trên mặt phẳng dọc giữa
+- Lớn hơn 5 mm
+- Lệch sang bên
+- Ra sau
+= Hài hòa.
+? LMTĐ ổn định khi:
++ Mỗi lần đóng hàm đều về cùng một vị trí
+- Mỗi lần về một vị trí khác
+- Răng không chạm
+- Có tiếng kêu khớp
+= Lặp lại.
+? Tiếng chạm khớp "trong, gọn" cho thấy:
++ Lồng múi đạt được lập tức, tiếp xúc đồng thời
+- Có tiếp xúc quá mức
+- Tiếp xúc không đồng thời
+- Răng lung lay
+= Bình thường.
+? Test fremitus thực hiện bằng cách:
++ Áp nhẹ ngón tay lên mặt ngoài răng nghi ngờ khi bệnh nhân bập/siết ở LMTĐ
+- Gõ răng bằng cán gương
+- Thổi hơi lạnh
+- Chụp phim
+= Cảm nhận rung.
+? Trước khi ghi dấu giấy cắn cần:
++ Lau khô mặt nhai hai cung răng
+- Làm ướt răng
+- Bôi vaseline
+- Gây tê
+= Giấy cắn in tốt trên răng khô.
+? Đặc điểm tiếp xúc bình thường ở LMTĐ:
++ Dạng điểm, đồng thời, cùng cường độ
+- Dạng diện rộng, đậm nhạt khác nhau
+- Chỉ ở răng trước
+- Chỉ một bên
+= Tiêu chuẩn.
+? Ở khớp cắn lý tưởng, tiếp xúc răng sau ở LMTĐ diễn ra giữa:
++ Đỉnh múi chịu và trũng giữa/vùng gờ bên răng đối diện
+- Sườn nghiêng múi hướng dẫn
+- Mặt ngoài răng
+- Kẽ răng
+= Lực theo trục.
+? Tiếp xúc ở LMTĐ trên sườn nghiêng tạo:
++ Lực ngang, có thể gây đau và lung lay
+- Lực theo trục
+- Không có lực
+- Tăng ổn định
+= Bất lợi.
+? Tiếp xúc ba điểm (tripod) có đặc điểm:
++ Lý tưởng nhưng khó tạo trên phục hồi
+- Không có giá trị
+- Dễ tạo trên mọi phục hồi
+- Gây lực ngang
+= Tripod.
+? Tiếp xúc quá mức là:
++ Dấu in đậm hơn trên một hoặc vài cặp răng ở LMTĐ
+- Dấu diện – diện cùng cường độ
+- Răng không có dấu
+- Dấu trên răng trước
+= Cản trở ở LMTĐ.
+? Tiếp xúc xấu là:
++ Dấu diện – diện nhưng cùng cường độ, thường do nghiến/siết, không phải cản trở
+- Dấu đậm hơn các răng khác
+- Không có dấu
+- Chỉ một cặp răng chạm ở TXLS
+= Tiếp xúc xấu.
+? Mục tiêu khám TXCK ở TXLS gồm:
++ Xác định tiếp xúc sớm và đánh giá trượt trung tâm
+- Đánh giá đường cong Wilson
+- Đo há tối đa
+- Đánh giá diện mòn
+= Hai mục tiêu.
+? Điều kiện để tìm đạt TQTT:
++ Các cơ hàm thư giãn
+- Bệnh nhân cắn chặt
+- Bệnh nhân há tối đa
+- Bệnh nhân nghiến răng
+= Cơ thư giãn.
+? Phương pháp hai tay tìm TQTT do ai đề xuất?
++ Dawson
+- Okeson
+- Posselt
+- Gysi
+= Phương pháp Dawson.
+? Trong phương pháp Dawson, bác sĩ ngồi ở:
++ Phía sau, vị trí 11 giờ
+- Phía trước, vị trí 9 giờ
+- Bên phải, vị trí 3 giờ
+- Phía dưới
+= Tư thế Dawson.
+? Trong phương pháp Dawson, ngón cái đặt ở:
++ Khe cằm
+- Góc hàm
+- Răng cửa dưới
+- Lồi cầu
+= Tạo hình chữ C.
+? Sai lầm khi hướng dẫn hàm tìm TQTT là:
++ Ép, lắc hàm hoặc đẩy hàm ra sau
+- Hướng dẫn nhẹ nhàng
+- Cho cơ thư giãn
+- Giữ đầu ổn định
+= Không ép.
+? TXLS bình thường: răng sau tiếp xúc:
++ Hai bên, ít nhất 1 cặp răng mỗi bên (lý tưởng răng cối nhỏ)
+- Chỉ một cặp răng một bên
+- Chỉ răng cửa
+- Không có răng nào
+= TXLS bình thường.
+? Ở TXLS, tiếp xúc bình thường diễn ra giữa:
++ Sườn gần múi trong răng trên và sườn xa múi ngoài răng dưới
+- Sườn xa múi trong trên và sườn gần múi ngoài dưới
+- Mặt ngoài răng trên và dưới
+- Răng cửa
+= Vị trí tiếp xúc ở TXLS.
+? Tiếp xúc sớm là:
++ Tiếp xúc ở TXLS chỉ trên một cặp răng
+- Tiếp xúc đậm ở LMTĐ
+- Tiếp xúc bên KLV
+- Tiếp xúc diện
+= Cản trở ở TXLS.
+? Độ dài trượt trung tâm ở người trẻ Việt Nam:
++ 0,72 ± 0,43 mm
+- 1,25 ± 1 mm
+- 3 ± 1 mm
+- 0 mm
+= Người Việt.
+? Sai biệt trung tâm chiều ngang nên:
++ ≤ 0,5 mm
+- ≤ 2 mm
+- ≤ 5 mm
+- Không giới hạn
+= Ít dung nạp nhất.
+? Sai biệt trung tâm chiều trước – sau và đứng được dung nạp tốt đến khoảng:
++ 2 mm
+- 0,1 mm
+- 10 mm
+- 0 mm
+= Casazza; Utt.
+? Mục tiêu khám TXCK trong vận động sang bên:
++ Xác định răng hướng dẫn và cản trở bên LV, KLV
+- Xác định TQTT
+- Đo há
+- Đo cắn phủ
+= Sang bên.
+? Chức năng răng nanh: dấu tiếp xúc ở:
++ Sườn gần mặt trong răng nanh trên và ngoại phần răng nanh dưới
+- Nội phần múi ngoài răng sau trên
+- Múi trong răng sau
+- Răng cửa giữa
+= Canine guidance.
+? Chức năng nhóm: dấu tiếp xúc ở:
++ Nội phần múi ngoài răng trên và ngoại phần múi ngoài răng dưới
+- Ngoại phần múi trong trên và nội phần múi trong dưới
+- Nội phần hai múi chịu
+- Chỉ răng nanh
+= Group function.
+? Hướng dẫn nhóm tốt có đặc điểm:
++ Tiếp xúc càng về phía trước càng tốt, răng trước nhất tiếp xúc đầu tiên và mạnh hơn
+- Răng sau nhất tiếp xúc mạnh nhất
+- Tiếp xúc bên KLV mạnh
+- Không có răng nanh
+= Giảm hoạt động cơ.
+? Cản trở bên làm việc là:
++ Tiếp xúc bất thường bên LV làm trở ngại trượt hài hòa, gây đau, lung lay hoặc rối loạn cơ – khớp
+- Tiếp xúc bên KLV
+- Tiếp xúc ở LMTĐ
+- Tiếp xúc ở TXLS
+= Định nghĩa.
+? Trường hợp nào là cản trở bên làm việc?
++ Răng sau hướng dẫn có dấu in đậm hơn răng trước
+- Răng nanh hướng dẫn, răng sau nhả khớp
+- Răng trước nhất của nhóm chạm mạnh nhất
+- Nhả khớp toàn bộ bên KLV
+= Răng sau đậm hơn răng trước.
+? Trường hợp nhả khớp toàn bộ bên KLV:
++ Thường gặp trên bộ răng tự nhiên
+- Bệnh lý
+- Không bao giờ gặp
+- Chỉ ở hàm giả
+= Bình thường.
+? Tiếp xúc bên KLV (khi có) nằm ở:
++ Nội phần hai múi chịu
+- Ngoại phần hai múi hướng dẫn
+- Răng nanh
+- Răng cửa
+= Nội phần múi chịu.
+? Cản trở bên KLV khi:
++ Tiếp xúc KLV làm nhả khớp bên LV hoặc đậm hơn bên LV
+- Tiếp xúc KLV nhạt hơn bên LV
+- Không có tiếp xúc KLV
+- Tiếp xúc ở LMTĐ
+= Hai trường hợp.
+? Hướng dẫn ra trước tốt là:
++ Hàm trượt thẳng, hướng dẫn liên tục bởi hai răng cửa giữa trên, nhả khớp lập tức toàn bộ răng sau
+- Răng sau chạm khi ra trước
+- Một răng cửa hướng dẫn
+- Hàm lệch sang bên
+= Tiêu chuẩn.
+? Dấu tiếp xúc khi ra trước ở răng cửa nằm ở:
++ Mặt trong răng cửa trên và rìa cắn ngoài răng cửa dưới
+- Mặt ngoài răng cửa trên
+- Mặt trong răng cửa dưới
+- Rìa cắn răng cửa trên
+= Vị trí dấu.
+? Diện mòn ở LMTĐ gợi ý:
++ Nghiến răng trung tâm (siết)
+- Nghiến lệch tâm
+- Xói mòn
+- Mài mòn
+= Diện mòn A.
+@vd
+? Khi bệnh nhân đóng hàm từ tư thế nghỉ, tiếp xúc đầu tiên ở răng 26 rồi hàm trượt lệch sang bên về LMTĐ. Nhận định:
++ Bất hài hòa giữa LMTĐ và đường đóng hàm sinh lý; nghi tiếp xúc sớm ở 26
+- Bình thường
+- LMTĐ ổn định
+- Hướng dẫn răng nanh tốt
+= Trượt lệch ngang.
+? Trên giấy cắn ở LMTĐ, răng 17 và 27 có dấu đậm hơn hẳn các răng khác. Đây là:
++ Tiếp xúc quá mức
+- Tiếp xúc xấu
+- Tiếp xúc bình thường
+- Thiếu tiếp xúc
+= Cản trở.
+? Nhiều răng sau có dấu diện – diện cùng cường độ, kèm diện mòn ở múi chịu. Đây là:
++ Tiếp xúc xấu, hậu quả nghiến/siết, không phải cản trở
+- Tiếp xúc quá mức cần mài
+- Tiếp xúc sớm
+- Bình thường lý tưởng
+= Không mài.
+? Răng 36 không có dấu giấy cắn ở LMTĐ dù có răng đối diện. Nhận định:
++ Thiếu hụt tiếp xúc, nguy cơ răng trồi/di chuyển
+- Bình thường
+- Tiếp xúc quá mức
+- Tiếp xúc xấu
+= Thiếu tiếp xúc.
+? Tìm TQTT, bệnh nhân báo chỉ chạm một răng bên trái. Bước tiếp theo:
++ Ghi dấu ở TXLS, xác định tiếp xúc sớm và đánh giá trượt trung tâm
+- Kết luận bình thường
+- Nhổ răng đó
+- Ghi dấu ở LMTĐ ngay
+= Đánh giá TXLS.
+? Từ TXLS, hàm trượt 0,8 mm thẳng ra trước về LMTĐ, trơn tru. Đánh giá:
++ Bình thường
+- Bất thường cần mài
+- Trượt lệch ngang
+- Tiếp xúc quá mức
+= Trượt sinh lý.
+? Từ TXLS, hàm trượt 1 mm ra trước và 1 mm sang phải. Đánh giá:
++ Sai biệt ngang vượt 0,5 mm, ít dung nạp, cần tìm tiếp xúc sớm
+- Bình thường
+- Không ý nghĩa
+- Tốt hơn trượt thẳng
+= Ngang ≤ 0,5 mm.
+? Bệnh nhân co thắt cơ, đau khi bác sĩ cố tìm TQTT. Xử trí:
++ Giảm đau, giãn cơ, mang máng nhai trước, khám lại sau
+- Ép mạnh để đạt TQTT
+- Bỏ qua TQTT
+- Mài chỉnh ngay
+= Cơ phải thư giãn.
+? Bác sĩ tìm TQTT bằng phương pháp một tay nhưng cổ tay di chuyển lên xuống. Hậu quả:
++ Hàm có khuynh hướng bị đẩy ra sau, TQTT sai
+- Chính xác hơn
+- Không ảnh hưởng
+- Hàm đi ra trước
+= Cổ tay phải thẳng hàng khuỷu.
+? Khi sang phải, chỉ răng nanh phải chạm, răng sau hai bên nhả khớp. Đánh giá:
++ Chức năng răng nanh, không cản trở
+- Cản trở bên LV
+- Cản trở bên KLV
+- Chức năng nhóm
+= Canine guidance.
+? Khi sang trái, răng 23, 24, 25 bên trái cùng chạm, bên phải nhả khớp. Đánh giá:
++ Chức năng nhóm, chấp nhận được
+- Cản trở bên KLV
+- Hướng dẫn răng nanh
+- Bệnh lý
+= Group function.
+? Khi sang phải, răng 27–37 bên trái chạm mạnh làm răng nanh phải hở. Đánh giá:
++ Cản trở bên không làm việc
+- Cản trở bên làm việc
+- Bình thường
+- Chức năng nhóm
+= Tiếp xúc KLV làm nhả khớp bên LV.
+? Khi sang trái, răng 26 có dấu đậm hơn răng nanh trái. Đánh giá:
++ Cản trở bên làm việc
+- Cản trở bên KLV
+- Hướng dẫn răng nanh
+- Bình thường
+= Răng sau đậm hơn răng trước.
+? Khi sang phải, dấu tiếp xúc trên ngoại phần múi trong răng 16 và nội phần múi trong răng 46. Đánh giá:
++ Cản trở bên làm việc trên cặp múi trong
+- Tiếp xúc bình thường
+- Cản trở bên KLV
+- Chức năng nhóm tốt
+= Trường hợp 3.
+? Răng 27 là cản trở bên KLV khi sang phải và cản trở bên LV khi sang trái. Bài học:
++ Một răng có thể cản trở ở cả hai phía, phải khám cả hai bên
+- Không thể xảy ra
+- Chỉ cần khám một bên
+- Răng 27 bình thường
+= Khám đủ.
+? Khi đưa hàm ra trước, chỉ răng 21 hướng dẫn và răng này lung lay. Đánh giá:
++ Cản trở ra trước bên làm việc (vùng răng trước)
+- Hướng dẫn ra trước tốt
+- Cản trở bên KLV
+- Bình thường
+= Một răng hướng dẫn.
+? Khi ra trước, răng 16, 26 chạm làm răng cửa hở (bệnh nhân vốn có hướng dẫn trước). Đánh giá:
++ Cản trở ra trước bên không làm việc
+- Hướng dẫn ra trước tốt
+- Bình thường
+- Cản trở bên LV
+= Răng sau gây nhả khớp răng trước.
+? Bệnh nhân cắn hở 6 răng trước, khi ra trước răng 14–15 và 24–25 hướng dẫn cân xứng. Đánh giá:
++ Không gọi là cản trở; hướng dẫn trên các răng phía trước nhất hai bên là chấp nhận được
+- Cản trở bên KLV
+- Bệnh lý nặng
+- Cần mài toàn bộ
+= Người không có hướng dẫn trước.
+? Áp ngón tay lên răng 11 khi bệnh nhân trượt ra trước thấy răng bị dội. Kết luận:
++ Răng 11 có thể là răng cản trở ra trước
+- Bình thường
+- Răng 11 nhả khớp
+- Khớp bị trật
+= Đánh giá bằng tay.
+? Khi ra trước, hàm lệch sang trái do răng 21 chạm sớm. Đây là:
++ Cản trở vùng răng trước làm lệch hướng trượt
+- Hướng dẫn ra trước tốt
+- Bình thường
+- Cản trở bên KLV
+= Lệch mặt phẳng dọc giữa.
+? Bệnh nhân có diện mòn răng 14–44 khớp nhau khi đặt hàm sang phải. Kết luận:
++ Nghiến răng trong lộ trình sang bên
+- Nghiến trung tâm
+- Xói mòn
+- Mài mòn
+= Ổ khóa – chìa khóa.
+? Bệnh nhân có mặt dài, môi không khép, vòm miệng hẹp, cắn hở. Khám thêm nên hỏi:
++ Thói quen thở miệng, tình trạng mũi họng
+- Thói quen chải răng
+- Thói quen ăn ngọt
+- Tiền sử sâu răng
+= Thở miệng mãn tính.
+? Bệnh nhân mất răng 36, răng 37 nghiêng gần, 26 trồi. Đường cong Spee bên trái:
++ Không liên tục, không đều, gây cản trở ra trước
+- Bình thường
+- Phẳng đều
+- Không ảnh hưởng vận động
+= Spee bất thường.
+? Răng 47 nghiêng trong nhiều. Khi sang trái, nguy cơ:
++ Cản trở bên không làm việc tại 47
+- Cản trở bên làm việc tại 47
+- Không ảnh hưởng
+- Tăng hướng dẫn răng nanh
+= Wilson cong nhiều.
+? Độ cắn phủ 6 mm, răng cửa dưới chạm niêm mạc khẩu cái. Nhận định:
++ Cắn sâu, cần đánh giá ảnh hưởng mô mềm và hướng dẫn
+- Bình thường
+- Cắn hở
+- Cắn đối đầu
+= Overbite lớn.
+? Bệnh nhân cắn đối đầu răng cửa. Hệ quả với hướng dẫn trước:
++ Hướng dẫn ra trước giảm, răng sau dễ tiếp xúc khi ra trước
+- Hướng dẫn tốt nhất
+- Không ảnh hưởng
+- Răng sau luôn nhả khớp
+= Cắn phủ, cắn chìa quyết định hướng dẫn.
+? Khi nghe tiếng chạm khớp, tiếng đục kéo dài. Bước tiếp theo:
++ Ghi dấu giấy cắn để tìm tiếp xúc quá mức, khám fremitus
+- Kết luận bình thường
+- Nhổ răng
+- Đo há
+= Khám tiếp.
+? Bệnh nhân có 2 vị trí LMTĐ khác nhau khi đóng hàm nhiều lần, có tiếp xúc sớm 26–37. Đánh giá:
++ LMTĐ không ổn định do tiếp xúc sớm
+- LMTĐ ổn định
+- Bình thường
+- Do nghiến trung tâm
+= Ổn định khi về cùng vị trí.
+? Trước gắn mão 36, LMTĐ ổn định; sau gắn, bệnh nhân đóng hàm trượt. Kết luận:
++ Mão 36 tạo tiếp xúc quá mức làm mất ổn định LMTĐ
+- Mão tốt
+- Do khớp tự thay đổi
+- Không liên quan mão
+= Phục hồi gây cản trở.
+? Khám thấy răng cửa trên loe, có khe hở; bệnh nhân mất nhiều răng sau. Giải thích:
++ Mất nâng đỡ phía sau, nhai bằng răng trước làm răng trên loe
+- Do thói quen mút ngón
+- Do răng khôn
+- Bình thường
+= Hậu quả mất răng sau.
+? Bệnh nhân có nhiều lồi xương mặt ngoài và diện mòn nhiều. Gợi ý:
++ Lực khớp cắn quá mức do nghiến/siết
+- Thiếu canxi
+- Ung thư xương
+- Bình thường
+= Exostosis liên quan lực.
+? Silicone ghi dấu cắn có ưu điểm gì so với giấy cắn?
++ Ghi nhận được khoảng cách và vùng gần tiếp xúc, lưu giữ được
+- Rẻ hơn
+- Nhanh hơn
+- Không cần lau khô
+= Phương tiện thay thế.
+? Khi trượt từ TXLS về LMTĐ, trượt không trơn tru do tiếp xúc ở răng 27. Ghi nhận:
++ Trượt trung tâm không trơn tru, tiếp xúc sớm ở 27
+- Trượt bình thường
+- Hướng dẫn răng nanh
+- Tiếp xúc xấu
+= Tính chất trượt.
+? Một sinh viên ghi dấu giấy cắn sang bên mà không ghi điểm chịu LMTĐ bằng màu khác. Hạn chế:
++ Khó phân biệt dấu trượt với dấu điểm chịu ở LMTĐ
+- Không ảnh hưởng
+- Chính xác hơn
+- Bắt buộc dùng một màu
+= Dùng hai màu.
+@nc
+? Phân tích vì sao trượt trung tâm lệch ngang ít được dung nạp hơn trượt trước – sau:
++ Đẩy một lồi cầu ra sau – ngoài, tạo lực căng dây chằng không đối xứng, nguy cơ rối loạn nội khớp
+- Vì trượt trước – sau gây đau nhiều hơn
+- Không khác biệt
+- Vì răng sau không chịu lực ngang
+= Cơ sở tiêu chuẩn ≤ 0,5 mm.
+? Phân tích vì sao "tiếp xúc xấu" không nên mài như tiếp xúc quá mức:
++ Đó là hậu quả mòn do nghiến, cường độ đều; mài sẽ mất thêm mô răng mà không loại nguyên nhân
+- Tiếp xúc xấu luôn phải mài
+- Vì tiếp xúc xấu là bình thường lý tưởng
+- Vì không thấy được
+= Điều trị nguyên nhân.
+? Vì sao khám TXCK ở TXLS cần cơ thư giãn (jig, máng)?
++ Cơ co làm hàm bị kéo khỏi TQTT, ghi sai tiếp xúc sớm và trượt trung tâm
+- Vì jig làm răng chắc
+- Không cần
+- Vì để bệnh nhân dễ chịu
+= Điều kiện ghi đúng.
+? Phân tích vì sao trong chức năng nhóm, răng trước nhất nên tiếp xúc đầu tiên và mạnh hơn:
++ Xa cơ và khớp hơn, lực nhỏ, giảm hoạt động cơ nâng và giảm tải răng sau
+- Vì răng sau yếu nhất
+- Không có lý do
+- Để tăng lực nhai
+= Nguyên lý đòn bẩy.
+? Vì sao tiếp xúc bên KLV nhạt hơn bên LV có thể chấp nhận, còn đậm hơn hoặc làm nhả khớp bên LV là cản trở?
++ Khi KLV chi phối, lồi cầu KLV bị tải, lực ngang lớn ở răng sau, mất hướng dẫn bên LV
+- Vì KLV luôn có lợi
+- Không có khác biệt
+- Vì KLV không có lực
+= Tiêu chí cản trở.
+? Phân tích ý nghĩa khám ngoài miệng đối với đánh giá khớp cắn:
++ Kiểu mặt, cân xứng, chức năng mô mềm có thể là nguyên nhân hoặc phản ánh thay đổi khớp cắn, định hướng chẩn đoán
+- Không liên quan
+- Chỉ thẩm mỹ
+- Chỉ để ghi bệnh án
+= Toàn diện.
+? Vì sao một răng hướng dẫn ra trước đơn độc dễ bị lung lay, di chuyển?
++ Nhận toàn bộ lực hướng dẫn và lực ngang, vượt khả năng chịu của nha chu
+- Vì răng này khỏe nhất
+- Không ảnh hưởng
+- Vì răng sau nhả khớp
+= Phân bố lực.
+? Phân tích vì sao cần khám diện mòn sau khám tiếp xúc:
++ Diện mòn cho biết lộ trình nghiến trong quá khứ và hiện tại, giúp giải thích tiếp xúc xấu và lập kế hoạch
+- Diện mòn không có giá trị
+- Chỉ để thẩm mỹ
+- Thay thế khám tiếp xúc
+= Hoàn thiện chẩn đoán.
+? Vì sao đường cong Spee và Wilson cần đánh giá trước khi phục hình?
++ Đường cong bất thường (trồi, nghiêng) gây cản trở ra trước/sang bên; cần điều chỉnh trước phục hồi
+- Không cần
+- Chỉ thẩm mỹ
+- Chỉ ở trẻ em
+= Mài sơ khởi, chỉnh hình.
+? So sánh hai phương pháp tìm TQTT (hai tay và một tay):
++ Hai tay (Dawson) kiểm soát lồi cầu tốt, ít đẩy hàm ra sau; một tay đơn giản hơn nhưng dễ sai nếu cổ tay di chuyển
+- Một tay luôn chính xác hơn
+- Như nhau hoàn toàn
+- Hai tay đẩy hàm ra sau
+= Ưu nhược.
+? Vì sao người có hướng dẫn trước tốt thường ít cản trở sang bên ở răng sau?
++ Hướng dẫn trước nhả khớp răng sau ngay từ đầu vận động
+- Vì răng sau không có múi
+- Không liên quan
+- Vì Wilson phẳng
+= Bảo vệ lẫn nhau.
+? Phân tích vì sao sai biệt trung tâm người Việt nhỏ hơn người Âu và ý nghĩa khi chẩn đoán:
++ Khác biệt chủng tộc; dùng chuẩn người Âu có thể bỏ sót bất thường ở người Việt
+- Không có ý nghĩa
+- Người Việt không có trượt
+- Do đo sai
+= Chuẩn phù hợp dân số.
+? Phân tích lý do tiếp xúc múi chịu – trũng được mô nha chu chấp nhận tốt:
++ Lực theo trục răng, phân bố đều trên dây chằng nha chu, không tạo mô men xoay
+- Vì lực nhỏ
+- Vì không có lực
+- Vì răng không di chuyển
+= Sinh cơ học.
+? Vì sao thở miệng mãn tính ở trẻ cần được phát hiện sớm khi khám khớp cắn?
++ Gây thay đổi tăng trưởng mặt và khớp cắn tiến triển (mặt dài, cung hẹp, cắn hở); điều trị sớm có thể hạn chế
+- Không ảnh hưởng
+- Chỉ ảnh hưởng thẩm mỹ người lớn
+- Tự khỏi
+= Can thiệp sớm.
+? Phân tích sự khác biệt giữa "tiếp xúc sớm" và "tiếp xúc quá mức":
++ Tiếp xúc sớm là cản trở ở TXLS (chỉ một cặp răng); quá mức là cản trở ở LMTĐ (dấu đậm hơn)
+- Hai thuật ngữ đồng nghĩa
+- Tiếp xúc sớm ở LMTĐ
+- Quá mức ở TXLS
+= Vị trí khác nhau.
+? Vì sao khi khám TXCK cần lặp lại ghi dấu vài lần?
++ Đảm bảo kết quả chính xác, loại trừ dấu giả do bệnh nhân cắn không đúng vị trí
+- Để giấy cắn đậm
+- Không cần
+- Để bệnh nhân mỏi
+= Tính lặp lại.
+? Phân tích vì sao răng trồi do mất răng đối diện gây cản trở cả khi ra trước và sang bên:
++ Răng trồi phá vỡ đường cong Spee, Wilson, vướng răng đối diện trong vận động trượt
+- Chỉ gây cản trở ở LMTĐ
+- Không gây cản trở
+- Chỉ ảnh hưởng thẩm mỹ
+= Đường cong bù trừ.
+? Vì sao khám khớp cắn cần đánh giá cả mô nha chu?
++ Lung lay, di chuyển răng, chấn thương khớp cắn phản ánh lực quá mức; nha chu yếu làm giảm khả năng chịu lực
+- Không liên quan
+- Chỉ đánh giá sâu răng
+- Chỉ ở trẻ em
+= Răng – nha chu là một thành phần.
+? Phân tích vì sao khám TXCK theo trình tự LMTĐ trước rồi TXLS:
++ LMTĐ là vị trí chức năng thường dùng, dễ ghi; sau đó đánh giá mối liên hệ với TQTT qua TXLS
+- Thứ tự không quan trọng
+- TXLS luôn khám đầu tiên
+- Để tiết kiệm giấy
+= Logic khám.
+? Vì sao tiếp xúc ở răng trước tại LMTĐ nên nhẹ hơn răng sau?
++ Răng trước không được thiết kế chịu lực đứng lớn; răng sau bảo vệ răng trước ở LMTĐ
+- Răng trước khỏe hơn
+- Không quan trọng
+- Để răng trước mòn
+= Bảo vệ lẫn nhau.
+? Phân tích ý nghĩa của tiếng chạm khớp đục trong chẩn đoán:
++ Gợi ý tiếp xúc không đồng thời, cần xác định bằng giấy cắn, fremitus
+- Chẩn đoán xác định
+- Không ý nghĩa
+- Gợi ý sâu răng
+= Dấu hiệu sàng lọc.
+? Vì sao mặt mất cân xứng do quá sản lồi cầu ảnh hưởng khớp cắn tiến triển?
++ Lồi cầu tăng trưởng quá mức đẩy hàm lệch dần, gây cắn chéo, hạng III một bên
+- Không ảnh hưởng
+- Chỉ thẩm mỹ
+- Tự hết
+= Nguyên nhân bất cân xứng.
+? Phân tích vì sao hướng dẫn ra trước liên tục bởi hai răng cửa giữa lại tốt hơn một răng:
++ Lực chia hai răng cân xứng, hàm trượt thẳng, tránh lệch và quá tải một răng
+- Một răng tốt hơn
+- Không khác
+- Vì răng cửa bên không chịu lực
+= Cân xứng.
+? Phân tích giá trị của dấu giấy cắn hai màu trong khám sang bên:
++ Tách biệt điểm chịu LMTĐ và tiếp xúc trượt, giúp xác định chính xác cản trở mà không mài nhầm điểm chịu
+- Chỉ thẩm mỹ
+- Không có giá trị
+- Để bệnh nhân thích
+= Tránh mài nhầm.
+@vd
+? Khám bệnh nhân nữ 40 tuổi đau vai gáy, tư thế đầu ra trước, đau cơ hàm. Ý nghĩa khi khám khớp cắn:
++ Tư thế đầu – cổ ảnh hưởng vị trí hàm và hoạt động cơ, cần ghi nhận và phối hợp điều trị
+- Không liên quan
+- Chỉ cần mài răng
+- Chỉ do răng khôn
+= Khám ngoài miệng toàn diện.
+? Sinh viên dùng giấy cắn trên răng ướt nước bọt, dấu in mờ, không rõ. Cách khắc phục:
++ Lau khô mặt nhai trước khi đặt giấy cắn
+- Dùng nhiều giấy chồng lên
+- Bôi vaseline
+- Bỏ qua bước ghi dấu
+= Răng khô.

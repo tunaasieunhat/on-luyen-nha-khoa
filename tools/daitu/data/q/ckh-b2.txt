@@ -1,0 +1,726 @@
+@cb
+? Sọ não gồm bao nhiêu xương?
++ 8 xương
+- 6 xương
+- 13 xương
+- 14 xương
+= Sọ não 8 xương: trán, 2 đỉnh, chẩm, 2 thái dương, bướm, sàng.
+? Sọ mặt (không kể xương hàm dưới) gồm bao nhiêu xương?
++ 13 xương
+- 8 xương
+- 14 xương
+- 22 xương
+= Sọ mặt 13 xương: 6 đôi và 1 xương lá mía.
+? Xương nào sau đây là xương lẻ của sọ mặt?
++ Xương lá mía
+- Xương mũi
+- Xương lệ
+- Xương gò má
+= Lá mía là xương lẻ duy nhất trong 13 xương sọ mặt.
+? Xương nào sau đây thuộc sọ não?
++ Xương sàng
+- Xương lệ
+- Xương khẩu cái
+- Xương xoăn mũi dưới
+= Sàng thuộc sọ não dù góp phần tạo hốc mũi.
+? Xương nào sau đây thuộc sọ mặt?
++ Xương khẩu cái
+- Xương bướm
+- Xương chẩm
+- Xương đỉnh
+= Khẩu cái là xương đôi của sọ mặt.
+? Sọ não có bao nhiêu xương đôi?
++ 2 đôi (đỉnh, thái dương)
+- 4 đôi
+- 1 đôi
+- 6 đôi
+= Xương đỉnh và thái dương là xương đôi; trán, chẩm, bướm, sàng là xương lẻ.
+? Sọ mặt gồm 6 đôi xương là:
++ Hàm trên, gò má, mũi, lệ, khẩu cái, xoăn mũi dưới
+- Hàm trên, hàm dưới, mũi, lệ, khẩu cái, gò má
+- Thái dương, đỉnh, mũi, lệ, gò má, khẩu cái
+- Hàm trên, bướm, sàng, mũi, lệ, gò má
+= Sáu đôi xương sọ mặt và một xương lá mía.
+? Xương hàm dưới không được tính vào 13 xương sọ mặt vì:
++ Nó là phần di động riêng của hệ thống nhai
+- Nó thuộc sọ não
+- Nó là xương sụn
+- Nó không có răng
+= Sọ là phần cố định; hàm dưới là phần di động.
+? Các xương sọ nối với nhau chủ yếu bằng:
++ Khớp bất động (khớp khâu)
+- Khớp hoạt dịch
+- Khớp bán động
+- Dây chằng lỏng lẻo
+= Khớp khâu làm khối sọ cứng rắn, bền vững.
+? Khớp động duy nhất của sọ là:
++ Hai khớp thái dương hàm
+- Khớp chẩm – đội
+- Khớp trán – mũi
+- Khớp gò má – thái dương
+= Hai khớp thái dương hàm là khớp động duy nhất của sọ.
+? Chức năng chính của sọ não là:
++ Chứa và bảo vệ não bộ
+- Mang cung răng dưới
+- Tạo lực nhai
+- Tạo âm thanh
+= Sọ não bảo vệ não.
+? Hệ thống xoang mặt gồm:
++ Xoang trán, sàng, bướm, hàm trên
+- Xoang trán, chẩm, đỉnh, hàm dưới
+- Xoang mũi, lệ, gò má, khẩu cái
+- Xoang thái dương, chũm, hàm dưới, bướm
+= Bốn nhóm xoang cạnh mũi.
+? Vai trò của hệ thống xoang mặt là:
++ Làm nhẹ khối xương và cộng hưởng âm
+- Chứa tủy tạo máu chính
+- Là nơi bám cơ nhai
+- Dẫn truyền thần kinh
+= Xoang giúp nhẹ khối xương và cộng hưởng.
+? Sọ mặt có cấu trúc:
++ Từng ngăn dạng buồng nhỏ, thành xương mỏng, cong, xen trụ xương
+- Một khối xương đặc
+- Hình bán cầu không có trụ
+- Toàn xương xốp dày
+= Cấu trúc buồng nhỏ, thành mỏng, có trụ xương.
+? Các trụ xương của khối xương mặt có tác dụng:
++ Tạo dầm giúp bền vững và dẫn truyền lực nhai lên nền sọ
+- Chứa xoang
+- Là nơi bám dây chằng khớp
+- Làm hàm dưới di động
+= Trụ xương là các dầm dẫn truyền lực nhai.
+? Lực nhai từ cung răng trên cuối cùng:
++ Yếu dần và tan biến ở nền sọ
+- Dồn hết vào khớp thái dương hàm
+- Dồn vào xương chẩm
+- Phản hồi trở lại răng
+= Lực được phân tán và tan biến ở nền sọ.
+? Lực từ răng trước, răng cối nhỏ và chân ngoài răng cối lớn trên được dẫn truyền theo:
++ Thành ngoài sọ mặt lên vòm sọ (trụ mũi – trán, trụ gò má)
+- Vòm miệng cứng
+- Xương hàm dưới
+- Xương lá mía
+= Thành ngoài và các trụ mũi – trán, gò má.
+? Lực từ chân trong răng cối lớn trên dẫn truyền theo:
++ Thành trong và vòm miệng cứng
+- Trụ gò má
+- Trụ mũi – trán
+- Mỏm vẹt
+= Chân trong răng cối lớn truyền lực qua vòm miệng.
+? Trong hình ảnh "búa và đe", cung răng trên được ví như:
++ Cái đe (cố định tương đối)
+- Cái búa
+- Cái kẹp
+- Cái đòn bẩy
+= Cung răng trên là đe, cung răng dưới là búa.
+? Trong hình ảnh "búa và đe", xương hàm dưới mang cung răng dưới được ví như:
++ Cái búa (di động)
+- Cái đe
+- Điểm tựa
+- Dây treo
+= Hàm dưới di động như búa đập vào đe.
+? Xương hàm dưới khớp với sọ qua:
++ Hai khớp thái dương hàm hoạt động đồng thời
+- Một khớp ở cằm
+- Khớp khâu
+- Khớp với xương móng
+= Hai khớp hai bên vận động đồng thời.
+? Hai mỏm ở đầu trên cành lên xương hàm dưới là:
++ Mỏm vẹt ở trước và lồi cầu ở sau
+- Mỏm trâm và mỏm chũm
+- Mỏm vẹt ở sau và lồi cầu ở trước
+- Gai Spix và gai cằm
+= Mỏm vẹt trước, lồi cầu sau, giữa là khuyết sigma.
+? Khuyết sigma nằm ở:
++ Giữa mỏm vẹt và lồi cầu
+- Giữa hai răng cửa dưới
+- Ở góc hàm
+- Ở cằm
+= Khuyết sigma (khuyết hàm dưới) ngăn cách mỏm vẹt và lồi cầu.
+? Mỏm vẹt còn được gọi là:
++ Mỏm quạ
+- Mỏm trâm
+- Mỏm chũm
+- Lồi khớp
+= Mỏm vẹt = mỏm quạ.
+? Lỗ ống răng dưới nằm ở:
++ Mặt trong cành lên
+- Mặt ngoài thân xương
+- Bờ dưới góc hàm
+- Mặt ngoài vùng cằm
+= Lỗ hàm ở mặt trong cành lên, gần gai Spix.
+? Ống răng dưới chạy từ:
++ Lỗ ống răng dưới đến lỗ cằm
+- Lỗ cằm đến gai cằm
+- Lồi cầu đến mỏm vẹt
+- Góc hàm đến khuyết sigma
+= Ống răng dưới chứa thần kinh, mạch máu răng dưới.
+? Thành phần đi trong ống răng dưới là:
++ Thần kinh và mạch máu răng dưới
+- Ống tuyến dưới hàm
+- Thần kinh mặt
+- Động mạch cảnh ngoài
+= Bó mạch – thần kinh răng dưới.
+? Lỗ cằm nằm ở:
++ Mặt ngoài thân xương hàm dưới
+- Mặt trong cành lên
+- Mặt trong vùng cằm
+- Bờ trên mỏm vẹt
+= Lỗ cằm ở mặt ngoài thân xương.
+? Đường chéo trong (đường hàm móng) là nơi bám của:
++ Cơ hàm móng
+- Cơ cắn
+- Cơ thái dương
+- Cơ chân bướm ngoài
+= Cơ hàm móng bám đường chéo trong.
+? Cơ thái dương bám tận vào:
++ Mỏm vẹt
+- Lồi cầu
+- Góc hàm mặt ngoài
+- Gai cằm
+= Cơ thái dương bám mỏm vẹt.
+? Cơ chân bướm ngoài bám vào xương hàm dưới ở:
++ Hõm dưới trong lồi cầu (hố chân bướm)
+- Mỏm vẹt
+- Mặt ngoài góc hàm
+- Đường chéo trong
+= Cơ chân bướm ngoài bám cổ lồi cầu.
+? Cơ cắn bám vào:
++ Mặt ngoài cành lên và góc hàm
+- Mặt trong góc hàm
+- Mỏm vẹt
+- Gai cằm
+= Cơ cắn bám mặt ngoài cành lên, góc hàm.
+? Cơ chân bướm trong bám vào:
++ Mặt trong góc hàm
+- Mặt ngoài góc hàm
+- Mỏm vẹt
+- Lồi cầu
+= Cơ chân bướm trong bám mặt trong góc hàm.
+? Gai cằm là nơi bám của:
++ Cơ cằm lưỡi (trên) và cơ cằm móng (dưới)
+- Cơ cắn và cơ thái dương
+- Cơ nhị thân bụng sau
+- Cơ chân bướm ngoài
+= Gai cằm ở mặt sau vùng cằm.
+? Hố nhị thân ở bờ dưới trong cành ngang là nơi bám của:
++ Bụng trước cơ nhị thân
+- Bụng sau cơ nhị thân
+- Cơ hàm móng
+- Cơ cằm lưỡi
+= Bụng trước cơ nhị thân bám hố nhị thân.
+? Cặp cơ "treo góc hàm" gồm:
++ Cơ cắn ở ngoài và cơ chân bướm trong ở trong
+- Cơ thái dương và cơ chân bướm ngoài
+- Cơ nhị thân và cơ hàm móng
+- Cơ mút và cơ vòng môi
+= Cơ cắn và chân bướm trong ôm góc hàm như dây treo.
+? Dây chằng bướm hàm đi từ:
++ Gai bướm và đường khớp trai đá đến gai Spix
+- Mỏm trâm đến góc hàm
+- Móc cánh trong chân bướm đến vùng răng cối lớn
+- Củ khớp đến cổ lồi cầu
+= Dây chằng bướm hàm bám gai Spix (lưỡi hàm dưới).
+? Dây chằng trâm hàm đi từ:
++ Mỏm trâm đến góc hàm (bờ sau cành lên)
+- Gai bướm đến gai Spix
+- Mỏm chũm đến lồi cầu
+- Móc chân bướm đến răng cối lớn
+= Dây chằng trâm hàm nối mỏm trâm với góc hàm.
+? Dây chằng chân bướm hàm đi từ:
++ Móc cánh trong chân bướm đến bờ trên xương hàm dưới vùng răng cối lớn 2, 3
+- Mỏm trâm đến góc hàm
+- Gai bướm đến gai Spix
+- Xương gò má đến mỏm vẹt
+= Dây chằng chân bướm hàm (đường chân bướm hàm).
+? Dây chằng phụ căng khi đưa hàm ra trước tối đa, giới hạn vận động ra trước quá mức là:
++ Dây chằng trâm hàm
+- Dây chằng bướm hàm
+- Dây chằng chân bướm hàm
+- Dây chằng thái dương hàm
+= Trâm hàm giới hạn ra trước quá mức.
+? Dây chằng phụ hầu như không giới hạn vận động hàm đáng kể là:
++ Dây chằng bướm hàm
+- Dây chằng trâm hàm
+- Dây chằng thái dương hàm
+- Dây chằng bên đĩa
+= Bướm hàm không giới hạn vận động đáng kể.
+? Trục quay của hàm dưới khi há – ngậm thông thường gần trùng với:
++ Đường ngang nối hai lỗ hàm (lỗ ống răng dưới)
+- Đường nối hai lỗ cằm
+- Đường nối hai góc hàm
+- Đường nối hai mỏm vẹt
+= Vùng quanh lỗ hàm ít di động nhất.
+? Ý nghĩa của việc lỗ hàm nằm gần trục quay là:
++ Bảo vệ bó mạch – thần kinh răng dưới khỏi bị kéo, xoắn quá mức
+- Giúp gây tê dễ hơn
+- Tăng lực nhai
+- Giúp lồi cầu trượt ra trước
+= Vùng ít di động bảo vệ bó mạch thần kinh.
+? Mỏm xương ổ răng có đặc điểm:
++ Hình thành cùng sự phát triển của răng và bị tiêu khi mất răng
+- Không thay đổi suốt đời
+- Có trước khi răng phát triển
+- Chỉ có ở hàm trên
+= Xương ổ răng phụ thuộc vào răng.
+? Ở hàm trên, so sánh cung xương ổ răng và cung nền hàm:
++ Cung xương ổ lớn hơn cung nền hàm
+- Cung xương ổ nhỏ hơn cung nền hàm
+- Bằng nhau
+- Không có cung nền
+= Hàm trên: cung xương ổ > cung nền.
+? Ở hàm dưới vùng răng cối lớn, so sánh cung xương ổ răng và cung nền hàm:
++ Cung xương ổ nhỏ hơn cung nền hàm
+- Cung xương ổ lớn hơn cung nền hàm
+- Bằng nhau
+- Thay đổi theo tuổi ngẫu nhiên
+= Hàm dưới vùng răng cối: cung xương ổ < cung nền.
+? Trục răng sau hàm trên nghiêng:
++ Từ trong ra ngoài và từ trên xuống dưới
+- Từ ngoài vào trong và từ dưới lên trên
+- Thẳng đứng hoàn toàn
+- Nghiêng về phía lưỡi
+= Răng sau trên nghiêng ra ngoài.
+? Trục răng cối lớn hàm dưới nghiêng:
++ Từ ngoài vào trong và từ dưới lên trên
+- Từ trong ra ngoài
+- Thẳng đứng
+- Nghiêng ra phía má
+= Răng cối dưới nghiêng vào trong.
+? Khi mất răng toàn bộ, hàm trên tiêu xương theo kiểu:
++ Hướng tâm (cung hàm nhỏ lại)
+- Ly tâm (cung hàm rộng ra)
+- Không tiêu
+- Chỉ tiêu chiều đứng ở vùng sau
+= Hàm trên tiêu hướng tâm.
+? Khi mất răng toàn bộ, hàm dưới tiêu xương theo kiểu:
++ Ly tâm (cung hàm rộng ra so với hàm trên)
+- Hướng tâm
+- Không tiêu
+- Chỉ tiêu vùng cằm
+= Hàm dưới tiêu ly tâm.
+? Trục răng cối lớn dưới nghiêng vào trong tạo ra:
++ Khoang răng cối lớn chứa nền lưỡi, cơ trên móng, tuyến nước bọt
+- Xoang hàm dưới
+- Khuyết sigma
+- Hố nhị thân
+= Đồng thời giúp ăn khớp thuận lợi với răng trên.
+? Mặt ngoài thân xương hàm dưới là nơi bám của:
++ Cơ mút, cơ bám da cổ
+- Cơ hàm móng
+- Cơ cằm lưỡi
+- Cơ chân bướm trong
+= Mặt ngoài thân xương bám cơ mút và bám da cổ.
+? Gai Spix nằm ở:
++ Bờ trước lỗ ống răng dưới, mặt trong cành lên
+- Mặt sau vùng cằm
+- Mặt ngoài góc hàm
+- Đỉnh mỏm vẹt
+= Gai Spix (lưỡi hàm dưới) ở bờ lỗ hàm, nơi bám dây chằng bướm hàm.
+? Xương hàm dưới có độ đàn hồi đo được, biểu hiện bằng:
++ Hai bên cành hàm hơi khép vào khi há lớn
+- Thân xương dài ra khi nhai
+- Lồi cầu xoay tròn 360°
+- Góc hàm mở rộng khi cắn chặt
+= Do hình thể cong, xương hàm dưới hơi biến dạng khi há lớn.
+? Các chỗ uốn của xương hàm dưới theo chiều ngang và đứng có ý nghĩa:
++ Cho phép hai bên cùng hoạt động, tạo chỗ cho lưỡi, đường thức ăn, khí, mạch máu
+- Làm xương nhẹ hơn
+- Tạo xoang trong xương
+- Giảm số răng
+= Hình thể cong phục vụ chức năng và không gian cho các cấu trúc.
+? Xương bướm và xương sàng tuy thuộc sọ não nhưng góp phần tạo:
++ Hốc mắt và hốc mũi
+- Khớp thái dương hàm
+- Vòm miệng cứng
+- Xương hàm dưới
+= Bướm, sàng tham gia thành hốc mắt, hốc mũi.
+? Hốc miệng được tạo nên bởi:
++ Sọ mặt (kết hợp với sọ não tạo các hốc mắt, mũi, miệng)
+- Chỉ xương hàm dưới
+- Chỉ xương bướm
+- Chỉ xương chẩm
+= Sọ mặt tạo hốc mắt, hốc mũi, hốc miệng.
+? Trụ gò má thuộc đường dẫn truyền lực của:
++ Răng sau hàm trên (thành ngoài)
+- Răng cửa dưới
+- Lồi cầu
+- Răng nanh dưới
+= Trụ gò má nhận lực từ vùng răng sau trên.
+? Trụ mũi – trán (trụ nanh) dẫn truyền lực chủ yếu từ:
++ Răng trước (răng cửa, răng nanh) hàm trên
+- Răng cối lớn dưới
+- Lồi cầu
+- Răng khôn trên
+= Lực vùng răng trước đi theo trụ mũi – trán.
+@vd
+? Khi gây tê thần kinh răng dưới, bác sĩ đưa kim tới gần lỗ hàm ở mặt trong cành lên. Mốc giải phẫu sờ được gần đó, nơi bám dây chằng bướm hàm là:
++ Gai Spix
+- Gai cằm
+- Lỗ cằm
+- Khuyết sigma
+= Gai Spix là mốc liên quan lỗ ống răng dưới.
+? Bệnh nhân gãy xương hàm dưới vùng góc hàm, đoạn sau bị kéo lên trên và vào trong. Lực kéo chủ yếu do:
++ Các cơ nâng bám vào cành lên và góc hàm (cơ cắn, chân bướm trong, thái dương)
+- Cơ nhị thân bụng trước
+- Cơ cằm lưỡi
+- Cơ bám da cổ
+= Các cơ nâng bám đoạn sau kéo lên.
+? Một bệnh nhân mất toàn bộ răng 20 năm, khi làm hàm giả thấy cung hàm dưới rộng hơn cung hàm trên. Giải thích:
++ Hàm trên tiêu hướng tâm, hàm dưới tiêu ly tâm
+- Hàm dưới tăng trưởng thêm
+- Do lỗi lấy dấu
+- Do xương hàm trên phì đại
+= Kiểu tiêu xương khác nhau làm lệch tương quan cung hàm.
+? Khi lên răng hàm giả toàn bộ cho bệnh nhân mất răng lâu năm, nguy cơ dễ gặp do kiểu tiêu xương là:
++ Cắn chéo răng sau
+- Cắn hở vùng răng cửa
+- Cắn sâu răng cửa
+- Khớp cắn hạng II chi 2
+= Hàm trên nhỏ lại, hàm dưới rộng ra → cắn chéo răng sau.
+? Bệnh nhân có lực nhai mạnh, răng cối trên phục hình bằng cầu dài. Lực từ chân trong răng cối lớn trên sẽ được dẫn truyền chủ yếu qua:
++ Vòm miệng cứng
+- Trụ gò má
+- Trụ mũi – trán
+- Xương hàm dưới
+= Chân trong truyền lực qua thành trong và vòm miệng.
+? Nhổ răng cối lớn hàm dưới, vài năm sau sống hàm vùng đó thấp và hẹp. Hiện tượng này giải thích bởi:
++ Xương ổ răng hình thành cùng răng và bị tiêu khi mất răng
+- Xương nền hàm dưới bị tiêu hoàn toàn
+- Do viêm xoang
+- Do cơ cắn teo
+= Xương ổ phụ thuộc sự hiện diện của răng.
+? Trong vận động há – ngậm thông thường, vùng nào của cành lên ít di động nhất?
++ Vùng quanh lỗ hàm
+- Lồi cầu
+- Mỏm vẹt
+- Góc hàm
+= Trục quay đi gần qua hai lỗ hàm.
+? Bệnh nhân đưa hàm ra trước tối đa thấy căng vùng sau góc hàm. Dây chằng đang căng là:
++ Dây chằng trâm hàm
+- Dây chằng bướm hàm
+- Dây chằng chân bướm hàm
+- Dây chằng bên đĩa ngoài
+= Trâm hàm căng khi ra trước tối đa.
+? Khi làm hàm giả toàn bộ hàm dưới, vùng bờ sau – trong ở răng cối lớn 2, 3 có nếp niêm mạc căng khi há lớn. Cấu trúc liên quan là:
++ Dây chằng (đường) chân bướm hàm
+- Dây chằng trâm hàm
+- Gai cằm
+- Cơ cằm móng
+= Dây chằng chân bướm hàm nối móc chân bướm với vùng răng cối lớn.
+? Sinh viên thấy trên phim, trục răng cối lớn dưới nghiêng về phía lưỡi. Nhận định đúng:
++ Đây là đặc điểm bình thường, giúp ăn khớp thuận lợi và tạo khoang chứa lưỡi
+- Bất thường, cần chỉnh nha ngay
+- Do mất răng đối diện
+- Do nghiến răng
+= Nghiêng trong của răng cối dưới là sinh lý.
+? Khi làm cầu răng hàm trên ở vùng răng trước, lực sẽ được dẫn chủ yếu theo:
++ Trụ mũi – trán ở thành ngoài sọ mặt
+- Vòm miệng cứng
+- Xương hàm dưới
+- Xương chẩm
+= Răng trước trên truyền lực theo thành ngoài.
+? Tại sao khối xương mặt dù có thành mỏng vẫn chịu được lực nhai lớn?
++ Nhờ các trụ xương tạo dầm phân tán lực lên nền sọ
+- Vì xương mặt rất dày
+- Vì lực nhai rất nhỏ
+- Vì lực được hấp thu hết ở răng
+= Kết cấu dầm – trụ giúp bền vững và nhẹ.
+? Bệnh nhân bị chấn thương làm gãy trụ gò má. Ảnh hưởng chức năng dễ gặp liên quan khớp cắn là:
++ Giảm khả năng nhận và phân tán lực nhai vùng răng sau trên, đau khi nhai
+- Mất cảm giác răng cửa dưới
+- Liệt lưỡi
+- Giảm tiết nước bọt
+= Trụ gò má là đường dẫn lực của răng sau trên.
+? Khi há miệng lớn, cung răng dưới vùng răng cối hơi hẹp lại khiến dấu lấy khi há lớn có thể sai lệch. Hiện tượng này do:
++ Độ đàn hồi của xương hàm dưới (hai cành khép vào)
+- Răng di chuyển
+- Lồi cầu trật khớp
+- Lưỡi đẩy răng
+= Hàm dưới biến dạng nhẹ khi há lớn.
+? Bệnh nhân gãy cổ lồi cầu, lồi cầu bị kéo ra trước và vào trong. Cơ gây di lệch là:
++ Cơ chân bướm ngoài
+- Cơ cắn
+- Cơ thái dương
+- Cơ nhị thân
+= Chân bướm ngoài bám hõm dưới trong lồi cầu kéo ra trước, vào trong.
+? Trong phẫu thuật cắt cành lên, bác sĩ cần tránh tổn thương bó mạch – thần kinh đi vào xương tại:
++ Lỗ ống răng dưới ở mặt trong cành lên
+- Lỗ cằm
+- Khuyết sigma
+- Mỏm vẹt
+= Lỗ hàm là chỗ bó mạch thần kinh răng dưới đi vào xương.
+? Sinh viên đếm xương sọ mặt và tính cả xương hàm dưới thành 14. Theo giáo trình cắn khớp học, nên tính:
++ 13 xương, tách riêng xương hàm dưới là phần di động
+- 14 xương là đúng
+- 12 xương
+- 8 xương
+= Giáo trình tách hàm dưới vì là phần di động.
+? Khi bệnh nhân bị gãy mỏm vẹt, chức năng cơ nào bị ảnh hưởng trực tiếp?
++ Cơ thái dương
+- Cơ chân bướm ngoài
+- Cơ cắn
+- Cơ hàm móng
+= Cơ thái dương bám mỏm vẹt.
+? Bệnh nhân mất răng hàm dưới lâu năm, gờ chéo trong nhô lên sát đỉnh sống hàm khi đeo hàm giả gây đau. Đó là nơi bám của:
++ Cơ hàm móng
+- Cơ cắn
+- Cơ nhị thân bụng sau
+- Cơ chân bướm ngoài
+= Đường chéo trong là đường hàm móng.
+? Lỗ cằm ở người mất răng lâu năm có thể nằm gần đỉnh sống hàm. Hệ quả khi đeo hàm giả:
++ Nền hàm đè vào thần kinh cằm gây đau, tê
+- Không ảnh hưởng gì
+- Gây khít hàm
+- Gây trật khớp
+= Tiêu xương làm lỗ cằm nông, cần giảm áp nền hàm.
+? Khi bệnh nhân nhai mạnh, vì sao lực không dồn làm vỡ nền sọ?
++ Lực được phân tán dần qua nhiều trụ xương và yếu dần đến khi tan biến
+- Vì khớp thái dương hàm hấp thu hết lực
+- Vì răng không truyền lực
+- Vì xương sọ không liên kết nhau
+= Phân tán lực qua hệ trụ.
+? Bệnh nhân có răng cối lớn trên nghiêng ngoài nhiều, khi bọc mão bác sĩ điều chỉnh để lực theo trục. Mục đích là:
++ Hướng lực đi theo các trụ xương dẫn truyền, tránh lực ngang bất lợi
+- Tăng thẩm mỹ
+- Giảm số điểm tiếp xúc
+- Thay đổi xoang hàm
+= Lực theo trục răng được dẫn truyền thuận lợi.
+? Hai bác sĩ cùng gây tê, một người đâm kim quá thấp so với lỗ hàm nên tê không hiệu quả. Dựa vào kiến thức nào để điều chỉnh?
++ Vị trí lỗ ống răng dưới ở mặt trong cành lên, ngang trục quay hàm dưới
+- Vị trí lỗ cằm
+- Vị trí gai cằm
+- Vị trí mỏm trâm
+= Gây tê dựa vào vị trí lỗ hàm.
+? Một trẻ bị chấn thương vùng cằm, đau khi há. Lực dội lên khớp thái dương hàm hai bên vì:
++ Hàm dưới là một khối xương nối hai khớp, lực từ cằm truyền lên cả hai lồi cầu
+- Lồi cầu không liên quan cằm
+- Lực chỉ dồn vào răng
+- Lực chỉ đi lên xương mũi
+= Chấn thương cằm dễ gây gãy/tổn thương lồi cầu hai bên.
+? Khi bệnh nhân há lớn, cơ chân bướm ngoài kéo lồi cầu ra trước. Điểm bám xương của lực kéo này ở:
++ Hõm trước trong cổ lồi cầu (hố chân bướm)
+- Mỏm vẹt
+- Góc hàm
+- Đường chéo ngoài
+= Hố chân bướm ở cổ lồi cầu.
+? Trên mẫu hàm dưới mất răng, sinh viên thấy cung nền hàm vùng răng cối rộng hơn cung xương ổ còn lại. Đây là:
++ Đặc điểm giải phẫu bình thường của hàm dưới vùng răng cối
+- Dấu hiệu u xương
+- Biến dạng do chấn thương
+- Lỗi đổ mẫu
+= Hàm dưới vùng cối: cung xương ổ nhỏ hơn cung nền.
+? Một bệnh nhân có lồi rắn hàm dưới (torus mandibularis) ở mặt trong vùng răng cối nhỏ. Khi làm hàm giả cần lưu ý vì:
++ Vùng đó niêm mạc mỏng, nền hàm dễ gây đau, có thể cần giảm áp hoặc phẫu thuật
+- Đó là nơi bám cơ cắn
+- Đó là lỗ ống răng dưới
+- Không cần lưu ý
+= Lồi xương làm khó thiết kế nền hàm.
+? Bệnh nhân bị gãy thân xương hàm dưới vùng giữa hai răng nanh, đoạn trước bị kéo xuống và ra sau. Nhóm cơ gây di lệch là:
++ Các cơ trên móng bám vùng cằm (nhị thân bụng trước, cằm móng, cằm lưỡi, hàm móng)
+- Cơ cắn và cơ thái dương
+- Cơ chân bướm ngoài
+- Cơ mút
+= Cơ bám mặt sau cằm kéo đoạn trước xuống – ra sau.
+? Sinh viên giải thích tại sao chân trong răng cối lớn trên thường dài và chắc. Lý giải phù hợp với cấu trúc truyền lực:
++ Chân trong truyền lực qua vòm miệng, nơi nhận lực lớn của múi trong (múi chịu) răng cối trên
+- Vì chân trong không chịu lực
+- Vì để bám cơ thái dương
+- Vì để thông với xoang hàm
+= Múi trong trên là múi chịu, lực lớn qua chân trong.
+? Trên phim sọ nghiêng, bác sĩ đánh giá đường dẫn lực từ răng cửa trên. Hướng dẫn truyền chính là:
++ Lên trên theo trụ mũi – trán
+- Ra sau theo xương hàm dưới
+- Xuống dưới vào xương móng
+- Sang ngang vào xương thái dương
+= Lực răng trước theo thành ngoài lên trán.
+@nc
+? So sánh hàm trên và hàm dưới về cấu trúc liên quan đến chức năng, nhận định đúng nhất:
++ Hàm trên dính vào sọ, nhận và phân tán lực; hàm dưới di động, mang cơ bám và truyền lực lên khớp
+- Cả hai đều di động
+- Hàm dưới cố định, hàm trên di động
+- Cả hai không liên quan lực nhai
+= Đe cố định – búa di động.
+? Vì sao kiểu tiêu xương sau mất răng khác nhau giữa hai hàm?
++ Do hướng trục răng và tương quan cung xương ổ – cung nền khác nhau: hàm trên răng nghiêng ra ngoài, hàm dưới nghiêng vào trong
+- Do hàm trên không có xương nền
+- Do hàm dưới có xoang
+- Do cơ nhai chỉ bám hàm dưới
+= Tiêu xương theo hướng trục răng → hướng tâm/ly tâm.
+? Một bệnh nhân có răng cối lớn dưới mất từ lâu, sống hàm hẹp. Bác sĩ định cắm implant ở vị trí cũ. Kiến thức nào quan trọng nhất về giải phẫu?
++ Ống răng dưới chạy trong thân xương; tiêu xương làm khoảng cách đến ống giảm, nguy cơ tổn thương thần kinh
+- Vị trí xoang hàm dưới
+- Vị trí khuyết sigma
+- Vị trí mỏm vẹt
+= Cần đánh giá khoảng an toàn tới ống răng dưới.
+? Lập luận về việc trục quay hàm dưới đi qua gần lỗ hàm và gần trung tâm cơ cắn, cơ chân bướm trong cho thấy:
++ Thiết kế sinh học giảm biến dạng cho bó mạch – thần kinh và giữ chiều dài cơ ít thay đổi khi há – ngậm
+- Đây là sự trùng hợp không có ý nghĩa
+- Cơ cắn không hoạt động khi há
+- Thần kinh răng dưới không đi qua lỗ hàm
+= Bảo vệ thần kinh và tối ưu hiệu suất cơ.
+? Bệnh nhân bị gãy hai bên lồi cầu, há miệng thấy cắn hở vùng răng trước. Giải thích phù hợp:
++ Mất chiều cao cành lên hai bên, cơ nâng kéo đoạn sau lên làm răng sau chạm sớm, răng trước hở
+- Do cơ hạ hàm liệt
+- Do răng cửa gãy
+- Do lưỡi đẩy răng
+= Ngắn cành lên hai bên → cắn hở trước.
+? Hàm giả toàn bộ ở bệnh nhân mất răng lâu: đặt răng hàm trên đúng trên đỉnh sống hàm sẽ dễ gây cắn chéo; nếu đặt ra ngoài nhiều lại làm hàm lật. Cách tư duy đúng:
++ Cân bằng giữa vị trí răng cũ (trước tiêu xương) và sự ổn định nền hàm, hiểu kiểu tiêu xương hướng tâm – ly tâm
+- Luôn đặt răng trên đỉnh sống hàm
+- Luôn làm cắn chéo toàn bộ
+- Không cần quan tâm tiêu xương
+= Hiểu kiểu tiêu xương để lên răng hợp lý.
+? Một nhà nghiên cứu nhận thấy người có góc hàm vuông, cơ cắn phát triển thường có lực nhai mạnh. Liên hệ giải phẫu hợp lý:
++ Cơ cắn bám rộng ở mặt ngoài góc hàm, kích thích tạo xương và hình dạng góc hàm
+- Góc hàm vuông do răng khôn
+- Do xương bướm phát triển
+- Do dây chằng trâm hàm ngắn
+= Hoạt động cơ ảnh hưởng hình thái xương.
+? Một bệnh nhân bị tiêu xương ổ nặng do nha chu, răng sau trên còn lại nghiêng ra ngoài nhiều. Khi phục hình, lý do ưu tiên đưa lực về theo trục là:
++ Lực ngang trên răng có nâng đỡ yếu dễ gây chấn thương khớp cắn và không theo đường trụ dẫn truyền
+- Để răng trông dài hơn
+- Để tăng tiếp xúc bên không làm việc
+- Để giảm tiết nước bọt
+= Lực theo trục ít gây hại hơn lực ngang.
+? Vì sao dây chằng trâm hàm, chứ không phải bướm hàm, có vai trò giới hạn vận động ra trước?
++ Vì nó bám góc hàm (phía sau – dưới), khi hàm ra trước góc hàm xa mỏm trâm làm dây căng; bướm hàm bám gần trục quay nên ít đổi chiều dài
+- Vì bướm hàm không có thật
+- Vì trâm hàm bám lồi cầu
+- Vì bướm hàm bám vào răng
+= Vị trí bám quyết định khi nào dây căng.
+? Một bệnh nhân có lồi xương hàm trên giữa vòm miệng (torus palatinus) lớn. Ảnh hưởng đến dẫn truyền lực nhai:
++ Không đáng kể về dẫn truyền lực, nhưng gây khó khăn khi làm nền hàm giả hàm trên
+- Làm mất toàn bộ trụ xương
+- Làm răng cối trên lung lay
+- Làm hàm dưới tiêu xương
+= Torus là vấn đề phục hình nhiều hơn chức năng truyền lực.
+? Trong gãy xương hàm trên kiểu Le Fort, tại sao khớp cắn thường bị thay đổi rõ rệt?
++ Vì khối xương mang cung răng trên (đe) bị di lệch khỏi nền sọ, phá vỡ tương quan với hàm dưới
+- Vì hàm dưới bị gãy theo
+- Vì lồi cầu trật ra trước
+- Vì răng tự nhổ ra
+= Đe di lệch → tương quan răng hai hàm thay đổi.
+? So sánh xương ổ răng và xương nền hàm về đáp ứng với mất răng:
++ Xương ổ răng tiêu mạnh vì phụ thuộc răng; xương nền tương đối ổn định hơn
+- Cả hai đều không tiêu
+- Xương nền tiêu mạnh hơn xương ổ
+- Cả hai tiêu như nhau
+= Xương ổ "sống" nhờ răng.
+? Nếu một phục hình hàm dưới tạo răng cối lớn dựng thẳng đứng thay vì nghiêng vào trong như tự nhiên, hậu quả có thể là:
++ Ăn khớp kém thuận lợi với răng trên và lấn chỗ lưỡi, dễ cắn lưỡi – má
+- Không ảnh hưởng gì
+- Tăng thẩm mỹ rõ rệt
+- Giảm tải khớp thái dương hàm
+= Trục răng tự nhiên phục vụ ăn khớp và không gian lưỡi.
+? Lý giải tại sao hệ thống nhai cần "đe" cố định chứ không phải hai hàm đều di động:
++ Một hàm cố định làm điểm tựa ổn định cho lực nhai, đơn giản hóa điều khiển thần kinh – cơ
+- Vì hàm trên không có răng
+- Vì cơ nhai chỉ bám hàm trên
+- Vì khớp thái dương hàm nằm ở hàm trên
+= Một nửa cố định giúp lực nhai hiệu quả.
+? Một bệnh nhân mất răng toàn bộ có sống hàm dưới tiêu nhiều, các cơ bám (hàm móng, cằm lưỡi) gần đỉnh sống hàm. Hệ quả lâm sàng:
++ Hàm giả dưới dễ bị bật khi lưỡi và sàn miệng cử động
+- Hàm giả ổn định hơn
+- Hàm trên lỏng hơn
+- Không ảnh hưởng
+= Điểm bám cơ gần đỉnh sống hàm làm giảm ổn định hàm giả.
+? Sinh viên A nói "lỗ cằm ở mặt trong hàm dưới", sinh viên B nói "gai Spix ở mặt ngoài cành lên". Nhận định đúng:
++ Cả hai đều sai: lỗ cằm ở mặt ngoài thân, gai Spix ở mặt trong cành lên
+- A đúng, B sai
+- A sai, B đúng
+- Cả hai đúng
+= Lỗ cằm ngoài; gai Spix trong.
+? Vì sao vùng răng cối lớn trên gần xoang hàm trên có ý nghĩa trong cắn khớp học và phẫu thuật?
++ Chân răng sát đáy xoang; lực nhai và nhổ răng có thể liên quan xoang, đồng thời xoang làm nhẹ khối xương mặt
+- Vì xoang là nơi bám cơ cắn
+- Vì xoang dẫn truyền lực mạnh nhất
+- Vì không có ý nghĩa
+= Liên quan giải phẫu răng – xoang.
+? Một bệnh nhân bị teo cơ cắn một bên do liệt thần kinh. Sau nhiều năm, góc hàm bên đó có thể:
++ Kém phát triển, ít gồ hơn bên đối diện
+- Phì đại
+- Không thay đổi
+- Biến thành mỏm vẹt
+= Hoạt động cơ ảnh hưởng hình thái chỗ bám.
+? Khi thiết kế cầu răng dài vùng răng sau hàm dưới, vì sao cần lưu ý độ đàn hồi của xương hàm dưới?
++ Xương biến dạng nhẹ khi há lớn và chịu lực, cầu quá dài cứng có thể chịu ứng suất, bong gắn
+- Xương hàm dưới hoàn toàn cứng
+- Đàn hồi chỉ ở hàm trên
+- Không liên quan
+= Sự đàn hồi của hàm dưới ảnh hưởng phục hình dài.
+? Đường ngang nối hai lỗ hàm là trục quay trong vận động nào?
++ Há – ngậm thông thường (không phải bản lề thuần túy quanh lồi cầu)
+- Vận động bản lề thuần túy ở TQTT
+- Vận động sang bên
+- Vận động ra trước tối đa
+= Khi há thông thường, hàm vừa xoay vừa tịnh tiến, trục tức thời gần lỗ hàm.
+@cb
+? Xương nào sau đây là xương lẻ của sọ não?
++ Xương chẩm
+- Xương đỉnh
+- Xương thái dương
+- Xương gò má
+= Trán, chẩm, bướm, sàng là xương lẻ của sọ não.
+@vd
+? Bệnh nhân bị gãy cung gò má lún vào trong, há miệng bị vướng. Cấu trúc của hàm dưới có thể bị vướng là:
++ Mỏm vẹt
+- Lồi cầu
+- Góc hàm
+- Gai cằm
+= Mỏm vẹt di chuyển dưới cung gò má khi há.
+? Sau nhổ răng khôn hàm dưới, bệnh nhân tê môi dưới cùng bên. Cấu trúc có thể bị tổn thương là:
++ Thần kinh răng dưới trong ống răng dưới
+- Thần kinh mặt
+- Thần kinh hàm trên
+- Thần kinh lưỡi hầu
+= Thần kinh răng dưới chạy trong ống, ra lỗ cằm chi phối môi dưới.
+? Khi sờ mặt ngoài góc hàm lúc bệnh nhân cắn chặt, khối cơ phồng lên là:
++ Cơ cắn
+- Cơ chân bướm trong
+- Cơ thái dương
+- Cơ nhị thân
+= Cơ cắn bám mặt ngoài góc hàm.
+? Một bệnh nhân có vòm miệng hẹp sâu và răng sau trên nghiêng trong. Lực từ chân trong răng cối lớn trên dễ bị:
++ Lệch khỏi đường dẫn truyền thuận lợi qua vòm miệng, tạo lực ngang
+- Dẫn truyền tốt hơn bình thường
+- Không còn truyền lực
+- Truyền lên xương chẩm
+= Trục răng bất thường làm lực truyền kém thuận lợi.
+? Hàm giả trên toàn bộ ở người tiêu xương nhiều được đặt răng hơi ra ngoài đỉnh sống hàm theo vị trí răng cũ. Lý do là:
++ Hàm trên tiêu hướng tâm nên vị trí răng thật trước đây nằm ngoài đỉnh sống hàm hiện tại
+- Để tăng cắn chéo
+- Để giảm thẩm mỹ
+- Vì hàm dưới tiêu hướng tâm
+= Phục hồi răng theo vị trí cũ bù cho tiêu xương hướng tâm.
+? Bệnh nhân đau khi sờ vùng góc hàm mặt trong lúc nuốt và há lớn. Cơ có thể liên quan là:
++ Cơ chân bướm trong
+- Cơ cắn
+- Cơ thái dương
+- Cơ mút
+= Chân bướm trong bám mặt trong góc hàm.
+@nc
+? Vì sao người mất răng lâu năm thường có khuôn mặt "móm", cằm nhô?
++ Mất xương ổ răng, giảm chiều cao tầng dưới mặt và hàm dưới xoay ra trước – lên khi đóng hàm
+- Hàm dưới dài ra
+- Hàm trên phì đại
+- Lồi cầu to ra
+= Tiêu xương làm mất kích thước dọc, hàm dưới xoay lên – trước.
+? Nếu xem khối sọ mặt như kết cấu dầm – trụ, việc mất nhiều răng sau trên một bên lâu ngày ảnh hưởng thế nào?
++ Lực nhai dồn về răng trước và bên còn lại, thay đổi phân bố tải lên xương và khớp
+- Không ảnh hưởng
+- Làm xương mặt dày lên đều hai bên
+- Làm trụ xương biến mất
+= Mất răng sau thay đổi đường truyền tải.
+? Phân tích vì sao gãy góc hàm có đường gãy "thuận lợi" hay "không thuận lợi" phụ thuộc hướng đường gãy:
++ Vì các cơ nâng (cắn, chân bướm trong) kéo đoạn sau lên; nếu đường gãy cản được lực kéo thì ít di lệch
+- Vì xương hàm dưới không có cơ bám
+- Vì chỉ phụ thuộc tuổi
+- Vì cơ hạ hàm kéo đoạn sau lên
+= Hướng đường gãy so với lực cơ quyết định di lệch.
+? Một bệnh nhân mất toàn bộ răng, sống hàm dưới tiêu sát ống răng dưới. Thiết kế hàm giả cần lưu ý:
++ Giảm áp vùng lỗ cằm và tránh tải tập trung lên vùng thần kinh nông
+- Tăng áp lực vùng lỗ cằm
+- Làm nền hàm ngắn để tránh lưỡi
+- Không cần lưu ý
+= Tiêu xương làm thần kinh nằm nông, dễ bị đè.

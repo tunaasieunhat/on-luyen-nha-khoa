@@ -1,0 +1,725 @@
+@cb
+? Cơ hàm được định nghĩa là:
++ Những cơ có nguyên ủy hoặc bám tận ở xương hàm dưới và góp phần vào vận động hàm dưới
+- Mọi cơ vùng mặt
+- Chỉ các cơ nâng hàm
+- Các cơ bám da mặt
+= Cơ hàm liên quan trực tiếp xương hàm dưới.
+? Các động tác cơ bản của hàm dưới gồm:
++ Nâng – hạ, ra trước – lui sau, sang bên
+- Chỉ há và ngậm
+- Xoay tròn và gập
+- Nâng và xoay
+= Hoạt động chức năng là tổ hợp các động tác cơ bản.
+? Vận động đối xứng của hàm dưới là khi:
++ Các cơ cùng tên hai bên cùng co
+- Chỉ một bên co
+- Cơ đối vận co
+- Không có cơ nào co
+= Đối xứng: cơ cùng tên hai bên cùng co.
+? Vận động không đối xứng có đặc điểm:
++ Có sự tham gia của cơ đối vận
+- Hai bên co như nhau
+- Không cần thần kinh điều khiển
+- Chỉ xảy ra khi ngủ
+= Ví dụ vận động sang bên.
+? Hướng thớ của các cơ hàm so với hướng vận động:
++ Xiên một góc, không vuông góc
+- Luôn vuông góc
+- Luôn song song
+- Không có hướng xác định
+= Các cơ xiên một góc với hướng vận động.
+? Nhóm cơ được huy động để cố định đầu khi hàm dưới vận động là:
++ Cơ vùng cổ sau
+- Cơ bám da mặt
+- Cơ lưỡi
+- Cơ dưới móng
+= Cơ cổ sau giữ đầu ổn định.
+? Các cơ nâng hàm gồm:
++ Cơ cắn, cơ chân bướm trong, cơ thái dương
+- Cơ chân bướm ngoài, cơ nhị thân, cơ hàm móng
+- Cơ cằm móng, cơ cắn, cơ mút
+- Cơ thái dương, cơ nhị thân, cơ cằm lưỡi
+= Ba cặp cơ nâng: cắn, chân bướm trong, thái dương.
+? Các cơ nâng hàm do thần kinh nào chi phối?
++ Thần kinh hàm dưới (V3)
+- Thần kinh mặt (VII)
+- Thần kinh hạ thiệt (XII)
+- Thần kinh hàm trên (V2)
+= Cơ nhai do V3 chi phối.
+? Cơ cắn có cấu tạo:
++ Hai lớp: nông (ngoài) và sâu (trong)
+- Một lớp duy nhất
+- Ba bó trước, giữa, sau
+- Hai bụng trước và sau
+= Cơ cắn có lớp nông và lớp sâu.
+? Nguyên ủy của cơ cắn là:
++ Cung gò má
+- Hố thái dương
+- Hố chân bướm
+- Cánh lớn xương bướm
+= Cơ cắn đi từ cung gò má.
+? Bám tận của cơ cắn là:
++ Mặt ngoài góc hàm và cành lên
+- Mặt trong góc hàm
+- Mỏm vẹt
+- Cổ lồi cầu
+= Cơ cắn bám mặt ngoài góc hàm.
+? Hướng thớ lớp nông cơ cắn là:
++ Chếch xuống dưới và ra sau
+- Gần thẳng đứng
+- Nằm ngang
+- Chếch xuống dưới và ra trước
+= Lớp nông chếch xuống – ra sau.
+? Hướng thớ lớp sâu cơ cắn là:
++ Gần thẳng đứng
+- Chếch xuống dưới và ra sau
+- Nằm ngang
+- Xoắn ốc
+= Lớp sâu gần thẳng đứng.
+? Lớp nông cơ cắn có tác dụng:
++ Nâng hàm và đưa hàm ra trước
+- Nâng hàm và lui sau
+- Hạ hàm
+- Đưa hàm sang bên cùng bên
+= Lớp nông: nâng – ra trước.
+? Lớp sâu cơ cắn có tác dụng:
++ Nâng hàm và lui sau
+- Nâng hàm và ra trước
+- Hạ hàm
+- Ổn định đĩa khớp
+= Lớp sâu: nâng – lui sau.
+? Đặc điểm lực co của cơ cắn:
++ Lực co rất lớn nhưng khả năng kéo dài hạn chế
+- Lực yếu nhưng kéo dài nhiều
+- Không tạo lực khi nâng hàm
+- Chỉ hoạt động khi há
+= Cơ cắn mạnh, ít thay đổi chiều dài.
+? Cơ chân bướm trong còn được gọi là:
++ Cơ cắn trong
+- Cơ thái dương trong
+- Cơ hàm móng
+- Cơ bướm – đĩa
+= Cơ chân bướm trong được ví là "cơ cắn trong".
+? Nguyên ủy của cơ chân bướm trong là:
++ Hố chân bướm và một ít ở lồi củ xương hàm trên
+- Cung gò má
+- Hố thái dương
+- Cánh lớn xương bướm
+= Hố chân bướm là nguyên ủy chính.
+? Bám tận của cơ chân bướm trong là:
++ Mặt trong góc hàm
+- Mặt ngoài góc hàm
+- Mỏm vẹt
+- Cổ lồi cầu
+= Chân bướm trong bám mặt trong góc hàm.
+? Hướng thớ cơ chân bướm trong là:
++ Chếch xuống dưới, ra sau và ra ngoài
+- Thẳng đứng
+- Nằm ngang từ trước ra sau
+- Chếch lên trên và ra trước
+= Đi từ hố chân bướm xuống góc hàm.
+? Tác dụng chính của cơ chân bướm trong:
++ Nâng hàm, hỗ trợ ra trước và sang bên đối diện
+- Hạ hàm và lui sau
+- Ổn định đĩa khớp
+- Kéo xương móng
+= Nâng – ra trước; hỗ trợ sang bên đối diện.
+? "Băng đeo treo góc hàm" được tạo bởi:
++ Cơ cắn và cơ chân bướm trong
+- Cơ thái dương và cơ chân bướm ngoài
+- Cơ nhị thân và cơ hàm móng
+- Cơ mút và cơ cắn
+= Hai cơ ôm góc hàm từ ngoài và trong.
+? Cơ thái dương có hình dạng:
++ Hình quạt, nguyên ủy rộng, bám tận hẹp
+- Hình thoi
+- Hai bụng nối gân trung gian
+- Dạng màng mỏng sàn miệng
+= Cơ thái dương hình quạt.
+? Nguyên ủy của cơ thái dương là:
++ Hố thái dương và cân thái dương
+- Cung gò má
+- Hố chân bướm
+- Mỏm chũm
+= Cơ thái dương đi từ hố và cân thái dương.
+? Bám tận của cơ thái dương là:
++ Mỏm vẹt và bờ trước cành lên
+- Lồi cầu
+- Mặt ngoài góc hàm
+- Gai cằm
+= Cơ thái dương bám mỏm vẹt.
+? Sợi trước cơ thái dương có hướng:
++ Thẳng đứng
+- Gần nằm ngang
+- Chếch xuống – ra trước
+- Xoắn
+= Sợi trước đứng, sợi sau gần ngang.
+? Sợi sau cơ thái dương có hướng:
++ Gần nằm ngang
+- Thẳng đứng
+- Chếch xuống – ra trước
+- Đi lên trên
+= Sợi sau gần nằm ngang, kéo hàm lui sau.
+? Tác dụng phần sau cơ thái dương là:
++ Nâng hàm và lui sau
+- Hạ hàm
+- Đưa hàm ra trước
+- Sang bên đối diện
+= Phần sau thái dương là cơ chủ vận lui sau.
+? Cơ nhạy cảm nhất với cản trở cắn khớp là:
++ Cơ thái dương
+- Cơ cắn
+- Cơ nhị thân
+- Cơ cằm móng
+= Thái dương nhạy nhất với cản trở cắn khớp.
+? Khi cơ thái dương co từ trước ra sau, kết quả là:
++ Hàm được nâng đều và răng đưa về lồng múi tối đa
+- Hàm hạ xuống
+- Hàm đưa sang bên
+- Lồi cầu ra trước tối đa
+= Thái dương đưa hàm về LMTĐ.
+? Các cơ hạ hàm gồm:
++ Cơ chân bướm ngoài, cơ nhị thân, cơ hàm móng, cơ cằm móng
+- Cơ cắn, cơ thái dương, cơ chân bướm trong
+- Cơ mút, cơ vòng môi
+- Cơ ức đòn chũm
+= Chân bướm ngoài và nhóm trên móng hạ hàm.
+? Điều kiện để cơ trên móng kéo hàm dưới xuống là:
++ Cơ dưới móng cố định xương móng
+- Cơ cắn co mạnh
+- Đầu ngửa hoàn toàn
+- Lưỡi đẩy ra trước
+= Xương móng phải được cố định.
+? Cơ chân bướm ngoài có:
++ Hai bó: trên và dưới
+- Ba bó
+- Một bó duy nhất
+- Hai lớp nông, sâu
+= Bó trên nhỏ, bó dưới lớn.
+? Bó nào của cơ chân bướm ngoài nhỏ hơn?
++ Bó trên
+- Bó dưới
+- Hai bó bằng nhau
+- Không có bó trên
+= Bó trên nhỏ hơn bó dưới.
+? Nguyên ủy bó trên cơ chân bướm ngoài là:
++ Mặt ngoài cánh lớn xương bướm
+- 3/4 dưới cánh ngoài chân bướm
+- Cung gò má
+- Hố thái dương
+= Bó trên từ cánh lớn xương bướm.
+? Nguyên ủy bó dưới cơ chân bướm ngoài là:
++ 3/4 dưới cánh ngoài chân bướm
+- Mặt ngoài cánh lớn xương bướm
+- Mỏm chũm
+- Cung gò má
+= Bó dưới từ cánh ngoài chân bướm.
+? Bó trên cơ chân bướm ngoài có một nhánh bám vào:
++ Bao khớp và đĩa khớp
+- Mỏm vẹt
+- Góc hàm
+- Xương móng
+= Nhánh bám đĩa: "cơ bướm – đĩa".
+? Chức năng chính của bó trên cơ chân bướm ngoài là:
++ Ổn định lồi cầu và đĩa khớp khi đóng hàm, siết răng
+- Đưa hàm ra trước mạnh
+- Hạ hàm khi há lớn
+- Kéo lưỡi ra trước
+= Bó trên hoạt động khi siết, giữ lồi cầu – đĩa.
+? Khi hai bó dưới cơ chân bướm ngoài cùng co, hàm dưới:
++ Đưa ra trước
+- Sang bên
+- Lui sau
+- Nâng lên
+= Hai bên co: ra trước.
+? Khi một bó dưới cơ chân bướm ngoài co, hàm dưới:
++ Đưa sang bên đối diện
+- Đưa sang cùng bên
+- Lui sau
+- Nâng lên
+= Một bên co kéo hàm sang bên đối diện.
+? Cơ chủ vận (prime mover) của vận động ra trước và sang bên là:
++ Bó dưới cơ chân bướm ngoài
+- Cơ cắn lớp sâu
+- Cơ thái dương phần sau
+- Cơ hàm móng
+= Bó dưới chân bướm ngoài.
+? Cơ nhị thân có:
++ Thân trước, thân sau và gân trung gian gắn xương móng
+- Hai lớp nông và sâu
+- Ba bó trước, giữa, sau
+- Một bụng duy nhất
+= Cơ hai thân.
+? Thân sau cơ nhị thân bám vào:
++ Rãnh cơ nhị thân ở xương chũm
+- Hố nhị thân xương hàm dưới
+- Cung gò má
+- Mỏm vẹt
+= Thân sau bám xương chũm.
+? Thân trước cơ nhị thân bám vào:
++ Hố cơ nhị thân ở mặt sau bờ dưới cành ngang xương hàm dưới
+- Rãnh nhị thân xương chũm
+- Gai cằm trên
+- Đường chéo trong
+= Thân trước bám hố nhị thân.
+? Thân sau cơ nhị thân (hai bên co) góp phần:
++ Lui hàm, kéo hàm về sau
+- Đưa hàm ra trước
+- Nâng hàm
+- Sang bên đối diện
+= Thân sau góp phần lui hàm.
+? Cơ hàm móng có nguyên ủy ở:
++ Đường chéo trong (đường hàm móng)
+- Gai cằm dưới
+- Mỏm chũm
+- Cung gò má
+= Cơ hàm móng đi từ đường hàm móng.
+? Cơ tạo nên sàn miệng là:
++ Cơ hàm móng
+- Cơ cằm móng
+- Cơ nhị thân
+- Cơ chân bướm trong
+= Hai cơ hàm móng nối bằng đường đan giữa.
+? Cơ cằm móng đi từ:
++ Gai cằm dưới đến xương móng
+- Đường chéo trong đến xương móng
+- Mỏm chũm đến xương móng
+- Cánh chân bướm đến cổ lồi cầu
+= Cằm móng nằm trên cơ hàm móng.
+? Tác dụng của cơ cằm móng là:
++ Hạ hàm và kéo xương móng ra trước
+- Nâng hàm
+- Lui hàm
+- Ổn định đĩa khớp
+= Cằm móng hạ hàm, kéo móng ra trước.
+? Trong vận động đóng hàm, cơ chính là:
++ Thái dương, cắn, chân bướm trong hai bên
+- Chân bướm ngoài bó dưới và nhị thân
+- Hàm móng và cằm móng
+- Thân sau nhị thân
+= Nhóm nâng hàm.
+? Trong vận động há (hạ hàm), cơ chính là:
++ Bó dưới chân bướm ngoài và các cơ trên móng
+- Cơ cắn và cơ thái dương
+- Chân bướm trong
+- Thái dương phần sau
+= Chân bướm ngoài kéo lồi cầu ra trước, trên móng kéo cằm xuống.
+? Cơ chủ vận của vận động lui sau là:
++ Phần sau cơ thái dương
+- Bó dưới chân bướm ngoài
+- Lớp nông cơ cắn
+- Cơ chân bướm trong
+= Lui sau: thái dương sau, cắn sâu, nhị thân sau.
+? Khi đưa hàm sang phải, cơ chủ vận là:
++ Bó dưới cơ chân bướm ngoài bên trái
+- Bó dưới cơ chân bướm ngoài bên phải
+- Cơ cắn bên phải
+- Cơ thái dương bên trái phần sau
+= Cơ bên đối diện kéo hàm sang.
+? Khi sang bên, lồi cầu bên làm việc:
++ Xoay chủ yếu tại chỗ
+- Trượt ra trước – xuống – vào trong nhiều
+- Trật ra khỏi hõm khớp
+- Không vận động
+= Lồi cầu bên làm việc xoay; bên không làm việc trượt.
+? Khi sang bên, lồi cầu bên không làm việc:
++ Trượt ra trước – xuống – vào trong
+- Xoay tại chỗ
+- Lui sau – lên trên
+- Đứng yên
+= Lồi cầu KLV trượt theo sườn lồi khớp.
+? Ở bên làm việc trong vận động sang bên, các cơ hoạt động là:
++ Thái dương sau, cắn sâu, thân sau nhị thân (nâng – lui sau)
+- Bó dưới chân bướm ngoài, chân bướm trong
+- Cơ hàm móng
+- Cơ cằm lưỡi
+= Bên làm việc giữ lồi cầu xoay.
+? Ở bên không làm việc trong vận động sang bên, cơ hoạt động gồm:
++ Bó dưới chân bướm ngoài, chân bướm trong, cắn nông, thái dương trước
+- Thái dương sau và cắn sâu
+- Thân sau nhị thân
+- Cơ dưới móng
+= Bên KLV đẩy hàm ra trước – vào trong.
+? Hàm chỉ đi thẳng ra trước hoặc lui sau khi:
++ Cơ cùng tên hai bên co đồng thời
+- Chỉ một bên co
+- Cơ hạ hàm co
+- Cơ cổ sau co
+= Các cơ không song song tuyệt đối với mặt phẳng dọc giữa.
+? Điều khiển hoạt động cơ hàm do:
++ Hệ thần kinh trung ương, có phản hồi từ cảm thụ trong và ngoài miệng
+- Tủy sống thắt lưng
+- Tự động không cần thần kinh
+- Hệ thần kinh giao cảm đơn thuần
+= Cơ hàm được điều khiển bởi TKTW có phản hồi.
+? Trong vận động ra trước bên phải, nhóm cơ chiếm ưu thế là:
++ Nhóm ra trước bên trái
+- Nhóm ra trước bên phải
+- Nhóm lui sau hai bên
+- Nhóm hạ hàm bên phải
+= Ra trước bên phải do nhóm ra trước bên trái.
+@vd
+? Bệnh nhân siết răng nhiều, than mỏi và đau vùng thái dương. Giải thích hợp lý nhất:
++ Cơ thái dương hoạt động quá mức khi siết răng, lại nhạy với cản trở cắn khớp
+- Cơ nhị thân bị viêm
+- Cơ cắn bị liệt
+- Thần kinh mặt bị tổn thương
+= Đau thái dương gợi ý siết răng, cản trở cắn khớp.
+? Khi khám, sờ vùng góc hàm phía ngoài lúc bệnh nhân cắn chặt thấy cơ phồng và đau. Cơ được khám là:
++ Cơ cắn
+- Cơ chân bướm trong
+- Cơ chân bướm ngoài
+- Cơ hàm móng
+= Cơ cắn sờ được ở mặt ngoài góc hàm.
+? Bệnh nhân không đưa hàm sang trái được, đưa sang phải bình thường. Cơ có thể bị tổn thương là:
++ Cơ chân bướm ngoài bên phải
+- Cơ chân bướm ngoài bên trái
+- Cơ cắn bên trái
+- Cơ thái dương bên trái
+= Sang trái cần chân bướm ngoài phải.
+? Khi há miệng, hàm lệch về bên phải. Gợi ý cơ chân bướm ngoài nào hoạt động yếu?
++ Bên phải
+- Bên trái
+- Cả hai bên mạnh như nhau
+- Không liên quan chân bướm ngoài
+= Bên yếu không kéo lồi cầu ra trước, hàm lệch về phía đó.
+? Bệnh nhân siết răng mạnh; điện cơ cho thấy bó trên cơ chân bướm ngoài hoạt động. Ý nghĩa là:
++ Bó trên ổn định lồi cầu – đĩa áp vào sườn sau lồi khớp, không phải để nâng hàm
+- Bó trên là cơ nâng hàm chính
+- Bất thường, cần điều trị
+- Bó trên đang đưa hàm ra trước
+= Bó trên là cơ ổn định khi đóng hàm.
+? Khi đưa hàm sang trái, lồi cầu nào trượt ra trước – xuống – vào trong?
++ Lồi cầu bên phải
+- Lồi cầu bên trái
+- Cả hai đứng yên
+- Cả hai trượt như nhau
+= Sang trái: lồi cầu phải là bên không làm việc.
+? Bệnh nhân gãy xương hàm dưới mất chức năng cơ cắn và chân bướm trong một bên. Vận động bị ảnh hưởng nhiều nhất là:
++ Nâng hàm, cắn chặt bên đó
+- Há miệng
+- Đưa lưỡi ra trước
+- Nuốt
+= Đây là hai cơ nâng chính.
+? Khi bệnh nhân lui hàm từ vị trí ra trước về lồng múi tối đa, có thể sờ thấy co ở vùng:
++ Phía sau trên tai (phần sau cơ thái dương)
+- Góc hàm mặt trong
+- Dưới cằm
+- Cổ trước
+= Phần sau thái dương là cơ chủ vận lui sau.
+? Một bệnh nhân bị tê liệt thần kinh hàm dưới một bên. Biểu hiện khi há miệng:
++ Hàm lệch về bên liệt do chân bướm ngoài bên đó không hoạt động
+- Hàm lệch về bên lành
+- Há thẳng bình thường
+- Không thể nuốt
+= Chân bướm ngoài bên lành kéo hàm lệch về bên liệt.
+? Khi nhai bên phải, nhóm cơ nào ở bên trái giúp đẩy hàm sang phải?
++ Bó dưới chân bướm ngoài, chân bướm trong, cắn nông, thái dương trước bên trái
+- Thái dương sau bên trái
+- Nhị thân sau bên trái
+- Cơ dưới móng bên trái
+= Bên không làm việc (trái) đẩy hàm sang phải.
+? Một sinh viên khám điện cơ thấy cơ thái dương tăng hoạt động khi bệnh nhân cắn trên một răng có tiếp xúc cao. Điều này phù hợp vì:
++ Cơ thái dương nhạy cảm nhất với cản trở cắn khớp
+- Cơ thái dương không liên quan tiếp xúc răng
+- Cơ thái dương là cơ hạ hàm
+- Điện cơ sai
+= Cản trở làm thay đổi hoạt động thái dương rõ nhất.
+? Bệnh nhân há miệng không hết dù khớp bình thường, sờ cơ cắn căng cứng. Cơ chế hạn chế há là:
++ Cơ nâng co thắt, không duỗi dài được nên chống lại vận động hạ hàm
+- Cơ hạ hàm co quá mạnh
+- Dây chằng trâm hàm quá ngắn
+- Lồi cầu bị trật
+= Co thắt cơ nâng hạn chế há.
+? Khi há rất lớn, sờ thấy vùng trước tai lồi cầu đi ra trước. Lực kéo này chủ yếu do:
++ Bó dưới cơ chân bướm ngoài
+- Cơ cắn lớp sâu
+- Cơ thái dương phần sau
+- Cơ chân bướm trong
+= Bó dưới kéo lồi cầu ra trước – xuống.
+? Một bệnh nhân bị xơ hóa cơ nhị thân và cơ trên móng sau xạ trị. Ảnh hưởng vận động:
++ Giảm khả năng há miệng và lui hàm
+- Giảm lực cắn
+- Mất vận động sang bên
+- Mất cảm giác răng
+= Cơ trên móng tham gia hạ và lui hàm.
+? Khi đưa hàm thẳng ra trước, cơ nâng nào hoạt động mạnh, đặc biệt trong ra trước bên trội hơn cơ thái dương?
++ Cơ chân bướm trong
+- Cơ thái dương phần sau
+- Cơ cắn lớp sâu
+- Cơ nhị thân
+= Chân bướm trong hoạt động mạnh khi đưa hàm ra trước.
+? Bệnh nhân nhai kẹo cứng bên trái và đau vùng trước tai bên trái. Lồi cầu bên trái lúc này là:
++ Lồi cầu bên làm việc, chủ yếu xoay và chịu tải
+- Lồi cầu bên không làm việc trượt nhiều
+- Lồi cầu không chịu tải
+- Lồi cầu bị trật ra trước
+= Bên nhai là bên làm việc.
+? Trong vận động sang bên phải, cơ ở bên phải "giữ" lồi cầu xoay tại chỗ là:
++ Phần sau cơ thái dương, cắn sâu bên phải
+- Bó dưới chân bướm ngoài bên phải
+- Chân bướm trong bên phải
+- Hàm móng bên phải
+= Bên làm việc: nâng – lui sau giữ lồi cầu.
+? Khi đo há miệng, bác sĩ quan sát thấy đầu bệnh nhân hơi ngửa ra sau ở cuối động tác. Đây là:
++ Phối hợp sinh lý của cơ cổ sau, không phải bất thường
+- Dấu hiệu trật khớp
+- Dấu hiệu co thắt cơ cắn
+- Dấu hiệu bệnh cột sống bắt buộc
+= Phối hợp đầu – cổ khi há tối đa.
+? Bệnh nhân đau khi sờ mặt trong góc hàm và đau khi cắn chặt răng cửa ra trước. Cơ nghi ngờ là:
++ Cơ chân bướm trong
+- Cơ cắn
+- Cơ thái dương phần sau
+- Cơ nhị thân sau
+= Chân bướm trong nâng – ra trước, bám mặt trong góc hàm.
+? Khi bệnh nhân bị hạn chế vận động sang phải nhưng há thẳng được bình thường, nghĩ tới:
++ Rối loạn ở chân bướm ngoài bên trái hoặc khớp bên trái (lồi cầu không trượt được)
+- Rối loạn cơ cắn bên phải
+- Rối loạn cơ hàm móng
+- Do răng cửa
+= Sang phải cần lồi cầu trái trượt, chân bướm ngoài trái kéo.
+? Vì sao người siết răng thường không thấy mỏi cơ chân bướm ngoài bó dưới?
++ Vì khi siết răng bó dưới gần như không hoạt động; bó trên mới hoạt động ổn định lồi cầu
+- Vì bó dưới là cơ nâng
+- Vì bó dưới không có
+- Vì bó dưới chỉ hoạt động khi ngủ
+= Bó dưới hoạt động khi há, ra trước, sang bên.
+? Một bệnh nhân bị co thắt bó dưới cơ chân bướm ngoài phải. Khi cắn lại, răng có thể:
++ Không về được lồng múi tối đa, hàm hơi lệch sang trái
+- Cắn đúng lồng múi
+- Lệch sang phải
+- Hở răng cửa hoàn toàn
+= Co thắt giữ lồi cầu phải ra trước, hàm lệch về bên trái.
+? Sinh viên giải thích "cơ cắn lớp nông nâng – ra trước". Dựa vào hướng thớ nào?
++ Thớ đi từ cung gò má xuống dưới – ra sau, khi co kéo góc hàm lên và ra trước
+- Thớ đi thẳng đứng
+- Thớ nằm ngang ra sau
+- Thớ xoắn ốc
+= Hướng thớ quyết định tác dụng.
+? Bệnh nhân há miệng có tiếng kêu, nghi do mất phối hợp giữa bó trên chân bướm ngoài và đĩa khớp. Cơ sở giải phẫu là:
++ Bó trên có nhánh bám vào bao khớp và đĩa khớp
+- Bó dưới bám đĩa khớp
+- Cơ cắn bám đĩa khớp
+- Cơ thái dương bám đĩa
+= Bó trên (cơ bướm – đĩa) liên quan đĩa khớp.
+? Trong vận động nuốt, sàn miệng được nâng lên chủ yếu nhờ:
++ Cơ hàm móng
+- Cơ cắn
+- Cơ thái dương
+- Cơ chân bướm ngoài
+= Hàm móng nâng sàn miệng.
+? Một vận động viên nhai kẹo cao su liên tục bên phải, phì đại cơ cắn bên phải. Giải thích:
++ Hoạt động lặp lại làm tăng khối lượng cơ nâng bên nhai
+- Do viêm tuyến mang tai
+- Do răng khôn
+- Do cơ hạ hàm hoạt động
+= Cơ tăng sản do hoạt động quá mức.
+? Khi khám cơ thái dương, bác sĩ sờ ở đâu để đánh giá phần trước và phần sau?
++ Vùng thái dương trước (trên cung gò má phía trước) và vùng trên – sau tai
+- Mặt trong góc hàm
+- Dưới cằm
+- Vùng cổ trước
+= Thái dương hình quạt trải rộng ở hố thái dương.
+? Bệnh nhân có cản trở bên không làm việc ở răng cối bên trái khi sang phải. Cơ nào bên trái có thể tăng hoạt động để "tránh" cản trở?
++ Các cơ nâng bên trái (đặc biệt thái dương) điều chỉnh đường trượt
+- Cơ hàm móng bên trái
+- Cơ cằm lưỡi
+- Cơ dưới móng
+= Hệ thần kinh – cơ thay đổi hoạt động để né cản trở.
+? Khi bệnh nhân cắn chặt, sờ thấy cơ thái dương và cơ cắn hai bên co không đều. Gợi ý:
++ Tiếp xúc răng không cân bằng hoặc cản trở cắn khớp
+- Bình thường tuyệt đối
+- Do lưỡi lớn
+- Do thiếu nước bọt
+= Hoạt động cơ không đều gợi ý mất cân bằng khớp cắn.
+? Khi sờ cơ chân bướm ngoài trong miệng (sau lồi củ hàm trên), bệnh nhân đau. Hạn chế của cách khám này là:
++ Khó tiếp cận chính xác, dễ nhầm với cơ chân bướm trong; nên đánh giá thêm bằng nghiệm pháp chức năng
+- Cơ này nằm ngay dưới da
+- Không có hạn chế
+- Phải sờ ở vùng cổ
+= Chân bướm ngoài nằm sâu, khó sờ chính xác.
+? Bệnh nhân đưa hàm ra trước bị lệch sang trái. Nghi ngờ:
++ Bó dưới chân bướm ngoài bên trái hoạt động yếu hoặc lồi cầu trái bị hạn chế trượt
+- Bó dưới chân bướm ngoài phải yếu
+- Cơ cắn trái mạnh
+- Cơ thái dương phải yếu
+= Bên yếu đi chậm, hàm lệch về bên đó.
+? Một người có mặt "vuông", cơ cắn và thái dương phát triển. Khi làm phục hồi răng sau cho người này cần lưu ý:
++ Lực nhai lớn, chọn vật liệu và thiết kế chịu lực, kiểm soát tiếp xúc
+- Lực nhai nhỏ
+- Không cần lưu ý
+- Chỉ làm răng trước
+= Cơ mạnh → lực nhai lớn.
+? Khi nhai, giai đoạn đóng hàm có tải, sợi giữa cơ thái dương chếch từ sau ra trước giúp:
++ Nâng và hơi kéo hàm về sau để răng vào đúng vị trí lồng múi
+- Đưa hàm ra trước
+- Hạ hàm
+- Sang bên đối diện
+= Phối hợp các bó thái dương đưa răng về LMTĐ.
+? Bệnh nhân há lớn bị trật khớp, lồi cầu kẹt trước lồi khớp. Cơ góp phần giữ hàm ở tư thế há và gây đau co thắt là:
++ Các cơ nâng co thắt kéo hàm lên, cùng chân bướm ngoài, giữ lồi cầu trước lồi khớp
+- Cơ hàm móng
+- Cơ cằm lưỡi
+- Cơ mút
+= Co thắt cơ nâng giữ lồi cầu kẹt.
+@nc
+? Phân tích vì sao cơ chân bướm ngoài được gọi là cơ "ổn định, hạ và đưa hàm ra trước" chứ không chia thành hai cơ đối vận hoàn toàn:
++ Hai bó phối hợp: bó trên ổn định khi đóng, bó dưới kéo khi mở/ra trước; chúng luân phiên chứ không đối kháng tuyệt đối
+- Vì hai bó luôn co cùng lúc
+- Vì bó trên là cơ nâng mạnh
+- Vì bó dưới không hoạt động
+= Hai bó luân phiên theo pha vận động.
+? Một bệnh nhân có cản trở cắn khớp ở răng cối, điện cơ thái dương mất đối xứng hai bên; sau mài chỉnh hoạt động cân bằng lại. Kết luận hợp lý:
++ Tiếp xúc răng điều chỉnh hoạt động cơ qua phản hồi thần kinh; cản trở làm thay đổi kiểu hoạt động cơ
+- Cơ thái dương không liên quan răng
+- Điện cơ không có giá trị
+- Mài chỉnh luôn chữa khỏi mọi đau cơ
+= Phản hồi từ thụ thể nha chu điều chỉnh cơ.
+? Giải thích tại sao khi há miệng lớn, chiều dài cơ cắn và chân bướm trong ít thay đổi:
++ Trục quay khi há đi gần trung tâm hai cơ này (gần lỗ hàm), nên điểm bám ít xa nhau
+- Vì hai cơ không bám vào hàm dưới
+- Vì hai cơ co lại khi há
+- Vì xương hàm dưới không di chuyển
+= Sự sắp xếp giải phẫu giảm biến dạng cơ.
+? So sánh cơ cắn và cơ thái dương về vai trò chức năng, nhận định đúng nhất:
++ Cơ cắn tạo lực lớn; cơ thái dương định vị hàm chính xác (lui sau, về LMTĐ) và nhạy với cản trở
+- Cơ cắn định vị chính xác hơn thái dương
+- Cơ thái dương mạnh hơn cơ cắn nhiều lần
+- Hai cơ có vai trò giống hệt nhau
+= Cơ cắn: lực; thái dương: định vị.
+? Bệnh nhân bị co thắt cơ cắn một bên sau nhổ răng khôn (khít hàm). Giải thích sinh lý bệnh phù hợp:
++ Chấn thương, viêm vùng cơ gây phản xạ co bảo vệ cơ nâng, hạn chế há
+- Liệt thần kinh mặt
+- Trật khớp hai bên
+- Gãy mỏm vẹt bắt buộc
+= Co cơ bảo vệ sau chấn thương.
+? Vì sao vận động sang bên thuần túy không có cơ chủ vận nằm ở bên làm việc?
++ Vì lực kéo sang bên tạo bởi cơ bên đối diện kéo lồi cầu KLV ra trước – vào trong; bên làm việc chủ yếu giữ lồi cầu xoay
+- Vì bên làm việc không có cơ
+- Vì bên làm việc là cơ hạ
+- Vì hàm không sang bên được
+= Cơ chủ vận sang bên ở bên đối diện.
+? Một bệnh nhân bị rối loạn nội khớp: đĩa trượt ra trước. Vai trò giả thuyết của bó trên chân bướm ngoài là:
++ Co quá mức hoặc mất phối hợp kéo đĩa ra trước – vào trong
+- Đẩy đĩa ra sau
+- Không liên quan
+- Giữ đĩa cố định vĩnh viễn
+= Bó trên bám đĩa, có thể góp phần di lệch đĩa.
+? Tại sao khám chức năng cần kết hợp vận động có kháng lực (ví dụ đẩy hàm sang bên chống tay) chứ không chỉ sờ cơ?
++ Vì nhiều cơ (chân bướm ngoài) nằm sâu, khó sờ; nghiệm pháp kháng lực giúp gây đau ở cơ có vấn đề
+- Vì sờ cơ là không cần
+- Vì để đo lực nhai
+- Vì để gây tê cơ
+= Nghiệm pháp chức năng bổ sung cho sờ cơ.
+? Khi đưa hàm ra trước bên phải, phân tích sự phối hợp:
++ Nhóm ra trước bên trái trội, đồng thời có hoạt động nâng và một phần ra trước bên phải
+- Chỉ chân bướm ngoài phải co
+- Chỉ cơ thái dương co
+- Chỉ cơ hạ hàm co
+= Vận động phức hợp nhiều cơ ở mức độ khác nhau.
+? Một bệnh nhân lớn tuổi mất răng sau, nhai chủ yếu bằng răng trước, ít dùng cơ nâng. Hệ quả có thể có lên cơ và xương:
++ Teo cơ nâng, giảm lực nhai, giảm kích thích tạo xương ở góc hàm
+- Phì đại cơ cắn
+- Tăng hoạt động cơ thái dương mạnh
+- Không thay đổi
+= Giảm sử dụng làm cơ teo.
+? Vì sao các cơ nâng có hướng thớ khác nhau (thẳng, chéo, ngang) lại có lợi về chức năng?
++ Tạo được lực theo nhiều hướng, cho phép định vị hàm chính xác ở mọi tư thế
+- Để cơ đẹp hơn
+- Để cơ không co cùng lúc
+- Vì ngẫu nhiên
+= Đa hướng thớ cho đa hướng lực.
+? Bệnh nhân có tiếng kêu khớp và đau khi siết răng. Liệt kê cơ chế có thể liên quan đến bó trên chân bướm ngoài:
++ Khi siết, bó trên co giữ lồi cầu – đĩa; nếu quá tải có thể đau và mất phối hợp với đĩa
+- Bó trên không hoạt động khi siết
+- Bó trên chỉ co khi há
+- Bó trên là cơ hạ hàm chủ yếu
+= Bó trên hoạt động khi siết.
+? Trong vận động lui sau, tại sao thân sau cơ nhị thân lại tham gia?
++ Vì nó kéo vùng cằm – xương móng về sau, phối hợp với thái dương sau và cắn sâu
+- Vì nó nâng hàm mạnh
+- Vì nó kéo lồi cầu ra trước
+- Vì nó là cơ nhai chính
+= Nhị thân sau hỗ trợ lui hàm.
+? Phân tích vì sao cơ thái dương nhạy với cản trở cắn khớp:
++ Nó tham gia định vị hàm về LMTĐ; khi có cản trở, hệ thần kinh thay đổi hoạt động để né, biểu hiện rõ ở thái dương
+- Vì cơ thái dương bám vào răng
+- Vì cơ thái dương nhỏ nhất
+- Vì cơ thái dương không có thụ thể
+= Vai trò định vị làm thái dương phản ánh cản trở.
+? Một bệnh nhân bị liệt thần kinh mặt (VII) có ảnh hưởng gì đến các cơ nâng hàm?
++ Không ảnh hưởng trực tiếp vì cơ nâng do V3 chi phối; chỉ ảnh hưởng cơ bám da mặt, cơ mút
+- Liệt toàn bộ cơ nâng
+- Liệt cơ chân bướm ngoài
+- Liệt cơ nhị thân thân trước
+= Cơ nhai do V3; cơ bám da mặt do VII.
+? So sánh tác dụng của chân bướm trong và chân bướm ngoài khi một bên co:
++ Cả hai đều góp phần đưa hàm sang bên đối diện; chân bướm trong còn nâng, chân bướm ngoài còn hạ/ra trước
+- Chân bướm trong đưa sang cùng bên
+- Hai cơ đối vận hoàn toàn
+- Chân bướm ngoài nâng hàm
+= Cùng nằm phía trong, kéo hàm về bên đối diện.
+? Vì sao máng nhai phẳng có thể làm giảm đau cơ nâng ở bệnh nhân siết răng?
++ Loại bỏ cản trở, tạo tiếp xúc đều, giảm phản hồi kích thích và phân bố lực đều cho cơ
+- Vì máng làm liệt cơ
+- Vì máng tăng lực cắn
+- Vì máng làm cơ dài ra vĩnh viễn
+= Tiếp xúc đều giúp cơ hoạt động cân bằng.
+? Nếu chỉ một bên chân bướm ngoài bị co thắt kéo dài, khớp cắn cấp tính sẽ thay đổi thế nào?
++ Răng sau bên co thắt hở, răng bên đối diện chạm sớm, đường giữa lệch sang bên đối diện
+- Răng cùng bên chạm mạnh hơn
+- Không thay đổi
+- Cắn hở toàn bộ
+= Lồi cầu bị kéo ra trước, hàm lệch sang đối diện.
+? Một học sinh hỏi: "Tại sao không gọi cơ cắn là cơ duy nhất nâng hàm vì nó mạnh nhất?" Trả lời đúng:
++ Nâng hàm cần phối hợp nhiều cơ (cắn, chân bướm trong, thái dương) để lực cân bằng và hàm đi đúng đường
+- Cơ cắn thật sự là cơ duy nhất
+- Các cơ khác chỉ hạ hàm
+- Cơ cắn không nâng hàm
+= Nhiều cơ cho một động tác.
+? Bệnh nhân há miệng 50 mm nhưng chỉ sang bên được 3 mm mỗi bên. Gợi ý:
++ Hạn chế vận động trượt của lồi cầu bên KLV hoặc cơ chân bướm ngoài, dù xoay – há còn tốt
+- Bình thường
+- Do răng cửa dài
+- Do cơ cắn yếu
+= Sang bên phụ thuộc trượt lồi cầu và chân bướm ngoài.
+? Tại sao đánh giá vận động đối xứng (há, ra trước) giúp phát hiện mất cân bằng cơ hai bên?
++ Vì khi cơ cùng tên hai bên co không đều, hàm lệch khỏi mặt phẳng dọc giữa
+- Vì đối xứng không cần cơ
+- Vì chỉ có một cơ tham gia
+- Vì hàm luôn thẳng
+= Lệch đường há phản ánh bất cân xứng cơ/khớp.
+? Phân tích tác dụng tổng hợp khi toàn bộ cơ thái dương co đồng thời ở bệnh nhân có răng ở tư thế ra trước:
++ Hàm được nâng và kéo về sau, đưa răng về lồng múi tối đa
+- Hàm đưa ra trước hơn
+- Hàm hạ xuống
+- Hàm sang bên
+= Thái dương nâng – lui.
+? Một bệnh nhân đau cơ mạn tính có điểm cò ở cơ cắn gây đau lan lên răng hàm trên. Ý nghĩa lâm sàng:
++ Đau răng có thể có nguồn gốc cơ, cần phân biệt để tránh điều trị răng không cần thiết
+- Chắc chắn là viêm tủy
+- Phải nhổ răng
+- Không có ý nghĩa
+= Đau quy chiếu từ cơ.
+@vd
+? Bệnh nhân cắn chặt răng, bác sĩ đặt ngón tay ở vùng thái dương trước tai thấy cơ co mạnh hơn bên đối diện. Bước tiếp theo hợp lý là:
++ Kiểm tra tiếp xúc răng xem có mất cân bằng hoặc cản trở cắn khớp không
+- Nhổ răng khôn ngay
+- Kết luận bình thường
+- Chỉ định phẫu thuật khớp
+= Hoạt động thái dương không đều gợi ý vấn đề tiếp xúc.
+? Sau gây tê thần kinh răng dưới, bệnh nhân vẫn há và nhai bình thường. Vì sao?
++ Gây tê thần kinh cảm giác răng dưới không làm liệt nhánh vận động cơ nhai
+- Vì cơ nhai do thần kinh VII chi phối
+- Vì thuốc tê không có tác dụng
+- Vì cơ nhai không cần thần kinh
+= Nhánh vận động V3 đến cơ nhai không bị ức chế ở vị trí gây tê này.
+@nc
+? Phân tích vì sao ở bệnh nhân siết răng ban đêm, cơ cắn và thái dương dễ đau hơn cơ hạ hàm:
++ Cơ nâng co đẳng trường kéo dài khi siết, thiếu máu, ứ chuyển hóa; cơ hạ hàm hầu như không hoạt động
+- Vì cơ hạ hàm không có thụ thể đau
+- Vì cơ nâng nhỏ hơn
+- Vì cơ hạ hàm co đẳng trường nhiều hơn
+= Siết răng chủ yếu dùng cơ nâng.

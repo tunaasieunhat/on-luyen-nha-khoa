@@ -1,0 +1,17 @@
+D Điều chỉnh khớp cắn (Okeson) | Bất kỳ phương pháp điều trị nào làm thay đổi tình trạng khớp cắn nhằm cải thiện chức năng hệ thống nhai.
+D Mài điều chỉnh khớp cắn | Thay đổi chính xác bề mặt nhai, lấy đi chọn lọc cấu trúc răng đến khi tiếp xúc đáp ứng mục tiêu; không hoàn nguyên.
+D Múi chui (múi nhồi) | Múi nhô cao bất thường chui vào kẽ răng đối diện, gây nhồi nhét thức ăn.
+D Hiện tượng Popov | Tên (trường phái Xô viết) chỉ răng trồi do mất răng đối diện; mài để tái lập đường cong Spee, Wilson.
+N Quy tắc MUDL và BULL | MUDL: trượt thẳng ra trước – mài sườn gần múi trên, sườn xa múi dưới. // BULL: cản trở bên LV – mài múi ngoài trên, múi trong dưới (múi hướng dẫn).
+N Lấy bớt – thêm vào – di chuyển | Lấy bớt: mài, nhổ. // Thêm vào: đắp composite, phục hình. // Di chuyển: chỉnh hình, phẫu thuật chỉnh hình.
+N Mài trũng hay mài múi chịu? | Ưu tiên mài sâu trũng răng trên; chỉ hạ múi chịu dưới khi tiếp xúc gây cản trở cả bên LV lẫn KLV.
+N Ra trước: mài răng nào? | Mài mặt trong răng cửa trên; không mài rìa cắn răng cửa dưới (giữ điểm chịu).
+T Chống chỉ định mài chỉnh | Đang rối loạn khớp TDH, load test (+) → làm máng nhai ổn định khớp trước.
+T Mục tiêu mài chỉnh | TQTT → LMTĐ không cản trở; LMTĐ ổn định, tiếp xúc điểm đồng thời cùng cường độ; trượt mọi hướng trơn tru ("điểm phía sau – đường phía trước").
+T Bốn nguyên tắc mài | Mài múi hướng dẫn trước múi chịu; mài sâu trũng trước khi hạ múi chịu; mài răng trên trước răng dưới; tôn trọng điểm chịu.
+T Trình tự mài chỉnh | TXLS (TQTT) → LMTĐ → sang bên (KLV trước, LV sau) → ra trước (răng sau trước, răng trước sau).
+T Bảy công việc mài sơ khởi | Răng trồi; múi chui; gờ bên (khó nhất); răng nghiêng, xoay; cạnh sắc, múi nhọn; thẩm mỹ; thu hẹp bản nhai, cải tạo diện mòn.
+T Tiếp xúc sớm theo hướng trượt | Thẳng: sườn gần múi trong trên – sườn xa múi ngoài dưới. Lệch má: nội phần hai múi chịu. Lệch lưỡi: múi hướng dẫn với múi chịu.
+T Chuẩn bị bệnh nhân | Giải thích bằng từ phổ thông, có sự đồng ý; ca khó lên giá khớp mài thử; hẹn cách 7–10 ngày; theo dõi vài tháng.
+T Dụng cụ và kỹ thuật | Mũi kim cương mịn, có nước; góc mũi khoan theo sườn nghiêng; đánh bóng cao su, đĩa mịn, NaF 2%/gel fluor.
+T Người lớn tuổi chức năng nhóm | Do mòn sinh lý; không mài để trả về hướng dẫn răng nanh; tạo hướng dẫn sang bên càng ra trước càng tốt.

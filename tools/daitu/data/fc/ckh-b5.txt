@@ -1,0 +1,18 @@
+D Vận động biên | Vận động đưa hàm dưới đến những vị trí tối đa; lặp lại được; vạch nên hình bao Posselt, mọi vận động khác nằm bên trong.
+D Vận động tiếp xúc (trượt) | Răng hai hàm giữ tiếp xúc, răng dưới trượt trên răng trên.
+D Vận động tự do | Điểm khảo sát không đạt tới biên và răng không chạm (phần lớn chu kỳ nhai, nói).
+D Tương quan trung tâm (TQTT) | Tương quan hàm – sọ, không phụ thuộc răng: lồi cầu ở vị trí trên nhất – trước nhất, tựa sườn sau lồi khớp, đĩa đặt đúng; hàm cân xứng; lặp lại được.
+D Lồng múi tối đa (LMTĐ) | Tương quan răng – răng có tiếp xúc tối đa, đóng khít nhất, ổn định cơ học cao nhất; thay đổi theo đời răng. Tên khác: khớp cắn trung tâm.
+D Sự trượt trung tâm | Hàm trượt ngắn lên trên – ra trước từ tiếp xúc lui sau (S) đến LMTĐ (L). Âu 1,25 ± 1 mm; Việt 0,72 ± 0,43 mm.
+D Vận động Bennett | Dịch chuyển ngang toàn khối hàm dưới khi sang bên, đo ở lồi cầu làm việc; thường < 1,5 mm.
+D Góc Bennett | Góc giữa đường đi lồi cầu không làm việc (chiếu mặt phẳng ngang) và mặt phẳng dọc giữa.
+N TQTT và LMTĐ | TQTT: hàm – sọ, khớp quyết định, ổn định, lặp lại. // LMTĐ: răng – răng, răng quyết định, thay đổi.
+N Định nghĩa TQTT cũ và mới | Cũ (2005): lồi cầu "sau nhất, cao nhất". // Nay (Okeson, Dawson): "trên nhất – trước nhất, tựa sườn sau lồi khớp, đĩa đúng vị trí".
+N Lồi cầu bên làm việc và không làm việc | LV: chủ yếu xoay, dịch nhẹ ra ngoài (Bennett). // KLV: trượt ra trước – xuống – vào trong (góc Bennett).
+N Vận động Bennett và góc Bennett | Bennett: dịch ngang (mm) đo ở lồi cầu LV. // Góc Bennett: độ nghiêng bên (độ) đo ở lồi cầu KLV.
+T Các điểm sơ đồ Posselt | S tiếp xúc lui sau; L lồng múi tối đa; D đối đầu; T ra trước tối đa; B điểm uốn (hết bản lề); H há tối đa; N nghỉ.
+T Các con số Posselt | S–B bản lề 16–20 mm (VN ~20 mm); há tối đa 40–60 mm; T trước S 10–12 mm; khoảng hở nghỉ 1–4 mm (VN ~2,2 mm).
+T Xoay và trượt của lồi cầu | Há nhẹ: xoay đơn thuần (buồng dưới). Há lớn: xoay + trượt (buồng trên), tâm quay dời xuống gần lỗ hàm.
+T Đồ hình Gysi (cung Gothic) | Gysi 1910; hình thoi, đỉnh sau ("mũi tên") = TXLS/TQTT; dùng ghi TQTT ở người mất răng toàn bộ.
+T Vị trí tham chiếu | Chiều ngang: đường vận động bản lề (TQTT). // Chiều đứng: vị trí nghỉ.
+T Chu kỳ nhai trên sơ đồ Posselt | Hình giọt nước, nằm trong hình bao, kết thúc ở LMTĐ.

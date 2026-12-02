@@ -1,0 +1,725 @@
+@cb
+? Theo Okeson, nhai là:
++ Hoạt động làm vỡ thức ăn thành mảnh nhỏ để dễ nuốt, giai đoạn đầu của tiêu hóa
+- Hoạt động nuốt thức ăn
+- Hoạt động tiết nước bọt
+- Hoạt động phát âm
+= Nhai là bước đầu tiêu hóa.
+? Giai đoạn cắt thức ăn diễn ra:
++ Hàm há, ra trước, răng cửa về đối đầu rồi trượt lui sau về khớp cắn trung tâm
+- Răng sau nghiền thức ăn
+- Hàm sang bên tối đa
+- Lưỡi đẩy thức ăn xuống họng
+= Cắt bằng răng trước.
+? Khi cắt thức ăn, răng sau thường:
++ Không chạm nhau
+- Chạm mạnh
+- Nghiền thức ăn
+- Trượt sang bên
+= Răng sau nhả khớp khi cắt.
+? Khi cắt thức ăn dai, hàm đi theo hướng:
++ Trước bên, có răng nanh tham gia
+- Thẳng xuống dưới
+- Lui sau
+- Không di chuyển
+= Thức ăn dai dùng răng nanh.
+? Cú nhai đầu tiên trong giai đoạn nhai nghiền có tác dụng:
++ Làm dập thức ăn (thường cả hai bên)
+- Nuốt thức ăn
+- Cắt thức ăn
+- Đưa thức ăn ra ngoài
+= Làm dập rồi nghiền nhỏ.
+? Nhai diễn ra trong khoang kín với điều kiện:
++ Hai môi chạm nhau, khẩu cái mềm áp vào lưng lưỡi
+- Miệng há lớn
+- Lưỡi thè ra ngoài
+- Thở bằng miệng
+= Khoang kín giữ thức ăn.
+? Vai trò của lưỡi, môi, má khi nhai là:
++ Liên tục đẩy viên thức ăn vào giữa các răng
+- Tạo lực nghiền
+- Không tham gia
+- Chỉ tiết nước bọt
+= Đưa thức ăn vào mặt nhai.
+? Scott chia hoạt động nhai thành:
++ Cắt/cắn – làm dập – nghiền
+- Há – ngậm – nuốt
+- Bú – nuốt – nói
+- Xoay – trượt – nghỉ
+= Ba giai đoạn theo Scott.
+? Trên mặt phẳng trán, chu kỳ nhai có dạng:
++ Giọt nước
+- Hình thoi
+- Hình khiên
+- Đường thẳng
+= Chu kỳ nhai hình giọt nước.
+? Ba pha của chu kỳ nhai là:
++ Pha há, pha làm dập (đóng), pha nghiền (ăn khớp)
+- Pha miệng, pha hầu, pha thực quản
+- Pha xoay, pha trượt, pha nghỉ
+- Pha cắt, pha nuốt, pha nghỉ
+= Ba pha chu kỳ nhai.
+? Trong pha há của chu kỳ nhai, hàm dưới hạ khoảng:
++ 16–18 mm
+- 40–50 mm
+- 2–3 mm
+- 30 mm
+= Độ mở khi nhai thường < 20 mm.
+? Trong pha há, hàm sang bên về phía bên nhai khoảng:
++ 5–6 mm
+- 15 mm
+- 0,5 mm
+- 25 mm
+= Sang bên 5–6 mm.
+? Trong pha nghiền, răng dưới:
++ Trượt trên sườn hướng dẫn răng trên về LMTĐ
+- Không chạm răng trên
+- Đi ra trước tối đa
+- Đi sang bên không làm việc
+= Nghiền khi trượt về LMTĐ.
+? Thời gian một chu kỳ nhai khoảng:
++ 0,6–1 giây
+- 5 giây
+- 0,01 giây
+- 3 giây
+= 0,5–1 giây.
+? Thời gian tiếp xúc răng trong một chu kỳ nhai khoảng:
++ 0,2 giây
+- 1 giây
+- 0,01 giây
+- 2 giây
+= Răng chạm khoảng 0,2 giây.
+? Thời gian dừng ở LMTĐ trước chu kỳ mới khoảng:
++ 0,1 giây
+- 1 giây
+- 0,5 giây
+- 3 giây
+= Dừng ~0,1 giây.
+? Trong pha ăn khớp, cơ nâng co theo kiểu:
++ Đẳng trường (đẳng cự)
+- Đẳng trương
+- Ly tâm
+- Không co
+= Pha há và đóng là đẳng trương; ăn khớp là đẳng trường.
+? So sánh tốc độ há và đóng trong chu kỳ nhai:
++ Há thường nhanh hơn đóng
+- Đóng nhanh hơn há
+- Bằng nhau
+- Không đo được
+= Tốc độ há nhanh hơn.
+? Trên bộ răng tự nhiên, khi nhai thường:
++ Không có tiếp xúc bên không làm việc
+- Luôn có tiếp xúc bên không làm việc
+- Không có tiếp xúc ở LMTĐ
+- Không có tiếp xúc bên làm việc
+= Tiếp xúc ở LMTĐ, ra trước, bên LV.
+? Thức ăn cứng, dai làm chu kỳ nhai thay đổi:
++ Tăng vận động sang bên và số cú nhai
+- Giảm vận động sang bên
+- Không thay đổi
+- Mất pha nghiền
+= Thức ăn ảnh hưởng chu kỳ.
+? Răng có múi cao, trũng sâu tạo chu kỳ nhai:
++ Đứng (hẹp, cao)
+- Ngang (rộng)
+- Hình thoi
+- Không đổi
+= Múi cao → chu kỳ đứng.
+? Răng mòn, phẳng tạo chu kỳ nhai:
++ Ngang (rộng) hơn
+- Đứng hơn
+- Không có pha nghiền
+- Hình khiên
+= Răng phẳng → chu kỳ ngang.
+? Ở trẻ 4–6 tuổi (bộ răng sữa), vận động nhai:
++ Ngang hơn, ra trước nhiều hơn, hàm hạ ít hơn
+- Đứng hơn người lớn
+- Không có sang bên
+- Giống hệt người lớn
+= Hayasaki.
+? Lực nhai trung bình cho đa số thức ăn (Hoàng Tử Hùng) khoảng:
++ 7–15 kg
+- 100–150 kg
+- 0,5–1 kg
+- 50–60 kg
+= Lực nhai thường 7–15 kg.
+? Lực cắn tối đa ở nam khoảng:
++ 54–64 kg
+- 36–45 kg
+- 7–15 kg
+- 120 kg
+= Nam > nữ.
+? Lực cắn tối đa ở nữ khoảng:
++ 36–45 kg
+- 54–64 kg
+- 7–15 kg
+- 100 kg
+= Nữ 36–45 kg.
+? Răng chịu lực lớn nhất khi nhai là:
++ Răng cối lớn thứ nhất
+- Răng cửa giữa
+- Răng nanh
+- Răng cối nhỏ thứ nhất
+= RCL1 chịu lực lớn nhất.
+? Khi chịu lực, răng dịch chuyển nhẹ trong ổ nhằm:
++ Giảm chấn
+- Tăng lực
+- Gây đau
+- Làm mòn răng
+= Dây chằng nha chu giảm chấn.
+? Thói quen nhai tốt nhất là:
++ Nhai hai bên luân phiên
+- Nhai một bên phải
+- Nhai một bên trái
+- Chỉ nhai bằng răng cửa
+= Phân tán lực, làm sạch răng.
+? Theo Okeson, tỷ lệ người có bên nhai thuận khoảng:
++ 78%
+- 10%
+- 50%
+- 100%
+= Đa số có bên nhai thuận.
+? Nguyên nhân hay gặp nhất của nhai một bên là:
++ Đau răng
+- Thích nhai một bên
+- Răng quá trắng
+- Lưỡi lớn
+= Đau răng hay gặp nhất.
+? Người bị rối loạn thái dương hàm thường nhai bên:
++ Khớp đau (bên làm việc ít tải lên khớp hơn)
+- Khớp lành
+- Không nhai
+- Luân phiên đều
+= Bên làm việc ít tải khớp.
+? Engram (chương trình cơ) là:
++ Chuỗi hoạt động cơ được lập trình sẵn ở thân não, thực hiện không cần ý thức
+- Một dây thần kinh
+- Một loại thụ thể
+- Một cơ nhai
+= Engram là kết quả học tập.
+? Engram được hình thành do:
++ Học tập, ghi nhớ ở vỏ não rồi tự động lặp lại
+- Di truyền bất biến
+- Ngẫu nhiên
+- Do răng tạo ra
+= Engram học được.
+? Bú là:
++ Phản xạ bẩm sinh
+- Hoạt động học sau 2 tuổi
+- Hoạt động chủ động như nhai
+- Hoạt động của người lớn
+= Bú là phản xạ có từ trước sinh.
+? Khi hàm dưới hạ trong lúc bú, thân lưỡi:
++ Đi xuống và ra trước, tạo áp lực âm giữa lưỡi và khẩu cái
+- Đi lên và ra sau
+- Không di chuyển
+- Đẩy sữa vào họng
+= Áp lực âm làm sữa trào ra.
+? Khi hàm dưới nâng trong lúc bú, lưỡi:
++ Lên trên và ra sau, đẩy sữa vào họng
+- Xuống dưới và ra trước
+- Thè ra ngoài
+- Đứng yên
+= Đẩy sữa kích thích nuốt.
+? Hormone gây phản xạ bài xuất sữa là:
++ Oxytocin
+- Insulin
+- Adrenalin
+- Thyroxin
+= Oxytocin.
+? Khi bú, cơ mút có tác dụng:
++ Giữ má không bị hút lõm vào
+- Tạo lực nghiền
+- Hạ hàm
+- Đóng thanh quản
+= Cơ mút giữ má.
+? Khi bú, đường thở của trẻ:
++ Vẫn được duy trì
+- Bị đóng hoàn toàn
+- Chỉ thở miệng
+- Ngừng thở suốt thời gian bú
+= Trẻ vừa bú vừa thở.
+? Bú mẹ có lợi cho phát triển hàm dưới vì:
++ Buộc hàm dưới làm việc ra trước – lui sau nhiều
+- Làm hàm dưới ngắn lại
+- Không vận động hàm
+- Làm hàm trên lớn hơn
+= Kích thích phát triển hàm dưới.
+? Mục đích của động tác nuốt là:
++ Đẩy thức ăn đến dạ dày và bảo vệ đường thở
+- Nghiền thức ăn
+- Phát âm
+- Tiết nước bọt
+= Hai mục đích của nuốt.
+? Theo Okeson, số lần nuốt mỗi ngày khoảng:
++ 590 lần
+- 50 lần
+- 5.000 lần
+- 20 lần
+= ~590 lần/ngày.
+? Khi không ăn và thức, tần suất nuốt khoảng:
++ 40 lần/giờ
+- 400 lần/giờ
+- 2 lần/giờ
+- 1 lần/ngày
+= Nuốt trống ~40 lần/giờ.
+? Ba pha của nuốt là:
++ Pha miệng, pha hầu, pha thực quản
+- Pha há, pha đóng, pha nghiền
+- Pha cắt, pha dập, pha nghiền
+- Pha xoay, pha trượt, pha nghỉ
+= Ba pha nuốt.
+? Pha miệng của nuốt có tính chất:
++ Chủ động
+- Phản xạ không kiểm soát
+- Nhu động không tự chủ
+- Chỉ xảy ra khi ngủ
+= Pha miệng chủ động.
+? Pha hầu của nuốt có đặc điểm:
++ Phản xạ, rất nhanh (~0,01 giây)
+- Chủ động, kéo dài
+- Nhu động chậm
+- Không có
+= Pha hầu là phản xạ.
+? Trong pha hầu, đường mũi được đóng bởi:
++ Khẩu cái mềm nâng lên chạm thành sau hầu
+- Lưỡi
+- Nắp thanh quản
+- Răng cửa
+= Khẩu cái mềm đóng hầu mũi.
+? Trong pha hầu, đường thở dưới được bảo vệ nhờ:
++ Nắp thanh quản đóng, dây thanh khép, ngưng thở tạm thời
+- Khẩu cái mềm hạ
+- Môi mở
+- Lưỡi thè ra
+= Bảo vệ đường thở.
+? Pha thực quản của nuốt có tính chất:
++ Không tự chủ (nhu động)
+- Chủ động
+- Do cơ nhai thực hiện
+- Do môi thực hiện
+= Nhu động thực quản.
+? Thứ tự cơ nâng co khi nuốt là:
++ Chân bướm trong → thái dương → cắn
+- Cắn → thái dương → chân bướm trong
+- Thái dương → cắn → chân bướm trong
+- Đồng thời tất cả
+= Thứ tự theo giáo trình.
+? Ở kiểu nuốt người lớn, hàm dưới được giữ vững bằng:
++ Răng dưới tiếp xúc răng trên ở LMTĐ
+- Lưỡi đặt giữa hai cung răng
+- Môi co mạnh
+- Hàm há rộng
+= Răng chạm giữ hàm.
+? Ở kiểu nuốt nhũ nhi, hàm dưới được giữ vững bằng:
++ Lưỡi đặt ra trước giữa hai cung răng hoặc hai gờ nướu
+- Răng chạm ở LMTĐ
+- Cơ nhai co mạnh
+- Dây chằng
+= Lưỡi chèn giữa hai hàm.
+? Kiểu nuốt người lớn do cơ chủ yếu thuộc dây thần kinh nào?
++ Dây V (cơ nhai)
+- Dây VII (cơ mặt)
+- Dây XII
+- Dây IX
+= Nuốt người lớn dùng cơ nhai.
+? Kiểu nuốt nhũ nhi do cơ chủ yếu thuộc dây thần kinh nào?
++ Dây VII (cơ mặt, môi)
+- Dây V
+- Dây X
+- Dây XI
+= Nuốt nhũ nhi dùng cơ mặt.
+? Chuyển từ nuốt nhũ nhi sang nuốt người lớn khi:
++ Răng sau mọc và ăn khớp, trẻ ăn thức ăn cứng hơn
+- Trẻ biết đi
+- Trẻ 20 tuổi
+- Mất răng sữa đầu tiên
+= Khoảng 2–12 tuổi.
+? Khi phát âm, thành phần tạo luồng khí – năng lượng là:
++ Cơ quan hô hấp (phổi, khí quản)
+- Răng
+- Môi
+- Khẩu cái mềm
+= Hô hấp cung cấp năng lượng.
+? Dây thanh âm có vai trò:
++ Dao động tạo âm thanh nguồn
+- Nhả chữ
+- Cộng hưởng
+- Tạo luồng khí
+= Âm thanh nguồn từ thanh quản.
+? Âm môi – răng (f, v) được tạo khi:
++ Bờ cắn răng cửa trên chạm môi dưới
+- Hai môi chạm nhau
+- Đầu lưỡi giữa hai răng cửa
+- Răng cửa hai hàm sát nhau không chạm
+= f, v định vị răng cửa trên.
+? Âm xuýt (s, x) được tạo khi:
++ Răng cửa hai hàm tiến sát nhau nhưng không chạm
+- Hai môi chạm nhau
+- Bờ cắn răng trên chạm môi dưới
+- Lưỡi chạm khẩu cái mềm
+= Khoảng nói tối thiểu 1–2 mm.
+@vd
+? Bệnh nhân bị đau một răng cối hàm dưới bên phải, nhiều tuần nhai bên trái. Sau điều trị tủy, bệnh nhân vẫn nhai bên trái một thời gian. Giải thích:
++ Engram tránh né đã hình thành, cần thời gian để lập trình lại
+- Răng điều trị chưa xong
+- Do khớp bên phải hỏng
+- Do cơ bên phải teo vĩnh viễn
+= Engram mới cần thời gian thay đổi.
+? Một trẻ 9 tuổi nuốt có đẩy lưỡi ra trước, cắn hở răng cửa. Hướng xử trí phù hợp:
++ Đánh giá nguyên nhân (thở miệng, mút ngón) và luyện lưỡi kết hợp chỉnh nha nếu cần
+- Mài răng cửa
+- Nhổ răng cửa
+- Không cần xử trí
+= Nuốt nhũ nhi duy trì gây cắn hở.
+? Sau chỉnh nha đóng cắn hở, răng cửa lại hở dần. Nguyên nhân cần nghĩ đến:
++ Kiểu nuốt đẩy lưỡi chưa được điều trị
+- Răng cửa quá dài
+- Do mài chỉnh
+- Do răng khôn
+= Đẩy lưỡi là nguyên nhân tái phát.
+? Bác sĩ làm hàm giả toàn bộ yêu cầu bệnh nhân nói "fờ, vờ" để kiểm tra:
++ Vị trí và chiều dài răng cửa trên (chạm ranh khô – ướt môi dưới)
+- Kích thước dọc
+- Khoảng nghỉ
+- Đường cong Spee
+= Âm môi – răng.
+? Khi bệnh nhân nói "s" mà răng giả chạm nhau lách cách. Nhận định:
++ Kích thước dọc khớp cắn quá lớn
+- Kích thước dọc quá nhỏ
+- Răng cửa quá ngắn
+- Bình thường
+= Răng chạm khi nói "s" → KTD quá lớn.
+? Bệnh nhân mất toàn bộ răng sau, nuốt không giữ được hàm bằng răng, có xu hướng đẩy lưỡi. Giải thích:
++ Mất nâng đỡ răng nên phải dùng lưỡi giữ vững hàm khi nuốt
+- Do thói quen từ nhỏ không liên quan
+- Do khớp bị trật
+- Do cơ nhai quá mạnh
+= Mất răng làm duy trì/trở lại nuốt kiểu lưỡi.
+? Bệnh nhân có răng trám cao, nhận thấy khi nuốt nước bọt bị cộm nhiều hơn khi nhai. Giải thích:
++ Răng chạm ở LMTĐ khi nuốt nhiều lần trong ngày hơn tiếp xúc khi nhai
+- Khi nhai răng không chạm
+- Nuốt không có răng chạm
+- Do nước bọt
+= Tiếp xúc khi nuốt chiếm nhiều thời gian.
+? Bệnh nhân nhai bên phải liên tục nhiều năm, khám thấy răng bên phải mòn nhiều, bên trái nhiều cao răng. Giải thích:
++ Nhai một bên làm bên nhai mòn, bên không nhai kém tự làm sạch
+- Bên trái nhai nhiều hơn
+- Không liên quan thói quen nhai
+- Do nước bọt bên trái nhiều hơn
+= Hệ quả nhai một bên.
+? Bệnh nhân có múi răng mòn phẳng do tuổi. Khi khảo sát chu kỳ nhai thấy:
++ Chu kỳ rộng ngang hơn
+- Chu kỳ đứng hẹp hơn
+- Không có chu kỳ
+- Chu kỳ hình thoi
+= Răng phẳng → chu kỳ ngang.
+? Làm phục hình răng sau với múi rất cao, trũng sâu cho bệnh nhân có chu kỳ nhai rộng ngang. Nguy cơ:
++ Va chạm múi, cản trở khi nhai sang bên
+- Tăng hiệu quả nhai không hạn chế
+- Không ảnh hưởng
+- Giảm lực nhai
+= Hình thái múi phải phù hợp chu kỳ nhai.
+? Một bệnh nhân RLTDH khớp phải đau, thường nhai bên phải. Lý giải:
++ Lồi cầu bên làm việc ít chịu tải hơn bên không làm việc khi nhai
+- Bên phải khỏe hơn
+- Do thói quen ngẫu nhiên
+- Do răng bên phải tốt hơn
+= Nhai bên đau giảm tải khớp đau.
+? Trẻ bú bình lâu, ít vận động hàm ra trước – lui sau. Nguy cơ về phát triển:
++ Kém kích thích phát triển hàm dưới so với bú mẹ
+- Hàm dưới phát triển quá mức
+- Không ảnh hưởng
+- Hàm trên kém phát triển duy nhất
+= Bú mẹ kích thích hàm dưới.
+? Bệnh nhân sau đột quỵ bị sặc khi nuốt. Pha nuốt rối loạn có thể là:
++ Pha hầu (phản xạ đóng đường thở)
+- Pha miệng chủ động đơn thuần
+- Pha thực quản
+- Không liên quan nuốt
+= Pha hầu bảo vệ đường thở.
+? Bệnh nhân nhai kẹo cao su liên tục, đau mỏi cơ. Liên hệ chu kỳ nhai:
++ Nhiều chu kỳ có pha ăn khớp với co đẳng trường, cơ hoạt động quá mức
+- Kẹo cao su không cần nhai
+- Chỉ ảnh hưởng răng
+- Không ảnh hưởng cơ
+= Nhai quá mức gây mỏi cơ.
+? Bệnh nhân mất răng cối lớn thứ nhất hai bên. Ảnh hưởng chức năng nhai rõ nhất:
++ Giảm hiệu quả nghiền vì RCL1 chịu lực nhai lớn nhất
+- Không ảnh hưởng nhai
+- Chỉ ảnh hưởng phát âm
+- Chỉ ảnh hưởng thẩm mỹ
+= RCL1 là răng nhai chính.
+? Bệnh nhân bị khô miệng (giảm nước bọt) than khó nhai, khó nuốt. Giải thích:
++ Nước bọt cần để trộn, tạo viên thức ăn và bôi trơn khi nuốt
+- Nước bọt không liên quan nhai
+- Do răng mòn
+- Do khớp
+= Nước bọt tham gia nhai – nuốt.
+? Sinh viên đo thời gian chu kỳ nhai của bạn là 0,8 giây. Đánh giá:
++ Bình thường
+- Quá nhanh bệnh lý
+- Quá chậm bệnh lý
+- Không đo được
+= 0,6–1 giây.
+? Bệnh nhân bị cản trở bên không làm việc khi nhai sang trái. Kiểu nhai có thể thay đổi:
++ Né tránh cản trở bằng thay đổi đường đi hàm hoặc nhai bên khác
+- Không thay đổi
+- Tăng tiếp xúc cản trở
+- Nhai bằng răng cửa
+= Engram tránh né cản trở.
+? Khi phục hồi răng cửa trên cho bệnh nhân, sau đó bệnh nhân nói "s" bị xì hơi. Nguyên nhân có thể:
++ Thay đổi hình dạng, vị trí răng cửa ảnh hưởng khoảng hở âm xuýt
+- Do khớp
+- Do cơ nhai
+- Do xoang
+= Răng trước ảnh hưởng phát âm.
+? Bác sĩ hỏi bệnh nhân bên nhai thuận để:
++ Đánh giá thói quen, phát hiện nguyên nhân nhai một bên (đau, mất răng, cản trở)
+- Ghi cho đủ bệnh án
+- Không có ý nghĩa
+- Để chọn màu răng
+= Thói quen nhai có ý nghĩa chẩn đoán.
+? Trẻ 4 tuổi có tiếp xúc bên không làm việc ở đầu vận động sang bên. Nhận định:
++ Đặc điểm sinh lý của bộ răng sữa
+- Bệnh lý cần mài
+- Do mút ngón tay
+- Do răng mọc sai
+= Hayasaki: mọi trẻ đều có.
+? Bệnh nhân thở miệng mạn tính do VA, nuốt có đẩy lưỡi. Liên hệ:
++ Thở miệng làm lưỡi hạ thấp, duy trì kiểu nuốt nhũ nhi
+- Không liên quan
+- Thở miệng giúp nuốt người lớn
+- Do răng khôn
+= Thở miệng là nguyên nhân duy trì.
+? Bệnh nhân lớn tuổi phục hình thấp, nói các âm "b, p, m" thấy môi chạm sớm và khép chặt. Gợi ý về kích thước dọc:
++ Kích thước dọc có thể quá thấp
+- Quá cao
+- Bình thường
+- Không liên quan
+= Âm môi dùng đánh giá khoảng nghỉ.
+? Trong pha nghiền, tiếp xúc trên bộ răng tự nhiên ở bên làm việc diễn ra giữa:
++ Múi chịu răng dưới trượt trên nội phần múi ngoài răng trên
+- Múi trong răng trên và múi trong răng dưới bên KLV
+- Răng cửa dưới và răng cửa trên
+- Không có tiếp xúc
+= Tiếp xúc bên làm việc.
+? Bệnh nhân bị đau khớp khi há lớn. Khi nhai bình thường, hàm hạ khoảng 16–18 mm. Vì sao bệnh nhân vẫn nhai được?
++ Nhai chỉ cần độ mở nhỏ, chủ yếu trong biên độ xoay
+- Nhai cần há tối đa
+- Nhai không cần há
+- Do cơ hạ hàm mạnh
+= Độ mở khi nhai < 20 mm.
+? Bé 3 tháng bú mẹ, quan sát thấy hàm dưới nâng – hạ và đưa qua lại nhịp nhàng. Đây là:
++ Hoạt động bình thường của bú
+- Dấu hiệu bệnh khớp
+- Co giật
+- Nuốt nhũ nhi bệnh lý
+= Bú vận động toàn bộ hàm.
+@nc
+? Phân tích vì sao tiếp xúc răng khi nuốt có ý nghĩa lớn hơn khi nhai đối với cơ – khớp:
++ Số lần và tổng thời gian răng chạm khi nuốt (cả ngày và đêm) nhiều hơn; lực cũng đáng kể và luôn ở LMTĐ
+- Vì nuốt không có răng chạm
+- Vì nhai có lực lớn hơn nên quan trọng hơn
+- Vì nuốt chỉ xảy ra khi ăn
+= Nuốt ~590 lần/ngày.
+? Vì sao kiểu nuốt người lớn giúp ổn định khớp cắn, còn nuốt nhũ nhi kéo dài gây lệch lạc?
++ Răng chạm ở LMTĐ giữ cân bằng lực; lưỡi chèn giữa hai cung tạo lực đẩy răng trước ra môi, cản răng mọc lên
+- Hai kiểu tác động như nhau
+- Nuốt người lớn đẩy răng ra
+- Nuốt nhũ nhi làm răng mọc nhanh
+= Lực lưỡi bất thường gây cắn hở.
+? Giải thích liên hệ giữa góc khớp cắn chức năng (FAO) và sai vị trí đĩa khớp:
++ Sườn hướng dẫn quá dốc hoặc lệch làm lồi cầu đi vào – ra LMTĐ theo đường bất lợi, ảnh hưởng tải và vị trí đĩa
+- FAO không liên quan đĩa
+- FAO chỉ ở trẻ em
+- FAO quyết định màu răng
+= Hướng dẫn răng ảnh hưởng động học khớp.
+? Phân tích vì sao nhai một bên kéo dài có thể liên quan RLTDH:
++ Tải không cân xứng lên hai khớp và cơ, engram lệch, lâu dài gây quá tải và mất cân bằng
+- Nhai một bên luôn có lợi
+- Không có liên quan
+- Chỉ ảnh hưởng răng
+= Mất cân bằng tải.
+? Một bệnh nhân làm phục hình toàn hàm mới, nói ngọng các âm s, x. Tiếp cận hợp lý:
++ Đánh giá kích thước dọc, vị trí răng trước và độ dày nền khẩu cái; cho thời gian thích nghi nếu không có lỗi
+- Nhổ lại toàn bộ
+- Không liên quan phục hình
+- Chỉ do tâm lý
+= Phát âm phụ thuộc vị trí răng và không gian lưỡi.
+? Vì sao lực nhai chức năng thường nhỏ hơn nhiều so với lực cắn tối đa?
++ Phản xạ bảo vệ từ thụ thể nha chu giới hạn lực, đủ để làm vỡ thức ăn
+- Vì cơ yếu
+- Vì răng không chịu được
+- Vì khớp ngăn lực
+= Kiểm soát thần kinh giới hạn lực.
+? Phân tích hệ quả khi làm phục hình có tiếp xúc bên không làm việc ở bệnh nhân vốn có chu kỳ nhai rộng:
++ Tăng nguy cơ va chạm, quá tải răng và khớp, cơ thay đổi hoạt động né tránh
+- Không hậu quả
+- Tăng hiệu quả nhai
+- Giảm tải khớp
+= Tiếp xúc KLV bất lợi ở răng thật.
+? Vì sao người già mất răng, nhai kém thường chọn thức ăn mềm, và hậu quả trên chu kỳ nhai?
++ Hiệu quả nghiền giảm; thức ăn mềm cần ít cú nhai, chu kỳ ngắn; lâu dài cơ teo, xương tiêu
+- Thức ăn mềm làm cơ mạnh hơn
+- Không thay đổi
+- Tăng tải khớp
+= Hệ thống thích nghi theo chức năng.
+? So sánh vai trò của răng trước và răng sau trong nhai:
++ Răng trước cắt, xé, hướng dẫn; răng sau gần điểm tựa nên nghiền với lực lớn
+- Răng trước nghiền chính
+- Răng sau chỉ hướng dẫn
+- Hai nhóm như nhau
+= Phân công chức năng.
+? Engram "tránh né" có lợi và có hại thế nào?
++ Lợi: bảo vệ răng tổn thương tức thời; hại: kéo dài gây hoạt động cơ bất thường, mỏi cơ
+- Chỉ có lợi
+- Chỉ có hại
+- Không ảnh hưởng
+= Thích nghi ngắn hạn – mất bù dài hạn.
+? Vì sao kiểm tra kích thước dọc bằng âm xuýt (s) có giá trị hơn chỉ dựa vào vị trí nghỉ?
++ Khoảng nói tối thiểu ổn định, ít phụ thuộc tư thế đầu và trương lực cơ như vị trí nghỉ
+- Vị trí nghỉ hoàn toàn chính xác
+- Âm s không liên quan răng
+- Vì âm s không phát được khi mất răng
+= Phối hợp nhiều phương pháp.
+? Phân tích tại sao trong pha hầu của nuốt, hàm dưới cần được cố định:
++ Để cơ trên móng kéo xương móng – thanh quản lên trước thay vì kéo hàm xuống
+- Để răng nghiền thức ăn
+- Để mở đường thở
+- Vì khẩu cái mềm cần
+= Hàm cố định là điểm tựa cho cơ trên móng.
+? Một trẻ 7 tuổi bú bình kéo dài và mút ngón. Nguy cơ cộng hợp lên khớp cắn:
++ Cắn hở, cắn chìa, cắn chéo, nuốt nhũ nhi duy trì
+- Cắn sâu đơn thuần
+- Không có nguy cơ
+- Khớp cắn hạng III bắt buộc
+= Thói quen miệng ảnh hưởng hình thái.
+? Vì sao bệnh nhân có răng lung lay do nha chu thường thay đổi kiểu nhai?
++ Thụ thể nha chu báo đau/khó chịu, thần kinh trung ương giảm lực và thay đổi đường nhai
+- Vì răng lung lay làm tăng lực nhai
+- Không thay đổi
+- Vì khớp bị trật
+= Phản hồi nha chu điều chỉnh nhai.
+? Phân tích lý do một số tác giả cho rằng thức ăn hiện đại mềm ảnh hưởng phát triển hàm:
++ Giảm kích thích cơ học từ nhai, giảm phát triển xương hàm, tăng chen chúc
+- Thức ăn mềm làm hàm lớn hơn
+- Không có ảnh hưởng
+- Chỉ ảnh hưởng răng sữa
+= Chức năng kích thích phát triển.
+? Vì sao khi làm phục hình cần xét hình dạng múi phù hợp với kiểu chu kỳ nhai của từng bệnh nhân?
++ Múi không phù hợp gây va chạm, cản trở, buộc thay đổi engram, có thể gây loạn năng
+- Vì thẩm mỹ
+- Không cần
+- Vì để tăng mòn răng
+= Phục hình hài hòa chức năng.
+? Tại sao nuốt nhũ nhi dùng cơ mặt (VII), nuốt người lớn dùng cơ nhai (V)?
++ Trẻ chưa có răng ăn khớp nên dùng môi, lưỡi giữ vững; khi có răng, cơ nhai giữ hàm ở LMTĐ
+- Do dây thần kinh thay đổi giải phẫu
+- Do nuốt người lớn không cần cơ
+- Ngẫu nhiên
+= Chuyển đổi theo sự hiện diện của răng.
+? Một bệnh nhân bị cản trở khiến khi nuốt hàm trượt mạnh từ TXLS sang LMTĐ. Vì sao điều này có hại hơn khi nhai?
++ Nuốt xảy ra rất nhiều lần cả ngày đêm, mỗi lần đều gây trượt và tải lặp lại
+- Vì nuốt có lực lớn nhất
+- Vì nhai không có răng chạm
+- Không có hại
+= Tần suất cao làm tích lũy tổn thương.
+? Phân tích vai trò của khoang kín khi nhai và khi bú:
++ Giữ thức ăn/sữa trong miệng, tạo áp lực cần thiết và cho phép điều khiển chính xác
+- Không cần khoang kín
+- Chỉ để thở
+- Để phát âm
+= Khoang kín là điều kiện cơ học.
+? Vì sao bệnh nhân rối loạn đĩa khớp thường nhai lệch kiểu ly tâm hay hướng tâm khác người bình thường?
++ Hệ thần kinh – cơ chọn kiểu vận động giảm tải hoặc tránh đau ở khớp bệnh
+- Không khác
+- Do răng
+- Do nước bọt
+= Thích nghi chức năng.
+? Tại sao chu kỳ nhai trẻ em ngang hơn người lớn?
++ Răng sữa múi thấp, khớp chưa hoàn thiện (lồi khớp chưa phát triển đủ), hướng dẫn răng ít dốc
+- Trẻ có múi cao hơn
+- Trẻ không có khớp
+- Do lưỡi lớn
+= Hình thái quyết định chu kỳ.
+? Phân tích vì sao lực nhai trung bình chức năng khác nhau giữa các tác giả (7–15 kg so với ~26,6 kg):
++ Khác phương pháp đo, loại thức ăn, vị trí răng đo và dân số nghiên cứu
+- Do một tác giả sai
+- Do khác đơn vị
+- Không có khác biệt
+= Cần hiểu điều kiện đo.
+? Trong phục hồi răng cửa trên, nếu làm răng quá dài vào môi dưới, âm f, v và thẩm mỹ thay đổi thế nào?
++ Bờ cắn chạm môi dưới sai vị trí, âm f/v sai, nụ cười lộ quá mức
+- Không thay đổi
+- Âm s sai duy nhất
+- Ảnh hưởng nuốt duy nhất
+= Ranh khô – ướt định vị răng cửa.
+@vd
+? Bệnh nhân nhai một bên trái do răng 46 sâu lớn. Sau trám, bác sĩ khuyên nhai hai bên. Lý do:
++ Nhai hai bên luân phiên phân tán lực, ổn định khớp cắn, giúp làm sạch răng
+- Để răng 46 mòn nhanh
+- Không có lý do
+- Để tăng lực cắn bên phải
+= Lợi ích nhai hai bên.
+? Một bệnh nhân siết răng ban ngày khi tập trung. Khi được nhắc "môi khép, răng hở, lưỡi nghỉ", mục đích là:
++ Đưa hàm về tư thế nghỉ, giảm co đẳng trường kéo dài của cơ nâng
+- Tăng lực nhai
+- Tập nuốt người lớn
+- Tập phát âm
+= Tránh tải tĩnh.
+? Khi ăn thức ăn dai, bệnh nhân dùng răng nanh để xé. Giai đoạn và hướng vận động là:
++ Cắt thức ăn, hàm đi trước bên
+- Nghiền, hàm đi thẳng lên
+- Nuốt, hàm cố định
+- Bú, hàm nâng hạ
+= Cắt thức ăn dai có răng nanh.
+? Bệnh nhân bị mất răng cửa trên, khó cắn đứt sợi rau. Chức năng bị ảnh hưởng là:
++ Giai đoạn cắt thức ăn
+- Giai đoạn nghiền
+- Pha thực quản của nuốt
+- Bú
+= Răng trước để cắt.
+? Bệnh nhân há miệng 18 mm khi nhai cơm. Đánh giá:
++ Bình thường cho chu kỳ nhai
+- Hạn chế há bệnh lý
+- Há quá mức
+- Trật đĩa
+= Nhai chỉ cần há < 20 mm.
+? Một trẻ sơ sinh không bú được do sứt môi. Yếu tố bú bị ảnh hưởng chủ yếu:
++ Không tạo được khoang kín để có áp lực âm
+- Lưỡi không cử động
+- Không có răng
+- Không có nước bọt
+= Bú cần khoang kín.
+? Bác sĩ chỉnh nha nghe bệnh nhân nói "s" bị lọt lưỡi giữa hai răng cửa. Gợi ý liên quan:
++ Cắn hở răng trước và/hoặc thói quen đẩy lưỡi
+- Cắn sâu
+- Khớp cắn hạng III
+- Răng khôn mọc lệch
+= Âm xuýt liên quan vị trí răng – lưỡi.
+? Bệnh nhân nuốt mà môi co mạnh, cằm nhăn, răng không chạm. Đây là dấu hiệu của:
++ Kiểu nuốt nhũ nhi duy trì
+- Nuốt người lớn bình thường
+- Pha thực quản bất thường
+- Nhai bình thường
+= Nuốt nhũ nhi dùng môi, cơ mặt.
+? Bệnh nhân làm hàm giả, kích thước dọc quá thấp. Khi nói, bệnh nhân thường:
++ Môi chạm sớm, khoảng nói lớn, mặt trông già
+- Răng chạm lách cách khi nói "s"
+- Không ảnh hưởng
+- Nói rõ hơn
+= KTD thấp → khoảng nói lớn.
+? Bệnh nhân có tiếp xúc cao ở một răng, khi nhai cảm giác "vấp" và chu kỳ nhai thay đổi. Giải thích:
++ Thụ thể nha chu báo về, hệ thần kinh điều chỉnh đường đóng để né điểm chạm
+- Do răng lung lay sẵn
+- Không liên quan thần kinh
+- Do khớp tự thay đổi
+= Phản hồi nha chu điều chỉnh nhai.
+@nc
+? Phân tích vì sao răng cối lớn thứ nhất là "chìa khóa" của chức năng nhai:
++ Vị trí gần cơ nâng và điểm tựa, diện nhai lớn, chịu lực lớn nhất và ổn định LMTĐ
+- Vì mọc sớm nhất trong miệng
+- Vì có nhiều chân nhất
+- Vì thẩm mỹ
+= RCL1 chịu lực và định vị khớp cắn.

@@ -1,0 +1,16 @@
+D Cơ hàm | Các cơ có nguyên ủy hoặc bám tận ở xương hàm dưới và góp phần vào vận động hàm dưới.
+D Cơ chủ vận (prime mover) | Cơ đóng vai trò chính trong một vận động; ví dụ bó dưới chân bướm ngoài cho ra trước và sang bên, phần sau thái dương cho lui sau.
+D Băng treo góc hàm | Cơ cắn (ngoài) và cơ chân bướm trong (trong) cùng bám góc hàm, ôm như dây treo, lực tương tự nhau.
+N Bó trên và bó dưới chân bướm ngoài | Bó trên: ổn định lồi cầu – đĩa khi đóng, siết (không phải cơ nâng). // Bó dưới: đưa ra trước, hạ, sang bên đối diện.
+N Lớp nông và lớp sâu cơ cắn | Lớp nông: chếch xuống – ra sau, nâng + ra trước. // Lớp sâu: gần thẳng đứng, nâng + lui sau.
+N Sang bên phải do cơ bên nào? | Do cơ chân bướm ngoài bên TRÁI kéo lồi cầu trái ra trước – xuống – vào trong (cơ kéo hàm về phía đối diện).
+N Sợi trước và sợi sau cơ thái dương | Sợi trước thẳng đứng: nâng. // Sợi sau gần nằm ngang: nâng + lui sau (cơ chủ vận lui sau).
+T Ba cặp cơ nâng hàm | Cơ cắn, cơ chân bướm trong, cơ thái dương; đều do thần kinh hàm dưới (V3) chi phối.
+T Nhóm cơ hạ hàm | Chân bướm ngoài (bó dưới), nhị thân, hàm móng, cằm móng; cơ trên móng chỉ kéo hàm xuống khi cơ dưới móng cố định xương móng.
+T Cơ cắn | Cung gò má → mặt ngoài góc hàm và cành lên; lực rất lớn, chiều dài ít thay đổi.
+T Cơ chân bướm trong | Hố chân bướm (+ lồi củ hàm trên) → mặt trong góc hàm; nâng – ra trước, hỗ trợ sang bên đối diện.
+T Cơ thái dương | Hình quạt, hố – cân thái dương → mỏm vẹt; cơ nhạy cảm nhất với cản trở cắn khớp.
+T Cơ nhị thân | Thân sau: rãnh nhị thân xương chũm; thân trước: hố nhị thân hàm dưới; gân trung gian ở xương móng; hạ hàm, thân sau góp phần lui hàm.
+T Cơ hàm móng | Đường chéo trong → xương móng; tạo sàn miệng, nâng sàn miệng khi nuốt.
+T Cơ hoạt động khi sang bên | Bên KLV: bó dưới chân bướm ngoài, chân bướm trong, cắn nông, thái dương trước. // Bên LV: thái dương sau, cắn sâu, nhị thân sau giữ lồi cầu xoay.
+T Đặc điểm hoạt động cơ hàm | Nhiều cơ cho một động tác; một cơ cho nhiều động tác; thớ xiên góc với hướng vận động; TKTW điều khiển có phản hồi.

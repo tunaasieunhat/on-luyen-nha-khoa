@@ -1,0 +1,725 @@
+@cb
+? Ba nhóm quan niệm về "khớp cắn" là:
++ Khớp cắn lý tưởng, khớp cắn sinh lý, khớp cắn không sinh lý
+- Khớp cắn hạng I, II, III
+- Khớp cắn trung tâm, lệch tâm, lui sau
+- Khớp cắn răng sữa, hỗn hợp, vĩnh viễn
+= Ba nhóm theo Hoàng Tử Hùng.
+? Khớp cắn lý tưởng là:
++ Tương quan răng – răng đúng mô tả lý thuyết, hài hòa với khớp và cơ – thần kinh ở tình trạng lý tưởng
+- Khớp cắn có chức năng tốt dù sai hình thái
+- Khớp cắn có dấu hiệu loạn năng
+- Khớp cắn của hàm giả toàn bộ
+= Định nghĩa khớp cắn lý tưởng.
+? Khớp cắn sinh lý (chức năng) là:
++ Khớp cắn có chức năng tốt và ổn định, có thể là một khớp cắn xấu (malocclusion)
+- Khớp cắn đúng tuyệt đối mô tả lý thuyết
+- Khớp cắn có đau và loạn năng
+- Khớp cắn thăng bằng
+= Không có nhu cầu điều trị.
+? Khớp cắn không sinh lý là:
++ Khớp cắn có dấu hiệu và triệu chứng loạn năng, cần được điều trị
+- Khớp cắn sai hình thái nhưng khỏe
+- Khớp cắn lý tưởng
+- Khớp cắn răng sữa
+= Có loạn năng → cần điều trị.
+? Khớp cắn lý tưởng được dùng như:
++ Mục tiêu khi phục hồi lớn, không áp đặt cho người có khớp cắn chức năng tốt
+- Chuẩn bắt buộc cho mọi bệnh nhân
+- Tiêu chuẩn chẩn đoán bệnh
+- Không có giá trị
+= Chuẩn tham chiếu.
+? Đặc điểm (1) của khớp cắn lý tưởng là:
++ Khớp TDH ở vị trí chức năng tối ưu khi răng ở LMTĐ (LMTĐ trùng TQTT)
+- Răng sau chạm khi ra trước
+- Có tiếp xúc bên không làm việc
+- Khoảng tự do 8 mm
+= LMTĐ trùng TQTT.
+? Ở khớp cắn lý tưởng, khi LMTĐ:
++ Răng sau tiếp xúc đồng thời, cân bằng hai bên; răng trước tiếp xúc nhẹ
+- Răng trước tiếp xúc mạnh hơn răng sau
+- Chỉ một bên răng sau tiếp xúc
+- Không có răng nào tiếp xúc
+= Răng sau chịu lực.
+? Ở khớp cắn lý tưởng, lực nhai hướng:
++ Theo trục răng
+- Theo chiều ngang
+- Ra phía má
+- Vào lưỡi
+= Lực theo trục ít gây hại.
+? Sự bảo vệ lẫn nhau giữa răng trước và răng sau nghĩa là:
++ Ở LMTĐ răng sau bảo vệ răng trước; khi vận động lệch tâm răng trước hướng dẫn, nhả khớp răng sau
+- Răng trước luôn chịu lực chính
+- Răng sau hướng dẫn khi sang bên
+- Hai nhóm răng không liên quan
+= Mutually protected occlusion.
+? Hướng dẫn răng cửa là:
++ Khi ra trước, răng cửa tiếp xúc, răng sau nhả khớp
+- Khi sang bên, răng nanh tiếp xúc
+- Răng sau tiếp xúc khi ra trước
+- Răng cửa không chạm
+= Incisal guidance.
+? Hướng dẫn răng nanh là:
++ Khi sang bên, chỉ răng nanh bên làm việc tiếp xúc, nhả khớp mọi răng sau
+- Khi sang bên, răng nanh và răng sau cùng tiếp xúc
+- Răng nanh chạm khi ra trước
+- Răng nanh bên không làm việc chạm
+= Canine guidance.
+? Hướng dẫn răng cửa và hướng dẫn răng nanh hợp thành:
++ Hướng dẫn trước
+- Hướng dẫn lồi cầu
+- Chức năng nhóm
+- Khớp cắn thăng bằng
+= Anterior guidance.
+? Chức năng nhóm là:
++ Khi sang bên, răng nanh và răng cối nhỏ (± múi gần ngoài RCL1) bên làm việc cùng tiếp xúc
+- Chỉ răng nanh tiếp xúc
+- Tiếp xúc cả bên KLV
+- Răng cửa hướng dẫn sang bên
+= Group function.
+? Hướng dẫn răng nanh thuộc quan niệm khớp cắn:
++ Lý tưởng (trường phái hàm học)
+- Thăng bằng
+- Không sinh lý
+- Tối ưu (chức năng nhóm)
+= Canine guidance – khớp cắn lý tưởng.
+? Răng nanh thích hợp làm hướng dẫn vì:
++ Xa cơ nâng và khớp, chân dài nhất, xương nâng đỡ dày, nhiều thụ thể nha chu
+- Ngắn và gần khớp
+- Không có thụ thể
+- Chịu lực đứng tốt nhất
+= Đặc điểm răng nanh.
+? Nghiên cứu điện cơ (Williamson) cho thấy:
++ Cơ nâng giảm hoạt động khi răng sau nhả khớp
+- Cơ nâng tăng hoạt động khi nhả khớp
+- Không liên quan
+- Cơ hạ hàm tăng mạnh
+= Nhả khớp giảm hoạt động cơ.
+? Câu "răng sau chịu lực đứng, răng trước chịu lực ngang" ý nói:
++ Ở LMTĐ răng sau đỡ lực, khi trượt răng trước dẫn để răng sau tránh lực ngang
+- Răng trước chịu lực nhai chính
+- Răng sau chịu lực ngang khi sang bên
+- Hai nhóm chịu lực như nhau
+= Phân công lực.
+? Phát âm /f/, /v/ ở khớp cắn lý tưởng liên quan:
++ Bờ cắn răng cửa trên chạm đường khô – ướt môi dưới
+- Răng cửa dưới chạm môi trên
+- Lưỡi giữa hai răng cửa
+- Răng sau chạm nhau
+= Chức năng tối ưu.
+? Theo Ash, điều kiện tiên quyết của khớp cắn lý tưởng gồm:
++ Tương quan hài hòa ổn định ở TQTT và trên đoạn TQTT–KCTT, thuận lợi khi trượt, lực thuận lợi, không có yếu tố mất ổn định
+- Có tiếp xúc bên KLV
+- Răng trước chịu lực chính
+- Không có hướng dẫn trước
+= Bốn điều kiện tiên quyết.
+? Tiêu chuẩn của khớp cắn sinh lý gồm:
++ Các thành phần hài hòa, không dấu hiệu phá hủy, hàm vận động trơn tru, thẩm mỹ chấp nhận được với bệnh nhân
+- Phải là khớp cắn hạng I
+- Phải có hướng dẫn răng nanh
+- Phải LMTĐ trùng TQTT
+= Tiêu chuẩn chức năng.
+? Năm dấu hiệu ổn định khớp cắn gồm:
++ Khớp TDH lành; răng chắc; răng giữ vị trí; không mòn quá mức; cấu trúc nâng đỡ khỏe
+- Hạng I Angle; răng trắng; không sâu; lợi hồng; không hôi miệng
+- Có hướng dẫn răng nanh; LMTĐ trùng TQTT; Spee phẳng; Wilson phẳng; không trượt
+- Răng đều; không khe hở; không mòn; không trám; không mất răng
+= Năm dấu hiệu ổn định.
+? Ổn định khớp cắn phụ thuộc vào:
++ Mọi lực tác động lên răng: môi – má – lưỡi, thói quen, nha chu, cơ, khớp TDH
+- Chỉ hình thái răng
+- Chỉ màu răng
+- Chỉ tuổi
+= Cân bằng lực.
+? Thuật ngữ "khớp cắn không sinh lý" có phải là tên một bệnh không?
++ Không, chỉ nói có vấn đề và cần điều trị
+- Có, là một bệnh cụ thể
+- Là tên khác của RLTDH
+- Là tên khác của sâu răng
+= Không phải chẩn đoán bệnh.
+? Loạn năng ở khớp cắn không sinh lý thường bắt nguồn từ:
++ Cách mỗi người "sử dụng khớp cắn", thường do cận chức năng
+- Luôn từ cấu trúc bộ răng
+- Từ màu răng
+- Từ răng khôn
+= Cận chức năng là nguyên nhân thường gặp.
+? Biểu hiện loạn năng ở khớp TDH gồm:
++ Tiếng kêu, đau, giới hạn vận động, kẹt hàm, tiêu xương
+- Răng mòn
+- Lung lay răng
+- Phì đại cơ
+= Loạn năng khớp.
+? Biểu hiện loạn năng ở cơ hàm gồm:
++ Đau, mỏi hàm, co thắt, phì đại
+- Tiếng kêu khớp
+- Mòn răng
+- Răng di lệch
+= Loạn năng cơ.
+? Khớp cắn thăng bằng là:
++ Tiếp xúc đều, đồng thời ở mọi mặt chức năng trong mọi vận động trượt, cả bên LV và KLV
+- Chỉ răng nanh tiếp xúc khi sang bên
+- Răng sau nhả khớp khi ra trước
+- Không có tiếp xúc lệch tâm
+= Balanced occlusion.
+? Khớp cắn thăng bằng có giá trị nhất trong:
++ Phục hình toàn hàm (hàm giả không bập bênh, lật)
+- Răng thật người trẻ
+- Chỉnh nha trẻ em
+- Răng sữa
+= Ổn định hàm giả.
+? Theo Schuyler, tiếp xúc bên không làm việc trên răng thật:
++ Không có lợi, có thể gây chấn thương khớp cắn
+- Luôn có lợi
+- Bắt buộc phải có
+- Không ảnh hưởng
+= Tiếp xúc KLV bất lợi trên răng thật.
+? Công thức bộ năm Hanau (Thielemann) gồm tầng trên:
++ Độ dốc lồi cầu × độ dốc răng cửa
+- Độ cao múi × độ cong Spee
+- Độ nghiêng mặt phẳng cắn × độ cao múi
+- Góc Bennett × độ dốc răng cửa
+= Tầng trên: lồi cầu, răng cửa.
+? Công thức bộ năm Hanau gồm tầng dưới:
++ Độ nghiêng mặt phẳng cắn × độ cong Spee × độ cao múi
+- Độ dốc lồi cầu × độ dốc răng cửa
+- Góc Bennett × độ há
+- Độ cắn phủ × cắn chìa
+= Tầng dưới ba yếu tố.
+? Cách đọc công thức Thielemann:
++ Hai yếu tố cùng tầng thay đổi ngược chiều, khác tầng thay đổi cùng chiều để giữ thăng bằng
+- Là phép toán chính xác
+- Mọi yếu tố thay đổi cùng chiều
+- Không có quy luật
+= Không phải phép toán.
+? Theo công thức Thielemann, khi độ dốc lồi cầu tăng, để giữ thăng bằng có thể:
++ Giảm độ dốc răng cửa hoặc tăng độ cao múi
+- Tăng độ dốc răng cửa
+- Giảm độ cao múi
+- Giảm độ cong Spee
+= Cùng tầng ngược chiều, khác tầng cùng chiều.
+? Khớp cắn trung tâm (KCTT) – lồng múi tối đa là vị trí:
++ Tương quan răng – răng, tiếp xúc nhiều nhất, đóng khít nhất, ổn định cơ học cao nhất
+- Tương quan hàm – sọ không phụ thuộc răng
+- Hàm treo lỏng
+- Đối đầu răng cửa
+= KCTT là tương quan răng – răng.
+? Ở KCTT, kích thước dọc:
++ Nhỏ nhất
+- Lớn nhất
+- Bằng tư thế nghỉ
+- Không xác định
+= Mọi dịch chuyển khỏi KCTT cần cơ nâng duỗi ra.
+? KCTT có đặc điểm:
++ Thay đổi suốt đời (sâu, mòn, mất răng, điều trị)
+- Không bao giờ thay đổi
+- Chỉ có ở trẻ em
+- Không phụ thuộc răng
+= KCTT thay đổi.
+? Điểm chịu (chặn) ở KCTT là tiếp xúc giữa:
++ Múi chịu và trũng, gờ bên răng đối diện
+- Múi hướng dẫn và múi hướng dẫn
+- Răng cửa và răng nanh
+- Mặt ngoài răng trên và mặt ngoài răng dưới
+= Stops.
+? Múi chịu nhóm 1 là:
++ Múi ngoài răng cối nhỏ và cối lớn dưới
+- Múi trong răng cối trên
+- Bờ cắn răng cửa dưới
+- Múi ngoài răng cối trên
+= Nhóm 1 hàm dưới.
+? Múi chịu nhóm 2 là:
++ Bờ cắn răng cửa và đỉnh răng nanh dưới
+- Múi ngoài răng sau dưới
+- Múi trong răng sau trên
+- Múi ngoài răng sau trên
+= Nhóm 2 răng trước dưới.
+? Múi chịu nhóm 3 là:
++ Múi trong răng cối nhỏ và cối lớn trên
+- Múi ngoài răng cối trên
+- Múi trong răng cối dưới
+- Bờ cắn răng cửa trên
+= Nhóm 3 hàm trên.
+? Múi hướng dẫn (không chịu) gồm:
++ Múi ngoài răng sau trên và múi trong răng sau dưới
+- Múi trong răng sau trên và múi ngoài răng sau dưới
+- Bờ cắn răng cửa dưới
+- Đỉnh răng nanh dưới
+= Múi hướng dẫn.
+? Một lớp xi măng mão răng khoảng bao nhiêu đã có thể làm mão "cao" với nhiều người?
++ Khoảng 20 µm
+- Khoảng 2 mm
+- Khoảng 1 cm
+- Khoảng 0,5 mm
+= Hệ thống nhai rất nhạy.
+? Khi mài chỉnh, vùng không được xâm phạm là:
++ Điểm chịu ở KCTT
+- Sườn nghiêng múi hướng dẫn
+- Mặt ngoài răng
+- Rãnh phụ
+= Tôn trọng điểm chịu.
+? Tương quan trung tâm là tương quan:
++ Hàm – sọ, không phụ thuộc răng, hàm dưới cân xứng qua đường giữa
+- Răng – răng
+- Lưỡi – răng
+- Môi – răng
+= TQTT.
+? Ở TQTT, hàm thực hiện được:
++ Vận động bản lề quanh trục bản lề
+- Sang bên đơn thuần
+- Ra trước tối đa
+- Trượt tự do
+= Trục bản lề.
+? Trục bản lề thật là:
++ Trục xác định chính xác bằng dụng cụ ghi trục
+- Trục ước lượng theo giá trị trung bình
+- Trục qua hai lỗ cằm
+- Trục qua hai góc hàm
+= Trục bản lề thật vs tự ý.
+? Người có kinh nghiệm tìm TQTT với sai số khoảng:
++ 0,5 mm
+- 5 mm
+- 2 cm
+- 0 mm tuyệt đối
+= Sai số ~0,5 mm.
+? Ở TQTT, hàm có thể sang bên đơn thuần không?
++ Không
+- Có, dễ dàng
+- Chỉ sang trái
+- Chỉ khi há lớn
+= Không thể sang bên đơn thuần ở TQTT.
+? TQTT được chọn để xác lập KCTT cho:
++ Người mất răng toàn bộ và khi cần KCTT mới
+- Người có khớp cắn sinh lý
+- Trẻ em bộ răng sữa
+- Không ai
+= Ứng dụng TQTT.
+? Sự trượt trung tâm bình thường phải:
++ Thẳng trên mặt phẳng dọc giữa
+- Lệch sang bên
+- Ra sau
+- Dài hơn 5 mm
+= Trượt lệch ngang là bất thường.
+? Trung tâm dài (long centric) là:
++ Vùng ăn khớp phẳng cho phép hàm đóng ở TQTT hoặc LMTĐ cùng kích thước dọc
+- Khoảng cách há tối đa
+- Đường cong Spee dài
+- Răng cửa dài
+= Freedom in centric.
+? Trường ăn khớp tự do đạt được nhờ:
++ Mài chỉnh hoặc phục hồi
+- Bộ răng tự nhiên có sẵn
+- Chỉnh nha bắt buộc
+- Nhổ răng
+= Bộ răng tự nhiên không có sẵn.
+? Ba sự hướng dẫn trên lâm sàng là:
++ Hướng dẫn răng nanh, răng cửa, lồi cầu
+- Hướng dẫn môi, má, lưỡi
+- Hướng dẫn trục, bản lề, Bennett
+- Hướng dẫn cơ, dây chằng, đĩa
+= Ba hướng dẫn.
+? Kích thước dọc (KTD) là:
++ Chiều cao tầng dưới mặt, đo từ một điểm hàm trên đến một điểm hàm dưới
+- Chiều rộng cung răng
+- Độ cắn chìa
+- Khoảng cách hai lồi cầu
+= Vertical dimension.
+? Nguyên tắc điều trị liên quan kích thước dọc là:
++ Duy trì KTD
+- Luôn tăng KTD
+- Luôn giảm KTD
+- Không cần quan tâm
+= Duy trì KTD.
+? Tư thế nghỉ lâm sàng: hàm treo dưới LMTĐ khoảng:
++ 2–4 mm
+- 8–10 mm
+- 0,5 mm
+- 15 mm
+= Duy trì bởi phản xạ căng cơ.
+? Khoảng tự do (freeway space) bằng:
++ KTD nghỉ − KTD cắn khớp, khoảng 2–4 mm
+- KTD cắn khớp − KTD nghỉ
+- Há tối đa − nghỉ
+- Cắn chìa + cắn phủ
+= Căn cứ phục hình toàn hàm.
+? Hoạt động điện cơ thấp nhất khi hàm ở:
++ Khoảng 8 mm dưới, 3 mm trước LMTĐ
+- Đúng tư thế nghỉ lâm sàng
+- LMTĐ
+- Há tối đa
+= Không trùng tư thế nghỉ lâm sàng.
+? Khi đầu ngửa, hàm đóng:
++ Lùi ra sau hơn
+- Ra trước hơn
+- Không thay đổi
+- Sang bên
+= Tư thế đầu ảnh hưởng đường đóng.
+? Đóng quá mức (overclosure) do mất răng sau làm lồi cầu:
++ Lùi ra sau – lên trên, quá tải khớp
+- Ra trước – xuống dưới
+- Không thay đổi
+- Sang bên
+= Mất nâng đỡ răng sau.
+@vd
+? Bệnh nhân có khớp cắn hạng II nhẹ, không đau, nhai tốt, răng ổn định. Phân loại theo quan niệm khớp cắn:
++ Khớp cắn sinh lý, không cần điều trị khớp cắn
+- Khớp cắn không sinh lý
+- Khớp cắn lý tưởng
+- Khớp cắn thăng bằng
+= Malocclusion có chức năng tốt.
+? Bệnh nhân khớp cắn hạng I đẹp nhưng đau khớp, mỏi cơ, răng mòn nhiều. Phân loại:
++ Khớp cắn không sinh lý
+- Khớp cắn sinh lý
+- Khớp cắn lý tưởng
+- Khớp cắn thăng bằng
+= Có loạn năng.
+? Khi làm phục hình toàn hàm răng thật (mão cầu toàn hàm), bác sĩ thiết kế hướng dẫn răng nanh, răng sau nhả khớp khi sang bên. Bác sĩ đang hướng tới:
++ Khớp cắn lý tưởng – bảo vệ lẫn nhau
+- Khớp cắn thăng bằng
+- Khớp cắn không sinh lý
+- Chức năng nhóm bắt buộc
+= Mục tiêu khi phục hồi lớn.
+? Bệnh nhân lớn tuổi, răng nanh mòn, khi sang bên răng nanh và răng cối nhỏ cùng tiếp xúc, không triệu chứng. Nhận định:
++ Chức năng nhóm, chấp nhận được
+- Bệnh lý cần mài
+- Bắt buộc chuyển về hướng dẫn răng nanh
+- Khớp cắn thăng bằng
+= Chức năng nhóm là khớp cắn tối ưu.
+? Làm hàm giả toàn bộ, bác sĩ tạo tiếp xúc ở cả bên làm việc và bên không làm việc khi sang bên. Mục đích:
++ Khớp cắn thăng bằng, hàm giả không bập bênh, không lật
+- Bảo vệ lẫn nhau
+- Tạo hướng dẫn răng nanh
+- Tăng thẩm mỹ
+= Thăng bằng cho hàm giả.
+? Một bác sĩ mài răng thật để có tiếp xúc bên không làm việc "cho giống hàm giả". Nhận xét:
++ Sai, tiếp xúc KLV trên răng thật bất lợi, có thể gây chấn thương khớp cắn
+- Đúng, nên áp dụng cho mọi người
+- Cần cho mọi người trẻ
+- Không ảnh hưởng
+= Schuyler.
+? Khi gắn mão răng, bệnh nhân than cộm dù bác sĩ đã kiểm tra trước khi gắn. Giải thích:
++ Lớp xi măng (~20 µm) đủ làm mão cao với hệ thống nhai nhạy cảm
+- Do bệnh nhân tưởng tượng
+- Do răng đối diện mọc
+- Do mão bị mòn
+= Kiểm tra lại sau gắn.
+? Khi mài chỉnh, bác sĩ mài đỉnh múi trong răng cối trên vốn là điểm chịu ở KCTT. Hậu quả:
++ Mất điểm chặn, giảm ổn định, có thể giảm kích thước dọc
+- Tăng ổn định
+- Không ảnh hưởng
+- Tăng kích thước dọc
+= Không xâm phạm điểm chịu.
+? Làm mão răng cối, kỹ thuật viên đặt múi chịu tựa trên một sườn nghiêng duy nhất. Nguy cơ:
++ Tạo lực ngang, đẩy răng di chuyển, mất ổn định
+- Tăng ổn định
+- Lực theo trục
+- Không nguy cơ
+= Múi chịu cần tiếp xúc ổn định.
+? Bệnh nhân có trượt trung tâm 1 mm nhưng lệch ngang 1 mm sang trái, có tiếng kêu khớp. Nhận định:
++ Trượt lệch ngang là bất thường, khớp thích nghi kém
+- Bình thường
+- Có lợi
+- Không liên quan khớp
+= Khớp TDH kém thích nghi với lệch ngang.
+? Bệnh nhân mất toàn bộ răng, bác sĩ cần xác định KCTT mới. Dựa vào:
++ Tương quan trung tâm
+- Lồng múi tối đa cũ
+- Vị trí đối đầu
+- Vị trí bệnh nhân tự cắn
+= TQTT là tham chiếu.
+? Bệnh nhân bị mòn răng nặng toàn hàm cần phục hồi toàn bộ. KCTT mới nên thiết lập ở:
++ TQTT (hoặc phù hợp TQTT)
+- LMTĐ hiện tại đã mòn
+- Vị trí ra trước
+- Vị trí sang bên
+= KCTT mới dựa TQTT.
+? Làm hàm giả toàn bộ, đo KTD nghỉ 70 mm. KTD cắn khớp nên khoảng:
++ 66–68 mm
+- 70 mm
+- 75 mm
+- 60 mm
+= Trừ khoảng tự do 2–4 mm.
+? Phục hình răng sau quá cao (mất khoảng tự do). Hậu quả lâu dài:
++ Chấn thương khớp, đau loạn năng, lún răng sau đối diện, trồi răng trước
+- Không ảnh hưởng
+- Răng sau mọc dài thêm
+- Tăng thẩm mỹ bền vững
+= KTD quá cao có hại.
+? Bệnh nhân mất răng sau lâu, răng cửa trên chìa ra, thưa. Nguyên nhân theo cắn khớp:
++ Đóng quá mức do mất nâng đỡ răng sau, răng trước dưới đẩy răng trên
+- Do thói quen mút ngón
+- Do răng khôn
+- Do nuốt người lớn
+= Overclosure.
+? Khi ghi tương quan hai hàm, bác sĩ cho bệnh nhân ngồi thẳng đầu. Lý do:
++ Tư thế đầu ảnh hưởng đường đóng hàm và vị trí nghỉ
+- Để bệnh nhân thoải mái
+- Không có lý do
+- Để dễ nhìn
+= Đầu ngửa/cúi thay đổi đường đóng.
+? Bệnh nhân có tiếp xúc bên KLV mạnh, răng cối đó lung lay. Theo quan niệm khớp cắn:
++ Đây là dấu hiệu khớp cắn không sinh lý tại răng đó
+- Khớp cắn sinh lý
+- Khớp cắn thăng bằng lý tưởng
+- Không liên quan
+= Tiếp xúc KLV gây chấn thương.
+? Bệnh nhân có răng nanh lung lay do nha chu, bác sĩ chọn chức năng nhóm khi phục hình. Lý do:
++ Phân tán lực sang bên cho nhiều răng, giảm tải răng nanh yếu
+- Hướng dẫn răng nanh luôn sai
+- Để có tiếp xúc KLV
+- Để tăng lực lên răng nanh
+= Chức năng nhóm khi răng nanh yếu.
+? Khi đánh giá ổn định khớp cắn, bác sĩ thấy răng 16 trồi, 37 nghiêng gần sau mất 36. Dấu hiệu ổn định nào bị vi phạm?
++ Răng giữ vị trí hiện tại
+- Khớp TDH lành
+- Không mòn quá mức
+- Răng cứng chắc
+= Răng di chuyển = mất ổn định.
+? Bệnh nhân lưỡi to, đẩy răng trước ra. Yếu tố duy trì ổn định nào bị ảnh hưởng?
++ Cân bằng lực môi – má – lưỡi
+- Tình trạng khớp
+- Màu răng
+- Tuổi
+= Lực mô mềm.
+? Bác sĩ dùng giá khớp và chỉnh độ dốc lồi cầu lớn hơn; để giữ thăng bằng hàm giả, nên:
++ Tăng độ cao múi răng giả hoặc giảm độ dốc răng cửa
+- Giảm độ cao múi
+- Tăng độ dốc răng cửa
+- Giảm độ cong Spee
+= Công thức Thielemann.
+? Khi lên răng hàm giả, tăng độ cong Spee tương đương với:
++ Tăng yếu tố tầng dưới, cần tăng yếu tố tầng trên tương ứng để thăng bằng
+- Giảm thăng bằng không bù được
+- Không ảnh hưởng
+- Giảm độ cao múi bắt buộc
+= Khác tầng thay đổi cùng chiều.
+? Bệnh nhân há ngậm nhiều lần đều về cùng một vị trí lồng múi. Đánh giá:
++ LMTĐ ổn định
+- LMTĐ không ổn định
+- Có trượt ngang
+- Có tiếp xúc KLV
+= Ổn định khi lặp lại cùng vị trí.
+? Bệnh nhân siết răng, mòn răng nhiều nhưng không đau. Theo 5 dấu hiệu ổn định:
++ Vi phạm dấu hiệu "không mòn quá mức" – cần theo dõi, bảo vệ
+- Hoàn toàn ổn định
+- Khớp cắn lý tưởng
+- Không liên quan
+= Mòn quá mức là dấu hiệu mất ổn định.
+? Bệnh nhân không có hướng dẫn răng cửa do cắn hở, khi ra trước răng sau chạm. Nhận định:
++ Không đạt bảo vệ lẫn nhau; cần đánh giá chức năng trước khi quyết định điều trị
+- Khớp cắn lý tưởng
+- Bắt buộc mài răng sau
+- Không liên quan
+= Đánh giá chức năng.
+? Khi phát âm "f", bờ cắn răng cửa trên giả chạm sâu vào môi dưới. Nhận định:
++ Răng cửa quá dài hoặc quá ra ngoài, cần điều chỉnh
+- Bình thường
+- Kích thước dọc quá thấp
+- Do lưỡi
+= Đường khô – ướt.
+? Bệnh nhân có KCTT ổn định, trượt trung tâm 0,5 mm thẳng. Làm một mão răng đơn lẻ, nên xây dựng tiếp xúc ở:
++ LMTĐ hiện tại của bệnh nhân
+- TQTT bằng cách thay đổi toàn hàm
+- Vị trí đối đầu
+- Vị trí sang bên
+= Phục hồi đơn lẻ theo LMTĐ sẵn có.
+? Bệnh nhân hàm giả cũ mòn, khoảng tự do 8 mm, mặt "già". Xử trí:
++ Làm hàm mới, phục hồi KTD với khoảng tự do 2–4 mm
+- Giữ nguyên
+- Giảm thêm KTD
+- Chỉ đánh bóng
+= Phục hồi kích thước dọc.
+? Bác sĩ tìm TQTT nhưng bệnh nhân đang co thắt cơ chân bướm ngoài. Kết quả:
++ Không thể tìm được TQTT chính xác
+- Dễ tìm hơn
+- Tìm được bình thường
+- Không liên quan cơ
+= Cần cơ thư giãn.
+? Trong sơ đồ múi chịu, tiếp xúc giữa bờ cắn răng cửa dưới và mặt trong răng cửa trên thuộc nhóm:
++ Múi chịu nhóm 2
+- Nhóm 1
+- Nhóm 3
+- Múi hướng dẫn
+= Nhóm 2.
+? Khi mài chỉnh, bác sĩ cần giữ lại điểm chịu trên múi ngoài răng cối dưới. Đây là múi chịu nhóm:
++ 1
+- 2
+- 3
+- Không phải múi chịu
+= Nhóm 1.
+? Một bệnh nhân bị chấn thương khớp cắn ở răng cối do tiếp xúc bên KLV khi nhai. Biện pháp hợp lý:
++ Loại bỏ tiếp xúc KLV, tạo hướng dẫn phía trước
+- Tăng tiếp xúc KLV
+- Nhổ răng ngay
+- Bỏ qua
+= Răng thật không nên có tiếp xúc KLV.
+@nc
+? Phân tích vì sao khớp cắn lý tưởng không nên áp đặt cho người có khớp cắn sinh lý:
++ Họ đang thích nghi tốt; can thiệp không hoàn nguyên có thể phá vỡ cân bằng, chi phí và rủi ro không cần thiết
+- Vì khớp cắn lý tưởng là sai
+- Vì không thể đạt được
+- Vì bệnh nhân không muốn
+= Tôn trọng thích nghi.
+? So sánh hướng dẫn răng nanh và chức năng nhóm về phân bố lực và hoạt động cơ:
++ Răng nanh: một răng nhận lực, cơ nâng giảm hoạt động nhiều; nhóm: lực chia nhiều răng, phù hợp khi răng nanh yếu hay mòn
+- Chức năng nhóm luôn tốt hơn
+- Răng nanh luôn tốt hơn
+- Không khác nhau
+= Chọn theo tình trạng răng.
+? Vì sao khớp TDH thích nghi kém với trượt trung tâm lệch ngang so với trượt ra trước?
++ Lệch ngang làm một lồi cầu bị đẩy ra sau – ngoài, căng dây chằng và mô sau đĩa không đối xứng
+- Vì trượt ra trước gây đau nhiều hơn
+- Vì khớp không có dây chằng ngang
+- Không có khác biệt
+= Cơ sở tiêu chuẩn trượt thẳng.
+? Phân tích vì sao TQTT có giá trị tham chiếu hơn KCTT khi phục hồi toàn hàm:
++ TQTT lặp lại được, không phụ thuộc răng; KCTT thay đổi theo răng và có thể đã sai do mòn, mất răng
+- KCTT luôn chính xác hơn
+- TQTT thay đổi theo răng
+- Hai vị trí như nhau
+= Chọn tham chiếu ổn định.
+? Vì sao hàm giả toàn bộ cần khớp cắn thăng bằng còn răng thật thì không?
++ Hàm giả tựa niêm mạc, lực lệch một bên làm bật hàm; răng thật có nha chu và phản xạ, tiếp xúc KLV gây hại
+- Vì hàm giả không có lực
+- Vì răng thật không vận động
+- Không có khác biệt
+= Nhu cầu cơ học khác nhau.
+? Phân tích hệ quả của việc tăng KTD quá mức khi phục hình toàn hàm:
++ Mất khoảng tự do, cơ căng liên tục, răng chạm khi nói, đau, tiêu xương sống hàm (với hàm giả)
+- Tăng thẩm mỹ không hậu quả
+- Giảm tải khớp
+- Không ảnh hưởng
+= KTD phải phù hợp sinh lý.
+? Vì sao điểm chịu không được xâm phạm khi mài chỉnh, kể cả khi muốn loại cản trở?
++ Điểm chịu duy trì KTD và ổn định LMTĐ; mất điểm chịu gây răng trồi/lún, mất ổn định
+- Vì điểm chịu không liên quan
+- Vì mài điểm chịu làm răng trắng
+- Không có lý do
+= Nguyên tắc mài chỉnh.
+? Hoạt động điện cơ thấp nhất ở vị trí khác tư thế nghỉ lâm sàng có ý nghĩa gì?
++ Tư thế nghỉ lâm sàng vẫn có trương lực cơ (phản xạ căng cơ); vị trí "thư giãn nhất" thấp và trước hơn
+- Tư thế nghỉ là cơ hoàn toàn nghỉ
+- Không ý nghĩa
+- Điện cơ sai
+= Tư thế nghỉ là cân bằng động.
+? Phân tích tại sao mất răng sau làm lồi cầu lùi sau – lên trên:
++ Mất điểm chặn phía sau, cơ nâng đóng hàm quá mức, hàm xoay lên, lồi cầu đè lên mô sau đĩa
+- Vì răng trước mọc dài
+- Vì cơ hạ hàm co
+- Không có thay đổi
+= Overclosure tải khớp.
+? Vì sao người có hướng dẫn trước tốt ít bị mòn răng sau do nghiến?
++ Hướng dẫn trước nhả khớp răng sau khi lệch tâm và giảm hoạt động cơ nâng
+- Vì không nghiến
+- Vì răng sau cứng hơn
+- Không liên quan
+= Bảo vệ lẫn nhau.
+? Phân tích ứng dụng công thức Thielemann khi bệnh nhân có độ dốc răng cửa nhỏ (cắn phủ ít):
++ Để có thăng bằng, cần giảm yếu tố tầng dưới hoặc chấp nhận lồi cầu dốc; với răng thật cần cẩn trọng vì răng sau dễ chạm khi ra trước
+- Không ảnh hưởng
+- Tăng mọi yếu tố
+- Công thức là phép tính chính xác
+= Hiểu nguyên tắc tầng.
+? Vì sao khám khớp cắn phải đánh giá cả 5 dấu hiệu ổn định thay vì chỉ phân loại Angle?
++ Ổn định là khái niệm chức năng – sinh học; Angle chỉ mô tả hình thái tĩnh
+- Angle đủ để đánh giá
+- 5 dấu hiệu chỉ dùng cho trẻ em
+- Không cần đánh giá
+= Hình thái ≠ chức năng.
+? Một bệnh nhân có LMTĐ trùng TQTT, hướng dẫn răng nanh, nhưng siết răng nặng, đau cơ. Phân tích:
++ Khớp cắn hình thái lý tưởng vẫn có thể không sinh lý do cách sử dụng (cận chức năng)
+- Không thể đau khi khớp cắn lý tưởng
+- Cần mài để thành thăng bằng
+- Bệnh nhân giả vờ
+= Cận chức năng gây loạn năng.
+? Vì sao trung tâm dài có thể có lợi ở một số bệnh nhân?
++ Cho phép hàm đóng thoải mái giữa TQTT và LMTĐ ở cùng KTD, giảm cản trở khi tư thế đầu và cơ thay đổi
+- Làm răng cao hơn
+- Tăng trượt ngang
+- Không có lợi
+= Freedom in centric.
+? Phân tích vì sao răng nanh có nhiều thụ thể nha chu lại phù hợp làm hướng dẫn:
++ Phản hồi nhạy giúp giảm hoạt động cơ khi chạm, bảo vệ răng và khớp khỏi lực ngang lớn
+- Vì thụ thể làm răng cứng hơn
+- Vì răng nanh không cảm giác
+- Không liên quan
+= Cơ chế phản xạ bảo vệ.
+? Khi làm phục hình cho bệnh nhân có khớp cắn sinh lý nhưng không lý tưởng, nguyên tắc chung là:
++ Phục hồi phù hợp khớp cắn hiện tại (bảo tồn), không tạo cản trở mới
+- Bắt buộc chuyển sang khớp cắn lý tưởng
+- Thăng bằng hai bên
+- Tăng KTD
+= Nguyên tắc bảo tồn.
+? Vì sao định nghĩa "khớp cắn sinh lý" chấp nhận malocclusion?
++ Không có liên hệ trực tiếp giữa hình thái và chức năng; khả năng thích nghi cho phép chức năng tốt dù sai hình thái
+- Vì malocclusion luôn tốt
+- Vì không có tiêu chuẩn
+- Vì bác sĩ không biết
+= Chức năng quan trọng hơn hình thái.
+? Phân tích vì sao TQTT "không thể tìm được khi cơ co cứng hoặc cấu trúc khớp thay đổi":
++ TQTT phụ thuộc vị trí lồi cầu – đĩa ổn định; cơ co cứng kéo lồi cầu lệch, khớp biến dạng làm vị trí không ổn định
+- Vì TQTT do răng quyết định
+- Vì cơ không liên quan
+- Không đúng
+= Điều kiện ghi TQTT.
+? Một bệnh nhân bị mất KTD do mòn răng, bác sĩ muốn tăng KTD 3 mm bằng phục hình. Điều cần đánh giá trước:
++ Khoảng tự do hiện có, tình trạng khớp – cơ, khả năng thích nghi; thử bằng máng/phục hình tạm
+- Không cần đánh giá
+- Tăng càng nhiều càng tốt
+- Chỉ đánh giá thẩm mỹ
+= Thay đổi KTD cần thận trọng.
+? Phân tích ý nghĩa của nhận định "khớp cắn không sinh lý thường do cách sử dụng khớp cắn":
++ Điều trị nên nhắm vào yếu tố hành vi, cận chức năng, stress chứ không chỉ sửa hình thái răng
+- Chỉ cần mài răng
+- Chỉ cần nhổ răng
+- Không cần điều trị
+= Tiếp cận đa yếu tố.
+@vd
+? Bệnh nhân làm cầu răng sau, khi sang bên phải cầu ở bên trái chạm mạnh, răng nanh phải không chạm. Nhận định:
++ Cản trở bên không làm việc trên cầu, cần điều chỉnh
+- Chức năng nhóm tốt
+- Hướng dẫn răng nanh lý tưởng
+- Khớp cắn thăng bằng cần giữ
+= Tiếp xúc KLV bất lợi.
+? Bệnh nhân há rồi đóng về LMTĐ nhiều lần, mỗi lần về một vị trí khác. Theo quan niệm:
++ LMTĐ không ổn định, cần tìm tiếp xúc sớm/cản trở
+- Bình thường
+- Khớp cắn lý tưởng
+- Khớp cắn thăng bằng
+= Ổn định nghĩa là lặp lại cùng vị trí.
+? Khi bệnh nhân nói "s", răng giả chạm, hàm giả lỏng và đau. Cần điều chỉnh:
++ Giảm kích thước dọc cắn khớp
+- Tăng kích thước dọc
+- Làm răng cửa dài hơn
+- Không cần
+= KTD quá cao.
+? Sau làm phục hình cho bệnh nhân, cơ thái dương đau, LMTĐ mới cách TQTT lệch ngang. Xử trí hợp lý:
++ Điều chỉnh phục hình để LMTĐ hài hòa TQTT, loại trượt ngang
+- Giữ nguyên chờ thích nghi
+- Tăng KTD
+- Mài răng đối diện ngẫu nhiên
+= Trượt ngang có hại.
+@nc
+? Phân tích vì sao trong bộ răng tự nhiên, tiếp xúc bên KLV "có thể có hoặc không" nhưng ở bệnh nhân loạn năng nên loại bỏ:
++ Ở người thích nghi tốt có thể vô hại; ở người loạn năng, nó là kích thích bất lợi lên cơ – khớp
+- Luôn phải loại bỏ ở mọi người
+- Luôn phải tạo ra
+- Không liên quan loạn năng
+= Cá thể hóa theo tình trạng.
+? Vì sao phân biệt khớp cắn trung tâm (KCTT) và tương quan trung tâm (TQTT) có ý nghĩa thực hành quan trọng?
++ KCTT là răng – răng (thay đổi), TQTT là hàm – sọ (ổn định); nhầm lẫn dẫn đến chọn sai vị trí phục hồi
+- Hai khái niệm là một
+- Không có ý nghĩa
+- Chỉ ý nghĩa lý thuyết
+= Hai tham chiếu khác bản chất.
+? Phân tích vì sao "khả năng thích nghi" là yếu tố quyết định nhu cầu điều trị hơn là hình thái:
++ Cùng hình thái, người thích nghi tốt không triệu chứng; người kém thích nghi xuất hiện loạn năng
+- Hình thái luôn quyết định
+- Thích nghi không liên quan
+- Chỉ tuổi quyết định
+= Đánh giá theo đáp ứng cá thể.
+? Một bác sĩ cho rằng "khớp cắn thăng bằng là tốt nhất cho mọi người vì lực chia đều". Phản biện:
++ Với răng thật, tiếp xúc KLV tăng lực ngang và hoạt động cơ; thăng bằng chỉ có lợi cho hàm giả
+- Đúng hoàn toàn
+- Thăng bằng chỉ dùng cho trẻ em
+- Thăng bằng làm giảm lực ngang ở răng thật
+= Schuyler.

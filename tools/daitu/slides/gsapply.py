@@ -45,6 +45,7 @@ CSS = """/* @@GS-CSS: màu slide theo môn (đại tu) */
 .avs.dl.gs-nhi{--a-teal:#C2662D;--a-teal-d:#8F4A1F;--a-teal-s:#FBEBDD;--a-line:#F0D3BC;--a-mut:#7A6252;--a-ink:#2E2119}
 .avs.dl.gs-mat{--a-teal:#2C5FA8;--a-teal-d:#1E4378;--a-teal-s:#E3ECF8;--a-line:#C9D8EE;--a-mut:#5B6678;--a-ink:#1C2433}
 .avs.dl.gs-tmh{--a-teal:#3E7F4E;--a-teal-d:#2A5A36;--a-teal-s:#E4F2E7;--a-line:#C8E2CE;--a-mut:#5C6E60;--a-ink:#1E2B21}
+.avs.dl.gs-ckh{--a-teal:#22786A;--a-teal-d:#17544A;--a-teal-s:#E0F2EE;--a-line:#C2E1DA;--a-mut:#566D68;--a-ink:#1A2B28}
 /* @@GS-CSS-END */
 """
 for f in sys.argv[1:]:
