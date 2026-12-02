@@ -4,7 +4,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 
 ## Cách làm việc
 
-- Bản đang phát hành: **2.9.0** (1/12/2026, gộp nhánh `daitu`: đại tu toàn bộ, OSCE, BHM2, gỡ khóa). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
+- Bản đang phát hành: **2.9.1** (2/12/2026: giáo trình Nhi khoa thực hành + 76 hình giáo trình TMH; script `tools/daitu/release/release291.py`, `promo291.py`). Trước đó 2.9.0 (1/12/2026, gộp nhánh `daitu`: đại tu toàn bộ, OSCE, BHM2, gỡ khóa). Làm thẳng trên `main` khi chủ dự án muốn phát hành; nếu chủ dự án lại nói "xây dựng lại / chưa cập nhật app" thì làm trên nhánh riêng và chỉ cho xem bằng trang xem thử riêng tư (`https://claude.ai/artifact/PGmeXfG2K1LrdNytNhYgwB`).
 
 ## Bảo mật (luôn áp dụng)
 
@@ -20,7 +20,7 @@ App ôn tập cho sinh viên nha khoa (tiếng Việt). Chủ dự án viết ti
 3. **Trang Claude của app**: artifact `https://claude.ai/artifact/UegAPA9MscNfqxbB32A1nZ`, nội dung là `source/on-luyen-nha-khoa-offline.html` cộng các file đi kèm (PDF, ảnh slide…). Trang này không phục vụ `.pptx`, chặn ảnh/video tải từ trang khác, tối đa 511 file mỗi phiên bản. Chỉ cập nhật được từ nơi có công cụ đăng artifact của claude.ai. Từ 2.9.0 dựng bằng `tools/daitu/release/artpack.py` (gom ảnh `slides/*/fig` vào `figpack.json` để dưới 511 file; mỗi lần đăng ≤ 256 file, ≤ 64 MiB).
 4. **Trang giới thiệu**: repo `tunaasieunhat/tunaasieunhat.github.io`, sửa `index.html` (số phiên bản, ngày, nhật ký thay đổi, dung lượng APK) – xem `tools/v262-video/promo263.py`.
 
-Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v32).
+Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.z" và danh sách "Có gì mới" trong cả 3 file HTML, `README.md`, đổi tên bộ nhớ đệm trong `sw.js` (`onluyen-offline-gh-vNN`, hiện là v33; APK VERSION_CODE hiện là 32).
 
 ## Form chuẩn cho mọi môn mới (chủ dự án chốt 30/11/2026, luôn áp dụng)
 
@@ -52,8 +52,8 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
 
 - Môn **Bệnh học miệng – Hàm mặt 2** đã phát hành ở 2.9.0 (13 bài, 91 hình ở `slides/bhm2/fig/`, script `tools/bhm2/`).
 
-- **Nhi khoa thực hành** (chỉ giáo trình, 6 bài `nhith-bai-1…6`, sách `nhith-gt`, môn riêng ngay sau "Nhi khoa"): đã vá trên nhánh `nhi-th` (`tools/nhi-th/build.py` rồi `patch.py patch`, kiểm thử `tools/tests/tnth.js`), đã lên trang xem thử; **chờ chủ dự án "chốt"** mới phát hành (cần gộp vào `main`, sw.js v33, APK 32, ghi chú, README, trang giới thiệu, trang app).
-- **Hình minh hoạ giáo trình Tai Mũi Họng** (76 hình, `slides/tmh/fig/`, cắt từ 7 file bài giảng chủ dự án gửi 2/12; bài giảng "Nghe kém" không có bài riêng nên hình của nó đưa vào Bài 4): nhánh `tmh-fig` (tách từ `nhi-th`, nên gồm cả Nhi khoa thực hành). Script `tools/tmh-fig/` (`crop.py <thư mục PDF>` → `patch.py figs` → `daitu/gt.py html tmh-gt` + `print.js` + `gt.py book tmh-gt` → `patch.py book`), kiểm thử `tools/tests/ttmhf.js`. Chờ "chốt" cùng Nhi khoa thực hành.
+- **Nhi khoa thực hành** (chỉ giáo trình, 6 bài `nhith-bai-1…6`, sách `nhith-gt`, môn riêng ngay sau "Nhi khoa"): **đã phát hành ở 2.9.1** (`tools/nhi-th/build.py` rồi `patch.py patch`, kiểm thử `tools/tests/tnth.js`).
+- **Hình minh hoạ giáo trình Tai Mũi Họng** (76 hình, `slides/tmh/fig/`, cắt từ 7 file bài giảng chủ dự án gửi 2/12; bài giảng "Nghe kém" không có bài riêng nên hình của nó đưa vào Bài 4): **đã phát hành ở 2.9.1**. Script `tools/tmh-fig/` (`crop.py <thư mục PDF>` → `patch.py figs` → `daitu/gt.py html tmh-gt` + `print.js` + `gt.py book tmh-gt` → `patch.py book`), kiểm thử `tools/tests/ttmhf.js`.
 - App **giật lag khi cuộn** (chủ dự án báo, chưa sửa). Nghi phạm: nền phòng khám động (`#bg`, nhiều animation, `paper-drift`), bóng đổ/hiệu ứng nặng, file HTML quá lớn. Có sẵn `tools/tests/perf.js` để đo.
 
 ## Commit
