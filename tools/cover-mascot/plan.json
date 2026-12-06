@@ -1,0 +1,154 @@
+{
+ "bhm2": {
+  "file": "bhm2/cover/cover.html",
+  "at": [
+   260,
+   260,
+   0.74
+  ],
+  "props": [
+   "glasses",
+   "bandaid"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(372 250) rotate(-28)\">",
+    "<g transform=\"translate(410 250) rotate(-28)\">"
+   ],
+   [
+    "<g transform=\"translate(316 312)\"><circle r=\"16\" fill=\"#F7C6CF\"/><path d=\"M-11 0h22\" stroke-width=\"2\"/></g>",
+    ""
+   ]
+  ],
+  "eyes": "glasses"
+ },
+ "tmh": {
+  "file": "daitu/cover.py",
+  "at": [
+   24,
+   278,
+   0.74
+  ],
+  "props": [
+   "mirror"
+  ],
+  "eyes": "happy"
+ },
+ "ckh": {
+  "file": "ckh/cover/cover.html",
+  "at": [
+   221,
+   279,
+   0.74
+  ],
+  "props": [
+   "wave"
+  ],
+  "eyes": "wink"
+ },
+ "nhith": {
+  "file": "nhi-th/cover.html",
+  "at": [
+   172,
+   244,
+   0.74
+  ],
+  "props": [
+   "bow",
+   "bandaid"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(70 250)\">",
+    "<g transform=\"translate(40 250)\">"
+   ],
+   [
+    "<g transform=\"translate(232 230) rotate(-30)\">",
+    "<g transform=\"translate(272 230) rotate(-30)\">"
+   ],
+   [
+    "<g transform=\"translate(330 270)\">",
+    "<g transform=\"translate(356 290)\">"
+   ]
+  ],
+  "eyes": "kawaii"
+ },
+ "gpr": {
+  "file": "gpr/cover.html",
+  "at": [
+   377,
+   212,
+   0.7
+  ],
+  "props": [
+   "cap",
+   "glasses"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(290 324) rotate(-4)\">",
+    "<g transform=\"translate(286 336) rotate(-4)\">"
+   ],
+   [
+    "<g transform=\"translate(386 158) rotate(-8)\">",
+    "<g transform=\"translate(384 150) rotate(-8)\">"
+   ]
+  ],
+  "eyes": "glasses"
+ },
+ "shm": {
+  "file": "shm/cover.html",
+  "at": [
+   301,
+   232,
+   0.74
+  ],
+  "props": [
+   "goggles"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(420 240)\">",
+    "<g transform=\"translate(428 240)\">"
+   ]
+  ],
+  "eyes": "dots"
+ },
+ "tmhth": {
+  "file": "tmh-th/cover.html",
+  "at": [
+   410,
+   258,
+   0.74
+  ],
+  "props": [
+   "steth"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(424 196)\">",
+    "<g transform=\"translate(432 176)\">"
+   ]
+  ],
+  "eyes": "wink"
+ },
+ "dlth": {
+  "file": "dl-th/cover.html",
+  "at": [
+   205,
+   251,
+   0.74
+  ],
+  "props": [
+   "bandaid",
+   "wave"
+  ],
+  "subs": [
+   [
+    "<g transform=\"translate(58 246) rotate(-6)\">",
+    "<g transform=\"translate(40 250) rotate(-6)\">"
+   ]
+  ],
+  "eyes": "kawaii"
+ }
+}
