@@ -1,0 +1,153 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Vi nấm cạn và kỹ thuật soi tươi</title><style>@font-face{font-family:'Times New Roman';src:local('Times New Roman'),url('file:///usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf');font-weight:400;font-style:normal}@font-face{font-family:'Times New Roman';src:local('Times New Roman'),url('file:///usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf');font-weight:700;font-style:normal}@font-face{font-family:'Times New Roman';src:local('Times New Roman'),url('file:///usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf');font-weight:400;font-style:italic}@font-face{font-family:'Times New Roman';src:local('Times New Roman'),url('file:///usr/share/fonts/truetype/liberation/LiberationSerif-BoldItalic.ttf');font-weight:700;font-style:italic}@page{size:A4;margin:18mm 18mm 18mm 20mm}*{box-sizing:border-box}
+body{margin:0;font-family:'Times New Roman','Liberation Serif','DejaVu Serif',serif;font-size:12.5pt;line-height:1.36;color:#1A1A1A;-webkit-print-color-adjust:exact;print-color-adjust:exact;text-align:justify;hyphens:none}
+*{font-family:inherit}
+.no{font-size:11pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B2F86;margin:0 0 2px}
+h1{margin:0 0 14px;padding-bottom:8px;border-bottom:1.6px solid #6B2F86;font-size:20pt;line-height:1.2;color:#6B2F86;text-align:left}
+h3{font-size:14pt;color:#6B2F86;margin:16px 0 6px;break-after:avoid;text-align:left}
+h4{font-size:12.5pt;margin:11px 0 4px;color:#222;break-after:avoid;text-align:left}
+p{margin:4px 0}ul,ol{margin:3px 0 6px;padding-left:22px}li{margin:1px 0}
+.th-note{border:1px solid #CFCFCF;border-left:3.5px solid #6B2F86;background:#F7F7F5;padding:6px 10px;margin:8px 0;break-inside:avoid}
+.th-note.warn{border-left-color:#B03A2E;background:#FBF1EF}.th-note.tip{border-left-color:#C99A1E;background:#FFF9E8}
+.th-note p{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:11pt;margin:6px 0;text-align:left}th,td{border:1px solid #9A9A9A;padding:3px 6px;vertical-align:top}
+th{background:#ECECEC;font-weight:700}tr{break-inside:avoid}
+li table{margin:4px 0}
+.bk{font-size:10.5pt;line-height:1.3}.bk td,.bk th{padding:1.5px 6px}
+sub,sup{line-height:0}
+.vw-src{font-size:10.5pt;font-style:italic;color:#444;margin:2px 0 6px}
+.tocp h2{font-size:22pt;color:#6B2F86;margin:0 0 4px;text-align:left}.tocp .sj{font-size:13pt;margin:0 0 12px;color:#444}
+.tocp table{font-size:11.5pt}.tocp td.n{white-space:nowrap;font-weight:700}.tocp td.pg{text-align:right;white-space:nowrap}.tocp td.s{font-size:10.5pt;color:#333}
+.tocp h3{margin-top:18px}.tocp ol{font-size:11.5pt}.tocp .note{font-size:10.5pt;font-style:italic;color:#444;margin-top:10px}
+</style></head><body><p class="no">Bài 6</p><h1>Vi nấm cạn và kỹ thuật soi tươi</h1><h3>1. Mục tiêu thực hành</h3>
+<ul>
+<li>Nhận diện lâm sàng nấm thân, nấm bẹn, nấm bàn chân, nấm móng, nấm da đầu, Candida da – niêm mạc và lang ben.</li>
+<li>Thực hiện đúng kỹ thuật lấy bệnh phẩm và soi tươi KOH; đọc được sợi nấm, bào tử – giả sợi, hình "thịt viên – mì ống".</li>
+<li>Dùng đèn Wood đúng chỉ định.</li>
+<li>Kê đơn thuốc bôi đủ thời gian; biết chỉ định, liều thuốc kháng nấm uống cho người lớn và trẻ em.</li>
+<li>Tư vấn phòng tái phát, khử nấm đồ dùng, không bôi corticoid lên tổn thương nấm.</li>
+</ul>
+
+<h3>2. Kiến thức cần nắm</h3>
+<table>
+<tr><th>Nhóm nấm</th><th>Bệnh</th><th>Hình ảnh lâm sàng then chốt</th></tr>
+<tr><td><b>Nấm sợi</b> (Trichophyton, Microsporum, Epidermophyton)</td><td>Nấm thân, nấm bẹn, nấm bàn chân – bàn tay, nấm móng, nấm da đầu</td><td>Mảng hình vòng/đa cung, <b>bờ hoạt động</b> (đỏ, vảy, mụn nước), <b>trung tâm lành</b>, ngứa khi ra mồ hôi</td></tr>
+<tr><td><b>Candida</b></td><td>Tưa miệng, chốc mép, nấm kẽ, hăm tã, viêm quanh móng</td><td>Mảng đỏ tươi, ẩm, có <b>sẩn – mụn mủ vệ tinh</b>; niêm mạc mảng trắng cạo được</td></tr>
+<tr><td><b>Malassezia</b></td><td>Lang ben</td><td>Dát tròn trắng/hồng/nâu ở ngực, lưng, vai; vảy cám (cào nhẹ bong "vỏ bào")</td></tr>
+</table>
+<div class="th-note warn"><p><b>Nấm "ẩn danh":</b> bôi kem corticoid hoặc kem trộn lên nấm sợi làm tổn thương lan rộng, mất bờ điển hình, nổi sẩn – mụn mủ. Với mọi mảng đỏ có vảy chưa rõ nguyên nhân, <b>soi KOH trước khi bôi corticoid</b>.</p></div>
+
+<h3>3. Hỏi bệnh</h3>
+<ul>
+<li>Vị trí khởi phát, thời gian, tốc độ lan, ngứa khi nóng, ra mồ hôi.</li>
+<li>Thuốc đã bôi (kem phối hợp corticoid – kháng sinh – kháng nấm, kem trộn) và đáp ứng.</li>
+<li>Nghề nghiệp, thói quen: đi giày kín cả ngày, làm việc ẩm ướt, chơi thể thao, quần áo bó.</li>
+<li>Nguồn lây: người nhà cùng bị, vật nuôi (chó, mèo, thỏ – nấm do Microsporum viêm mạnh).</li>
+<li>Yếu tố thuận lợi Candida: đái tháo đường, béo phì, kháng sinh – corticoid gần đây, mang hàm giả, HIV, có thai.</li>
+<li>Bệnh gan, thuốc đang dùng (tương tác của itraconazol, fluconazol) trước khi định cho thuốc uống.</li>
+</ul>
+
+<h3>4. Khám</h3>
+<ul>
+<li>Mô tả tổn thương (Bài 1), chú ý <b>bờ</b>: gồ, có vảy, mụn nước → nấm sợi; đỏ tươi, sẩn vệ tinh → Candida.</li>
+<li>Khám <b>bàn chân, kẽ chân, móng</b> ở mọi người bị nấm bẹn, nấm thân (nguồn lây tại chỗ hay gặp).</li>
+<li>Nấm bẹn thường <b>không lan bìu</b>; Candida thường lan bìu.</li>
+<li>Móng: nấm sợi bắt đầu ở bờ tự do, dày, vàng đục, có bột vụn dưới móng, ít viêm quanh móng; Candida bắt đầu ở gốc móng, viêm đỏ, đau quanh móng.</li>
+<li>Da đầu (trẻ em): mảng rụng tóc có vảy, tóc gãy sát da; khối sưng mềm, mủ, đau (kerion).</li>
+<li>Miệng: mảng trắng cạo được, để lại nền đỏ rớm máu (tưa miệng); nứt góc miệng.</li>
+</ul>
+<h4>Chẩn đoán phân biệt</h4>
+<table>
+<tr><th>Bệnh</th><th>Phân biệt với nấm</th></tr>
+<tr><td>Chàm (đồng tiền)</td><td>Toàn mảng đều viêm, không lành giữa; KOH âm tính</td></tr>
+<tr><td>Vảy nến</td><td>Vảy trắng bạc dày, Brocq dương tính, khuỷu – gối – da đầu</td></tr>
+<tr><td>Vảy phấn hồng</td><td>Mảng mẹ, vảy viền trong bờ, theo nếp da; tự khỏi</td></tr>
+<tr><td>Bạch biến (với lang ben trắng)</td><td>Trắng sữa, không vảy, bờ rõ, sáng trắng dưới đèn Wood</td></tr>
+<tr><td>Erythrasma (với nấm kẽ)</td><td>Mảng nâu đỏ, mịn ở kẽ; đèn Wood đỏ san hô</td></tr>
+</table>
+
+<h3>5. Kỹ thuật soi tươi KOH (thực hành tại phòng khám)</h3>
+<ol>
+<li><b>Chuẩn bị:</b> lam kính, lá kính, dung dịch KOH 10–20% (móng, tóc dùng 20–30%), dao cùn hoặc thìa nạo, băng dính trong (lang ben), cồn 70%, kính hiển vi, găng tay.</li>
+<li><b>Sát khuẩn</b> vùng lấy bằng cồn 70%, để khô (loại vi khuẩn, kem bôi còn sót). Nên ngưng thuốc bôi kháng nấm vài ngày trước khi lấy.</li>
+<li><b>Lấy bệnh phẩm đúng chỗ:</b></li>
+</ol>
+<table>
+<tr><th>Bệnh</th><th>Lấy ở đâu</th></tr>
+<tr><td>Nấm thân, nấm bẹn</td><td>Cạo vảy ở <b>bờ hoạt động</b> (nơi nhiều sợi nấm nhất), hứng lên lam</td></tr>
+<tr><td>Nấm móng</td><td>Cắt bỏ phần móng ngoài, cạo bột vụn <b>dưới móng, sát giường móng</b>, càng gần gốc càng tốt</td></tr>
+<tr><td>Nấm tóc</td><td>Nhổ tóc gãy, cạo vảy da đầu vùng tổn thương</td></tr>
+<tr><td>Candida</td><td>Cạo mảng trắng niêm mạc hoặc vảy ở bờ, mụn mủ vệ tinh</td></tr>
+<tr><td>Lang ben</td><td>Dán băng dính trong lên tổn thương, bóc ra, dán lên lam (có thể nhỏ KOH hoặc mực xanh)</td></tr>
+</table>
+<ol start="4">
+<li><b>Nhỏ 1–2 giọt KOH</b>, đậy lá kính; để 5–10 phút (móng: 20–30 phút hoặc hơ nhẹ trên đèn cồn, không để sôi).</li>
+<li><b>Soi</b> vật kính 10× tìm, 40× xác định; hạ tụ quang, giảm sáng.</li>
+<li><b>Đọc kết quả:</b> nấm sợi – <i>sợi tơ dài, phân nhánh, có vách ngăn</i>; Candida – <i>tế bào hạt men nảy chồi kèm giả sợi</i>; lang ben – <i>cụm bào tử tròn xen sợi ngắn cong chữ S, V ("thịt viên – mì ống")</i>.</li>
+</ol>
+<div class="th-note tip"><p><b>Dễ nhầm:</b> bờ tế bào sừng chồng lên nhau ("khảm") trông giống sợi nấm nhưng không đều, không có vách, chạy theo bờ tế bào. KOH âm tính không loại trừ nấm khi lâm sàng điển hình: lấy lại mẫu hoặc nuôi cấy.</p></div>
+<ul>
+<li><b>Đèn Wood:</b> lang ben – huỳnh quang vàng ánh; nấm tóc do Microsporum – xanh lục; Trichophyton thường không phát quang.</li>
+<li><b>Nuôi cấy Sabouraud</b> (định danh loài, nhất là nấm móng, nấm tóc); men gan, chức năng thận trước khi dùng thuốc uống dài ngày.</li>
+</ul>
+
+<h3>6. Xử trí (Bộ Y tế 2023)</h3>
+<h4>6.1. Nấm sợi ở da</h4>
+<ul>
+<li><b>Khu trú:</b> thuốc bôi nhóm azol (ketoconazol, miconazol, clotrimazol), allylamin (terbinafin) hoặc ciclopirox, 1–2 lần/ngày × 2–4 tuần, <b>bôi rộng hơn bờ 2 cm và tiếp tục thêm 2 tuần sau khi hết tổn thương</b>. Mỡ salicylic hỗ trợ bong vảy (vùng da dày, lòng bàn chân).</li>
+<li><b>Lan rộng, thất bại thuốc bôi, nấm mặt – râu:</b> thuốc uống:</li>
+</ul>
+<table>
+<tr><th>Thuốc</th><th>Người lớn</th><th>Trẻ em</th></tr>
+<tr><td>Terbinafin</td><td>250 mg/ngày × 2 tuần</td><td>&gt; 4 tuổi: &lt; 25 kg 125 mg; 25–35 kg 187,5 mg; &gt; 35 kg 250 mg/ngày × 3–4 tuần</td></tr>
+<tr><td>Itraconazol</td><td>200 mg × 2 lần/ngày × 1 tuần</td><td>3–5 mg/kg/ngày × 1 tuần (tối đa 200 mg/ngày)</td></tr>
+<tr><td>Fluconazol</td><td>150–200 mg/tuần × 2–4 tuần</td><td>6 mg/kg/tuần × 2–4 tuần</td></tr>
+<tr><td>Griseofulvin</td><td>500–1000 mg/ngày × 2–4 tuần (bàn tay – chân 4–8 tuần)</td><td>15–20 mg/kg/ngày × 2–4 tuần</td></tr>
+</table>
+<p>Phụ nữ có thai: ưu tiên thuốc bôi, tránh thuốc uống.</p>
+<h4>6.2. Nấm da đầu (trẻ em)</h4>
+<ul>
+<li>Bắt buộc <b>thuốc uống</b>: terbinafin (ưu tiên với Trichophyton) theo cân nặng × 3–4 tuần; griseofulvin (ưu tiên với Microsporum) 10–20 mg/kg/ngày × 6–12 tuần, uống sau bữa ăn có chất béo.</li>
+<li>Kèm dầu gội kháng nấm (ketoconazol 2%, selen sulfid) 2–3 lần/tuần cho bệnh nhân và người nhà.</li>
+<li>Kerion: không rạch rộng; điều trị kháng nấm uống, có thể thêm corticoid ngắn ngày theo chuyên khoa.</li>
+</ul>
+<h4>6.3. Candida</h4>
+<ul>
+<li><b>Da:</b> imidazol hoặc ciclopirox bôi 2 lần/ngày × khoảng 4 tuần; giữ khô nếp kẽ. Lan rộng, kéo dài: fluconazol 150 mg/tuần × 4 tuần.</li>
+<li><b>Tưa miệng:</b> nystatin hỗn dịch 400.000–600.000 đơn vị × 4 lần/ngày × 7–14 ngày (ngậm, súc rồi nuốt); trẻ nặng: fluconazol 6 mg/kg ngày đầu, sau đó 3 mg/kg/ngày × 7–14 ngày. Ngâm, vệ sinh hàm giả hằng đêm.</li>
+<li>Kiểm soát đái tháo đường, xem lại kháng sinh, corticoid.</li>
+</ul>
+<h4>6.4. Lang ben</h4>
+<ul>
+<li>Thuốc bôi azol hoặc terbinafin 2 lần/ngày × 2–4 tuần; dầu gội ketoconazol 2% hoặc selen sulfid 2,5% thoa toàn vùng, để 5–10 phút rồi tắm, hằng ngày × 1–2 tuần.</li>
+<li>Lan rộng, tái phát (người lớn): itraconazol 200 mg/ngày × 5–7 ngày; hoặc fluconazol 300 mg/tuần × 2–3 tuần.</li>
+<li>Phòng tái phát: dầu gội kháng nấm 1–2 lần/tuần vào mùa nóng.</li>
+</ul>
+
+<h3>7. Tư vấn</h3>
+<ul>
+<li>Bôi <b>đủ thời gian</b>, thêm 2 tuần sau khi hết; ngưng sớm là tái phát.</li>
+<li><b>Không bôi kem có corticoid</b> (kể cả kem phối hợp "3 thành phần") lên nấm.</li>
+<li>Giữ khô: lau khô kẽ chân, bẹn sau tắm; mặc đồ cotton thoáng; thay vớ hằng ngày; không đi giày ẩm.</li>
+<li>Khử nấm đồ dùng: phơi nắng, giặt nước nóng (luộc 80–100 °C vài phút); không dùng chung khăn, quần áo, lược, mũ.</li>
+<li>Điều trị người nhà, vật nuôi cùng bị.</li>
+<li>Lang ben: vùng trắng cần vài tháng mới đều màu lại dù nấm đã hết.</li>
+<li>Terbinafin, itraconazol: báo ngay khi vàng da, nước tiểu sẫm, mệt nhiều; itraconazol uống ngay sau ăn.</li>
+</ul>
+
+<h3>8. Ca lâm sàng mẫu</h3>
+<div class="th-note"><p><b>Tình huống.</b> Nam 24 tuổi, bộ đội, ngứa bẹn 2 tháng, tự bôi kem "trị nấm ngứa" mua tiệm thuốc (thành phần có betamethason, clotrimazol, gentamicin) thấy đỡ rồi lan rộng hơn. Khám: mảng hồng ban hai bên bẹn lan lên mu, mặt trong đùi, bờ không rõ, nhiều sẩn – mụn mủ nhỏ; kẽ ngón chân 4–5 hai bên trợt trắng, bong vảy. Bìu bình thường.</p>
+<p><b>Chẩn đoán.</b> Nấm bẹn lan rộng, biến đổi do corticoid ("nấm ẩn danh"); nấm kẽ chân là nguồn lây tại chỗ. Soi KOH vảy ở bờ: sợi nấm phân nhánh, có vách.</p>
+<p><b>Xử trí.</b> Ngưng kem phối hợp có corticoid. Vì lan rộng, đã dùng corticoid: terbinafin 250 mg/ngày × 2 tuần (kiểm tra men gan nếu có bệnh gan) + terbinafin kem bôi bẹn và kẽ chân 1–2 lần/ngày, tiếp tục bôi thêm 2 tuần sau khi hết. Giữ khô, mặc đồ lót thoáng, thay vớ hằng ngày, phơi giày; giặt quần áo nước nóng. Hẹn khám lại sau 2–4 tuần.</p></div>
+
+<h3>9. Bảng kiểm kỹ năng</h3>
+<table class="bk">
+<tr><th style="width:8%">TT</th><th>Nội dung</th><th style="width:16%">Đạt / Chưa đạt</th></tr>
+<tr><td>1</td><td>Hỏi thuốc đã bôi (corticoid, kem phối hợp), nghề nghiệp, nguồn lây, bệnh nền</td><td></td></tr>
+<tr><td>2</td><td>Mô tả bờ tổn thương; khám bàn chân, kẽ, móng, da đầu, miệng</td><td></td></tr>
+<tr><td>3</td><td>Phân biệt nấm sợi – Candida – lang ben; loại trừ chàm, vảy nến, bạch biến</td><td></td></tr>
+<tr><td>4</td><td>Sát khuẩn, lấy bệnh phẩm đúng vị trí cho từng thể</td><td></td></tr>
+<tr><td>5</td><td>Làm tiêu bản KOH, soi và đọc đúng hình ảnh</td><td></td></tr>
+<tr><td>6</td><td>Kê thuốc bôi đủ thời gian; chỉ định đúng thuốc uống, liều theo cân nặng ở trẻ</td><td></td></tr>
+<tr><td>7</td><td>Tư vấn giữ khô, khử nấm đồ dùng, không dùng corticoid, điều trị người tiếp xúc</td><td></td></tr>
+</table>
+</body></html>

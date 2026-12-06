@@ -1,6 +1,6 @@
 # Ôn Luyện Nha Khoa
 
-Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc tóm tắt lý thuyết, xem slide bài giảng. **Version 2.9.1** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
+Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc tóm tắt lý thuyết, xem slide bài giảng. **Version 2.9.2** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
 
 | | Link |
 | --- | --- |
@@ -26,6 +26,7 @@ Phát hiện lỗi, sai đáp án hay câu hỏi có vấn đề: liên hệ tun
 - **Ôn tập lý thuyết:** 78 bài, bài nào cũng tải về được dạng PDF. Môn Mắt (bản 2.1.1) được biên soạn lại theo lối giảng giải, kèm 30 hình minh hoạ từ bài giảng (nhãn tiếng Việt, chạm để phóng to); môn Nhi khoa (bản 2.1.2) cũng được biên soạn lại, có ví dụ tính toán và phần liên hệ Răng Hàm Mặt. Từ bản 2.3, Mắt và Nhi khoa có thêm **giáo trình trọn bộ**: 1 file PDF gồm bìa, mục lục có số trang (bấm để nhảy trang) và toàn bộ các bài. Bản 2.4 biên soạn lại 15 Unit Anh văn chuyên ngành 2 (phiên âm, cấu tạo từ, ví dụ, từ dễ nhầm, đọc hiểu tình huống) và thêm giáo trình trọn bộ cho môn này. Bản 2.5.7 biên soạn lại môn **Vật liệu nha khoa** theo giáo trình *Vật liệu nha khoa ứng dụng* (21 bài, thêm Bài 12–21, có hình minh hoạ) kèm giáo trình trọn bộ 216 trang. Bản 2.7.0 thêm môn **Da Liễu** (11 bài, 77 hình, giáo trình trọn bộ 91 trang).
 - **Tự soạn câu hỏi.** Flashcard đang **tạm khóa** để làm lại (từ bản 2.7.0); 173 thẻ AVCN3 đã soạn sẵn trong dữ liệu.
 - **Bản 2.9.0 – đại tu toàn bộ (1/12/2026):** mở Ôn Luyện OSCE (1.600 trạm: BHM2 100 trạm/bài có hình sang thương, TMH 50 trạm/bài; bệnh học, sang thương, toa thuốc; Luyện tập/Thi trạm 60 giây); môn mới Bệnh học miệng – Hàm mặt 2 (13 bài); 6.880 câu hỏi chia Hiểu – Vận dụng – Vận dụng cao 50/30/20, đề thi cùng tỉ lệ; giáo trình thống nhất; flashcard mở lại (1.578 thẻ, lọc theo bài); slide cho 53 bài. Nguồn dựng ở `tools/daitu/`.
+- **Bản 2.9.2 (6/12/2026):** thêm môn **Cắn khớp học** (13 bài, giáo trình, 1.560 câu, 222 flashcard, slide; nguồn `tools/ckh/`) và 4 giáo trình: **Giải phẫu răng** (21 bài, 357 hình, `tools/gpr/`), **Sinh học miệng** (7 bài, `tools/shm/`), **Tai Mũi Họng thực hành** (10 bài, `tools/tmh-th/`), **Da Liễu thực hành** (10 bài, `tools/dl-th/`); vá app bằng `tools/gt-extra/patch.py`.
 - **Bản 2.9.1 (2/12/2026):** thêm giáo trình **Nhi khoa thực hành** (6 bài: Viêm phổi – Suy hô hấp, Tiêu chảy cấp, Lỵ, Thiếu máu thiếu sắt – Thalassemia, Xuất huyết giảm tiểu cầu, Hemophilia; 35 trang; nguồn `tools/nhi-th/`); giáo trình Tai Mũi Họng có 76 hình minh họa từ bài giảng (nguồn `tools/tmh-fig/`).
 - **Anh văn chuyên ngành 3 (từ bản 2.8.0):** 173 từ vựng nghiên cứu và chuyên khoa (bài giảng *Research in Dentistry* và các bài báo lớp đã dịch) trong 10 bài + Bài 0 · Bắt đầu từ đây; thẻ từ có loa đọc, mẹo nhớ, ví dụ, định nghĩa dịch từng cụm, đoạn trích đọc hiểu, mục sửa lỗi trong slide; Luyện từ 5 bậc; 734 câu hỏi; PDF từng bài, giáo trình trọn bộ 84 trang và bảng từ tóm tắt. Nguồn dựng ở `tools/avcn3/`.
 - **Ôn Luyện OSCE:** nút ở menu chính, **sắp ra mắt**.

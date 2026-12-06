@@ -1,0 +1,85 @@
+1|Góc cắn gần
+2|Góc cắn xa
+3|Góc đường viền gần ngoài
+4|Góc đường viền xa ngoài
+5|Góc gần ngoài
+6|Góc xa ngoài
+7|Góc gần trong
+8|Góc xa trong
+9|Chóp chân răng (cuống răng)
+10|Đỉnh múi
+11|Trục răng
+12|Cổ răng
+13|Cingulum
+14|Lõm mặt bên chân răng
+15|Lõm gần
+16|Vùng tiếp xúc
+17|Múi ngoài
+18|Múi trong
+19|Múi gần ngoài
+20|Múi gần trong
+21|Múi xa ngoài
+22|Múi xa trong
+23|Múi xa
+24|Núm Carabelli
+25|Củ gờ bên gần
+26|Trũng (hõm) lưỡi
+27|Trũng (hõm) gần trong
+28|Trũng (hõm) xa trong
+29|Trũng (hõm) tam giác gần
+30|Trũng (hõm) tam giác xa
+31|Trũng (hõm) giữa
+32|Trũng (hõm) xa
+33|Rãnh gần ngoài
+34|Rãnh xa ngoài
+35|Rãnh gờ bên gần
+36|Rãnh phụ
+37|Rãnh gần
+38|Rãnh xa
+39|Rãnh giữa
+40|Rãnh gần ngoài
+41|Rãnh xa ngoài
+42|Rãnh gần trong
+43|Rãnh xa trong
+44|Rãnh trong
+45|Rãnh ngoài
+46|Rãnh Carabelli
+47|Điểm lồi tối đa
+48|Đường cổ răng
+49|Đường thẳng đứng đi qua chóp ở mặt ngoài
+50|Đường thẳng đứng đi qua chóp ở mặt trong
+51|Thùy gần
+52|Thùy giữa
+53|Thùy xa
+54|Nụ gần
+55|Nụ giữa
+56|Nụ xa
+57|Trục dọc giữa
+58|Hố lưỡi
+59|Hố gần
+60|Hố xa
+61|Hố ngoài
+62|Hố giữa
+63|Hố Carabelli
+64|Gờ cắn
+65|Gờ bên gần
+66|Gờ bên xa
+67|Gờ múi gần
+68|Gờ múi xa
+69|Gờ ngang xa
+70|Gờ ngang
+71|Gờ ngoài
+72|Gờ trong
+73|Gờ chéo
+74|Gờ ngang trước
+74A|Gờ cổ ngoài (răng sữa)
+75|Gờ tam giác
+76|Chân ngoài
+77|Chân trong
+78|Chân gần ngoài
+79|Chân xa ngoài
+80|Chân gần
+81|Chân xa
+82|Chẽ chân răng
+83|Thân chung chân răng
+84|Củ mặt trong
