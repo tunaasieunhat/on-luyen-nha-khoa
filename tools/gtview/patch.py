@@ -3,12 +3,16 @@
 #  - Trình đọc trọn bộ: bìa + tất cả các bài nối liền, mục lục theo bài, mỗi bài có nút Slide / Luyện từ 5 bậc nếu có.
 #  - Trình đọc từng bài cũ chỉ còn dùng để xem slide bài giảng (mở từ nút Slide trong giáo trình).
 # python3 -I tools/gtview/patch.py check|patch   (sửa cả 3 file HTML; chạy lại được)
-import sys, os
+import sys, os, re
 R = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + '/../..')
 FILES = ['index.html', 'android/app/src/main/assets/www/index.html', 'source/on-luyen-nha-khoa-offline.html']
 
 CSS = r'''<style>/* @@GTV-CSS */
 #th-list{display:none!important}
+.th-body{min-width:0}
+.gtv-tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.6em 0}
+.gtv-tw>table{margin:0}
+.th-body img{max-width:100%;height:auto}
 .th-book .tb-act .btn-read{font-size:1rem;padding:.55em 1.1em}
 .tb-toc li button[data-gtv]{width:100%}
 .th-read.gtv .th-tabs,.th-read.gtv .th-foot #th-prev,.th-read.gtv .th-foot #th-next{display:none!important}
@@ -23,6 +27,11 @@ CSS = r'''<style>/* @@GTV-CSS */
 .th-toc li.gtv-t a{display:flex;gap:6px;align-items:baseline}
 .th-toc li.gtv-t a b{font-family:var(--f-mono);font-size:11px;color:var(--scrub);flex:none}
 .th-read.gtv .th-body .th-fig img{cursor:zoom-in}
+.gtv-tocbtn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:1000;display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--scrub);color:#fff;font:700 .95rem/1 var(--f-body,inherit);box-shadow:0 4px 0 var(--ink);cursor:pointer;transition:opacity .2s,transform .2s}
+.gtv-tocbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.gtv-tocbtn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.gtv-tocbtn.off{opacity:0;pointer-events:none;transform:translateY(12px)}
+@media (min-width:861px){.gtv-tocbtn{display:none}}
 /* @@GTV-CSS-END */</style>'''
 
 JS = r'''/* @@GTV-JS: mục Giáo trình – đọc trọn bộ giáo trình trong app (thay cho bài rời) */
@@ -33,7 +42,8 @@ function gtvSub(bookId) {
 function gtvIds(h, p) {
   // id trong từng bài trùng nhau (s1, s2…) → gắn tiền tố theo bài để mục lục và liên kết trong bài không nhảy nhầm
   return String(h || '').replace(/\sid="([^"]+)"/g, ` id="${p}-$1"`).replace(/\shref="#([^"]+)"/g, ` href="#${p}-$1"`)
-    .replace(/<img(?![^>]*\sloading=)/g, '<img loading="lazy" decoding="async"');
+    .replace(/<img(?![^>]*\sloading=)/g, '<img loading="lazy" decoding="async"')
+    .replace(/<table\b/g, '<div class="gtv-tw"><table').replace(/<\/table>/g, '</table></div>');  // bảng rộng cuộn ngang trong khung, không đẩy cả trang
 }
 function renderBookReader(bookId) {
   const b = THEORY.books[bookId], sub = gtvSub(bookId);
@@ -60,6 +70,26 @@ function renderBookReader(bookId) {
     + ready.map(l => `<section class="gtv-ch" id="gtv-${esc(l.id)}"><header class="gtv-chh"><span class="eyebrow">${esc(l.no || 'Bài')}</span><h2>${esc(l.title || l.no)}</h2>${chips(l)}</header>${gtvIds(l.t.html, 'g-' + l.id)}</section>`).join('')
     || '<p>Giáo trình đang được cập nhật.</p>';
   vtReader();
+  gtvTocBtn();
+}
+/* nút nổi "Mục lục": cuộn xuống quá mục lục thì hiện, bấm để quay lại mục lục */
+function gtvTocBtn() {
+  let b = document.getElementById('gtv-tocbtn');
+  if (!b) {
+    b = document.createElement('button'); b.id = 'gtv-tocbtn'; b.type = 'button'; b.className = 'gtv-tocbtn off';
+    b.setAttribute('aria-label', 'Quay lại mục lục');
+    b.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Mục lục';
+    b.addEventListener('click', () => {
+      const toc = document.getElementById('th-toc'); if (!toc) return;
+      toc.open = true; gtvScrollTo('th-toc');
+    });
+    document.body.appendChild(b);
+    let pend = false;
+    window.addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(() => { pend = false; gtvTocBtn(); }); } }, { passive: true });
+  }
+  const rd = document.getElementById('th-read'), toc = document.getElementById('th-toc');
+  const on = !!(rd && !rd.hidden && rd.classList.contains('gtv') && rd.offsetParent !== null && toc && toc.getBoundingClientRect().bottom < 0);
+  b.classList.toggle('off', !on); b.tabIndex = on ? 0 : -1;
 }
 let gtvUser = 0;
 ['touchstart', 'wheel', 'keydown'].forEach(ev => window.addEventListener(ev, () => { gtvUser = Date.now(); }, { passive: true }));
@@ -74,7 +104,7 @@ function openBook(bookId, at) {
   gtvScrollTo(at ? 'gtv-' + at : '');
 }
 function closeBook() {
-  S.th.book = null; S.th.open = null; renderTheory();
+  S.th.book = null; S.th.open = null; renderTheory(); gtvTocBtn();
   try { const el = document.getElementById('th-book'); if (el) el.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0); } catch {}
 }
 document.addEventListener('click', e => {
@@ -150,6 +180,9 @@ def apply(h):
         if b in h: continue
         if a in h: h = h.replace(a, b, 1)
         else: miss.append(a[:70])
+    # khối JS/CSS cũ: gỡ ra rồi chèn bản mới (chạy lại được khi sửa khối)
+    h = re.sub(r'/\* @@GTV-JS:.*?/\* @@GTV-JS-END \*/\n', '', h, flags=re.S)
+    h = re.sub(r'<style>/\* @@GTV-CSS \*/.*?/\* @@GTV-CSS-END \*/</style>\n?', '', h, flags=re.S)
     if '/* @@GTV-JS:' not in h:
         k = '/* @@V23-JS-END */'
         assert h.count(k) == 1

@@ -19,12 +19,20 @@ const { chromium } = require('playwright');
   await p.click('#th-book [data-gtv].btn-read'); await p.waitForTimeout(1500);
   console.log('title:', await p.innerText('#th-title'), '|', await p.innerText('#th-meta'), '| ch', await p.$$eval('.gtv-ch', a => a.length), '| toc', await p.$$eval('#th-toc-list li', a => a.length), '| img', await p.$$eval('#th-body img', a => a.length));
   await p.screenshot({ path: '/tmp/sh/g1.png' });
+  // nút nổi Mục lục
+  console.log('nút mục lục lúc đầu ẩn:', await p.evaluate(() => document.getElementById('gtv-tocbtn').classList.contains('off')));
+  await p.evaluate(() => window.scrollTo(0, 40000)); await p.waitForTimeout(500);
+  console.log('cuộn xuống → hiện:', await p.evaluate(() => !document.getElementById('gtv-tocbtn').classList.contains('off')));
+  await p.screenshot({ path: '/tmp/sh/gbtn.png' });
+  await p.click('#gtv-tocbtn'); await p.waitForTimeout(1200);
+  console.log('bấm → mục lục mở, trong màn hình:', await p.evaluate(() => { const t = document.getElementById('th-toc'), r = t.getBoundingClientRect(); return t.open && r.top > -5 && r.top < 300; }));
+  await p.screenshot({ path: '/tmp/sh/gbtn2.png' });
   // nhảy tới bài 7 từ mục lục
   await p.evaluate(() => { document.getElementById('th-toc').open = true; });
   await p.click('#th-toc-list a[data-thjump="gtv-gpr-bai-7"]'); await p.waitForTimeout(1200);
   await p.screenshot({ path: '/tmp/sh/g2.png' });
   await p.click('#th-close'); await p.waitForTimeout(800);
-  console.log('back browse:', await p.isVisible('#th-browse'));
+  console.log('back browse:', await p.isVisible('#th-browse'), '| nút ẩn:', await p.evaluate(() => document.getElementById('gtv-tocbtn').classList.contains('off')));
   // mục lục trong quyển → nhảy tới bài
   await p.evaluate(() => { document.querySelector('.tb-toc').open = true; });
   await p.click('.tb-toc [data-gtvat="gpr-bai-12"]'); await p.waitForTimeout(1200);
