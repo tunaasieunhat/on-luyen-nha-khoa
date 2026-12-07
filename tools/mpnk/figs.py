@@ -137,26 +137,6 @@ def cell(x, y, n, marks):
     if marks.get('X'): g += f'<path d="M{x - 2} {y - 2}L{x + s + 2} {y + s + 2}M{x + s + 2} {y - 2}L{x - 2} {y + s + 2}" stroke="{INK}" stroke-width="2.2"/>'
     if marks.get('ring'): g += f'<circle cx="{x + s / 2}" cy="{y + s / 2}" r="{s / 2 + 5}" fill="none" stroke="{AC}" stroke-width="2.2"/>'
     return g
-RD, BL = '#E74C3C', '#3B6FB6'
-M = {(1, 6): {'O': BL}, (2, 6): {'ring': 1}, (4, 6): {'X': 1}, (3, 6): {'O': RD, 'D': RD}, (1, 1): {'B': RD}, (4, 7): {'M': BL, 'O': BL}}
-b = ''; X0 = 40; W = 42; MID = X0 + 8 * W + 8
-for q, y_cell, y_num in [(1, 30, 104), (2, 30, 104), (4, 172, 150), (3, 172, 150)]:
-    for k in range(8):
-        t = 8 - k if q in (1, 4) else k + 1
-        x = X0 + k * W if q in (1, 4) else MID + 8 + k * W
-        mk = dict(M.get((q, t), {}))
-        if q in (1, 4) and ('M' in mk or 'D' in mk): mk['M'], mk['D'] = mk.pop('D', '#fff'), mk.pop('M', '#fff')
-        if q in (3, 4) and ('B' in mk or 'L' in mk): mk['B'], mk['L'] = mk.pop('L', '#fff'), mk.pop('B', '#fff')
-        b += cell(x + 2, y_cell, t, mk)
-        b += f'<text x="{x + 19}" y="{y_num}" text-anchor="middle" font-size="19" font-weight="700" font-style="italic" font-family="Arial, sans-serif">{t}</text>'
-b += f'<line x1="{MID}" y1="20" x2="{MID}" y2="222" stroke="{INK}" stroke-width="5"/><line x1="20" y1="122" x2="{2 * MID - 20}" y2="122" stroke="{INK}" stroke-width="5"/>'
-b += f'<text x="30" y="16" font-size="12.5" font-style="italic">phải người bệnh</text><text x="{2 * MID - 30}" y="16" font-size="12.5" font-style="italic" text-anchor="end">trái người bệnh</text>'
-b += f'<text x="{MID - 8}" y="240" font-size="12" text-anchor="end">hàm dưới</text><text x="{MID - 8}" y="14" font-size="12" text-anchor="end">hàm trên</text>'
-leg = [(RD, '■ đỏ: sâu răng (răng 1 trên phải – mặt ngoài; răng 6 dưới trái – mặt nhai, xa)'), (BL, '■ xanh: miếng trám tốt (6 trên phải – mặt nhai; 7 dưới phải – nhai, gần)'),
-       (INK, '✕: răng đã mất (6 dưới phải)'), (AC, '○: mão răng (6 trên trái)')]
-for i, (c, t) in enumerate(leg):
-    b += f'<text x="30" y="{266 + i * 20}" font-size="13" fill="{c}">{t}</text>'
-fig('chart', 760, 345, b, 'Ví dụ sơ đồ răng dạng chữ thập: mỗi răng vẽ 5 ô (ô giữa – mặt nhai; ô phía ngoài cung răng – mặt ngoài; ô phía đường ngang – mặt trong; hai bên – mặt gần (phía đường giữa) và mặt xa).')
 print('đã vẽ', sorted(os.listdir(D + '/fig')))
 
 
@@ -179,26 +159,6 @@ for i, title in enumerate(['Bước 1: kẻ đường ngang', 'Bước 2: kẻ �
             b += num(ox + 104 - k * 12.5, 88, k + 1, 12) + num(ox + 120 + k * 12.5, 88, k + 1, 12) + num(ox + 104 - k * 12.5, 114, k + 1, 12) + num(ox + 120 + k * 12.5, 114, k + 1, 12)
 fig('steps', 760, 170, b, 'Ba bước vẽ sơ đồ chữ thập. Người khám nhìn vào mặt người bệnh (BN): bên trái tờ giấy là bên phải người bệnh.')
 
-# --- 5 ô theo từng cung phần tư ---
-def cell5(x, y, lab, s=70, i=22):
-    top, bot, lef, rig, mid = lab
-    g = f'<g stroke="{INK}" stroke-width="1.4" fill="#fff">'
-    g += f'<path d="M{x} {y}L{x + s} {y}L{x + s - i} {y + i}L{x + i} {y + i}Z" fill="#E8F1F8"/><path d="M{x} {y + s}L{x + s} {y + s}L{x + s - i} {y + s - i}L{x + i} {y + s - i}Z" fill="#FCEBDD"/>'
-    g += f'<path d="M{x} {y}L{x + i} {y + i}L{x + i} {y + s - i}L{x} {y + s}Z" fill="#EAF6EC"/><path d="M{x + s} {y}L{x + s - i} {y + i}L{x + s - i} {y + s - i}L{x + s} {y + s}Z" fill="#F6EEF8"/>'
-    g += f'<rect x="{x + i}" y="{y + i}" width="{s - 2 * i}" height="{s - 2 * i}" fill="#FFF8D6"/></g>'
-    for t, tx, ty in [(top, x + s / 2, y + 15), (bot, x + s / 2, y + s - 6), (lef, x + 10, y + s / 2 + 4), (rig, x + s - 10, y + s / 2 + 4), (mid, x + s / 2, y + s / 2 + 5)]:
-        g += f'<text x="{tx}" y="{ty}" text-anchor="middle" font-size="12" font-weight="700">{t}</text>'
-    return g
-b = f'<line x1="380" y1="20" x2="380" y2="300" stroke="{INK}" stroke-width="5"/><line x1="40" y1="160" x2="720" y2="160" stroke="{INK}" stroke-width="5"/>'
-b += cell5(250, 40, ('N', 'T', 'X', 'G', 'Nh')) + num(285, 138, '6 (16)', 15)
-b += cell5(440, 40, ('N', 'T', 'G', 'X', 'Nh')) + num(475, 138, '6 (26)', 15)
-b += cell5(250, 210, ('T', 'N', 'X', 'G', 'Nh')) + num(285, 194, '6 (46)', 15)
-b += cell5(440, 210, ('T', 'N', 'G', 'X', 'Nh')) + num(475, 194, '6 (36)', 15)
-b += '<text x="40" y="60" font-size="13">N: mặt ngoài (má, môi)</text><text x="40" y="80" font-size="13">T: mặt trong (khẩu cái, lưỡi)</text>'
-b += '<text x="40" y="100" font-size="13">G: mặt gần (về phía đường giữa)</text><text x="40" y="120" font-size="13">X: mặt xa</text><text x="40" y="140" font-size="13">Nh: mặt nhai (răng trước: rìa cắn)</text>'
-b += '<text x="560" y="240" font-size="12.5">Quy tắc nhớ:</text><text x="560" y="260" font-size="12.5">• mặt gần luôn quay vào</text><text x="568" y="276" font-size="12.5">đường dọc giữa</text><text x="560" y="296" font-size="12.5">• mặt ngoài luôn quay ra</text><text x="568" y="312" font-size="12.5">xa đường ngang</text>'
-fig('quad5', 760, 320, b, 'Vị trí 5 mặt răng trên ô vẽ ở bốn cung phần tư (ví dụ răng hàm lớn thứ nhất). Mặt gần và mặt xa đổi bên giữa hai nửa sơ đồ; mặt ngoài và mặt trong đổi chỗ giữa hàm trên và hàm dưới.')
-
 # --- răng sữa ---
 b = f'<line x1="380" y1="14" x2="380" y2="150" stroke="{INK}" stroke-width="5"/><line x1="70" y1="80" x2="690" y2="80" stroke="{INK}" stroke-width="5"/>'
 L = 'ABCDE'
@@ -210,34 +170,45 @@ for t, x, y in fdi: b += f'<text x="{x}" y="{y}" text-anchor="middle" font-size=
 b += '<text x="380" y="178" text-anchor="middle" font-size="12.5">A: răng cửa giữa · B: răng cửa bên · C: răng nanh · D: răng hàm sữa I · E: răng hàm sữa II</text>'
 fig('primary', 760, 190, b, 'Sơ đồ chữ thập cho bộ răng sữa (20 răng). Một số nơi dùng số La Mã I–V thay cho A–E.')
 
-# --- ví dụ hoàn chỉnh ---
-def cellx(x, y, mk, s=34, i=10):
-    g = cell(x, y, 0, {k: v for k, v in mk.items() if k in 'BLMDO' or k in ('X', 'ring')})
-    c = x + s / 2
-    if mk.get('endo'): g += f'<line x1="{c}" y1="{y - 4}" x2="{c}" y2="{y + s + 4}" stroke="{AC}" stroke-width="3"/>'
-    if mk.get('txt'): g += f'<text x="{c}" y="{y + s / 2 + 6}" text-anchor="middle" font-size="15" font-weight="700" fill="{mk.get("tc", INK)}">{mk["txt"]}</text>'
-    if mk.get('ext'): g += f'<circle cx="{c}" cy="{y + s / 2}" r="{s / 2 + 5}" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="4 3"/>'
-    if mk.get('arr'): g += f'<path d="M{x + 4} {y + s + 9}h{s - 8}m-6 -4l6 4l-6 4" fill="none" stroke="{INK}" stroke-width="1.8"/>'
-    if mk.get('mob'): g += f'<text x="{c}" y="{y - 5}" text-anchor="middle" font-size="12" font-weight="700" fill="{RED}">{mk["mob"]}</text>'
-    return g
-RD, BL = '#E74C3C', '#3B6FB6'
-EX = {(1, 8): {'txt': 'CM'}, (1, 7): {'O': BL}, (1, 6): {'O': RD, 'M': RD}, (1, 2): {'arr': 1}, (1, 1): {'ring': 1},
-      (2, 4): {'ring': 1}, (2, 5): {'X': 1}, (2, 6): {'ring': 1}, (2, 7): {'O': RD}, (2, 8): {'txt': 'R', 'tc': RED, 'ext': 1},
-      (3, 5): {'O': BL}, (3, 6): {'endo': 1, 'ring': 1}, (3, 7): {'O': RD, 'B': RD}, (3, 8): {'txt': 'N'},
-      (4, 1): {'mob': 'II'}, (4, 2): {'mob': 'II'}, (4, 5): {'B': RD}, (4, 6): {'X': 1}, (4, 7): {'arr': 1}, (4, 8): {'txt': 'N'}}
-b = ''; X0 = 40; W = 42; MID = X0 + 8 * W + 8; pos = {}
-for q, y_cell, y_num in [(1, 34, 108), (2, 34, 108), (4, 176, 154), (3, 176, 154)]:
-    for k in range(8):
-        t = 8 - k if q in (1, 4) else k + 1
-        x = X0 + k * W if q in (1, 4) else MID + 8 + k * W
-        mk = dict(EX.get((q, t), {}))
-        if q in (1, 4) and ('M' in mk or 'D' in mk): mk['M'], mk['D'] = mk.pop('D', '#fff'), mk.pop('M', '#fff')
-        if q in (3, 4) and ('B' in mk or 'L' in mk): mk['B'], mk['L'] = mk.pop('L', '#fff'), mk.pop('B', '#fff')
-        b += cellx(x + 2, y_cell, mk); pos[(q, t)] = (x + 19, y_cell)
-        b += num(x + 19, y_num, t)
-x1, y = pos[(2, 4)]; x2, _ = pos[(2, 6)]
-b += f'<line x1="{x1}" y1="{y - 9}" x2="{x2}" y2="{y - 9}" stroke="{AC}" stroke-width="3"/><line x1="{x1}" y1="{y - 13}" x2="{x1}" y2="{y - 5}" stroke="{AC}" stroke-width="3"/><line x1="{x2}" y1="{y - 13}" x2="{x2}" y2="{y - 5}" stroke="{AC}" stroke-width="3"/>'
-b += f'<line x1="{MID}" y1="18" x2="{MID}" y2="232" stroke="{INK}" stroke-width="5"/><line x1="20" y1="126" x2="{2 * MID - 20}" y2="126" stroke="{INK}" stroke-width="5"/>'
-b += f'<text x="30" y="14" font-size="12.5" font-style="italic">phải người bệnh</text><text x="{2 * MID - 30}" y="14" font-size="12.5" font-style="italic" text-anchor="end">trái người bệnh</text>'
-fig('chartfull', 760, 245, b, 'Sơ đồ răng của người bệnh trong ví dụ mục 8, đã ghi đầy đủ ký hiệu.')
+
+# --- sơ đồ chữ thập có ký hiệu (không dùng ô 5 mặt) ---
+RD, BL = '#D63031', '#2E5FA8'
+def cross_chart(name, EX, cap, bridge=None, h=250):
+    W = 40; X0 = 50; MID = X0 + 8 * W + 10; YL = 125; pos = {}
+    b = f'<line x1="{MID}" y1="22" x2="{MID}" y2="{2 * YL - 22}" stroke="{INK}" stroke-width="5"/><line x1="24" y1="{YL}" x2="{2 * MID - 24}" y2="{YL}" stroke="{INK}" stroke-width="5"/>'
+    b += f'<text x="28" y="18" font-size="13" font-weight="700">P</text><text x="{2 * MID - 28}" y="18" font-size="13" font-weight="700" text-anchor="end">T</text>'
+    for q in (1, 2, 3, 4):
+        up = q in (1, 2)
+        for t in range(1, 9):
+            x = MID - 10 - (t - 0.5) * W if q in (1, 4) else MID + 10 + (t - 0.5) * W
+            y = YL - 14 if up else YL + 30; pos[(q, t)] = (x, y)
+            m = EX.get((q, t), {})
+            col = RD if m.get('red') else INK
+            b += num(x, y, t, 20, col)
+            if m.get('X'): b += f'<path d="M{x - 11} {y - 20}L{x + 11} {y + 4}M{x + 11} {y - 20}L{x - 11} {y + 4}" stroke="{INK}" stroke-width="2.4"/>'
+            if m.get('ring'): b += f'<circle cx="{x}" cy="{y - 7}" r="15" fill="none" stroke="{BL}" stroke-width="2.4"/>'
+            if m.get('ext'): b += f'<circle cx="{x}" cy="{y - 7}" r="15" fill="none" stroke="{RD}" stroke-width="2.4" stroke-dasharray="4 3"/>'
+            if m.get('arr'):
+                ay = YL - 74 if up else YL + 78
+                b += f'<path d="M{x - 10} {ay}h20m-6 -4l6 4l-6 4" fill="none" stroke="{INK}" stroke-width="1.8"/>'
+            if m.get('lab'):
+                ly = YL - 52 if up else YL + 62
+                for i, (txt, c) in enumerate(m['lab']):
+                    b += f'<text x="{x}" y="{ly - i * 16 if up else ly + i * 16}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{c}">{txt}</text>'
+    if bridge:
+        (q, t1, t2) = bridge; x1, y = pos[(q, t1)]; x2, _ = pos[(q, t2)]
+        yy = y - 30
+        b += f'<path d="M{x1} {yy + 6}V{yy}H{x2}V{yy + 6}" fill="none" stroke="{BL}" stroke-width="2.6"/>'
+    fig(name, 2 * MID, h, b, cap)
+
+def L(*a): return [(t, RD if c == 'r' else BL if c == 'b' else INK) for t, c in a]
+cross_chart('chart', {(1, 6): {'lab': L(('Nh-A', 'b'))}, (2, 6): {'ring': 1}, (4, 6): {'X': 1},
+                      (3, 6): {'red': 1, 'lab': L(('Nh-X', 'r'))}, (1, 1): {'red': 1, 'lab': L(('N', 'r'))}, (4, 7): {'lab': L(('Nh-G', 'b'), ('C', 'b'))}},
+            'Ví dụ sơ đồ răng dạng chữ thập: số răng màu đỏ là răng cần điều trị, chữ cạnh số là mặt răng (đỏ: sâu; xanh: trám tốt, kèm vật liệu A – amalgam, C – composite); ✕: răng đã mất; vòng xanh: mão răng.')
+EXF = {(1, 8): {'lab': L(('CM', 'k'))}, (1, 7): {'lab': L(('Nh-A', 'b'))}, (1, 6): {'red': 1, 'lab': L(('Nh-G', 'r'))}, (1, 2): {'arr': 1, 'lab': L(('xoay', 'k'))},
+       (1, 1): {'ring': 1, 'lab': L(('sứ', 'b'))}, (2, 4): {'ring': 1}, (2, 5): {'X': 1}, (2, 6): {'ring': 1}, (2, 7): {'red': 1, 'lab': L(('Nh', 'r'))},
+       (2, 8): {'red': 1, 'ext': 1, 'lab': L(('R', 'r'))}, (3, 5): {'lab': L(('Nh-C', 'b'))}, (3, 6): {'ring': 1, 'lab': L(('ĐT', 'b'))},
+       (3, 7): {'red': 1, 'lab': L(('Nh-N', 'r'))}, (3, 8): {'lab': L(('ngầm', 'k'))}, (4, 1): {'lab': L(('II', 'r'))}, (4, 2): {'lab': L(('II', 'r'))},
+       (4, 5): {'red': 1, 'lab': L(('N (cổ)', 'r'))}, (4, 6): {'X': 1}, (4, 7): {'arr': 1, 'lab': L(('nghiêng', 'k'))}, (4, 8): {'lab': L(('ngầm', 'k'))}}
+cross_chart('chartfull', EXF, 'Sơ đồ răng của người bệnh trong ví dụ, đã ghi đầy đủ ký hiệu (số đỏ: răng cần điều trị; chữ cạnh số: mặt răng hoặc tình trạng).', bridge=(2, 4, 6))
 print('bài 13 xong')
