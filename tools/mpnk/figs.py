@@ -138,21 +138,23 @@ def cell(x, y, n, marks):
     if marks.get('ring'): g += f'<circle cx="{x + s / 2}" cy="{y + s / 2}" r="{s / 2 + 5}" fill="none" stroke="{AC}" stroke-width="2.2"/>'
     return g
 RD, BL = '#E74C3C', '#3B6FB6'
-up = [18, 17, 16, 15, 14, 13, 12, 11, 21, 22, 23, 24, 25, 26, 27, 28]; lo = [48, 47, 46, 45, 44, 43, 42, 41, 31, 32, 33, 34, 35, 36, 37, 38]
-M = {16: {'O': BL}, 26: {'ring': 1}, 46: {'X': 1}, 36: {'O': RD, 'D': RD}, 11: {'B': RD}, 47: {'M': BL, 'O': BL}}
-b = ''
-for row, teeth, y in [(0, up, 50), (1, lo, 150)]:
-    for k, n in enumerate(teeth):
-        x = 30 + k * 42 + (12 if k >= 8 else 0)
-        mk = dict(M.get(n, {}))
-        if k < 8 and ('M' in mk or 'D' in mk): mk['M'], mk['D'] = mk.pop('D', '#fff'), mk.pop('M', '#fff')
-        b += cell(x, y, n, mk)
-        b += f'<text x="{x + 17}" y="{y - 8 if row == 0 else y + 52}" text-anchor="middle" font-size="12.5">{n}</text>'
-b += f'<line x1="372" y1="30" x2="372" y2="214" stroke="{INK}" stroke-width="1.5"/><line x1="20" y1="122" x2="724" y2="122" stroke="{INK}" stroke-width="1.5"/>'
-b += '<text x="30" y="24" font-size="12.5" font-style="italic">phải người bệnh</text><text x="724" y="24" font-size="12.5" font-style="italic" text-anchor="end">trái người bệnh</text>'
-leg = [(RD, '■ đỏ: sâu răng (11 mặt ngoài; 36 mặt nhai – xa)'), (BL, '■ xanh: miếng trám tốt (16 mặt nhai; 47 nhai – gần)'),
-       (INK, '✕: răng đã mất (46)'), (AC, '○: mão răng (26)')]
+M = {(1, 6): {'O': BL}, (2, 6): {'ring': 1}, (4, 6): {'X': 1}, (3, 6): {'O': RD, 'D': RD}, (1, 1): {'B': RD}, (4, 7): {'M': BL, 'O': BL}}
+b = ''; X0 = 40; W = 42; MID = X0 + 8 * W + 8
+for q, y_cell, y_num in [(1, 30, 104), (2, 30, 104), (4, 172, 150), (3, 172, 150)]:
+    for k in range(8):
+        t = 8 - k if q in (1, 4) else k + 1
+        x = X0 + k * W if q in (1, 4) else MID + 8 + k * W
+        mk = dict(M.get((q, t), {}))
+        if q in (1, 4) and ('M' in mk or 'D' in mk): mk['M'], mk['D'] = mk.pop('D', '#fff'), mk.pop('M', '#fff')
+        if q in (3, 4) and ('B' in mk or 'L' in mk): mk['B'], mk['L'] = mk.pop('L', '#fff'), mk.pop('B', '#fff')
+        b += cell(x + 2, y_cell, t, mk)
+        b += f'<text x="{x + 19}" y="{y_num}" text-anchor="middle" font-size="19" font-weight="700" font-style="italic" font-family="Arial, sans-serif">{t}</text>'
+b += f'<line x1="{MID}" y1="20" x2="{MID}" y2="222" stroke="{INK}" stroke-width="5"/><line x1="20" y1="122" x2="{2 * MID - 20}" y2="122" stroke="{INK}" stroke-width="5"/>'
+b += f'<text x="30" y="16" font-size="12.5" font-style="italic">phải người bệnh</text><text x="{2 * MID - 30}" y="16" font-size="12.5" font-style="italic" text-anchor="end">trái người bệnh</text>'
+b += f'<text x="{MID - 8}" y="240" font-size="12" text-anchor="end">hàm dưới</text><text x="{MID - 8}" y="14" font-size="12" text-anchor="end">hàm trên</text>'
+leg = [(RD, '■ đỏ: sâu răng (răng 1 trên phải – mặt ngoài; răng 6 dưới trái – mặt nhai, xa)'), (BL, '■ xanh: miếng trám tốt (6 trên phải – mặt nhai; 7 dưới phải – nhai, gần)'),
+       (INK, '✕: răng đã mất (6 dưới phải)'), (AC, '○: mão răng (6 trên trái)')]
 for i, (c, t) in enumerate(leg):
-    b += f'<text x="{30 + (i % 2) * 360}" y="{250 + (i // 2) * 22}" font-size="13" fill="{c}">{t}</text>'
-fig('chart', 750, 300, b, 'Ví dụ sơ đồ răng 5 ô (mỗi răng: ô giữa – mặt nhai; trên – mặt ngoài; dưới – mặt trong; hai bên – mặt gần (phía đường giữa) và mặt xa).')
+    b += f'<text x="30" y="{266 + i * 20}" font-size="13" fill="{c}">{t}</text>'
+fig('chart', 760, 345, b, 'Ví dụ sơ đồ răng dạng chữ thập: mỗi răng vẽ 5 ô (ô giữa – mặt nhai; ô phía ngoài cung răng – mặt ngoài; ô phía đường ngang – mặt trong; hai bên – mặt gần (phía đường giữa) và mặt xa).')
 print('đã vẽ', sorted(os.listdir(D + '/fig')))
