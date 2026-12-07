@@ -171,44 +171,43 @@ b += '<text x="380" y="178" text-anchor="middle" font-size="12.5">A: răng cửa
 fig('primary', 760, 190, b, 'Sơ đồ chữ thập cho bộ răng sữa (20 răng). Một số nơi dùng số La Mã I–V thay cho A–E.')
 
 
-# --- sơ đồ chữ thập có ký hiệu (không dùng ô 5 mặt) ---
-RD, BL = '#D63031', '#2E5FA8'
-def cross_chart(name, EX, cap, bridge=None, h=250):
-    W = 40; X0 = 50; MID = X0 + 8 * W + 10; YL = 125; pos = {}
-    b = f'<line x1="{MID}" y1="22" x2="{MID}" y2="{2 * YL - 22}" stroke="{INK}" stroke-width="5"/><line x1="24" y1="{YL}" x2="{2 * MID - 24}" y2="{YL}" stroke="{INK}" stroke-width="5"/>'
-    b += f'<text x="28" y="18" font-size="13" font-weight="700">P</text><text x="{2 * MID - 28}" y="18" font-size="13" font-weight="700" text-anchor="end">T</text>'
+# --- sơ đồ chữ thập có ký hiệu (bộ ký hiệu: / cần nhổ, √ chân răng, ○ cần điều trị, ● sâu, X mất, A amalgam, Co composite) ---
+def cross_chart(name, EX, cap, bridge=None, h=270):
+    W = 48; X0 = 30; MID = X0 + 8 * W + 10; YL = 135; pos = {}
+    b = f'<line x1="{MID}" y1="30" x2="{MID}" y2="{2 * YL - 30}" stroke="{INK}" stroke-width="5"/><line x1="24" y1="{YL}" x2="{2 * MID - 24}" y2="{YL}" stroke="{INK}" stroke-width="5"/>'
+    b += f'<text x="26" y="18" font-size="14" font-weight="700">Bên phải</text><text x="{2 * MID - 26}" y="18" font-size="14" font-weight="700" text-anchor="end">Bên trái</text>'
+    b += f'<text x="{MID - 30}" y="40" font-size="13" text-anchor="end">(1)</text><text x="{MID + 30}" y="40" font-size="13">(2)</text>'
+    b += f'<text x="{MID - 30}" y="{2 * YL - 28}" font-size="13" text-anchor="end">(4)</text><text x="{MID + 30}" y="{2 * YL - 28}" font-size="13">(3)</text>'
     for q in (1, 2, 3, 4):
         up = q in (1, 2)
         for t in range(1, 9):
             x = MID - 10 - (t - 0.5) * W if q in (1, 4) else MID + 10 + (t - 0.5) * W
-            y = YL - 14 if up else YL + 30; pos[(q, t)] = (x, y)
+            y = YL - 14 if up else YL + 30; pos[(q, t)] = (x, y); cy = y - 7
             m = EX.get((q, t), {})
-            col = RD if m.get('red') else INK
-            b += num(x, y, t, 20, col)
-            if m.get('X'): b += f'<path d="M{x - 11} {y - 20}L{x + 11} {y + 4}M{x + 11} {y - 20}L{x - 11} {y + 4}" stroke="{INK}" stroke-width="2.4"/>'
-            if m.get('ring'): b += f'<circle cx="{x}" cy="{y - 7}" r="15" fill="none" stroke="{BL}" stroke-width="2.4"/>'
-            if m.get('ext'): b += f'<circle cx="{x}" cy="{y - 7}" r="15" fill="none" stroke="{RD}" stroke-width="2.4" stroke-dasharray="4 3"/>'
-            if m.get('arr'):
-                ay = YL - 74 if up else YL + 78
-                b += f'<path d="M{x - 10} {ay}h20m-6 -4l6 4l-6 4" fill="none" stroke="{INK}" stroke-width="1.8"/>'
-            if m.get('lab'):
-                ly = YL - 52 if up else YL + 62
-                for i, (txt, c) in enumerate(m['lab']):
-                    b += f'<text x="{x}" y="{ly - i * 16 if up else ly + i * 16}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{c}">{txt}</text>'
+            b += num(x, y, t, 20)
+            if m.get('X'): b += f'<path d="M{x - 11} {cy - 12}L{x + 11} {cy + 12}M{x + 11} {cy - 12}L{x - 11} {cy + 12}" stroke="{INK}" stroke-width="2.4"/>'
+            if m.get('slash'): b += f'<path d="M{x + 11} {cy - 13}L{x - 11} {cy + 13}" stroke="{INK}" stroke-width="2.4"/>'
+            if m.get('root'): b += f'<path d="M{x - 17} {cy + 1}l4 -2l5 12l6 -24h14" fill="none" stroke="{INK}" stroke-width="2"/>'
+            if m.get('circ'): b += f'<circle cx="{x}" cy="{cy}" r="15" fill="none" stroke="{INK}" stroke-width="2"/>'
+            labs = list(m.get('lab', []))
+            if m.get('dot'): labs = ['●'] + labs
+            if m.get('arr'): labs = labs + ['→']
+            for i, txt in enumerate(labs):
+                ly = (YL - 50 - i * 17) if up else (YL + 60 + i * 17)
+                b += f'<text x="{x}" y="{ly}" text-anchor="middle" font-size="{14 if txt in "●→" else 12}" font-weight="700">{txt}</text>'
     if bridge:
-        (q, t1, t2) = bridge; x1, y = pos[(q, t1)]; x2, _ = pos[(q, t2)]
-        yy = y - 30
-        b += f'<path d="M{x1} {yy + 6}V{yy}H{x2}V{yy + 6}" fill="none" stroke="{BL}" stroke-width="2.6"/>'
+        (q, t1, t2) = bridge; x1, y = pos[(q, t1)]; x2, _ = pos[(q, t2)]; yy = y - 68
+        b += f'<path d="M{x1} {yy + 6}V{yy}H{x2}V{yy + 6}" fill="none" stroke="{INK}" stroke-width="2"/><text x="{(x1 + x2) / 2}" y="{yy - 5}" text-anchor="middle" font-size="12.5" font-weight="700">Cầu răng</text>'
     fig(name, 2 * MID, h, b, cap)
 
-def L(*a): return [(t, RD if c == 'r' else BL if c == 'b' else INK) for t, c in a]
-cross_chart('chart', {(1, 6): {'lab': L(('Nh-A', 'b'))}, (2, 6): {'ring': 1}, (4, 6): {'X': 1},
-                      (3, 6): {'red': 1, 'lab': L(('Nh-X', 'r'))}, (1, 1): {'red': 1, 'lab': L(('N', 'r'))}, (4, 7): {'lab': L(('Nh-G', 'b'), ('C', 'b'))}},
-            'Ví dụ sơ đồ răng dạng chữ thập: số răng màu đỏ là răng cần điều trị, chữ cạnh số là mặt răng (đỏ: sâu; xanh: trám tốt, kèm vật liệu A – amalgam, C – composite); ✕: răng đã mất; vòng xanh: mão răng.')
-EXF = {(1, 8): {'lab': L(('CM', 'k'))}, (1, 7): {'lab': L(('Nh-A', 'b'))}, (1, 6): {'red': 1, 'lab': L(('Nh-G', 'r'))}, (1, 2): {'arr': 1, 'lab': L(('xoay', 'k'))},
-       (1, 1): {'ring': 1, 'lab': L(('sứ', 'b'))}, (2, 4): {'ring': 1}, (2, 5): {'X': 1}, (2, 6): {'ring': 1}, (2, 7): {'red': 1, 'lab': L(('Nh', 'r'))},
-       (2, 8): {'red': 1, 'ext': 1, 'lab': L(('R', 'r'))}, (3, 5): {'lab': L(('Nh-C', 'b'))}, (3, 6): {'ring': 1, 'lab': L(('ĐT', 'b'))},
-       (3, 7): {'red': 1, 'lab': L(('Nh-N', 'r'))}, (3, 8): {'lab': L(('ngầm', 'k'))}, (4, 1): {'lab': L(('II', 'r'))}, (4, 2): {'lab': L(('II', 'r'))},
-       (4, 5): {'red': 1, 'lab': L(('N (cổ)', 'r'))}, (4, 6): {'X': 1}, (4, 7): {'arr': 1, 'lab': L(('nghiêng', 'k'))}, (4, 8): {'lab': L(('ngầm', 'k'))}}
-cross_chart('chartfull', EXF, 'Sơ đồ răng của người bệnh trong ví dụ, đã ghi đầy đủ ký hiệu (số đỏ: răng cần điều trị; chữ cạnh số: mặt răng hoặc tình trạng).', bridge=(2, 4, 6))
+cross_chart('chart', {(1, 6): {'lab': ['A']}, (2, 6): {'lab': ['Mão']}, (4, 6): {'X': 1}, (3, 6): {'dot': 1, 'circ': 1},
+                      (1, 1): {'dot': 1, 'circ': 1}, (4, 7): {'lab': ['Co']}, (1, 8): {'slash': 1}},
+            'Ví dụ sơ đồ răng: ● sâu răng; ○ cần điều trị; X mất răng; / cần nhổ; A trám amalgam; Co trám composite; phục hình ghi bằng chữ (Mão).')
+EXF = {(1, 8): {'lab': ['chưa mọc']}, (1, 7): {'lab': ['A']}, (1, 6): {'dot': 1, 'circ': 1, 'lab': ['Nh-G']}, (1, 2): {'lab': ['xoay']},
+       (1, 1): {'lab': ['Mão']}, (2, 4): {}, (2, 5): {'X': 1}, (2, 6): {}, (2, 7): {'dot': 1, 'circ': 1},
+       (2, 8): {'root': 1, 'slash': 1}, (3, 5): {'lab': ['Co']}, (3, 6): {'lab': ['Mão', 'ĐT']},
+       (3, 7): {'dot': 1, 'circ': 1, 'lab': ['Nh-N']}, (3, 8): {'lab': ['ngầm']}, (4, 1): {'lab': ['LL II']}, (4, 2): {'lab': ['LL II']},
+       (4, 3): {'lab': ['tụt nướu']}, (4, 4): {'lab': ['mòn']}, (4, 5): {'dot': 1, 'circ': 1, 'lab': ['N (cổ)']}, (4, 6): {'X': 1},
+       (4, 7): {'lab': ['nghiêng']}, (4, 8): {'lab': ['ngầm']}}
+cross_chart('chartfull', EXF, 'Sơ đồ răng của người bệnh trong ví dụ, ghi theo bộ ký hiệu ở mục 6.', bridge=(2, 4, 6), h=280)
 print('bài 13 xong')

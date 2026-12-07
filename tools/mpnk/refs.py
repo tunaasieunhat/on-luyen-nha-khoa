@@ -25,9 +25,9 @@ LESSONS = [
      'Elvers và cs. (2015); Jané-Salas và cs. (2015); Klatt và cs. (2014); Fyrestam và cs. (2015); Nitzan & Kauffman (1999); Sciubba (1999); Hall (2006); '
      'Kujan và cs. (2006); Mehrotra và cs. (2006); NIDCR.'),
     (12, 'Cách ghi phiếu khám và điều trị', 'Cach-ghi-phieu-kham-va-dieu-tri',
-     'FGDP(UK) 2016; SDCEP 2011; ISO 3950 (FDI); Tài liệu mô phỏng khám bệnh vùng miệng (2023).'),
+     'FGDP(UK) 2016; SDCEP 2011; ISO 3950 (FDI); Bài giảng Sơ đồ răng – Trường ĐH Khoa học Sức khỏe, ĐHQG TP.HCM; Tài liệu mô phỏng khám bệnh vùng miệng (2023).'),
     (13, 'Vẽ và ghi sơ đồ răng', 'Ve-va-ghi-so-do-rang',
-     'ISO 3950 (FDI); hệ thống chữ thập Zsigmondy – Palmer; WHO (2013); FGDP(UK) 2016; Löe (1967); Newman và cs. (Carranza, 2019).'),
+     'Bài giảng Sơ đồ răng – Trường ĐH Khoa học Sức khỏe, ĐHQG TP.HCM; ISO 3950 (FDI); hệ thống chữ thập Zsigmondy – Palmer; WHO (2013); FGDP(UK) 2016; Löe (1967); Newman và cs. (Carranza, 2019).'),
 ]
 
 REFS = [
@@ -58,6 +58,7 @@ REFS = [
     'Rotstein I, Ingle JI. Ingle’s Endodontics. 7th ed. PMPH USA, 2019.',
     'Sciubba JJ. Improving detection of precancerous and cancerous oral lesions: computer-assisted analysis of the oral brush biopsy. J Am Dent Assoc. 1999; 130(10): 1445–1457.',
     # Nguồn chính thống bổ sung
+    'Trường Đại học Khoa học Sức khỏe – ĐHQG TP. Hồ Chí Minh. Bài giảng Sơ đồ răng (mục 4.3 Ghi sơ đồ răng) – bộ ký hiệu ghi sơ đồ răng.',
     'National Institute of Dental and Craniofacial Research (NIDCR, NIH). Detecting Oral Cancer: A Guide for Healthcare Professionals.',
     'Faculty of General Dental Practice (UK). Clinical Examination and Record-Keeping: Good Practice Guidelines. 3rd ed. FGDP(UK), 2016.',
     'Scottish Dental Clinical Effectiveness Programme (SDCEP). Oral Health Assessment and Review: Dental Clinical Guidance. 2011.',
