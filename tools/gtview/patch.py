@@ -41,7 +41,7 @@ function gtvSub(bookId) {
 }
 function gtvIds(h, p) {
   // id trong từng bài trùng nhau (s1, s2…) → gắn tiền tố theo bài để mục lục và liên kết trong bài không nhảy nhầm
-  return String(h || '').replace(/\sid="([^"]+)"/g, ` id="${p}-$1"`).replace(/\shref="#([^"]+)"/g, ` href="#${p}-$1"`)
+  return String(h || '').replace(/\sid="([^"]+)"/g, ` id="${p}-$1"`).replace(/\shref="#([^"]+)"/g, ` href="#${p}-$1"`).replace(/url\(#([^)]+)\)/g, `url(#${p}-$1)`)
     .replace(/<img(?![^>]*\sloading=)/g, '<img loading="lazy" decoding="async"')
     .replace(/<table\b/g, '<div class="gtv-tw"><table').replace(/<\/table>/g, '</table></div>');  // bảng rộng cuộn ngang trong khung, không đẩy cả trang
 }
