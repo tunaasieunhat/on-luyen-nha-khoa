@@ -158,3 +158,86 @@ for i, (c, t) in enumerate(leg):
     b += f'<text x="30" y="{266 + i * 20}" font-size="13" fill="{c}">{t}</text>'
 fig('chart', 760, 345, b, 'Ví dụ sơ đồ răng dạng chữ thập: mỗi răng vẽ 5 ô (ô giữa – mặt nhai; ô phía ngoài cung răng – mặt ngoài; ô phía đường ngang – mặt trong; hai bên – mặt gần (phía đường giữa) và mặt xa).')
 print('đã vẽ', sorted(os.listdir(D + '/fig')))
+
+
+# ================= Bài 13: vẽ sơ đồ răng =================
+def num(x, y, t, size=19, col=INK):
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" font-weight="700" font-style="italic" font-family="Arial, sans-serif" fill="{col}">{t}</text>'
+
+# --- các bước vẽ chữ thập ---
+b = ''
+for i, title in enumerate(['Bước 1: kẻ đường ngang', 'Bước 2: kẻ đường dọc (đường giữa)', 'Bước 3: ghi số 1→8 từ giữa ra']):
+    ox = 20 + i * 245
+    b += f'<rect x="{ox}" y="10" width="225" height="150" rx="10" fill="#F7F9FB" stroke="#C9D3DD"/>'
+    b += f'<text x="{ox + 112}" y="32" text-anchor="middle" font-size="13" font-weight="700">{title}</text>'
+    b += f'<line x1="{ox + 15}" y1="96" x2="{ox + 210}" y2="96" stroke="{INK}" stroke-width="4"/>'
+    if i >= 1: b += f'<line x1="{ox + 112}" y1="48" x2="{ox + 112}" y2="146" stroke="{INK}" stroke-width="4"/>'
+    if i == 0: b += f'<text x="{ox + 112}" y="80" text-anchor="middle" font-size="12">hàm trên</text><text x="{ox + 112}" y="120" text-anchor="middle" font-size="12">hàm dưới</text>'
+    if i == 1: b += f'<text x="{ox + 60}" y="70" text-anchor="middle" font-size="12">phải BN</text><text x="{ox + 165}" y="70" text-anchor="middle" font-size="12">trái BN</text>'
+    if i == 2:
+        for k in range(8):
+            b += num(ox + 104 - k * 12.5, 88, k + 1, 12) + num(ox + 120 + k * 12.5, 88, k + 1, 12) + num(ox + 104 - k * 12.5, 114, k + 1, 12) + num(ox + 120 + k * 12.5, 114, k + 1, 12)
+fig('steps', 760, 170, b, 'Ba bước vẽ sơ đồ chữ thập. Người khám nhìn vào mặt người bệnh (BN): bên trái tờ giấy là bên phải người bệnh.')
+
+# --- 5 ô theo từng cung phần tư ---
+def cell5(x, y, lab, s=70, i=22):
+    top, bot, lef, rig, mid = lab
+    g = f'<g stroke="{INK}" stroke-width="1.4" fill="#fff">'
+    g += f'<path d="M{x} {y}L{x + s} {y}L{x + s - i} {y + i}L{x + i} {y + i}Z" fill="#E8F1F8"/><path d="M{x} {y + s}L{x + s} {y + s}L{x + s - i} {y + s - i}L{x + i} {y + s - i}Z" fill="#FCEBDD"/>'
+    g += f'<path d="M{x} {y}L{x + i} {y + i}L{x + i} {y + s - i}L{x} {y + s}Z" fill="#EAF6EC"/><path d="M{x + s} {y}L{x + s - i} {y + i}L{x + s - i} {y + s - i}L{x + s} {y + s}Z" fill="#F6EEF8"/>'
+    g += f'<rect x="{x + i}" y="{y + i}" width="{s - 2 * i}" height="{s - 2 * i}" fill="#FFF8D6"/></g>'
+    for t, tx, ty in [(top, x + s / 2, y + 15), (bot, x + s / 2, y + s - 6), (lef, x + 10, y + s / 2 + 4), (rig, x + s - 10, y + s / 2 + 4), (mid, x + s / 2, y + s / 2 + 5)]:
+        g += f'<text x="{tx}" y="{ty}" text-anchor="middle" font-size="12" font-weight="700">{t}</text>'
+    return g
+b = f'<line x1="380" y1="20" x2="380" y2="300" stroke="{INK}" stroke-width="5"/><line x1="40" y1="160" x2="720" y2="160" stroke="{INK}" stroke-width="5"/>'
+b += cell5(250, 40, ('N', 'T', 'X', 'G', 'Nh')) + num(285, 138, '6 (16)', 15)
+b += cell5(440, 40, ('N', 'T', 'G', 'X', 'Nh')) + num(475, 138, '6 (26)', 15)
+b += cell5(250, 210, ('T', 'N', 'X', 'G', 'Nh')) + num(285, 194, '6 (46)', 15)
+b += cell5(440, 210, ('T', 'N', 'G', 'X', 'Nh')) + num(475, 194, '6 (36)', 15)
+b += '<text x="40" y="60" font-size="13">N: mặt ngoài (má, môi)</text><text x="40" y="80" font-size="13">T: mặt trong (khẩu cái, lưỡi)</text>'
+b += '<text x="40" y="100" font-size="13">G: mặt gần (về phía đường giữa)</text><text x="40" y="120" font-size="13">X: mặt xa</text><text x="40" y="140" font-size="13">Nh: mặt nhai (răng trước: rìa cắn)</text>'
+b += '<text x="560" y="240" font-size="12.5">Quy tắc nhớ:</text><text x="560" y="260" font-size="12.5">• mặt gần luôn quay vào</text><text x="568" y="276" font-size="12.5">đường dọc giữa</text><text x="560" y="296" font-size="12.5">• mặt ngoài luôn quay ra</text><text x="568" y="312" font-size="12.5">xa đường ngang</text>'
+fig('quad5', 760, 320, b, 'Vị trí 5 mặt răng trên ô vẽ ở bốn cung phần tư (ví dụ răng hàm lớn thứ nhất). Mặt gần và mặt xa đổi bên giữa hai nửa sơ đồ; mặt ngoài và mặt trong đổi chỗ giữa hàm trên và hàm dưới.')
+
+# --- răng sữa ---
+b = f'<line x1="380" y1="14" x2="380" y2="150" stroke="{INK}" stroke-width="5"/><line x1="70" y1="80" x2="690" y2="80" stroke="{INK}" stroke-width="5"/>'
+L = 'ABCDE'
+for k in range(5):
+    for x in (360 - k * 54, 400 + k * 54):
+        b += num(x, 66, L[k], 22) + num(x, 112, L[k], 22)
+fdi = [('55 54 53 52 51', 210, 40), ('61 62 63 64 65', 510, 40), ('85 84 83 82 81', 210, 144), ('71 72 73 74 75', 510, 144)]
+for t, x, y in fdi: b += f'<text x="{x}" y="{y}" text-anchor="middle" font-size="12.5" fill="{AC}">FDI: {t}</text>'
+b += '<text x="380" y="178" text-anchor="middle" font-size="12.5">A: răng cửa giữa · B: răng cửa bên · C: răng nanh · D: răng hàm sữa I · E: răng hàm sữa II</text>'
+fig('primary', 760, 190, b, 'Sơ đồ chữ thập cho bộ răng sữa (20 răng). Một số nơi dùng số La Mã I–V thay cho A–E.')
+
+# --- ví dụ hoàn chỉnh ---
+def cellx(x, y, mk, s=34, i=10):
+    g = cell(x, y, 0, {k: v for k, v in mk.items() if k in 'BLMDO' or k in ('X', 'ring')})
+    c = x + s / 2
+    if mk.get('endo'): g += f'<line x1="{c}" y1="{y - 4}" x2="{c}" y2="{y + s + 4}" stroke="{AC}" stroke-width="3"/>'
+    if mk.get('txt'): g += f'<text x="{c}" y="{y + s / 2 + 6}" text-anchor="middle" font-size="15" font-weight="700" fill="{mk.get("tc", INK)}">{mk["txt"]}</text>'
+    if mk.get('ext'): g += f'<circle cx="{c}" cy="{y + s / 2}" r="{s / 2 + 5}" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="4 3"/>'
+    if mk.get('arr'): g += f'<path d="M{x + 4} {y + s + 9}h{s - 8}m-6 -4l6 4l-6 4" fill="none" stroke="{INK}" stroke-width="1.8"/>'
+    if mk.get('mob'): g += f'<text x="{c}" y="{y - 5}" text-anchor="middle" font-size="12" font-weight="700" fill="{RED}">{mk["mob"]}</text>'
+    return g
+RD, BL = '#E74C3C', '#3B6FB6'
+EX = {(1, 8): {'txt': 'CM'}, (1, 7): {'O': BL}, (1, 6): {'O': RD, 'M': RD}, (1, 2): {'arr': 1}, (1, 1): {'ring': 1},
+      (2, 4): {'ring': 1}, (2, 5): {'X': 1}, (2, 6): {'ring': 1}, (2, 7): {'O': RD}, (2, 8): {'txt': 'R', 'tc': RED, 'ext': 1},
+      (3, 5): {'O': BL}, (3, 6): {'endo': 1, 'ring': 1}, (3, 7): {'O': RD, 'B': RD}, (3, 8): {'txt': 'N'},
+      (4, 1): {'mob': 'II'}, (4, 2): {'mob': 'II'}, (4, 5): {'B': RD}, (4, 6): {'X': 1}, (4, 7): {'arr': 1}, (4, 8): {'txt': 'N'}}
+b = ''; X0 = 40; W = 42; MID = X0 + 8 * W + 8; pos = {}
+for q, y_cell, y_num in [(1, 34, 108), (2, 34, 108), (4, 176, 154), (3, 176, 154)]:
+    for k in range(8):
+        t = 8 - k if q in (1, 4) else k + 1
+        x = X0 + k * W if q in (1, 4) else MID + 8 + k * W
+        mk = dict(EX.get((q, t), {}))
+        if q in (1, 4) and ('M' in mk or 'D' in mk): mk['M'], mk['D'] = mk.pop('D', '#fff'), mk.pop('M', '#fff')
+        if q in (3, 4) and ('B' in mk or 'L' in mk): mk['B'], mk['L'] = mk.pop('L', '#fff'), mk.pop('B', '#fff')
+        b += cellx(x + 2, y_cell, mk); pos[(q, t)] = (x + 19, y_cell)
+        b += num(x + 19, y_num, t)
+x1, y = pos[(2, 4)]; x2, _ = pos[(2, 6)]
+b += f'<line x1="{x1}" y1="{y - 9}" x2="{x2}" y2="{y - 9}" stroke="{AC}" stroke-width="3"/><line x1="{x1}" y1="{y - 13}" x2="{x1}" y2="{y - 5}" stroke="{AC}" stroke-width="3"/><line x1="{x2}" y1="{y - 13}" x2="{x2}" y2="{y - 5}" stroke="{AC}" stroke-width="3"/>'
+b += f'<line x1="{MID}" y1="18" x2="{MID}" y2="232" stroke="{INK}" stroke-width="5"/><line x1="20" y1="126" x2="{2 * MID - 20}" y2="126" stroke="{INK}" stroke-width="5"/>'
+b += f'<text x="30" y="14" font-size="12.5" font-style="italic">phải người bệnh</text><text x="{2 * MID - 30}" y="14" font-size="12.5" font-style="italic" text-anchor="end">trái người bệnh</text>'
+fig('chartfull', 760, 245, b, 'Sơ đồ răng của người bệnh trong ví dụ mục 8, đã ghi đầy đủ ký hiệu.')
+print('bài 13 xong')

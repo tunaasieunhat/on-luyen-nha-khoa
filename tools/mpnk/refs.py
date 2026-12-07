@@ -26,6 +26,8 @@ LESSONS = [
      'Kujan và cs. (2006); Mehrotra và cs. (2006); NIDCR.'),
     (12, 'Cách ghi phiếu khám và điều trị', 'Cach-ghi-phieu-kham-va-dieu-tri',
      'FGDP(UK) 2016; SDCEP 2011; ISO 3950 (FDI); Tài liệu mô phỏng khám bệnh vùng miệng (2023).'),
+    (13, 'Vẽ và ghi sơ đồ răng', 'Ve-va-ghi-so-do-rang',
+     'ISO 3950 (FDI); hệ thống chữ thập Zsigmondy – Palmer; WHO (2013); FGDP(UK) 2016; Löe (1967); Newman và cs. (Carranza, 2019).'),
 ]
 
 REFS = [
