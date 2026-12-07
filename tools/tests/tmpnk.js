@@ -1,4 +1,4 @@
-// Kiểm thử giáo trình "Khám ngoài mặt và trong miệng": có ở tab Chuyên ngành, đọc trọn bộ 9 bài, 14 hình SVG, mũi tên SVG còn tham chiếu đúng.
+// Kiểm thử giáo trình "Mô Phỏng Nha Khoa": có ở tab Chuyên ngành, đọc trọn bộ 12 bài, 21 hình SVG, mũi tên SVG còn tham chiếu đúng.
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch();
@@ -13,17 +13,17 @@ const { chromium } = require('playwright');
   await p.click('#go-theory'); await p.waitForSelector('#th-subjects [data-thsub]'); await p.waitForTimeout(400);
   const vis = await p.$$eval('#th-subjects [data-thsub]', a => a.filter(x => x.offsetParent).map(x => x.innerText.split('\n')[0]));
   console.log('tab hiện tại:', vis.join(' | '));
-  const k = await p.$$eval('#th-subjects [data-thsub]', a => a.find(x => /Khám ngoài mặt/.test(x.innerText)).dataset.thsub);
+  const k = await p.$$eval('#th-subjects [data-thsub]', a => a.find(x => /Mô Phỏng Nha Khoa/.test(x.innerText)).dataset.thsub);
   await p.evaluate(k => document.querySelector(`[data-thsub="${k}"]`).click(), k); await p.waitForTimeout(800);
-  await p.screenshot({ path: '/tmp/sh/k0.png' });
+  await p.screenshot({ path: '/tmp/sh/m0.png' });
   await p.click('#th-book [data-gtv].btn-read'); await p.waitForTimeout(1500);
   console.log(await p.innerText('#th-title'), '|', await p.innerText('#th-meta'), '| bài', await p.$$eval('.gtv-ch', a => a.length), '| svg', await p.$$eval('#th-body figure svg', a => a.length));
   const bad = await p.evaluate(() => [...document.querySelectorAll('#th-body [marker-end]')].filter(e => { const id = e.getAttribute('marker-end').match(/#([^)]+)/)[1]; return !document.getElementById(id); }).length);
   console.log('mũi tên SVG hỏng:', bad);
   await p.evaluate(() => document.querySelector('#th-body figure svg').scrollIntoView({ block: 'center' })); await p.waitForTimeout(400);
-  await p.screenshot({ path: '/tmp/sh/k1.png' });
+  await p.screenshot({ path: '/tmp/sh/m1.png' });
   await p.evaluate(() => document.querySelectorAll('#th-body figure svg')[7].scrollIntoView({ block: 'center' })); await p.waitForTimeout(400);
-  await p.screenshot({ path: '/tmp/sh/k2.png' });
+  await p.screenshot({ path: '/tmp/sh/m2.png' });
   console.log('cuộn ngang trang:', await p.evaluate(() => document.documentElement.scrollWidth));
   console.log('lỗi', errs); await b.close();
 })();

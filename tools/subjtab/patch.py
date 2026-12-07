@@ -4,7 +4,7 @@
 import os, sys, re
 R = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + '/../..')
 FILES = ['index.html', 'source/on-luyen-nha-khoa-offline.html', 'android/app/src/main/assets/www/index.html']
-CN = ['Vật liệu nha khoa', 'Bệnh học miệng - Hàm mặt 2', 'Cắn khớp học', 'Giải phẫu răng', 'Sinh học miệng', 'Khám ngoài mặt và trong miệng']
+CN = ['Vật liệu nha khoa', 'Bệnh học miệng - Hàm mặt 2', 'Cắn khớp học', 'Giải phẫu răng', 'Sinh học miệng', 'Mô Phỏng Nha Khoa']
 CSS = r'''<style>/* @@SJT-CSS */
 .sjbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
 .sjbar .sj-q{flex:1 1 220px;min-width:0;position:relative}
