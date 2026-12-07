@@ -1,4 +1,4 @@
-// Kiểm thử giáo trình "Mô Phỏng Nha Khoa": có ở tab Chuyên ngành, đọc trọn bộ 13 bài, 24 hình SVG, mũi tên SVG còn tham chiếu đúng.
+// Kiểm thử giáo trình "Mô Phỏng Nha Khoa": có ở tab Chuyên ngành, đọc trọn bộ 13 bài, 26 hình SVG, mũi tên SVG còn tham chiếu đúng.
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch();

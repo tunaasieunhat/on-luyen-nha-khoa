@@ -143,71 +143,62 @@ print('đã vẽ', sorted(os.listdir(D + '/fig')))
 # ================= Bài 13: vẽ sơ đồ răng =================
 def num(x, y, t, size=19, col=INK):
     return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" font-weight="700" font-style="italic" font-family="Arial, sans-serif" fill="{col}">{t}</text>'
+PEN = '#1F5FB4'   # nét "bút" ghi ký hiệu
 
-# --- các bước vẽ chữ thập ---
-b = ''
-for i, title in enumerate(['Bước 1: kẻ đường ngang', 'Bước 2: kẻ đường dọc (đường giữa)', 'Bước 3: ghi số 1→8 từ giữa ra']):
-    ox = 20 + i * 245
-    b += f'<rect x="{ox}" y="10" width="225" height="150" rx="10" fill="#F7F9FB" stroke="#C9D3DD"/>'
-    b += f'<text x="{ox + 112}" y="32" text-anchor="middle" font-size="13" font-weight="700">{title}</text>'
-    b += f'<line x1="{ox + 15}" y1="96" x2="{ox + 210}" y2="96" stroke="{INK}" stroke-width="4"/>'
-    if i >= 1: b += f'<line x1="{ox + 112}" y1="48" x2="{ox + 112}" y2="146" stroke="{INK}" stroke-width="4"/>'
-    if i == 0: b += f'<text x="{ox + 112}" y="80" text-anchor="middle" font-size="12">hàm trên</text><text x="{ox + 112}" y="120" text-anchor="middle" font-size="12">hàm dưới</text>'
-    if i == 1: b += f'<text x="{ox + 60}" y="70" text-anchor="middle" font-size="12">phải BN</text><text x="{ox + 165}" y="70" text-anchor="middle" font-size="12">trái BN</text>'
-    if i == 2:
-        for k in range(8):
-            b += num(ox + 104 - k * 12.5, 88, k + 1, 12) + num(ox + 120 + k * 12.5, 88, k + 1, 12) + num(ox + 104 - k * 12.5, 114, k + 1, 12) + num(ox + 120 + k * 12.5, 114, k + 1, 12)
-fig('steps', 760, 170, b, 'Ba bước vẽ sơ đồ chữ thập. Người khám nhìn vào mặt người bệnh (BN): bên trái tờ giấy là bên phải người bệnh.')
-
-# --- răng sữa ---
-b = f'<line x1="380" y1="14" x2="380" y2="150" stroke="{INK}" stroke-width="5"/><line x1="70" y1="80" x2="690" y2="80" stroke="{INK}" stroke-width="5"/>'
-L = 'ABCDE'
-for k in range(5):
-    for x in (360 - k * 54, 400 + k * 54):
-        b += num(x, 66, L[k], 22) + num(x, 112, L[k], 22)
-fdi = [('55 54 53 52 51', 210, 40), ('61 62 63 64 65', 510, 40), ('85 84 83 82 81', 210, 144), ('71 72 73 74 75', 510, 144)]
-for t, x, y in fdi: b += f'<text x="{x}" y="{y}" text-anchor="middle" font-size="12.5" fill="{AC}">FDI: {t}</text>'
-b += '<text x="380" y="178" text-anchor="middle" font-size="12.5">A: răng cửa giữa · B: răng cửa bên · C: răng nanh · D: răng hàm sữa I · E: răng hàm sữa II</text>'
-fig('primary', 760, 190, b, 'Sơ đồ chữ thập cho bộ răng sữa (20 răng). Một số nơi dùng số La Mã I–V thay cho A–E.')
-
-
-# --- sơ đồ chữ thập có ký hiệu (bộ ký hiệu: / cần nhổ, √ chân răng, ○ cần điều trị, ● sâu, X mất, A amalgam, Co composite) ---
-def cross_chart(name, EX, cap, bridge=None, h=270):
-    W = 48; X0 = 30; MID = X0 + 8 * W + 10; YL = 135; pos = {}
-    b = f'<line x1="{MID}" y1="30" x2="{MID}" y2="{2 * YL - 30}" stroke="{INK}" stroke-width="5"/><line x1="24" y1="{YL}" x2="{2 * MID - 24}" y2="{YL}" stroke="{INK}" stroke-width="5"/>'
-    b += f'<text x="26" y="18" font-size="14" font-weight="700">Bên phải</text><text x="{2 * MID - 26}" y="18" font-size="14" font-weight="700" text-anchor="end">Bên trái</text>'
-    b += f'<text x="{MID - 30}" y="40" font-size="13" text-anchor="end">(1)</text><text x="{MID + 30}" y="40" font-size="13">(2)</text>'
-    b += f'<text x="{MID - 30}" y="{2 * YL - 28}" font-size="13" text-anchor="end">(4)</text><text x="{MID + 30}" y="{2 * YL - 28}" font-size="13">(3)</text>'
-    for q in (1, 2, 3, 4):
+def chart13(name, EX, cap, n=8, braces=(), h=290, labels=('1', '2', '3', '4'), W=48):
+    X0 = 24; MID = X0 + n * W + 10; YL = h // 2; pos = {}
+    b = f'<line x1="{MID}" y1="34" x2="{MID}" y2="{h - 34}" stroke="{INK}" stroke-width="3"/><line x1="16" y1="{YL}" x2="{2 * MID - 16}" y2="{YL}" stroke="{INK}" stroke-width="3"/>'
+    b += f'<text x="20" y="20" font-size="13" font-weight="700">Bên phải</text><text x="{2 * MID - 20}" y="20" font-size="13" font-weight="700" text-anchor="end">Bên trái</text>'
+    for qi, q in enumerate((1, 2, 3, 4)):
         up = q in (1, 2)
-        for t in range(1, 9):
+        for t in range(1, n + 1):
             x = MID - 10 - (t - 0.5) * W if q in (1, 4) else MID + 10 + (t - 0.5) * W
-            y = YL - 14 if up else YL + 30; pos[(q, t)] = (x, y); cy = y - 7
-            m = EX.get((q, t), {})
-            b += num(x, y, t, 20)
-            if m.get('X'): b += f'<path d="M{x - 11} {cy - 12}L{x + 11} {cy + 12}M{x + 11} {cy - 12}L{x - 11} {cy + 12}" stroke="{INK}" stroke-width="2.4"/>'
-            if m.get('slash'): b += f'<path d="M{x + 11} {cy - 13}L{x - 11} {cy + 13}" stroke="{INK}" stroke-width="2.4"/>'
-            if m.get('root'): b += f'<path d="M{x - 17} {cy + 1}l4 -2l5 12l6 -24h14" fill="none" stroke="{INK}" stroke-width="2"/>'
-            if m.get('circ'): b += f'<circle cx="{x}" cy="{cy}" r="15" fill="none" stroke="{INK}" stroke-width="2"/>'
-            labs = list(m.get('lab', []))
-            if m.get('dot'): labs = ['●'] + labs
-            if m.get('arr'): labs = labs + ['→']
-            for i, txt in enumerate(labs):
-                ly = (YL - 50 - i * 17) if up else (YL + 60 + i * 17)
-                b += f'<text x="{x}" y="{ly}" text-anchor="middle" font-size="{14 if txt in "●→" else 12}" font-weight="700">{txt}</text>'
-    if bridge:
-        (q, t1, t2) = bridge; x1, y = pos[(q, t1)]; x2, _ = pos[(q, t2)]; yy = y - 68
-        b += f'<path d="M{x1} {yy + 6}V{yy}H{x2}V{yy + 6}" fill="none" stroke="{INK}" stroke-width="2"/><text x="{(x1 + x2) / 2}" y="{yy - 5}" text-anchor="middle" font-size="12.5" font-weight="700">Cầu răng</text>'
+            y = YL - 16 if up else YL + 32; cy = y - 7; pos[(q, t)] = (x, cy)
+            m = EX.get((q, t), {}); b += num(x, y, t, 21)
+            if m.get('circ'): b += f'<circle cx="{x}" cy="{cy}" r="15" fill="none" stroke="{PEN}" stroke-width="2"/>'
+            if m.get('root'): b += f'<path d="M{x - 18} {cy + 1}l4 -2l5 13l6 -26h16" fill="none" stroke="{PEN}" stroke-width="2"/>'
+            if m.get('X'): b += f'<path d="M{x - 12} {cy - 13}L{x + 12} {cy + 13}M{x + 12} {cy - 13}L{x - 12} {cy + 13}" stroke="{PEN}" stroke-width="2.4"/>'
+            if m.get('slash'): b += f'<path d="M{x + 12} {cy - 14}L{x - 12} {cy + 14}" stroke="{PEN}" stroke-width="2.4"/>'
+            if m.get('dot'):
+                for sf in m['dot']:
+                    out = -1 if up else 1; gsign = 1 if q in (1, 4) else -1
+                    dx, dy = {'Nh': (0, 0), 'N': (0, 13 * out), 'T': (0, -13 * out), 'G': (11 * gsign, 0), 'X': (-11 * gsign, 0)}[sf]
+                    b += f'<circle cx="{x + dx}" cy="{cy + dy}" r="3.6" fill="{PEN}"/>'
+            if m.get('note'):
+                for i, txt in enumerate(m['note']):
+                    if up: ay = cy - 20; ty = cy - 48 - i * 15; b += f'<path d="M{x} {ty + 5}V{ay}m-4 6l4 -6l4 6" fill="none" stroke="{PEN}" stroke-width="1.5"/>' if i == 0 else ''
+                    else: ay = cy + 20; ty = cy + 58 + i * 15; b += f'<path d="M{x} {ty - 14}V{ay}m-4 -6l4 6l4 -6" fill="none" stroke="{PEN}" stroke-width="1.5"/>' if i == 0 else ''
+                    b += f'<text x="{x}" y="{ty}" text-anchor="middle" font-size="12.5" font-style="italic" fill="{PEN}">{txt}</text>'
+    for (q, t1, t2, txt) in braces:
+        (x1, cy), (x2, _) = pos[(q, t1)], pos[(q, t2)]; up = q in (1, 2)
+        lo, hi = min(x1, x2) - 12, max(x1, x2) + 12
+        if up: yy = cy - 24; b += f'<path d="M{lo} {yy + 6}Q{lo} {yy} {lo + 8} {yy}H{hi - 8}Q{hi} {yy} {hi} {yy + 6}" fill="none" stroke="{PEN}" stroke-width="1.8"/><text x="{(lo + hi) / 2}" y="{yy - 6}" text-anchor="middle" font-size="12.5" font-style="italic" fill="{PEN}">{txt}</text>'
+        else: yy = cy + 24; b += f'<path d="M{lo} {yy - 6}Q{lo} {yy} {lo + 8} {yy}H{hi - 8}Q{hi} {yy} {hi} {yy - 6}" fill="none" stroke="{PEN}" stroke-width="1.8"/><text x="{(lo + hi) / 2}" y="{yy + 16}" text-anchor="middle" font-size="12.5" font-style="italic" fill="{PEN}">{txt}</text>'
+    if labels:
+        for q, lx, ly in [(labels[0], MID - 40, 44), (labels[1], MID + 40, 44), (labels[3], MID - 40, h - 28), (labels[2], MID + 40, h - 28)]:
+            b += f'<text x="{lx}" y="{ly}" text-anchor="middle" font-size="13" fill="#888">phân hàm {q}</text>'
     fig(name, 2 * MID, h, b, cap)
 
-cross_chart('chart', {(1, 6): {'lab': ['A']}, (2, 6): {'lab': ['Mão']}, (4, 6): {'X': 1}, (3, 6): {'dot': 1, 'circ': 1},
-                      (1, 1): {'dot': 1, 'circ': 1}, (4, 7): {'lab': ['Co']}, (1, 8): {'slash': 1}},
-            'Ví dụ sơ đồ răng: ● sâu răng; ○ cần điều trị; X mất răng; / cần nhổ; A trám amalgam; Co trám composite; phục hình ghi bằng chữ (Mão).')
-EXF = {(1, 8): {'lab': ['chưa mọc']}, (1, 7): {'lab': ['A']}, (1, 6): {'dot': 1, 'circ': 1, 'lab': ['Nh-G']}, (1, 2): {'lab': ['xoay']},
-       (1, 1): {'lab': ['Mão']}, (2, 4): {}, (2, 5): {'X': 1}, (2, 6): {}, (2, 7): {'dot': 1, 'circ': 1},
-       (2, 8): {'root': 1, 'slash': 1}, (3, 5): {'lab': ['Co']}, (3, 6): {'lab': ['Mão', 'ĐT']},
-       (3, 7): {'dot': 1, 'circ': 1, 'lab': ['Nh-N']}, (3, 8): {'lab': ['ngầm']}, (4, 1): {'lab': ['LL II']}, (4, 2): {'lab': ['LL II']},
-       (4, 3): {'lab': ['tụt nướu']}, (4, 4): {'lab': ['mòn']}, (4, 5): {'dot': 1, 'circ': 1, 'lab': ['N (cổ)']}, (4, 6): {'X': 1},
-       (4, 7): {'lab': ['nghiêng']}, (4, 8): {'lab': ['ngầm']}}
-cross_chart('chartfull', EXF, 'Sơ đồ răng của người bệnh trong ví dụ, ghi theo bộ ký hiệu ở mục 6.', bridge=(2, 4, 6), h=280)
+# sơ đồ trống: vĩnh viễn và sữa
+chart13('cross8', {}, 'Sơ đồ bộ răng vĩnh viễn: phân hàm 1 (trên phải), 2 (trên trái), 3 (dưới trái), 4 (dưới phải); số răng 1–8 tính từ đường giữa ra.', h=200)
+chart13('cross5', {}, 'Sơ đồ bộ răng sữa: phân hàm 5 (trên phải), 6 (trên trái), 7 (dưới trái), 8 (dưới phải); số răng 1–5.', n=5, h=200, labels=('5', '6', '7', '8'), W=56)
+# vị trí chấm sâu theo mặt răng
+chart13('dotpos', {(1, 6): {'circ': 1, 'dot': ['N']}, (1, 4): {'circ': 1, 'dot': ['G']}, (1, 1): {'circ': 1, 'dot': ['Nh']},
+                   (2, 2): {'circ': 1, 'dot': ['X']}, (2, 6): {'circ': 1, 'dot': ['T']},
+                   (3, 6): {'circ': 1, 'dot': ['Nh']}, (3, 1): {'circ': 1, 'dot': ['X']}, (4, 5): {'circ': 1, 'dot': ['N']}, (4, 7): {'circ': 1, 'dot': ['G']}},
+        'Chấm sâu ghi đúng vị trí mặt răng: R16 mặt ngoài, R14 mặt gần, R11 rìa cắn, R22 mặt xa, R26 mặt trong, R36 mặt nhai, R31 mặt xa, R45 mặt ngoài, R47 mặt gần (vòng tròn: sâu cần trám).', h=230, labels=None)
+# đáp án luyện tập 1
+chart13('ex1', {(1, 8): {'X': 1}, (2, 6): {'X': 1}, (3, 8): {'X': 1}, (4, 7): {'slash': 1}, (1, 5): {'root': 1},
+                (1, 6): {'circ': 1, 'dot': ['Nh']}, (3, 7): {'circ': 1, 'dot': ['Nh']}, (2, 1): {'circ': 1, 'dot': ['N']}, (2, 4): {'circ': 1, 'dot': ['G']},
+                (1, 4): {'note': ['Co']}, (3, 6): {'note': ['A']}, (1, 1): {'note': ['mão toàn sứ']},
+                (3, 1): {'note': ['LL II']}, (4, 1): {'note': ['LL II']}, (4, 4): {'note': ['xoay']}},
+        'Đáp án luyện tập 1.', braces=[(2, 5, 7, 'Cầu răng sứ – KL')], h=300, labels=None)
+# đáp án luyện tập 2
+chart13('ex2', {(1, 6): {'X': 1}, (4, 6): {'X': 1}, (1, 7): {'note': ['nghiêng G']}, (4, 5): {'root': 1, 'slash': 1},
+                (1, 2): {'circ': 1, 'dot': ['X']}, (3, 4): {'circ': 1, 'dot': ['Nh']}, (2, 7): {'note': ['GIC']},
+                (2, 5): {'note': ['chốt + mão KL']}, (3, 8): {'note': ['đang mọc']}, (3, 6): {'note': ['lỗ dò N']}},
+        'Đáp án luyện tập 2.', braces=[(3, 3, 5, 'tụt nướu')], h=300, labels=None)
+chart13('chart', {(1, 6): {'note': ['A']}, (2, 6): {'note': ['mão sứ']}, (4, 6): {'X': 1}, (3, 6): {'circ': 1, 'dot': ['Nh']},
+                 (1, 1): {'circ': 1, 'dot': ['N']}, (4, 7): {'note': ['Co']}, (1, 8): {'slash': 1}},
+        'Ví dụ sơ đồ răng: R18 cần nhổ; R16 trám amalgam; R11 sâu mặt ngoài cần trám; R26 mão sứ; R36 sâu mặt nhai cần trám; R46 mất; R47 trám composite.', h=280, labels=None)
 print('bài 13 xong')
