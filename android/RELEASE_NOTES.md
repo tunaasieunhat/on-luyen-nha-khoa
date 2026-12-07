@@ -1,7 +1,5 @@
-Ôn Luyện Nha Khoa – Version 2.9.3.
+Ôn Luyện Nha Khoa – Version 2.9.4.
 
-- Mục Giáo trình mới: thay cho bài rời, mỗi môn mở là đọc trọn bộ giáo trình ngay trong app, không cần tải PDF. Có mục lục chạm để nhảy tới bài và nút nổi "Mục lục" để quay lại.
-- Slide bài giảng và Luyện từ 5 bậc mở bằng nút ở đầu mỗi bài trong giáo trình.
-- Chia tab môn học: Chuyên ngành và Chuyên ngành khác, kèm ô tìm môn (gõ không dấu hoặc viết tắt, vd. "tmh").
-- Bìa mới cho 8 giáo trình có bé răng dễ thương.
-- App nhẹ hơn khoảng 50 MB vì bỏ các file PDF từng bài.
+- Giáo trình mới: Mô Phỏng Nha Khoa (tab Chuyên ngành) – 13 bài khám bệnh vùng miệng: nguyên tắc khám, khám bệnh nhân mô phỏng, hạch cổ, môi – má – hành lang, khẩu cái, lưỡi, sàn miệng, mô nha chu, răng, thử nghiệm gõ – điện, tầm soát ung thư hốc miệng, ghi phiếu khám.
+- Bài 13. Vẽ và ghi sơ đồ răng: nhận biết răng, đọc tên răng, bộ ký hiệu và bài luyện tập có đáp án.
+- Hơn 25 hình minh họa; bản PDF có đối chiếu thuật ngữ Anh – Việt.
