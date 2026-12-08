@@ -10,9 +10,18 @@ SRC = open(R + '/index.html', encoding='utf8').read()
 J = lambda i: json.loads(re.search(r'<script type="application/json" id="%s">(.*?)</script>' % i, SRC, re.S).group(1).replace('<\\/', '</'))
 T, F = J('theory-data'), J('fixed-data')
 COURSE = {'vlnk': ('Vật liệu nha khoa', 21, 'vlnk'), 'bhm2': ('Bệnh học miệng – Hàm mặt 2', 13, 'bhm2'), 'nhi': ('Nhi khoa', 9, 'nhi'),
-          'mat': ('Mắt', 5, 'mat'), 'tmh': ('Tai – Mũi – Họng', 6, 'tmh'), 'ckh': ('Cắn khớp học', 13, 'ckh')}
+          'mat': ('Mắt', 5, 'mat'), 'tmh': ('Tai – Mũi – Họng', 6, 'tmh'), 'ckh': ('Cắn khớp học', 13, 'ckh'),
+          'nhith': ('Nhi khoa thực hành', 6, 'nhith'), 'tmhth': ('Tai – Mũi – Họng thực hành', 10, 'tmhth'),
+          'dlth': ('Da Liễu thực hành', 10, 'dlth'), 'gpr': ('Giải phẫu răng', 21, 'gpr'), 'shm': ('Sinh học miệng', 7, 'shm'),
+          'mpnk': ('Mô Phỏng Nha Khoa', 13, 'mpnk')}
 TARGET = [f'vlnk-bai-{n}' for n in range(12, 22)] + [f'bhm2-b{n}' for n in range(1, 14)] + [f'nhi-bai-{n}' for n in range(1, 10)] + \
          [f'mat-bai-{n}' for n in range(1, 6)] + [f'tmh-bai-{n}' for n in range(1, 7)] + [f'ckh-b{n}' for n in range(1, 14)]
+# 8/12/2026: thêm slide cho 6 sách chỉ có giáo trình; NEW=1 chỉ sinh các bộ này rồi gộp vào out/gs.json cũ
+NEW = [f'nhith-bai-{n}' for n in range(1, 7)] + [f'tmhth-bai-{n}' for n in range(1, 11)] + [f'dlth-bai-{n}' for n in range(1, 11)] + \
+      [f'gpr-bai-{n}' for n in range(1, 22)] + [f'shm-bai-{n}' for n in range(1, 8)] + [f'mpnk-bai-{n}' for n in range(1, 14)]
+if os.environ.get('NEW'): TARGET = NEW
+import sys; sys.path.insert(0, D); from recap_extra import RECAP
+SVGS = []  # (svg, đường dẫn webp) – chuyển ảnh bằng svg2webp.js
 if os.environ.get('ONLY'): TARGET = [t for t in TARGET if t.startswith(os.environ['ONLY'])]
 TITLE = {l['id']: l for s in F['subjects'] for l in s['lessons']}
 QS = {}
@@ -84,7 +93,11 @@ def lis(ul):
         body = m.group(1); sub = re.search(r'<(ul|ol)>(.*)</\1>', body, re.S)
         head = body[:sub.start()] if sub else body
         t = inline(head)
-        if t: out.append([cap(t, 160), 0])
+        if t and len(t) > 170 and os.environ.get('NEW'):
+            ss = [x for x in re.split(r'(?<=[.;:])\s+(?=[A-ZĐÀ-Ỹ*(])', t) if x]
+            if len(ss) > 1:
+                out.append([cap(ss[0], 170), 0]); out.extend([cap(x, 150), 1] for x in ss[1:3]); t = ''
+        if t: out.append([cap(t, 210 if os.environ.get('NEW') else 160), 0])
         if sub:
             for s2 in re.findall(r'<li>(.*?)</li>', sub.group(2), re.S)[:3]:
                 t2 = inline(s2)
@@ -92,7 +105,7 @@ def lis(ul):
     return out
 
 def table(tb):
-    rows = [[cap(inline(c), 110) for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', r, re.S)] for r in re.findall(r'<tr.*?</tr>', tb, re.S)]
+    rows = [[cap(inline(c), 150 if os.environ.get('NEW') else 110) for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', r, re.S)] for r in re.findall(r'<tr.*?</tr>', tb, re.S)]
     rows = [r for r in rows if r]
     if not rows: return []
     n = max(len(r) for r in rows); rows = [r + [''] * (n - len(r)) for r in rows]
@@ -101,7 +114,7 @@ def table(tb):
 
 def note(div, cls):
     kind = cls.split()[-1]; body = div[div.find('>') + 1:div.rfind('</div>')]
-    m = re.match(r'\s*<p>\s*<strong>([^<]{1,60}?):?\s*</strong>:?\s*', body)
+    m = re.match(r'\s*(?:<p>)?\s*<(?:strong|b)>([^<]{1,60}?)[:.]?\s*</(?:strong|b)>[:.]?\s*', body)
     lab = m.group(1).strip().rstrip(':') if m else {'tip': 'Mẹo nhớ', 'why': 'Hiểu nhanh', 'warn': 'Lưu ý', 'key': 'Ghi nhớ'}.get(kind, 'Ghi nhớ')
     t = inline(body[m.end():] if m else body)
     t = re.sub(r'^(\**)(\w)', lambda m: m.group(1) + m.group(2).upper(), t)
@@ -125,14 +138,22 @@ def deck(lesson):
     h = T['lessons'][lesson]['html']; BL = blocks(h)
     S = [{'k': 'title', 'gs': 1, 'b': b, 't': L['title'], 'course': course, 'tot': total}]
     goal, recap, slides, cur, nfig = [], [], [], None, 0
-    sec, h4 = 'Mở đầu', 'Hiểu nhanh'
+    sec, h4 = 'Mở đầu', 'Hiểu nhanh'; mode = ''; h3s = []
     def new(cont=False):
         nonlocal cur
         if cur and (cur.get('items') or cur.get('rows') or cur.get('fig') or cur.get('note')): slides.append(cur)
         cur = {'k': 'c', 'gs': 1, 'b': b, 'sec': sec, 'h': (h4 or sec) + (' (tiếp)' if cont else '')}
     new()
     for tag, cls, raw in BL:
-        if tag == 'h3': sec = cap(sent(re.sub(r'^\s*\d+(\.\d+)*\.?\s*', lambda m: m.group(0), inline(raw))), 70); h4 = ''; new(); continue
+        if tag == 'h3':
+            t3 = re.sub(r'^\s*\d+(\.\d+)*\.?\s*', '', inline(raw))
+            mode = 'goal' if re.match(r'Mục tiêu', t3) else ('skip' if re.match(r'Bảng kiểm', t3) else '')
+            h3s.append(t3)
+            sec = cap(sent(re.sub(r'^\s*\d+(\.\d+)*\.?\s*', lambda m: m.group(0), inline(raw))), 70); h4 = ''; new(); continue
+        if mode == 'skip': continue
+        if mode == 'goal':
+            if tag in ('ul', 'ol'): goal = [cap(t, 150) for t, lv in lis(raw) if lv == 0][:5]
+            continue
         if tag in ('h4', 'h5'): h4 = cap(inline(raw), 80); new(); continue
         if tag == 'div' and 'th-note' in cls:
             n = note(raw, cls)
@@ -141,7 +162,9 @@ def deck(lesson):
             if n['lab'].lower().startswith('ghi nhớ cả bài'):
                 li = [inline(x) for x in re.findall(r'<li>(.*?)</li>', raw, re.S)]
                 if li: recap = [cap(x, 170) for x in li if x][:8]; continue
-                recap = [cap(x.strip(' .'), 170) for x in re.split(r'(?<=[.;])\s+(?=[A-ZĐÀ-Ỹ*])', n['t']) if len(x.strip()) > 3][:8]; continue
+                parts = re.split(r'(?<=[.;])\s+(?=[A-ZĐÀ-Ỹ*])', n['t'])
+                if len(parts) < 3: parts = re.split(r'(?<=[.;])\s+', n['t'])
+                recap = [cap(x.strip(' .;')[:1].upper() + x.strip(' .;')[1:], 170) for x in parts if len(x.strip()) > 3][:8]; continue
             n['t'] = cap(n['t'], 230)
             if cur.get('note') or len(cur.get('items', [])) > 3 or (cur.get('rows') and len(cur['rows']) > 4): new(True)
             cur['note'] = n; continue
@@ -166,6 +189,14 @@ def deck(lesson):
                 if cur.get('rows') or cur.get('fig') or cur.get('note') or len(cur.get('items', [])) > 1: new(True)
                 if not cur.get('items'): cur['tfirst'] = 1
                 cur['rows'] = [rows[0]] + body[i:i + 5]
+            continue
+        if tag == 'figure' and '<svg' in raw and '<img' not in raw:
+            sv = re.search(r'<svg.*?</svg>', raw, re.S).group(0)
+            w = re.search(r'<svg[^>]*\swidth="([\d.]+)"', sv); hh = re.search(r'<svg[^>]*\sheight="([\d.]+)"', sv)
+            capt = re.sub(r'^\s*Hình\s*\d+(\.\d+)*\.?\s*', '', inline(re.search(r'<figcaption>(.*?)</figcaption>', raw, re.S).group(1)) if '<figcaption>' in raw else '').replace('**', '')
+            if cur.get('fig') or cur.get('rows'): new(True)
+            nfig += 1; rel = f'slides/{COURSE[sub][2]}/fig/{lesson}-s{nfig:02d}.webp'; SVGS.append((sv, rel))
+            cur['fig'] = {'src': rel, 'cap': cap(capt, 120) or 'Hình minh họa', 'w': int(float(w.group(1))) if w else 800, 'h': int(float(hh.group(1))) if hh else 600}
             continue
         if tag == 'figure':
             m = re.search(r'<img[^>]*src="([^"]+)"[^>]*?(?:width="(\d+)")?[^>]*?(?:height="(\d+)")?', raw)
@@ -198,7 +229,10 @@ def deck(lesson):
     slides = packed
     for s in slides:
         if s.get('rows'): assert len({len(r) for r in s['rows']}) == 1
-    if not goal: goal = ['Nắm các ý chính của bài']
+    if not goal:
+        hs = [x for x in h3s if not re.match(r'(Ca lâm sàng|Tự lượng giá|Ghi kết quả)', x)]
+        goal = [cap('Nắm được ' + x[0].lower() + x[1:], 150) if x and not re.match(r'[A-ZĐ]{2,}', x) else cap('Nắm được ' + x, 150) for x in hs][:5] or ['Nắm các ý chính của bài']
+    if not recap and lesson in RECAP: recap = RECAP[lesson]
     if not recap:
         p = f'{R}/tools/daitu/data/fc/{lesson}.txt'
         if os.path.exists(p):
@@ -222,7 +256,8 @@ def deck(lesson):
     return out
 
 if __name__ == '__main__':
-    G = {}
+    G = json.load(open(OUT + '/gs.json', encoding='utf8')) if os.environ.get('NEW') else {}
     for l in TARGET:
         G[l] = deck(l); print(l, len(G[l]), 'slide', G[l][0]['nq'], 'câu', sum(1 for s in G[l] if s.get('fig')), 'hình')
     json.dump(G, open(OUT + '/gs.json', 'w', encoding='utf8'), ensure_ascii=False)
+    if SVGS: json.dump(SVGS, open(OUT + '/svgs.json', 'w', encoding='utf8'), ensure_ascii=False); print('cần chuyển', len(SVGS), 'hình SVG: node svg2webp.js')

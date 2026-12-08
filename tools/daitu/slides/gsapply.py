@@ -19,7 +19,9 @@ var A3_DECKS = %s;
     const t = S[0], base = DLS_BASE; DLS_BASE = '';
     let h; try { h = dlsSlide(S, i, p); } finally { DLS_BASE = base; }
     return h.replace('Da Liễu · Ôn Luyện Nha Khoa', avsEsc(t.course) + ' · Ôn Luyện Nha Khoa').replace('<small>/11</small>', '<small>/' + t.tot + '</small>')
-      .replace('Bạn đã học hết 11 bài Da Liễu.', 'Bạn đã học hết ' + t.tot + ' bài ' + avsEsc(t.course) + '.').replace('class="avs dl', 'class="avs dl gs gs-' + (S[i].gk || ''));
+      .replace('Bạn đã học hết 11 bài Da Liễu.', 'Bạn đã học hết ' + t.tot + ' bài ' + avsEsc(t.course) + '.').replace('class="avs dl', 'class="avs dl gs gs-' + (S[i].gk || ''))
+      .replace('<div class="two dl-two"><div class="col"></div>', '<div class="two dl-two gs-fo">')
+      .replace(t.nq ? '\u0000' : /<span>0 câu trắc nghiệm<\/span>/, '').replace(t.nq ? '\u0000' : /<li><span>Làm lại các slide <b>Kiểm tra nhanh<\/b>[^]*?<\/li>/, '<li><span>Tự trả lời các câu hỏi ở slide <b>Tự lượng giá</b> (nếu có) hoặc tóm tắt bài bằng sơ đồ.</span></li>');
   }
   avsSlide = function (S, i, p) { return S && S[0] && S[0].gs ? gsSlide(S, i, p) : prev(S, i, p); };
   avsThumb = function (x, i) { return x && x.gs ? dlsThumb(x) : prevT(x, i); };
@@ -46,6 +48,13 @@ CSS = """/* @@GS-CSS: màu slide theo môn (đại tu) */
 .avs.dl.gs-mat{--a-teal:#2C5FA8;--a-teal-d:#1E4378;--a-teal-s:#E3ECF8;--a-line:#C9D8EE;--a-mut:#5B6678;--a-ink:#1C2433}
 .avs.dl.gs-tmh{--a-teal:#3E7F4E;--a-teal-d:#2A5A36;--a-teal-s:#E4F2E7;--a-line:#C8E2CE;--a-mut:#5C6E60;--a-ink:#1E2B21}
 .avs.dl.gs-ckh{--a-teal:#22786A;--a-teal-d:#17544A;--a-teal-s:#E0F2EE;--a-line:#C2E1DA;--a-mut:#566D68;--a-ink:#1A2B28}
+.avs.dl.gs-nhith{--a-teal:#A33C26;--a-teal-d:#76291A;--a-teal-s:#F8E6E1;--a-line:#EBCBC3;--a-mut:#76605A;--a-ink:#2C1D19}
+.avs.dl.gs-tmhth{--a-teal:#1F4E79;--a-teal-d:#153757;--a-teal-s:#E2EBF4;--a-line:#C6D6E7;--a-mut:#586678;--a-ink:#1A2330}
+.avs.dl.gs-dlth{--a-teal:#9A3F6B;--a-teal-d:#6E2C4C;--a-teal-s:#F6E5EE;--a-line:#E8C9D8;--a-mut:#735E69;--a-ink:#2B1C23}
+.avs.dl.gs-gpr{--a-teal:#2E6E8E;--a-teal-d:#1F4F67;--a-teal-s:#E2EFF5;--a-line:#C5DDE8;--a-mut:#586A73;--a-ink:#1A272D}
+.avs.dl.gs-shm{--a-teal:#5B7A2E;--a-teal-d:#40581F;--a-teal-s:#EBF2E0;--a-line:#D3E2BE;--a-mut:#646E58;--a-ink:#222A19}
+.avs.dl.gs-mpnk{--a-teal:#B5651D;--a-teal-d:#834813;--a-teal-s:#FAEBDC;--a-line:#EDD3BA;--a-mut:#7A6655;--a-ink:#2E2216}
+.avs .two.dl-two.gs-fo{grid-template-columns:minmax(0,1fr)}.avs .two.gs-fo img{max-height:62cqh;width:auto;max-width:100%;margin:0 auto;display:block}
 /* @@GS-CSS-END */
 """
 for f in sys.argv[1:]:
