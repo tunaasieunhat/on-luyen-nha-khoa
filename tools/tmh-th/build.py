@@ -1,5 +1,6 @@
 # Giáo trình "Tai Mũi Họng thực hành" (10 bài) theo form chuẩn 30/11/2026:
 # bìa phong cách bộ giáo trình (không tiêu đề phụ), mục lục = tên bài + nguồn biên soạn, nội dung = tên bài + bài, Times New Roman.
+# Bản 8/12/2026: bài 2–10 viết lại theo hướng bệnh học – Đặc điểm bệnh, Lâm sàng, Chẩn đoán sơ bộ, Chẩn đoán phân biệt, Cận lâm sàng, Điều trị (bài 1 giữ dạng kỹ năng khám).
 #   node shot.js cover.html out/cover.png out/cover-1x.png      (chạy từ thư mục có playwright)
 #   python3 -I build.py                                          -> out/GiaoTrinh-Tai-Mui-Hong-thuc-hanh.pdf + out/TMHTH-Bai-0N-*.pdf
 import os, sys, json, html, subprocess
