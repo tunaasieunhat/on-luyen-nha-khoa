@@ -48,5 +48,5 @@ if __name__ == '__main__':
     if mode == 'patch':
         shutil.copyfile(f'{D}/out/{B["pdf"]}', f'{R}/pdf/{B["pdf"]}')
         for rel, im in r[4].items():
-            os.makedirs(os.path.dirname(f'{R}/{rel}'), exist_ok=True); im.save(f'{R}/{rel}', 'WEBP', quality=72, method=6)
+            os.makedirs(os.path.dirname(f'{R}/{rel}'), exist_ok=True); im.save(f'{R}/{rel}', 'WEBP', quality=50, method=6)
         print('đã chép PDF và', len(r[4]), 'hình')
