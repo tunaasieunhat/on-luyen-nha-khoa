@@ -1,108 +1,159 @@
-<p class="lead">Đề tham khảo 3: Word “Ngon miệng mà không tăng cân” (WordArt, đoạn có khung đổ bóng, chia 2 cột, tiêu đề đánh số có gạch dưới, chèn ảnh); Excel kinh doanh trái cây (VLOOKUP lồng IF, hàm AND, định dạng phần trăm và ngày); PowerPoint “Nước trên mặt trăng sao Thổ” (theme, hình khối, hiệu ứng biến mất).</p>
+<p class="lead">Excel là phần mềm bảng tính: tổ chức, tính toán, thống kê số liệu và vẽ biểu đồ. Bài này giúp làm quen màn hình Excel, các thao tác với trang tính (sheet) và tập tin (workbook), địa chỉ ô – khối ô, điền tự động AutoFill và 4 kiểu dữ liệu.</p>
 
-<h3>Phần I. Word – Ngon miệng mà không tăng cân</h3>
-<p><b>Yêu cầu đề:</b> mở tập tin DULIEU_WORD trong ổ D (đã có sẵn chữ), định dạng theo mẫu, rồi lưu lại với tên của mình. Vì chữ có sẵn nên đề này <b>chỉ chấm phần trình bày</b>.</p>
-<div class="tip"><b>Mở tập tin có sẵn:</b> File → Open → Browse → chọn ổ <b>D:</b> → nhắp đúp DULIEU_WORD. Lưu ngay bằng <b>File → Save As</b> với tên của bạn rồi mới làm, để không ghi đè lên tập tin gốc.</div>
-
-<h4>Bước 1. Tiêu đề WordArt “Ngon miệng mà không tăng cân”</h4>
+<h3>Giới thiệu Microsoft Excel</h3>
+<ul>
+<li>Tập tin Excel có phần mở rộng <b>.xlsx</b> (Excel 2003 trở về trước: .xls) và được gọi là một <b>Workbook</b> (bảng tính).</li>
+<li>Một Workbook gồm nhiều <b>Worksheet</b> (trang tính, gọi tắt là sheet) – giống một cuốn sổ có nhiều trang. Ngoài sheet còn có thể có Chartsheet (trang chỉ chứa biểu đồ).</li>
+<li>Mỗi Worksheet là một lưới gồm <b>1 048 576 dòng</b> (đánh số 1, 2, 3…) và <b>16 384 cột</b> (đặt tên A, B, …, Z, AA, AB, …, XFD). Chỗ giao giữa dòng và cột là <b>ô (Cell)</b>.</li>
+</ul>
+<p><b>Chức năng của bảng tính</b>: tổ chức, lưu trữ và xử lý số liệu; tính toán số học và đại số; phân tích thống kê, vẽ đồ thị, biểu đồ.</p>
+<p style="text-align:center;font-weight:bold;color:#1F4E79">Workbook (tập tin .xlsx) ➜ nhiều Worksheet / Chartsheet ➜ mỗi sheet 1 048 576 dòng × 16 384 cột ➜ ô (Cell)</p>
+{{fig:gv-s190|Cấu trúc của một Workbook}}
+<h4>Khởi động Excel – 3 cách</h4>
 <ol>
-<li>Bôi đen dòng tiêu đề (nếu tập tin đã có) hoặc đặt con trỏ ở dòng đầu.</li>
-<li><b>Insert → WordArt</b> → chọn kiểu chữ đen, viền dày.</li>
-<li>Thẻ Shape Format → <b>Wrap Text → Top and Bottom</b> để WordArt nằm riêng một hàng. Kéo ra giữa trang.</li>
+<li><b>Start → All Programs → Microsoft Office → Microsoft Excel 2010</b> (Windows 10/11: Start → gõ “Excel”).</li>
+<li>Nhấp đúp biểu tượng Excel trên Desktop.</li>
+<li>Nhấp đúp một tập tin Excel có sẵn.</li>
 </ol>
-{{fig:w-wordart-gallery|Insert → WordArt: bảng kiểu chữ nghệ thuật}}
 
-<h4>Bước 2. Đoạn “Nên lựa chọn những món ăn…” có khung đổ bóng</h4>
-<ol>
-<li>Bôi đen đoạn này → Ctrl + B (đậm).</li>
-<li>Thẻ Home → nhóm Paragraph → mũi tên nút <b>Borders</b> → <b>Borders and Shading…</b></li>
-<li>Thẻ <b>Borders</b>: ô Setting chọn <b>Shadow</b> (khung có bóng), Width chọn <b>1 ½ pt</b> hoặc <b>2 ¼ pt</b>, ô Apply to: <b>Paragraph</b> → OK.</li>
-</ol>
-{{fig:w-para-border|Borders and Shading → thẻ Borders: Setting (Box/Shadow/3-D…), Style, Width, Apply to}}
-
-<h4>Bước 3. Chia 2 cột cho 4 mục bên dưới</h4>
-<p>Bôi đen từ “Súp” đến hết đoạn “Trái cây và rau quả” → <b>Layout → Columns → Two</b> (mẫu không có đường kẻ giữa nên bấm thẳng Two là đủ).</p>
-<div class="warn">Đặt con trỏ vào cuối đoạn “Phô mai…” rồi <b>Layout → Breaks → Column</b> nếu muốn mục 3 bắt đầu ở đầu cột phải giống mẫu.</div>
-
-<h4>Bước 4. Bốn tiêu đề đánh số 1, 2, 3, 4 có gạch dưới</h4>
-<ol>
-<li>Bôi đen tiêu đề “Súp”, giữ phím <b>Ctrl</b> và bôi đen thêm 3 tiêu đề còn lại (chọn nhiều chỗ cùng lúc).</li>
-<li>Home → mũi tên nút <b>Numbering</b> → chọn kiểu <b>1. 2. 3.</b></li>
-<li>Bấm Ctrl + B, Ctrl + U (đậm, gạch chân).</li>
-<li>Đường kẻ dài dưới mỗi tiêu đề: mũi tên nút Borders → <b>Bottom Border</b>.</li>
-</ol>
-{{fig:w-numbering-lib|Home → Numbering → Numbering Library: chọn kiểu “1.”}}
-<div class="tip">Nếu chọn từng tiêu đề riêng, Word có thể đánh số “1” cho mọi tiêu đề. Khi đó nhắp phải vào số sai → <b>Continue Numbering</b> (đánh số tiếp).</div>
-
-<h4>Bước 5. Chèn ảnh phô mai</h4>
-<ol>
-<li>Đặt con trỏ vào đoạn “Nếu thức uống của bạn…”.</li>
-<li><b>Insert → Pictures → This Device…</b> → tìm ảnh (giám thị thường để sẵn trong ổ D) → Insert.</li>
-<li>Thẻ Picture Format → <b>Wrap Text → Square</b> → kéo ảnh sang bên phải đoạn văn, kéo nút tròn ở góc để chỉnh cỡ.</li>
-</ol>
+<h3>Màn hình làm việc của Excel</h3>
+{{fig:ui-excel|Giao diện Excel 2021 (chụp thật)}}
+{{fig:gv-s193|Các thành phần màn hình Excel 2010 (bài giảng)}}
+<table>
+<tr><th style="width:30%">Thành phần</th><th>Công dụng</th></tr>
+<tr><td>Quick Access Toolbar</td><td>Thanh lệnh nhanh: Save, Undo, Redo</td></tr>
+<tr><td>Ribbon</td><td>Các thẻ lệnh: File, Home, Insert, Page Layout, Formulas, Data, Review, View</td></tr>
+<tr><td><b>Name Box</b></td><td>Ô bên trái thanh công thức: hiện <b>địa chỉ ô đang chọn</b> (ví dụ A1); gõ địa chỉ vào đây rồi Enter để nhảy tới ô đó</td></tr>
+<tr><td><b>Formula Bar</b> (thanh công thức, có chữ fx)</td><td>Hiện <b>nội dung thật</b> hoặc <b>công thức</b> của ô đang chọn; có thể sửa tại đây</td></tr>
+<tr><td>Tiêu đề cột và dòng</td><td>Chữ cái A, B, C… (cột) và số 1, 2, 3… (dòng); nhấp vào để chọn cả cột/dòng</td></tr>
+<tr><td>Scroll Bar</td><td>Thanh cuộn ngang/dọc</td></tr>
+<tr><td><b>Worksheet Tab</b></td><td>Các thẻ tên sheet ở góc dưới trái (Sheet1, Sheet2…), nhấp để chuyển sheet</td></tr>
+<tr><td>Status Bar</td><td>Thanh trạng thái: khi chọn nhiều ô số, hiện nhanh Average, Count, Sum</td></tr>
+</table>
 <div class="row2">
-{{fig:w-pictures-menu|Insert → Pictures → This Device (ảnh trong máy)}}
-{{fig:w-wrap-menu|Wrap Text → Square: chữ chạy quanh ảnh}}
+{{fig:rib-x-home|Thẻ Home: phông chữ, canh lề, định dạng số, chèn/xóa ô (chụp thật)}}
+{{fig:rib-x-formulas|Thẻ Formulas: thư viện hàm (chụp thật)}}
 </div>
 
-<h3>Phần II. Excel – Kinh doanh trái cây tháng 01 năm 2021</h3>
-{{fig:d3-excel-result|Kết quả làm thật. Ô đang chọn G5 hiện công thức Trị giá trên thanh fx.}}
-<h4>Bước 1. Nhập bảng</h4>
+<h3>Phóng to – thu nhỏ và chế độ hiển thị</h3>
+<ul>
+<li><b>Zoom</b>: thanh trượt ở góc dưới phải – nhấp nút <b>+</b> để phóng to, <b>−</b> để thu nhỏ, hoặc kéo con trượt. Cũng có thể giữ <b>Ctrl</b> + lăn chuột.</li>
+<li><b>Chế độ hiển thị</b>: thẻ <b>View → Workbook Views</b> (hoặc 3 nút cạnh thanh Zoom):
 <table>
-<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
-<tr><td>A1:I1</td><td>KINH DOANH TRÁI CÂY THÁNG 01 NĂM 2021 – Merge &amp; Center, đậm</td></tr>
-<tr><td>A2:I2</td><td>Mã hàng, Loại, Tên hàng, Ngày xuất, Đơn giá, Số lượng, Trị giá, % phí vận chuyển, Thành tiền</td></tr>
-<tr><td>A3:I8</td><td>6 dòng dữ liệu. Gõ % trực tiếp: <b>3%</b>, <b>2.5%</b>…</td></tr>
-<tr><td>A11</td><td>Chữ “Bảng phụ”</td></tr>
-<tr><td>A12:D16</td><td>Mã hàng, Tên hàng, Đơn giá 1, Đơn giá 2 + 4 dòng C/B/X/M</td></tr>
-</table>
-<div class="tip"><b>Gõ ngày cho chắc:</b> gõ dạng <b>năm-tháng-ngày</b>, ví dụ <b>2021-02-01</b>. Excel hiểu đúng dù máy cài kiểu ngày Mỹ hay Việt. Sau đó định dạng Custom <b>dd/mm/yyyy</b> như ở Bài 10.</div>
+<tr><th style="width:30%">Chế độ</th><th>Dùng khi</th></tr>
+<tr><td><b>Normal</b></td><td>Mặc định – nhập liệu, tính toán</td></tr>
+<tr><td><b>Page Layout</b></td><td>Xem trang tính <b>như khi in</b> (thấy lề, đầu trang, chân trang)</td></tr>
+<tr><td><b>Page Break Preview</b></td><td>Hiện đường <b>phân cách trang</b> màu xanh; kéo thả đường này để chia lại trang in</td></tr>
+</table></li>
+</ul>
+<div class="row2">
+{{fig:gv-s194|Thanh Zoom và 3 nút chế độ xem}}
+{{fig:gv-s195|Thẻ View → Workbook Views}}
+</div>
 
-<h4>Bước 2. Công thức ở dòng 3 (kéo xuống tới dòng 8)</h4>
-<table class="qa">
-<tr><th>Cột</th><th>Công thức</th><th>Đọc thành lời</th></tr>
-<tr><td>Tên hàng (C3)</td><td>=VLOOKUP(A3,$A$13:$D$16,2,0)</td><td>Tìm mã hàng trong bảng phụ, lấy cột 2</td></tr>
-<tr><td>Đơn giá (E3)</td><td>=IF(B3=1,VLOOKUP(A3,$A$13:$D$16,3,0),VLOOKUP(A3,$A$13:$D$16,4,0))</td><td>Loại 1 thì lấy cột 3 (Đơn giá 1), còn lại lấy cột 4 (Đơn giá 2)</td></tr>
-<tr><td>Trị giá (G3)</td><td>=IF(AND(C3="Xoài",F3>=500),E3*F3*90%,E3*F3)</td><td>Là Xoài <b>và</b> số lượng từ 500 thì giảm 10%</td></tr>
-<tr><td>Thành tiền (I3)</td><td>=G3+G3*H3</td><td>Trị giá cộng phí vận chuyển</td></tr>
-</table>
-{{fig:d3-fx-ifvlookup|Ô E4 đang chọn: thanh fx hiện công thức IF lồng hai VLOOKUP}}
-<div class="tip"><b>Mẹo viết gọn:</b> Đơn giá có thể viết <b>=VLOOKUP(A3,$A$13:$D$16,IF(B3=1,3,4),0)</b> – cho IF chọn số cột. Kết quả giống hệt.</div>
-<p><b>Kiểm tra:</b> dòng X (Xoài), loại 1, SL 500 → 10.000 × 500 × 90% = <b>4.500.000</b>; thành tiền = 4.500.000 + 4% = <b>4.680.000</b>.</p>
-<h4>Bước 3. Trình bày</h4>
+<h3>Thao tác với trang tính (Worksheet)</h3>
+<h4>Chèn sheet mới – 4 cách</h4>
 <ol>
-<li>Ô Name Box gõ <b>E3:E8,G3:G8,I3:I8,C13:D16</b> → Enter → nút dấu phẩy <b>,</b> (Comma Style) ở nhóm Number → bấm <b>Decrease Decimal</b> 2 lần để bỏ số lẻ.</li>
-<li>Name Box gõ <b>A2:I8,A12:D16</b> → nút Borders → <b>All Borders</b>.</li>
-<li>Dòng tiêu đề cột: đậm, canh giữa, <b>Wrap Text</b>.</li>
+<li>Nhấp biểu tượng <b>Insert Worksheet</b> (dấu ⊕ hoặc nút có hình ngôi sao) ở cuối dãy thẻ sheet.</li>
+<li><b>Home → Cells → Insert → Insert Sheet</b>.</li>
+<li>Nhấp phải vào tên sheet bất kỳ → <b>Insert…</b> → chọn <b>Worksheet</b> → <b>OK</b>.</li>
+<li>Nhấn <b>Shift + F11</b>.</li>
 </ol>
-{{fig:x-borders-menu|Home → Borders → All Borders: kẻ khung mọi ô}}
-
-<h3>Phần III. PowerPoint – Nước trên mặt trăng sao Thổ</h3>
-<h4>Bước 1. Theme Civic</h4>
-<p>Design → chọn <b>Civic</b> (có trong Office 2010; Office 2021 không còn, tự luyện thì chọn theme có nền họa tiết tương tự).</p>
-<h4>Bước 2. Slide 1</h4>
-<ol>
-<li>Tiêu đề: <b>NƯỚC TRÊN MẶT TRĂNG SAO THỔ</b>.</li>
-<li>Hai khung “1. Giới thiệu”, “2. Sự sống”: <b>Insert → Shapes → Rounded Rectangle</b> (hình chữ nhật bo góc) → kéo khung → gõ chữ. Chọn hình → Shape Format → Shape Styles → kiểu nền tối viền đậm.</li>
-<li>Tạo khung thứ 2 nhanh: chọn khung 1 → <b>Ctrl + D</b> (nhân bản) → kéo xuống → sửa chữ.</li>
-</ol>
-<h4>Bước 3. Slide 2</h4>
-<ol>
-<li>Ctrl + M thêm slide; tiêu đề <b>Sự sống</b>.</li>
-<li>Insert → Shapes → nhóm Rectangles → <b>Snip Diagonal Corner Rectangle</b> (chữ nhật cắt 2 góc chéo) → gõ đoạn “NASA hôm qua (10-3) thông báo…”.</li>
-</ol>
-<h4>Bước 4. Hiệu ứng</h4>
-<ol>
-<li><b>Chuyển slide:</b> Transitions → chọn một hiệu ứng bất kỳ → Apply To All.</li>
-<li><b>Biến mất cho từng đối tượng:</b> bấm vào từng hình/khung chữ → Animations → mở bảng hiệu ứng → nhóm <b>Exit</b> (ngôi sao đỏ) → chọn một hiệu ứng (Fade, Fly Out…). Làm cho tất cả đối tượng trên 2 slide.</li>
-</ol>
-{{fig:p-anim-gallery-exit|Nhóm Exit (sao đỏ) = hiệu ứng biến mất}}
-
-<h3>Lỗi thường gặp ở đề 3</h3>
+{{fig:gv-s196|Nút Insert Worksheet (Shift + F11) cạnh các thẻ sheet}}
+<h4>Menu chuột phải trên thẻ sheet</h4>
+<p>Nhấp phải vào tên sheet → chọn:</p>
 <table>
-<tr><th style="width:38%">Lỗi</th><th>Cách tránh</th></tr>
-<tr><td>Trị giá của Xoài không giảm</td><td>Chữ trong ngoặc kép phải gõ đúng dấu: <b>"Xoài"</b>. Viết “Xoai” không dấu là sai.</td></tr>
-<tr><td>Dùng OR thay cho AND</td><td>Đề nói “là Xoài <b>và</b> số lượng từ 500” → AND (cả hai đúng).</td></tr>
-<tr><td>“Từ 500 trở lên” viết thành &gt;500</td><td>“Từ … trở lên” là <b>&gt;=</b>.</td></tr>
-<tr><td>Ghi đè tập tin DULIEU_WORD</td><td>Save As với tên mới ngay khi vừa mở.</td></tr>
+<tr><th style="width:28%">Lệnh</th><th>Công dụng</th></tr>
+<tr><td>Insert</td><td>Chèn sheet mới</td></tr>
+<tr><td><b>Delete</b></td><td>Xóa sheet đang chọn (không hoàn tác được!)</td></tr>
+<tr><td><b>Rename</b></td><td>Đổi tên sheet (hoặc nhấp đúp vào tên sheet) → gõ tên → Enter</td></tr>
+<tr><td><b>Move or Copy…</b></td><td>Di chuyển sheet hoặc tạo bản sao (đánh dấu <i>Create a copy</i>)</td></tr>
+<tr><td>Protect Sheet…</td><td>Đặt mật khẩu bảo vệ, không cho sửa sheet</td></tr>
+<tr><td><b>Tab Color</b></td><td>Tô màu cho thẻ tên sheet</td></tr>
+<tr><td>Hide / Unhide…</td><td>Ẩn sheet / hiện lại các sheet đang ẩn</td></tr>
+<tr><td>Select All Sheets</td><td>Chọn tất cả các sheet</td></tr>
 </table>
+{{fig:c-x-sheet-menu|Nhấp phải vào thẻ sheet: Insert, Delete, Rename, Move or Copy, Tab Color, Hide… (chụp thật)}}
+{{fig:gv-s197|Menu chuột phải trên thẻ sheet trong Excel 2010}}
+
+<h3>Thao tác với tập tin (Workbook)</h3>
+<h4>Tạo bảng tính mới</h4>
+<ul>
+<li>Mở chương trình Excel (chọn <b>Blank workbook</b>); hoặc</li>
+<li><b>File → New → Blank Workbook</b> (Excel 2010: nhấn thêm <b>Create</b>); hoặc <b>Ctrl + N</b>.</li>
+</ul>
+<h4>Mở tập tin</h4>
+<ul>
+<li><b>File → Recent</b>: mở nhanh tập tin đã mở gần đây.</li>
+<li><b>File → Open</b> (Ctrl + O, hoặc nút Open trên Quick Access) → chọn nơi chứa tập tin → nhấp tập tin → <b>Open</b> (hoặc Enter).</li>
+</ul>
+{{fig:gv-s199|Hộp Open: chọn nơi chứa, chọn tập tin, nhấn Open}}
+<h4>Lưu bảng tính</h4>
+<ul>
+<li><b>File → Save</b>; hoặc nút <b>Save</b> trên Quick Access; hoặc <b>Ctrl + S</b> (Shift + F12).</li>
+<li>Lưu với tên mới hoặc nơi mới: <b>File → Save As</b> (hoặc <b>F12</b>) → chọn nơi lưu → nhập tên ở File name → <b>Save</b>.</li>
+</ul>
+{{fig:gv-s201|Hộp Save As trong Excel 2010}}
+<h4>Đóng tập tin</h4>
+<ul>
+<li><b>File → Close</b>; hoặc nút <b>Close (✕)</b> góc trên phải; hoặc <b>Ctrl + F4</b> / <b>Ctrl + W</b>.</li>
+<li>Nếu có thay đổi chưa lưu, Excel hỏi: <b>Save</b> (lưu thay đổi) – <b>Don’t Save</b> (không lưu) – <b>Cancel</b> (không đóng nữa).</li>
+</ul>
+{{fig:gv-s202|Hộp thông báo khi đóng tập tin chưa lưu}}
+
+<h3>Địa chỉ ô và khối ô</h3>
+<h4>Địa chỉ ô</h4>
+<p>Mỗi ô được gọi tên bằng <b>địa chỉ ô</b>: <b>tên cột trước, số dòng sau</b>. Ví dụ <b>A1</b> là ô ở cột A, dòng 1; <b>C5</b> là ô cột C, dòng 5. Ô đang chọn có viền đậm, địa chỉ hiện ở Name Box.</p>
+{{fig:gv-s203|Ô A1 đang được chọn, Name Box hiện A1}}
+<h4>Địa chỉ khối ô (vùng)</h4>
+<p>Khối ô là vùng gồm nhiều ô liền nhau, viết theo quy tắc:</p>
+<p style="text-align:center"><b>&lt;địa chỉ ô trên cùng bên trái&gt;<span style="color:#C00">:</span>&lt;địa chỉ ô dưới cùng bên phải&gt;</b></p>
+<p>Ví dụ <b>B2:D5</b> là khối từ ô B2 đến ô D5 (3 cột × 4 dòng = 12 ô).</p>
+<table style="width:60%;margin-left:auto;margin-right:auto;text-align:center">
+<tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+<tr><th>1</th><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>2</th><td></td><td style="background:#CFE2F3"><b>B2</b></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td></td></tr>
+<tr><th>3</th><td></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td></td></tr>
+<tr><th>4</th><td></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td></td></tr>
+<tr><th>5</th><td></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"></td><td style="background:#CFE2F3"><b>D5</b></td><td></td></tr>
+</table>
+{{fig:gv-s204|Khối ô B2:D5}}
+<h4>Chọn ô, khối ô</h4>
+<p>Trước khi định dạng, sao chép hay nhập dữ liệu phải chọn ô/khối ô:</p>
+<ul>
+<li><b>Chọn 1 ô</b>: nhấp chuột vào ô.</li>
+<li><b>Chọn khối ô</b> – cách 1: rê chuột từ ô đầu đến ô cuối của khối; cách 2: nhấp ô đầu → giữ <b>Shift</b> → nhấp ô cuối.</li>
+<li>Chọn nhiều khối rời nhau: giữ <b>Ctrl</b> khi rê chọn các khối tiếp theo.</li>
+<li>Chọn cả cột/dòng: nhấp vào tiêu đề cột/dòng. Chọn cả sheet: <b>Ctrl + A</b>.</li>
+</ul>
+
+<h3>Điền dữ liệu tự động (AutoFill)</h3>
+<p>AutoFill điền nhanh một <b>dãy dữ liệu theo quy luật</b> (1, 2, 3…; 5, 10, 15…; Thứ 2, Thứ 3…; tháng 1, 2, 3…) hoặc chép công thức xuống nhiều ô.</p>
+<ol>
+<li>Nhập giá trị đầu tiên vào ô thứ nhất (ví dụ A1 = 1).</li>
+<li>Nhập giá trị kế tiếp vào ô thứ hai (A2 = 2) – để Excel hiểu bước nhảy.</li>
+<li>Chọn khối hai ô vừa nhập (A1:A2).</li>
+<li>Trỏ chuột vào <b>góc dưới bên phải</b> vùng chọn (nút vuông nhỏ – <b>Fill Handle</b>) đến khi con trỏ thành dấu <b>+ đen mảnh</b> → rê xuống các ô cần điền → thả chuột.</li>
+</ol>
+{{fig:x-fill|Kéo nút Fill Handle ở góc dưới phải để điền tự động (hình vẽ mô phỏng)}}
+{{fig:c-x-autofill|AutoFill trên Excel 2021: nhập 1, 2 rồi kéo Fill Handle xuống (chụp thật)}}
+{{fig:gv-s206|AutoFill trong bài giảng}}
+<div class="th-note tip"><p><b>Nhấp đúp</b> vào Fill Handle: Excel tự điền xuống đến hết vùng dữ liệu của cột bên cạnh – rất nhanh khi chép công thức cho cả bảng.</p></div>
+
+<h3>Các kiểu dữ liệu trong Excel</h3>
+<table>
+<tr><th style="width:18%">Kiểu</th><th>Đặc điểm</th><th style="width:28%">Ví dụ</th></tr>
+<tr><td><b>Chuỗi</b> (Text)</td><td>Chữ, hoặc chữ lẫn số. Mặc định <b>canh trái</b> ô. Muốn nhập số dưới dạng chuỗi (số điện thoại, mã số) thì gõ dấu nháy đơn <b>'</b> phía trước.</td><td>Nguyễn An; A01; gõ <code>'0123</code> → 0123</td></tr>
+<tr><td><b>Số</b> (Number)</td><td>Mặc định <b>canh phải</b> ô. Số quá dài so với độ rộng cột hiện thành <b>#####</b> hoặc dạng khoa học <b>1.5E+10</b> – nới rộng cột là thấy. Excel mặc định dấu <b>“.”</b> ngăn phần thập phân, dấu <b>“,”</b> ngăn hàng nghìn.</td><td>1234; 12.5; 1,500,000</td></tr>
+<tr><td><b>Logic</b></td><td>Chỉ có <b>TRUE</b> hoặc <b>FALSE</b> – kết quả của phép so sánh.</td><td><code>=1&gt;2</code> → FALSE<br><code>="a"&lt;&gt;"b"</code> → TRUE</td></tr>
+<tr><td><b>Ngày tháng</b> (Date)</td><td>Thực chất là một dạng <b>số</b>, mặc định <b>canh phải</b>. Máy cài kiểu Mỹ hiểu theo <b>tháng/ngày/năm (mm/dd/yyyy)</b>.</td><td>11/20/2022</td></tr>
+</table>
+{{fig:gv-s209|Số 1234 canh phải (kiểu số), '1234 canh trái (kiểu chuỗi)}}
+<div class="th-note warn"><p><b>Dấu hiệu nhập ngày sai:</b> gõ 20/11/2022 mà ô canh <b>trái</b> nghĩa là Excel coi đó là chuỗi (vì không có tháng 20) – tính toán ngày sẽ sai. Gõ theo dạng <b>năm-tháng-ngày</b> (2022-11-20) luôn đúng trên mọi máy, rồi định dạng hiển thị lại (Bài 12).</p></div>
+<h4>Đổi kiểu ngày mặc định của Windows sang ngày/tháng/năm</h4>
+<ol>
+<li><b>Start → Control Panel → Clock, Language and Region → Region</b> (Region and Language) → nút <b>Additional settings…</b> → thẻ <b>Date</b>.</li>
+<li>Ô <b>Short date</b>: gõ lại định dạng <b>dd/MM/yyyy</b> → <b>OK</b>.</li>
+<li>Quay lại Excel, gõ thử một ngày để kiểm tra theo định dạng mới.</li>
+</ol>
+{{fig:gv-s212|Thẻ Date trong Customize Format: sửa ô Short date}}

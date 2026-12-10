@@ -1,4 +1,4 @@
-// Kiểm thử giáo trình "Tin học cơ bản": ở tab Chuyên ngành khác, đọc trọn bộ 14 bài, ảnh chụp thật tải được.
+// Kiểm thử giáo trình "Tin học cơ bản": ở tab Chuyên ngành khác, đọc trọn bộ 26 bài (19 lý thuyết + 7 thực hành), ảnh chụp thật tải được.
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch();

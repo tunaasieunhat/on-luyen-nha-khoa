@@ -1,100 +1,110 @@
-<p class="lead">Đề tham khảo 6: Word “Thời điểm ăn sáng tốt nhất cho sức khỏe” (WordArt uốn cong, chia cột, nhiều kiểu gạch chân, Drop Cap đóng khung, đường kẻ trên – dưới đoạn, tab dẫn chấm); Excel sữa bột Baby Store (HLOOKUP lấy 3 ký tự, IF theo ký tự đầu, IF theo ký tự cuối, định dạng ngăn nghìn); PowerPoint các dòng sữa Aptamil (SmartArt Circle Arrow Process).</p>
+<p class="lead">Tiếp tục với các nhóm hàm hay ra đề: hàm xử lý chuỗi (LEFT, RIGHT, MID, VALUE, LEN), hàm ngày giờ (DAY, MONTH, YEAR, DATE, WEEKDAY, TODAY, NOW, HOUR, MINUTE, SECOND), hàm dò tìm (VLOOKUP, HLOOKUP) và hàm thống kê có điều kiện (SUMIF, COUNTIF).</p>
 
-<h3>Phần I. Word – Thời điểm ăn sáng tốt nhất cho sức khỏe</h3>
-<p><b>Yêu cầu đề:</b> A4; Top 2, Bottom 2, Left 2,5, Right 2 cm; Before / After <b>6 pt</b>, Line spacing <b>Single</b>; Times New Roman 13, tiêu đề cỡ 25.</p>
-<h4>Bước 1. Tiêu đề WordArt uốn vòng cung</h4>
-<ol>
-<li>Insert → WordArt → gõ “THỜI ĐIỂM ĂN SÁNG TỐT NHẤT” ↵ “CHO SỨC KHỎE”. Bôi đen chữ → cỡ <b>25</b>.</li>
-<li>Shape Format → <b>Text Effects → Transform</b> → nhóm Follow Path chọn <b>Arch</b> (vòng cung lên) hoặc nhóm Warp chọn <b>Arch Up</b>.</li>
-<li>Wrap Text → <b>Top and Bottom</b>.</li>
-<li>Hình quả bí: Insert → Pictures → chọn ảnh → Wrap Text → <b>Behind Text</b> (nằm sau chữ) → kéo về bên trái tiêu đề.</li>
-</ol>
-{{fig:w-transform-menu|Text Effects → Transform: các kiểu uốn chữ}}
-<h4>Bước 2. Hai cột, cột trái có nhiều kiểu gạch chân</h4>
-<ol>
-<li>Gõ 2 đoạn “Chuyên gia dinh dưỡng chia sẻ…” và “Nghiên cứu cho thấy…”. Bôi đen cả hai → Layout → Columns → <b>Two</b>.</li>
-<li>“Chuyên gia dinh dưỡng … trước 8h30”: đậm + gạch chân đôi (Font → Underline style: <b>đường đôi</b>).</li>
-<li>“kiểm soát cân nặng”, “bữa sáng đúng giờ…”: nghiêng + gạch chân chấm (giống Bài 10, Bước 4).</li>
-<li>“đường huyết và sức khỏe tim mạch”: nghiêng + gạch chân sóng (Underline style: <b>đường lượn sóng</b>).</li>
-</ol>
-{{fig:d2-underline-list|Ô Underline style: đơn, đôi, chấm, gạch, lượn sóng…}}
-<h4>Bước 3. Chữ N lớn đóng khung (Drop Cap có viền)</h4>
-<ol>
-<li>Con trỏ trong đoạn “Nghiên cứu cho thấy…” → Insert → <b>Drop Cap → Dropped</b>, Lines to drop <b>3</b>.</li>
-<li>Nhắp vào khung chữ N vừa tạo → Home → mũi tên Borders → <b>Outside Borders</b>.</li>
-<li>Câu “ăn sáng trước 8h30 là lý tưởng…”: đậm nghiêng.</li>
-</ol>
-<h4>Bước 4. Đoạn “Một nghiên cứu khác…” có đường kẻ trên và dưới</h4>
-<p>Gõ đoạn, đậm nghiêng → Borders and Shading → Setting <b>Custom</b>, Width <b>1½ pt</b> → bấm cạnh <b>trên</b> và cạnh <b>dưới</b> ở ô Preview → Apply to: Paragraph.</p>
-<h4>Bước 5. Danh sách món ăn bằng Tab</h4>
-<ol>
-<li>Bôi đen 5 dòng (dòng tiêu đề STT – TÊN MÓN – DIỄN GIẢI và 4 món) → Paragraph → <b>Tabs…</b></li>
-<li>Đặt 3 điểm dừng: <b>2 cm Center</b> (STT), <b>3,5 cm Left</b> (Tên món), <b>16 cm Right, Leader 2 (….)</b> (Diễn giải) → mỗi lần bấm Set → OK.</li>
-<li>Gõ: Tab → 1 → Tab → Phở → Tab → Món ăn sáng truyền thống, phổ biến.</li>
-</ol>
-{{fig:w-tabs-dlg|Hộp Tabs: đặt từng điểm dừng rồi bấm Set}}
-
-<h3>Phần II. Excel – Bảng kê kinh doanh sữa bột cao cấp quý I năm 2025</h3>
-{{fig:d6-excel-result|Kết quả làm thật. Ô F7 đang chọn: thanh fx hiện công thức Đơn giá.}}
-<h4>Bước 1. Vị trí</h4>
-<table>
-<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
-<tr><td>A1:G1, A2:G2</td><td>Hai dòng tiêu đề, gộp ô, đậm</td></tr>
-<tr><td>A3:G3</td><td>STT, Mã hoá đơn, Tên hàng, Đơn vị nhập khẩu, Số lượng, Đơn giá, Thành tiền</td></tr>
-<tr><td>A4:B13, E4:E13</td><td>10 dòng: ATMO 9, KDMC 19, SMLO 175, HCBO 45, ATMO 17, KDMC 9, SMLC 112, HCBC 130, KDMO 90, HCBO 115</td></tr>
-<tr><td>A15</td><td>BẢNG PHỤ</td></tr>
-<tr><td>A16:E19</td><td>Bảng phụ <b>nằm ngang</b>: dòng 16 mã (ATM, KDM, SML, HCB), dòng 17 tên hàng, dòng 18 giá Organic, dòng 19 giá Classic</td></tr>
-</table>
-<h4>Bước 2. Công thức ở dòng 4 (kéo xuống dòng 13)</h4>
+<h3>Hàm xử lý chuỗi</h3>
+<p>Dùng để cắt lấy một phần của chuỗi – thường gặp khi tách <b>mã hàng</b>, <b>mã nhân viên</b> để biết loại hàng, phòng ban… Ví dụ chung với chuỗi <b>"Chứng chỉ tin học"</b> (17 ký tự, tính cả dấu cách).</p>
 <table class="qa">
-<tr><th>Cột</th><th>Công thức</th><th>Ý nghĩa</th></tr>
-<tr><td>Tên hàng (C4)</td><td>=HLOOKUP(LEFT(B4,3),$B$16:$E$19,2,0)</td><td>3 ký tự đầu; bảng ngang → HLOOKUP, dòng 2</td></tr>
-<tr><td>Đơn vị nhập khẩu (D4)</td><td>=IF(LEFT(B4,1)="A","Danone Nutricia","Nội địa")</td><td>Ký tự đầu là A</td></tr>
-<tr><td>Đơn giá (F4)</td><td>=IF(RIGHT(B4,1)="O",HLOOKUP(LEFT(B4,3),$B$16:$E$19,3,0),HLOOKUP(LEFT(B4,3),$B$16:$E$19,4,0))</td><td>Cuối là O lấy dòng Organic (3), còn lại dòng Classic (4)</td></tr>
-<tr><td>Thành tiền (G4)</td><td>=E4*F4</td><td></td></tr>
+<tr><th style="width:15%">Hàm</th><th style="width:30%">Cú pháp</th><th>Công dụng</th></tr>
+<tr><td><b>LEFT</b></td><td>=LEFT(text, [num_chars])</td><td>Lấy num_chars ký tự <b>bên trái</b> chuỗi (bỏ trống num_chars = lấy 1 ký tự)</td></tr>
+<tr><td><b>RIGHT</b></td><td>=RIGHT(text, [num_chars])</td><td>Lấy num_chars ký tự <b>bên phải</b> chuỗi</td></tr>
+<tr><td><b>MID</b></td><td>=MID(text, start_num, num_chars)</td><td>Lấy num_chars ký tự <b>bắt đầu từ vị trí</b> start_num</td></tr>
+<tr><td><b>VALUE</b></td><td>=VALUE(text)</td><td>Đổi chuỗi ký tự số thành <b>số</b> để tính toán, so sánh</td></tr>
+<tr><td><b>LEN</b></td><td>=LEN(text)</td><td>Đếm <b>độ dài</b> chuỗi (số ký tự, kể cả dấu cách)</td></tr>
 </table>
-<div class="warn"><b>Chữ O hay số 0?</b> Ký tự cuối “O” trong ATMO là <b>chữ O</b> (Organic). Trong công thức phải gõ "O" (chữ cái), gõ "0" (số không) thì mọi dòng đều ra giá Classic.</div>
-<p><b>Kiểm tra:</b> SMLO: 175 × 789.000 = <b>138.075.000</b>; HCBC: 130 × 775.000 = <b>100.750.000</b>.</p>
-<h4>Bước 3. Hiện dấu phân cách hàng nghìn, không số lẻ</h4>
-<p>Chọn F4:G13 (và B18:E19) → nút <b>Comma Style ( , )</b> → <b>Decrease Decimal</b> 2 lần. Hoặc Format Cells → Number → Decimal places <b>0</b>, đánh dấu <b>Use 1000 Separator (,)</b>.</p>
-{{fig:x-fmt-number|Format Cells → Number: 0 số lẻ, có dấu phân cách hàng nghìn}}
+<table class="qa">
+<tr><th style="width:52%">Công thức</th><th>Kết quả</th></tr>
+<tr><td>=LEFT("Chứng chỉ tin học", 5)</td><td>Chứng</td></tr>
+<tr><td>=LEFT("Chứng chỉ tin học", MIN(3,5,7))</td><td>Chứ</td></tr>
+<tr><td>=LEFT("Chứng chỉ tin học")</td><td>C</td></tr>
+<tr><td>=RIGHT("Chứng chỉ tin học", 7)</td><td>tin học</td></tr>
+<tr><td>=RIGHT("Chứng chỉ tin học", MIN(3,5,7))</td><td>học</td></tr>
+<tr><td>=MID("Chứng chỉ tin học", 7, 3)</td><td>chỉ</td></tr>
+<tr><td>=MID("Chứng chỉ tin học", MIN(3,5,7), 3)</td><td>ứng</td></tr>
+<tr><td>=MID(RIGHT("Chứng chỉ tin học",7), 1, 3)</td><td>tin</td></tr>
+<tr><td>=VALUE("123")</td><td>123 (số)</td></tr>
+<tr><td>=LEN("CAN THO")</td><td>7</td></tr>
+</table>
+<p><b>Ví dụ VALUE:</b> mã hàng T01, H12, F09, G20 ở cột A; Số lượng = 2 ký tự cuối đổi ra số: <code>=VALUE(RIGHT(A2,2))</code> → 1, 12, 9, 20 (canh phải, tính toán được).</p>
+{{fig:gv-s260|VALUE(RIGHT(A2,2)) lấy số lượng từ mã hàng}}
+<div class="th-note warn"><p>LEFT, RIGHT, MID luôn trả về <b>chuỗi</b>. Muốn so sánh với số (ví dụ <code>MID(A2,3,2)&gt;10</code>) hoặc dò trong bảng mà cột đầu là số, phải bọc thêm <b>VALUE</b>.</p></div>
 
-<h3>Phần III. PowerPoint – Các dòng sữa Aptamil</h3>
-<h4>Bước 1. Theme Civic, slide 1</h4>
-<p>Design → <b>Civic</b>. Tiêu đề <b>CÁC DÒNG SỮA APTAMIL</b> → Shape Format → WordArt Styles. Insert → Pictures → ảnh bò sữa đặt giữa slide.</p>
-<h4>Bước 2. Slide 2 – SmartArt mũi tên vòng</h4>
-<ol>
-<li>Ctrl + M thêm slide; tiêu đề <b>APTAMIL CHÍNH HÃNG</b>.</li>
-<li>Insert → <b>SmartArt</b> → nhóm <b>Cycle</b> → mẫu cuối cùng <b>Circle Arrow Process</b> → OK.</li>
-<li>Bấm nút <b>Text Pane</b> (thẻ SmartArt Design) để mở khung gõ chữ.</li>
-<li>Dòng 1 gõ <b>Aptamil</b> → Enter → bấm <b>Tab</b> (lùi vào thành ý con) → gõ <b>Essensis</b> → Enter → <b>Profutura</b> → Enter → <b>Advance</b>.</li>
-<li>Bấm phím <b>Delete</b> để xóa các dòng [Text] còn thừa. Vòng mũi tên thừa sẽ biến mất.</li>
-</ol>
-<div class="row2">
-{{fig:p-smartart-cycle|Nhóm Cycle trong hộp SmartArt}}
-{{fig:p-smartart-circlearrow|Mẫu Circle Arrow Process}}
-</div>
-{{fig:p-smartart-textpane2|Text Pane: “Aptamil” là ý chính; 3 dòng thụt vào (Tab) là ý con hiện thành danh sách bên phải}}
-<h4>Bước 3. Hiệu ứng</h4>
-<ol>
-<li>Transitions → chọn hiệu ứng bất kỳ → Apply To All.</li>
-<li>Slide 2: chọn SmartArt → Animations → ví dụ <b>Wheel</b> hoặc Fly In.</li>
-</ol>
+<h3>Hàm ngày và giờ</h3>
+<p>Giả sử ô A1 chứa ngày <b>20/11/2022</b>, ô B1 chứa giờ <b>10:20:30</b>.</p>
+<table class="qa">
+<tr><th style="width:15%">Hàm</th><th style="width:33%">Cú pháp → ví dụ</th><th>Công dụng</th></tr>
+<tr><td><b>DAY</b></td><td>=DAY(A1) → 20</td><td>Lấy <b>ngày</b> (1–31)</td></tr>
+<tr><td><b>MONTH</b></td><td>=MONTH(A1) → 11</td><td>Lấy <b>tháng</b> (1–12)</td></tr>
+<tr><td><b>YEAR</b></td><td>=YEAR(A1) → 2022</td><td>Lấy <b>năm</b></td></tr>
+<tr><td><b>DATE</b></td><td>=DATE(2022,11,20) → 20/11/2022</td><td>Tạo ngày từ <b>năm, tháng, ngày</b> (đúng thứ tự year, month, day)</td></tr>
+<tr><td><b>WEEKDAY</b></td><td>=WEEKDAY(A1) → 1</td><td>Thứ trong tuần: mặc định <b>Chủ nhật = 1</b>, Thứ hai = 2, …, <b>Thứ bảy = 7</b>. (20/11/2022 là Chủ nhật.)</td></tr>
+<tr><td><b>TODAY</b></td><td>=TODAY()</td><td><b>Ngày hiện tại</b> của máy (không có đối số)</td></tr>
+<tr><td><b>NOW</b></td><td>=NOW()</td><td><b>Ngày và giờ hiện tại</b></td></tr>
+<tr><td><b>HOUR</b></td><td>=HOUR(B1) → 10</td><td>Lấy <b>giờ</b></td></tr>
+<tr><td><b>MINUTE</b></td><td>=MINUTE(B1) → 20</td><td>Lấy <b>phút</b></td></tr>
+<tr><td><b>SECOND</b></td><td>=SECOND(B1) → 30</td><td>Lấy <b>giây</b></td></tr>
+</table>
+{{fig:x-fa-date|Hộp Function Arguments của DATE: Year – Month – Day (chụp thật)}}
+<div class="th-note tip"><p><b>Ví dụ hay gặp:</b> Tuổi = <code>=YEAR(TODAY())-YEAR(C2)</code> (C2 là ngày sinh). Số ngày ở = <code>=C2-B2</code> (ngày đi trừ ngày đến) – vì ngày tháng thực chất là số, trừ trực tiếp được. Hàm TODAY, NOW tự cập nhật mỗi khi mở lại tập tin.</p></div>
 
-<h3>Tổng kết 6 đề – những kỹ năng lặp lại</h3>
+<h3>Hàm dò tìm VLOOKUP – dò theo cột</h3>
+<p>Dùng để <b>tra cứu và lấy giá trị từ một bảng khác</b> (bảng dò, bảng phụ) về bảng đang tính – ví dụ dựa vào mã hàng để lấy đơn giá.</p>
+<p style="text-align:center;font-size:12.5pt"><code>=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])</code></p>
 <table>
-<tr><th style="width:30%">Kỹ năng</th><th>Đề có</th><th style="width:22%">Xem hình ở</th></tr>
-<tr><td>Page Setup, Font, Paragraph</td><td>Tất cả</td><td>Bài 9 Bước 1–2</td></tr>
-<tr><td>Chia cột (Line between)</td><td>1, 2, 3, 4, 6</td><td>Bài 9, Bài 10</td></tr>
-<tr><td>WordArt + Wrap Text</td><td>Tất cả</td><td>Bài 9, Bài 10</td></tr>
-<tr><td>Drop Cap</td><td>1, 5, 6</td><td>Bài 9 Bước 5</td></tr>
-<tr><td>Viền đoạn / bảng (Borders and Shading)</td><td>1, 2, 3, 5, 6</td><td>Bài 10 Bước 7</td></tr>
-<tr><td>Tab có dấu chấm dẫn</td><td>5, 6</td><td>Bài 13 Bước 5</td></tr>
-<tr><td>VLOOKUP / HLOOKUP + LEFT, MID, RIGHT</td><td>Tất cả</td><td>Bài 5, Bài 9–14</td></tr>
-<tr><td>IF, AND; SUMIF; DATE</td><td>2, 3, 5</td><td>Bài 10, 11, 13</td></tr>
-<tr><td>Sắp xếp 2 cấp</td><td>1, 2</td><td>Bài 10 Bước 3</td></tr>
-<tr><td>Biểu đồ tròn</td><td>5</td><td>Bài 13</td></tr>
-<tr><td>Theme, WordArt, SmartArt</td><td>Tất cả</td><td>Bài 9, Bài 14</td></tr>
-<tr><td>Transitions + Apply To All; Animations</td><td>Tất cả</td><td>Bài 10, 12, 13</td></tr>
-<tr><td>Action Buttons</td><td>5</td><td>Bài 13</td></tr>
+<tr><th style="width:24%">Đối số</th><th>Ý nghĩa</th></tr>
+<tr><td><b>lookup_value</b></td><td>Giá trị cần tra – Excel tìm nó trong <b>cột đầu tiên</b> của bảng dò</td></tr>
+<tr><td><b>table_array</b></td><td>Bảng dò (vùng chứa dữ liệu cần lấy) – <b>phải cố định bằng $</b> (nhấn F4)</td></tr>
+<tr><td><b>col_index_num</b></td><td><b>Số thứ tự cột</b> cần lấy trong bảng dò (cột đầu tiên của bảng dò là 1)</td></tr>
+<tr><td><b>range_lookup</b></td><td><b>0</b> (FALSE) – dò <b>chính xác</b>: bảng dò không cần sắp xếp; không tìm thấy → lỗi <b>#N/A</b><br><b>1</b> (TRUE, mặc định khi bỏ trống) – dò <b>tương đối</b>: cột đầu bảng dò phải <b>sắp xếp tăng dần</b>; không có giá trị trùng thì lấy giá trị <b>lớn nhất nhưng nhỏ hơn</b> giá trị dò</td></tr>
 </table>
+<h4>Ví dụ dò chính xác (0)</h4>
+<p>Bảng chính: cột A là Loại xe (a, b, a, d, e). Bảng giá thuê xe D3:E6 gồm Loại xe (a, b, c, e) và Giá ngày (100, 200, 300, 400). Ô B2:</p>
+<p style="text-align:center"><code>=VLOOKUP(A2,$D$3:$E$6,2,0)</code></p>
+<p>→ xe “a” lấy 100, “b” lấy 200, xe “d” không có trong bảng → <b>#N/A</b>, xe “e” lấy 400.</p>
+{{fig:gv-s276|VLOOKUP dò chính xác: loại xe “d” không có nên báo #N/A}}
+<h4>Ví dụ dò tương đối (1)</h4>
+<p>Cùng bảng nhưng range_lookup = 1: <code>=VLOOKUP(A2,$D$3:$E$6,2,1)</code> → xe “d” không có, Excel lấy loại <b>lớn nhất nhỏ hơn “d”</b> là “c” → 300. Kiểu dò này dùng cho bảng <b>mức</b> (thuế theo thu nhập, thưởng theo doanh số, xếp loại theo điểm).</p>
+{{fig:gv-s277|VLOOKUP dò tương đối: “d” lấy theo dòng “c” là 300}}
+{{fig:x-fa-vlookup|Hộp Function Arguments của VLOOKUP (chụp thật)}}
+
+<h3>Hàm dò tìm HLOOKUP – dò theo dòng</h3>
+<p>Giống VLOOKUP, nhưng bảng dò nằm <b>ngang</b>: giá trị cần tra nằm ở <b>dòng đầu tiên</b>.</p>
+<p style="text-align:center;font-size:12.5pt"><code>=HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])</code></p>
+<ul>
+<li><b>lookup_value</b>: giá trị cần tra trong <b>dòng đầu</b> của bảng dò.</li>
+<li><b>table_array</b>: bảng dò – cố định bằng $.</li>
+<li><b>row_index_num</b>: <b>số thứ tự dòng</b> cần lấy trong bảng dò.</li>
+<li><b>range_lookup</b>: 0 hoặc 1 (giống VLOOKUP).</li>
+</ul>
+<p><b>Ví dụ:</b> bảng giá thuê xe nằm ngang E2:H3 (dòng 2: a, b, c, d; dòng 3: 100, 200, 300, 400): <code>=HLOOKUP(A2,$E$2:$H$3,2,0)</code>.</p>
+{{fig:gv-s279|HLOOKUP với bảng giá xếp theo hàng ngang}}
+{{fig:x-fa-hlookup|Hộp Function Arguments của HLOOKUP: Row_index_num là số thứ tự dòng (chụp thật)}}
+<div class="th-note tip"><p><b>Chọn VLOOKUP hay HLOOKUP?</b> Nhìn bảng dò: các mã cần tra xếp <b>dọc</b> thành một cột → <b>V</b>LOOKUP (Vertical – dọc); xếp <b>ngang</b> thành một hàng → <b>H</b>LOOKUP (Horizontal – ngang).</p></div>
+<h4>Kết hợp dò tìm với hàm chuỗi</h4>
+<p>Đề thi hay cho mã dạng “<b>T</b>01-HN”: ký tự đầu là loại hàng. Lấy tên hàng: <code>=VLOOKUP(LEFT(A2,1),$H$3:$J$6,2,0)</code>. Nếu cột đầu bảng dò là số: <code>=VLOOKUP(VALUE(MID(A2,2,2)),…)</code>.</p>
+{{fig:d3-fx-ifvlookup|Ví dụ thật: IF lồng hai VLOOKUP trên thanh công thức (chụp thật)}}
+
+<h3>Hàm thống kê có điều kiện SUMIF, COUNTIF</h3>
+<h4>SUMIF – tính tổng có điều kiện</h4>
+<p style="text-align:center"><code>=SUMIF(range, criteria, [sum_range])</code></p>
+<ul>
+<li><b>range</b>: vùng ô để <b>xét điều kiện</b>.</li>
+<li><b>criteria</b>: điều kiện, đặt trong ngoặc kép nếu có phép so sánh: <code>"&gt;160000"</code>, <code>"táo"</code>; ghép với ô bằng &amp;: <code>"&gt;"&amp;C2</code>.</li>
+<li><b>sum_range</b>: vùng cần <b>cộng</b> (tùy chọn – bỏ trống thì cộng chính vùng range).</li>
+</ul>
+<table class="qa">
+<tr><th style="width:44%">Công thức</th><th>Ý nghĩa</th></tr>
+<tr><td>=SUMIF(A2:A5,"&gt;160000",B2:B5)</td><td>Tổng tiền hoa hồng (cột B) của các sản phẩm có giá trị (cột A) lớn hơn 160 000</td></tr>
+<tr><td>=SUMIF(A2:A5,"&gt;"&amp;C2,B2:B5)</td><td>Như trên, nhưng mức so sánh lấy từ ô C2</td></tr>
+<tr><td>=SUMIF(A2:A5,300000,B2:B5)</td><td>Tổng hoa hồng của sản phẩm có giá trị đúng bằng 300 000</td></tr>
+</table>
+{{fig:gv-s282|Ví dụ SUMIF trong bài giảng}}
+{{fig:x-fa-sumif|Hộp Function Arguments của SUMIF: Range, Criteria, Sum_range (chụp thật)}}
+<h4>COUNTIF – đếm có điều kiện</h4>
+<p style="text-align:center"><code>=COUNTIF(range, criteria)</code> – đếm số ô trong range thỏa điều kiện criteria.</p>
+<table class="qa">
+<tr><th style="width:44%">Công thức</th><th>Ý nghĩa</th></tr>
+<tr><td>=COUNTIF(A2:A5,"táo")</td><td>Đếm số ô có chữ “táo”</td></tr>
+<tr><td>=COUNTIF(B2:B5,"&gt;55")</td><td>Đếm số ô có giá trị lớn hơn 55</td></tr>
+<tr><td>=COUNTIF(B2:B5,"&lt;&gt;"&amp;B4)</td><td>Đếm số ô <b>khác</b> giá trị ở ô B4</td></tr>
+</table>
+{{fig:gv-s284|Ví dụ COUNTIF trong bài giảng}}
+<div class="th-note tip"><p><b>Ví dụ thống kê theo nhóm:</b> tổng số lượng của hãng ở ô H3: <code>=SUMIF($B$2:$B$20,H3,$D$2:$D$20)</code>; số hóa đơn của hãng đó: <code>=COUNTIF($B$2:$B$20,H3)</code>. Nhớ cố định vùng bằng $ trước khi chép xuống.</p></div>

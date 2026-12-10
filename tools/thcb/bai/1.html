@@ -1,193 +1,127 @@
-<div class="th-note tip"><p><b>Bài này dành cho ai?</b> Cho người "mất gốc" – chưa biết gì về máy tính. Đọc lần lượt từ trên xuống, mỗi khái niệm đều có ví dụ đời thường. Cuối bài có bảng <b>câu hỏi hay gặp trong đề trắc nghiệm</b> kèm đáp án để ôn nhanh.</p></div>
+<p class="lead">Bài này trả lời 3 câu hỏi: <b>thông tin là gì</b>, <b>đo thông tin bằng đơn vị nào</b>, và <b>máy tính lưu con số, chữ cái bằng cách nào</b>. Đây là phần lý thuyết hay ra trắc nghiệm (đổi đơn vị, đổi hệ đếm, bảng AND/OR).</p>
 
-<h3>Thông tin, dữ liệu và tin học</h3>
-<ul>
-<li><b>Dữ liệu (data)</b>: các con số, chữ, hình ảnh, âm thanh… <i>chưa qua xử lý</i>, tự nó chưa có ý nghĩa rõ ràng. Ví dụ: dãy số "38,5 – 39 – 39,5".</li>
-<li><b>Thông tin (information)</b>: dữ liệu <i>đã được xử lý</i>, mang lại hiểu biết. Ví dụ: "Bệnh nhân sốt tăng dần trong 3 giờ".</li>
-<li><b>Tin học</b>: ngành khoa học nghiên cứu việc <b>thu thập, lưu trữ, xử lý và truyền thông tin</b> một cách tự động bằng máy tính điện tử.</li>
-<li><b>CNTT (Công nghệ thông tin)</b>: tập hợp các phương pháp, công cụ (phần cứng, phần mềm, mạng) để xử lý thông tin.</li>
-</ul>
-<h4>Quá trình xử lý thông tin trong máy tính</h4>
-<p>Máy tính luôn làm việc theo 3 bước, giống như nấu ăn: <b>đưa nguyên liệu vào – nấu – bày ra đĩa</b>:</p>
+<h3>Thông tin và dữ liệu</h3>
+<p><b>Thông tin</b> là tất cả những gì mà sự vật, sự việc, hiện tượng… trong tự nhiên và xã hội cung cấp để chúng ta <b>nhận biết</b> về chúng.</p>
+<p><b>Dữ liệu (Data)</b> là các con số, ký tự, văn bản, hình ảnh, âm thanh… <b>chưa được xử lý</b>, nên chưa có ý nghĩa rõ ràng. Khi dữ liệu được xử lý, sắp xếp và đặt vào một bối cảnh cụ thể, nó trở thành <b>thông tin</b> – có ý nghĩa, dùng được.</p>
 <table>
-<tr><th style="width:22%">Bước</th><th>Ý nghĩa</th><th style="width:34%">Thiết bị tham gia</th></tr>
-<tr><td>1. Nhập dữ liệu (Input)</td><td>Đưa dữ liệu vào máy</td><td>Bàn phím, chuột, máy quét…</td></tr>
-<tr><td>2. Xử lý dữ liệu (Process)</td><td>Tính toán, sắp xếp, so sánh</td><td>CPU, bộ nhớ trong (RAM)</td></tr>
-<tr><td>3. Xuất thông tin (Output)</td><td>Đưa kết quả ra cho người dùng</td><td>Màn hình, máy in, loa…</td></tr>
+<tr><th style="width:50%">Dữ liệu</th><th>Thông tin</th></tr>
+<tr><td>“7; 8,5; 6; 9” (một dãy số rời rạc)</td><td>“Điểm trung bình môn Tin của bạn An là 7,6 – xếp loại Khá”</td></tr>
+<tr><td>Chưa xử lý, chưa có cấu trúc</td><td>Đã xử lý, có tổ chức, có ý nghĩa, hữu ích</td></tr>
 </table>
-<p>Kết quả có thể được <b>lưu trữ</b> vào đĩa để dùng lại. Trước khi CPU xử lý, dữ liệu phải được nạp vào <b>bộ nhớ (memory – RAM)</b>.</p>
-<div class="th-note"><p><b>Nhớ thứ tự:</b> Nhập → Xử lý → Xuất (đề hay hỏi "quá trình xử lý thông tin theo thứ tự là…").</p></div>
+<p>Trong máy tính, thông tin được <b>mã hóa</b> thành dữ liệu bằng các tín hiệu vật lý (có điện / không có điện) để máy lưu trữ và xử lý.</p>
+{{fig:gv-s008|Hệ thống thông tin: dữ liệu được nhập vào, xử lý rồi xuất ra thành thông tin}}
+
+<h3>Chu trình xử lý thông tin</h3>
+<p>Mọi công việc trên máy tính đều đi theo 4 bước:</p>
+<table>
+<tr><th style="width:24%">Bước</th><th>Việc xảy ra</th><th style="width:30%">Ví dụ khi tính điểm</th></tr>
+<tr><td><b>1. Nhập (Input)</b></td><td>Người dùng hoặc thiết bị đưa dữ liệu vào máy</td><td>Gõ điểm từng môn vào Excel</td></tr>
+<tr><td><b>2. Xử lý (Processing)</b></td><td>Máy tính biến dữ liệu thành thông tin</td><td>Excel tính điểm trung bình</td></tr>
+<tr><td><b>3. Xuất (Output)</b></td><td>Đưa kết quả ra cho người dùng</td><td>Hiện kết quả lên màn hình, in ra giấy</td></tr>
+<tr><td><b>4. Lưu trữ (Storage)</b></td><td>Cất dữ liệu/thông tin để dùng về sau</td><td>Lưu file bảng điểm vào ổ đĩa</td></tr>
+</table>
+<p style="text-align:center;font-weight:bold;color:#1F4E79">Nhập (Input) ➜ Xử lý (Processing) ➜ Xuất (Output)<br><span style="font-weight:normal">↕ cả ba bước đều có thể Lưu trữ (Storage)</span></p>
+{{fig:gv-s012|Chu trình nhập – xử lý – xuất – lưu trữ}}
+<p><b>Máy tính điện tử (Computer)</b> là công cụ giúp lưu trữ, chọn lọc và xử lý thông tin: tiết kiệm thời gian, công sức và cho kết quả <b>chính xác cao</b>, có thể tự động hóa một phần hoặc toàn bộ việc xử lý.</p>
 
 <h3>Đơn vị đo thông tin</h3>
+<p><b>Bit</b> (viết tắt của <i>Binary digit</i>, ký hiệu <b>b</b>) là đơn vị <b>nhỏ nhất</b>. Một bit chỉ có 2 trạng thái: <b>0</b> hoặc <b>1</b> (giống câu trả lời Có/Không, đèn Tắt/Bật).</p>
 <ul>
-<li><b>Bit</b> (viết tắt <b>b</b>) là đơn vị <b>nhỏ nhất</b> (đơn vị cơ sở) của thông tin. Một bit chỉ có 2 trạng thái: <b>0</b> hoặc <b>1</b> (giống công tắc đèn tắt/bật).</li>
-<li><b>Byte</b> (viết tắt <b>B</b>) = <b>8 bit</b>. Một byte đủ để lưu 1 ký tự (ví dụ chữ "A"). Trong thực tế người ta dùng Byte làm đơn vị đo dung lượng.</li>
+<li>2 bit ghép lại → 2² = <b>4</b> trạng thái: 00, 01, 10, 11.</li>
+<li>3 bit → 2³ = <b>8</b> trạng thái: 000, 001, 010, 011, 100, 101, 110, 111.</li>
+<li>n bit → 2<sup>n</sup> trạng thái.</li>
 </ul>
+<p><b>Byte</b> (ký hiệu <b>B</b>) là đơn vị <b>cơ bản</b> của máy tính: <b>1 Byte = 8 bit</b>, đủ biểu diễn 1 ký tự. Ví dụ dãy <code>0100 0001</code> biểu diễn chữ <b>A</b>.</p>
 <table>
-<tr><th>Đơn vị</th><th>Đọc là</th><th>Bằng</th></tr>
-<tr><td>1 KB</td><td>Kilobyte</td><td>1024 Byte (= 2<sup>10</sup> Byte)</td></tr>
-<tr><td>1 MB</td><td>Megabyte</td><td>1024 KB</td></tr>
-<tr><td>1 GB</td><td>Gigabyte</td><td>1024 MB</td></tr>
-<tr><td>1 TB</td><td>Terabyte</td><td>1024 GB</td></tr>
+<tr><th>Tên gọi</th><th>Ký hiệu</th><th>Giá trị</th><th>Cách nhớ</th></tr>
+<tr><td>Byte</td><td>B</td><td>8 bit</td><td></td></tr>
+<tr><td>KiloByte</td><td>KB</td><td>2<sup>10</sup> byte = <b>1024</b> byte</td><td>mỗi bậc nhân 1024</td></tr>
+<tr><td>MegaByte</td><td>MB</td><td>2<sup>20</sup> byte = 1024 KB</td><td>ảnh chụp điện thoại vài MB</td></tr>
+<tr><td>GigaByte</td><td>GB</td><td>2<sup>30</sup> byte = 1024 MB</td><td>RAM máy tính 8–16 GB</td></tr>
+<tr><td>TeraByte</td><td>TB</td><td>2<sup>40</sup> byte = 1024 GB</td><td>ổ cứng 1–2 TB</td></tr>
+<tr><td>PetaByte</td><td>PB</td><td>2<sup>50</sup> byte</td><td rowspan="5">các trung tâm dữ liệu lớn</td></tr>
+<tr><td>ExaByte</td><td>EB</td><td>2<sup>60</sup> byte</td></tr>
+<tr><td>ZettaByte</td><td>ZB</td><td>2<sup>70</sup> byte</td></tr>
+<tr><td>YottaByte</td><td>YB</td><td>2<sup>80</sup> byte</td></tr>
 </table>
-<p>Ví dụ hay ra thi: <b>2 MB = 2 × 1024 = 2048 KB</b>. Lưu ý: hệ số là <b>1024</b>, không phải 1000.</p>
-<div class="th-note warn"><p><b>Đừng nhầm các loại đơn vị:</b></p>
-<ul>
-<li><b>B, KB, MB, GB</b> – đo <b>dung lượng</b> (lưu được bao nhiêu).</li>
-<li><b>Hz, MHz, GHz</b> – đo <b>tần số/tốc độ xung nhịp</b> của CPU (ví dụ CPU 3,2 GHz).</li>
-<li><b>bps, Kbps, Mbps</b> – đo <b>tốc độ truyền dữ liệu</b> qua mạng (bit mỗi giây).</li>
-<li><b>RPM</b> (vòng/phút) – tốc độ quay của <b>ổ đĩa cứng</b>; quay càng nhanh thì thời gian truy cập càng ngắn.</li>
-</ul>
-<p>Trong bộ đề ôn tập, câu "Đơn vị để đo tốc độ truy cập của bộ nhớ trong" được chấm đáp án <b>B, KB, MB</b> (ghi nhớ theo đề).</p></div>
+<div class="th-note warn"><p><b>Dễ nhầm:</b> trong tin học 1 KB = <b>1024</b> byte (không phải 1000). Thứ tự từ nhỏ đến lớn: <b>bit → Byte → KB → MB → GB → TB → PB → EB → ZB → YB</b>. Mẹo nhớ: “<i>Bé Kêu Mẹ Gọi Thầy Pha Em Zô Yên</i>”.</p></div>
+<p><b>Ví dụ đổi đơn vị:</b> 2 GB = 2 × 1024 = 2048 MB; 3 KB = 3 × 1024 = 3072 byte = 3072 × 8 = 24 576 bit.</p>
 
-<h3>Hệ đếm và biểu diễn thông tin</h3>
-<h4>Các hệ đếm</h4>
+<h3>Hệ đếm</h3>
+<p><b>Hệ đếm</b> là tập hợp các ký hiệu và quy tắc dùng chúng để viết các số. Giá trị của mỗi chữ số phụ thuộc vào <b>vị trí</b> của nó trong số – gọi là <b>trọng số</b>.</p>
+<p>Ví dụ hệ 10: 1998 = 1×10³ + 9×10² + 9×10¹ + 8×10⁰ = 1000 + 900 + 90 + 8. Chữ số đứng trước có trọng số gấp 10 lần chữ số đứng ngay sau.</p>
+<p>Tổng quát, hệ cơ số <b>b</b> dùng đúng <b>b ký hiệu</b>: S<sub>b</sub> = {S<sub>0</sub>, S<sub>1</sub>, …, S<sub>b−1</sub>}.</p>
 <table>
-<tr><th>Hệ đếm</th><th>Cơ số</th><th>Các ký số dùng</th><th>Ví dụ</th></tr>
-<tr><td>Thập phân (Decimal)</td><td>10</td><td>0 → 9</td><td>125</td></tr>
-<tr><td><b>Nhị phân (Binary)</b></td><td>2</td><td><b>chỉ có 0 và 1</b></td><td>100110011</td></tr>
-<tr><td>Bát phân (Octal)</td><td>8</td><td>0 → 7</td><td>175</td></tr>
-<tr><td>Thập lục phân (Hexadecimal)</td><td>16</td><td>0 → 9 và A, B, C, D, E, F</td><td>7D</td></tr>
+<tr><th>Hệ đếm</th><th>Cơ số</th><th>Các ký hiệu</th><th>Ghi chú</th></tr>
+<tr><td>Thập phân (Decimal)</td><td>10</td><td>0 1 2 3 4 5 6 7 8 9</td><td>Hệ con người dùng hằng ngày</td></tr>
+<tr><td>Nhị phân (Binary)</td><td>2</td><td>0 1</td><td>Mỗi chữ số là 1 <b>bit</b>; hệ máy tính dùng</td></tr>
+<tr><td>Bát phân (Octal)</td><td>8 = 2³</td><td>0 1 2 3 4 5 6 7</td><td>1 chữ số = 3 bit</td></tr>
+<tr><td>Thập lục phân (Hexadecimal)</td><td>16 = 2⁴</td><td>0–9 và A B C D E F</td><td>A = 10, B = 11, …, F = 15; 1 chữ số = 4 bit; có chương trình viết thêm chữ <b>H</b> ở cuối (15 = FH)</td></tr>
 </table>
-<p><b>Mẹo nhận số nhị phân:</b> chỉ chứa toàn chữ số 0 và 1. Dãy "120100110" có chữ số 2 → không phải nhị phân; "110010A01B" có chữ A, B → không phải.</p>
-<h4>Đổi số thập phân sang nhị phân (chia 2 lấy dư)</h4>
-<p>Chia liên tiếp cho 2, ghi số dư, rồi đọc các số dư <b>từ dưới lên</b>. Ví dụ đổi 13: 13:2 = 6 dư <b>1</b>; 6:2 = 3 dư <b>0</b>; 3:2 = 1 dư <b>1</b>; 1:2 = 0 dư <b>1</b> → 13<sub>(10)</sub> = <b>1101</b><sub>(2)</sub>.</p>
-<p>Đổi ngược: 1101<sub>(2)</sub> = 1×2<sup>3</sup> + 1×2<sup>2</sup> + 0×2<sup>1</sup> + 1×2<sup>0</sup> = 8 + 4 + 0 + 1 = 13.</p>
-<h4>Bảng mã ký tự</h4>
-<ul>
-<li><b>ASCII chuẩn</b> dùng <b>7 bit</b> (128 ký tự); <b>ASCII mở rộng</b> dùng <b>8 bit</b> (256 ký tự).</li>
-<li><b>Unicode</b>: bảng mã quốc tế, mã hóa được chữ của mọi ngôn ngữ, kể cả tiếng Việt có dấu – là chuẩn hiện nay (xem Bài 2).</li>
-</ul>
 
-<h3>Phần cứng máy tính (Hardware)</h3>
-<p><b>Phần cứng</b> là những thứ <b>sờ được, nhìn thấy được</b> của máy tính. Một máy tính gồm 2 thành phần: <b>phần cứng</b> và <b>phần mềm</b>. Phần cứng chia thành 3 khối chính: <b>bộ xử lý trung tâm (CPU)</b>, <b>bộ nhớ</b>, <b>thiết bị nhập/xuất</b>.</p>
-{{fig:lt-maytinh|Sơ đồ khối của máy tính: dữ liệu đi từ thiết bị nhập → CPU và bộ nhớ → thiết bị xuất}}
-<h4>Bộ xử lý trung tâm – CPU (Central Processing Unit)</h4>
-<ul>
-<li>Là "<b>bộ não</b>" của máy tính: điều khiển mọi hoạt động và thực hiện các phép tính. CPU thuộc <b>phần cứng</b>.</li>
-<li>Gồm 3 phần: <b>khối điều khiển (CU)</b>, <b>khối tính toán số học – logic (ALU)</b> và các <b>thanh ghi (Registers)</b> – bộ nhớ rất nhỏ, rất nhanh bên trong CPU.</li>
-<li>Tốc độ CPU đo bằng <b>GHz</b>. CPU hiện nay là một con chip gọi là <b>bộ vi xử lý (microprocessor)</b>.</li>
-</ul>
-<h4>Bộ nhớ trong (bộ nhớ chính)</h4>
-<p>Bộ nhớ trong gồm <b>RAM và ROM</b> (không gồm đĩa cứng).</p>
+<h4>Đổi từ hệ b sang hệ 10: nhân với trọng số rồi cộng</h4>
+<p>Ví dụ hệ 2: <b>11101,11<sub>(2)</sub></b></p>
 <table>
-<tr><th style="width:15%"></th><th>ROM (Read Only Memory)</th><th>RAM (Random Access Memory)</th></tr>
-<tr><td>Tên gọi</td><td><b>Bộ nhớ chỉ đọc</b></td><td><b>Bộ nhớ truy xuất ngẫu nhiên</b> (đọc và ghi được)</td></tr>
-<tr><td>Nội dung</td><td>Chương trình khởi động máy do <b>nhà sản xuất ghi sẵn</b> (BIOS)</td><td>Dữ liệu và chương trình <b>đang chạy</b></td></tr>
-<tr><td>Khi mất điện</td><td>Dữ liệu <b>vẫn còn</b></td><td>Dữ liệu <b>bị mất hết</b></td></tr>
+<tr><th>Chữ số</th><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>,</td><td>1</td><td>1</td></tr>
+<tr><th>Vị trí</th><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td><td></td><td>−1</td><td>−2</td></tr>
+<tr><th>Trọng số</th><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td><td></td><td>0,5</td><td>0,25</td></tr>
 </table>
-<div class="th-note"><p><b>Câu hỏi bẫy:</b> "Chọn phát biểu SAI về RAM" → đáp án sai là "RAM là bộ nhớ chỉ đọc" (đó là ROM). "Khi mất điện, thông tin ở đâu bị mất?" → <b>RAM</b>.</p></div>
-<h4>Bộ nhớ ngoài (thiết bị lưu trữ)</h4>
+<p>= 16 + 8 + 4 + 0 + 1 + 0,5 + 0,25 = <b>29,75<sub>(10)</sub></b>.</p>
+{{fig:gv-s017|Ví dụ đổi số nhị phân 11101,11 sang hệ 10}}
+<p>Ví dụ hệ 8: 235,64<sub>(8)</sub> = 2×8² + 3×8¹ + 5×8⁰ + 6×8⁻¹ + 4×8⁻² = 128 + 24 + 5 + 0,75 + 0,0625 = <b>157,8125<sub>(10)</sub></b>.</p>
+
+<h4>Đổi phần nguyên từ hệ 10 sang hệ b: chia liên tiếp, lấy số dư viết ngược</h4>
+<p>Lấy số N chia cho b, ghi số dư; lấy thương chia tiếp… cho đến khi thương bằng 0. Viết các số dư <b>từ dưới lên</b>.</p>
+<table style="width:60%;margin-left:auto;margin-right:auto">
+<tr><th>Phép chia</th><th>Thương</th><th>Số dư</th></tr>
+<tr><td>13 : 2</td><td>6</td><td>1</td></tr>
+<tr><td>6 : 2</td><td>3</td><td>0</td></tr>
+<tr><td>3 : 2</td><td>1</td><td>1</td></tr>
+<tr><td>1 : 2</td><td>0</td><td>1 ↑ đọc ngược lên</td></tr>
+</table>
+<p>Kết quả: <b>13<sub>(10)</sub> = 1101<sub>(2)</sub></b>. Kiểm tra lại: 8 + 4 + 0 + 1 = 13 ✓.</p>
+{{fig:gv-s020|Chia 2 liên tiếp để đổi 13 sang hệ nhị phân}}
+
+<h4>Đổi phần lẻ (sau dấu phẩy) sang hệ b: nhân liên tiếp, lấy phần nguyên viết xuôi</h4>
+<p>Nhân phần lẻ với b, ghi phần nguyên của tích; lấy phần lẻ còn lại nhân tiếp… đến khi phần lẻ bằng 0. Viết các phần nguyên <b>theo thứ tự tính</b>.</p>
+<table style="width:60%;margin-left:auto;margin-right:auto">
+<tr><th>Phép nhân</th><th>Tích</th><th>Phần nguyên</th></tr>
+<tr><td>0,6875 × 2</td><td>1,375</td><td>1 ↓</td></tr>
+<tr><td>0,375 × 2</td><td>0,75</td><td>0</td></tr>
+<tr><td>0,75 × 2</td><td>1,5</td><td>1</td></tr>
+<tr><td>0,5 × 2</td><td>1,0</td><td>1 (phần lẻ = 0, dừng)</td></tr>
+</table>
+<p>Kết quả: <b>0,6875<sub>(10)</sub> = 0,1011<sub>(2)</sub></b>.</p>
+{{fig:gv-s021|Nhân 2 liên tiếp để đổi phần lẻ 0,6875}}
+
+<h3>Biểu diễn số nguyên và ký tự trong máy tính</h3>
+<h4>Số nguyên</h4>
 <ul>
-<li>Lưu dữ liệu <b>lâu dài</b>, không mất khi tắt máy, dung lượng lớn nhưng chậm hơn RAM.</li>
-<li>Đĩa từ: <b>đĩa cứng HDD</b> (quay, đo bằng RPM); đĩa thể rắn <b>SSD</b> (không quay, nhanh); <b>USB</b> (ổ flash), thẻ nhớ.</li>
-<li><b>Đĩa quang</b> (đọc bằng tia laser): <b>CD (Compact Disc)</b>, DVD, Blu-ray.</li>
+<li><b>Số nguyên không dấu</b>: không có bit dấu. 1 byte = 8 bit biểu diễn được 2⁸ = <b>256</b> số, từ 0 (0000 0000) đến <b>255</b> (1111 1111).</li>
+<li><b>Số nguyên có dấu</b>: dùng <b>bit bên trái nhất</b> làm bit dấu (S): <b>0 là số dương, 1 là số âm</b>.</li>
 </ul>
-<h4>Thiết bị nhập và thiết bị xuất</h4>
+<h4>Ký tự – các bộ mã</h4>
+<p>Để máy hiểu chữ cái, người ta lập ra <b>bộ mã</b>: mỗi ký tự ứng với một dãy bit.</p>
 <table>
-<tr><th style="width:25%">Loại</th><th>Ví dụ</th></tr>
-<tr><td><b>Thiết bị nhập</b> (Input)</td><td><b>Bàn phím (thiết bị nhập chuẩn)</b>, chuột, máy quét (scanner), micro, webcam, bút cảm ứng</td></tr>
-<tr><td><b>Thiết bị xuất</b> (Output)</td><td><b>Màn hình (thiết bị xuất chuẩn)</b>, máy in, <b>loa</b>, máy chiếu</td></tr>
-<tr><td>Vừa nhập vừa xuất</td><td>Màn hình cảm ứng, ổ đĩa, modem</td></tr>
+<tr><th style="width:22%">Bộ mã</th><th>Số bit</th><th>Ghi chú</th></tr>
+<tr><td><b>BCD</b> (Binary Coded Decimal)</td><td>4 bit</td><td>Mã hóa các chữ số thập phân</td></tr>
+<tr><td><b>EBCDIC</b></td><td>8 bit / ký tự</td><td>Extended Binary Coded Decimal Interchange Code</td></tr>
+<tr><td><b>ASCII</b></td><td>7 hoặc 8 bit</td><td>Mã chuẩn của Mỹ (American Standard Code for Information Interchange): tối đa <b>128</b> (7 bit) hoặc <b>256</b> (8 bit) ký tự</td></tr>
 </table>
-<p>"Thiết bị nào <b>không phải</b> thiết bị nhập?" → <b>Loa</b> (loa là thiết bị xuất).</p>
-<h4>Các cổng giao tiếp</h4>
-<ul>
-<li><b>USB</b> (Universal Serial Bus): cổng phổ biến nhất – cắm chuột, bàn phím, USB, máy in.</li>
-<li><b>RJ-45 (LAN)</b>: cắm dây mạng; <b>HDMI, VGA</b>: nối màn hình, máy chiếu.</li>
-<li>Cổng <b>nối tiếp (serial)</b> truyền từng bit một; cổng <b>song song (parallel)</b> truyền nhiều bit cùng lúc → cổng song song (kiểu cũ) truyền nhanh hơn cổng nối tiếp kiểu cũ. Phát biểu "cổng nối tiếp nhanh hơn cổng song song" là <b>sai</b> (theo đề).</li>
-</ul>
-<h4>Các loại máy tính</h4>
-<p>Máy tính để bàn (desktop), máy tính xách tay (laptop), máy tính bảng (tablet), điện thoại thông minh, máy chủ (server)… <b>Máy vi tính (microcomputer)</b> là tên chung của <b>máy tính để bàn và máy tính xách tay</b>. "Multitask" (đa nhiệm) <b>không phải</b> là một kiểu máy tính.</p>
+<p>Một vài mã ASCII 7 bit: 0 = NUL (ký tự rỗng); 1–31 = ký tự điều khiển; 32 = dấu cách; 48–57 = chữ số 0–9; <b>65–90 = chữ hoa A–Z</b>; <b>97–122 = chữ thường a–z</b>; 127 = DEL.</p>
+{{fig:gv-s024|Bảng phân nhóm mã ASCII 7 bit}}
 
-<h3>Phần mềm (Software)</h3>
-<p><b>Phần mềm</b> là các <b>chương trình</b> (tập lệnh) điều khiển phần cứng làm việc – không sờ được. Có <b>2 loại chính</b>:</p>
-<table>
-<tr><th style="width:25%">Loại</th><th>Vai trò</th><th style="width:36%">Ví dụ</th></tr>
-<tr><td><b>Phần mềm hệ thống</b></td><td>Quản lý và điều khiển máy tính, tạo môi trường cho phần mềm khác chạy</td><td><b>Hệ điều hành</b> (Windows, Linux, macOS), trình điều khiển (driver)</td></tr>
-<tr><td><b>Phần mềm ứng dụng</b></td><td>Phục vụ công việc cụ thể của người dùng</td><td>Word (soạn thảo văn bản), Excel (bảng tính), PowerPoint (trình chiếu), trình duyệt web, Unikey, WinRAR</td></tr>
+<h3>Mệnh đề logic: AND và OR</h3>
+<p><b>Mệnh đề logic</b> chỉ nhận một trong hai giá trị: <b>Đúng (TRUE = 1)</b> hoặc <b>Sai (FALSE = 0)</b>. Hai phép kết hợp hay gặp:</p>
+<ul>
+<li><b>AND (và)</b>: chỉ Đúng khi <b>tất cả</b> đều Đúng.</li>
+<li><b>OR (hoặc)</b>: chỉ Sai khi <b>tất cả</b> đều Sai.</li>
+</ul>
+<table style="width:70%;margin-left:auto;margin-right:auto;text-align:center">
+<tr><th>x</th><th>y</th><th>AND(x, y)</th><th>OR(x, y)</th></tr>
+<tr><td>TRUE</td><td>TRUE</td><td><b>TRUE</b></td><td>TRUE</td></tr>
+<tr><td>TRUE</td><td>FALSE</td><td>FALSE</td><td>TRUE</td></tr>
+<tr><td>FALSE</td><td>TRUE</td><td>FALSE</td><td>TRUE</td></tr>
+<tr><td>FALSE</td><td>FALSE</td><td>FALSE</td><td><b>FALSE</b></td></tr>
 </table>
-<h4>Hệ điều hành (Operating System)</h4>
-<ul>
-<li>Là <b>phần mềm hệ thống</b> quan trọng nhất, được nạp đầu tiên khi bật máy.</li>
-<li>Chức năng: quản lý phần cứng (CPU, bộ nhớ, thiết bị), quản lý tập tin – thư mục, giao tiếp giữa người dùng và máy, chạy các chương trình ứng dụng.</li>
-<li>Ví dụ: MS-DOS, Windows (XP, 7, 8, 10, 11), Linux, Unix, macOS, Android, iOS.</li>
-<li>Máy tính dùng hệ điều hành nào là <b>tùy theo yêu cầu người sử dụng</b> – không bắt buộc phải là một loại cụ thể.</li>
-<li><b>Hệ điều hành mã nguồn mở</b> (ví dụ Linux): công khai mã nguồn, thường <b>miễn phí</b>.</li>
-</ul>
-<h4>Bản quyền phần mềm</h4>
-<ul>
-<li><b>Phần mềm thương mại</b>: phải mua bản quyền.</li>
-<li><b>Phần mềm chia sẻ (shareware)</b>: cho dùng thử <b>miễn phí thời gian đầu</b>, sau đó phải trả tiền.</li>
-<li><b>Phần mềm miễn phí (freeware)</b>: dùng miễn phí nhưng thường không được sửa mã.</li>
-<li><b>Phần mềm mã nguồn mở</b>: được xem, sửa, phân phối lại mã nguồn.</li>
-</ul>
-
-<h3>Mạng máy tính và Internet (khái niệm cơ bản)</h3>
-<ul>
-<li><b>Mạng máy tính</b>: nhiều máy tính nối với nhau để <b>chia sẻ tài nguyên (Share)</b> – dữ liệu, máy in, đường truyền Internet.</li>
-<li>Theo phạm vi địa lý: <b>LAN</b> – mạng cục bộ (trong một phòng, tòa nhà); <b>WAN</b> – mạng diện rộng (giữa các thành phố, quốc gia); <b>Internet</b> – mạng toàn cầu.</li>
-<li><b>Intranet</b>: mạng riêng nội bộ của một cơ quan (dùng công nghệ Internet nhưng chỉ người trong cơ quan truy cập).</li>
-<li>Thiết bị mạng: <b>Hub, Switch</b> (bộ chia, nối các máy trong LAN), <b>Router</b> (định tuyến), <b>Modem</b> (kết nối Internet), card mạng.</li>
-<li>Đường truyền: cáp xoắn đôi, cáp đồng trục, <b>cáp quang</b> (truyền bằng ánh sáng, tốc độ rất cao, ít nhiễu, đi xa); không dây: <b>sóng vô tuyến, hồng ngoại, vi ba, vệ tinh</b> (4 phương tiện truyền dẫn không dây).</li>
-<li>Các kiểu kết nối Internet: dial-up (quay số), DSL/ADSL (dùng chung đường dây điện thoại – vừa gọi điện vừa lên mạng được), cáp, di động (3G/4G/5G), không dây (Wi-Fi), vệ tinh – tổng cộng <b>6 kiểu</b> theo đề.</li>
-<li>Việt Nam chính thức kết nối Internet vào <b>cuối năm 1997</b>.</li>
-<li><b>Tải lên (upload)</b>: gửi dữ liệu từ máy mình lên máy ở xa; <b>tải xuống (download)</b>: lấy dữ liệu từ mạng về máy mình.</li>
-</ul>
-
-<h3>Virus máy tính và an toàn thông tin</h3>
-<ul>
-<li><b>Virus máy tính</b> là <b>một chương trình được viết với ý đồ xấu</b>, có khả năng tự sao chép, lây lan, phá hoại dữ liệu hoặc làm máy chạy chậm.</li>
-<li><b>Boot virus (B-virus)</b>: lây vào <b>mẫu tin khởi động (boot record)</b> của đĩa. <b>Macro virus</b>: lây vào các tệp văn bản <b>Word, Excel</b> (qua macro).</li>
-<li><b>Sâu máy tính (Worm)</b>: tự lây qua mạng, làm <b>tiêu tốn băng thông, làm chậm toàn mạng</b>. <b>Trojan</b>: giả dạng phần mềm có ích để đánh cắp thông tin.</li>
-<li>Virus lây qua: USB, tệp tải từ Internet, tệp đính kèm thư điện tử, phần mềm không rõ nguồn gốc.</li>
-<li>Phòng chống: cài và <b>cập nhật thường xuyên phần mềm diệt virus</b>; không mở tệp lạ; sao lưu dữ liệu. Khi phát hiện virus: dùng phần mềm diệt virus quét toàn bộ máy. Một phần mềm diệt virus chỉ diệt được những virus mà nó <b>đã biết</b> (có trong cơ sở dữ liệu) – nên phải cập nhật.</li>
-<li><b>Tường lửa (Firewall)</b>: hệ thống (phần cứng hoặc phần mềm) kiểm soát lưu lượng ra vào mạng dựa trên các quy tắc, ngăn truy cập trái phép.</li>
-</ul>
-
-<h3>Ứng dụng CNTT trong đời sống</h3>
-<ul>
-<li><b>Đào tạo trực tuyến (e-learning)</b>: học qua mạng, không cần gặp mặt; <b>đào tạo từ xa</b>: giáo viên và người học phải có mặt cùng một thời điểm nào đó (học trực tuyến trực tiếp) – theo đề.</li>
-<li><b>Làm việc từ xa</b>: tiết kiệm thời gian đi lại, linh hoạt; nhưng <b>tăng</b> (không phải giảm) rủi ro về bảo mật dữ liệu.</li>
-<li>Thương mại điện tử, ngân hàng điện tử, chính phủ điện tử, gọi điện qua Internet (<b>VoIP</b> – Skype, Zalo, Messenger…).</li>
-<li><b>Sức khỏe khi dùng máy tính</b>: ngồi đúng tư thế, màn hình ngang tầm mắt, nghỉ giải lao, đủ ánh sáng.</li>
-<li><b>Bảo vệ môi trường</b>: tái chế thiết bị cũ giúp giảm rác thải điện tử, tiết kiệm tài nguyên (nhưng <b>không</b> làm giảm điện năng máy tính tiêu thụ); tắt máy khi không dùng, chế độ tiết kiệm điện.</li>
-<li>Nút <b>Reset</b> trên thùng máy dùng để <b>khởi động lại máy</b> khi máy bị treo.</li>
-</ul>
-
-<h3>Câu hỏi hay gặp trong đề trắc nghiệm</h3>
-<table class="qa">
-<tr><th style="width:56%">Câu hỏi</th><th>Đáp án</th></tr>
-<tr><td>Đơn vị cơ sở (nhỏ nhất) của thông tin</td><td>Bit</td></tr>
-<tr><td>1 KB bằng bao nhiêu Byte? 2 MB bằng bao nhiêu KB?</td><td>1024 Byte; 2048 KB</td></tr>
-<tr><td>Bộ mã ASCII chuẩn / mở rộng dùng bao nhiêu bit?</td><td>7 bit / 8 bit</td></tr>
-<tr><td>Dãy nào là số nhị phân: 120100110; 110010A01B; 100110011; 101001FA10</td><td>100110011</td></tr>
-<tr><td>Thiết bị nhập chuẩn / xuất chuẩn</td><td>Bàn phím / Màn hình</td></tr>
-<tr><td>Thiết bị nào không phải thiết bị nhập</td><td>Loa (speaker)</td></tr>
-<tr><td>Thiết bị lưu trữ quang học</td><td>Compact disc (CD)</td></tr>
-<tr><td>Bộ nhớ trong gồm</td><td>RAM và ROM</td></tr>
-<tr><td>ROM là / RAM là</td><td>Bộ nhớ chỉ đọc / Bộ nhớ truy xuất ngẫu nhiên (đọc và ghi)</td></tr>
-<tr><td>Khi mất điện, thông tin ở đâu bị mất</td><td>RAM</td></tr>
-<tr><td>CPU thuộc phần nào? Thanh ghi trong CPU tiếng Anh là gì?</td><td>Phần cứng; Registers</td></tr>
-<tr><td>Một máy tính gồm các thành phần</td><td>Phần cứng, phần mềm</td></tr>
-<tr><td>Phần mềm có mấy loại chính? Hệ điều hành là</td><td>2 loại; phần mềm hệ thống</td></tr>
-<tr><td>MS Word là phần mềm</td><td>Hỗ trợ soạn thảo văn bản (phần mềm ứng dụng)</td></tr>
-<tr><td>Máy tính bắt buộc phải dùng hệ điều hành nào</td><td>Tùy theo yêu cầu người sử dụng</td></tr>
-<tr><td>Phần mềm chia sẻ (shareware) là</td><td>Phần mềm chỉ miễn phí thời gian đầu</td></tr>
-<tr><td>Quá trình xử lý thông tin theo thứ tự</td><td>Nhập dữ liệu – Xử lý – Xuất dữ liệu</td></tr>
-<tr><td>Trước khi xử lý, dữ liệu phải được lưu ở đâu</td><td>Trong bộ nhớ (memory)</td></tr>
-<tr><td>RPM được dùng để</td><td>Xác định thời gian truy cập ổ đĩa cứng</td></tr>
-<tr><td>Máy vi tính (microcomputer) là</td><td>Máy tính để bàn và máy tính xách tay</td></tr>
-<tr><td>LAN / WAN có nghĩa là</td><td>Mạng cục bộ / Mạng diện rộng</td></tr>
-<tr><td>Thuật ngữ Share trong mạng</td><td>Chia sẻ tài nguyên</td></tr>
-<tr><td>Thiết bị mạng (trong các lựa chọn)</td><td>Hub</td></tr>
-<tr><td>Việt Nam chính thức gia nhập Internet</td><td>Cuối năm 1997</td></tr>
-<tr><td>Hoạt động tải dữ liệu từ máy tính lên hệ thống ở xa</td><td>Upload</td></tr>
-<tr><td>Dịch vụ cho phép dùng điện thoại và Internet cùng lúc</td><td>ADSL</td></tr>
-<tr><td>Virus máy tính là</td><td>Một chương trình được viết với ý đồ xấu</td></tr>
-<tr><td>B-virus / Macro virus</td><td>Lây vào mẫu tin khởi động / lây vào tệp Word, Excel</td></tr>
-<tr><td>Tác hại do Worm gây ra</td><td>Tiêu tốn băng thông, làm chậm toàn mạng</td></tr>
-<tr><td>Tường lửa gọi là gì</td><td>Firewall</td></tr>
-<tr><td>Phát biểu không đúng về làm việc từ xa</td><td>"Giảm rủi ro về độ an toàn và bảo mật dữ liệu"</td></tr>
-<tr><td>Phát biểu không đúng về lợi ích tái chế thiết bị</td><td>"Tái chế giúp giảm điện năng sử dụng máy tính"</td></tr>
-</table>
+<div class="th-note tip"><p><b>Ứng dụng ngay:</b> hai hàm AND, OR trong Excel (Bài 13) chạy đúng theo bảng này. Ví dụ “Đậu khi Toán ≥ 5 <b>và</b> Văn ≥ 5” dùng AND; “được thưởng khi Toán = 10 <b>hoặc</b> Văn = 10” dùng OR.</p></div>

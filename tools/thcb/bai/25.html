@@ -1,0 +1,98 @@
+<p class="lead">Đề tham khảo 5 (mã đề 8B): Word “Áo sơ mi” (WordArt, Drop Cap trong khung, ảnh, tab có dấu chấm dẫn); Excel danh sách bán xe (RIGHT, IF, VLOOKUP, SUMIF, biểu đồ tròn); PowerPoint mở tập tin có sẵn, thêm nút hành động và hiệu ứng.</p>
+
+<h3>Phần I. Word – Áo sơ mi</h3>
+<p><b>Yêu cầu đề:</b> A4; lề Top 2, Left 2, Bottom 2, Right 2 cm; Times New Roman 12; đoạn Before 3, After 3, Line Spacing <b>Single</b>.</p>
+<h4>Bước 1. Thông tin thí sinh dùng Tab</h4>
+<p>Dòng “Họ và tên: … ⟶ Số máy: …” có hai cột thẳng hàng: gõ “Họ và tên: Họ và tên thí sinh;”, bấm <b>Tab</b>, gõ “Số máy: …”. Kéo điểm dừng Tab trên thước (hoặc Home → Paragraph → <b>Tabs…</b>) đặt khoảng <b>9 cm</b> để cột 2 thẳng nhau.</p>
+<h4>Bước 2. WordArt “ÁO SƠ MI”</h4>
+<p>Insert → WordArt → kiểu chữ viền đen → gõ <b>ÁO SƠ MI</b> → Wrap Text → <b>Top and Bottom</b> → kéo ra giữa.</p>
+<h4>Bước 3. Đoạn A và đoạn B</h4>
+<p>Gõ 2 đoạn bắt đầu bằng “A. Sơ mi trắng…” và “B. Không quá cầu kỳ…”, canh đều hai bên (Ctrl + J), thụt đầu dòng: Paragraph → Special: <b>First line 1 cm</b>.</p>
+<h4>Bước 4. Đoạn giữa có Drop Cap, kẻ khung trái – phải dày và ảnh áo</h4>
+<ol>
+<li>Đặt con trỏ trong đoạn “Những chiếc sơ mi basic…” → Insert → <b>Drop Cap → Drop Cap Options → Dropped</b>, Lines to drop <b>2</b>.</li>
+<li>Bôi đen đoạn → Borders and Shading → Setting <b>Custom</b> → Width <b>3 pt</b> → bấm nút cạnh <b>trái</b> và cạnh <b>phải</b> trong ô Preview (bấm vào cạnh trên/dưới để tắt) → Apply to: Paragraph → OK.</li>
+<li>Insert → Pictures → This Device → chọn ảnh áo → Wrap Text → <b>Square</b> → kéo sang phải đoạn.</li>
+</ol>
+<div class="row2">
+{{fig:w-dropcap-dlg|Drop Cap Options: Dropped, Lines to drop}}
+{{fig:w-border-dlg|Borders and Shading: bấm từng cạnh trong ô Preview để bật/tắt}}
+</div>
+<h4>Bước 5. Mục “Xu hướng” – Tab có dấu chấm dẫn</h4>
+<ol>
+<li>Gõ tiêu đề <b>Xu hướng</b> (đậm, gạch chân).</li>
+<li>Bôi đen 4 dòng bên dưới (Basic / Trắng chi tiết lạ / Ngắn tay cá tính / Phân phối) → Home → nút ↘ của Paragraph → <b>Tabs…</b></li>
+<li>Tab stop position: <b>16 cm</b>, Alignment: <b>Right</b>, Leader: <b>2 ……</b> → <b>Set</b>. Thêm tab <b>8 cm – Left – None</b> cho dòng Phân phối → Set → OK.</li>
+<li>Gõ: “Basic” → Tab → “50%”; “Phân phối” → Tab → “Hà Nội: 30%” → Tab → “HCM: 70%”.</li>
+</ol>
+<div class="row2">
+{{fig:w-tabs-dlg|Hộp Tabs: vị trí, kiểu canh, dấu dẫn (Leader) – nhớ bấm Set}}
+{{fig:w-tabs-result|Kết quả: dấu chấm tự chạy tới con số}}
+</div>
+<h4>Bước 6. Dòng “Nguồn tài liệu: www.thoitrang.vn”</h4>
+<p>Gõ chữ, canh giữa, đậm nghiêng → Borders and Shading → Setting <b>Shadow</b> → Apply to: Paragraph.</p>
+
+<h3>Phần II. Excel – Danh sách bán xe</h3>
+{{fig:d5-excel-chart|Kết quả làm thật: bảng chính, Bảng Tên Hãng có cột Số lượng tính bằng SUMIF và biểu đồ tròn phần trăm}}
+<h4>Bước 1. Vị trí</h4>
+<table>
+<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
+<tr><td>A1:F1</td><td>DANH SÁCH BÁN XE</td></tr>
+<tr><td>A2:F2</td><td>Mã HĐ, Sản xuất, Tên Hãng, Số lượng, Đơn giá, Thành tiền</td></tr>
+<tr><td>A3:A8, D3:D8</td><td>HD250L 250; HD600N 600; SU580L 580; YA80N 80; YA50L 50; SU100N 100</td></tr>
+<tr><td>A11:D11</td><td>Mã Hàng, Tên Hãng, Đơn giá, Số lượng</td></tr>
+<tr><td>A12:C14</td><td>HD Honda 360; YA Yamaha 400; SU Suzuki 350</td></tr>
+</table>
+<h4>Bước 2. Công thức</h4>
+<table class="qa">
+<tr><th>Cột</th><th>Công thức ở dòng 3</th><th>Ý nghĩa</th></tr>
+<tr><td>Sản xuất (B3)</td><td>=IF(RIGHT(A3,1)="L","Lắp ráp","Nhập khẩu")</td><td>Ký tự cuối là L thì Lắp ráp</td></tr>
+<tr><td>Tên Hãng (C3)</td><td>=VLOOKUP(LEFT(A3,2),$A$12:$C$14,2,0)</td><td>2 ký tự đầu là mã hãng</td></tr>
+<tr><td>Đơn giá (E3)</td><td>=VLOOKUP(LEFT(A3,2),$A$12:$C$14,3,0)*IF(B3="Nhập khẩu",120%,100%)</td><td>Nhập khẩu tăng 20%</td></tr>
+<tr><td>Thành tiền (F3)</td><td>=D3*E3</td><td></td></tr>
+<tr><td>Số lượng của hãng (D12)</td><td>=SUMIF($C$3:$C$8,B12,$D$3:$D$8)</td><td>Cộng số lượng của những dòng có Tên Hãng bằng B12</td></tr>
+</table>
+{{fig:x-fa-sumif|Hàm SUMIF: Range – vùng xét điều kiện; Criteria – điều kiện; Sum_range – vùng cộng}}
+<p><b>Kiểm tra:</b> Honda 250 + 600 = <b>850</b>; Yamaha 80 + 50 = <b>130</b>; Suzuki 580 + 100 = <b>680</b>.</p>
+<h4>Bước 3. Biểu đồ tròn tỉ lệ phần trăm</h4>
+<ol>
+<li>Ô Name Box gõ <b>B12:B14,D12:D14</b> → Enter (chọn cột tên hãng và cột số lượng cùng lúc).</li>
+<li><b>Insert → biểu tượng biểu đồ tròn → Pie</b> (hình tròn 2-D đầu tiên).</li>
+<li>Thẻ <b>Chart Design → Quick Layout → Layout 1</b> (hiện tên và %).</li>
+<li>Nhắp vào tiêu đề biểu đồ 3 lần, gõ “TỈ LỆ SỐ LƯỢNG CÁC HÃNG”.</li>
+</ol>
+<div class="row2">
+{{fig:x-pie-menu|Insert → Pie}}
+{{fig:x-quicklayout|Chart Design → Quick Layout → Layout 1 hiện phần trăm}}
+</div>
+
+<h3>Phần III. PowerPoint – Mở Maude02.pptx</h3>
+<p>File → Open → ổ D → <b>Maude02.pptx</b> → ngay lập tức <b>File → Save As</b> với tên <i>hotenthisinh_made.pptx</i> (họ tên không dấu, mã đề).</p>
+<h4>Bước 1. Hai nút hành động trên mỗi slide</h4>
+<ol>
+<li>Insert → <b>Shapes</b> → cuối danh sách là <b>Action Buttons</b> → chọn nút <b>Home</b> (hình ngôi nhà) → kéo một nút nhỏ ở góc slide.</li>
+<li>Hộp Action Settings tự mở: Hyperlink to: <b>First Slide</b> → OK.</li>
+<li>Vẽ thêm nút <b>Forward/Next</b> (mũi tên phải): Hyperlink to: <b>Next Slide</b> → OK.</li>
+<li>Chọn cả hai nút (giữ Shift bấm từng nút) → Ctrl + C → sang từng slide khác → Ctrl + V.</li>
+</ol>
+<div class="row2">
+{{fig:p-action-buttons|Shapes → Action Buttons}}
+{{fig:p-action-list|Ô Hyperlink to: First Slide, Next Slide, Previous Slide…}}
+</div>
+<h4>Bước 2. Hiệu ứng Push khi chuyển slide</h4>
+<p>Transitions → <b>Push</b> → <b>Apply To All</b>.</p>
+<h4>Bước 3. Wheel 3 spokes cho hình chìa khóa ở slide 3</h4>
+<ol>
+<li>Sang slide 3 → bấm hình chìa khóa → Animations → <b>Wheel</b> (nhóm Entrance).</li>
+<li><b>Effect Options</b> → <b>3 Spokes</b>.</li>
+</ol>
+{{fig:p-wheel-spokes|Effect Options của Wheel: Spokes là số “nan” quay}}
+<h4>Bước 4. Fly In từ trên xuống, từng thành phần SmartArt ở slide 2</h4>
+<ol>
+<li>Slide 2 → chọn khung SmartArt → Animations → <b>Fly In</b>.</li>
+<li>Effect Options → Direction: <b>From Top</b>; Sequence: <b>One by One</b>.</li>
+</ol>
+<div class="row2">
+{{fig:p-effect-direction|Effect Options → Direction: From Top}}
+{{fig:p-effect-sequence|Sequence: One by One – từng thành phần bay vào lần lượt}}
+</div>

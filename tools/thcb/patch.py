@@ -1,4 +1,4 @@
-# Đưa giáo trình "Ôn thi chứng chỉ Tin học cơ bản" (14 bài, hình chụp thật Office 2021) vào app – môn riêng, tab "Chuyên ngành khác", sau "Da Liễu thực hành".
+# Đưa giáo trình "Ôn thi chứng chỉ Tin học cơ bản" (26 bài: 19 bài lý thuyết theo bài giảng + 7 bài thực hành; hình chụp thật Office 2021 và hình vẽ mô phỏng) vào app – môn riêng, tab "Chuyên ngành khác", sau "Da Liễu thực hành".
 #   python3 -I tools/thcb/build.py   (dựng PDF trước)
 #   python3 -I tools/thcb/patch.py check|patch
 # Hình -> slides/thcb/fig/*.webp (artpack gom vào figpack). Chỉ chép PDF trọn quyển.

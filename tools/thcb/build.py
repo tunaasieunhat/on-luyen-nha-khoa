@@ -6,7 +6,7 @@ import os, sys, re, json, html, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pypdf import PdfReader, PdfWriter
 from PIL import Image
-D=os.path.dirname(os.path.abspath(__file__)); OUT=D+'/out'; os.makedirs(OUT,exist_ok=True)
+D=os.path.dirname(os.path.abspath(__file__)); OUT=D+('/out-rieng' if os.environ.get('RIENG')=='1' else '/out'); os.makedirs(OUT,exist_ok=True)
 PW='/home/claude/work261'; PRINT=os.path.abspath(D+'/../daitu/print.js')
 E=lambda s: html.escape(str(s),quote=False); BOOK='Ôn thi chứng chỉ Tin học cơ bản'
 from build_meta import LESSONS, PARTS, M
@@ -38,8 +38,15 @@ code{font-family:Consolas,'DejaVu Sans Mono',monospace;font-size:10pt;background
 .tocp tr.pt td{background:#eef3f9;font-weight:700;color:AC}.tocp .note{font-size:10.5pt;font-style:italic;color:#444;margin-top:10px}
 '''.replace('AC',AC)
 page=lambda body,t='': f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{E(t)}</title><style>{CSS}</style></head><body>{body}</body></html>'
+# Hình gv-sNNN = cắt từ file bài giảng (có bản quyền) -> CHỈ bản PDF riêng (RIENG=1), không commit, không vào app.
+RIENG=os.environ.get('RIENG')=='1'; GV='/home/claude/thcb/lt2/cropsj'
 def fig(m):
     n,c=m.group(1),m.group(2)
+    if n.startswith('gv-'):
+        if not RIENG: return ''
+        p=f'{GV}/{n[3:]}.jpg'
+        if not os.path.exists(p): raise SystemExit('thiếu hình '+n)
+        return f'<figure class="th-fig gv"><img src="file://{p}" style="max-height:88mm;max-width:100%;width:auto"><figcaption>{c} <span style="font-style:normal;color:#888">(hình từ bài giảng)</span></figcaption></figure>'
     for p in (D+'/real/'+n+'.jpg',D+'/fig/'+n+'.png'):
         if os.path.exists(p): break
     else: raise SystemExit('thiếu hình '+n)
@@ -50,6 +57,8 @@ def run(jobs,name):
 jobs=[]
 for n,t,slug,src in LESSONS:
     b=re.sub(r'\{\{fig:([\w-]+)\|([^}]*)\}\}',fig,open(f'{D}/bai/{n}.html',encoding='utf8').read())
+    b=re.sub(r'<div class="row[23]">\s*</div>','',b)
+    b=re.sub(r'<div class="row[23]">\s*(<figure[^>]*>(?:(?!</figure>).)*</figure>)\s*</div>',r'\1',b,flags=re.S)
     h=f'{OUT}/bai{n}.html'; open(h,'w',encoding='utf8').write(page(f'<p class="no">Bài {n}</p><h1>{E(t)}</h1>{b}',t))
     jobs.append({'html':h,'pdf':f'{OUT}/THCB-Bai-{n:02d}-{slug}.pdf','footer':E(f'{BOOK} · Bài {n}. {t}')})
 run(jobs,'jobs')
@@ -63,9 +72,9 @@ def toc(start):
         rows+=f'<tr><td class="n">Bài {n}</td><td>{E(t)}</td><td class="s">{E(src)}</td><td class="pg">{pg[n]}</td></tr>'
     body=(f'<div class="tocp"><h2>Mục lục</h2><p class="sj">Giáo trình {E(BOOK)}</p>'
       f'<table><thead><tr><th>Bài</th><th>Tên bài</th><th>Nguồn tài liệu biên soạn</th><th style="text-align:right">Trang</th></tr></thead><tbody>{rows}</tbody></table>'
-      '<p class="note">Phần lý thuyết bám theo ngân hàng câu hỏi trắc nghiệm 6 module (Chuẩn kỹ năng sử dụng CNTT cơ bản – Thông tư 03/2014/TT-BTTTT). '
-      'Phần thực hành giải 6 đề tham khảo; mọi hình giao diện được chụp khi làm thật trên Microsoft Office 2021 bản tiếng Anh (đề thi ghi Office 2010 – tên lệnh gần như giống nhau, chỗ khác có ghi chú). '
-      'Hình minh họa Windows ở Bài 2 là hình vẽ mô phỏng. Tài liệu mang tính tham khảo.</p></div>')
+      '<p class="note">Phần lý thuyết (Bài 1–19) viết lại theo bài giảng Tin học của GV Lưu Nguyễn Anh Thư (5 chương: kiến thức cơ bản và Windows, Word, Excel, PowerPoint, Internet). '
+      'Hình giao diện được chụp thật trên Microsoft Office 2021 bản tiếng Anh (bài giảng dùng Office 2010 – tên lệnh gần như giống nhau, chỗ khác có ghi chú); hình Windows, Unikey, trình duyệt là hình vẽ mô phỏng'+(', hình ghi “hình từ bài giảng” lấy từ file bài giảng (bản dùng riêng)' if RIENG else '')+'. '
+      'Phần thực hành (Bài 20–26) giải 6 đề tham khảo. Tài liệu mang tính tham khảo.</p></div>')
     return page(body,'Mục lục'),s
 ntoc=1
 for _ in range(3):

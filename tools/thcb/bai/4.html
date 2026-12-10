@@ -1,163 +1,161 @@
-<h3>Làm quen với Microsoft Excel 2010</h3>
-<p><b>Microsoft Excel</b> là phần mềm <b>bảng tính</b>: nhập dữ liệu thành bảng, tính toán bằng công thức và hàm, sắp xếp, lọc, vẽ biểu đồ. Tập tin Excel gọi là <b>Workbook</b> (sổ tính, phần mở rộng <b>.xlsx</b>), gồm nhiều <b>Sheet</b> (trang tính: Sheet1, Sheet2, Sheet3…).</p>
-{{fig:ui-excel|Giao diện Excel (chụp thật): ô Name Box ở góc trái hiện địa chỉ ô đang chọn; thanh công thức fx hiện nội dung/công thức của ô; chữ A, B, C… là tên cột, số 1, 2, 3… là số dòng; dưới cùng là các trang tính Sheet1, Sheet2…}}
-<div class="row2">
-{{fig:rib-x-home|Thẻ Home của Excel: phông, viền, gộp ô (Merge), định dạng số}}
-{{fig:rib-x-formulas|Thẻ Formulas: thư viện hàm (Insert Function)}}
-</div>
-<ul>
-<li><b>Cột (Column)</b>: đặt tên bằng chữ A, B, C… Z, AA, AB… đến <b>XFD</b> – tối đa <b>16.384 cột</b>.</li>
-<li><b>Dòng (Row)</b>: đánh số 1, 2, 3… tối đa <b>1.048.576 dòng</b> (Excel 2007 trở về sau).</li>
-<li><b>Ô (Cell)</b>: giao của cột và dòng, có <b>địa chỉ</b> = tên cột + số dòng, ví dụ <b>B3</b> (cột B, dòng 3). Ô đang được chọn có viền đậm gọi là <b>ô hiện hành</b>.</li>
-<li><b>Vùng (Range)</b>: nhiều ô liền nhau hình chữ nhật, ghi bằng ô đầu<b>:</b>ô cuối, ví dụ <b>A2:C7</b>.</li>
-<li><b>Name Box</b> (hộp tên): hiện địa chỉ ô hiện hành. <b>Formula Bar</b> (thanh công thức): hiện <b>nội dung/công thức của ô hiện hành</b>. Bật/tắt thanh công thức: <b>View → nhóm Show → Formula Bar</b>.</li>
-</ul>
-<h4>Di chuyển trong bảng tính</h4>
-<table>
-<tr><th style="width:36%">Phím</th><th>Tác dụng</th></tr>
-<tr><td>Phím mũi tên, Tab, Enter</td><td>Sang ô bên cạnh / sang phải / xuống dưới</td></tr>
-<tr><td><b>Ctrl + Home</b></td><td>Về ô <b>A1</b></td></tr>
-<tr><td>Ctrl + mũi tên</td><td>Đến ô cuối cùng có dữ liệu theo hướng mũi tên</td></tr>
-<tr><td><b>Page Up / Page Down</b></td><td>Lên / xuống <b>một trang màn hình</b></td></tr>
-<tr><td><b>Alt + Page Up / Alt + Page Down</b></td><td>Sang trái / sang phải một trang màn hình</td></tr>
-<tr><td>Ctrl + Page Up / Ctrl + Page Down</td><td>Sang Sheet trước / Sheet sau</td></tr>
-<tr><td>F5 hoặc Ctrl + G</td><td>Đi đến ô có địa chỉ chỉ định</td></tr>
-</table>
-<div class="th-note warn"><p>Trong ngân hàng câu hỏi có chỗ ghi "Ctrl + Page Up/Down" cho việc sang trái/phải một màn hình. Trên Excel thật, sang trái/phải một màn hình là <b>Alt + Page Up / Alt + Page Down</b>; Ctrl + Page Up/Down là chuyển Sheet. Khi thi, chọn phương án có <b>Alt</b> nếu có.</p></div>
+<p class="lead">File Explorer (Windows 7 gọi là Windows Explorer) là chương trình quản lý tập tin và thư mục. Bài này giải thích tập tin, thư mục, ổ đĩa, đường dẫn rồi hướng dẫn từng thao tác: mở, chọn, tạo, đổi tên, xóa, phục hồi, sao chép, di chuyển, xem thuộc tính, tìm kiếm.</p>
 
-<h3>Nhập và sửa dữ liệu</h3>
-<h4>Nhập dữ liệu</h4>
+<h3>Các khái niệm cần biết</h3>
+<h4>Tập tin (File)</h4>
 <ul>
-<li>Chọn ô → gõ nội dung → <b>kết thúc</b> bằng <b>Enter</b>, <b>Tab</b> hoặc <b>các phím mũi tên</b>. Nhấn <b>Esc</b> để hủy khi đang gõ.</li>
-<li>Có <b>2 cách</b> nhập dữ liệu vào ô: gõ trực tiếp trong ô, hoặc gõ trên thanh công thức.</li>
-<li><b>Sửa dữ liệu</b> đã có: chọn ô rồi nhấn <b>F2</b>, hoặc <b>nhắp đúp</b> vào ô, hoặc sửa trên thanh công thức.</li>
-<li><b>Xuống dòng trong cùng một ô</b>: Alt + Enter (hoặc bật Wrap Text).</li>
-<li>Nhập cùng dữ liệu cho nhiều ô: chọn vùng → gõ → <b>Ctrl + Enter</b>.</li>
-<li><b>Chọn các ô/vùng không liền nhau</b>: giữ phím <b>Ctrl</b> và nhắp/kéo chuột.</li>
-<li><b>Điền số thứ tự nhanh</b> (1, 2, 3…): gõ 1 và 2 vào hai ô đầu, chọn cả hai ô, kéo <b>nút điền (Fill Handle)</b> – ô vuông nhỏ ở góc dưới phải vùng chọn – xuống dưới.</li>
+<li>Là hình thức <b>lưu thông tin trên đĩa</b> của hệ điều hành: một bài Word, một bảng Excel, một bức ảnh… đều là tập tin.</li>
+<li>Tên tập tin gồm 2 phần: <b>phần tên</b> và <b>phần mở rộng</b>, ngăn bằng dấu chấm. Ví dụ <code>Baitap.docx</code>: tên là <i>Baitap</i>, phần mở rộng <i>docx</i> cho biết đây là tập tin Word.</li>
+<li>Tên dài <b>tối đa 255 ký tự</b>; không được dùng các ký tự <code>\ / : * ? " &lt; &gt; |</code>.</li>
 </ul>
-<h4>Các kiểu dữ liệu</h4>
 <table>
-<tr><th style="width:22%">Kiểu</th><th>Đặc điểm</th><th style="width:22%">Canh lề mặc định</th></tr>
-<tr><td><b>Số (Number)</b></td><td>Chỉ gồm chữ số 0–9, dấu + − , . % E. Ví dụ 120000; 3%; 2.2E-3 (= 0,0022 – cách viết khoa học: 2,2 × 10<sup>−3</sup>)</td><td><b>Lề phải</b></td></tr>
-<tr><td><b>Chuỗi (Text)</b></td><td>Có chữ cái hoặc ký tự đặc biệt: "SD25", "Honda". Muốn số được coi là chuỗi (số điện thoại 0909…) gõ dấu nháy <b>'</b> phía trước</td><td><b>Lề trái</b></td></tr>
-<tr><td><b>Ngày, giờ</b></td><td>Thực chất là <b>số</b>: ngày 1/1/1900 = 1, ngày 2/1/1900 = 2… Vì vậy số 20 hiển thị dạng ngày là <b>20/01/1900</b>; giờ là phần lẻ của ngày (18:00 = 0,75)</td><td>Lề phải</td></tr>
-<tr><td><b>Công thức</b></td><td>Bắt đầu bằng dấu <b>=</b> (cũng có thể gõ + hoặc −, Excel tự thêm =). Ô hiện kết quả, thanh công thức hiện công thức</td><td>Theo kết quả</td></tr>
+<tr><th>Phần mở rộng</th><th>Loại tập tin</th><th>Phần mở rộng</th><th>Loại tập tin</th></tr>
+<tr><td>.docx (.doc)</td><td>Word</td><td>.pdf</td><td>Tài liệu PDF</td></tr>
+<tr><td>.xlsx (.xls)</td><td>Excel</td><td>.jpg, .png</td><td>Hình ảnh</td></tr>
+<tr><td>.pptx (.ppt)</td><td>PowerPoint</td><td>.mp3, .mp4</td><td>Âm thanh, video</td></tr>
+<tr><td>.exe</td><td>Chương trình chạy được</td><td>.zip, .rar</td><td>Tập tin nén</td></tr>
 </table>
-<div class="th-note"><p><b>Lỗi hay gặp:</b> <b>#####</b> – cột hẹp quá, kéo rộng cột; <b>#VALUE!</b> – sai kiểu dữ liệu (lấy chuỗi đem nhân); <b>#NAME?</b> – gõ sai tên hàm (ví dụ AVERGE) hoặc chuỗi thiếu dấu nháy kép; <b>#N/A</b> – hàm dò tìm không tìm thấy; <b>#DIV/0!</b> – chia cho 0; <b>#REF!</b> – tham chiếu ô không tồn tại.</p></div>
+<h4>Thư mục (Folder)</h4>
+<ul>
+<li>Là đơn vị <b>quản lý tập tin</b> – giống một ngăn tủ để xếp tập tin cho gọn.</li>
+<li>Mỗi ổ đĩa có một thư mục chung gọi là <b>thư mục gốc</b> (ví dụ <code>C:\</code>). Bên dưới có tập tin và <b>thư mục con</b>.</li>
+<li>Thư mục chứa thư mục con gọi là <b>thư mục cha</b>. Thư mục đang mở để làm việc gọi là <b>thư mục hiện hành</b>.</li>
+<li>Tên thư mục đặt theo quy tắc giống tên tập tin (thường không có phần mở rộng).</li>
+</ul>
+<h4>Ổ đĩa</h4>
+<p>Nơi thông tin được đọc và lưu: <b>ổ đĩa cứng</b> (C:, D:… – nhanh), <b>ổ CD/DVD</b> (loại chỉ đọc hoặc đọc-ghi), <b>ổ đĩa mạng</b> (lưu trữ qua mạng), ổ đĩa ngoài, USB, thẻ nhớ.</p>
+<h4>Đường dẫn (Path)</h4>
+<p>Là dãy thư mục liên tiếp, ngăn bằng dấu <code>\</code>, chỉ đường đến một đối tượng nằm sâu bên trong. Ví dụ <code>C:\Windows\System32</code>: trong ổ C có thư mục Windows, trong Windows có thư mục System32.</p>
+<h4>Lối tắt (Shortcut)</h4>
+<p>Là tập tin đặc biệt chỉ chứa <b>liên kết trỏ đến</b> một tập tin hay thư mục khác, giúp mở nhanh. Biểu tượng shortcut có <b>mũi tên nhỏ</b> ở góc dưới trái. Xóa shortcut <b>không</b> xóa tập tin gốc.</p>
 
-<h3>Công thức và địa chỉ ô</h3>
-<h4>Các phép toán</h4>
-<table>
-<tr><th style="width:24%">Loại</th><th>Toán tử</th></tr>
-<tr><td>Số học</td><td><b>+</b> cộng, <b>−</b> trừ, <b>*</b> nhân, <b>/</b> chia, <b>^</b> lũy thừa, <b>%</b> phần trăm. Thứ tự: ( ) → ^ → * / → + −</td></tr>
-<tr><td>Nối chuỗi</td><td><b>&amp;</b> – <b>nối 2 chuỗi lại với nhau</b>: ="Can "&amp;"Tho" → Can Tho</td></tr>
-<tr><td>So sánh (kết quả TRUE/FALSE)</td><td>= &nbsp; &gt; &nbsp; &lt; &nbsp; &gt;= &nbsp; &lt;= &nbsp; &lt;&gt; (khác)</td></tr>
-</table>
-<p>Ví dụ: ô E3 chứa số lượng, F3 chứa đơn giá → Thành tiền ở G3: <b>=E3*F3</b>.</p>
-<h4>Ba loại địa chỉ – phần quan trọng nhất</h4>
-<p>Khi <b>sao chép công thức</b> sang ô khác, Excel tự điều chỉnh địa chỉ trong công thức tùy theo loại địa chỉ:</p>
-<table>
-<tr><th style="width:24%">Loại</th><th style="width:18%">Ví dụ</th><th>Khi sao chép</th></tr>
-<tr><td><b>Tương đối</b></td><td>D5</td><td>Cột và dòng <b>đều thay đổi</b> theo khoảng dịch chuyển</td></tr>
-<tr><td><b>Tuyệt đối</b></td><td>$D$5</td><td><b>Giữ nguyên</b> cả cột lẫn dòng (dấu $ "khóa" lại)</td></tr>
-<tr><td><b>Hỗn hợp</b></td><td>$D5 hoặc D$5</td><td>$D5: khóa cột, dòng đổi; D$5: khóa dòng, cột đổi</td></tr>
-</table>
-<p>Nhấn phím <b>F4</b> khi đang đặt con trỏ trong địa chỉ để chuyển vòng: D5 → $D$5 → D$5 → $D5 → D5.</p>
-<div class="th-note tip"><p><b>Cách giải nhanh câu "chép công thức từ ô X sang ô Y":</b></p>
+<h3>Khởi động File Explorer</h3>
+<p>Chọn một trong ba cách:</p>
 <ol>
-<li>Tính khoảng dịch: <b>số cột dịch</b> = cột Y − cột X; <b>số dòng dịch</b> = dòng Y − dòng X (A=1, B=2, C=3, D=4, E=5, F=6…).</li>
-<li>Với mỗi địa chỉ trong công thức: phần <b>không có $</b> thì cộng thêm khoảng dịch; phần <b>có $</b> đứng trước thì giữ nguyên.</li>
+<li>Nhấp biểu tượng <b>thư mục vàng</b> (File Explorer) trên Taskbar.</li>
+<li>Nhấp <b>chuột phải</b> lên nút Start → chọn <b>File Explorer</b>.</li>
+<li>Nhấn tổ hợp phím <b>Windows + E</b> (phím có logo cửa sổ).</li>
 </ol>
-<p><b>Ví dụ 1:</b> A1 = D1+$D$2, chép sang B3. Dịch +1 cột, +2 dòng. D1 → E3; $D$2 giữ nguyên → <b>=E3+$D$2</b>.</p>
-<p><b>Ví dụ 2:</b> A1 = $D1+B$2, chép sang B3 (+1 cột, +2 dòng). $D1: cột khóa, dòng 1+2=3 → $D3; B$2: cột B+1=C, dòng khóa → C$2 → <b>=$D3+C$2</b>.</p>
-<p><b>Ví dụ 3:</b> D2 = $D3+C$2, chép sang B3 (−2 cột, +1 dòng). $D3 → $D4; C$2 → A$2 → <b>=$D4+A$2</b>.</p></div>
-<table>
-<tr><th>Công thức gốc</th><th>Chép sang</th><th>Dịch (cột, dòng)</th><th>Kết quả</th></tr>
-<tr><td>A1 = D$1+$B$2</td><td>C1</td><td>+2, 0</td><td>F$1+$B$2</td></tr>
-<tr><td>D2 = D$3+$B$2</td><td>C1</td><td>−1, −1</td><td>C$3+$B$2</td></tr>
-<tr><td>D4 = D5+$D$2</td><td>B4</td><td>−2, 0</td><td>B5+$D$2</td></tr>
-<tr><td>D3 = $D$5+$D$2</td><td>B4</td><td>−2, +1</td><td>$D$5+$D$2 (không đổi)</td></tr>
-<tr><td>B3 = $D$5+$D2</td><td>B4</td><td>0, +1</td><td>$D$5+$D3</td></tr>
-<tr><td>B3 = $C5+$C4</td><td>C1</td><td>+1, −2</td><td>$C3+$C2</td></tr>
-<tr><td>A2 = C5+C4</td><td>C1</td><td>+2, −1</td><td>E4+E3</td></tr>
-<tr><td>A2 = A$5+C4</td><td>B2</td><td>+1, 0</td><td>B$5+D4</td></tr>
-</table>
-<p><b>Ứng dụng khi làm bài:</b> trong hàm dò tìm, <b>bảng phụ</b> luôn phải để địa chỉ <b>tuyệt đối</b> (ví dụ $A$12:$C$14) để khi kéo công thức xuống các dòng dưới, bảng phụ không bị "trượt".</p>
-
-<h3>Thao tác với dòng, cột, Sheet</h3>
-<table>
-<tr><th style="width:30%">Việc</th><th>Cách làm</th></tr>
-<tr><td>Chèn thêm dòng / cột</td><td><b>Home → nhóm Cells → Insert → Insert Sheet Rows / Insert Sheet Columns</b> (hoặc nhắp phải tiêu đề dòng/cột → Insert)</td></tr>
-<tr><td>Chèn thêm Sheet</td><td>Home → Cells → Insert → <b>Insert Sheet</b> (hoặc nhắp nút ⊕ cạnh các Sheet, Shift + F11)</td></tr>
-<tr><td>Xóa dòng / cột đã chọn</td><td><b>Home → Cells → Delete → Delete Sheet Rows / Delete Sheet Columns</b></td></tr>
-<tr><td>Đổi độ rộng cột / chiều cao dòng</td><td>Kéo đường biên giữa hai tên cột; nhắp đúp để tự vừa nội dung; hoặc Home → Format → Column Width / Row Height</td></tr>
-<tr><td>Đổi tên Sheet</td><td>Nhắp đúp vào tên Sheet (hoặc nhắp phải → Rename) → gõ tên → Enter</td></tr>
-</table>
-
-<h3>Định dạng bảng tính (Format Cells)</h3>
-<p>Chọn vùng → nhắp phải → <b>Format Cells</b> (hoặc <b>Ctrl + 1</b>). Hộp thoại có các thẻ:</p>
-<table>
-<tr><th style="width:18%">Thẻ</th><th>Dùng để</th></tr>
-<tr><td><b>Number</b></td><td><b>Định dạng kiểu hiển thị của dữ liệu</b> (quy định kiểu số): General, Number (số chữ số thập phân, <b>Use 1000 Separator (,)</b> – dấu phân cách hàng nghìn), Currency, Accounting, <b>Date</b>, Time, <b>Percentage</b>, Text, Custom (ví dụ dd/mm/yyyy; #,##0 "VNĐ")</td></tr>
-<tr><td><b>Alignment</b></td><td>Canh lề ngang (Horizontal), dọc (Vertical); <b>Wrap text</b> (xuống dòng trong ô); <b>Merge cells</b> (trộn ô); Orientation (xoay chữ)</td></tr>
-<tr><td>Font</td><td>Kiểu chữ, cỡ, kiểu (đậm, nghiêng), màu</td></tr>
-<tr><td><b>Border</b></td><td><b>Kẻ khung (đường viền)</b>: Outline (viền ngoài), Inside (đường bên trong), kiểu nét, màu</td></tr>
-<tr><td><b>Fill</b></td><td><b>Tô màu nền</b> cho ô</td></tr>
-</table>
-<p>Nhanh hơn: nút <b>Merge &amp; Center</b> (trộn và canh giữa tiêu đề bảng), nút <b>Borders → All Borders</b> (kẻ toàn bộ khung), <b>Comma Style</b> (dấu phẩy ngăn hàng nghìn), <b>Increase/Decrease Decimal</b>.</p>
-
-<h3>Sắp xếp, lọc và biểu đồ</h3>
-<h4>Sắp xếp dữ liệu (Sort)</h4>
+<h4>Cửa sổ File Explorer có 2 vùng chính</h4>
 <ul>
-<li>Chọn vùng dữ liệu cần sắp xếp (gồm cả dòng tiêu đề, <b>không chọn dòng tiêu đề lớn và dòng Tổng cộng</b>) → <b>Data → nhóm Sort &amp; Filter → Sort</b>.</li>
-<li>Đánh dấu <b>My data has headers</b>. <b>Sort by</b>: chọn cột; <b>Order</b>: Smallest to Largest (tăng dần) / Largest to Smallest (giảm dần); A to Z / Z to A với chuỗi.</li>
-<li>Sắp xếp nhiều cấp ("nếu trùng thì…"): nhấn <b>Add Level</b> → <b>Then by</b>.</li>
+<li><b>Vùng bên trái</b> (Navigation pane – cây thư mục): danh sách ổ đĩa, thư mục theo dạng <b>phân cấp hình cây</b>. Nhấp dấu ▸ để mở nhánh con.</li>
+<li><b>Vùng bên phải</b> (nội dung): hiện các tập tin, thư mục con của mục đang chọn bên trái.</li>
 </ul>
-{{fig:x-sort-dlg|Hộp Sort thật: Sort by – cột thứ nhất; bấm Add Level để thêm cột ưu tiên thứ hai (Then by)}}
-<h4>Lọc dữ liệu (Filter)</h4>
-<p>Data → <b>Filter</b>: xuất hiện mũi tên ở dòng tiêu đề, nhắp để chọn điều kiện hiển thị. <b>Advanced Filter</b>: lọc theo <b>vùng tiêu chuẩn (criteria range)</b> – vùng này gồm dòng tiêu đề giống tên cột của bảng và các dòng điều kiện bên dưới (các điều kiện cùng dòng là VÀ, khác dòng là HOẶC).</p>
-<h4>Biểu đồ (Chart)</h4>
-<p>Chọn vùng dữ liệu → <b>Insert → nhóm Charts</b> → chọn loại → chỉnh tiêu đề, chú thích bằng Chart Tools (Design, Layout, Format).</p>
-<table>
-<tr><th style="width:22%">Loại</th><th>Thường dùng để</th></tr>
-<tr><td><b>Column</b> (cột đứng)</td><td><b>So sánh dữ liệu theo chiều dọc</b></td></tr>
-<tr><td><b>Bar</b> (thanh ngang)</td><td><b>So sánh dữ liệu theo chiều ngang</b></td></tr>
-<tr><td><b>Line</b> (đường)</td><td>Thể hiện <b>xu hướng</b> thay đổi theo thời gian (nhấn mạnh sự thay đổi qua một giai đoạn)</td></tr>
-<tr><td><b>Pie</b> (hình tròn)</td><td>Thể hiện <b>tỉ lệ phần trăm</b> các phần trong một tổng thể</td></tr>
-</table>
+{{fig:lt-explorer|Cửa sổ File Explorer: cây thư mục bên trái, nội dung bên phải, thanh địa chỉ ở trên (hình vẽ mô phỏng)}}
+{{fig:gv-s066|File Explorer trên Windows 10: thẻ View và các chế độ hiển thị}}
 
-<div class="row2">
-{{fig:x-filter-menu|Data → Filter: bấm mũi tên ở tiêu đề cột để chọn giá trị cần hiện}}
-{{fig:x-filter-number|Number Filters → điều kiện số (lớn hơn, nhỏ hơn, nằm giữa…)}}
-</div>
-<h3>Câu hỏi hay gặp trong đề trắc nghiệm</h3>
-<table class="qa">
-<tr><th style="width:56%">Câu hỏi</th><th>Đáp án</th></tr>
-<tr><td>Thanh chứa công thức của ô hiện hành</td><td>Formula Bar</td></tr>
-<tr><td>Bật/tắt Formula Bar</td><td>View → nhóm Show → Formula Bar</td></tr>
-<tr><td>Kết thúc nhập liệu vào một ô</td><td>Enter, Tab hoặc các phím mũi tên</td></tr>
-<tr><td>Hủy dữ liệu đang nhập</td><td>Phím Esc</td></tr>
-<tr><td>Hiệu chỉnh dữ liệu trong ô</td><td>F2 hoặc nhắp đúp (D_Click)</td></tr>
-<tr><td>Có mấy cách nhập dữ liệu vào ô</td><td>2</td></tr>
-<tr><td>Dữ liệu kiểu số canh mặc định theo lề</td><td>Phải</td></tr>
-<tr><td>Công thức phải bắt đầu bằng dấu</td><td>=</td></tr>
-<tr><td>Số 2.2E-3 tương đương</td><td>0,0022</td></tr>
-<tr><td>Số 20 có giá trị kiểu ngày là</td><td>20/01/1900</td></tr>
-<tr><td>Chuyển đổi giữa địa chỉ tương đối và tuyệt đối</td><td>Phím F4</td></tr>
-<tr><td>Toán tử &amp; dùng để</td><td>Nối 2 chuỗi lại với nhau</td></tr>
-<tr><td>Chọn các ô không liên tục</td><td>Giữ Ctrl và nhắp chuột</td></tr>
-<tr><td>Số dòng / số cột tối đa của một Sheet</td><td>1.048.576 / 16.384</td></tr>
-<tr><td>Về ô A1</td><td>Ctrl + Home</td></tr>
-<tr><td>Lên / xuống 1 trang màn hình</td><td>Page Up / Page Down</td></tr>
-<tr><td>Sang trái / phải 1 trang màn hình</td><td>Alt + Page Up / Alt + Page Down</td></tr>
-<tr><td>Chèn dòng / cột / Sheet</td><td>Home → Cells → Insert → Insert Sheet Rows / Columns / Sheet</td></tr>
-<tr><td>Xóa cột đã chọn</td><td>Home → Cells → Delete → Delete Sheet Columns</td></tr>
-<tr><td>Sắp xếp dữ liệu</td><td>Data → Sort &amp; Filter → Sort</td></tr>
-<tr><td>Thẻ Number trong Format Cells dùng để</td><td>Định dạng hiển thị (quy định kiểu số) của dữ liệu trong ô</td></tr>
-<tr><td>Tô màu nền / kẻ đường viền (thẻ trong Format Cells)</td><td>Fill / Border</td></tr>
-<tr><td>Biểu đồ Column / Bar / Line</td><td>So sánh theo chiều dọc / theo chiều ngang / nhấn mạnh thay đổi qua một giai đoạn</td></tr>
-<tr><td>Các câu chép công thức (A1, B3, D2…)</td><td>Xem bảng ví dụ ở mục "Ba loại địa chỉ"</td></tr>
-<tr><td>Ô A8 = 10/02/1900, A9 = A8*3</td><td>Câu a, b, c sai (10/02/1900 là số 41 → 123, Excel hiện dạng ngày 02/05/1900)</td></tr>
-<tr><td>Ô A5 = 18:00:00, A6 = A5*4</td><td>Tất cả sai (18:00 = 0,75 ngày → 3 ngày, hiện dạng giờ 0:00:00)</td></tr>
+<h3>Các chế độ hiển thị (View)</h3>
+<p>Vào thẻ <b>View</b> (Windows 7: nút <b>Views ▾</b> trên thanh công cụ) hoặc nhấp phải vào vùng trống → <b>View</b>, rồi chọn:</p>
+<table>
+<tr><th style="width:28%">Chế độ</th><th>Hiển thị</th></tr>
+<tr><td>Extra Large / Large / Medium / Small Icons</td><td>Biểu tượng cực lớn / lớn / vừa / nhỏ (ảnh hiện thu nhỏ – tiện xem hình)</td></tr>
+<tr><td><b>List</b></td><td>Liệt kê thành danh sách nhiều cột, chỉ có tên</td></tr>
+<tr><td><b>Details</b></td><td>Bảng có <b>tên, ngày sửa đổi, kiểu tập tin, dung lượng</b> – tiện so sánh, sắp xếp</td></tr>
+<tr><td>Tiles</td><td>Biểu tượng lớn kèm kiểu và dung lượng</td></tr>
+<tr><td>Content</td><td>Tên và ngày tạo/sửa đổi sau cùng</td></tr>
+</table>
+{{fig:lt-views|Menu View: chọn Details để xem tên, ngày sửa, kiểu và dung lượng (hình vẽ mô phỏng)}}
+<div class="th-note tip"><p>Ở chế độ <b>Details</b>, nhấp vào tiêu đề cột (Name, Date modified, Size…) để <b>sắp xếp</b> theo cột đó.</p></div>
+
+<h3>Mở và chọn đối tượng</h3>
+<h4>Mở một thư mục/tập tin</h4>
+<ul>
+<li>Cách 1: <b>nhấp đúp</b> lên biểu tượng.</li>
+<li>Cách 2: nhấp <b>chuột phải</b> lên biểu tượng → <b>Open</b>.</li>
+<li>Cách 3: nhấp chọn rồi nhấn <b>Enter</b>.</li>
+</ul>
+<h4>Chọn nhiều đối tượng</h4>
+<ul>
+<li><b>Các đối tượng nằm liền nhau</b>: nhấp đối tượng đầu → giữ <b>Shift</b> → nhấp đối tượng cuối.</li>
+<li><b>Các đối tượng nằm rời nhau</b>: nhấp đối tượng đầu → giữ <b>Ctrl</b> → nhấp lần lượt từng đối tượng khác (nhấp lại để bỏ chọn).</li>
+<li><b>Chọn tất cả</b>: <b>Ctrl + A</b>.</li>
+</ul>
+{{fig:lt-select|Bên trái: Shift chọn một dãy liền nhau. Bên phải: Ctrl chọn các tập tin rời nhau (hình vẽ mô phỏng)}}
+
+<h3>Tạo thư mục mới</h3>
+<ol>
+<li>Mở nơi sẽ chứa thư mục mới (ví dụ ổ D: hoặc thư mục HOCTAP).</li>
+<li>Nhấn nút <b>New folder</b> trên thanh công cụ (thẻ Home); <b>hoặc</b> nhấp chuột phải vào vùng trống → <b>New → Folder</b>; <b>hoặc</b> nhấn <b>Ctrl + Shift + N</b>.</li>
+<li>Thư mục mới hiện với tên “New folder” đang được tô xanh → gõ tên mới → nhấn <b>Enter</b>.</li>
+</ol>
+{{fig:lt-newfolder|Nhấp phải vào vùng trống → New → Folder (hình vẽ mô phỏng)}}
+{{fig:gv-s076|Thư mục mới vừa tạo mang tên “New folder”}}
+
+<h3>Đổi tên thư mục/tập tin</h3>
+<ol>
+<li>Chọn đối tượng muốn đổi tên.</li>
+<li>Nhấp chuột phải lên đối tượng → <b>Rename</b> (hoặc nhấn phím <b>F2</b>).</li>
+<li>Gõ tên mới → nhấn <b>Enter</b> để kết thúc (<b>Esc</b> để hủy).</li>
+</ol>
+{{fig:lt-rename|Rename: tên cũ được tô xanh, gõ đè tên mới rồi Enter (hình vẽ mô phỏng)}}
+<div class="th-note warn"><p>Khi đổi tên tập tin, <b>giữ nguyên phần mở rộng</b> (.docx, .xlsx…). Đổi sai phần mở rộng thì máy không biết mở bằng chương trình nào.</p></div>
+
+<h3>Xóa và phục hồi</h3>
+<h4>Xóa thư mục/tập tin</h4>
+<ol>
+<li>Chọn các đối tượng cần xóa.</li>
+<li>Nhấn phím <b>Delete</b>, hoặc nhấp chuột phải → <b>Delete</b>. Nếu máy hỏi xác nhận, nhấn <b>Yes</b>.</li>
+</ol>
+<p>Đối tượng bị xóa được chuyển vào <b>Thùng rác (Recycle Bin)</b> – vẫn có thể lấy lại.</p>
+<p>Nhấn <b>Shift + Delete</b> nếu muốn <b>xóa hẳn, không phục hồi được</b>.</p>
+{{fig:lt-delete|Hộp xác nhận khi nhấn Shift + Delete: xóa vĩnh viễn (hình vẽ mô phỏng)}}
+<h4>Phục hồi từ Recycle Bin</h4>
+<ol>
+<li>Nhấp đúp vào <b>Recycle Bin</b> trên Desktop.</li>
+<li>Chọn đối tượng muốn lấy lại.</li>
+<li>Nhấp chuột phải → <b>Restore</b>. Đối tượng trở về đúng chỗ cũ.</li>
+</ol>
+{{fig:lt-restore|Trong Recycle Bin: nhấp phải → Restore (hình vẽ mô phỏng)}}
+<div class="th-note warn"><p>Lệnh <b>Empty Recycle Bin</b> (nhấp phải vào Thùng rác) xóa sạch thùng rác – sau đó không phục hồi được nữa. Tập tin xóa từ <b>USB</b> thường không vào Thùng rác.</p></div>
+
+<h3>Sao chép và di chuyển</h3>
+<table>
+<tr><th style="width:18%"></th><th>Sao chép (Copy)</th><th>Di chuyển (Cut)</th></tr>
+<tr><td><b>Kết quả</b></td><td>Bản gốc <b>vẫn còn</b>, có thêm bản mới ở nơi đến</td><td>Bản gốc <b>chuyển hẳn</b> sang nơi mới</td></tr>
+<tr><td><b>Bước 1</b></td><td>Chọn đối tượng → nhấp phải → <b>Copy</b> (<b>Ctrl + C</b>)</td><td>Chọn đối tượng → nhấp phải → <b>Cut</b> (<b>Ctrl + X</b>)</td></tr>
+<tr><td><b>Bước 2</b></td><td colspan="2" style="text-align:center">Mở nơi cần đến → nhấp phải vào <b>vùng trống</b> → <b>Paste</b> (<b>Ctrl + V</b>)</td></tr>
+</table>
+{{fig:lt-copy|Bước 1: nhấp phải vào tập tin → Copy hoặc Cut (hình vẽ mô phỏng)}}
+{{fig:lt-paste|Bước 2: mở thư mục đích, nhấp phải vào vùng trống → Paste (hình vẽ mô phỏng)}}
+<div class="th-note tip"><p><b>Mẹo nhớ phím:</b> C = <b>C</b>opy, X = cây kéo cắt, V = dán (hình phễu dán xuống). Ba phím nằm cạnh nhau ở góc trái bàn phím, dùng được cả trong Word, Excel, PowerPoint.</p></div>
+
+<h3>Lối tắt (Shortcut)</h3>
+<p>Nhấp chuột phải lên đối tượng → <b>Create shortcut</b>: một shortcut mới được tạo ngay cạnh. Muốn đưa ra màn hình nền: nhấp phải → <b>Send to → Desktop (create shortcut)</b>.</p>
+{{fig:lt-shortcut|Tạo shortcut ra Desktop: nhấp phải → Send to → Desktop (create shortcut) (hình vẽ mô phỏng)}}
+{{fig:gv-s073|Biểu tượng shortcut có mũi tên nhỏ ở góc}}
+
+<h3>Thuộc tính tập tin, thư mục và dung lượng đĩa</h3>
+<h4>Xác lập thuộc tính</h4>
+<ol>
+<li>Nhấp chuột phải lên thư mục/tập tin → <b>Properties</b>.</li>
+<li>Thẻ <b>General</b> hiện: loại tập tin, vị trí (Location), dung lượng (Size), ngày tạo/sửa/mở.</li>
+<li>Mục <b>Attributes</b> (thuộc tính):
+<ul><li><b>Read-only</b>: chỉ đọc – mở xem được nhưng không lưu đè được.</li>
+<li><b>Hidden</b>: ẩn – không hiện trong Explorer (trừ khi bật xem tập tin ẩn).</li></ul></li>
+<li>Nhấn <b>OK</b> (hoặc Apply).</li>
+</ol>
+{{fig:lt-props|Hộp Properties thẻ General, mục Attributes: Read-only và Hidden (hình vẽ mô phỏng)}}
+{{fig:gv-s082|Properties của một tập tin Word, khung đỏ là mục Attributes}}
+<h4>Kiểm tra dung lượng đĩa</h4>
+<p>Mở <b>This PC</b> (Computer) → nhấp chuột phải lên ổ đĩa → <b>Properties</b> → thẻ <b>General</b>: xem <b>Used space</b> (đã dùng), <b>Free space</b> (còn trống), <b>Capacity</b> (tổng dung lượng) kèm biểu đồ tròn. Với thư mục, mục <b>Size</b> trong Properties cho biết thư mục nặng bao nhiêu.</p>
+{{fig:lt-drive|Properties của ổ đĩa: Used space, Free space, Capacity (hình vẽ mô phỏng)}}
+{{fig:gv-s083|Properties của ổ đĩa trên máy thật}}
+
+<h3>Tìm kiếm</h3>
+<h4>Trong menu Start</h4>
+<p>Nhấn nút Start → gõ từ khóa vào ô tìm kiếm (Windows 7: <b>Search programs and files</b>) → nhấn <b>Enter</b> hoặc nhấp kết quả (Windows 7 có <b>See more results</b> để xem thêm).</p>
+{{fig:gv-s084|Ô Search programs and files trong menu Start của Windows 7}}
+<h4>Trong File Explorer</h4>
+<p>Mở thư mục muốn tìm (ví dụ This PC để tìm cả máy) → gõ từ khóa vào ô <b>Search</b> ở góc trên phải → kết quả hiện ngay bên dưới, phần trùng từ khóa được tô vàng.</p>
+{{fig:lt-search|Gõ từ khóa vào ô Search ở góc trên phải File Explorer (hình vẽ mô phỏng)}}
+{{fig:gv-s085|Ô tìm kiếm của Windows Explorer (Windows 7)}}
+<div class="th-note tip"><p>Ký tự đại diện: <code>*.docx</code> tìm mọi tập tin Word; <code>bai?.xlsx</code> tìm bai1.xlsx, bai2.xlsx…</p></div>
+
+<h3>Bảng tóm tắt phím tắt</h3>
+<table>
+<tr><th>Phím</th><th>Tác dụng</th><th>Phím</th><th>Tác dụng</th></tr>
+<tr><td>Windows + E</td><td>Mở File Explorer</td><td>F2</td><td>Đổi tên</td></tr>
+<tr><td>Ctrl + C</td><td>Sao chép</td><td>Delete</td><td>Xóa vào Thùng rác</td></tr>
+<tr><td>Ctrl + X</td><td>Cắt (di chuyển)</td><td>Shift + Delete</td><td>Xóa hẳn</td></tr>
+<tr><td>Ctrl + V</td><td>Dán</td><td>Ctrl + A</td><td>Chọn tất cả</td></tr>
+<tr><td>Ctrl + Z</td><td>Hoàn tác thao tác vừa làm</td><td>Ctrl + Shift + N</td><td>Tạo thư mục mới</td></tr>
 </table>

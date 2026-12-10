@@ -3,7 +3,7 @@ import os, sys, json, subprocess
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from ui import *
 import importlib
-for m in ('shots_lt', 'shots_word', 'shots_excel', 'shots_ppt', 'shots_de'):
+for m in ('shots_lt', 'shots_lt2', 'shots_word', 'shots_excel', 'shots_ppt', 'shots_de'):
     if os.path.exists(f'{D}/{m}.py'): importlib.import_module(m)
 if __name__ == '__main__':
     want = sys.argv[1:]

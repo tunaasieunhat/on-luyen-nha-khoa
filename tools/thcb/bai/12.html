@@ -1,99 +1,116 @@
-<p class="lead">Đề tham khảo 4: Word về quần đảo Hoàng Sa – Trường Sa (dấu ✓ đầu đoạn, chia cột, WordArt nằm giữa hai cột, hai khung chữ, chữ xoay dọc, số mũ km²); Excel báo cáo doanh thu bán xăng (LEFT, MID, RIGHT, VALUE kết hợp VLOOKUP, hàng Tổng cộng); PowerPoint “Một vài công dụng của tỏi đen” (SmartArt có hình, Cube, hiệu ứng nhấn mạnh).</p>
+<p class="lead">Sức mạnh của Excel nằm ở công thức. Bài này hướng dẫn lập công thức với các toán tử, thứ tự tính, sao chép công thức, phân biệt địa chỉ tương đối – tuyệt đối – hỗn hợp (phím F4), rồi trang trí bảng tính và chèn/xóa dòng, cột, ô.</p>
 
-<h3>Phần I. Word – Quần đảo Trường Sa – Hoàng Sa</h3>
-<h4>Bước 1. Gõ chữ và chia 2 cột</h4>
-<ol>
-<li>Định dạng trang và phông như các đề trước (Bài 9, Bước 1–2).</li>
-<li>Gõ 2 đoạn “Hoàng Sa: (tiếng Anh: Paracel Islands…)” và “Trường Sa: (tiếng Anh: Spratly Islands…)”. Các tên tiếng nước ngoài (Paracel Islands, Cát vàng, Nam Sa quần đảo, Kepulauan Spratly, Kapuluan ng Kalayaan) để <b>nghiêng</b>.</li>
-<li>Bôi đen 2 đoạn → Layout → Columns → <b>Two</b>.</li>
-</ol>
-<h4>Bước 2. Dấu ✓ đầu đoạn</h4>
-<ol>
-<li>Bôi đen 2 đoạn → mũi tên nút <b>Bullets</b> → <b>Define New Bullet…</b> → <b>Symbol…</b></li>
-<li>Font chọn <b>Wingdings</b>, tìm dấu ✓ (mã 252) → OK → OK.</li>
-<li>Chữ “Hoàng Sa:” và “Trường Sa:” in đậm.</li>
-</ol>
-<div class="row2">
-{{fig:w-bullets-lib|Mũi tên nút Bullets → Define New Bullet…}}
-{{fig:w-bullet-symbol|Symbol → font Wingdings → dấu ✓}}
-</div>
-<h4>Bước 3. WordArt “Quần đảo Trường Sa – Hoàng Sa” giữa trang</h4>
-<ol>
-<li>Insert → WordArt → gõ chữ (bấm Enter sau “Quần đảo” để thành 2 dòng).</li>
-<li>Shape Format → <b>Wrap Text → Tight</b> (chữ ôm sát quanh WordArt) → kéo vào giữa hai cột.</li>
-</ol>
-<h4>Bước 4. Hai khung “Quần đảo Hoàng Sa (Paracels)” và “Quần đảo Trường Sa (Spratly)”</h4>
-<ol>
-<li><b>Insert → Text Box → Draw Text Box</b> → kéo một khung ở nửa trái → gõ tiêu đề (đậm, canh giữa) và 3 dòng có dấu ✓ (dùng lại kiểu Bullets ✓ vừa tạo).</li>
-<li>Tiêu đề khung có gạch dưới kéo dài: bôi đen dòng tiêu đề → mũi tên Borders → <b>Bottom Border</b>.</li>
-<li>Chọn khung → <b>Ctrl + D</b> nhân bản → kéo sang phải → sửa nội dung thành Trường Sa.</li>
-<li>Viền khung: Shape Format → Shape Outline → màu đen, Weight 1½ pt.</li>
-</ol>
-<h4>Bước 5. Chữ xoay dọc “Bạn có biết? Bạn có biết?”</h4>
-<ol>
-<li>Vẽ một Text Box hẹp và cao giữa hai khung → gõ chữ.</li>
-<li>Shape Format → <b>Text Direction</b> → <b>Rotate all text 270°</b> (chữ đọc từ dưới lên).</li>
-</ol>
-{{fig:w-textdir-menu|Shape Format → Text Direction: xoay chữ 90° hoặc 270°}}
-<h4>Bước 6. km²</h4>
-<p>Gõ <b>km2</b>, bôi đen số <b>2</b> → nút <b>x²</b> (Ctrl + Shift + =).</p>
-
-<h3>Phần II. Excel – Báo cáo doanh thu bán xăng</h3>
-{{fig:d4-excel-result|Kết quả làm thật. Ô D4 (Thành tiền) đang chọn, thanh fx hiện công thức.}}
-<h4>Bước 1. Vị trí các bảng</h4>
+<h3>Công thức (biểu thức số học)</h3>
+<p><b>Công thức</b> là biểu thức chứa hằng số, địa chỉ ô, khối ô, hàm và toán tử. Công thức <b>phải bắt đầu bằng dấu =</b> (cũng chấp nhận + hoặc @). Ô hiện <b>kết quả</b>, còn thanh công thức hiện <b>công thức</b>.</p>
 <table>
-<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
-<tr><td>A1:F1</td><td>BÁO CÁO DOANH THU BÁN XĂNG (gộp ô)</td></tr>
-<tr><td>A2:F2</td><td>Mã Hàng, Tên Hàng, Số Lượng, Thành Tiền, Chuyên Chở, Phải Trả</td></tr>
-<tr><td>A3:C8</td><td>XL1 30, DS1 10, NS3 50, DL1 60, XS2 25, XS1 35</td></tr>
-<tr><td>A9</td><td>Tổng Cộng</td></tr>
-<tr><td>A11:F11</td><td>BẢNG TRA THÔNG TIN (gộp ô)</td></tr>
-<tr><td>A12:F15</td><td>Mã Hàng Hoá, Tên Hàng Hoá, Giá Sỉ, Giá Lẻ, Mã Chuyên Chở, Phần Trăm Chuyên Chở; dữ liệu X/D/N ở dòng 13–15</td></tr>
+<tr><th style="width:24%">Toán tử</th><th style="width:22%">Phép toán</th><th>Ví dụ → kết quả</th></tr>
+<tr><td>+</td><td>Cộng</td><td>=2+3 → 5</td></tr>
+<tr><td>−</td><td>Trừ</td><td>=3-2 → 1</td></tr>
+<tr><td>*</td><td>Nhân</td><td>=2*3 → 6</td></tr>
+<tr><td>/</td><td>Chia</td><td>=4/2 → 2</td></tr>
+<tr><td>^</td><td>Lũy thừa</td><td>=2^3 → 8</td></tr>
+<tr><td>%</td><td>Phần trăm</td><td>=100% → 1; =200*10% → 20</td></tr>
+<tr><td>&gt; &gt;= &lt; &lt;= = &lt;&gt;</td><td>So sánh (lớn hơn, lớn hơn hoặc bằng, nhỏ hơn, nhỏ hơn hoặc bằng, bằng, <b>khác</b>)</td><td>=8&gt;6 → TRUE</td></tr>
+<tr><td>&amp;</td><td>Nối chuỗi</td><td>="MS"&amp;"Excel" → MSExcel</td></tr>
 </table>
-<h4>Bước 2. Tách mã hàng – hiểu trước khi viết công thức</h4>
-<p>Mã <b>XL1</b> gồm 3 phần: ký tự <b>đầu</b> “X” = loại hàng (Xăng); ký tự <b>giữa</b> “L” = giá <b>L</b>ẻ (S = giá <b>S</b>ỉ); ký tự <b>cuối</b> “1” = mã chuyên chở.</p>
-<table class="qa">
-<tr><th>Lấy phần nào</th><th>Hàm</th><th>Với XL1 cho ra</th></tr>
-<tr><td>Ký tự đầu</td><td>LEFT(A3,1)</td><td>"X"</td></tr>
-<tr><td>Ký tự giữa (thứ 2)</td><td>MID(A3,2,1)</td><td>"L"</td></tr>
-<tr><td>Ký tự cuối, đổi sang số</td><td>VALUE(RIGHT(A3,1))</td><td>1</td></tr>
-</table>
-<div class="warn"><b>Vì sao cần VALUE?</b> RIGHT trả về <b>chữ</b> "1", còn cột Mã Chuyên Chở trong bảng tra là <b>số</b> 1. Chữ "1" và số 1 khác nhau nên VLOOKUP báo <b>#N/A</b>. VALUE đổi chữ thành số.</div>
-<h4>Bước 3. Công thức ở dòng 3 (kéo xuống dòng 8)</h4>
-<table class="qa">
-<tr><th>Cột</th><th>Công thức</th></tr>
-<tr><td>Tên Hàng (B3)</td><td>=VLOOKUP(LEFT(A3,1),$A$13:$F$15,2,0)</td></tr>
-<tr><td>Thành Tiền (D3)</td><td>=C3*IF(MID(A3,2,1)="L",VLOOKUP(LEFT(A3,1),$A$13:$F$15,4,0),VLOOKUP(LEFT(A3,1),$A$13:$F$15,3,0))</td></tr>
-<tr><td>Chuyên Chở (E3)</td><td>=D3*VLOOKUP(VALUE(RIGHT(A3,1)),$E$13:$F$15,2,0)</td></tr>
-<tr><td>Phải Trả (F3)</td><td>=D3+E3</td></tr>
-<tr><td>Tổng Cộng (C9, D9, E9, F9)</td><td>=SUM(C3:C8) rồi kéo sang phải tới F9</td></tr>
-</table>
-<p>Ở cột Chuyên Chở, vùng dò là <b>$E$13:$F$15</b> (bắt đầu từ cột Mã Chuyên Chở) vì VLOOKUP luôn dò ở <b>cột đầu tiên</b> của vùng. Lấy cột thứ 2 của vùng này là Phần Trăm Chuyên Chở.</p>
-<p><b>Kiểm tra:</b> XL1: 30 × 3.300 = 99.000; chuyên chở 2% = 1.980; phải trả 100.980. Tổng Phải Trả = <b>495.370</b>.</p>
-<div class="tip"><b>Tính tổng nhanh:</b> chọn ô C9 → thẻ Home → nút <b>Σ AutoSum</b> → Enter. Excel tự đề xuất vùng C3:C8.</div>
+{{fig:gv-s213|Bảng toán tử trong bài giảng}}
+<h4>Thứ tự tính toán</h4>
+<ol>
+<li>Ngoặc <b>trong</b> tính trước, ngoặc <b>ngoài</b> tính sau.</li>
+<li><b>Trong</b> ngoặc tính trước, <b>ngoài</b> ngoặc tính sau.</li>
+<li>Ưu tiên <b>cao</b> tính trước: <b>%</b> → <b>^</b> → <b>* /</b> → <b>+ −</b> → <b>&amp;</b> → so sánh.</li>
+<li>Cùng mức ưu tiên thì tính từ <b>trái qua phải</b>.</li>
+</ol>
+<p>Ví dụ: <code>=2+3*4</code> → 14 (nhân trước); <code>=(2+3)*4</code> → 20.</p>
+<p>Chuỗi trong công thức phải đặt trong <b>dấu ngoặc kép</b> " ": <code>="MS"&amp;"Excel"</code>.</p>
 
-<h3>Phần III. PowerPoint – Một vài công dụng của tỏi đen</h3>
-<h4>Bước 1. Theme Flow</h4>
-<p>Design → <b>Flow</b> (Office 2010). Office 2021 không có, tự luyện thì chọn theme tương tự.</p>
-<h4>Bước 2. Slide 1 – tiêu đề WordArt và SmartArt có hình</h4>
+<h3>Lập và sao chép công thức</h3>
+<p><b>Ví dụ:</b> bảng lương có cột B = Lương ngày, cột C = Ngày công. Tính <b>Tiền lương = Lương ngày × Ngày công</b> ở cột D.</p>
 <ol>
-<li>Tiêu đề <b>MỘT VÀI CÔNG DỤNG CỦA TỎI ĐEN</b> → chọn khung → Shape Format → WordArt Styles.</li>
-<li>Insert → <b>SmartArt</b> → nhóm <b>Picture</b> (hoặc List) → chọn <b>Vertical Picture List</b> → OK.</li>
-<li>Gõ 3 công dụng vào 3 ô chữ; bấm biểu tượng ảnh nhỏ ở mỗi ô vuông để chèn ảnh.</li>
+<li>Nhấp ô <b>D2</b> (ô đầu tiên của cột cần tính).</li>
+<li>Gõ <code>=B2*C2</code> (có thể gõ dấu = rồi <b>nhấp chuột</b> vào ô B2, gõ *, nhấp ô C2) → nhấn <b>Enter</b>.</li>
+<li>Chọn lại D2, trỏ chuột vào <b>góc dưới phải</b> ô đến khi thành dấu <b>+</b> → rê xuống các ô bên dưới → thả chuột. Công thức được chép xuống: D3 tự thành <code>=B3*C3</code>, D4 thành <code>=B4*C4</code>…</li>
 </ol>
-{{fig:p-smartart-dlg|Hộp Choose a SmartArt Graphic: bên trái là các nhóm (List, Process, Cycle, Picture…), giữa là các mẫu, bên phải là xem trước}}
-<h4>Bước 3. Slide 2</h4>
-<p>Thêm slide → SmartArt (nhóm Picture, mẫu có 2 khung ảnh lớn phía trên chữ) → gõ 2 đoạn “Làm chậm quá trình oxy hóa…” và “Kháng mạnh tế bào khối u…” → chèn ảnh.</p>
-<h4>Bước 4. Chuyển slide Cube</h4>
-<p>Transitions → mở bảng hiệu ứng → nhóm <b>Exciting</b> → <b>Cube</b> → Apply To All.</p>
-{{fig:p-trans-gallery|Bảng Transitions: Cube nằm ở nhóm Exciting}}
-<h4>Bước 5. Hiệu ứng nổi bật (Emphasis) cho từng dòng chữ</h4>
-<ol>
-<li>Chọn SmartArt → Animations → nhóm <b>Emphasis</b> (sao vàng) → ví dụ <b>Pulse</b>.</li>
-<li><b>Effect Options → One by One</b> để từng dòng nhấn lần lượt.</li>
-<li>Tiêu đề cũng gán một hiệu ứng Emphasis.</li>
-</ol>
+{{fig:gv-s215|Công thức =B2*C2 được sao chép xuống cả cột Tiền lương}}
+
+<h3>Địa chỉ tương đối, tuyệt đối, hỗn hợp</h3>
+<table>
+<tr><th style="width:20%">Loại địa chỉ</th><th style="width:24%">Cách viết</th><th>Khi sao chép công thức</th></tr>
+<tr><td><b>Tương đối</b></td><td>A1, C10, C1:E10</td><td><b>Thay đổi</b> theo vị trí mới (chép xuống 1 dòng thì số dòng tăng 1)</td></tr>
+<tr><td><b>Tuyệt đối</b></td><td><b>$</b>B<b>$</b>2, $A$1:$C$4</td><td><b>Không đổi</b> – cố định cả cột và dòng</td></tr>
+<tr><td><b>Hỗn hợp</b> – cố định cột</td><td><b>$</b>C1, $A5</td><td>Cột giữ nguyên, dòng thay đổi</td></tr>
+<tr><td><b>Hỗn hợp</b> – cố định dòng</td><td>C<b>$</b>1, A$5</td><td>Dòng giữ nguyên, cột thay đổi</td></tr>
+</table>
+<p><b>Phím F4</b>: đặt con trỏ vào địa chỉ trong công thức (hoặc bôi đen nó) rồi nhấn F4 để đổi vòng: A1 → $A$1 → A$1 → $A1 → A1.</p>
+{{fig:x-f4|Nhấn F4 để đổi A1 thành $A$1 (hình vẽ mô phỏng)}}
+<h4>Ví dụ: Tiền VNĐ = Tiền USD × Tỷ giá</h4>
+<p>Tỷ giá nằm ở <b>một ô duy nhất</b> B1 = 22 000; Tiền USD ở cột A từ A4.</p>
+<table style="width:75%;margin-left:auto;margin-right:auto">
+<tr><th>Ô</th><th>Công thức đúng</th><th>Nếu quên dấu $</th></tr>
+<tr><td>B4</td><td>=A4*$B$1</td><td>=A4*B1 (đúng ở dòng đầu)</td></tr>
+<tr><td>B5</td><td>=A5*$B$1 ✓</td><td>=A5*B2 ✘ (B2 trống → kết quả 0)</td></tr>
+<tr><td>B6</td><td>=A6*$B$1 ✓</td><td>=A6*B3 ✘</td></tr>
+</table>
+{{fig:gv-s217|Ví dụ cố định ô tỷ giá $B$1}}
+<div class="th-note tip"><p><b>Quy tắc dễ nhớ:</b> ô nào mà mọi dòng đều dùng chung (tỷ giá, đơn giá chung, bảng dò tìm) thì phải <b>cố định bằng $</b> (nhấn F4).</p></div>
+
+<h3>Định dạng trang tính</h3>
+<h4>Định dạng ký tự và canh lề</h4>
+<ul>
+<li><b>Ký tự</b>: <b>Home → Font</b> – phông, cỡ, đậm, nghiêng, gạch chân, màu chữ, màu nền ô (Fill Color), <b>đường viền ô (Borders)</b>.</li>
+<li><b>Canh lề</b>: <b>Home → Alignment</b> – canh trên/giữa/dưới, trái/giữa/phải, xoay chữ (Orientation), <b>Wrap Text</b> (chữ tự xuống dòng trong ô), <b>Merge &amp; Center</b> (gộp nhiều ô và canh giữa – dùng cho tiêu đề bảng).</li>
+</ul>
 <div class="row2">
-{{fig:p-anim-gallery|Nhóm Emphasis (sao vàng): Pulse, Color Pulse, Teeter, Spin…}}
-{{fig:p-effect-sequence|Effect Options → Sequence: One by One}}
+{{fig:x-borders-menu|Home → Borders → All Borders: kẻ khung cho bảng (chụp thật)}}
+{{fig:x-merge-menu|Merge &amp; Center gộp ô tiêu đề (chụp thật)}}
 </div>
+{{fig:gv-s219|Nhóm Font và Alignment trên thẻ Home}}
+<p>Muốn đầy đủ hơn, mở hộp <b>Format Cells</b> (nhấp phải → <b>Format Cells…</b> hoặc <b>Ctrl + 1</b>) có các thẻ: Number, <b>Alignment</b>, Font, <b>Border</b>, Fill, Protection.</p>
+{{fig:x-fmt-align|Format Cells → Alignment: canh lề, Wrap text, Merge cells (hình vẽ mô phỏng)}}
+{{fig:gv-s220|Thẻ Font và Border của hộp Format Cells}}
+<h4>Định dạng số</h4>
+<p><b>Home → Number</b>: chọn nhanh kiểu ở ô danh sách (General, Number, Currency, Date, Percentage…), nút <b>$</b> (tiền tệ), <b>%</b> (phần trăm), <b>,</b> (dấu ngăn hàng nghìn), <b>.0→.00</b> / <b>.00→.0</b> (tăng/giảm số lẻ). Hoặc nhấp Launcher ↘ để mở thẻ <b>Number</b> của Format Cells:</p>
+<table>
+<tr><th style="width:24%">Category</th><th>Dùng để</th></tr>
+<tr><td>General</td><td>Mặc định, không định dạng riêng</td></tr>
+<tr><td><b>Number</b></td><td>Số: Decimal places (số chữ số lẻ), <b>Use 1000 Separator</b> (dấu ngăn hàng nghìn)</td></tr>
+<tr><td>Currency / Accounting</td><td>Tiền tệ, có ký hiệu $, ₫, VND</td></tr>
+<tr><td><b>Date</b></td><td>Kiểu hiển thị ngày</td></tr>
+<tr><td>Percentage</td><td>Phần trăm (0.25 → 25%)</td></tr>
+<tr><td>Text</td><td>Coi số như chuỗi</td></tr>
+<tr><td><b>Custom</b></td><td>Tự gõ mẫu: <code>dd/mm/yyyy</code> (ngày), <code>#,##0 "đồng"</code> (thêm chữ sau số)</td></tr>
+</table>
+<div class="row2">
+{{fig:x-fmt-number|Format Cells → Number: 0 số lẻ, có dấu ngăn hàng nghìn (chụp thật)}}
+{{fig:x-fmt-custom-date|Custom → dd/mm/yyyy (chụp thật)}}
+</div>
+{{fig:gv-s221|Nhóm Number và hộp Format Cells trong bài giảng}}
+
+<h3>Thao tác trên ô, cột, dòng</h3>
+<h4>Thay đổi độ rộng cột, chiều cao dòng</h4>
+<ol>
+<li>Đưa con trỏ vào <b>cạnh phải</b> của tiêu đề cột (đường kẻ giữa A và B) đến khi thành mũi tên hai đầu <b>↔</b>.</li>
+<li>Kéo (drag) chuột để thay đổi độ rộng. <b>Nhấp đúp</b> vào cạnh: cột tự vừa khít nội dung dài nhất (hết lỗi #####).</li>
+</ol>
+<p>Dòng làm tương tự ở cạnh dưới tiêu đề dòng. Nhập số chính xác: <b>Home → Cells → Format → Column Width / Row Height</b>.</p>
+{{fig:gv-s222|Kéo cạnh cột để đổi độ rộng}}
+<h4>Chèn cột, dòng, ô</h4>
+<ol>
+<li>Chọn cột/dòng/ô (khối ô) tại vị trí muốn chèn (chèn bao nhiêu thì chọn bấy nhiêu).</li>
+<li>Chọn một trong 3 cách:
+<ul><li>Nhấp phải → <b>Insert</b>;</li>
+<li><b>Home → Cells → Insert</b> (nhấp phần trên của nút);</li>
+<li><b>Home → Cells →</b> mũi tên dưới nút <b>Insert</b> → chọn <b>Insert Cells…</b> / <b>Insert Sheet Rows</b> (dòng) / <b>Insert Sheet Columns</b> (cột) / Insert Sheet.</li></ul></li>
+</ol>
+<p>Khi chèn ô, hộp <b>Insert</b> hỏi: <b>Shift cells right</b> (đẩy ô sang phải), <b>Shift cells down</b> (đẩy xuống), <b>Entire row</b> (chèn cả dòng), <b>Entire column</b> (chèn cả cột).</p>
+{{fig:c-x-insert-cells|Nhấp phải → Insert…: hộp Insert với 4 lựa chọn (chụp thật)}}
+{{fig:gv-s223|Nút Insert trên nhóm Cells và hộp Insert}}
+<p>Dòng mới chèn <b>phía trên</b> dòng chọn; cột mới chèn <b>bên trái</b> cột chọn.</p>
+<h4>Xóa cột, dòng, ô</h4>
+<ol>
+<li>Chọn cột/dòng/ô cần xóa.</li>
+<li>Nhấp phải → <b>Delete</b>; hoặc <b>Home → Cells → Delete</b>; hoặc mũi tên dưới Delete → <b>Delete Cells…</b> / Delete Sheet Rows / Delete Sheet Columns / Delete Sheet.</li>
+</ol>
+<p>Hộp <b>Delete</b> hỏi: <b>Shift cells left</b> (kéo ô bên phải sang), <b>Shift cells up</b> (kéo ô bên dưới lên), Entire row, Entire column.</p>
+{{fig:gv-s224|Nút Delete và hộp Delete}}
+<div class="th-note warn"><p>Phím <b>Delete</b> trên bàn phím chỉ xóa <b>nội dung</b> trong ô (ô vẫn còn). Lệnh <b>Delete</b> trong menu mới xóa <b>hẳn ô/dòng/cột</b> và dồn phần còn lại.</p></div>

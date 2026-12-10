@@ -1,170 +1,65 @@
-<h3>Cách viết một hàm</h3>
-<p><b>Hàm</b> là công thức Excel viết sẵn. Cú pháp chung: <b>=TÊNHÀM(đối số 1, đối số 2, …)</b></p>
-<ul>
-<li>Bắt đầu bằng dấu <b>=</b>; tên hàm không phân biệt chữ hoa – thường; các đối số đặt trong ngoặc tròn, cách nhau bởi dấu <b>phẩy (,)</b> – hoặc dấu chấm phẩy (;) nếu máy cài định dạng vùng Việt Nam.</li>
-<li>Chuỗi (chữ) trong công thức phải đặt trong <b>nháy kép</b>: "Bạc", "SH". Số thì không cần nháy.</li>
-<li>Hàm có thể lồng trong hàm khác: =VLOOKUP(<b>LEFT(B4,1)</b>, …). Excel tính từ hàm trong cùng ra ngoài.</li>
-<li>Chèn hàm bằng hộp thoại: thẻ <b>Formulas → Insert Function</b> (hoặc nút <b>fx</b> cạnh thanh công thức) → hộp <b>Function Arguments</b> giúp điền từng đối số.</li>
-</ul>
+<p class="lead">Muốn gõ được tiếng Việt có dấu cần đúng 3 thứ khớp nhau: <b>font chữ</b>, <b>bảng mã</b> và <b>kiểu gõ</b>. Bài này giải thích từng thứ và hướng dẫn dùng Unikey – chương trình gõ tiếng Việt phổ biến nhất.</p>
 
-<h3>Nhóm hàm chuỗi (Text)</h3>
-<p>Vị trí ký tự đếm từ trái sang, bắt đầu từ 1; <b>khoảng trắng cũng là một ký tự</b>.</p>
+<h3>Font chữ và bảng mã tiếng Việt</h3>
+<p>Mỗi loại font tiếng Việt ứng với một <b>bảng mã</b>. Chọn bảng mã <b>không khớp</b> với font thì chữ hiện sai (ra ký tự lạ như “Tie^'ng Vie^.t” hay “TiÕng ViÖt”).</p>
 <table>
-<tr><th style="width:30%">Hàm</th><th>Công dụng</th><th style="width:30%">Ví dụ → kết quả</th></tr>
-<tr><td><b>LEFT</b>(chuỗi, n)</td><td>Lấy <b>n ký tự bên trái</b>. Bỏ n thì lấy 1 ký tự</td><td>LEFT("CAU TRUC DU LIEU",3) → CAU<br>LEFT("TOI") → T</td></tr>
-<tr><td><b>RIGHT</b>(chuỗi, n)</td><td>Lấy <b>n ký tự bên phải</b></td><td>RIGHT("DANG THI TIN HOC",3) → HOC</td></tr>
-<tr><td><b>MID</b>(chuỗi, m, n)</td><td>Lấy <b>n ký tự</b> bắt đầu từ <b>vị trí m</b></td><td>MID("CAU HOI TRAC NGHIEM",5,3) → HOI</td></tr>
-<tr><td><b>LEN</b>(chuỗi)</td><td>Đếm <b>độ dài</b> chuỗi (số ký tự)</td><td>LEN("HOC THI") → 7</td></tr>
-<tr><td>UPPER / LOWER / PROPER</td><td>Đổi thành chữ HOA / chữ thường / Hoa Đầu Mỗi Từ</td><td>UPPER("Kim Hoa") → KIM HOA<br>LOWER("Kim Hoa") → kim hoa<br>PROPER("kIM hOA") → Kim Hoa</td></tr>
-<tr><td>TRIM(chuỗi)</td><td>Xóa khoảng trắng thừa</td><td>TRIM("  An   Gia ") → An Gia</td></tr>
-<tr><td><b>VALUE</b>(chuỗi)</td><td>Đổi chuỗi số thành <b>số</b> (để tính toán)</td><td>VALUE(MID("SD25",3,2)) → 25</td></tr>
-<tr><td>FIND(chuỗi con, chuỗi, bắt đầu)</td><td>Tìm vị trí xuất hiện của chuỗi con (phân biệt hoa thường)</td><td>FIND("a","chao ban",1) → 3</td></tr>
-<tr><td>Toán tử <b>&amp;</b></td><td>Nối chuỗi</td><td>LEFT("Can Tho",5)&amp;MID("Soc Trang",2,1) → Can To</td></tr>
+<tr><th style="width:20%">Bảng mã</th><th>Nhận biết font</th><th>Ví dụ font</th></tr>
+<tr><td><b>Unicode</b></td><td>Font thông thường, <b>không</b> có tiền tố riêng</td><td>Times New Roman, Arial, Tahoma, Calibri</td></tr>
+<tr><td><b>VNI Windows</b></td><td>Tên bắt đầu bằng <b>VNI-</b></td><td>VNI-Times, VNI-Helve</td></tr>
+<tr><td><b>TCVN3 (ABC)</b></td><td>Tên bắt đầu bằng <b>dấu chấm .Vn</b></td><td>.VnTime, .VnArial</td></tr>
 </table>
-<div class="th-note tip"><p><b>Mẹo đếm vị trí:</b> viết chuỗi ra giấy, đánh số dưới từng ký tự (kể cả dấu cách). Ví dụ "THI TIN HOC CHUNG CHI A": T=1, H=2, I=3, (cách)=4, T=5, I=6, N=7 → MID(…,3,5) lấy vị trí 3→7 = "<b>I TIN</b>".</p></div>
-<p><b>Lưu ý:</b> kết quả của LEFT, RIGHT, MID luôn là <b>chuỗi</b>. Muốn so sánh với số hoặc đem đi tính thì bọc bằng VALUE, hoặc nhân với 1. Riêng phép tính số học (+ − * /) Excel tự đổi chuỗi số sang số: MID(123,2,1)*2 → 4; MID("12345",3,2)−3 → 31.</p>
+<div class="th-note tip"><p><b>Ghi nhớ:</b> ngày nay dùng <b>Unicode + font Times New Roman/Arial</b> – đây là chuẩn văn bản nhà nước, mở trên máy nào cũng đúng. VNI và TCVN3 chỉ gặp khi mở tài liệu cũ.</p></div>
 
-<h3>Nhóm hàm số học và thống kê</h3>
+<h3>Kiểu gõ: Telex và VNI</h3>
+<p>Kiểu gõ quy định <b>phím nào tạo ra dấu nào</b>. Hai kiểu thông dụng nhất là <b>Telex</b> (dùng chữ cái) và <b>VNI</b> (dùng phím số).</p>
+<table style="text-align:center">
+<tr><th>Dấu / chữ cần gõ</th><th>Telex</th><th>VNI</th></tr>
+<tr><td>â</td><td>aa</td><td>a6</td></tr>
+<tr><td>ê</td><td>ee</td><td>e6</td></tr>
+<tr><td>ô</td><td>oo</td><td>o6</td></tr>
+<tr><td>ă</td><td>aw</td><td>a8</td></tr>
+<tr><td>ơ</td><td>ow</td><td>o7</td></tr>
+<tr><td>ư</td><td>uw (hoặc w)</td><td>u7</td></tr>
+<tr><td>đ</td><td>dd</td><td>d9</td></tr>
+<tr><td>sắc ´</td><td>s</td><td>1</td></tr>
+<tr><td>huyền `</td><td>f</td><td>2</td></tr>
+<tr><td>hỏi ̉</td><td>r</td><td>3</td></tr>
+<tr><td>ngã ~</td><td>x</td><td>4</td></tr>
+<tr><td>nặng .</td><td>j</td><td>5</td></tr>
+<tr><td>xóa dấu</td><td>z</td><td>0</td></tr>
+<tr><td><b>Ví dụ: Tiếng Việt</b></td><td>Tieengs Vieetj</td><td>Tie6ng1 Vie6t5</td></tr>
+</table>
+{{fig:gv-s088|Bảng so sánh cách gõ Telex và VNI trong bài giảng}}
+<div class="th-note tip"><p>Dấu thanh có thể gõ <b>cuối từ</b>: “nguoiwf” → người. Gõ nhầm dấu thì gõ phím dấu khác đè lên, hoặc <b>z</b> (Telex) / <b>0</b> (VNI) để xóa dấu.</p></div>
+
+<h3>Chương trình gõ tiếng Việt</h3>
+<p>Windows không tự gõ được tiếng Việt kiểu Telex/VNI quen thuộc nên cần phần mềm hỗ trợ. Hai phần mềm phổ biến là <b>Unikey</b> và <b>Vietkey</b>; <b>Unikey</b> miễn phí, nhẹ, được dùng rộng rãi nhất.</p>
+<p>Khi Unikey chạy, biểu tượng nằm ở <b>khay hệ thống</b> (góc phải Taskbar): chữ <b>V</b> = đang gõ tiếng Việt, chữ <b>E</b> = đang gõ tiếng Anh. Nhấp vào biểu tượng (hoặc nhấn <b>Ctrl + Shift</b> / <b>Alt + Z</b> tùy cài đặt) để chuyển V ⇄ E.</p>
+
+<h3>Bảng điều khiển Unikey</h3>
+<p>Nhấp đúp biểu tượng Unikey (hoặc nhấp phải → <b>Bảng điều khiển… [CS+F5]</b>) để mở bảng điều khiển:</p>
 <table>
-<tr><th style="width:28%">Hàm</th><th>Công dụng</th><th style="width:32%">Ví dụ → kết quả</th></tr>
-<tr><td><b>SUM</b>(vùng/số…)</td><td>Tính tổng</td><td>SUM(45,60,20) → 125</td></tr>
-<tr><td><b>AVERAGE</b>(…)</td><td>Trung bình cộng</td><td>AVERAGE(10,20,30,MIN(10,25)) → 17,5</td></tr>
-<tr><td><b>MAX</b> / <b>MIN</b>(…)</td><td>Giá trị lớn nhất / nhỏ nhất</td><td>MIN(2*4,24/6,9-3) → 4</td></tr>
-<tr><td><b>COUNT</b>(…)</td><td>Đếm số ô chứa <b>số</b></td><td>COUNT(MIN(6,7,9,3,10),16,2,INT(26/7)) → 4</td></tr>
-<tr><td><b>COUNTA</b>(…)</td><td>Đếm số ô <b>không rỗng</b> (cả chữ và số)</td><td>Xem ví dụ bảng bên dưới</td></tr>
-<tr><td><b>ROUND</b>(số, n)</td><td>Làm tròn đến n chữ số thập phân. <b>n âm</b>: làm tròn về hàng chục (−1), trăm (−2), nghìn (−3). Từ 5 trở lên làm tròn lên</td><td>ROUND(1235.896,1) → 1235,9<br>ROUND(10.5/2,1) → 5,3<br>ROUND(4611.123,−3) → 5000<br>ROUND(147.415,−2) → 100</td></tr>
-<tr><td><b>INT</b>(số)</td><td>Lấy <b>phần nguyên</b> (làm tròn xuống). Chỉ có 1 đối số</td><td>INT(9*5/2) → 22; INT(5/3) → 1<br>INT(123.56,1) → công thức sai</td></tr>
-<tr><td><b>MOD</b>(a, b)</td><td>Lấy <b>số dư</b> của a chia b (cần đủ 2 đối số)</td><td>MOD(8*3/2,7) → 5; MOD(INT(24.36),5) → 4</td></tr>
-<tr><td>ABS / SQRT / PRODUCT</td><td>Trị tuyệt đối / căn bậc hai / tích</td><td>ABS(−9) → 9; SQRT(9) → 3; SQRT(−16) → lỗi #NUM!; PRODUCT(2,3,4) → 24</td></tr>
-<tr><td><b>SUMIF</b>(vùng điều kiện, điều kiện, vùng tính tổng)</td><td>Tính tổng các ô thỏa điều kiện</td><td>=SUMIF($C$3:$C$8,"Honda",$D$3:$D$8) – tổng số lượng của hãng Honda</td></tr>
-<tr><td><b>COUNTIF</b>(vùng, điều kiện)</td><td>Đếm số ô thỏa điều kiện. Điều kiện có thể dùng ký tự đại diện: <b>*</b> (nhiều ký tự bất kỳ), <b>?</b> (1 ký tự)</td><td>COUNTIF(A2:A7,"T*") – đếm ô bắt đầu bằng T; COUNTIF(B2:B7,"&gt;=9")</td></tr>
-<tr><td><b>RANK</b>(số, vùng, kiểu)</td><td>Xếp hạng: kiểu 0 (hoặc bỏ trống) – số lớn hạng 1; kiểu 1 – số nhỏ hạng 1</td><td>=RANK(E2,$E$2:$E$7,0)</td></tr>
+<tr><th style="width:26%">Mục</th><th>Chọn</th></tr>
+<tr><td><b>Bảng mã</b></td><td><b>Unicode</b> (khớp với font Times New Roman, Arial)</td></tr>
+<tr><td><b>Kiểu gõ</b></td><td><b>Telex</b> hoặc <b>VNI</b> – theo thói quen của bạn</td></tr>
+<tr><td><b>Phím chuyển</b></td><td>CTRL + SHIFT hoặc ALT + Z – phím đổi qua lại Việt/Anh</td></tr>
 </table>
-<h4>Ví dụ hàm đếm trên một bảng</h4>
-<table class="bk">
-<tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
-<tr><th>1</th><td>Họ tên</td><td>Toán</td><td>Văn</td><td>Ghi chú</td></tr>
-<tr><th>2</th><td>Tâm</td><td>9</td><td>7</td><td></td></tr>
-<tr><th>3</th><td>An</td><td>6</td><td>9</td><td>Miễn</td></tr>
-<tr><th>4</th><td>Thảo</td><td>10</td><td>8</td><td></td></tr>
-<tr><th>5</th><td>Minh</td><td>vắng</td><td>9</td><td></td></tr>
-<tr><th>6</th><td>Tú</td><td>9</td><td>5</td><td></td></tr>
-</table>
-<ul>
-<li>=COUNT(B2:C6) → <b>9</b> (10 ô, trừ chữ "vắng"); =COUNTA(A1:D6) → <b>20</b> (đếm tất cả ô có nội dung).</li>
-<li>=COUNTIF(A2:A6,"T*") → <b>3</b> (Tâm, Thảo, Tú); =COUNTIF(A2:A6,"*h") → <b>1</b> (Minh); =COUNTIF(A2:A6,"*n*") → <b>2</b> (An, Minh – có chữ n ở bất kỳ vị trí nào). Lưu ý "â", "ả" là ký tự khác "a".</li>
-<li>=COUNTIF(B2:C6,9) → <b>4</b>; =COUNTIF(B2:C6,"&gt;=9") → <b>5</b> (9, 10, 9 ở cột Toán và 9, 9 ở cột Văn).</li>
-</ul>
+<p>Nhấn <b>Đóng</b> để lưu và thu nhỏ Unikey xuống khay hệ thống.</p>
+{{fig:lt-unikey|Bảng điều khiển Unikey: Bảng mã Unicode, Kiểu gõ Telex (hình vẽ mô phỏng)}}
+{{fig:gv-s090|Bảng điều khiển Unikey 4.2 trong bài giảng}}
+<p>Nhấp <b>chuột phải</b> vào biểu tượng Unikey sẽ ra menu nhanh: chọn bảng mã (Unicode dựng sẵn, TCVN3, VNI Windows…), kiểu gõ, <b>Bảng điều khiển</b>, <b>Công cụ [CS+F6]</b> (chuyển mã), <b>Kết thúc</b> (tắt Unikey).</p>
+{{fig:lt-unikey-menu|Menu khi nhấp phải vào biểu tượng Unikey (hình vẽ mô phỏng)}}
+{{fig:gv-s091|Menu nhấp phải của Unikey trên máy thật}}
 
-<h3>Nhóm hàm logic</h3>
-<h4>Hàm IF</h4>
-<p><b>=IF(điều kiện, giá trị nếu đúng, giá trị nếu sai)</b></p>
-<ul>
-<li>Ví dụ: =IF(MID(B4,2,1)="B","Màu Bạc","Màu đen") – nếu ký tự thứ 2 của mã là "B" thì "Màu Bạc", ngược lại "Màu đen".</li>
-<li>Bỏ trống giá trị sai mà điều kiện sai thì kết quả là FALSE: IF(4&gt;5,5) → <b>FALSE</b>.</li>
-<li><b>IF lồng nhau</b> khi có từ 3 trường hợp trở lên: =IF(E2&gt;=8,"Giỏi",IF(E2&gt;=6.5,"Khá",IF(E2&gt;=5,"TB","Yếu"))). Số trường hợp − 1 = số hàm IF.</li>
-<li>So sánh chuỗi theo thứ tự bảng chữ cái từng ký tự: "m"&gt;"a" → đúng; "anh"&gt;"em" → sai; "Thu Bay"&gt;"Thu Sau" → sai (vì B đứng trước S).</li>
-</ul>
-<h4>Hàm AND, OR, NOT</h4>
-<table>
-<tr><th style="width:24%">Hàm</th><th>Kết quả</th><th style="width:36%">Ví dụ</th></tr>
-<tr><td><b>AND</b>(đk1, đk2, …)</td><td>TRUE khi <b>tất cả</b> điều kiện đều đúng; chỉ cần 1 điều kiện sai là FALSE</td><td>AND(5&gt;=0, 2&gt;=3, 8&gt;=6) → FALSE</td></tr>
-<tr><td><b>OR</b>(đk1, đk2, …)</td><td>TRUE khi <b>ít nhất một</b> điều kiện đúng; chỉ FALSE khi <b>tất cả</b> đều sai</td><td>OR(14&gt;=0, 32&gt;=43, 48&gt;=6) → TRUE</td></tr>
-<tr><td>NOT(đk)</td><td>Đảo ngược đúng ↔ sai</td><td>NOT(3&gt;2) → FALSE</td></tr>
-</table>
-<p>Kết hợp: =IF(AND(C3="Xoài",F3&gt;=500),G3*90%,G3) – giảm 10% khi là Xoài <b>và</b> số lượng từ 500 trở lên.</p>
-<ul>
-<li>AND(OR(12&gt;=10,73&gt;=50,48&gt;=6),(32&lt;3)) → AND(TRUE,FALSE) → <b>FALSE</b>.</li>
-<li>IF(OR(5&gt;3, AND(10&gt;5,15&gt;=20)),"Giá trị 1","Giá trị 2") → <b>Giá trị 1</b>.</li>
-<li>IF(AND(10&gt;5,1&gt;=20),"Đúng","Sai") → <b>Sai</b>; IF(OR(12&gt;10,−15&lt;−13),"THI A","THI B") → <b>THI A</b>.</li>
-</ul>
-
-<h3>Nhóm hàm ngày tháng</h3>
-<table>
-<tr><th style="width:30%">Hàm</th><th>Công dụng</th><th style="width:30%">Ví dụ</th></tr>
-<tr><td><b>TODAY</b>() / NOW()</td><td>Ngày hiện tại / ngày giờ hiện tại</td><td>YEAR(TODAY()) → năm hiện tại</td></tr>
-<tr><td><b>DATE</b>(năm, tháng, ngày)</td><td>Tạo ra một ngày. Năm từ 0–1899 được cộng thêm 1900</td><td>DATE(2020,4,15) → 15/04/2020</td></tr>
-<tr><td><b>DAY / MONTH / YEAR</b>(ngày)</td><td>Lấy ngày / tháng / năm của một giá trị ngày</td><td>DAY(DATE(98,8,12)) → 12; MONTH(DATE(99,9,19)) → 9</td></tr>
-<tr><td>WEEKDAY(ngày)</td><td>Thứ trong tuần (1 = Chủ nhật … 7 = Thứ bảy)</td><td></td></tr>
-</table>
-<p>Ví dụ trong đề: mã vật tư "GA1504" – ký tự 3, 4 là ngày, ký tự 5, 6 là tháng, năm là năm hiện tại → <b>=DATE(YEAR(TODAY()),MID(B3,5,2),MID(B3,3,2))</b>. Ghi chú: YEAR(DATE(98,8,12)) trên Excel thật cho <b>1998</b>; bộ đề trắc nghiệm chấm đáp án <b>98</b>.</p>
-
-<h3>Nhóm hàm dò tìm (Lookup) – chìa khóa của bài tự luận</h3>
-<h4>VLOOKUP – dò tìm theo cột (bảng phụ dựng đứng)</h4>
-<p><b>=VLOOKUP(giá trị dò, bảng dò, cột thứ mấy, cách dò)</b></p>
-<ul>
-<li><b>Giá trị dò</b>: cái mình có trong bảng chính (thường là một phần của mã: LEFT(B3,1), MID(B3,2,1)…).</li>
-<li><b>Bảng dò</b>: vùng bảng phụ, <b>không lấy dòng tiêu đề</b>, giá trị dò phải nằm ở <b>cột đầu tiên</b> của vùng; luôn để <b>địa chỉ tuyệt đối</b> (nhấn F4).</li>
-<li><b>Cột thứ mấy</b>: số thứ tự của cột cần lấy kết quả, tính trong vùng bảng dò (cột đầu tiên = 1).</li>
-<li><b>Cách dò</b>: <b>0</b> (FALSE) – dò <b>chính xác</b> (dùng cho mã); <b>1</b> (TRUE) – dò <b>gần đúng</b> theo khoảng (bảng phải sắp xếp tăng dần, dùng cho điểm, mức thưởng…).</li>
-</ul>
-<p><b>Cách nhận biết dùng VLOOKUP hay HLOOKUP:</b> nhìn bảng phụ – nếu các <b>mã nằm dọc theo một cột</b> → <b>V</b>LOOKUP (V = Vertical, dọc); nếu các <b>mã nằm ngang trên một dòng</b> → <b>H</b>LOOKUP (H = Horizontal, ngang).</p>
-{{fig:x-fa-vlookup|Hộp Function Arguments của VLOOKUP (Formulas → Insert Function): bốn ô Lookup_value, Table_array, Col_index_num, Range_lookup}}
-<h4>HLOOKUP – dò tìm theo dòng (bảng phụ nằm ngang)</h4>
-<p><b>=HLOOKUP(giá trị dò, bảng dò, dòng thứ mấy, cách dò)</b> – giống VLOOKUP nhưng giá trị dò nằm ở <b>dòng đầu tiên</b> của bảng dò, đối số thứ 3 là <b>số thứ tự dòng</b>.</p>
-<p>Ví dụ: bảng phụ Mã xe A, F, H, P, S, W nằm ngang ở vùng C19:H22 (dòng 1 – mã, dòng 2 – tên xe, dòng 3 – đơn giá 1, dòng 4 – đơn giá 2) → Tên xe: <b>=HLOOKUP(LEFT(B4,1),$C$19:$H$22,2,0)</b>.</p>
-{{fig:x-fa-hlookup|Hộp Function Arguments của HLOOKUP: Row_index_num là số thứ tự DÒNG cần lấy trong bảng phụ}}
-<h4>Các hàm dò tìm khác</h4>
-<ul>
-<li><b>MATCH</b>(giá trị, mảng, kiểu): cho biết <b>vị trí</b> của giá trị trong mảng. MATCH(5,{3,7,5,8},0) → <b>3</b>; MATCH(5,{3,5,7,8},1) → <b>2</b>.</li>
-<li><b>INDEX</b>(vùng, dòng, cột): lấy giá trị tại dòng, cột chỉ định trong vùng.</li>
-<li><b>CHOOSE</b>(n, giá trị 1, giá trị 2, …): chọn giá trị thứ n. CHOOSE(3,"Toan","Van","Ngoai Ngu","Tin Hoc") → <b>Ngoai Ngu</b>.</li>
-</ul>
-<h4>Ví dụ dò tìm trên một bảng điểm</h4>
-<table class="bk">
-<tr><th></th><th>A</th><th>B</th><th>C</th><th></th><th>D</th><th>E</th><th>F</th></tr>
-<tr><th>1</th><td>Điểm</td><td>Xếp loại</td><td>Thưởng</td><td></td><td>Mã</td><td>Môn</td><td>Hệ số</td></tr>
-<tr><th>2</th><td>0</td><td>Yếu</td><td>0</td><td></td><td>TO</td><td>Toán</td><td>2</td></tr>
-<tr><th>3</th><td>5</td><td>Trung bình</td><td>100</td><td></td><td>VA</td><td>Văn</td><td>2</td></tr>
-<tr><th>4</th><td>6.5</td><td>Khá</td><td>200</td><td></td><td>SU</td><td>Sử</td><td>1</td></tr>
-<tr><th>5</th><td>8</td><td>Giỏi</td><td>500</td><td></td><td>NN</td><td>Ngoại ngữ</td><td>1</td></tr>
-</table>
-<ul>
-<li>=VLOOKUP(7,$A$2:$C$5,3,1) → dò gần đúng: 7 nằm trong khoảng 6,5 – 8 → lấy dòng 6,5 → <b>200</b>.</li>
-<li>=VLOOKUP(6.5,$A$2:$C$5,2,1) → <b>Khá</b>.</li>
-<li>=VLOOKUP("SU",$D$2:$F$5,2,0) → <b>Sử</b>; =VLOOKUP("NN",$D$2:$F$5,3,0) → <b>1</b>.</li>
-</ul>
-
-<h3>Luyện tập: các công thức trong đề trắc nghiệm</h3>
-<table class="qa">
-<tr><th style="width:56%">Công thức</th><th>Kết quả</th></tr>
-<tr><td>LEFT("CAU TRUC DU LIEU",LEN("EXCEL 13"))</td><td>CAU TRUC (LEN = 8)</td></tr>
-<tr><td>LEFT("A001")="A"</td><td>TRUE</td></tr>
-<tr><td>LEFT("MON TIN HOC",LEN("HOC THI"))</td><td>MON TIN</td></tr>
-<tr><td>MID("PHAM ANH KHOI",6,20)</td><td>ANH KHOI (lấy đến hết chuỗi)</td></tr>
-<tr><td>Cắt chữ THI trong "DANG THI TIN HOC"</td><td>MID("DANG THI TIN HOC",6,3)</td></tr>
-<tr><td>Cắt chữ THI trong "TRAN THI NGOC HA"</td><td>LEFT(RIGHT("TRAN THI NGOC HA",11),3)</td></tr>
-<tr><td>RIGHT(MID("HOANG TU",2,4))</td><td>Excel cho kết quả "G"; bộ đề chấm "Công thức sai"</td></tr>
-<tr><td>LEN(LEFT("BAI",2)) / LEN(MID("HOC",2,1))</td><td>2 / 1</td></tr>
-<tr><td>VALUE(LEFT("12 thang 08 nam 2016",2))</td><td>12</td></tr>
-<tr><td>MID(LOWER(LEFT("Giao trinh tin hoc",10)),6,3)</td><td>tri</td></tr>
-<tr><td>FIND("n","Thi tin hoc A",3)</td><td>7</td></tr>
-<tr><td>MID("12345",3,2)−3 / MID("12345",3,2)+1 / MID("12345",3,2)</td><td>31 / 35 / "34"</td></tr>
-<tr><td>MAX(A1:A4,2,1.5) với A1=3, A2=15, A3=10, A4=20</td><td>20</td></tr>
-<tr><td>AVERAGE(2*5,15*2,20)</td><td>20 (gõ sai tên hàm AVERGE → lỗi #NAME?)</td></tr>
-<tr><td>AVERAGE(SUM(45,60,20),25,30) / AVERAGE(SUM(45,50,30),15,40)</td><td>60 / 60</td></tr>
-<tr><td>MIN(MAX(−5,6,4),9,ROUND(3.2,0))</td><td>3</td></tr>
-<tr><td>MIN(180,50,250,155,300,MAX(20,15.89),AVERAGE(3,4,5))</td><td>4</td></tr>
-<tr><td>MIN(3,AVERAGE(5,8),2,MAX(4,6)) / MIN(9,AVERAGE(10,12,2)*2,MAX(14,6))</td><td>2 / 9</td></tr>
-<tr><td>AVERAGE(1,2,3,ROUND(6.2,0))</td><td>3</td></tr>
-<tr><td>INT(123/2) / INT(7*5/2) / INT(123/3) / INT(5.5) / INT(3.4)</td><td>61 / 17 / 41 / 5 / 3</td></tr>
-<tr><td>ROUND(5*3/2,1) / ROUND(15*3/2,1)</td><td>7,5 / 22,5</td></tr>
-<tr><td>ROUND(1234.674,2) / ROUND(435.674,2)</td><td>1234,67 / 435,67</td></tr>
-<tr><td>ROUND(15*3/4,−1) / ROUND(15*3/4,−2)</td><td>10 / 0 (câu a, b, c sai)</td></tr>
-<tr><td>ROUND(156.234,−2) / ROUND(157.415,−2)</td><td>200 / 200</td></tr>
-<tr><td>ROUND(MOD(5*3,4)/3,0) / ROUND(MOD(5*3,4)/2,0)</td><td>1 / 2</td></tr>
-<tr><td>MOD(7*3/2) / MOD(6*3/2,7)</td><td>Công thức sai (thiếu đối số) / 2</td></tr>
-<tr><td>COUNT(MIN(6,7,9,3,10),16,2,INT(26/7))</td><td>4</td></tr>
-<tr><td>A1="Chao ban", A2="A", A3, A4 trống, A5="B", A6="C": COUNTA(A1:A6)</td><td>4</td></tr>
-<tr><td>A1="Chao ban", A2="A", A3, A4 trống, A5=123, A6=56789: COUNT(A1:A6)</td><td>2</td></tr>
-<tr><td>OR(5&gt;=0,3&gt;=0,8&gt;=6) / AND(15&gt;=3,12&gt;=13,28&gt;=26)</td><td>TRUE / FALSE</td></tr>
-<tr><td>AND(OR(5&gt;=0,3&gt;=0,8&gt;=6),(2&gt;=3))</td><td>FALSE</td></tr>
-<tr><td>IF(25&gt;=0,SQRT(25),"So am")</td><td>5</td></tr>
-<tr><td>IF("Thu Bay"&gt;"Thu Sau","Thu bay","Thu sau") / IF("m"&gt;"a","Lon hon","Nho hon")</td><td>Thu sau / Lon hon</td></tr>
-<tr><td>IF(OR(1&gt;5,"c"&gt;"d","tư"&lt;"năm"),"Thứ tư","Thứ năm")</td><td>Thứ năm (cả 3 điều kiện đều sai)</td></tr>
-<tr><td>Phép toán AND đúng khi / OR sai khi</td><td>Tất cả điều kiện đều đúng / tất cả điều kiện đều sai</td></tr>
-<tr><td>MATCH(5,{3,7,5,8},0) / MATCH(5,{3,5,7,8},1)</td><td>3 / 2</td></tr>
-<tr><td>CHOOSE(3,B1,B2,B3,B4) với B1..B4 = Toan, Van, Ngoai Ngu, Tin Hoc</td><td>Ngoai Ngu</td></tr>
-<tr><td>Kết quả "Đạt" nếu Điểm TB (E2) từ 5 trở lên, ngược lại "Hỏng"</td><td>=IF(E2&gt;=5,"Đạt","Hỏng")</td></tr>
-<tr><td>Xếp hạng Điểm TB (lớn hạng 1) tại F2</td><td>=RANK(E2,$E$2:$E$7,0)</td></tr>
-</table>
+<h3>Chuyển mã văn bản (sửa lỗi font)</h3>
+<p>Khi nhận tài liệu cũ gõ bằng <b>TCVN3</b> hoặc <b>VNI</b>, ta đổi sang <b>Unicode</b> bằng công cụ chuyển mã của Unikey:</p>
+<ol>
+<li>Mở tài liệu, chọn (bôi đen) đoạn văn bản bị lỗi → nhấn <b>Ctrl + C</b> để sao chép.</li>
+<li>Nhấp phải biểu tượng Unikey → <b>Công cụ…[CS+F6]</b> (hoặc nhấn <b>Ctrl + Shift + F6</b>) để mở <b>Unikey Toolkit</b>.</li>
+<li>Chọn <b>Nguồn</b> = bảng mã cũ (ví dụ TCVN3 (ABC)), <b>Đích</b> = <b>Unicode</b>.</li>
+<li>Đánh dấu <b>Chuyển mã clipboard</b> → nhấn <b>Chuyển mã</b>. Unikey báo chuyển thành công.</li>
+<li>Quay lại tài liệu, nhấn <b>Ctrl + V</b> để dán đè; đổi font sang <b>Times New Roman</b>.</li>
+</ol>
+{{fig:lt-unikey-toolkit|Unikey Toolkit: Nguồn TCVN3 → Đích Unicode, chuyển mã clipboard (hình vẽ mô phỏng)}}
+{{fig:gv-s092|Hộp Unikey Toolkit trong bài giảng}}
+<div class="th-note warn"><p><b>Lỗi hay gặp:</b> gõ ra “Tieengs Vieetj” = Unikey đang ở chế độ <b>E</b> (tiếng Anh). Gõ ra chữ lỗi lạ = bảng mã không khớp font → chọn lại <b>Unicode</b> và font Unicode.</p></div>

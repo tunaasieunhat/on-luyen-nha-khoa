@@ -1,0 +1,124 @@
+<p class="lead">Biểu đồ giúp minh họa số liệu trực quan. Bài này hướng dẫn chọn loại biểu đồ, các bước vẽ, nhận biết các thành phần của biểu đồ và chỉnh sửa; sau đó thiết lập trang in (lề, hướng, khổ, vùng in, tiêu đề lặp lại, đầu/chân trang) và in bảng tính.</p>
+
+<h3>Các loại biểu đồ thông dụng</h3>
+<table>
+<tr><th style="width:30%">Loại</th><th>Dùng khi</th></tr>
+<tr><td><b>Cột (Column)</b></td><td>So sánh số liệu giữa các nhóm/các năm – cột đứng</td></tr>
+<tr><td><b>Thanh (Bar)</b></td><td>Giống cột nhưng thanh nằm ngang – hợp khi tên nhóm dài</td></tr>
+<tr><td><b>Đường (Line)</b></td><td>Thể hiện <b>xu hướng tăng giảm</b> theo thời gian</td></tr>
+<tr><td><b>Tròn (Pie)</b></td><td>Thể hiện <b>tỉ lệ phần trăm</b> các phần trong một tổng (chỉ 1 dãy số liệu)</td></tr>
+</table>
+<div class="row2">
+{{fig:gv-s286|Biểu đồ cột và biểu đồ thanh: hàng tồn kho Quý I}}
+{{fig:gv-s287|Biểu đồ đường và biểu đồ tròn}}
+</div>
+
+<h3>Các bước tạo biểu đồ</h3>
+<ol>
+<li><b>Chọn miền dữ liệu</b> để vẽ – nhớ chọn <b>cả dòng tiêu đề và cột tiêu đề</b> (tên nhóm và tên dãy số) để biểu đồ có nhãn. Nếu các cột không liền nhau, giữ <b>Ctrl</b> khi quét.</li>
+<li>Vào thẻ <b>Insert → Charts</b> → nhấp nút loại biểu đồ (Column, Line, Pie, Bar…) → chọn kiểu con (2-D, 3-D…). Excel 2021 có thêm nút <b>Recommended Charts</b> gợi ý loại hợp lý.</li>
+<li>Biểu đồ hiện trên trang tính – kéo để đặt chỗ, kéo các nút ở góc để đổi kích thước.</li>
+</ol>
+{{fig:rib-x-insert|Thẻ Insert: nhóm Charts (chụp thật)}}
+{{fig:x-pie-menu|Insert → Pie: chọn kiểu biểu đồ tròn (chụp thật)}}
+{{fig:gv-s288|Insert → Charts trong Excel 2010}}
+
+<h3>Các thành phần của biểu đồ</h3>
+<table>
+<tr><th style="width:34%">Thành phần</th><th>Là gì</th></tr>
+<tr><td><b>Chart Area</b></td><td>Toàn bộ vùng biểu đồ</td></tr>
+<tr><td><b>Plot Area</b></td><td>Vùng vẽ các cột/đường/miếng tròn</td></tr>
+<tr><td><b>Chart Title</b></td><td>Tiêu đề biểu đồ</td></tr>
+<tr><td><b>Horizontal Axis</b> / Vertical Axis</td><td>Trục ngang (tên nhóm) / trục đứng (giá trị)</td></tr>
+<tr><td><b>Axis Title</b></td><td>Tiêu đề trục (ví dụ “Doanh số (triệu đồng)”)</td></tr>
+<tr><td><b>Legend</b></td><td>Chú thích – cho biết màu nào ứng với dãy số liệu nào</td></tr>
+<tr><td><b>Data Labels</b></td><td>Nhãn số liệu hiện trên từng cột/miếng</td></tr>
+<tr><td><b>Data Series</b></td><td>Dãy số liệu (mỗi dãy một màu)</td></tr>
+<tr><td><b>Data Table</b></td><td>Bảng số liệu đặt dưới biểu đồ</td></tr>
+<tr><td>Gridlines</td><td>Đường lưới ngang giúp đọc giá trị</td></tr>
+</table>
+{{fig:gv-s289|Các thành phần trên biểu đồ “Doanh số bán hàng theo Quý”}}
+{{fig:x-chart-layout|Biểu đồ có tiêu đề, chú thích và nhãn số liệu (hình vẽ mô phỏng)}}
+
+<h3>Chỉnh sửa biểu đồ</h3>
+<p>Nhấp chọn biểu đồ, Ribbon hiện thêm các thẻ ngữ cảnh. Excel 2010 có 3 thẻ <i>Chart Tools</i>: <b>Design</b>, <b>Layout</b>, <b>Format</b>; Excel 2013 trở đi gộp còn <b>Chart Design</b> và <b>Format</b>, các lệnh của thẻ Layout chuyển vào nút <b>Add Chart Element</b> (và nút <b>+</b> cạnh biểu đồ).</p>
+<h4>Thẻ Design (Chart Design)</h4>
+<table>
+<tr><th style="width:30%">Lệnh</th><th>Công dụng</th></tr>
+<tr><td><b>Change Chart Type</b></td><td>Đổi sang loại biểu đồ khác</td></tr>
+<tr><td><b>Select Data</b></td><td>Chọn lại vùng dữ liệu dùng vẽ biểu đồ</td></tr>
+<tr><td>Switch Row/Column</td><td>Đảo dòng – cột (nhóm thành dãy và ngược lại)</td></tr>
+<tr><td><b>Chart Layouts</b> (Quick Layout)</td><td>Chọn mẫu bố trí sẵn các thành phần (tiêu đề, chú thích, nhãn…)</td></tr>
+<tr><td><b>Chart Styles</b></td><td>Chọn kiểu màu sắc, trình bày</td></tr>
+<tr><td>Move Chart</td><td>Chuyển biểu đồ sang sheet riêng (Chartsheet)</td></tr>
+</table>
+{{fig:x-quicklayout|Chart Design → Quick Layout (chụp thật)}}
+{{fig:gv-s290|Thẻ Design của Chart Tools trong Excel 2010}}
+<h4>Thẻ Layout (Excel 2013+: Add Chart Element)</h4>
+<table>
+<tr><th style="width:30%">Lệnh</th><th>Công dụng</th></tr>
+<tr><td><b>Chart Title</b></td><td>Thêm / bỏ tiêu đề biểu đồ</td></tr>
+<tr><td><b>Axis Titles</b></td><td>Tiêu đề trục ngang và trục đứng</td></tr>
+<tr><td><b>Legend</b></td><td>Vị trí đặt chú thích (Right, Top, Left, Bottom) hoặc None</td></tr>
+<tr><td><b>Data Labels</b></td><td>Hiện số liệu lên biểu đồ (biểu đồ tròn: chọn More Options → Percentage để hiện %)</td></tr>
+<tr><td><b>Data Table</b></td><td>Hiện bảng số liệu dưới biểu đồ</td></tr>
+<tr><td><b>Axes</b></td><td>Hiện / ẩn các trục tọa độ</td></tr>
+<tr><td>Gridlines</td><td>Đường lưới</td></tr>
+</table>
+{{fig:c-x-chart-elements|Nút + (Chart Elements) cạnh biểu đồ: bật/tắt tiêu đề, nhãn số liệu, chú thích… (chụp thật)}}
+{{fig:gv-s291|Thẻ Layout của Chart Tools trong Excel 2010}}
+{{fig:d5-excel-chart|Ví dụ biểu đồ tròn hiện phần trăm làm thật (chụp thật)}}
+<div class="th-note tip"><p>Muốn sửa chữ tiêu đề: nhấp vào khung tiêu đề trên biểu đồ rồi gõ lại. Muốn đổi màu một cột/miếng: nhấp chọn nó → thẻ <b>Format → Shape Fill</b>.</p></div>
+
+<h3>Thiết lập trang in</h3>
+<p>Thẻ <b>Page Layout → Page Setup</b>:</p>
+<table>
+<tr><th style="width:26%">Nút</th><th>Công dụng</th></tr>
+<tr><td><b>Margins</b></td><td>Canh lề trang in</td></tr>
+<tr><td><b>Orientation</b></td><td>Hướng in: <b>Portrait</b> (dọc) hoặc <b>Landscape</b> (ngang – hợp với bảng nhiều cột)</td></tr>
+<tr><td><b>Size</b></td><td>Khổ giấy (A4)</td></tr>
+<tr><td><b>Print Area</b></td><td><b>Set Print Area</b>: lấy vùng đang chọn làm vùng in · <b>Add to Print Area</b>: thêm vùng in · <b>Clear Print Area</b>: bỏ vùng in đã đặt</td></tr>
+<tr><td>Breaks</td><td>Ngắt trang</td></tr>
+<tr><td>Background</td><td>Chèn hình làm nền trang tính</td></tr>
+<tr><td><b>Print Titles</b></td><td>Chọn dòng làm tiêu đề cột / cột làm tiêu đề dòng để in lặp lại trên mọi trang</td></tr>
+</table>
+{{fig:rib-x-pagelayout|Thẻ Page Layout (chụp thật)}}
+{{fig:gv-s292|Thẻ Page Layout của Excel 2010}}
+<h4>Hộp thoại Page Setup</h4>
+<p>Nhấp nút Launcher ↘ của nhóm Page Setup. Hộp có 4 thẻ:</p>
+<table>
+<tr><th style="width:20%">Thẻ</th><th>Các mục chính</th></tr>
+<tr><td><b>Page</b></td><td>Orientation: <b>Portrait</b> (giấy đứng) / <b>Landscape</b> (giấy ngang)<br>Scaling: <b>Adjust to</b> … % (phóng to/thu nhỏ theo %); <b>Fit to</b> … page(s) wide by … tall (<b>nén</b> cho vừa số trang – ví dụ 1 × 1 để in gọn 1 trang)<br>Paper size: khổ giấy</td></tr>
+<tr><td><b>Margins</b></td><td><b>Top</b> (lề trên), <b>Bottom</b> (lề dưới), <b>Left</b> (lề trái), <b>Right</b> (lề phải), Header, Footer<br>Center on page: <b>Horizontally</b> (giữa theo chiều ngang), <b>Vertically</b> (giữa theo chiều dọc)</td></tr>
+<tr><td><b>Header/Footer</b></td><td>Chọn đầu trang/chân trang mẫu, hoặc nhấn <b>Custom Header…</b> / <b>Custom Footer…</b> để tự gõ (chèn số trang, ngày, tên tập tin…)</td></tr>
+<tr><td><b>Sheet</b></td><td><b>Print area</b>: phạm vi cần in<br><b>Rows to repeat at top</b>: dòng tiêu đề in lặp lại ở đầu mỗi trang<br><b>Columns to repeat at left</b>: cột in lặp lại bên trái mỗi trang<br>Gridlines: in cả đường lưới</td></tr>
+</table>
+{{fig:c-x-pagesetup|Hộp Page Setup, thẻ Page: Landscape, Fit to 1 × 1 trang (chụp thật)}}
+<div class="row2">
+{{fig:gv-s294|Thẻ Page}}
+{{fig:gv-s295|Thẻ Margins}}
+</div>
+<div class="row2">
+{{fig:gv-s296|Thẻ Header/Footer}}
+{{fig:gv-s297|Thẻ Sheet}}
+</div>
+
+<h3>In bảng tính</h3>
+<p>Nhấp nút <b>Print</b> (Quick Print) trên Quick Access, hoặc <b>File → Print</b> (<b>Ctrl + P</b>):</p>
+<table>
+<tr><th style="width:32%">Mục</th><th>Ý nghĩa</th></tr>
+<tr><td>Print – <b>Copies</b></td><td>Số bản in</td></tr>
+<tr><td><b>Printer</b></td><td>Chọn máy in</td></tr>
+<tr><td colspan="2"><b>Settings</b></td></tr>
+<tr><td>Print <b>Active Sheets</b></td><td>Chỉ in sheet đang mở</td></tr>
+<tr><td>Print <b>Entire Workbook</b></td><td>In toàn bộ các sheet của tập tin</td></tr>
+<tr><td>Print <b>Selection</b></td><td>Chỉ in vùng đang chọn</td></tr>
+<tr><td><b>Pages</b> … to …</td><td>In từ trang … đến trang …</td></tr>
+<tr><td>Orientation</td><td>Portrait (dọc) / Landscape (ngang)</td></tr>
+<tr><td>Paper Size</td><td>Khổ giấy: A4, Letter…</td></tr>
+<tr><td>Scaling (No Scaling ▾)</td><td><b>Fit Sheet on One Page</b> – thu cả sheet vào 1 trang</td></tr>
+<tr><td><b>Page Setup</b></td><td>Mở hộp thoại Page Setup</td></tr>
+</table>
+{{fig:c-x-print|File → Print trong Excel 2021 (chụp thật)}}
+{{fig:gv-s298|Màn hình Print trong Excel 2010}}
+<div class="th-note tip"><p>Xem kỹ bản <b>xem trước</b> bên phải màn hình Print trước khi in: nếu bảng bị cắt sang trang 2 một vài cột, chọn <b>Landscape</b> hoặc <b>Fit All Columns on One Page</b>.</p></div>
