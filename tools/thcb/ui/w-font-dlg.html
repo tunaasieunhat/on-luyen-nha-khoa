@@ -1,0 +1,95 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:14px;background:#fff;font-family:Inter,'DejaVu Sans',sans-serif;font-size:11.5px;color:#1e1e1e}
+#s{display:inline-block}
+.hl{outline:2.6px solid #E0201B!important;outline-offset:1px;border-radius:3px;position:relative;z-index:3}
+.hl>.bd{position:absolute;top:-11px;left:-11px;width:19px;height:19px;border-radius:50%;background:#E0201B;color:#fff;font:700 11px/19px Inter,sans-serif;text-align:center;z-index:9;box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.hlb{background:#FDE5A6!important}
+/* cửa sổ ứng dụng */
+.win{border:1px solid #8DA4C4;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25);overflow:hidden}
+.tb{height:28px;background:linear-gradient(#E3EBF6,#CFDCEE);display:flex;align-items:center;padding:0 6px;gap:6px;border-bottom:1px solid #B8C9E0}
+.tb .lg{width:18px;height:18px;border-radius:2px;color:#fff;font:700 12px/18px Inter;text-align:center}
+.tb .qa{display:flex;gap:4px;color:#3B5A86}
+.tb .tt{flex:1;text-align:center;color:#2b2b2b;font-size:12px}
+.tb .wb{display:flex;gap:0}.tb .wb span{width:26px;height:18px;display:flex;align-items:center;justify-content:center;color:#333}
+.tb .wb span.x{background:#C9483F;color:#fff;width:40px;border-radius:0 0 3px 3px}
+.tabs{display:flex;align-items:flex-end;height:25px;background:linear-gradient(#DCE6F4,#D5E1F2);padding:0 4px;gap:1px}
+.tabs span{padding:4px 11px 4px;color:#1e395b;border:1px solid transparent;border-bottom:none;border-radius:3px 3px 0 0;white-space:nowrap}
+.tabs span.f{color:#fff;font-weight:600;border-radius:3px 3px 0 0;padding:4px 14px}
+.tabs span.on{background:#F8FBFF;border-color:#A9BCD6;color:#15283f}
+.tabs span.ctx{background:linear-gradient(#FBE9A8,#F7DB7A);border-color:#E3BE52;color:#5a4200;font-size:10.5px}
+.tabs span.ctxh{background:none;color:#7b5c00;font-size:10px;padding:4px 4px;font-weight:600}
+.rib{display:flex;background:linear-gradient(#F8FBFF,#E4EDF9);border-top:1px solid #A9BCD6;border-bottom:1px solid #A9BCD6;min-height:92px}
+.grp{display:flex;flex-direction:column;border-right:1px solid #C5D3E6;padding:3px 4px 0}
+.grp .gb{flex:1;display:flex;align-items:flex-start;gap:2px}
+.grp .gn{text-align:center;color:#3d5778;font-size:10.5px;padding:2px 0 3px;display:flex;justify-content:center;align-items:center;gap:6px}
+.grp .gn .lc{width:9px;height:9px;border:1px solid #6d86a8;font-size:7px;line-height:6px;color:#456}
+.bb{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:3px 4px;min-width:42px;max-width:66px;text-align:center;line-height:1.15;color:#1b2b40;border:1px solid transparent;border-radius:2px}
+.bb .i{height:32px;display:flex;align-items:center;justify-content:center}
+.col{display:flex;flex-direction:column;gap:1px;padding-top:1px}
+.sb{display:flex;align-items:center;gap:4px;padding:2px 4px;white-space:nowrap;color:#1b2b40;border:1px solid transparent;border-radius:2px;min-height:21px}
+.ib{display:inline-flex;align-items:center;justify-content:center;width:22px;height:21px;border:1px solid transparent;border-radius:2px;color:#1b2b40;font-weight:700}
+.irow{display:flex;gap:1px}
+.cmb{white-space:nowrap;overflow:hidden;display:inline-flex;align-items:center;justify-content:space-between;border:1px solid #A9BCD6;background:#fff;height:20px;padding:0 3px 0 5px;font-size:11px;gap:4px}
+.dd{font-size:7px;color:#555}
+.gal{display:flex;gap:3px;border:1px solid #C5D3E6;background:#fff;padding:3px;align-items:center}
+.gal .it{border:1px solid #ccd;display:flex;align-items:center;justify-content:center;font-size:9px;overflow:hidden;position:relative}
+.body{background:#ABBAD0;position:relative;overflow:hidden}
+.sbar{height:22px;background:linear-gradient(#DCE6F4,#C9D7EB);border-top:1px solid #A9BCD6;display:flex;align-items:center;padding:0 8px;gap:14px;color:#2d4566;font-size:10.5px}
+/* trang giấy */
+.paper{background:#fff;box-shadow:0 0 0 1px #9aa8bd,0 2px 6px rgba(0,0,0,.25);margin:14px auto;font-family:'Liberation Serif','Times New Roman',serif;color:#000}
+/* hộp thoại Windows 7 */
+.dlg{display:inline-block;border:1px solid #6E85A6;border-radius:6px 6px 3px 3px;background:#F0F0F0;box-shadow:0 4px 16px rgba(0,0,0,.35);overflow:hidden;vertical-align:top}
+.dlg .dt{height:27px;background:linear-gradient(#DCE8F6,#C2D6EE);display:flex;align-items:center;padding:0 4px 0 9px;color:#1b1b1b;font-size:12px;border-bottom:1px solid #A7BCD8}
+.dlg .dt .t{flex:1}.dlg .dt .q{width:20px;height:17px;border:1px solid #93A6C2;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:10px;margin-right:3px;background:#E8F0FA}
+.dlg .dt .x{width:38px;height:17px;background:linear-gradient(#E7998E,#C9483F);border-radius:3px;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;border:1px solid #9C3B33}
+.dlg .db{padding:9px 11px 10px}
+.dtabs{display:flex;gap:0;border-bottom:1px solid #A0A0A0;margin-bottom:8px;padding-left:2px}
+.dtabs span{padding:3px 10px;border:1px solid #A0A0A0;border-bottom:none;background:#E3E3E3;margin-right:-1px;position:relative;top:1px}
+.dtabs span.on{background:#F0F0F0;padding-top:5px;top:1px;z-index:2;border-bottom:1px solid #F0F0F0}
+.fs{border:1px solid #CFCFCF;border-radius:3px;padding:10px 8px 7px;margin:9px 0 6px;position:relative}
+.fs>.lg2{position:absolute;top:-8px;left:7px;background:#F0F0F0;padding:0 3px;color:#1C4E9B}
+.row{display:flex;align-items:center;gap:7px;margin:4px 0;flex-wrap:nowrap}
+.lab{white-space:nowrap}
+.tx{display:inline-flex;align-items:center;height:21px;border:1px solid #ABADB3;background:#fff;padding:0 5px;font-size:11.5px;white-space:nowrap;overflow:hidden}
+.spn{display:inline-flex;align-items:stretch;height:21px;border:1px solid #ABADB3;background:#fff}
+.spn .v{padding:0 5px;display:flex;align-items:center;font-size:11.5px}
+.spn .ar{width:13px;border-left:1px solid #ccc;display:flex;flex-direction:column;font-size:6px;line-height:9.5px;text-align:center;color:#444;background:#f4f4f4}
+.cb{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.cb i{width:13px;height:13px;border:1px solid #8F8F8F;background:#fff;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:10px;color:#1b3e8a;font-weight:700}
+.rd i{border-radius:50%}.rd i b{width:7px;height:7px;border-radius:50%;background:#2a59b0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:23px;min-width:75px;padding:0 9px;border:1px solid #707070;border-radius:3px;background:linear-gradient(#F2F2F2,#DDDDDD);white-space:nowrap}
+.btn.def{border-color:#3C7FB1;box-shadow:inset 0 0 0 1px #9ED6F7}
+.bts{display:flex;justify-content:flex-end;gap:7px;margin-top:10px}
+.lst{border:1px solid #ABADB3;background:#fff;overflow:hidden}
+.lst div{padding:1px 5px;white-space:nowrap}.lst div.on{background:#3399FF;color:#fff}
+.prev{border:1px solid #ABADB3;background:#fff;display:flex;align-items:center;justify-content:center}
+/* menu chuột phải */
+.mnu{display:inline-block;background:#F5F5F5;border:1px solid #979797;box-shadow:2px 3px 6px rgba(0,0,0,.3);padding:2px;min-width:180px;vertical-align:top}
+.mnu div{padding:3px 22px 3px 28px;position:relative;white-space:nowrap}
+.mnu div.sep{height:1px;padding:0;margin:3px 2px 3px 26px;background:#D5D5D5}
+.mnu div .mi{position:absolute;left:6px;top:3px}
+.mnu div.sub::after{content:'▸';position:absolute;right:6px;font-size:10px}
+/* Excel */
+.fbar{display:flex;align-items:center;gap:4px;height:24px;background:#fff;border-bottom:1px solid #C5D3E6;padding:0 4px}
+.fbar .nb{width:70px;height:19px;border:1px solid #ABADB3;padding:0 4px;display:flex;align-items:center;font-size:11px}
+.fbar .fx{color:#666;font-style:italic;font-family:'Liberation Serif',serif;font-size:13px;padding:0 6px;border-right:1px solid #ddd;border-left:1px solid #ddd}
+.fbar .fv{flex:1;height:19px;border:1px solid #ABADB3;padding:0 5px;display:flex;align-items:center;font-family:Carlito,'Liberation Sans',sans-serif;font-size:12px;white-space:nowrap;overflow:hidden}
+table.xl{border-collapse:collapse;font-family:Carlito,'Liberation Sans',sans-serif;font-size:12px;background:#fff;table-layout:fixed}
+table.xl td{border:1px solid #D4D4D4;height:19px;padding:0 3px;white-space:nowrap;overflow:hidden}
+table.xl td.h{background:linear-gradient(#F8F8F8,#E4E8EE);color:#333;text-align:center;font-family:Inter,sans-serif;font-size:10.5px;border-color:#B6BCC6}
+table.xl td.hs{background:linear-gradient(#F9DA9C,#F1C15F);color:#000}
+table.xl td.sel{outline:2px solid #1E1E1E;outline-offset:-2px}
+table.xl td.rng{background:#DCE6F4}
+table.xl td.bd{border:1px solid #444}
+table.xl td.c{text-align:center}table.xl td.r{text-align:right}table.xl td.b{font-weight:700}
+.sheets{height:21px;background:linear-gradient(#DCE6F4,#C9D7EB);display:flex;align-items:flex-end;padding-left:60px;gap:2px;font-size:10.5px}
+.sheets span{padding:2px 12px;background:#E6EDF7;border:1px solid #A9BCD6;border-top:none}.sheets span.on{background:#fff;font-weight:600}
+/* PowerPoint */
+.slide{position:relative;overflow:hidden;font-family:Carlito,'Liberation Sans',sans-serif;box-shadow:0 0 0 1px #8a99b0,0 2px 6px rgba(0,0,0,.25);background:#fff}
+.pane{background:#fff;border-right:1px solid #A9BCD6;padding:6px}
+.thumb{border:1px solid #bbb;margin:4px 0 8px 14px;position:relative}
+.thumb::before{content:attr(data-n);position:absolute;left:-13px;top:0;font-size:10px;color:#444}
+.cap{font-family:Inter,sans-serif;font-size:11px;color:#444;margin-top:5px}
+.arrow{font-size:22px;color:#E0201B;font-weight:700;display:inline-block;margin:0 6px;vertical-align:middle}
+</style></head><body><div id="s"><div class="dlg" style="width:440px"><div class="dt"><span class="t">Font</span><span class="q">?</span><span class="x">✕</span></div><div class="db"><div class="dtabs"><span class="on">Font</span><span class="">Advanced</span></div><div class="row" style="gap:10px"><div><span class="lab">Font:</span><br><span class="tx hl" style="width:170px"><span class="bd">1</span>Times New Roman</span><div class="lst" style="width:170px;height:70px"><div class="on">Times New Roman</div><div class="">Times New Roman</div><div class="">Arial</div><div class="">Tahoma</div><div class="">Wingdings</div></div></div><div><span class="lab">Font style:</span><br><span class="tx" style="width:100px">Regular</span><div class="lst" style="width:100px;height:70px"><div class="on">Regular</div><div class="">Italic</div><div class="">Bold</div><div class="">Bold Italic</div></div></div><div><span class="lab">Size:</span><br><span class="tx hl" style="width:60px"><span class="bd">2</span>13</span><div class="lst" style="width:60px;height:70px"><div class="">10</div><div class="">11</div><div class="">12</div><div class="on">13</div><div class="">14</div></div></div></div><div class="row" style="gap:7px"><div><span class="lab">Font color:</span><br><span class="tx" style="width:110px;justify-content:space-between;padding-right:2px"><span>Automatic</span><span style="font-size:8px;border-left:1px solid #ddd;padding:0 3px">▼</span></span></div><div><span class="lab">Underline style:</span><br><span class="tx" style="width:110px;justify-content:space-between;padding-right:2px"><span>(none)</span><span style="font-size:8px;border-left:1px solid #ddd;padding:0 3px">▼</span></span></div><div><span class="lab">Underline color:</span><br><span class="tx" style="width:110px;justify-content:space-between;padding-right:2px"><span>Automatic</span><span style="font-size:8px;border-left:1px solid #ddd;padding:0 3px">▼</span></span></div></div><div class="fs"><span class="lg2">Effects</span><div class="row" style="gap:7px"><span class="cb"><i></i>Strikethrough</span><span class="cb"><i></i>Small caps</span></div><div class="row" style="gap:7px"><span class="cb"><i></i>Double strikethrough</span><span class="cb"><i></i>All caps</span></div><div class="row" style="gap:7px"><span class="cb"><i></i>Superscript</span><span class="cb"><i></i>Hidden</span></div><div class="row" style="gap:7px"><span class="cb"><i></i>Subscript</span></div></div><div class="fs"><span class="lg2">Preview</span><div class="prev" style="height:40px;font-family:Liberation Serif;font-size:18px">Times New Roman</div></div><div class="bts"><span class="btn">Set As Default</span><span class="btn">Text Effects...</span><span style="flex:1"></span><span class="btn def hl"><span class="bd">3</span>OK</span><span class="btn">Cancel</span></div></div></div></div></body></html>

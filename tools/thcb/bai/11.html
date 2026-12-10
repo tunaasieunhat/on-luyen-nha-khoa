@@ -1,0 +1,108 @@
+<p class="lead">Đề tham khảo 3: Word “Ngon miệng mà không tăng cân” (WordArt, đoạn có khung đổ bóng, chia 2 cột, tiêu đề đánh số có gạch dưới, chèn ảnh); Excel kinh doanh trái cây (VLOOKUP lồng IF, hàm AND, định dạng phần trăm và ngày); PowerPoint “Nước trên mặt trăng sao Thổ” (theme, hình khối, hiệu ứng biến mất).</p>
+
+<h3>Phần I. Word – Ngon miệng mà không tăng cân</h3>
+<p><b>Yêu cầu đề:</b> mở tập tin DULIEU_WORD trong ổ D (đã có sẵn chữ), định dạng theo mẫu, rồi lưu lại với tên của mình. Vì chữ có sẵn nên đề này <b>chỉ chấm phần trình bày</b>.</p>
+<div class="tip"><b>Mở tập tin có sẵn:</b> File → Open → Browse → chọn ổ <b>D:</b> → nhắp đúp DULIEU_WORD. Lưu ngay bằng <b>File → Save As</b> với tên của bạn rồi mới làm, để không ghi đè lên tập tin gốc.</div>
+
+<h4>Bước 1. Tiêu đề WordArt “Ngon miệng mà không tăng cân”</h4>
+<ol>
+<li>Bôi đen dòng tiêu đề (nếu tập tin đã có) hoặc đặt con trỏ ở dòng đầu.</li>
+<li><b>Insert → WordArt</b> → chọn kiểu chữ đen, viền dày.</li>
+<li>Thẻ Shape Format → <b>Wrap Text → Top and Bottom</b> để WordArt nằm riêng một hàng. Kéo ra giữa trang.</li>
+</ol>
+{{fig:w-wordart-gallery|Insert → WordArt: bảng kiểu chữ nghệ thuật}}
+
+<h4>Bước 2. Đoạn “Nên lựa chọn những món ăn…” có khung đổ bóng</h4>
+<ol>
+<li>Bôi đen đoạn này → Ctrl + B (đậm).</li>
+<li>Thẻ Home → nhóm Paragraph → mũi tên nút <b>Borders</b> → <b>Borders and Shading…</b></li>
+<li>Thẻ <b>Borders</b>: ô Setting chọn <b>Shadow</b> (khung có bóng), Width chọn <b>1 ½ pt</b> hoặc <b>2 ¼ pt</b>, ô Apply to: <b>Paragraph</b> → OK.</li>
+</ol>
+{{fig:w-para-border|Borders and Shading → thẻ Borders: Setting (Box/Shadow/3-D…), Style, Width, Apply to}}
+
+<h4>Bước 3. Chia 2 cột cho 4 mục bên dưới</h4>
+<p>Bôi đen từ “Súp” đến hết đoạn “Trái cây và rau quả” → <b>Layout → Columns → Two</b> (mẫu không có đường kẻ giữa nên bấm thẳng Two là đủ).</p>
+<div class="warn">Đặt con trỏ vào cuối đoạn “Phô mai…” rồi <b>Layout → Breaks → Column</b> nếu muốn mục 3 bắt đầu ở đầu cột phải giống mẫu.</div>
+
+<h4>Bước 4. Bốn tiêu đề đánh số 1, 2, 3, 4 có gạch dưới</h4>
+<ol>
+<li>Bôi đen tiêu đề “Súp”, giữ phím <b>Ctrl</b> và bôi đen thêm 3 tiêu đề còn lại (chọn nhiều chỗ cùng lúc).</li>
+<li>Home → mũi tên nút <b>Numbering</b> → chọn kiểu <b>1. 2. 3.</b></li>
+<li>Bấm Ctrl + B, Ctrl + U (đậm, gạch chân).</li>
+<li>Đường kẻ dài dưới mỗi tiêu đề: mũi tên nút Borders → <b>Bottom Border</b>.</li>
+</ol>
+{{fig:w-numbering-lib|Home → Numbering → Numbering Library: chọn kiểu “1.”}}
+<div class="tip">Nếu chọn từng tiêu đề riêng, Word có thể đánh số “1” cho mọi tiêu đề. Khi đó nhắp phải vào số sai → <b>Continue Numbering</b> (đánh số tiếp).</div>
+
+<h4>Bước 5. Chèn ảnh phô mai</h4>
+<ol>
+<li>Đặt con trỏ vào đoạn “Nếu thức uống của bạn…”.</li>
+<li><b>Insert → Pictures → This Device…</b> → tìm ảnh (giám thị thường để sẵn trong ổ D) → Insert.</li>
+<li>Thẻ Picture Format → <b>Wrap Text → Square</b> → kéo ảnh sang bên phải đoạn văn, kéo nút tròn ở góc để chỉnh cỡ.</li>
+</ol>
+<div class="row2">
+{{fig:w-pictures-menu|Insert → Pictures → This Device (ảnh trong máy)}}
+{{fig:w-wrap-menu|Wrap Text → Square: chữ chạy quanh ảnh}}
+</div>
+
+<h3>Phần II. Excel – Kinh doanh trái cây tháng 01 năm 2021</h3>
+{{fig:d3-excel-result|Kết quả làm thật. Ô đang chọn G5 hiện công thức Trị giá trên thanh fx.}}
+<h4>Bước 1. Nhập bảng</h4>
+<table>
+<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
+<tr><td>A1:I1</td><td>KINH DOANH TRÁI CÂY THÁNG 01 NĂM 2021 – Merge &amp; Center, đậm</td></tr>
+<tr><td>A2:I2</td><td>Mã hàng, Loại, Tên hàng, Ngày xuất, Đơn giá, Số lượng, Trị giá, % phí vận chuyển, Thành tiền</td></tr>
+<tr><td>A3:I8</td><td>6 dòng dữ liệu. Gõ % trực tiếp: <b>3%</b>, <b>2.5%</b>…</td></tr>
+<tr><td>A11</td><td>Chữ “Bảng phụ”</td></tr>
+<tr><td>A12:D16</td><td>Mã hàng, Tên hàng, Đơn giá 1, Đơn giá 2 + 4 dòng C/B/X/M</td></tr>
+</table>
+<div class="tip"><b>Gõ ngày cho chắc:</b> gõ dạng <b>năm-tháng-ngày</b>, ví dụ <b>2021-02-01</b>. Excel hiểu đúng dù máy cài kiểu ngày Mỹ hay Việt. Sau đó định dạng Custom <b>dd/mm/yyyy</b> như ở Bài 10.</div>
+
+<h4>Bước 2. Công thức ở dòng 3 (kéo xuống tới dòng 8)</h4>
+<table class="qa">
+<tr><th>Cột</th><th>Công thức</th><th>Đọc thành lời</th></tr>
+<tr><td>Tên hàng (C3)</td><td>=VLOOKUP(A3,$A$13:$D$16,2,0)</td><td>Tìm mã hàng trong bảng phụ, lấy cột 2</td></tr>
+<tr><td>Đơn giá (E3)</td><td>=IF(B3=1,VLOOKUP(A3,$A$13:$D$16,3,0),VLOOKUP(A3,$A$13:$D$16,4,0))</td><td>Loại 1 thì lấy cột 3 (Đơn giá 1), còn lại lấy cột 4 (Đơn giá 2)</td></tr>
+<tr><td>Trị giá (G3)</td><td>=IF(AND(C3="Xoài",F3>=500),E3*F3*90%,E3*F3)</td><td>Là Xoài <b>và</b> số lượng từ 500 thì giảm 10%</td></tr>
+<tr><td>Thành tiền (I3)</td><td>=G3+G3*H3</td><td>Trị giá cộng phí vận chuyển</td></tr>
+</table>
+{{fig:d3-fx-ifvlookup|Ô E4 đang chọn: thanh fx hiện công thức IF lồng hai VLOOKUP}}
+<div class="tip"><b>Mẹo viết gọn:</b> Đơn giá có thể viết <b>=VLOOKUP(A3,$A$13:$D$16,IF(B3=1,3,4),0)</b> – cho IF chọn số cột. Kết quả giống hệt.</div>
+<p><b>Kiểm tra:</b> dòng X (Xoài), loại 1, SL 500 → 10.000 × 500 × 90% = <b>4.500.000</b>; thành tiền = 4.500.000 + 4% = <b>4.680.000</b>.</p>
+<h4>Bước 3. Trình bày</h4>
+<ol>
+<li>Ô Name Box gõ <b>E3:E8,G3:G8,I3:I8,C13:D16</b> → Enter → nút dấu phẩy <b>,</b> (Comma Style) ở nhóm Number → bấm <b>Decrease Decimal</b> 2 lần để bỏ số lẻ.</li>
+<li>Name Box gõ <b>A2:I8,A12:D16</b> → nút Borders → <b>All Borders</b>.</li>
+<li>Dòng tiêu đề cột: đậm, canh giữa, <b>Wrap Text</b>.</li>
+</ol>
+{{fig:x-borders-menu|Home → Borders → All Borders: kẻ khung mọi ô}}
+
+<h3>Phần III. PowerPoint – Nước trên mặt trăng sao Thổ</h3>
+<h4>Bước 1. Theme Civic</h4>
+<p>Design → chọn <b>Civic</b> (có trong Office 2010; Office 2021 không còn, tự luyện thì chọn theme có nền họa tiết tương tự).</p>
+<h4>Bước 2. Slide 1</h4>
+<ol>
+<li>Tiêu đề: <b>NƯỚC TRÊN MẶT TRĂNG SAO THỔ</b>.</li>
+<li>Hai khung “1. Giới thiệu”, “2. Sự sống”: <b>Insert → Shapes → Rounded Rectangle</b> (hình chữ nhật bo góc) → kéo khung → gõ chữ. Chọn hình → Shape Format → Shape Styles → kiểu nền tối viền đậm.</li>
+<li>Tạo khung thứ 2 nhanh: chọn khung 1 → <b>Ctrl + D</b> (nhân bản) → kéo xuống → sửa chữ.</li>
+</ol>
+<h4>Bước 3. Slide 2</h4>
+<ol>
+<li>Ctrl + M thêm slide; tiêu đề <b>Sự sống</b>.</li>
+<li>Insert → Shapes → nhóm Rectangles → <b>Snip Diagonal Corner Rectangle</b> (chữ nhật cắt 2 góc chéo) → gõ đoạn “NASA hôm qua (10-3) thông báo…”.</li>
+</ol>
+<h4>Bước 4. Hiệu ứng</h4>
+<ol>
+<li><b>Chuyển slide:</b> Transitions → chọn một hiệu ứng bất kỳ → Apply To All.</li>
+<li><b>Biến mất cho từng đối tượng:</b> bấm vào từng hình/khung chữ → Animations → mở bảng hiệu ứng → nhóm <b>Exit</b> (ngôi sao đỏ) → chọn một hiệu ứng (Fade, Fly Out…). Làm cho tất cả đối tượng trên 2 slide.</li>
+</ol>
+{{fig:p-anim-gallery-exit|Nhóm Exit (sao đỏ) = hiệu ứng biến mất}}
+
+<h3>Lỗi thường gặp ở đề 3</h3>
+<table>
+<tr><th style="width:38%">Lỗi</th><th>Cách tránh</th></tr>
+<tr><td>Trị giá của Xoài không giảm</td><td>Chữ trong ngoặc kép phải gõ đúng dấu: <b>"Xoài"</b>. Viết “Xoai” không dấu là sai.</td></tr>
+<tr><td>Dùng OR thay cho AND</td><td>Đề nói “là Xoài <b>và</b> số lượng từ 500” → AND (cả hai đúng).</td></tr>
+<tr><td>“Từ 500 trở lên” viết thành &gt;500</td><td>“Từ … trở lên” là <b>&gt;=</b>.</td></tr>
+<tr><td>Ghi đè tập tin DULIEU_WORD</td><td>Save As với tên mới ngay khi vừa mở.</td></tr>
+</table>

@@ -1,0 +1,100 @@
+<p class="lead">Đề tham khảo 6: Word “Thời điểm ăn sáng tốt nhất cho sức khỏe” (WordArt uốn cong, chia cột, nhiều kiểu gạch chân, Drop Cap đóng khung, đường kẻ trên – dưới đoạn, tab dẫn chấm); Excel sữa bột Baby Store (HLOOKUP lấy 3 ký tự, IF theo ký tự đầu, IF theo ký tự cuối, định dạng ngăn nghìn); PowerPoint các dòng sữa Aptamil (SmartArt Circle Arrow Process).</p>
+
+<h3>Phần I. Word – Thời điểm ăn sáng tốt nhất cho sức khỏe</h3>
+<p><b>Yêu cầu đề:</b> A4; Top 2, Bottom 2, Left 2,5, Right 2 cm; Before / After <b>6 pt</b>, Line spacing <b>Single</b>; Times New Roman 13, tiêu đề cỡ 25.</p>
+<h4>Bước 1. Tiêu đề WordArt uốn vòng cung</h4>
+<ol>
+<li>Insert → WordArt → gõ “THỜI ĐIỂM ĂN SÁNG TỐT NHẤT” ↵ “CHO SỨC KHỎE”. Bôi đen chữ → cỡ <b>25</b>.</li>
+<li>Shape Format → <b>Text Effects → Transform</b> → nhóm Follow Path chọn <b>Arch</b> (vòng cung lên) hoặc nhóm Warp chọn <b>Arch Up</b>.</li>
+<li>Wrap Text → <b>Top and Bottom</b>.</li>
+<li>Hình quả bí: Insert → Pictures → chọn ảnh → Wrap Text → <b>Behind Text</b> (nằm sau chữ) → kéo về bên trái tiêu đề.</li>
+</ol>
+{{fig:w-transform-menu|Text Effects → Transform: các kiểu uốn chữ}}
+<h4>Bước 2. Hai cột, cột trái có nhiều kiểu gạch chân</h4>
+<ol>
+<li>Gõ 2 đoạn “Chuyên gia dinh dưỡng chia sẻ…” và “Nghiên cứu cho thấy…”. Bôi đen cả hai → Layout → Columns → <b>Two</b>.</li>
+<li>“Chuyên gia dinh dưỡng … trước 8h30”: đậm + gạch chân đôi (Font → Underline style: <b>đường đôi</b>).</li>
+<li>“kiểm soát cân nặng”, “bữa sáng đúng giờ…”: nghiêng + gạch chân chấm (giống Bài 10, Bước 4).</li>
+<li>“đường huyết và sức khỏe tim mạch”: nghiêng + gạch chân sóng (Underline style: <b>đường lượn sóng</b>).</li>
+</ol>
+{{fig:d2-underline-list|Ô Underline style: đơn, đôi, chấm, gạch, lượn sóng…}}
+<h4>Bước 3. Chữ N lớn đóng khung (Drop Cap có viền)</h4>
+<ol>
+<li>Con trỏ trong đoạn “Nghiên cứu cho thấy…” → Insert → <b>Drop Cap → Dropped</b>, Lines to drop <b>3</b>.</li>
+<li>Nhắp vào khung chữ N vừa tạo → Home → mũi tên Borders → <b>Outside Borders</b>.</li>
+<li>Câu “ăn sáng trước 8h30 là lý tưởng…”: đậm nghiêng.</li>
+</ol>
+<h4>Bước 4. Đoạn “Một nghiên cứu khác…” có đường kẻ trên và dưới</h4>
+<p>Gõ đoạn, đậm nghiêng → Borders and Shading → Setting <b>Custom</b>, Width <b>1½ pt</b> → bấm cạnh <b>trên</b> và cạnh <b>dưới</b> ở ô Preview → Apply to: Paragraph.</p>
+<h4>Bước 5. Danh sách món ăn bằng Tab</h4>
+<ol>
+<li>Bôi đen 5 dòng (dòng tiêu đề STT – TÊN MÓN – DIỄN GIẢI và 4 món) → Paragraph → <b>Tabs…</b></li>
+<li>Đặt 3 điểm dừng: <b>2 cm Center</b> (STT), <b>3,5 cm Left</b> (Tên món), <b>16 cm Right, Leader 2 (….)</b> (Diễn giải) → mỗi lần bấm Set → OK.</li>
+<li>Gõ: Tab → 1 → Tab → Phở → Tab → Món ăn sáng truyền thống, phổ biến.</li>
+</ol>
+{{fig:w-tabs-dlg|Hộp Tabs: đặt từng điểm dừng rồi bấm Set}}
+
+<h3>Phần II. Excel – Bảng kê kinh doanh sữa bột cao cấp quý I năm 2025</h3>
+{{fig:d6-excel-result|Kết quả làm thật. Ô F7 đang chọn: thanh fx hiện công thức Đơn giá.}}
+<h4>Bước 1. Vị trí</h4>
+<table>
+<tr><th style="width:22%">Vùng</th><th>Nội dung</th></tr>
+<tr><td>A1:G1, A2:G2</td><td>Hai dòng tiêu đề, gộp ô, đậm</td></tr>
+<tr><td>A3:G3</td><td>STT, Mã hoá đơn, Tên hàng, Đơn vị nhập khẩu, Số lượng, Đơn giá, Thành tiền</td></tr>
+<tr><td>A4:B13, E4:E13</td><td>10 dòng: ATMO 9, KDMC 19, SMLO 175, HCBO 45, ATMO 17, KDMC 9, SMLC 112, HCBC 130, KDMO 90, HCBO 115</td></tr>
+<tr><td>A15</td><td>BẢNG PHỤ</td></tr>
+<tr><td>A16:E19</td><td>Bảng phụ <b>nằm ngang</b>: dòng 16 mã (ATM, KDM, SML, HCB), dòng 17 tên hàng, dòng 18 giá Organic, dòng 19 giá Classic</td></tr>
+</table>
+<h4>Bước 2. Công thức ở dòng 4 (kéo xuống dòng 13)</h4>
+<table class="qa">
+<tr><th>Cột</th><th>Công thức</th><th>Ý nghĩa</th></tr>
+<tr><td>Tên hàng (C4)</td><td>=HLOOKUP(LEFT(B4,3),$B$16:$E$19,2,0)</td><td>3 ký tự đầu; bảng ngang → HLOOKUP, dòng 2</td></tr>
+<tr><td>Đơn vị nhập khẩu (D4)</td><td>=IF(LEFT(B4,1)="A","Danone Nutricia","Nội địa")</td><td>Ký tự đầu là A</td></tr>
+<tr><td>Đơn giá (F4)</td><td>=IF(RIGHT(B4,1)="O",HLOOKUP(LEFT(B4,3),$B$16:$E$19,3,0),HLOOKUP(LEFT(B4,3),$B$16:$E$19,4,0))</td><td>Cuối là O lấy dòng Organic (3), còn lại dòng Classic (4)</td></tr>
+<tr><td>Thành tiền (G4)</td><td>=E4*F4</td><td></td></tr>
+</table>
+<div class="warn"><b>Chữ O hay số 0?</b> Ký tự cuối “O” trong ATMO là <b>chữ O</b> (Organic). Trong công thức phải gõ "O" (chữ cái), gõ "0" (số không) thì mọi dòng đều ra giá Classic.</div>
+<p><b>Kiểm tra:</b> SMLO: 175 × 789.000 = <b>138.075.000</b>; HCBC: 130 × 775.000 = <b>100.750.000</b>.</p>
+<h4>Bước 3. Hiện dấu phân cách hàng nghìn, không số lẻ</h4>
+<p>Chọn F4:G13 (và B18:E19) → nút <b>Comma Style ( , )</b> → <b>Decrease Decimal</b> 2 lần. Hoặc Format Cells → Number → Decimal places <b>0</b>, đánh dấu <b>Use 1000 Separator (,)</b>.</p>
+{{fig:x-fmt-number|Format Cells → Number: 0 số lẻ, có dấu phân cách hàng nghìn}}
+
+<h3>Phần III. PowerPoint – Các dòng sữa Aptamil</h3>
+<h4>Bước 1. Theme Civic, slide 1</h4>
+<p>Design → <b>Civic</b>. Tiêu đề <b>CÁC DÒNG SỮA APTAMIL</b> → Shape Format → WordArt Styles. Insert → Pictures → ảnh bò sữa đặt giữa slide.</p>
+<h4>Bước 2. Slide 2 – SmartArt mũi tên vòng</h4>
+<ol>
+<li>Ctrl + M thêm slide; tiêu đề <b>APTAMIL CHÍNH HÃNG</b>.</li>
+<li>Insert → <b>SmartArt</b> → nhóm <b>Cycle</b> → mẫu cuối cùng <b>Circle Arrow Process</b> → OK.</li>
+<li>Bấm nút <b>Text Pane</b> (thẻ SmartArt Design) để mở khung gõ chữ.</li>
+<li>Dòng 1 gõ <b>Aptamil</b> → Enter → bấm <b>Tab</b> (lùi vào thành ý con) → gõ <b>Essensis</b> → Enter → <b>Profutura</b> → Enter → <b>Advance</b>.</li>
+<li>Bấm phím <b>Delete</b> để xóa các dòng [Text] còn thừa. Vòng mũi tên thừa sẽ biến mất.</li>
+</ol>
+<div class="row2">
+{{fig:p-smartart-cycle|Nhóm Cycle trong hộp SmartArt}}
+{{fig:p-smartart-circlearrow|Mẫu Circle Arrow Process}}
+</div>
+{{fig:p-smartart-textpane2|Text Pane: “Aptamil” là ý chính; 3 dòng thụt vào (Tab) là ý con hiện thành danh sách bên phải}}
+<h4>Bước 3. Hiệu ứng</h4>
+<ol>
+<li>Transitions → chọn hiệu ứng bất kỳ → Apply To All.</li>
+<li>Slide 2: chọn SmartArt → Animations → ví dụ <b>Wheel</b> hoặc Fly In.</li>
+</ol>
+
+<h3>Tổng kết 6 đề – những kỹ năng lặp lại</h3>
+<table>
+<tr><th style="width:30%">Kỹ năng</th><th>Đề có</th><th style="width:22%">Xem hình ở</th></tr>
+<tr><td>Page Setup, Font, Paragraph</td><td>Tất cả</td><td>Bài 9 Bước 1–2</td></tr>
+<tr><td>Chia cột (Line between)</td><td>1, 2, 3, 4, 6</td><td>Bài 9, Bài 10</td></tr>
+<tr><td>WordArt + Wrap Text</td><td>Tất cả</td><td>Bài 9, Bài 10</td></tr>
+<tr><td>Drop Cap</td><td>1, 5, 6</td><td>Bài 9 Bước 5</td></tr>
+<tr><td>Viền đoạn / bảng (Borders and Shading)</td><td>1, 2, 3, 5, 6</td><td>Bài 10 Bước 7</td></tr>
+<tr><td>Tab có dấu chấm dẫn</td><td>5, 6</td><td>Bài 13 Bước 5</td></tr>
+<tr><td>VLOOKUP / HLOOKUP + LEFT, MID, RIGHT</td><td>Tất cả</td><td>Bài 5, Bài 9–14</td></tr>
+<tr><td>IF, AND; SUMIF; DATE</td><td>2, 3, 5</td><td>Bài 10, 11, 13</td></tr>
+<tr><td>Sắp xếp 2 cấp</td><td>1, 2</td><td>Bài 10 Bước 3</td></tr>
+<tr><td>Biểu đồ tròn</td><td>5</td><td>Bài 13</td></tr>
+<tr><td>Theme, WordArt, SmartArt</td><td>Tất cả</td><td>Bài 9, Bài 14</td></tr>
+<tr><td>Transitions + Apply To All; Animations</td><td>Tất cả</td><td>Bài 10, 12, 13</td></tr>
+<tr><td>Action Buttons</td><td>5</td><td>Bài 13</td></tr>
+</table>

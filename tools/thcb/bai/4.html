@@ -1,0 +1,163 @@
+<h3>Làm quen với Microsoft Excel 2010</h3>
+<p><b>Microsoft Excel</b> là phần mềm <b>bảng tính</b>: nhập dữ liệu thành bảng, tính toán bằng công thức và hàm, sắp xếp, lọc, vẽ biểu đồ. Tập tin Excel gọi là <b>Workbook</b> (sổ tính, phần mở rộng <b>.xlsx</b>), gồm nhiều <b>Sheet</b> (trang tính: Sheet1, Sheet2, Sheet3…).</p>
+{{fig:ui-excel|Giao diện Excel (chụp thật): ô Name Box ở góc trái hiện địa chỉ ô đang chọn; thanh công thức fx hiện nội dung/công thức của ô; chữ A, B, C… là tên cột, số 1, 2, 3… là số dòng; dưới cùng là các trang tính Sheet1, Sheet2…}}
+<div class="row2">
+{{fig:rib-x-home|Thẻ Home của Excel: phông, viền, gộp ô (Merge), định dạng số}}
+{{fig:rib-x-formulas|Thẻ Formulas: thư viện hàm (Insert Function)}}
+</div>
+<ul>
+<li><b>Cột (Column)</b>: đặt tên bằng chữ A, B, C… Z, AA, AB… đến <b>XFD</b> – tối đa <b>16.384 cột</b>.</li>
+<li><b>Dòng (Row)</b>: đánh số 1, 2, 3… tối đa <b>1.048.576 dòng</b> (Excel 2007 trở về sau).</li>
+<li><b>Ô (Cell)</b>: giao của cột và dòng, có <b>địa chỉ</b> = tên cột + số dòng, ví dụ <b>B3</b> (cột B, dòng 3). Ô đang được chọn có viền đậm gọi là <b>ô hiện hành</b>.</li>
+<li><b>Vùng (Range)</b>: nhiều ô liền nhau hình chữ nhật, ghi bằng ô đầu<b>:</b>ô cuối, ví dụ <b>A2:C7</b>.</li>
+<li><b>Name Box</b> (hộp tên): hiện địa chỉ ô hiện hành. <b>Formula Bar</b> (thanh công thức): hiện <b>nội dung/công thức của ô hiện hành</b>. Bật/tắt thanh công thức: <b>View → nhóm Show → Formula Bar</b>.</li>
+</ul>
+<h4>Di chuyển trong bảng tính</h4>
+<table>
+<tr><th style="width:36%">Phím</th><th>Tác dụng</th></tr>
+<tr><td>Phím mũi tên, Tab, Enter</td><td>Sang ô bên cạnh / sang phải / xuống dưới</td></tr>
+<tr><td><b>Ctrl + Home</b></td><td>Về ô <b>A1</b></td></tr>
+<tr><td>Ctrl + mũi tên</td><td>Đến ô cuối cùng có dữ liệu theo hướng mũi tên</td></tr>
+<tr><td><b>Page Up / Page Down</b></td><td>Lên / xuống <b>một trang màn hình</b></td></tr>
+<tr><td><b>Alt + Page Up / Alt + Page Down</b></td><td>Sang trái / sang phải một trang màn hình</td></tr>
+<tr><td>Ctrl + Page Up / Ctrl + Page Down</td><td>Sang Sheet trước / Sheet sau</td></tr>
+<tr><td>F5 hoặc Ctrl + G</td><td>Đi đến ô có địa chỉ chỉ định</td></tr>
+</table>
+<div class="th-note warn"><p>Trong ngân hàng câu hỏi có chỗ ghi "Ctrl + Page Up/Down" cho việc sang trái/phải một màn hình. Trên Excel thật, sang trái/phải một màn hình là <b>Alt + Page Up / Alt + Page Down</b>; Ctrl + Page Up/Down là chuyển Sheet. Khi thi, chọn phương án có <b>Alt</b> nếu có.</p></div>
+
+<h3>Nhập và sửa dữ liệu</h3>
+<h4>Nhập dữ liệu</h4>
+<ul>
+<li>Chọn ô → gõ nội dung → <b>kết thúc</b> bằng <b>Enter</b>, <b>Tab</b> hoặc <b>các phím mũi tên</b>. Nhấn <b>Esc</b> để hủy khi đang gõ.</li>
+<li>Có <b>2 cách</b> nhập dữ liệu vào ô: gõ trực tiếp trong ô, hoặc gõ trên thanh công thức.</li>
+<li><b>Sửa dữ liệu</b> đã có: chọn ô rồi nhấn <b>F2</b>, hoặc <b>nhắp đúp</b> vào ô, hoặc sửa trên thanh công thức.</li>
+<li><b>Xuống dòng trong cùng một ô</b>: Alt + Enter (hoặc bật Wrap Text).</li>
+<li>Nhập cùng dữ liệu cho nhiều ô: chọn vùng → gõ → <b>Ctrl + Enter</b>.</li>
+<li><b>Chọn các ô/vùng không liền nhau</b>: giữ phím <b>Ctrl</b> và nhắp/kéo chuột.</li>
+<li><b>Điền số thứ tự nhanh</b> (1, 2, 3…): gõ 1 và 2 vào hai ô đầu, chọn cả hai ô, kéo <b>nút điền (Fill Handle)</b> – ô vuông nhỏ ở góc dưới phải vùng chọn – xuống dưới.</li>
+</ul>
+<h4>Các kiểu dữ liệu</h4>
+<table>
+<tr><th style="width:22%">Kiểu</th><th>Đặc điểm</th><th style="width:22%">Canh lề mặc định</th></tr>
+<tr><td><b>Số (Number)</b></td><td>Chỉ gồm chữ số 0–9, dấu + − , . % E. Ví dụ 120000; 3%; 2.2E-3 (= 0,0022 – cách viết khoa học: 2,2 × 10<sup>−3</sup>)</td><td><b>Lề phải</b></td></tr>
+<tr><td><b>Chuỗi (Text)</b></td><td>Có chữ cái hoặc ký tự đặc biệt: "SD25", "Honda". Muốn số được coi là chuỗi (số điện thoại 0909…) gõ dấu nháy <b>'</b> phía trước</td><td><b>Lề trái</b></td></tr>
+<tr><td><b>Ngày, giờ</b></td><td>Thực chất là <b>số</b>: ngày 1/1/1900 = 1, ngày 2/1/1900 = 2… Vì vậy số 20 hiển thị dạng ngày là <b>20/01/1900</b>; giờ là phần lẻ của ngày (18:00 = 0,75)</td><td>Lề phải</td></tr>
+<tr><td><b>Công thức</b></td><td>Bắt đầu bằng dấu <b>=</b> (cũng có thể gõ + hoặc −, Excel tự thêm =). Ô hiện kết quả, thanh công thức hiện công thức</td><td>Theo kết quả</td></tr>
+</table>
+<div class="th-note"><p><b>Lỗi hay gặp:</b> <b>#####</b> – cột hẹp quá, kéo rộng cột; <b>#VALUE!</b> – sai kiểu dữ liệu (lấy chuỗi đem nhân); <b>#NAME?</b> – gõ sai tên hàm (ví dụ AVERGE) hoặc chuỗi thiếu dấu nháy kép; <b>#N/A</b> – hàm dò tìm không tìm thấy; <b>#DIV/0!</b> – chia cho 0; <b>#REF!</b> – tham chiếu ô không tồn tại.</p></div>
+
+<h3>Công thức và địa chỉ ô</h3>
+<h4>Các phép toán</h4>
+<table>
+<tr><th style="width:24%">Loại</th><th>Toán tử</th></tr>
+<tr><td>Số học</td><td><b>+</b> cộng, <b>−</b> trừ, <b>*</b> nhân, <b>/</b> chia, <b>^</b> lũy thừa, <b>%</b> phần trăm. Thứ tự: ( ) → ^ → * / → + −</td></tr>
+<tr><td>Nối chuỗi</td><td><b>&amp;</b> – <b>nối 2 chuỗi lại với nhau</b>: ="Can "&amp;"Tho" → Can Tho</td></tr>
+<tr><td>So sánh (kết quả TRUE/FALSE)</td><td>= &nbsp; &gt; &nbsp; &lt; &nbsp; &gt;= &nbsp; &lt;= &nbsp; &lt;&gt; (khác)</td></tr>
+</table>
+<p>Ví dụ: ô E3 chứa số lượng, F3 chứa đơn giá → Thành tiền ở G3: <b>=E3*F3</b>.</p>
+<h4>Ba loại địa chỉ – phần quan trọng nhất</h4>
+<p>Khi <b>sao chép công thức</b> sang ô khác, Excel tự điều chỉnh địa chỉ trong công thức tùy theo loại địa chỉ:</p>
+<table>
+<tr><th style="width:24%">Loại</th><th style="width:18%">Ví dụ</th><th>Khi sao chép</th></tr>
+<tr><td><b>Tương đối</b></td><td>D5</td><td>Cột và dòng <b>đều thay đổi</b> theo khoảng dịch chuyển</td></tr>
+<tr><td><b>Tuyệt đối</b></td><td>$D$5</td><td><b>Giữ nguyên</b> cả cột lẫn dòng (dấu $ "khóa" lại)</td></tr>
+<tr><td><b>Hỗn hợp</b></td><td>$D5 hoặc D$5</td><td>$D5: khóa cột, dòng đổi; D$5: khóa dòng, cột đổi</td></tr>
+</table>
+<p>Nhấn phím <b>F4</b> khi đang đặt con trỏ trong địa chỉ để chuyển vòng: D5 → $D$5 → D$5 → $D5 → D5.</p>
+<div class="th-note tip"><p><b>Cách giải nhanh câu "chép công thức từ ô X sang ô Y":</b></p>
+<ol>
+<li>Tính khoảng dịch: <b>số cột dịch</b> = cột Y − cột X; <b>số dòng dịch</b> = dòng Y − dòng X (A=1, B=2, C=3, D=4, E=5, F=6…).</li>
+<li>Với mỗi địa chỉ trong công thức: phần <b>không có $</b> thì cộng thêm khoảng dịch; phần <b>có $</b> đứng trước thì giữ nguyên.</li>
+</ol>
+<p><b>Ví dụ 1:</b> A1 = D1+$D$2, chép sang B3. Dịch +1 cột, +2 dòng. D1 → E3; $D$2 giữ nguyên → <b>=E3+$D$2</b>.</p>
+<p><b>Ví dụ 2:</b> A1 = $D1+B$2, chép sang B3 (+1 cột, +2 dòng). $D1: cột khóa, dòng 1+2=3 → $D3; B$2: cột B+1=C, dòng khóa → C$2 → <b>=$D3+C$2</b>.</p>
+<p><b>Ví dụ 3:</b> D2 = $D3+C$2, chép sang B3 (−2 cột, +1 dòng). $D3 → $D4; C$2 → A$2 → <b>=$D4+A$2</b>.</p></div>
+<table>
+<tr><th>Công thức gốc</th><th>Chép sang</th><th>Dịch (cột, dòng)</th><th>Kết quả</th></tr>
+<tr><td>A1 = D$1+$B$2</td><td>C1</td><td>+2, 0</td><td>F$1+$B$2</td></tr>
+<tr><td>D2 = D$3+$B$2</td><td>C1</td><td>−1, −1</td><td>C$3+$B$2</td></tr>
+<tr><td>D4 = D5+$D$2</td><td>B4</td><td>−2, 0</td><td>B5+$D$2</td></tr>
+<tr><td>D3 = $D$5+$D$2</td><td>B4</td><td>−2, +1</td><td>$D$5+$D$2 (không đổi)</td></tr>
+<tr><td>B3 = $D$5+$D2</td><td>B4</td><td>0, +1</td><td>$D$5+$D3</td></tr>
+<tr><td>B3 = $C5+$C4</td><td>C1</td><td>+1, −2</td><td>$C3+$C2</td></tr>
+<tr><td>A2 = C5+C4</td><td>C1</td><td>+2, −1</td><td>E4+E3</td></tr>
+<tr><td>A2 = A$5+C4</td><td>B2</td><td>+1, 0</td><td>B$5+D4</td></tr>
+</table>
+<p><b>Ứng dụng khi làm bài:</b> trong hàm dò tìm, <b>bảng phụ</b> luôn phải để địa chỉ <b>tuyệt đối</b> (ví dụ $A$12:$C$14) để khi kéo công thức xuống các dòng dưới, bảng phụ không bị "trượt".</p>
+
+<h3>Thao tác với dòng, cột, Sheet</h3>
+<table>
+<tr><th style="width:30%">Việc</th><th>Cách làm</th></tr>
+<tr><td>Chèn thêm dòng / cột</td><td><b>Home → nhóm Cells → Insert → Insert Sheet Rows / Insert Sheet Columns</b> (hoặc nhắp phải tiêu đề dòng/cột → Insert)</td></tr>
+<tr><td>Chèn thêm Sheet</td><td>Home → Cells → Insert → <b>Insert Sheet</b> (hoặc nhắp nút ⊕ cạnh các Sheet, Shift + F11)</td></tr>
+<tr><td>Xóa dòng / cột đã chọn</td><td><b>Home → Cells → Delete → Delete Sheet Rows / Delete Sheet Columns</b></td></tr>
+<tr><td>Đổi độ rộng cột / chiều cao dòng</td><td>Kéo đường biên giữa hai tên cột; nhắp đúp để tự vừa nội dung; hoặc Home → Format → Column Width / Row Height</td></tr>
+<tr><td>Đổi tên Sheet</td><td>Nhắp đúp vào tên Sheet (hoặc nhắp phải → Rename) → gõ tên → Enter</td></tr>
+</table>
+
+<h3>Định dạng bảng tính (Format Cells)</h3>
+<p>Chọn vùng → nhắp phải → <b>Format Cells</b> (hoặc <b>Ctrl + 1</b>). Hộp thoại có các thẻ:</p>
+<table>
+<tr><th style="width:18%">Thẻ</th><th>Dùng để</th></tr>
+<tr><td><b>Number</b></td><td><b>Định dạng kiểu hiển thị của dữ liệu</b> (quy định kiểu số): General, Number (số chữ số thập phân, <b>Use 1000 Separator (,)</b> – dấu phân cách hàng nghìn), Currency, Accounting, <b>Date</b>, Time, <b>Percentage</b>, Text, Custom (ví dụ dd/mm/yyyy; #,##0 "VNĐ")</td></tr>
+<tr><td><b>Alignment</b></td><td>Canh lề ngang (Horizontal), dọc (Vertical); <b>Wrap text</b> (xuống dòng trong ô); <b>Merge cells</b> (trộn ô); Orientation (xoay chữ)</td></tr>
+<tr><td>Font</td><td>Kiểu chữ, cỡ, kiểu (đậm, nghiêng), màu</td></tr>
+<tr><td><b>Border</b></td><td><b>Kẻ khung (đường viền)</b>: Outline (viền ngoài), Inside (đường bên trong), kiểu nét, màu</td></tr>
+<tr><td><b>Fill</b></td><td><b>Tô màu nền</b> cho ô</td></tr>
+</table>
+<p>Nhanh hơn: nút <b>Merge &amp; Center</b> (trộn và canh giữa tiêu đề bảng), nút <b>Borders → All Borders</b> (kẻ toàn bộ khung), <b>Comma Style</b> (dấu phẩy ngăn hàng nghìn), <b>Increase/Decrease Decimal</b>.</p>
+
+<h3>Sắp xếp, lọc và biểu đồ</h3>
+<h4>Sắp xếp dữ liệu (Sort)</h4>
+<ul>
+<li>Chọn vùng dữ liệu cần sắp xếp (gồm cả dòng tiêu đề, <b>không chọn dòng tiêu đề lớn và dòng Tổng cộng</b>) → <b>Data → nhóm Sort &amp; Filter → Sort</b>.</li>
+<li>Đánh dấu <b>My data has headers</b>. <b>Sort by</b>: chọn cột; <b>Order</b>: Smallest to Largest (tăng dần) / Largest to Smallest (giảm dần); A to Z / Z to A với chuỗi.</li>
+<li>Sắp xếp nhiều cấp ("nếu trùng thì…"): nhấn <b>Add Level</b> → <b>Then by</b>.</li>
+</ul>
+{{fig:x-sort-dlg|Hộp Sort thật: Sort by – cột thứ nhất; bấm Add Level để thêm cột ưu tiên thứ hai (Then by)}}
+<h4>Lọc dữ liệu (Filter)</h4>
+<p>Data → <b>Filter</b>: xuất hiện mũi tên ở dòng tiêu đề, nhắp để chọn điều kiện hiển thị. <b>Advanced Filter</b>: lọc theo <b>vùng tiêu chuẩn (criteria range)</b> – vùng này gồm dòng tiêu đề giống tên cột của bảng và các dòng điều kiện bên dưới (các điều kiện cùng dòng là VÀ, khác dòng là HOẶC).</p>
+<h4>Biểu đồ (Chart)</h4>
+<p>Chọn vùng dữ liệu → <b>Insert → nhóm Charts</b> → chọn loại → chỉnh tiêu đề, chú thích bằng Chart Tools (Design, Layout, Format).</p>
+<table>
+<tr><th style="width:22%">Loại</th><th>Thường dùng để</th></tr>
+<tr><td><b>Column</b> (cột đứng)</td><td><b>So sánh dữ liệu theo chiều dọc</b></td></tr>
+<tr><td><b>Bar</b> (thanh ngang)</td><td><b>So sánh dữ liệu theo chiều ngang</b></td></tr>
+<tr><td><b>Line</b> (đường)</td><td>Thể hiện <b>xu hướng</b> thay đổi theo thời gian (nhấn mạnh sự thay đổi qua một giai đoạn)</td></tr>
+<tr><td><b>Pie</b> (hình tròn)</td><td>Thể hiện <b>tỉ lệ phần trăm</b> các phần trong một tổng thể</td></tr>
+</table>
+
+<div class="row2">
+{{fig:x-filter-menu|Data → Filter: bấm mũi tên ở tiêu đề cột để chọn giá trị cần hiện}}
+{{fig:x-filter-number|Number Filters → điều kiện số (lớn hơn, nhỏ hơn, nằm giữa…)}}
+</div>
+<h3>Câu hỏi hay gặp trong đề trắc nghiệm</h3>
+<table class="qa">
+<tr><th style="width:56%">Câu hỏi</th><th>Đáp án</th></tr>
+<tr><td>Thanh chứa công thức của ô hiện hành</td><td>Formula Bar</td></tr>
+<tr><td>Bật/tắt Formula Bar</td><td>View → nhóm Show → Formula Bar</td></tr>
+<tr><td>Kết thúc nhập liệu vào một ô</td><td>Enter, Tab hoặc các phím mũi tên</td></tr>
+<tr><td>Hủy dữ liệu đang nhập</td><td>Phím Esc</td></tr>
+<tr><td>Hiệu chỉnh dữ liệu trong ô</td><td>F2 hoặc nhắp đúp (D_Click)</td></tr>
+<tr><td>Có mấy cách nhập dữ liệu vào ô</td><td>2</td></tr>
+<tr><td>Dữ liệu kiểu số canh mặc định theo lề</td><td>Phải</td></tr>
+<tr><td>Công thức phải bắt đầu bằng dấu</td><td>=</td></tr>
+<tr><td>Số 2.2E-3 tương đương</td><td>0,0022</td></tr>
+<tr><td>Số 20 có giá trị kiểu ngày là</td><td>20/01/1900</td></tr>
+<tr><td>Chuyển đổi giữa địa chỉ tương đối và tuyệt đối</td><td>Phím F4</td></tr>
+<tr><td>Toán tử &amp; dùng để</td><td>Nối 2 chuỗi lại với nhau</td></tr>
+<tr><td>Chọn các ô không liên tục</td><td>Giữ Ctrl và nhắp chuột</td></tr>
+<tr><td>Số dòng / số cột tối đa của một Sheet</td><td>1.048.576 / 16.384</td></tr>
+<tr><td>Về ô A1</td><td>Ctrl + Home</td></tr>
+<tr><td>Lên / xuống 1 trang màn hình</td><td>Page Up / Page Down</td></tr>
+<tr><td>Sang trái / phải 1 trang màn hình</td><td>Alt + Page Up / Alt + Page Down</td></tr>
+<tr><td>Chèn dòng / cột / Sheet</td><td>Home → Cells → Insert → Insert Sheet Rows / Columns / Sheet</td></tr>
+<tr><td>Xóa cột đã chọn</td><td>Home → Cells → Delete → Delete Sheet Columns</td></tr>
+<tr><td>Sắp xếp dữ liệu</td><td>Data → Sort &amp; Filter → Sort</td></tr>
+<tr><td>Thẻ Number trong Format Cells dùng để</td><td>Định dạng hiển thị (quy định kiểu số) của dữ liệu trong ô</td></tr>
+<tr><td>Tô màu nền / kẻ đường viền (thẻ trong Format Cells)</td><td>Fill / Border</td></tr>
+<tr><td>Biểu đồ Column / Bar / Line</td><td>So sánh theo chiều dọc / theo chiều ngang / nhấn mạnh thay đổi qua một giai đoạn</td></tr>
+<tr><td>Các câu chép công thức (A1, B3, D2…)</td><td>Xem bảng ví dụ ở mục "Ba loại địa chỉ"</td></tr>
+<tr><td>Ô A8 = 10/02/1900, A9 = A8*3</td><td>Câu a, b, c sai (10/02/1900 là số 41 → 123, Excel hiện dạng ngày 02/05/1900)</td></tr>
+<tr><td>Ô A5 = 18:00:00, A6 = A5*4</td><td>Tất cả sai (18:00 = 0,75 ngày → 3 ngày, hiện dạng giờ 0:00:00)</td></tr>
+</table>
