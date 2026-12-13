@@ -14,6 +14,24 @@ const { chromium } = require('playwright');
   await p.click('#go-tamg'); await p.waitForTimeout(2000);
   console.log(await p.innerText('#th-title'), '|', await p.innerText('#th-meta'), '| bài', await p.$$eval('.gtv-ch', a => a.length), '| nút:', await p.innerText('#th-close'));
   await p.screenshot({ path: '/tmp/sh/tamg-1.png' });
+  // bài tập bấm: làm hết quiz bài 1 (chọn đáp án đầu), gõ đáp án bài 5
+  const q1 = await p.$$('#gtv-tamg-bai-1 .tg-q');
+  for (const li of q1) { const b = await li.$('.tg-op'); await b.click(); }
+  console.log('điểm bài 1:', await p.innerText('#gtv-tamg-bai-1 .tg-score'));
+  const g = await p.$('#gtv-tamg-bai-5 .tg-gap input'); if (g) { await g.fill('my'); await g.press('Enter'); console.log('gõ "my":', await p.$eval('#gtv-tamg-bai-5 .tg-gap input', x => x.className)); }
+  console.log('tiến độ:', (await p.innerText('#tg-prog')).split('\n').slice(0, 3).join(' | '));
+  const vb = await p.$('#gtv-tamg-bai-5 .tg-vi'); if (vb) { await vb.click(); console.log('hiện nghĩa:', await p.$eval('#gtv-tamg-bai-5 .tg-dlg', x => x.classList.contains('vi-on'))); }
+  // bài kiểm tra Chặng 1: làm đúng hết → huy hiệu
+  await p.evaluate(() => document.querySelectorAll('#gtv-tamg-bai-20 .tg-test .tg-q').forEach(li => li.querySelectorAll('.tg-op')[+li.dataset.a].click()));
+  await p.waitForTimeout(300);
+  console.log('kiểm tra chặng 1:', await p.innerText('#gtv-tamg-bai-20 .tg-test .tg-score'));
+  console.log('huy hiệu:', (await p.innerText('#tg-prog')).split('\n').filter(x => /huy hiệu/i.test(x)).slice(0, 2).join(' | '));
+  await p.evaluate(() => document.querySelector('#gtv-tamg-bai-21').scrollIntoView()); await p.waitForTimeout(300);
+  await p.screenshot({ path: '/tmp/sh/tamg-5.png' });
+  await p.evaluate(() => document.querySelector('#gtv-tamg-bai-1 .tg-qz').scrollIntoView()); await p.waitForTimeout(300);
+  await p.screenshot({ path: '/tmp/sh/tamg-3.png' });
+  await p.evaluate(() => document.querySelector('#gtv-tamg-bai-5 .tg-dlg').scrollIntoView()); await p.waitForTimeout(300);
+  await p.screenshot({ path: '/tmp/sh/tamg-4.png' });
   await p.evaluate(() => document.getElementById('gtv-tamg-bai-2').scrollIntoView()); await p.waitForTimeout(400);
   await p.screenshot({ path: '/tmp/sh/tamg-2.png' });
   console.log('cuộn ngang trang:', await p.evaluate(() => document.documentElement.scrollWidth));

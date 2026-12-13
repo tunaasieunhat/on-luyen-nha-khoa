@@ -8,53 +8,12 @@ sys.path.insert(0, D)
 E = lambda s: html.escape(str(s), quote=False)
 AC = '#24529C'; BOOK = 'Tiếng Anh mất gốc → B2'
 
-G = 'Murphy, English Grammar in Use (2019); Swan, Practical English Usage (2016)'
-HIEU = 'Học tiếng Anh từ con số 0 – Phạm Trọng Hiếu'
-MP = 'Ngữ pháp tiếng Anh trọn đời – Vũ Thị Mai Phương'
-HL = 'Lấp lỗ hổng tiếng Anh – Hồng Lê'
-VS = 'Định dạng đề VSTEP.3-5 (QĐ 729/QĐ-BGDĐT, 2015; ĐHNN – ĐHQGHN)'
-LESSONS = [
-    (1, 'Lộ trình từ mất gốc đến B2 VSTEP', 'Lo-trinh-tu-mat-goc-den-B2', f'{VS}; TT 01/2014/TT-BGDĐT (Khung 6 bậc); Lộ trình tự học lại tiếng Anh – Wiser English.'),
-    (2, 'Phát âm 1: Bảng phiên âm IPA và nguyên âm', 'Phat-am-1-IPA-nguyen-am', f'Roach, English Phonetics and Phonology (2009); Cambridge Dictionary; {HL}.'),
-    (3, 'Phát âm 2: Phụ âm, âm cuối, đuôi -s/-es và -ed', 'Phat-am-2-phu-am-am-cuoi', f'Roach (2009); Hancock, English Pronunciation in Use (2012); {HL}.'),
-    (4, 'Phát âm 3: Trọng âm, nối âm và ngữ điệu', 'Phat-am-3-trong-am-noi-am', f'Roach (2009); Hancock (2012); {MP}.'),
-    (5, 'Từ loại và cấu trúc câu cơ bản', 'Tu-loai-va-cau-truc-cau', f'{G}; {HIEU}.'),
-    (6, 'Danh từ: đếm được, không đếm được, số nhiều và sở hữu cách', 'Danh-tu', f'{G}; {HIEU} (Bài 1).'),
-    (7, 'Đại từ, tính từ sở hữu và đại từ phản thân', 'Dai-tu', f'{G}; {HIEU} (Bài 1).'),
-    (8, 'Mạo từ và lượng từ', 'Mao-tu-va-luong-tu', f'{G}; {HIEU} (Bài 2); {MP}.'),
-    (9, 'Động từ to be và cấu trúc There is / There are', 'To-be-va-There-is', f'{G}; {HIEU}.'),
-    (10, 'Thì hiện tại đơn', 'Hien-tai-don', f'{G}; {HIEU} (Bài 7); {MP}.'),
-    (11, 'Thì hiện tại tiếp diễn', 'Hien-tai-tiep-dien', f'{G}; {HIEU} (Bài 7); {MP}.'),
-    (12, 'Thì quá khứ đơn và động từ bất quy tắc', 'Qua-khu-don', f'{G}; {HIEU}; {MP}.'),
-    (13, 'Quá khứ tiếp diễn và used to', 'Qua-khu-tiep-dien-used-to', f'{G}; {MP}.'),
-    (14, 'Thì hiện tại hoàn thành', 'Hien-tai-hoan-thanh', f'{G}; {MP}.'),
-    (15, 'Quá khứ hoàn thành và phối hợp các thì quá khứ', 'Qua-khu-hoan-thanh', f'{G}; {MP}.'),
-    (16, 'Diễn tả tương lai', 'Dien-ta-tuong-lai', f'{G}; {MP}.'),
-    (17, 'Tổng ôn các thì và hòa hợp chủ ngữ – động từ', 'Tong-on-cac-thi', f'{G}; {HIEU} (Bài 31); {MP}.'),
-    (18, 'Động từ khuyết thiếu', 'Dong-tu-khuyet-thieu', f'{G}; {MP}.'),
-    (19, 'Tính từ, trạng từ và so sánh', 'Tinh-tu-trang-tu-so-sanh', f'{G}; {MP}.'),
-    (20, 'Giới từ', 'Gioi-tu', f'{G}; {MP}; Cambridge Dictionary.'),
-    (21, 'Danh động từ (V-ing) và động từ nguyên mẫu (to V)', 'V-ing-va-to-V', f'{G}; {MP}.'),
-    (22, 'Câu bị động', 'Cau-bi-dong', f'{G}; {MP}.'),
-    (23, 'Câu điều kiện và câu ước', 'Cau-dieu-kien-cau-uoc', f'{G}; {MP}.'),
-    (24, 'Mệnh đề quan hệ', 'Menh-de-quan-he', f'{G}; {MP}.'),
-    (25, 'Câu tường thuật (câu gián tiếp)', 'Cau-tuong-thuat', f'{G}; {MP}.'),
-    (26, 'Liên từ, mệnh đề trạng ngữ và từ nối', 'Lien-tu-tu-noi', f'{G}; {MP}.'),
-    (27, 'Câu hỏi, câu hỏi đuôi và đảo ngữ cơ bản', 'Cau-hoi-dao-ngu', f'{G}; {MP}.'),
-    (28, 'Cấu tạo từ: tiền tố, hậu tố và họ từ', 'Cau-tao-tu', f'McCarthy & O’Dell, English Vocabulary in Use (2017); {MP}.'),
-    (29, 'Từ vựng chủ đề 1: Bản thân, gia đình, nhà cửa, sở thích', 'Tu-vung-ban-than-gia-dinh', 'Oxford 3000/5000 (2019); McCarthy & O’Dell (2017); 3000 từ vựng tiếng Anh thông dụng.'),
-    (30, 'Từ vựng chủ đề 2: Học tập, công việc, công nghệ', 'Tu-vung-hoc-tap-cong-viec', 'Oxford 3000/5000 (2019); McCarthy & O’Dell (2017); 3000 từ vựng tiếng Anh thông dụng.'),
-    (31, 'Từ vựng chủ đề 3: Sức khỏe, môi trường, du lịch, xã hội', 'Tu-vung-suc-khoe-moi-truong', 'Oxford 3000/5000 (2019); McCarthy & O’Dell (2017); 3000 từ vựng tiếng Anh thông dụng.'),
-    (32, 'Collocation và cụm động từ thông dụng', 'Collocation-cum-dong-tu', f'McCarthy & O’Dell, English Collocations in Use (2017); Oxford Collocations Dictionary (2009); {MP}.'),
-    (33, 'Luyện nghe 1: Nghe thông báo, hướng dẫn ngắn', 'Luyen-nghe-1', f'{VS}; Đề thi mẫu VSTEP – Trung tâm Khảo thí ĐHNN – ĐHQGHN.'),
-    (34, 'Luyện nghe 2: Hội thoại dài và bài giảng', 'Luyen-nghe-2', f'{VS}; Đề thi mẫu VSTEP – Trung tâm Khảo thí ĐHNN – ĐHQGHN.'),
-    (35, 'Luyện đọc 1: Đọc lướt, đọc tìm chi tiết, đoán nghĩa từ', 'Luyen-doc-1', f'{VS}; Đề thi mẫu VSTEP – ĐHNN – ĐHQGHN.'),
-    (36, 'Luyện đọc 2: Ý chính, suy luận, thái độ, quy chiếu', 'Luyen-doc-2', f'{VS}; Đề thi mẫu VSTEP – ĐHNN – ĐHQGHN.'),
-    (37, 'Viết 1: Viết thư, email (Task 1)', 'Viet-1-thu-email', f'{VS}; Tiêu chí chấm Viết VSTEP.'),
-    (38, 'Viết 2: Viết bài luận (Task 2)', 'Viet-2-bai-luan', f'{VS}; Tiêu chí chấm Viết VSTEP.'),
-    (39, 'Nói: Ba phần thi Speaking', 'Noi-ba-phan-thi', f'{VS}; Tiêu chí chấm Nói VSTEP.'),
-    (40, 'Đề luyện tổng hợp và kế hoạch ôn thi 8 tuần', 'De-luyen-tong-hop', f'{VS}; tổng hợp các bài 1–39.'),
-]
+from lessons import LESSONS as L80, STAGES
+from render import render, av_css
+ONLY = [int(x) for x in os.environ.get('ONLY', '').split(',') if x]
+LESSONS = [(n, t, slug, src) for n, st, t, slug, src in L80 if (not ONLY or n in ONLY) and os.path.exists(f'{D}/bai/{n}.html')]
+STG = {n: st for n, st, *_ in L80}
+
 REFS = [
     'Bộ Giáo dục và Đào tạo. Thông tư 01/2014/TT-BGDĐT ban hành Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam.',
     'Bộ Giáo dục và Đào tạo. Quyết định 729/QĐ-BGDĐT (11/3/2015) ban hành định dạng đề thi đánh giá năng lực sử dụng tiếng Anh từ bậc 3 đến bậc 5 (VSTEP.3-5).',
@@ -91,7 +50,17 @@ sub,sup{line-height:0}
 .tocp h2{font-size:22pt;color:AC;margin:0 0 4px;text-align:left}.tocp .sj{font-size:13pt;margin:0 0 12px;color:#444}
 .tocp table{font-size:11.5pt}.tocp td.n{white-space:nowrap;font-weight:700}.tocp td.pg{text-align:right;white-space:nowrap}.tocp td.s{font-size:10.5pt;color:#333}
 .tocp h3{margin-top:18px}.tocp ol{font-size:11.5pt}.tocp .note{font-size:10.5pt;font-style:italic;color:#444;margin-top:10px}
-'''.replace('AC', AC)
+.tocp tr.stg td{background:#E8EEF8;font-weight:700;color:AC;font-size:11.5pt}
+.tg-stage{border:1.5px solid AC;border-radius:8px;padding:8px 12px;margin:0 0 12px;background:#EEF3FB}.tg-stage b{display:block;font-size:14pt;color:AC}.tg-stage span{font-size:11pt;color:#333}
+.dlg{border:1px solid #C9D4E6;border-radius:6px;background:#F5F8FD;padding:6px 12px;margin:8px 0;break-inside:avoid}.dlg .dt{font-weight:700;color:AC;margin:0 0 4px;font-size:11.5pt}
+.dlg .ln{margin:2px 0}.dlg .vi{font-size:10.5pt;color:#555;font-style:italic}.dlg .nar{font-style:italic;color:#444;font-size:11pt}
+.dlg.lst{background:#F7F7F5;border-color:#CFCFCF}
+.qz{border-top:1.5px dashed #9DB0D0;margin:12px 0 6px;padding-top:4px}.qz .qt{font-weight:700;color:AC;font-size:13pt;margin:4px 0}.qz .qi{font-style:italic;margin:2px 0}
+.qz li{margin:3px 0;break-inside:avoid}.ops{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:11.5pt}.qz.test{border-top-style:solid}
+ol.ans{font-size:11pt;columns:2;column-gap:24px}ol.ans li{break-inside:avoid}
+.tg-fig{margin:8px auto;text-align:center;break-inside:avoid}.tg-fig svg{max-width:100%;height:auto;max-height:70mm}.tg-fig figcaption{font-size:10.5pt;font-style:italic;color:#444;margin-top:2px}
+.tg-stage svg{display:block;width:100%;height:auto;max-height:52mm;margin:0 0 6px;border-radius:6px}
+'''.replace('AC', AC) + av_css('.dlg')
 page = lambda body, title='': f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{E(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
 
 
@@ -103,7 +72,7 @@ def run(jobs, name):
 from pypdf import PdfReader, PdfWriter
 jobs = []
 for n, t, slug, src in LESSONS:
-    body = open(f'{D}/bai/{n}.html', encoding='utf8').read().replace('<table>\n<tr><th style="width:8%">TT', '<table class="bk">\n<tr><th style="width:8%">TT')
+    body = render(n, 'pdf')[0]
     h = f'{OUT}/bai{n}.html'; open(h, 'w', encoding='utf8').write(page(f'<p class="no">Bài {n}</p><h1>{E(t)}</h1>{body}', t))
     jobs.append({'html': h, 'pdf': f'{OUT}/TAMG-Bai-{n:02d}-{slug}.pdf', 'footer': E(f'{BOOK} · Bài {n}. {t}')})
 run(jobs, 'jobs')
@@ -113,12 +82,16 @@ npg = {n: len(PdfReader(j['pdf']).pages) for (n, *_), j in zip(LESSONS, jobs)}
 def toc(start):
     pg = {}; s = start
     for n, *_ in LESSONS: pg[n] = s; s += npg[n]
-    rows = ''.join(f'<tr><td class="n">Bài {n}</td><td>{E(t)}</td><td class="s">{E(src)}</td><td class="pg">{pg[n]}</td></tr>' for n, t, _, src in LESSONS)
+    rows = ''; last = 0
+    for n, t, _, src in LESSONS:
+        if STG[n] != last:
+            last = STG[n]; a, b, c = STAGES[last]; rows += f'<tr class="stg"><td colspan="4">{E(a)} · {E(b)} – {E(c)}</td></tr>'
+        rows += f'<tr><td class="n">Bài {n}</td><td>{E(t)}</td><td class="s">{E(src)}</td><td class="pg">{pg[n]}</td></tr>'
     refs = ''.join(f'<li>{E(x)}</li>' for x in REFS)
     body = (f'<div class="tocp"><h2>Mục lục</h2><p class="sj">Giáo trình {E(BOOK)}</p>'
             f'<table><thead><tr><th>Bài</th><th>Tên bài</th><th>Nguồn tài liệu biên soạn</th><th style="text-align:right">Trang</th></tr></thead><tbody>{rows}</tbody></table>'
             f'<h3>Tài liệu dùng để biên soạn</h3><ol>{refs}</ol>'
-            '<p class="note">Giáo trình biên soạn lại, mang tính tham khảo, dành cho người học lại tiếng Anh từ đầu với mục tiêu đạt bậc 4 (B2) theo định dạng VSTEP. Đi theo thứ tự: phát âm → ngữ pháp nền → từ vựng theo chủ đề → 4 kỹ năng thi. Mỗi bài có giải thích bằng tiếng Việt, ví dụ song ngữ, lỗi hay gặp, mẹo làm bài VSTEP, bài tập và đáp án. Định dạng đề thi có thể được đơn vị tổ chức điều chỉnh; luôn xem thông báo mới nhất của nơi dự thi.')
+            '<p class="note">Giáo trình biên soạn lại, mang tính tham khảo, dành cho người học lại tiếng Anh từ đầu với mục tiêu đạt bậc 4 (B2) theo định dạng VSTEP. Đi qua 4 chặng: Lấy gốc → A1–A2 → B1 → B2, theo câu chuyện của Minh, Emma và Linh. Mỗi bài có hội thoại song ngữ, giải thích bằng tiếng Việt, lỗi hay gặp, bài luyện tập và đáp án; cuối mỗi chặng có bài kiểm tra (đạt từ 70% là qua chặng). Hội thoại, từ vựng, bài tập và kiểm tra được biên soạn mới. Định dạng đề thi có thể được đơn vị tổ chức điều chỉnh; luôn xem thông báo mới nhất của nơi dự thi.')
     return page(body, 'Mục lục'), pg, s
 
 
