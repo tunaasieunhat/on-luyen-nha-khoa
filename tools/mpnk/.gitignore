@@ -1,0 +1,5 @@
+out/*
+!out/cover.png
+!out/cover-1x.png
+__pycache__/
+*.ttf
