@@ -9,7 +9,7 @@ from pypdf import PdfReader, PdfWriter
 from PIL import Image
 D=os.path.dirname(os.path.abspath(__file__)); OUT=D+'/out'; os.makedirs(OUT,exist_ok=True)
 PW='/home/claude/work261'; PRINT=os.path.abspath(D+'/../daitu/print.js')
-FIG=os.environ.get('PTTH_FIG','/home/claude/ptth/crops')
+FIG=os.environ.get('PTTH_FIG','/home/claude/ptth/crops_final')
 E=lambda s: html.escape(str(s),quote=False); BOOK='Phẫu thuật thực hành Răng Hàm Mặt'
 from meta import LESSONS
 FONT=''.join("@font-face{font-family:'Times New Roman';src:local('Times New Roman'),url('file:///usr/share/fonts/truetype/liberation/LiberationSerif-%s.ttf');font-weight:%s;font-style:%s}"%(f,w,s)

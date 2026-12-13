@@ -10,7 +10,7 @@ D = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(D + '/../..'
 spec = importlib.util.spec_from_file_location('gtx', T + '/gt-extra/patch.py'); gtx = importlib.util.module_from_spec(spec); spec.loader.exec_module(gtx)
 spec2 = importlib.util.spec_from_file_location('thb', D + '/meta.py'); thb = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(thb)
 SUBJ = 'Phẫu thuật thực hành RHM'
-B = dict(id='ptth', subj=SUBJ, after='Mô Phỏng Nha Khoa', pre='PTTH', pdf='GiaoTrinh-Phau-thuat-thuc-hanh-RHM.pdf', note='giáo trình', figsrc='/home/claude/ptth/crops/')
+B = dict(id='ptth', subj=SUBJ, after='Mô Phỏng Nha Khoa', pre='PTTH', pdf='GiaoTrinh-Phau-thuat-thuc-hanh-RHM.pdf', note='giáo trình', figsrc=os.environ.get('PTTH_FIG','/home/claude/ptth/crops_final')+'/')
 CN_OLD = '"Mô Phỏng Nha Khoa"];'; CN_NEW = '"Mô Phỏng Nha Khoa", "' + SUBJ + '"];'
 SRC_OLD = "'Mô Phỏng Nha Khoa']"; SRC_NEW = "'Mô Phỏng Nha Khoa', '" + SUBJ + "']"
 
