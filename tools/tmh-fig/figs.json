@@ -1281,11 +1281,11 @@
 "b": 6,
 "n": 6,
 "sec": 6,
-"cap": "Gãy sụn giáp: CT (A), nội soi (B) và CT dựng hình 3D (C)",
+"cap": "Gãy sụn giáp do bị siết cổ: CT (A), nội soi ảo (B; E: nắp thanh môn, H: hạ họng, aef: nếp phễu – nắp, vc: dây thanh, *: khối máu tụ) và CT dựng hình 3D (C; mũi tên: đường gãy sừng trên sụn giáp)",
 "img": "f71.webp",
 "size": [
 1000,
-442
+330
 ],
 "src": "11-p22",
 "box": [
@@ -1353,11 +1353,11 @@
 "b": 6,
 "n": 10,
 "sec": 9,
-"cap": "Di chứng sau chấn thương: biến dạng sụn giáp, hẹp đường thở",
+"cap": "Di chứng 5 năm sau chấn thương thanh quản: biến dạng sụn giáp (A, B – mũi tên), CT dựng hình 3D (C) và nội soi ảo cho thấy hẹp đường thở bên trái và hạ thanh môn (D)",
 "img": "f75.webp",
 "size": [
 1000,
-677
+574
 ],
 "src": "11-p41",
 "box": [
