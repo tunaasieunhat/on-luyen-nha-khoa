@@ -32,7 +32,7 @@ sub,sup{line-height:0}
 .vw-src{font-size:10.5pt;font-style:italic;color:#444;margin:2px 0 6px}
 .tocp h2{font-size:22pt;color:AC;margin:0 0 4px;text-align:left}.tocp .sj{font-size:13pt;margin:0 0 12px;color:#444}
 .tocp table{font-size:11.5pt}.tocp td.n{white-space:nowrap;font-weight:700}.tocp td.pg{text-align:right;white-space:nowrap}.tocp td.s{font-size:10.5pt;color:#333}
-.th-fig{margin:10px auto 12px;text-align:center;break-inside:avoid}.th-fig svg{max-width:100%;height:auto}.th-fig figcaption{font-size:10.5pt;font-style:italic;color:#333;margin-top:4px;text-align:center}
+.th-fig{margin:10px auto 12px;text-align:center;break-inside:avoid}.th-fig img{max-width:100%;max-height:92mm;border:1px solid #CFCFCF;border-radius:3px}.th-fig .src{font-size:9pt;font-style:normal;color:#666}.row2{display:flex;gap:10px;align-items:flex-start;break-inside:avoid}.row2 figure{flex:1;min-width:0;margin:6px 0}.th-fig svg{max-width:100%;height:auto}.th-fig figcaption{font-size:10.5pt;font-style:italic;color:#333;margin-top:4px;text-align:center}
 .tocp h3{margin-top:18px}.gl{font-size:10.5pt}.gl td,.gl th{padding:1.5px 6px}.gl td:first-child{width:50%}.tocp ol{font-size:11.5pt}.tocp .note{font-size:10.5pt;font-style:italic;color:#444;margin-top:10px}
 '''.replace('AC', AC)
 page = lambda body, title='': f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{E(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
@@ -62,7 +62,7 @@ def toc(start):
             f'<table><thead><tr><th>Bài</th><th>Tên bài</th><th>Nguồn tài liệu biên soạn</th><th style="text-align:right">Trang</th></tr></thead><tbody>{rows}</tbody></table>'
             f'<h3>Tài liệu dùng để biên soạn</h3><ol>{refs}</ol>'
             '<p class="note">Giáo trình biên soạn để ôn tập, mang tính tham khảo. Phân bài theo khung 12 bài của tài liệu học tập mô phỏng khám bệnh vùng miệng (TP. Hồ Chí Minh, 2023); nội dung tổng hợp từ các tài liệu tham khảo của tài liệu này '
-            'và các hướng dẫn chính thống (WHO, FGDP(UK), SDCEP, ISO, AAE, AAP/EFP). Hình minh họa là sơ đồ tự vẽ. Các giá trị bình thường mang tính tham khảo; khi thực hành phải theo hướng dẫn của cơ sở đào tạo và điều trị.</p></div>')
+            'và các hướng dẫn chính thống (WHO, FGDP(UK), SDCEP, ISO, AAE, AAP/EFP). Hình minh họa gồm sơ đồ tự vẽ và ảnh thật từ nguồn không giữ bản quyền hoặc giấy phép mở (NIDCR/NIH – Detecting Oral Cancer, ảnh khám của J. Konzelman, ảnh tổn thương của J.J. Pindborg; Wikimedia Commons – CC BY, CC BY-SA), ghi nguồn dưới từng ảnh. Các giá trị bình thường mang tính tham khảo; khi thực hành phải theo hướng dẫn của cơ sở đào tạo và điều trị.</p></div>')
     return page(body, 'Mục lục'), pg, s
 
 

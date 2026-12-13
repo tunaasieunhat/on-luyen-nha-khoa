@@ -13,15 +13,15 @@ sys.path.insert(0, D)
 from refs import LESSONS
 
 SUBJ = 'Mô Phỏng Nha Khoa'
-B = dict(id='mpnk', subj=SUBJ, after='Sinh học miệng', pre='MPNK', pdf='GiaoTrinh-Mo-phong-nha-khoa.pdf', note='giáo trình')
+B = dict(id='mpnk', subj=SUBJ, after='Sinh học miệng', pre='MPNK', pdf='GiaoTrinh-Mo-phong-nha-khoa.pdf', note='giáo trình', figsrc=D + '/photo/')
 CN_OLD = '"Sinh học miệng"];'; CN_NEW = '"Sinh học miệng", "' + SUBJ + '"];'
 SRC_OLD = "'Sinh học miệng']"; SRC_NEW = "'Sinh học miệng', '" + SUBJ + "']"
 
 
 def build(b):
-    out = D + '/out'; lessons = {}; subj = []; files = []
+    out = D + '/out'; lessons = {}; subj = []; files = []; figs = {}
     for n, t, slug, srcline in LESSONS:
-        lid = f'{b["id"]}-bai-{n}'; body = open(f'{D}/bai/{n}.html', encoding='utf8').read()
+        lid = f'{b["id"]}-bai-{n}'; body = gtx.conv_figs(b, open(f'{D}/bai/{n}.html', encoding='utf8').read(), figs)  # ảnh thật -> slides/mpnk/fig/*.webp
         toc = []; k = [0]
         def h3(m):
             k[0] += 1; hid = f'th-{lid}-{k[0]}'
@@ -41,7 +41,7 @@ def build(b):
     book = {'name': b['subj'], 'prefix': f'{b["id"]}-bai-', 'file': b['pdf'], 'pdf': 'pdf/' + b['pdf'], 'pages': total, 'lessons': pmap,
             'nfig': sum(e['html'].count('<figure') for e in lessons.values()), 'size': os.path.getsize(bp),
             'cover': 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode(), 'cw': 600, 'ch': 850, 'unit': 'bài'}
-    return lessons, subj, book, files + [b['pdf']], {}
+    return lessons, subj, book, files + [b['pdf']], figs
 
 
 if __name__ == '__main__':
@@ -53,10 +53,13 @@ if __name__ == '__main__':
         gtx.patch_file(p, [(B, r)], mode == 'patch')
         if mode == 'patch':
             s = open(p, encoding='utf8').read()
-            if CN_NEW not in s:
+            if CN_NEW.rstrip("];") not in s:
                 assert s.count(CN_OLD) == 1, f; s = s.replace(CN_OLD, CN_NEW); open(p, 'w', encoding='utf8').write(s)
     if mode == 'patch':
         shutil.copyfile(f'{D}/out/{B["pdf"]}', f'{R}/pdf/{B["pdf"]}')
+        for rel, im in r[4].items():
+            os.makedirs(os.path.dirname(f'{R}/{rel}'), exist_ok=True); im.save(f'{R}/{rel}', 'WEBP', quality=60, method=6)
+        print('đã lưu', len(r[4]), 'ảnh thật')
         src = open(f'{T}/subjtab/patch.py', encoding='utf8').read()
         if SUBJ not in src: open(f'{T}/subjtab/patch.py', 'w', encoding='utf8').write(src.replace(SRC_OLD, SRC_NEW, 1))
         print('đã chép PDF, thêm môn vào tab Chuyên ngành')
