@@ -53,10 +53,10 @@ def render(key,spec,out):
         for it in spec['L']:
             x0,y0,x1,y1=it[:4]
             if spec.get('snap',True): x0,y0,x1,y1=snap(R+key,(x0,y0,x1,y1))
-            x0,y0,x1,y1=[int(v) for v in (x0-3,y0-3,x1+3,y1+3)]
-            r=g[y0:y1,x0:x1]; th=np.median(r)-45
-            M[y0:y1,x0:x1]=(r<th).astype(np.uint8)*255
-        M=cv2.dilate(M,np.ones((5,5),np.uint8),iterations=2)
+            x0,y0,x1,y1=[max(0,int(v)) for v in (x0-3,y0-3,x1+3,y1+3)]
+            r=g[y0:y1,x0:x1].astype(int); md=np.median(r)
+            M[y0:y1,x0:x1]=(abs(r-md)>45).astype(np.uint8)*255
+        M=cv2.dilate(M,np.ones((3,3) if spec.get('dil') else (5,5),np.uint8),iterations=spec.get('dil',2))
         a=cv2.inpaint(a,M,7,cv2.INPAINT_TELEA)
         im=Image.fromarray(cv2.cvtColor(a,cv2.COLOR_BGR2RGB))
     d=ImageDraw.Draw(im)
@@ -71,6 +71,13 @@ def render(key,spec,out):
         if len(it)>8 and it[8]: col=tuple(it[8])
         X0,X1={'l':(x0,x1+ex),'r':(x0-ex,x1)}.get(al,(x0-ex,x1+ex))
         if not t.strip(): continue
+        if len(it)>9 and it[9]:
+            f=ImageFont.truetype(FONT,sz or spec.get('fs') or 16); ls=t.split('\n')
+            tw=int(max(d.textlength(l,font=f) for l in ls))+4; th=int(f.size*1.2*len(ls))+4
+            lay=Image.new('RGBA',(tw,th),(0,0,0,0)); dl=ImageDraw.Draw(lay)
+            for i,l in enumerate(ls): dl.text(((tw-dl.textlength(l,font=f))/2,2+i*f.size*1.2),l,font=f,fill=col+(255,))
+            lay=lay.rotate(it[9],expand=True,resample=Image.BICUBIC)
+            im.paste(lay,(int((x0+x1)/2-lay.width/2),int((y0+y1)/2-lay.height/2)),lay); continue
         f,lines,s=fit(d,t,X1-X0,y1-y0,sz or spec.get('fs') or max(10,int((y1-y0)/ (1 if (y1-y0)<34 else 2) *0.85)))
         if ex and not IP and spec.get('paintex',True): d.rectangle([X0-2,y0-2,X1+2,y1+2],fill=c)
         tot=s*1.18*len(lines); y=(y0+y1)/2-tot/2

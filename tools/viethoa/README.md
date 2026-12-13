@@ -5,3 +5,5 @@
 - `pt.py`: spec từng hình PTTH – nhãn `[x0,y0,x1,y1,'chữ',căn,cỡ,nới,màu]`, khoá `fs`, `crop`, `snap`, `paintex`, `inpaint` (xoá chữ bằng inpaint OpenCV, hợp với ảnh chụp/nền loang).
 - `python3 run.py pt /home/claude/ptth/crops/ /home/claude/ptth/crops_vi [hình...]` → ảnh Việt hoá.
 - PTTH: `crops_final` = `crops` + đè `crops_vi`; `tools/ptth/build.py` và `patch.py` đọc `PTTH_FIG` (mặc định `/home/claude/ptth/crops_final`).
+- Cắn khớp học: `ck.py` (46 hình). Ảnh gốc = `tools/ckh/fig/*.webp` đổi sang jpg ở `/home/claude/ckh/src`, phóng to ×2/×3 nếu nhỏ ở `/home/claude/ckh/up` (toạ độ trong ck.py theo ảnh phóng to) → `python3 run.py ck /home/claude/ckh/up/ /home/claude/ckh/vi` → ghi đè `tools/ckh/fig/*.webp` (giữ kích thước hiển thị cũ trong figs.json) → `md2html.py` → `patch.py patch` → `daitu/gt.py html ckh-gt` + `print.js` + `gt.py book ckh-gt` → `patch.py patch`.
+- Nhãn có thể xoay: phần tử thứ 10 = góc (độ).
