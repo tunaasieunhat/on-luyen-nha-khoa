@@ -1,7 +1,5 @@
-Ôn Luyện Nha Khoa – Version 2.9.5.
+Ôn Luyện Nha Khoa – Version 2.9.6.
 
-- Giáo trình mới: Phẫu thuật thực hành Răng Hàm Mặt (tab Chuyên ngành) – 6 bài, gần 200 hình từ bài giảng.
-- Giáo trình mới: Dược lý (tab Chuyên ngành khác) – 40 bài, có 4 bài ứng dụng Răng Hàm Mặt: thuốc tê, kê đơn, người bệnh đặc biệt, cấp cứu tại phòng nha.
-- Giáo trình mới: Ôn thi chứng chỉ Tin học cơ bản – 26 bài lý thuyết và giải đề thực hành, hình chụp thật.
-- Mô Phỏng Nha Khoa thêm 55 ảnh khám thực tế (nguồn mở).
-- Viết lại Nhi khoa thực hành, Tai Mũi Họng thực hành; thêm slide cho 6 giáo trình thực hành.
+- Việt hoá 135 hình minh hoạ giáo trình còn chữ tiếng Anh (viết lại tiếng Việt ngay trên hình).
+- Phẫu thuật thực hành RHM 49 hình, Cắn khớp học 46 hình, Tai Mũi Họng 28 hình, Da Liễu 4, Sinh học miệng 4, Vật liệu nha khoa 3, Giải phẫu răng 1.
+- Bỏ chú thích "Figure…" tiếng Anh trong hình.

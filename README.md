@@ -1,6 +1,6 @@
 # Ôn Luyện Nha Khoa
 
-Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc giáo trình ngay trong app, xem slide bài giảng. **Version 2.9.5** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
+Ứng dụng ôn thi Răng Hàm Mặt dạng trò chơi phòng khám: làm trắc nghiệm, đọc giáo trình ngay trong app, xem slide bài giảng. **Version 2.9.6** là phiên bản mới nhất; các môn học sẽ được liên tục thêm vào.
 
 | | Link |
 | --- | --- |
@@ -26,6 +26,7 @@ Phát hiện lỗi, sai đáp án hay câu hỏi có vấn đề: liên hệ tun
 - **Ôn tập lý thuyết:** 78 bài, bài nào cũng tải về được dạng PDF. Môn Mắt (bản 2.1.1) được biên soạn lại theo lối giảng giải, kèm 30 hình minh hoạ từ bài giảng (nhãn tiếng Việt, chạm để phóng to); môn Nhi khoa (bản 2.1.2) cũng được biên soạn lại, có ví dụ tính toán và phần liên hệ Răng Hàm Mặt. Từ bản 2.3, Mắt và Nhi khoa có thêm **giáo trình trọn bộ**: 1 file PDF gồm bìa, mục lục có số trang (bấm để nhảy trang) và toàn bộ các bài. Bản 2.4 biên soạn lại 15 Unit Anh văn chuyên ngành 2 (phiên âm, cấu tạo từ, ví dụ, từ dễ nhầm, đọc hiểu tình huống) và thêm giáo trình trọn bộ cho môn này. Bản 2.5.7 biên soạn lại môn **Vật liệu nha khoa** theo giáo trình *Vật liệu nha khoa ứng dụng* (21 bài, thêm Bài 12–21, có hình minh hoạ) kèm giáo trình trọn bộ 216 trang. Bản 2.7.0 thêm môn **Da Liễu** (11 bài, 77 hình, giáo trình trọn bộ 91 trang).
 - **Tự soạn câu hỏi.** Flashcard đang **tạm khóa** để làm lại (từ bản 2.7.0); 173 thẻ AVCN3 đã soạn sẵn trong dữ liệu.
 - **Bản 2.9.0 – đại tu toàn bộ (1/12/2026):** mở Ôn Luyện OSCE (1.600 trạm: BHM2 100 trạm/bài có hình sang thương, TMH 50 trạm/bài; bệnh học, sang thương, toa thuốc; Luyện tập/Thi trạm 60 giây); môn mới Bệnh học miệng – Hàm mặt 2 (13 bài); 6.880 câu hỏi chia Hiểu – Vận dụng – Vận dụng cao 50/30/20, đề thi cùng tỉ lệ; giáo trình thống nhất; flashcard mở lại (1.578 thẻ, lọc theo bài); slide cho 53 bài. Nguồn dựng ở `tools/daitu/`.
+- **Bản 2.9.6 (13/12/2026):** Việt hoá 135 hình minh hoạ còn chữ tiếng Anh trong 7 giáo trình (PTTH 49, Cắn khớp học 46, TMH 28, Da Liễu 4, Sinh học miệng 4, VLNK 3, Giải phẫu răng 1) – script `tools/viethoa/`.
 - **Bản 2.9.5 (13/12/2026):** giáo trình **Phẫu thuật thực hành RHM** (6 bài, `tools/ptth/`), **Dược lý** (40 bài, `tools/dly/`), **Tin học cơ bản** (26 bài, `tools/thcb/`); Mô Phỏng Nha Khoa thêm 55 ảnh thật nguồn mở (`tools/mpnk/photos.py`); viết lại Nhi/TMH thực hành, slide cho 6 giáo trình thực hành.
 - **Bản 2.9.4 (7/12/2026):** giáo trình **Mô Phỏng Nha Khoa** (13 bài, tab Chuyên ngành; Bài 13 vẽ và ghi sơ đồ răng) – `tools/mpnk/` (`figs.py` → `assemble.py` → `build.py` → `patch.py patch`), kiểm thử `tools/tests/tmpnk.js`.
 - **Bản 2.9.3 (7/12/2026):** mục lý thuyết thành **Giáo trình** đọc trọn bộ trong app, bỏ bài rời và 160 PDF từng bài (`tools/gtview/patch.py`); tab **Chuyên ngành / Chuyên ngành khác** + ô tìm môn (`tools/subjtab/patch.py`); bìa 8 giáo trình thêm bé răng (`tools/cover-mascot/`). Kiểm thử `tools/tests/tgtv.js`, `tsjt.js`.
