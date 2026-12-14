@@ -1,0 +1,46 @@
+.th-body .tg-stage{margin:.2em 0 1em;padding:.8em 1em;border-radius:16px;background:linear-gradient(135deg,#24529C,#3B74C9);color:#fff}
+.th-body .tg-stage b{display:block;font-size:1.15rem}.th-body .tg-stage span{font-size:.9rem;opacity:.92}
+.th-body .tg-dlg,.th-body .tg-lst{margin:.9em 0;padding:.7em .9em;border-radius:16px;background:#EEF3FB;border:1.5px solid #C9D6EE}
+.th-body .tg-lst{background:#F4F1FA;border-color:#D8CFEA}
+.th-body .tg-dlg .dt,.th-body .tg-lst .dt{margin:0 0 .4em;font-weight:800;color:#24529C}
+.th-body .tg-btns{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 .5em}
+.th-body .tg-dlg .ln,.th-body .tg-lst .ln{margin:.3em 0;padding:.35em .6em;border-radius:12px;background:#fff}
+.th-body .tg-dlg .vi{display:none;font-size:.88em;color:#5A6475;font-style:italic}
+.th-body .tg-dlg.vi-on .vi{display:inline}
+.th-body .tg-dlg .ln.on,.th-body .tg-lst .ln.on{outline:2px solid #3B74C9}
+.th-body .tg-dlg .nar,.th-body .tg-lst .nar{font-style:italic;color:#5A6475;margin:.3em 0}
+.th-body .tg-lst details summary{cursor:pointer;font-weight:700;color:#5B4A8A;margin:.3em 0}
+.th-body .tg-qz{margin:1em 0;padding:.8em .9em;border-radius:16px;background:#FFFBEF;border:1.5px solid #EED9A0}
+.th-body .tg-qz.tg-test{background:#F1F8F2;border-color:#A9D3B1}
+.th-body .tg-qz .qt{margin:0 0 .4em;font-weight:800;color:#7A5A00}.th-body .tg-qz.tg-test .qt{color:#1F6B37}
+.th-body .tg-qz .qt .tg-done{margin-left:.4em;font-size:.8em;font-weight:700;color:#1F6B37;background:#DFF2E3;border-radius:99px;padding:.1em .6em}
+.th-body .tg-qz .qi{font-style:italic;margin:.2em 0 .4em}
+.th-body .tg-qz ol{padding-left:1.4em;margin:.3em 0}
+.th-body .tg-q{margin:.55em 0}
+.th-body .tg-ops{display:flex;flex-wrap:wrap;gap:6px;margin-top:.35em}
+.th-body .tg-op{font:inherit;font-size:.95em;padding:.4em .8em;border-radius:12px;border:1.5px solid #CBD3E1;background:#fff;color:inherit;cursor:pointer;text-align:left}
+.th-body .tg-op:hover{border-color:#3B74C9}
+.th-body .tg-q.done .tg-op{cursor:default}
+.th-body .tg-op.ok{background:#DFF2E3;border-color:#2E8B57;font-weight:700}
+.th-body .tg-op.bad{background:#FBE3E0;border-color:#C0392B;text-decoration:line-through}
+.th-body .tg-gap{display:flex;gap:6px;margin-top:.35em;max-width:420px}
+.th-body .tg-gap .input{flex:1;min-width:0;padding:.4em .7em;border-radius:12px}
+.th-body .tg-gap .input.ok{border-color:#2E8B57;background:#DFF2E3}.th-body .tg-gap .input.bad{border-color:#C0392B;background:#FBE3E0}
+.th-body .tg-ex{margin:.35em 0 0;padding:.35em .7em;border-radius:10px;background:#F3F5F9;font-size:.92em}
+.th-body .tg-ex.ok::before{content:"✓ Đúng rồi! ";font-weight:800;color:#2E8B57}
+.th-body .tg-ex.bad::before{content:"✗ Chưa đúng. ";font-weight:800;color:#C0392B}
+.th-body .tg-foot{display:flex;align-items:center;gap:10px;margin-top:.6em;flex-wrap:wrap}
+.th-body .tg-score{font-weight:800}
+.th-body table.vc td:first-child:not(:only-child),.th-body table.vc td.s{cursor:pointer}
+.th-body table.vc td:first-child:not(:only-child)::after,.th-body table.vc td.s::after{content:" 🔊";font-size:.8em;opacity:.55}
+.tg-prog{margin:.8em 0 1.2em;padding:.9em 1em;border-radius:18px;background:#fff;border:1.5px solid #C9D6EE}
+.tg-prog h3{margin:0 0 .5em;font-size:1.05rem}
+.tg-prog .row{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;margin:.45em 0}
+.tg-prog .bar{height:10px;border-radius:99px;background:#E7ECF4;overflow:hidden}.tg-prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#3B74C9,#2E8B57);border-radius:99px}
+.tg-prog .nm{font-weight:700;font-size:.92rem}.tg-prog .ct{font-size:.85rem;color:#5A6475;white-space:nowrap}
+.tg-prog .bd{grid-column:1/-1;font-size:.82rem;color:#5A6475}.tg-prog .bd.got{color:#1F6B37;font-weight:700}
+.tg-prog .hint{font-size:.82rem;color:#5A6475;margin:.5em 0 0}
+#th-toc-list li.tg-dn a b::after{content:" ✓";color:#2E8B57}
+.th-body .tg-fig{margin:1em auto;text-align:center}.th-body .tg-fig svg{max-width:100%;height:auto}
+.th-body .tg-fig figcaption{font-size:.88rem;color:#5A6475;font-style:italic;margin-top:.3em}
+.th-body .tg-stage svg{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 .6em;background:#fff}
