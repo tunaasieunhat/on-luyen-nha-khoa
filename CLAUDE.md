@@ -31,6 +31,7 @@ Mỗi lần phát hành cũng cập nhật: thông báo "Bản cập nhật x.y.
    - **Bìa**: phong cách bìa hiện tại (mẫu `tools/avcn3/cover/cover.html`, `tools/bhm2/cover/cover.html`), **bỏ dòng tiêu đề phụ nhỏ dưới tên sách**.
    - **Mục lục**: tên bài + **nguồn tài liệu dùng để biên soạn**.
    - **Nội dung**: tên bài + nội dung bài; **bỏ tiêu đề phụ và mục lục các phần ở đầu bài**; font **Times New Roman** (bản in PDF).
+   - **Cách viết cho dễ hiểu** (chủ dự án dặn 21/12/2026, luôn áp dụng – bản cũ đọc "hơi khó hiểu"): câu ngắn, mỗi câu một ý; giải thích thuật ngữ ngay lần đầu gặp (vd "dấu hiệu Escat (nuốt đau lan lên tai)"); nói cơ chế "vì sao" trước rồi mới tới triệu chứng/điều trị; mỗi bệnh có ví dụ ca ngắn; cuối mỗi mục có ô **"Nhớ nhanh"** 3–5 ý; bệnh dễ nhầm thì có bảng so sánh. Áp dụng cho cả giáo trình, file Ôn luyện và slide.
 5. **OSCE**: chỉ làm khi được yêu cầu; tạo tình huống lâm sàng, phân bố câu như phần Câu hỏi (50/30/20); số lượng theo yêu cầu.
 6. **Đề thi**: tổng hợp từ các câu hỏi đã tạo của môn.
 
