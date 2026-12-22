@@ -1,0 +1,88 @@
+> Glass-ionomer (GIC) là vật liệu trám vừa tự dính vào răng vừa phóng thích fluor. Đổi lại, nó kém bền và rất nhạy với nước lúc mới đông. Nắm được ba đặc điểm đó là trả lời được hầu hết câu hỏi về GIC.
+^ lựa chọn GIC hoặc composite theo vị trí xoang, khả năng cách ly, nguy cơ sâu và tuổi; thực hiện đúng quy trình trám GIC.
+# 1. Thành phần và phản ứng đông cứng
+- **Bột**: thủy tinh fluoroaluminosilicate, chứa canxi, nhôm, fluor.
+- **Lỏng**: dung dịch axit polyacrylic. Axit tartaric được thêm vào để kéo dài thời gian thao tác nhưng giúp đông gọn hơn.
+Đây là **phản ứng axit – bazơ**, diễn ra theo ba bước:
+1) **Hòa tan**: axit tấn công bề mặt hạt thủy tinh, giải phóng Ca²⁺, Al³⁺ và F⁻.
+2) **Tạo gel**: Ca²⁺ nối các chuỗi polyacrylic. Vật liệu cứng lại trong vài phút. Lúc này nó **rất nhạy với nước**.
+3) **Trưởng thành**: Al³⁺ thay dần Ca²⁺ trong khoảng 24 giờ, khuôn bền hơn nhiều.
+!fig 7-7 | Hình 5.1. Cấu trúc GIC sau đông: hạt thủy tinh còn lại, lớp gel silic bao quanh và khuôn polyacrylate. | 115
+# 2. Vì sao GIC dính được vào răng?
+Nhóm carboxyl (–COO⁻) của axit polyacrylic liên kết với **ion canxi** của men và ngà. Phản ứng này gọi là **chelat hóa**. Vì vậy GIC dính hóa học mà không cần keo dán.
+Muốn dính tốt cần hai điều kiện:
+- Bề mặt răng sạch lớp mùn: xử lý bằng **axit polyacrylic 10–20% trong 10–20 giây**, rửa sạch.
+- Vật liệu còn **bóng** khi đặt vào. Bề mặt bóng cho biết còn nhóm carboxyl tự do. Khi đã mờ, vật liệu không còn dính tốt và phải trộn lại.
+!warn Không dùng axit phosphoric 37% trong 15 giây để chuẩn bị ngà cho GIC. Axit này lấy đi quá nhiều canxi, mà canxi chính là nơi GIC cần để dính.
+!nn GIC đông bằng phản ứng axit – bazơ. // Dính hóa học: –COO⁻ gắn với Ca²⁺. // Chuẩn bị bề mặt bằng axit polyacrylic, không phải axit phosphoric. // Chỉ đặt khi vật liệu còn bóng.
+# 3. Tính chất
+|Tính chất|GIC|Ý nghĩa|
+|Hệ số giãn nở nhiệt|Gần bằng men và ngà|Bờ ít bị kéo đẩy khi nóng lạnh|
+|Fluor|Phóng thích nhiều lúc đầu, giảm dần; có thể **nạp lại** từ kem đánh răng, vecni|Có lợi cho người nguy cơ sâu cao|
+|Độ kháng gãy, chống mòn|Thấp hơn composite, amalgam|Không dùng cho vùng chịu lực lớn ở răng vĩnh viễn|
+|Thẩm mỹ|Đục, kém bóng|Không ưu tiên cho răng cửa|
+|Đáp ứng tủy|Thường nhẹ, phân tử axit lớn khó đi sâu vào ống ngà|Xoang rất sâu vẫn cần lót bảo vệ|
+Phóng thích fluor ức chế khử khoáng rõ trong phòng thí nghiệm. Trên lâm sàng, bằng chứng chống sâu tái phát **chưa thống nhất**. Vì vậy GIC không thay thế được việc kiểm soát chế độ ăn, vệ sinh và fluor tại chỗ.
+# 4. Cân bằng nước: điểm yếu của GIC
+- Gặp nước **quá sớm**: ion chưa kịp liên kết bị rửa trôi. Bề mặt đục, mềm, dễ mòn.
+- Bị **khô**: nước bay hơi, vật liệu co và nứt.
+Vì vậy sau khi tháo khuôn phải **phủ vecni hoặc nhựa bảo vệ ngay**. Hoàn tất và đánh bóng GIC truyền thống nên hẹn sau 24 giờ.
+!fig 7-9 | Hình 5.2. Miếng trám GIC nứt bề mặt vì không được phủ bảo vệ. | 95
+!truyen Trong những giờ đầu, GIC sợ cả ướt lẫn khô. Một lớp vecni hoặc nhựa phủ bề mặt giải quyết cả hai.
+# 5. GIC tăng cường nhựa (RMGIC, GIC lai)
+Người ta thêm monome tan trong nước, chủ yếu là **HEMA**, vào GIC. Vật liệu đông bằng **hai phản ứng**: axit – bazơ và trùng hợp khi chiếu đèn.
+|Tiêu chí|GIC truyền thống|GIC lai|
+|Đông cứng|Axit – bazơ|Axit – bazơ và trùng hợp|
+|Thời điểm hoàn tất|Sau 24 giờ|Ngay sau chiếu đèn|
+|Nhạy ẩm lúc đầu|Cao|Thấp hơn|
+|Độ bền, thẩm mỹ|Thấp|Khá hơn|
+|Hạn chế riêng|Giòn, mòn nhanh|HEMA gây dị ứng, hút nước và giãn nở, co ngót nhẹ|
+**Compomer** là composite có thêm monome axit. Compomer đông chủ yếu nhờ ánh sáng, phóng thích ít fluor và **vẫn cần keo dán**. Đừng nhầm compomer với GIC lai.
+**GIC độ nhớt cao** đặc, dễ nhồi, bền hơn GIC thường. Đây là vật liệu của kỹ thuật **ART** (trám phục hồi không sang chấn): nạo ngà mềm bằng dụng cụ tay rồi trám, không cần khoan máy.
+!nn GIC lai = GIC + HEMA, đông bằng hai phản ứng. // GIC lai hoàn tất được ngay. // Compomer gần với composite, cần keo dán. // ART dùng GIC độ nhớt cao.
+# 6. Khi nào chọn GIC, khi nào chọn composite?
+|Tình huống|Lựa chọn hợp lý|Lý do|
+|Sâu chân răng, người cao tuổi khô miệng|GIC hoặc GIC lai|Dính ngà, ít nhạy ẩm, có fluor|
+|Xoang V bờ trên men, cần đẹp|Composite|Thẩm mỹ, bám men tốt|
+|Xoang V bờ nướu trên ngà, khó khô|GIC lai|Dính ngà, dễ thao tác|
+|Trẻ nhỏ kém hợp tác, răng sữa xoang nhỏ|GIC độ nhớt cao hoặc GIC lai|Nhanh, ít bước|
+|Răng sữa sâu nhiều mặt, sau chữa tủy buồng|Mão thép làm sẵn|GIC, composite dễ vỡ|
+|Xoang II lớn răng vĩnh viễn|Composite, onlay hoặc mão|GIC không đủ bền|
+|Nền dưới composite ở xoang sâu|GIC lai (sandwich)|Dính ngà, giảm lượng composite co ngót|
+!vd Ca lâm sàng: Nữ 72 tuổi, xạ trị vùng đầu cổ hai năm trước, miệng rất khô. Sâu chân răng 33, 34, 43 sát nướu, chảy máu nướu khi chạm. // Phân tích: nguy cơ sâu rất cao, bờ xoang trên ngà, khó cách ly. // Chọn GIC lai hoặc GIC độ nhớt cao, kết hợp kem fluor nồng độ cao, vecni fluor và tái khám 3 tháng. Khi tình trạng ổn định mới cân nhắc phục hồi thẩm mỹ.
+?h Trợ thủ trộn GIC xong nhưng bác sĩ còn lau xoang. Khi đưa vào miệng, bề mặt vật liệu đã mờ. Vì sao nên bỏ và trộn lại?
+A. Vật liệu mờ sẽ phóng thích quá nhiều fluor, gây hại cho tủy
+B. Vật liệu mờ sẽ giãn nở quá mức khi đông và làm nứt thành răng
+C. Vật liệu mờ đã hết nhóm carboxyl tự do nên không còn dính tốt
+D. Vật liệu mờ chỉ kém thẩm mỹ, còn khả năng dính không thay đổi
+=C Độ bóng cho biết còn nhóm carboxyl tự do để gắn với canxi của răng. Khi mờ, các nhóm này đã phản ứng với ion từ thủy tinh, nên miếng trám dễ bong.
+?h Vì sao phải phủ vecni hoặc nhựa bảo vệ lên miếng trám GIC truyền thống ngay sau khi tháo khuôn?
+A. Để vật liệu không hút nước hoặc mất nước khi chưa trưởng thành
+B. Để ánh sáng xanh không làm phản ứng đông cứng xảy ra quá nhanh
+C. Để fluor không phóng thích ra ngoài và được giữ lại trong khối trám
+D. Để tạo liên kết hóa học giữa miếng trám với răng đối diện khi nhai
+=A Trong giai đoạn đầu, ion chưa liên kết bền nên gặp nước sẽ bị rửa trôi, còn khô quá thì nứt. Lớp phủ giữ cân bằng nước cho đến khi Al³⁺ hoàn tất liên kết.
+?h Điểm nào phân biệt đúng compomer với GIC tăng cường nhựa?
+A. Compomer dính hóa học với răng, GIC lai thì bắt buộc cần keo dán
+B. Compomer phóng thích nhiều fluor hơn GIC lai trong nhiều năm liền
+C. Compomer đông bằng phản ứng axit – bazơ, GIC lai chỉ đông bằng ánh sáng
+D. Compomer cần keo dán và đông chủ yếu nhờ trùng hợp, giống composite
+=D Compomer là composite có monome axit, không có nước trong thành phần nên không tự dính. GIC lai mới có đủ phản ứng axit – bazơ và khả năng tự dính.
+?v Bé 4 tuổi, sâu mặt nhai răng 75, tổn thương nhỏ vào ngà, không triệu chứng tủy. Trẻ sợ tiếng tay khoan, không chịu đặt đê. Lựa chọn nào phù hợp nhất cho buổi hẹn này?
+A. Composite đắp nhiều lớp với keo dán ba bước để bền lâu dài
+B. Nạo ngà mềm bằng dụng cụ tay rồi trám GIC độ nhớt cao
+C. Amalgam vì chịu lực tốt và không cần cách ly nước bọt
+D. Mão sứ zirconia làm sẵn vì trẻ còn dùng răng này lâu
+=B Đây là chỉ định điển hình của ART: ít bước, không khoan máy, GIC dính ngà và phóng thích fluor. Composite cần cách ly tốt. Amalgam không được dùng cho trẻ dưới 15 tuổi theo khuyến cáo tại Việt Nam. Mão là quá mức cho xoang nhỏ một mặt.
+?v Bác sĩ trám GIC truyền thống xoang V răng 44 rồi đánh bóng ngay bằng đĩa khô trong cùng buổi. Một tuần sau, bề mặt có nhiều đường nứt và ngả đục. Nguyên nhân hợp lý nhất là gì?
+A. Vật liệu bị mất nước do đánh bóng khô khi chưa trưởng thành
+B. Bệnh nhân dùng kem có fluor nên bề mặt bị xoi mòn hóa học
+C. Axit polyacrylic còn sót làm tan phần thủy tinh của miếng trám
+D. Vật liệu co ngót trùng hợp do không được chiếu đèn đủ lâu
+=A Đánh bóng khô sinh nhiệt và làm mất nước, gây nứt. GIC truyền thống nên được phủ bảo vệ và hoàn tất sau 24 giờ, có nước. D sai vì GIC truyền thống không trùng hợp bằng ánh sáng.
+?c Nam 68 tuổi, đái tháo đường, khô miệng do thuốc, nhiều sâu chân răng. Một năm trước, bốn xoang V được trám composite và nay ba miếng có sâu tái phát ở bờ nướu. Kế hoạch nào hợp lý nhất?
+A. Thay bằng composite loại mới hơn và hẹn tái khám sau 12 tháng
+B. Làm mão sứ cho cả bốn răng để loại bỏ hoàn toàn các bờ trám
+C. Trám lại bằng GIC lai, đồng thời dùng kem fluor cao và tái khám dày
+D. Trám lại bằng GIC lai, không cần thêm biện pháp vì đã có fluor
+=C Nguyên nhân gốc là nguy cơ sâu cao và bờ xoang trên ngà. Đổi vật liệu phù hợp với bờ ngà là một nửa giải pháp; nửa còn lại là kiểm soát nguy cơ. D sai vì lượng fluor của GIC giảm nhanh và bằng chứng chống sâu tái phát chưa chắc chắn. B quá xâm lấn và bờ mão vẫn nằm trên chân răng.

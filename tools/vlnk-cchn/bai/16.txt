@@ -1,0 +1,88 @@
+> Vật liệu dự phòng rẻ và ít xâm lấn, nhưng phải chọn đúng người và đúng thời điểm. Bài này trả lời: ai cần fluor nồng độ cao, khi nào trám bít hố rãnh, và khi nào dùng SDF.
+^ chỉ định và sử dụng fluor tại chỗ, trám bít hố rãnh, SDF; lựa chọn theo nguy cơ sâu răng, tuổi và khả năng cách ly.
+# 1. Fluor
+**Cơ chế chính là tại chỗ**, trên bề mặt răng:
+- Khi pH thấp, F⁻ giảm mất khoáng.
+- Khi pH hồi phục, F⁻ giúp **tái khoáng**, tạo tinh thể giống **fluorapatite**, bền với axit hơn.
+- Ở nồng độ cao, F⁻ ức chế chuyển hóa đường của vi khuẩn.
+pH tới hạn của hydroxyapatite khoảng **5,5**, của fluorapatite khoảng **4,5**. Vì vậy men có fluorapatite khó tan hơn.
+|Sản phẩm|Nồng độ F|Dùng cho|
+|Kem đánh răng thường|1.000–1.500 ppm|Hàng ngày|
+|Kem nồng độ cao|**5.000 ppm**|Người lớn nguy cơ cao: khô miệng, sâu chân răng|
+|Nước súc miệng NaF 0,05%|Khoảng 225 ppm|Hàng ngày, từ 6 tuổi trở lên|
+|**Vecni NaF 5%**|**22.600 ppm**|Tại phòng khám, mỗi 3–6 tháng, **dùng được cho trẻ nhỏ**|
+|Gel APF 1,23%|12.300 ppm|Từ 6 tuổi; pH thấp, tránh ở người có phục hình sứ|
+|**SDF 38%**|Khoảng 44.800 ppm|Ngừng tiến triển sâu ngà|
+**Lượng kem theo tuổi**: dưới 3 tuổi lấy lượng bằng **hạt gạo**; từ 3 đến 6 tuổi bằng **hạt đậu**. Người lớn giám sát, nhổ kem ra, không cần súc lại nhiều nước.
+**Vì sao vecni an toàn cho trẻ nhỏ dù nồng độ cao?** Lượng dùng mỗi lần rất ít, khoảng 0,25–0,5 ml, và vecni dính vào răng nên trẻ nuốt ít hơn gel.
+**Fluor toàn thân** (nước máy, muối, viên uống) chỉ dùng khi đã biết lượng fluor trong nguồn nước và trẻ có nguy cơ sâu cao, để tránh quá liều. Đường tại chỗ vẫn là ưu tiên.
+**Nhiễm fluor răng** chỉ xảy ra khi nuốt quá nhiều fluor trong lúc **mầm răng đang hình thành**, chủ yếu trước 8 tuổi. **Ngộ độc cấp**: liều cần xử trí khẩn cấp khoảng **5 mg F/kg cân nặng**. Cho uống sữa để canxi giữ fluor lại, chuyển cấp cứu.
+!nn Fluor tác động tại chỗ là chính. // Trẻ dưới 6 tuổi: vecni, không dùng gel. // Khô miệng, sâu chân răng: kem 5.000 ppm. // Dưới 3 tuổi: hạt gạo; 3–6 tuổi: hạt đậu.
+# 2. Trám bít hố rãnh (sealant)
+Hố rãnh hẹp hơn đường kính lông bàn chải, nên không chải sạch được. Sealant là hàng rào cơ học, cắt nguồn dinh dưỡng của vi khuẩn.
+**Chỉ định**: răng cối mới mọc có rãnh sâu; nguy cơ sâu trung bình đến cao; tổn thương **mới ở men**, chưa tạo lỗ. **Không dùng** khi đã có lỗ sâu vào ngà hoặc có sâu mặt bên cần trám.
+|Tiêu chí|Sealant nhựa|Sealant GIC|
+|Lưu giữ|**Tốt hơn**|Kém hơn|
+|Cách ly|**Phải khô tuyệt đối**|Chịu ẩm tốt hơn|
+|Dùng khi|Răng đã mọc đủ, cách ly được|Răng đang mọc, trẻ khó hợp tác|
+Các bước với sealant nhựa:
+1) Làm sạch rãnh bằng bột không dầu, không fluor.
+2) Cách ly. **Đây là bước quyết định thành công.**
+3) Axit phosphoric 37% trong 15–30 giây, rửa, thổi khô đến khi men trắng đục.
+4) Cho sealant chảy vào từ một phía để tránh bọt. Chiếu đèn.
+5) Dò kiểm tra độ kín, chỉnh khớp. Tái khám 6–12 tháng, bong thì đặt lại.
+!fig2 14-9 | Hình 16.1. Mặt cắt: sealant lấp kín kẽ hẹp. || 21-4 | Hình 16.2. Răng sau khi trám bít hố rãnh.
+!truyen Sealant nhựa bong chủ yếu do nhiễm nước bọt. Khi chưa cách ly được, dùng GIC hoặc vecni fluor tạm thời rồi làm sealant nhựa sau.
+!nn Thành công của sealant = cách ly. // Tổn thương men chưa tạo lỗ: trám bít được. // Răng đang mọc: GIC tạm. // Phải tái khám kiểm tra lưu giữ.
+# 3. SDF – bạc diamine fluoride 38%
+**Bạc** diệt khuẩn, **fluor** giúp tái khoáng, **amoniac** giữ dung dịch ổn định. Khi bôi lên ngà sâu, tổn thương **cứng lại và ngừng tiến triển**.
+- **Ưu điểm**: không khoan, không tê, nhanh, rẻ.
+- **Nhược điểm lớn nhất**: tổn thương sâu **đen vĩnh viễn**. Dính da thì sậm màu tạm thời, tự hết sau vài ngày đến hai tuần.
+**Chỉ định**: trẻ nhỏ sâu nhiều răng chưa hợp tác; người cao tuổi sâu chân răng; người có bệnh toàn thân không điều trị dài được; chờ gây mê.
+**Không dùng**: dị ứng bạc; răng có **dấu hiệu viêm tủy không hồi phục hoặc áp xe**; loét miệng đang hoạt động ở vùng bôi; người bệnh không chấp nhận đổi màu.
+Trước khi bôi phải **giải thích về màu đen, cho xem ảnh và có đồng ý bằng văn bản**. Nên bôi lại mỗi 6 tháng. Có thể phủ GIC lên trên, gọi là kỹ thuật **SMART**.
+!vd Ca lâm sàng: Bé 3 tuổi, sâu ngà 6 răng cửa và răng cối sữa, không đau đêm, không lỗ dò, khóc và không ngồi yên. Mẹ lo con phải gây mê. // Phân tích: tủy chưa có dấu hiệu viêm không hồi phục, trẻ chưa hợp tác. // Xử trí: giải thích và cho xem ảnh; bôi SDF cho răng cối, hỏi ý gia đình về răng cửa vì thẩm mỹ; vecni fluor các răng còn lại; hướng dẫn ăn uống; tái khám 2–4 tuần để xem tổn thương đã cứng chưa.
+# 4. Kem đánh răng và giảm ê buốt
+|Thành phần|Tác dụng|
+|Chất mài mòn (silica, CaCO₃)|Làm sạch; quá thô gây mòn cổ răng|
+|**Kali nitrate**|Giảm dẫn truyền thần kinh|
+|**Thiếc fluoride**, strontium, arginine|Bít ống ngà|
+|NovaMin (calcium sodium phosphosilicate)|Tạo lớp khoáng trên ống ngà|
+Kem giảm ê cần dùng đều **2–4 tuần** mới thấy rõ tác dụng.
+!nn SDF: ngừng sâu, đổi lại màu đen vĩnh viễn. // Cấm: dị ứng bạc, tủy viêm không hồi phục, áp xe. // Kali nitrate tác động thần kinh; thiếc fluoride bít ống ngà.
+?h Vì sao vecni fluor 22.600 ppm vẫn dùng được cho trẻ 2 tuổi trong khi gel APF 12.300 ppm thì không khuyến cáo?
+A. Fluor trong vecni không hấp thu được qua đường tiêu hóa
+B. Lượng vecni rất ít và dính vào răng nên trẻ nuốt ít hơn
+C. Vecni chứa canxi nên trung hòa toàn bộ lượng fluor nuốt vào
+D. Gel APF có nồng độ fluor cao hơn vecni nên nguy hiểm hơn
+=B Nguy cơ phụ thuộc tổng lượng nuốt vào, không phải nồng độ. Vecni chỉ khoảng 0,25–0,5 ml và bám tại chỗ. Gel dùng lượng lớn trong máng nên trẻ nhỏ dễ nuốt nhiều.
+?h Nguyên nhân thường gặp nhất khiến sealant nhựa bong sớm là gì?
+A. Bệnh nhân dùng kem đánh răng có fluor hàng ngày
+B. Chiếu đèn lâu hơn thời gian hãng khuyến cáo
+C. Nước bọt nhiễm lên men sau khi đã xoi mòn
+D. Rãnh quá sâu nên sealant không chảy đến đáy
+=C Nước bọt lấp các lỗ xoi mòn, nhựa không tạo được đuôi nhựa. Vì vậy cách ly là bước quyết định. Sealant không cần chảy tới tận đáy, chỉ cần bít kín miệng rãnh.
+?h Trước khi bôi SDF, nội dung nào bắt buộc phải tư vấn cho gia đình?
+A. Tổn thương sâu sẽ chuyển màu đen vĩnh viễn sau khi bôi
+B. Răng sẽ trắng hơn sau vài tuần nên không cần trám lại
+C. Trẻ phải nhịn ăn 8 giờ trước khi bôi như khi gây mê
+D. Chỉ cần bôi một lần duy nhất là khỏi sâu răng suốt đời
+=A Bạc lắng vào ngà sâu tạo màu đen vĩnh viễn. Đây là lý do từ chối phổ biến nhất, vì vậy cần cho xem ảnh và có đồng ý. Thường phải bôi lại mỗi 6 tháng.
+?v Bé 6 tuổi, răng 36 mới mọc nửa thân, còn vạt nướu phủ phía xa, rãnh sâu, nguy cơ sâu cao, khó giữ khô. Lựa chọn nào phù hợp nhất hôm nay?
+A. Sealant nhựa quang trùng hợp, chấp nhận dính một ít nước bọt
+B. Chờ răng mọc hết hoàn toàn, trong thời gian đó không làm gì
+C. Mở rộng rãnh bằng mũi khoan rồi trám composite dự phòng
+D. Trám bít bằng GIC hoặc bôi vecni, sau này làm sealant nhựa
+=D Răng đang mọc là giai đoạn nguy cơ cao nhất. GIC chịu ẩm hơn, phóng thích fluor và bảo vệ tạm. Khi răng mọc đủ và cách ly được thì chuyển sang sealant nhựa để lưu giữ tốt hơn.
+?v Bé 5 tuổi, răng 75 có lỗ sâu lớn, đau tự phát ban đêm, nướu có lỗ dò. Phụ huynh xin bôi SDF vì sợ con đau. Xử trí nào đúng?
+A. Bôi SDF hai lần cách nhau một tuần rồi trám GIC lên trên
+B. Không bôi SDF; đánh giá để điều trị tủy hoặc nhổ răng này
+C. Bôi SDF kèm kháng sinh để điều trị luôn cả phần áp xe chóp
+D. Bôi vecni fluor mỗi tháng và theo dõi đến khi răng tự thay
+=B Đau đêm và lỗ dò cho thấy tủy đã hoại tử. SDF không điều trị được nhiễm trùng tủy. Cần chụp phim, chọn điều trị tủy toàn bộ và mão, hoặc nhổ và giữ khoảng.
+?c Nam 74 tuổi, sau xạ trị ung thư vòm, khô miệng nặng, có 8 tổn thương sâu chân răng, một số mềm, không triệu chứng tủy. Bệnh nhân yếu, khó ngồi lâu. Kế hoạch ban đầu nào hợp lý nhất?
+A. Nhổ hết các răng sâu ngay trong một buổi để tránh nhiễm trùng
+B. Trám composite toàn bộ 8 răng trong các buổi hẹn dài liên tiếp
+C. SDF hoặc GIC cho tổn thương, kem 5.000 ppm, tái khám dày
+D. Chỉ hướng dẫn chải răng và hẹn tái khám lại sau 12 tháng
+=C Ưu tiên là ngừng tiến triển sâu bằng thủ thuật ngắn, ít xâm lấn và kiểm soát nguy cơ. Nhổ răng sau xạ trị có nguy cơ hoại tử xương hàm, nên phải tránh nếu có thể. Composite ở chân răng, miệng khô, nguy cơ cao thường thất bại sớm.

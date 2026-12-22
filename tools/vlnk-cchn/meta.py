@@ -1,0 +1,21 @@
+LESSONS = [
+ (0, 'Cấu trúc đề thi và bản đồ ôn tập', 'NQ 24; VĐTY'),
+ (1, 'Tính chất cơ học, nhiệt, quang và điện hóa của vật liệu', 'VLNK (tính chất vật liệu); NQ 24; VĐTY'),
+ (2, 'Tương hợp sinh học của vật liệu nha khoa', 'VLNK (tương hợp sinh học); NQ 24; VĐTY'),
+ (3, 'Hệ thống dán nha khoa', 'VLNK (hệ thống dán); van Meerbeek 2003; NQ 24; VĐTY'),
+ (4, 'Composite nha khoa', 'VLNK (composite, polymer); NQ 24; VĐTY'),
+ (5, 'Glass-ionomer và glass-ionomer tăng cường nhựa', 'VLNK (xi măng nha khoa); NQ 24; VĐTY'),
+ (6, 'Amalgam nha khoa', 'VLNK (amalgam); Công văn 261/KCB-QLCL&CĐT 2019; UNEP – Công ước Minamata COP-6 (2025); NQ 24'),
+ (7, 'Vật liệu bảo vệ tủy và trám lót', 'VLNK (xi măng, nội nha); ESE 2019; hướng dẫn EFCD–ESE–ORCA 2026; NQ 24; VĐTY'),
+ (8, 'Xi măng gắn phục hình và xử lý bề mặt', 'VLNK (xi măng, hệ thống dán); NQ 24; VĐTY'),
+ (9, 'Hợp kim nha khoa', 'VLNK (hợp kim); NQ 24; VĐTY'),
+ (10, 'Sứ nha khoa', 'VLNK (sứ nha khoa); NQ 24; VĐTY'),
+ (11, 'Nhựa nền hàm', 'VLNK (nhựa nền hàm); NQ 24; VĐTY'),
+ (12, 'Vật liệu lấy dấu', 'VLNK (vật liệu lấy dấu); NQ 24; VĐTY'),
+ (13, 'Thạch cao, sáp và vật liệu cách ly', 'VLNK (thạch cao, sáp); VĐTY'),
+ (14, 'Vật liệu nội nha và chốt chân răng', 'VLNK (vật liệu nội nha); NQ 24; VĐTY'),
+ (15, 'Vật liệu trong phẫu thuật: implant, tái sinh xương, chỉ khâu, nẹp, cầm máu', 'VLNK (tái sinh mô, kim – chỉ khâu); IADT 2020; NQ 24; VĐTY'),
+ (16, 'Vật liệu dự phòng: fluor, sealant, SDF', 'VLNK (vật liệu dự phòng); AAPD; ADA; NQ 24; VĐTY'),
+ (17, 'Chọn vật liệu theo tình huống lâm sàng', 'Tổng hợp Bài 1–16; NQ 24; VĐTY'),
+]
+PHAN = {1: 'Phần 1. Nền tảng', 3: 'Phần 2. Phục hồi trực tiếp', 8: 'Phần 3. Phục hồi gián tiếp', 12: 'Phần 4. Lấy dấu và mẫu hàm', 14: 'Phần 5. Vật liệu cho điều trị chuyên biệt', 17: 'Phần 6. Tổng hợp'}

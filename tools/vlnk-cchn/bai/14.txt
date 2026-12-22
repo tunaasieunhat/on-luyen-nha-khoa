@@ -1,0 +1,94 @@
+> Điều trị tủy có ba nhóm vật liệu theo thứ tự: bơm rửa, băng thuốc, trám bít. Sau đó là vật liệu tái tạo thân răng. Mỗi nhóm có một vài phản ứng "không được đi chung" mà đề rất thích hỏi.
+^ lựa chọn và sử dụng dung dịch bơm rửa, thuốc băng, vật liệu trám bít; chỉ định chốt sợi, chốt kim loại; giữ đủ gutta-percha vùng chóp; chọn xi măng dán chốt.
+# 1. Bơm rửa ống tủy
+|Dung dịch|Làm được|Không làm được|Nồng độ|
+|**NaOCl**|Hòa tan mô hữu cơ, diệt khuẩn mạnh|Không lấy được mùn vô cơ|0,5–5,25%|
+|**EDTA**|Lấy phần **vô cơ** của lớp mùn|Không hòa tan mô, diệt khuẩn yếu|17%, khoảng 1 phút|
+|**Chlorhexidine**|Diệt khuẩn, bám lâu trên ngà|**Không hòa tan mô**|2%|
+|Nước muối sinh lý|Rửa trung gian|Không diệt khuẩn|0,9%|
+Vì không dung dịch nào làm được mọi việc, cần phối hợp. Trình tự thường dùng: **NaOCl suốt quá trình tạo dạng → EDTA 17% khoảng 1 phút → NaOCl lần cuối**.
+Tăng hiệu quả NaOCl bằng cách: thay dung dịch liên tục, làm ấm, kích hoạt siêu âm. Clo hoạt tính mất nhanh sau khoảng 2 phút nên lượng dung dịch quan trọng hơn nồng độ.
+## 1.1. Những cặp không nên gặp nhau
+- **NaOCl + CHX**: tạo **kết tủa nâu cam** bám thành ống tủy, bít ống ngà. Kết tủa có thể chứa para-chloroaniline, một chất đáng lo ngại về độc tính.
+- **NaOCl + EDTA cùng lúc**: EDTA làm mất clo tự do, NaOCl **mất khả năng hòa tan mô**. Vì vậy dùng lần lượt, không trộn.
+!fig 10-4 | Hình 14.1. Kết tủa khi NaOCl gặp chlorhexidine. | 100
+!truyen Muốn dùng cả NaOCl và chlorhexidine thì phải rửa trung gian bằng nước muối hoặc nước cất và thấm khô ở giữa.
+## 1.2. Tai biến NaOCl
+Khi NaOCl bị đẩy qua chóp: **đau dữ dội ngay lập tức** dù đang tê, sưng nhanh, chảy máu trong ống tủy, bầm tím lan rộng.
+- **Xử trí**: ngừng bơm, trấn an, để máu và dịch thoát ra, rửa nhẹ bằng nước muối, giảm đau, chườm lạnh ngày đầu rồi chườm ấm, theo dõi sát. Kháng sinh khi có nguy cơ nhiễm khuẩn. Sưng lan nhanh, khó thở, khó nuốt thì **chuyển viện ngay**.
+- **Phòng ngừa**: kim thoát bên, dừng cách chiều dài làm việc 1–2 mm, không để kim kẹt, bơm chậm. Chóp rộng thì giảm nồng độ. Đê cao su bắt buộc.
+!nn NaOCl: hữu cơ. EDTA: vô cơ. CHX: diệt khuẩn, không hòa tan mô. // NaOCl gặp CHX: kết tủa nâu cam. // NaOCl gặp EDTA: mất tác dụng hòa tan mô. // Đau dữ dội khi bơm rửa: nghĩ tai biến NaOCl.
+# 2. Thuốc băng ống tủy
+**Ca(OH)₂** là thuốc băng thường dùng nhất. pH khoảng 12,5 làm hỏng màng tế bào vi khuẩn và trung hòa nội độc tố. Thuốc cần thời gian để OH⁻ khuếch tán, thường băng ít nhất 7 ngày.
+Hạn chế:
+- Kém hiệu quả với *Enterococcus faecalis*, vi khuẩn hay gặp trong ca thất bại.
+- Khó lấy sạch; còn sót thì cản trở trám bít.
+- Băng **nhiều tháng** có thể làm ngà giòn, tăng nguy cơ gãy chân răng ở răng chưa đóng chóp.
+Vì lý do cuối, răng chưa đóng chóp bị hoại tử hiện nay ưu tiên **nút chặn chóp bằng MTA** hoặc điều trị tái sinh tủy, thay cho băng Ca(OH)₂ kéo dài.
+# 3. Trám bít ống tủy
+**Gutta-percha (GP)**: côn GP có khoảng 20% gutta-percha và khoảng 75% oxit kẽm. GP dẻo, ít độc, lấy ra được khi chữa lại. Nhưng GP **không dính vào ngà**, vì vậy luôn cần **xi măng trám bít** (sealer) lấp khe.
+|Sealer|Đặc điểm|
+|ZOE|Lâu đời, kháng khuẩn; eugenol ảnh hưởng dán nhựa|
+|**Nhựa epoxy** (AH Plus)|Ít co, ít tan, bám ngà; thường dùng làm chuẩn so sánh|
+|Ca(OH)₂|Kích thích lành thương, tan dần|
+|**Calcium silicate** (bioceramic)|Ưa ẩm, pH cao, tương hợp tốt; khó lấy ra khi chữa lại|
+|Chứa paraformaldehyde|**Chống chỉ định**: độc, có thể gây tê bì kéo dài nếu quá chóp|
+Trám bít đạt khi: đặc, đều, cách chóp trên phim **0–2 mm**.
+**MTA hoặc calcium silicate** dùng cho: thủng sàn, thủng chân, nút chặn chóp, trám ngược.
+!nn GP không dính ngà: luôn cần sealer. // Trám bít cách chóp 0–2 mm. // Thủng, chóp mở, trám ngược: calcium silicate. // Sealer chứa paraformaldehyde: không dùng.
+# 4. Chốt chân răng
+Chốt có một nhiệm vụ: **giữ cùi**. Chốt **không làm răng chắc hơn**; đặt chốt còn phải lấy thêm ngà. Vì vậy chỉ đặt khi mô răng còn lại không đủ giữ cùi.
+|Tiêu chí|Chốt sợi thủy tinh|Chốt kim loại đúc|
+|Mô đun đàn hồi|**Gần với ngà**|Cao hơn ngà nhiều lần|
+|Kiểu thất bại|Bong chốt, gãy chốt, thường **sửa được**|**Gãy dọc chân răng**, thường phải nhổ|
+|Thẩm mỹ|Tốt|Kim loại lộ màu|
+|Xi măng|Xi măng nhựa lưỡng trùng hợp|GIC, kẽm phosphate, xi măng nhựa|
+|Hợp với|Còn thành răng, ống tủy tròn|Mất nhiều mô, ống tủy loe, cần đổi trục|
+Các nguyên tắc cần nhớ:
+- Giữ lại **ít nhất 4–5 mm gutta-percha** ở vùng chóp để bít kín.
+- Chốt dài ít nhất bằng chiều cao thân răng phục hồi, hoặc khoảng 2/3 chiều dài chân.
+- **Vòng ngà cổ răng** (ferrule): mão ôm ngà lành cao **1,5–2 mm** quanh cổ răng. Đây là yếu tố chống gãy quan trọng nhất, hơn cả loại chốt.
+- Không đủ vòng ngà: làm dài thân răng, kéo răng bằng chỉnh nha, hoặc cân nhắc nhổ.
+!vd Ca lâm sàng: Răng 11 đã chữa tủy, gãy sát nướu. Phía ngoài còn 2 mm ngà, phía trong ngang nướu. Chân dài 14 mm. // Phân tích: chưa đủ vòng ngà quanh cổ. Nếu đặt chốt và làm mão ngay, lực sẽ dồn vào chốt. // Xử trí: kéo răng bằng chỉnh nha hoặc làm dài thân răng để có vòng ngà 2 mm; chốt sợi dán bằng xi măng nhựa lưỡng trùng hợp; giữ 4–5 mm GP ở chóp.
+# 5. Tẩy trắng răng
+- **Hydrogen peroxide** và **carbamide peroxide** sinh gốc oxy, bẻ gãy chất màu. Carbamide peroxide 10% tương đương khoảng 3,5% hydrogen peroxide.
+- Răng đã chữa tủy: đặt **sodium perborate** trộn nước trong buồng tủy (kỹ thuật walking bleach). Phải có **lớp chặn khoảng 2 mm** GIC lai trên miệng ống tủy để giảm nguy cơ **ngoại tiêu cổ răng**.
+- Ê buốt là tác dụng phụ thường gặp nhất, hết khi ngừng.
+- Chờ khoảng **2 tuần** mới trám composite hoặc dán sứ.
+!nn Chốt giữ cùi, không làm răng chắc hơn. // Giữ GP chóp 4–5 mm. // Vòng ngà 1,5–2 mm quan trọng nhất. // Tẩy trắng trong buồng tủy: phải có lớp chặn 2 mm.
+?h Vì sao không trộn NaOCl với EDTA để bơm rửa một lần cho nhanh?
+A. Hai chất tạo kết tủa nâu cam bít kín miệng các ống ngà
+B. EDTA làm mất clo tự do nên NaOCl không còn hòa tan mô
+C. Hỗn hợp có pH quá cao gây hoại tử ngay vùng quanh chóp
+D. NaOCl làm EDTA kết tinh lại thành sỏi trong ống tủy chính
+=B EDTA tiêu thụ clo hoạt tính, NaOCl mất tác dụng hòa tan mô hữu cơ. Phải dùng lần lượt. Kết tủa nâu cam là của cặp NaOCl và chlorhexidine.
+?h Yếu tố nào giúp giảm nguy cơ gãy chân răng nhiều nhất sau khi phục hồi răng đã chữa tủy bằng chốt và mão?
+A. Chọn chốt to nhất có thể để chốt lấp đầy toàn bộ ống tủy
+B. Chọn chốt kim loại đúc vì cứng nhất trong các loại chốt
+C. Dùng xi măng có màu trong để ánh sáng truyền xuống chóp
+D. Mão ôm được vòng ngà lành cao 1,5–2 mm quanh cổ răng
+=D Vòng ngà giúp mão ôm lấy răng và phân tán lực. Chốt to phải lấy thêm ngà, làm chân răng yếu. Chốt cứng truyền lực xuống chân răng nhiều hơn.
+?h Vì sao gutta-percha luôn phải dùng cùng xi măng trám bít?
+A. Gutta-percha không dính vào ngà nên cần sealer lấp khe hở
+B. Gutta-percha không cản quang nên cần sealer để thấy trên phim
+C. Gutta-percha rất độc với mô nên cần sealer bọc kín bên ngoài
+D. Gutta-percha nở mạnh trong ống tủy nên cần sealer giữ chặt lại
+=A GP không có liên kết với ngà và co nhẹ khi nguội. Sealer lấp khoảng giữa GP với thành ống và các ống tủy phụ. GP có oxit kẽm và chất cản quang nên thấy rõ trên phim.
+?v Đang bơm rửa răng 14, bệnh nhân đau dữ dội đột ngột, má sưng nhanh, máu trào ra từ ống tủy. Bước xử trí đầu tiên phù hợp nhất là gì?
+A. Bơm tiếp chlorhexidine 2% để trung hòa hết NaOCl còn lại
+B. Trám bít ống tủy ngay lập tức để chặn đường chảy máu
+C. Ngừng bơm, để dịch thoát, rửa nhẹ nước muối và theo dõi sát
+D. Rạch dẫn lưu ngoài mặt ngay tại ghế và cho bệnh nhân về nhà
+=C Đây là tai biến NaOCl quá chóp. Cần ngừng tác nhân, để máu và dịch thoát ra, giảm đau, chườm lạnh, theo dõi đường thở. CHX còn tạo kết tủa với NaOCl. Trám bít lúc này nhốt dịch lại.
+?v Cần chốt cho răng 45 đã chữa tủy; chiều dài chân răng từ bờ xương đến chóp 13 mm. Phim cho thấy bác sĩ trước đã lấy gutta-percha chỉ còn 2 mm ở chóp. Nhận định nào đúng?
+A. Chưa đạt, cần trám lại để có ít nhất 4–5 mm bít kín vùng chóp
+B. Đạt, vì chốt càng dài thì lưu giữ càng tốt, GP không quan trọng
+C. Đạt, vì xi măng nhựa của chốt sẽ thay GP bít kín phần chóp răng
+D. Chưa đạt, vì cần giữ lại toàn bộ gutta-percha và không đặt chốt
+=A Còn 2 mm thì nguy cơ rò rỉ vi khuẩn xuống chóp cao. Cần giữ ít nhất 4–5 mm. Chiều dài chốt phải cân đối với yêu cầu này.
+?c Nam 11 tuổi, răng 21 hoại tử sau chấn thương, chóp mở rộng, thành chân răng mỏng, có thấu quang quanh chóp. Phương án nào hợp lý nhất và vì sao?
+A. Băng Ca(OH)₂ thay mỗi tháng trong 18 tháng để tạo hàng rào chóp
+B. Trám bít ngay bằng côn GP số lớn nhất và sealer ZOE trong một hẹn
+C. Nhổ răng, ghép xương và đặt implant ngay để giữ thẩm mỹ lâu dài
+D. Làm sạch, băng thuốc ngắn, nút chặn chóp MTA hoặc tái sinh tủy
+=D Chóp mở không giữ được GP. Nút chặn MTA tạo điểm dừng trong một đến hai hẹn; tái sinh tủy có thể giúp chân răng dày thêm. Băng Ca(OH)₂ kéo dài làm ngà yếu, tăng nguy cơ gãy chân răng vốn đã mỏng. Implant không đặt cho trẻ còn đang tăng trưởng.

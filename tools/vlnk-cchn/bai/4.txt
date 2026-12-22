@@ -1,0 +1,103 @@
+> Composite là vật liệu trám trực tiếp được dùng nhiều nhất hiện nay. Đề thi hay hỏi hai việc: chọn loại composite nào cho xoang nào, và vì sao miếng trám bị hở, ê hoặc đổi màu.
+^ lựa chọn composite theo tình huống; thực hiện đúng quy trình phục hồi composite: cách ly, xoi mòn, keo dán, đặt từng lớp, chiếu đèn, hoàn tất; tiên lượng tuổi thọ phục hồi.
+# 1. Thành phần
+Composite có ba phần chính:
+|Thành phần|Chất điển hình|Vai trò|
+|**Khuôn nhựa**|Bis-GMA, UDMA; TEGDMA để pha loãng|Trùng hợp, làm khối vật liệu đông cứng|
+|**Hạt độn**|Thủy tinh, silica, zirconia; chiếm 30–70% thể tích|Tăng độ bền, giảm co ngót, giảm mòn, cản quang|
+|**Chất kết nối**|Silane|Gắn hạt độn với nhựa|
+Ngoài ra còn **chất khơi mào** (thường là camphorquinone, nhạy với ánh sáng xanh quanh 468 nm), chất ức chế giúp bảo quản lâu và chất màu.
+**Vì sao phải có hạt độn?** Chính phần nhựa gây co ngót, hút nước và mòn. Càng nhiều hạt độn thì phần nhựa càng ít, nên composite càng bền và co ít hơn. Đổi lại, vật liệu đặc hơn và khó chảy hơn.
+!nn Composite = nhựa + hạt độn + silane. // Nhiều hạt độn: bền hơn, co ít hơn, đặc hơn. // Camphorquinone nhạy với ánh sáng xanh khoảng 468 nm.
+# 2. Phân loại và chỉ định
+|Loại|Đặc điểm|Dùng khi|
+|**Hạt siêu mịn** (microfill)|Rất bóng nhưng cơ tính thấp|Lớp men mặt ngoài răng trước, xoang V|
+|**Lai, nano-lai, nano**|Vừa bền vừa bóng|Xoang I đến V, là loại đa dụng|
+|**Composite lỏng**|Ít hạt độn, chảy tốt, yếu hơn|Lót mỏng, xoang nhỏ, sealant; không chịu lực một mình|
+|**Bulk-fill**|Truyền sáng tốt hơn, giảm ứng suất co|Đặt một lớp dày đến 4–5 mm tùy sản phẩm|
+|**Composite tái tạo cùi**|Thường lưỡng trùng hợp|Tạo cùi quanh chốt|
+|**Composite gián tiếp**|Trùng hợp ngoài miệng|Inlay, onlay|
+!nn Đa dụng: nano-lai. // Lỏng: chỉ lót hoặc xoang nhỏ. // Bulk-fill: dày đến 4–5 mm, theo đúng hướng dẫn từng sản phẩm.
+# 3. Trùng hợp và co ngót
+Khi trùng hợp, các phân tử nhựa rời nhau nối lại thành mạng lưới và xích gần nhau hơn. Vì vậy thể tích giảm, thường khoảng 1–4%. Composite đã dán vào thành xoang nên bị giữ lại. Lực kéo sinh ra gọi là **ứng suất co ngót**.
+Nếu ứng suất lớn hơn độ bền dán: phục hồi tách khỏi răng, tạo khe hở. Nếu dán quá chắc: múi răng bị kéo vào trong, gây đau khi cắn hoặc nứt men.
+## 3.1. Yếu tố hình dạng xoang (C-factor)
+**C-factor** là tỷ số giữa số mặt composite **bị dán** và số mặt **tự do**. Mặt tự do là nơi composite còn chảy được để giải tỏa ứng suất.
+|Xoang|Mặt dán : mặt tự do|Nguy cơ ứng suất|
+|Xoang I|5 : 1|Cao nhất|
+|Xoang II (hai mặt)|4 : 2|Cao|
+|Xoang III|3 : 3|Trung bình|
+|Xoang IV|2 : 4|Thấp|
+Kết quả này hơi ngược với cảm giác thông thường: xoang I nhỏ gọn lại có ứng suất cao hơn xoang IV.
+## 3.2. Cách giảm co ngót và hậu quả
+- Đắp **từng lớp chéo dày không quá 2 mm**, mỗi lớp chạm càng ít thành càng tốt.
+- Dùng composite nhiều hạt độn; chỉ lót composite lỏng một lớp mỏng.
+- Lót GIC lai ở xoang sâu, bờ nướu trên ngà (kỹ thuật sandwich).
+- Xoang rất lớn: chọn inlay, onlay để phần co xảy ra ngoài miệng.
+!fig 5-8 | Hình 4.1. Kỹ thuật đắp từng lớp: mỗi lớp mỏng, chiếu đèn xong mới đặt lớp kế tiếp. | 125
+!truyen Đặt một khối dày vừa thiếu ánh sáng ở đáy, vừa co nhiều. Đắp từng lớp không quá 2 mm giải quyết cả hai vấn đề.
+# 4. Chiếu đèn đúng cách
+Năng lượng mà composite nhận được bằng **cường độ đèn nhân với thời gian**. Một lớp 2 mm cần khoảng 16 J/cm².
+!vd Ví dụ tính toán: Đèn 400 mW/cm² cần 40 giây (0,4 × 40 = 16 J/cm²). // Đèn 800 mW/cm² cần 20 giây (0,8 × 20 = 16 J/cm²).
+Bốn lỗi thường gặp:
+- Đầu đèn đặt **xa** composite. Thành nướu xoang II là nơi xa đèn nhất.
+- Đầu đèn đặt nghiêng, tạo vùng khuất.
+- Màu đậm hoặc đục mà không chiếu lâu hơn.
+- Không đo cường độ đèn định kỳ; đầu đèn dính nhựa cũ.
+**Trùng hợp thiếu** gây nhiều hậu quả: độ bền thấp, mòn nhanh, đổi màu, monome dư kích thích tủy, bong bờ nướu.
+Lớp bề mặt cuối cùng luôn hơi dính vì **oxy ức chế trùng hợp**. Lớp dính này giúp lớp composite kế tiếp gắn vào. Ở lớp cuối, phủ gel glycerin rồi chiếu thêm để loại bỏ nó.
+!nn Năng lượng = cường độ × thời gian, khoảng 16 J/cm² cho 2 mm. // Đầu đèn sát và vuông góc. // Trùng hợp thiếu dễ xảy ra nhất ở thành nướu xoang II.
+# 5. Quy trình phục hồi composite xoang II
+1) So màu trước khi răng khô. Kiểm tra khớp cắn, đánh dấu điểm chạm.
+2) Đặt **đê cao su**. Lấy mô sâu, bo tròn góc trong.
+3) Đặt **khuôn trám từng phần và chêm**, vòng tách kẽ để có tiếp xúc bên tốt.
+4) Xoi mòn, bôi keo, chiếu đèn (Bài 3).
+5) Dựng thành bên trước, biến xoang II thành xoang I. Đắp từng lớp không quá 2 mm.
+6) Tháo khuôn, chiếu thêm từ phía má và phía lưỡi.
+7) Chỉnh khớp, hoàn tất và đánh bóng.
+|Dấu hiệu sau trám|Nguyên nhân thường gặp|Xử trí|
+|Đau nhói khi cắn, hết ngay khi nhả|Chạm sớm; ứng suất co ngót; bong ở đáy|Chỉnh khớp; nếu còn thì trám lại từng lớp|
+|Ê lạnh thoáng qua vài ngày|Kích thích tủy có hồi phục|Theo dõi|
+|Viền trắng quanh miếng trám|Nứt men do co ngót hoặc hoàn tất khô|Mài nhẹ, dán bít bờ|
+|Viền nâu ở bờ sau nhiều năm|Vi lậu, đổi màu bờ|Phân biệt đổi màu với sâu; đánh bóng, sửa hoặc thay|
+|Nhồi nhét thức ăn|Tiếp xúc bên hở|Trám lại với khuôn từng phần và vòng tách kẽ|
+# 6. Tuổi thọ và chống chỉ định tương đối
+Composite răng sau có tuổi thọ tốt khi cách ly tốt và nguy cơ sâu thấp. Một nghiên cứu ghi nhận khoảng 92% còn tồn tại sau 5 năm và 82% sau 10 năm. Ở người **nguy cơ sâu cao**, thất bại do sâu tái phát tăng rõ.
+Cân nhắc vật liệu khác khi: không cách ly được, bờ nướu sâu dưới nướu trên ngà, xoang mất nhiều múi, nghiến răng nặng, hoặc dị ứng với nhựa.
+!nn Tiếp xúc bên tốt: khuôn từng phần + chêm + vòng tách kẽ. // Đau khi cắn sau trám: nghĩ chạm sớm trước, rồi đến co ngót. // Không cách ly được là lý do chính để không chọn composite.
+?h Xoang nào có yếu tố hình dạng (C-factor) cao nhất, do đó dễ bị ứng suất co ngót nhất khi trám composite?
+A. Xoang I ở mặt nhai răng 46 có bốn thành và một đáy
+B. Xoang II ở mặt nhai và mặt gần của răng 36
+C. Xoang III ở mặt gần răng 11 còn nguyên thành trong
+D. Xoang IV ở góc cắn gần răng 21 do chấn thương
+=A Xoang I có 5 mặt dán và chỉ 1 mặt tự do (5 : 1), composite không có chỗ để giải tỏa ứng suất. Xoang IV có nhiều mặt tự do nên ứng suất thấp.
+?h Đèn trám của phòng khám đo được 800 mW/cm². Để đạt khoảng 16 J/cm² cho một lớp composite 2 mm, cần chiếu bao lâu?
+A. 5 giây
+B. 10 giây
+C. 20 giây
+D. 40 giây
+=C 16 J/cm² chia cho 0,8 W/cm² bằng 20 giây. Đèn 400 mW/cm² mới cần 40 giây. Trên thực tế cần chiếu lâu hơn nếu đầu đèn ở xa hoặc màu đậm.
+?h Vì sao tăng hàm lượng hạt độn làm giảm co ngót trùng hợp của composite?
+A. Hạt độn nở ra khi gặp ánh sáng nên bù lại phần co ngót
+B. Hạt độn không trùng hợp, thay chỗ một phần nhựa vốn gây co
+C. Hạt độn hấp thụ hết ánh sáng nên phản ứng diễn ra chậm hơn
+D. Hạt độn gắn hóa học với ngà răng nên giữ composite tại chỗ
+=B Chỉ phần nhựa mới co khi trùng hợp. Thay một phần nhựa bằng hạt vô cơ thì lượng nhựa co ít đi. Hạt độn gắn với nhựa qua silane, không gắn trực tiếp với ngà.
+?v Hai ngày sau khi trám composite xoang I sâu răng 36, bệnh nhân đau nhói khi cắn thức ăn cứng và hết ngay khi nhả. Thử lạnh bình thường, không đau tự phát, giấy cắn cho thấy điểm chạm đậm trên miếng trám. Bước đầu tiên hợp lý nhất là gì?
+A. Lấy tủy ngay vì có dấu hiệu viêm tủy không hồi phục
+B. Kê kháng sinh năm ngày rồi hẹn bệnh nhân tái khám
+C. Tháo toàn bộ miếng trám và che tủy bằng calcium hydroxide
+D. Chỉnh điểm chạm sớm trên miếng trám rồi theo dõi lại
+=D Đau chỉ khi cắn, tủy đáp ứng bình thường và có điểm chạm đậm gợi ý chạm sớm. Chỉnh khớp là bước ít xâm lấn nhất. Nếu vẫn đau, nghĩ đến ứng suất co ngót hoặc bong lớp đáy và trám lại từng lớp.
+?v Bệnh nhân 25 tuổi, sâu mặt gần răng 25, bờ nướu còn trên men, cách ly tốt, yêu cầu thẩm mỹ. Sau trám, chỉ nha khoa đi qua kẽ răng quá dễ và hay giắt thức ăn. Sai sót nhiều khả năng nhất là gì?
+A. Chọn composite nano-lai thay vì composite siêu mịn
+B. Dùng khuôn không ép sát răng kế, thiếu chêm và vòng tách kẽ
+C. Chiếu đèn quá lâu làm composite co lại nhiều hơn bình thường
+D. Xoi mòn men quá 15 giây làm men mặt bên bị mòn đi
+=B Tiếp xúc bên hở là lỗi của khuôn và chêm. Composite không tự đẩy khuôn như amalgam khi nhồi, vì vậy phải tách kẽ bằng vòng và chêm. Các lựa chọn khác không tạo ra tiếp xúc hở.
+?c Bệnh nhân 45 tuổi, nguy cơ sâu cao, xoang II răng 47 sâu; thành nướu nằm dưới đường nối men – xê măng 1 mm, khó giữ khô hoàn toàn ở đáy nhưng phần còn lại cách ly được. Bệnh nhân không đủ điều kiện làm onlay. Phương án nào cân bằng tốt nhất?
+A. Đặt một khối bulk-fill duy nhất từ đáy đến mặt nhai để rút ngắn thời gian
+B. Lót một lớp composite lỏng thật dày ở thành nướu rồi trám composite lên trên
+C. Đặt GIC tăng cường nhựa ở thành nướu, phủ composite từng lớp ở phía trên
+D. Trám GIC truyền thống toàn bộ xoang vì vật liệu này chịu lực nhai tốt hơn
+=C Đây là kỹ thuật sandwich mở. GIC lai dính ngà, ít nhạy ẩm và phóng thích fluor nên hợp với bờ nướu trên ngà. Composite ở trên chịu lực và thẩm mỹ. Composite lỏng dày co nhiều nhất đúng ở nơi dán yếu nhất. GIC truyền thống không đủ bền cho mặt nhai răng cối lớn.

@@ -1,0 +1,93 @@
+> Nền hàm giả gần như luôn làm bằng PMMA. Các vấn đề thường gặp của hàm nhựa như rỗ, gãy, đau rát, lỏng hàm đều giải thích được từ cách trùng hợp của vật liệu này.
+^ nhận biết và lựa chọn nhựa nền hàm; phân tích lỗi của hàm nền nhựa; xử lý kích thích niêm mạc, đệm hàm và sửa hàm.
+# 1. Thành phần và phản ứng
+Nhựa nền hàm có dạng **bột và lỏng**:
+|Phần|Thành phần|Vai trò|
+|**Bột**|Hạt PMMA đã trùng hợp sẵn|Phần chính, giúp giảm co ngót|
+||Benzoyl peroxide|Chất khơi mào|
+|**Lỏng**|Methyl methacrylate (MMA)|Monome|
+||Hydroquinone|Ức chế, giúp bảo quản|
+||Glycol dimethacrylate|Nối chéo các chuỗi, chống nứt|
+Vì sao phải trộn bột đã trùng hợp với monome? Nếu chỉ dùng MMA, vật liệu co khoảng **21%** thể tích. Trộn bột : lỏng theo tỷ lệ khoảng **3 : 1** thể tích, độ co chỉ còn khoảng **7%**.
+Hỗn hợp trải qua năm giai đoạn: **cát → sợi → dẻo → cao su → cứng**. Ép nhựa vào khuôn ở **giai đoạn dẻo**, khi khối nhựa không còn dính tay.
+!nn Bột = PMMA + benzoyl peroxide. Lỏng = MMA + hydroquinone + chất nối chéo. // Trộn 3 : 1 để giảm co. // Ép ở giai đoạn dẻo.
+# 2. Nhựa nấu và nhựa tự cứng
+Hai loại chỉ khác nhau ở cách kích hoạt benzoyl peroxide.
+|Tiêu chí|Nhựa nấu (nhiệt)|Nhựa tự cứng (hóa học)|
+|Kích hoạt bằng|Nhiệt trên 60°C|Amin bậc 3|
+|Monome dư|**0,2–0,5%**|**3–5%**|
+|Độ bền, ổn định màu|Tốt hơn|Kém hơn|
+|Độ chính xác|Co do nguội nhiều hơn|Ít co do nhiệt, khít hơn|
+|Dùng cho|Nền hàm chính thức|Sửa hàm, đệm hàm, khay cá nhân, hàm tạm|
+**Monome dư** là phần MMA chưa phản ứng. Nó gây kích thích hoặc dị ứng niêm mạc và làm nhựa yếu đi.
+Hiện nay còn có nền hàm **phay CAD/CAM** từ khối PMMA đã trùng hợp ở áp suất cao. Loại này ít monome dư, ít rỗ và không co trong lúc chế tác.
+!nn Nhựa nấu ít monome dư, bền hơn. // Nhựa tự cứng: sửa hàm, đệm hàm, hàm tạm. // Dị ứng nhựa tự cứng: cân nhắc nhựa nấu kỹ hoặc phay CAD/CAM.
+# 3. Chu trình nấu và lỗi rỗ
+Phản ứng trùng hợp **tỏa nhiệt**. Nếu đun nóng quá nhanh, nhiệt trong khối nhựa vượt **100,8°C** là nhiệt độ sôi của monome. Monome bay hơi, để lại bọt.
+- Nấu chậm: **74°C trong 8 giờ**, có thể thêm 100°C trong 1 giờ.
+- Nấu nhanh: 74°C trong khoảng 2 giờ, rồi 100°C trong 1 giờ.
+- Nguội từ từ trong nước. Mở khuôn sớm khi còn nóng làm hàm **cong vênh**.
+|Kiểu rỗ|Vị trí|Nguyên nhân|
+|Rỗ do nhiệt|**Phần dày**, trung tâm|Nấu quá nhanh|
+|Rỗ do trộn|Lỗ lớn, rải rác|Tỷ lệ sai, trộn không đều|
+|Rỗ do thiếu ép|Khắp nền hàm, nền đục và nhẹ|Thiếu nhựa, ép không đủ|
+!truyen Rỗ ở phần dày của nền hàm là dấu hiệu nấu quá nhanh. Rỗ làm hàm yếu, bám màu và chứa nấm.
+# 4. Tính chất và ý nghĩa khi mang hàm
+- **Hút nước** nhẹ và nở ra, bù một phần co ngót. Để khô lâu thì co lại. Vì vậy khi tháo hàm phải **ngâm nước**.
+- **Dẫn nhiệt kém**: bệnh nhân khó cảm nhận thức ăn nóng, dễ bỏng họng.
+- **Mỏi do uốn**: hàm toàn bộ hàm trên hay **gãy ở đường giữa** vì bị uốn mỗi lần nhai.
+- **Nứt chân chim** (crazing): vết nứt li ti do dung môi như cồn, monome hoặc do khô rồi ướt lặp lại.
+- **Không cản quang**: mảnh gãy nuốt phải rất khó thấy trên phim.
+## 4.1. Vật liệu đệm hàm
+|Loại|Dùng khi|Lưu ý|
+|**Điều hòa mô** (tissue conditioner)|Niêm mạc viêm, tổn thương do hàm|Thay sau vài ngày đến một tuần|
+|**Đệm mềm** lâu dài (silicone, acrylic mềm)|Sống hàm nhọn, niêm mạc mỏng, đau dai dẳng|Dễ bám nấm Candida, dễ bong|
+|**Đệm cứng** (nhựa)|Hàm lỏng do tiêu xương, khớp cắn còn đúng|Đệm gián tiếp bằng nhựa nấu bền hơn|
+!vd Ca lâm sàng: Nữ 66 tuổi mang hàm toàn bộ mới được hai ngày, rát toàn bộ vùng niêm mạc dưới nền hàm trên, đỏ đều, không có điểm chèn ép. Hàm được đệm bằng nhựa tự cứng trực tiếp trong miệng. // Phân tích: đỏ lan tỏa đúng vùng tiếp xúc, xuất hiện sớm, nhựa tự cứng có nhiều monome dư. Nghĩ đến kích thích hoặc dị ứng monome. // Xử trí: ngừng mang hàm, ngâm nước ấm để giảm monome dư, đệm lại bằng nhựa nấu theo phương pháp gián tiếp. Nếu tái phát thì thử áp da.
+## 4.2. Hàm tháo lắp bán phần nền nhựa
+- **Dùng khi**: hàm tạm chờ lành thương, hàm chuyển tiếp, hoặc khi cần chi phí thấp.
+- **Móc** thường là **dây thép không gỉ uốn**. Móc dây dẻo hơn móc đúc Co-Cr nên đặt được ở vùng lẹm sâu hơn, khoảng 0,5 mm.
+- **Hạn chế**: nền nhựa phải dày hơn khung kim loại, che nhiều nướu, dễ lún vì ít tựa trên răng. Mang lâu mà không kiểm soát mảng bám thì dễ sâu răng và viêm nướu.
+# 5. Sửa hàm gãy
+1) Ghép khít hai mảnh, cố định rồi đổ mẫu thạch cao.
+2) Mài rộng đường gãy, tạo vát để tăng diện tích dính.
+3) **Bôi monome** lên bề mặt nhựa cũ khoảng 3 phút để nhựa mềm và dính tốt.
+4) Đắp nhựa tự cứng, trùng hợp trong nồi áp suất với nước ấm để giảm rỗ.
+5) **Tìm nguyên nhân gãy**: sống hàm tiêu làm hàm bập bênh, khớp cắn không đều, thắng môi bám sâu, nền quá mỏng. Không xử lý nguyên nhân thì hàm sẽ gãy lại.
+!nn Tháo hàm thì ngâm nước. // Gãy đường giữa hàm trên: mỏi do uốn, tìm chỗ bập bênh. // Đỏ lan tỏa sớm khi mang hàm mới: nghĩ monome dư. Đỏ khu trú: nghĩ điểm chèn ép.
+?h Trộn bột PMMA đã trùng hợp với monome thay vì dùng toàn monome nhằm mục đích chính nào?
+A. Làm nhựa cản quang để dễ thấy mảnh gãy trên phim
+B. Làm nhựa dẫn nhiệt tốt để bệnh nhân cảm nhận đồ nóng
+C. Giúp nhựa đông được ngay cả khi không có chất khơi mào
+D. Giảm lượng monome cần trùng hợp nên giảm co ngót thể tích
+=D Chỉ monome mới co khi trùng hợp. Dùng tỷ lệ bột : lỏng khoảng 3 : 1, độ co giảm từ 21% xuống khoảng 7%.
+?h Hàm nhựa sau khi nấu có nhiều lỗ rỗ tập trung ở phần dày phía lưỡi, phần mỏng thì đặc. Nguyên nhân hợp lý nhất là gì?
+A. Nấu quá nhanh, nhiệt trong phần dày vượt điểm sôi của monome
+B. Ép nhựa ở giai đoạn cát nên bột và monome chưa hòa vào nhau
+C. Quên bôi chất cách ly nên nước thạch cao thấm vào phần dày
+D. Để hàm khô quá lâu trước khi giao nên nước bay hơi tạo lỗ rỗ
+=A Phần dày tích nhiệt nhiều nhất, còn phần mỏng tỏa nhiệt nhanh. Rỗ do nhiệt vì vậy nằm ở phần dày. Rỗ do ép hoặc trộn thường rải rác khắp nền.
+?h So với nhựa nấu, nhược điểm quan trọng nhất về sinh học của nhựa tự cứng là gì?
+A. Có kim loại nặng trong thành phần chất màu
+B. Còn nhiều monome dư nên dễ kích thích niêm mạc
+C. Phóng thích fluor nên làm niêm mạc bị khô rát
+D. Trùng hợp bằng tia cực tím nên gây bỏng mô mềm
+=B Nhựa tự cứng còn 3–5% monome dư, nhựa nấu chỉ 0,2–0,5%. Monome dư gây kích thích hoặc dị ứng tiếp xúc.
+?v Hàm toàn bộ hàm trên của nam 70 tuổi gãy đường giữa lần thứ hai trong một năm. Khám: sống hàm hai bên tiêu nhiều, hàm bập bênh quanh lồi khẩu cái. Cách xử trí nào giải quyết nguyên nhân?
+A. Dán lại hai mảnh gãy bằng keo cường lực rồi giao hàm ngay
+B. Sửa bằng nhựa tự cứng và dặn bệnh nhân chỉ ăn thức ăn mềm
+C. Sửa hàm, giảm chèn vùng lồi khẩu cái và đệm lại nền hàm
+D. Làm lại hàm mới với màu nền đậm hơn để che đường gãy cũ
+=C Lồi khẩu cái cứng làm điểm tựa, hai bên sống hàm tiêu nên lún xuống khi nhai. Nền hàm bị uốn lặp lại ở đường giữa và gãy do mỏi. Phải giảm chèn vùng này và đệm khít lại; có thể tăng cường lưới kim loại.
+?v Bệnh nhân mang hàm khung có yên nhựa, sáng nào đeo lại cũng thấy chật và hơi vênh, trưa thì vừa. Hỏi ra, bệnh nhân lau khô và cất hàm trong hộp khô qua đêm. Giải thích đúng là gì?
+A. Khung kim loại co lại khi lạnh nên hàm bị nhỏ đi vào ban đêm
+B. Nhựa mất nước nên co lại, hút nước bọt trở lại thì mới vừa
+C. Niêm mạc sưng lên vào ban đêm vì không có hàm che phủ bên trên
+D. Nhựa tiếp tục trùng hợp thêm mỗi đêm nên hàm ngày càng nhỏ dần
+=B PMMA hút nước và nở nhẹ, khi khô thì co. Khô và ướt lặp lại còn gây cong vênh, nứt chân chim. Dặn ngâm hàm trong nước hoặc dung dịch phù hợp khi tháo ra.
+?c Nữ 60 tuổi mang hàm toàn bộ cũ 10 năm. Hàm lỏng, niêm mạc dưới nền đỏ, sần, đau. Kích thước dọc giảm nhẹ. Bệnh nhân muốn làm hàm mới ngay hôm nay. Trình tự nào hợp lý nhất?
+A. Lấy dấu làm hàm mới ngay để loại bỏ hàm cũ càng sớm càng tốt
+B. Đệm cứng trực tiếp bằng nhựa tự cứng lên vùng niêm mạc đang viêm
+C. Kê kháng sinh toàn thân một tuần rồi tiếp tục mang lại hàm cũ
+D. Điều hòa mô, kiểm soát nấm, đợi niêm mạc lành rồi mới lấy dấu
+=D Lấy dấu trên niêm mạc viêm, biến dạng thì hàm mới sẽ không khít khi mô lành. Cần để mô phục hồi: đặt vật liệu điều hòa mô, thay định kỳ, vệ sinh hàm, tháo hàm ban đêm, điều trị nấm nếu có. Đệm nhựa tự cứng lên niêm mạc viêm làm kích thích nặng thêm.

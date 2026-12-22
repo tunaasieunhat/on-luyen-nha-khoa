@@ -1,0 +1,79 @@
+> Amalgam đang được loại bỏ dần, nhưng vẫn có mặt trong đề thi. Bạn cần nhận biết phục hồi amalgam cũ, biết khi nào giữ, khi nào thay và tháo thế nào cho an toàn.
+^ nhận biết phục hồi amalgam cũ; quyết định giữ, sửa hoặc thay; tiên lượng tuổi thọ phục hồi theo vật liệu; bảo đảm an toàn cho bệnh nhân, nhân viên và môi trường.
+# 1. Amalgam còn được dùng không?
+- **Tại Việt Nam**: Công văn 261/KCB-QLCL&CĐT năm 2019 của Cục Quản lý Khám, chữa bệnh đề nghị **không dùng amalgam cho trẻ dưới 15 tuổi, phụ nữ mang thai và cho con bú từ 01/4/2019**, và xây dựng lộ trình ngừng sử dụng từ 01/01/2021.
+- **Trên thế giới**: tháng 11/2025, hội nghị COP-6 của Công ước Minamata thống nhất **ngừng sản xuất, xuất và nhập khẩu amalgam nha khoa vào năm 2034**, có ngoại lệ theo nhu cầu của người bệnh.
+Lý do chính là **ô nhiễm thủy ngân ra môi trường**. Vì vậy phục hồi mới hiện nay ưu tiên composite, GIC và phục hồi gián tiếp. Nhưng rất nhiều bệnh nhân vẫn đang mang miếng trám amalgam cũ.
+!nn Việt Nam: không dùng cho trẻ dưới 15 tuổi, phụ nữ mang thai, cho con bú (từ 01/4/2019). // Thế giới: ngừng vào năm 2034. // Lý do chính: thủy ngân gây ô nhiễm môi trường.
+# 2. Thành phần và phản ứng đông cứng
+Amalgam tạo ra khi trộn **thủy ngân lỏng** với **mạt hợp kim** (bạc, thiếc, đồng, có thể có kẽm). Thủy ngân chiếm khoảng một nửa khối lượng.
+|Pha|Là gì?|Đặc điểm|
+|**Gamma (γ)**: Ag₃Sn|Hạt hợp kim chưa phản ứng|Bền nhất|
+|**Gamma 1 (γ₁)**: Ag₂Hg₃|Chất nền bao quanh|Bền vừa|
+|**Gamma 2 (γ₂)**: Sn–Hg|Sản phẩm phản ứng với thiếc|**Yếu nhất, dễ ăn mòn nhất**|
+Ở **amalgam nhiều đồng** (đồng 12–30%), thiếc ưu tiên phản ứng với đồng, nên gần như **không còn pha γ₂**. Vì vậy loại này bền hơn, ít ăn mòn hơn và giữ bờ tốt hơn.
+!nn γ₂ là pha yếu nhất, dễ ăn mòn nhất. // Nhiều đồng → không có γ₂ → bền hơn. // Khoảng một nửa khối lượng là thủy ngân.
+# 3. Tính chất và biểu hiện lâm sàng
+|Tính chất|Biểu hiện bạn thấy trên bệnh nhân|
+|**Giòn, chịu nén tốt, chịu căng kém**|Mẻ bờ mỏng, gãy ở eo xoang II|
+|**Không dính vào răng**|Cần xoang hội tụ, có lưu giữ cơ học; mất nhiều mô răng lành|
+|**Tính chảy** (creep): biến dạng chậm dưới lực nhai|Bờ trồi lên rồi gãy, tạo rãnh quanh miếng trám|
+|**Ăn mòn**|Bề mặt xám, nhưng sản phẩm ăn mòn **lấp khe bờ**, giảm vi lậu theo thời gian|
+|**Dẫn nhiệt tốt**|Ê lạnh sau trám nếu không có lớp nền|
+|**Giãn nở trì hoãn**: amalgam có kẽm bị ẩm khi nhồi, sinh khí hydro|Đau, miếng trám trồi lên sau vài ngày|
+|Ion kim loại thấm vào ngà|Ngà quanh miếng trám xám đen, dễ nhầm với sâu|
+**Hình xăm amalgam** (amalgam tattoo) là mảng xanh xám phẳng ở nướu hoặc niêm mạc má do mảnh amalgam vùi vào mô. Phim quanh chóp có thể thấy hạt cản quang. Nếu không thấy hạt cản quang hoặc tổn thương thay đổi, phải sinh thiết để loại trừ tổn thương sắc tố khác, trong đó có u hắc tố.
+!vd Ca lâm sàng: Miếng trám amalgam răng 36 đặt 15 năm trước. Bờ có rãnh nông, bề mặt xỉn. Không ê, không đau, phim không thấy sâu bên dưới. // Phân tích: rãnh bờ nông và xỉn màu **không** đồng nghĩa với sâu tái phát. // Xử trí: đánh bóng, theo dõi. Thay ngay sẽ mất thêm mô răng mà không có lợi ích rõ.
+# 4. Khi nào thay, khi nào giữ?
+|Tình trạng|Quyết định|
+|Xỉn màu, rãnh bờ nông, không triệu chứng|**Giữ**, đánh bóng, theo dõi|
+|Mẻ nhỏ một chỗ, phần còn lại tốt|**Sửa chữa** tại chỗ|
+|Sâu tái phát, gãy khối trám, hở lớn|**Thay**|
+|Nứt múi răng, đau khi cắn|Tháo để khảo sát đường nứt, phục hồi bọc múi|
+|Tổn thương dạng lichen đúng chỗ tiếp xúc|Cân nhắc thay|
+|Bệnh nhân sợ thủy ngân, miếng trám còn tốt|Giải thích; **không tháo chỉ vì lo ngại**, nhất là ở phụ nữ mang thai|
+Tháo miếng trám làm phóng thích hơi thủy ngân nhiều hơn so với để yên. Vì vậy tháo một miếng trám còn tốt là tăng phơi nhiễm chứ không giảm.
+# 5. Tháo amalgam an toàn
+1) Đặt **đê cao su**, bảo vệ mắt và áo cho bệnh nhân.
+2) Dùng mũi khoan mới, **phun nước nhiều**, hút mạnh sát răng.
+3) Cắt miếng trám thành **mảnh lớn** rồi bẩy ra, không mài thành bột.
+4) Phòng thông thoáng; nhân viên đeo khẩu trang và kính.
+5) Thu gom amalgam vào **hộp kín có nhãn**, xử lý như chất thải nguy hại. Không bỏ vào rác thường, không đổ vào bồn, **không cho vào nồi hấp**.
+!truyen Miếng trám amalgam cũ còn tốt thì theo dõi. Khi cần tháo thì dùng đê, phun nước, hút mạnh và cắt mảnh lớn để giảm hơi thủy ngân.
+!nn Bờ nứt nông, xỉn màu: chưa phải lý do để thay. // Tháo: đê, nước, hút mạnh, mảnh lớn. // Rác amalgam là chất thải nguy hại, không hấp nhiệt.
+?h Vì sao amalgam nhiều đồng bền và ít bị ăn mòn hơn amalgam ít đồng?
+A. Đồng làm thủy ngân bay hơi hết nên khối trám không còn thủy ngân
+B. Đồng tạo liên kết hóa học với men răng nên bờ miếng trám kín hơn
+C. Đồng làm khối trám nở ra liên tục nên luôn ép sát vào thành xoang
+D. Đồng phản ứng với thiếc nên hầu như không tạo ra pha gamma 2
+=D Pha γ₂ (thiếc – thủy ngân) yếu và dễ ăn mòn nhất. Khi đủ đồng, thiếc kết hợp với đồng thay vì với thủy ngân. Amalgam không dính hóa học vào men.
+?h Bốn ngày sau khi trám amalgam có kẽm, bệnh nhân đau tăng dần và miếng trám trồi lên mặt nhai. Hồ sơ ghi nước bọt tràn vào lúc nhồi. Cơ chế nào giải thích đúng?
+A. Kẽm phản ứng với nước sinh khí hydro làm khối trám giãn nở muộn
+B. Thủy ngân dư chảy xuống đáy xoang và đẩy khối trám trồi lên
+C. Pha gamma 2 hút nước bọt và trương lên giống như vật liệu nhựa
+D. Thiếc bị oxy hóa thành khối xốp đẩy miếng trám ra khỏi xoang
+=A Đây là giãn nở trì hoãn. Phản ứng Zn + H₂O tạo H₂ bị nhốt trong khối trám, áp lực tăng sau vài ngày. Phòng ngừa: cách ly tốt khi nhồi.
+?h Vì sao miếng trám amalgam lâu năm thường ít vi lậu hơn lúc mới trám?
+A. Amalgam nở liên tục theo năm tháng nên ép chặt vào thành xoang
+B. Sản phẩm ăn mòn tích lại và lấp dần khe giữa amalgam và răng
+C. Ngà răng mọc thêm về phía miếng trám nên khe hở được lấp đầy
+D. Amalgam dần dần tạo được liên kết hóa học với canxi của ngà răng
+=B Đây là mặt có lợi của ăn mòn khu trú ở bờ. Amalgam không dính vào răng và không nở liên tục.
+?v Nữ 30 tuổi, mang thai 5 tháng, yêu cầu tháo hết ba miếng trám amalgam cũ vì đọc thấy thủy ngân hại thai. Khám: các miếng trám kín, không sâu tái phát, không triệu chứng. Tư vấn nào đúng nhất?
+A. Tháo ngay cả ba miếng trong tam cá nguyệt thứ hai cho an toàn
+B. Tháo từng miếng cách nhau một tuần, thay bằng amalgam nhiều đồng
+C. Chưa tháo lúc này, vì tháo làm tăng phơi nhiễm hơi thủy ngân
+D. Kê thuốc thải thủy ngân trước rồi tháo toàn bộ sau khi thuốc hết
+=C Miếng trám còn tốt phóng thích rất ít thủy ngân. Tháo tạo hơi và bụi, tăng phơi nhiễm không cần thiết trong thai kỳ. Cần giải thích, theo dõi và chăm sóc dự phòng. Amalgam mới cũng không được dùng cho phụ nữ mang thai.
+?v Khám nam 50 tuổi thấy mảng xanh xám phẳng 4 mm ở nướu cạnh răng 46, răng này có miếng trám amalgam cũ. Tổn thương không đau, bệnh nhân không rõ có từ khi nào. Bước tiếp theo hợp lý là gì?
+A. Chụp phim quanh chóp tìm hạt cản quang, không thấy thì sinh thiết
+B. Kết luận hình xăm amalgam ngay và không cần theo dõi thêm
+C. Đốt laser xóa mảng màu rồi theo dõi màu sắc sau một tháng
+D. Kê kháng sinh và nước súc miệng rồi hẹn tái khám sau một tuần
+=A Vị trí gợi ý hình xăm amalgam, nhưng tổn thương sắc tố ở miệng phải loại trừ u hắc tố. Hạt cản quang giúp xác nhận. Nếu không có bằng chứng, cần sinh thiết. Không được phá hủy tổn thương sắc tố khi chưa có chẩn đoán.
+?c Nam 48 tuổi đau nhói khi cắn vào răng 46, răng có miếng trám amalgam rộng ba mặt đã 18 năm. Thử lạnh đau nhẹ hết nhanh, gõ dọc không đau, cắn trên que thử ở múi gần trong thì đau khi nhả. Phim không thấy tổn thương chóp. Hướng xử trí nào hợp lý nhất?
+A. Đánh bóng lại miếng trám amalgam và hẹn theo dõi sau 6 tháng
+B. Nhổ răng 46 vì răng nứt luôn có tiên lượng xấu trong mọi trường hợp
+C. Trám đè thêm một lớp composite lên trên miếng amalgam hiện có
+D. Tháo miếng trám để tìm đường nứt, rồi phục hồi có bọc phủ múi răng
+=D Đau khi nhả lực ở một múi gợi ý hội chứng răng nứt. Xoang rộng làm múi yếu, amalgam không dán nên không giữ múi lại. Cần tháo trám, xác định đường nứt, đánh giá tủy, rồi bọc phủ múi bằng onlay hoặc mão. Răng nứt không lan xuống chân vẫn có tiên lượng tốt.

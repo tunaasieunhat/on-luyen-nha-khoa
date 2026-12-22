@@ -1,0 +1,37 @@
+> Sách này giúp bạn ôn phần **vật liệu nha khoa** cho kỳ kiểm tra đánh giá năng lực hành nghề bác sĩ Răng Hàm Mặt. Sách không đi theo thứ tự chương của giáo trình vật liệu thông thường, mà đi theo những gì đề thi yêu cầu bạn làm được.
+# 1. Kỳ thi hỏi như thế nào?
+Nghị quyết 24/NQ-HĐYKQG ngày 18/12/2026 của Hội đồng Y khoa Quốc gia quy định:
+- Đề gồm **150 câu hỏi**, làm trong **180 phút**, thi trong một buổi. Tính trung bình, bạn có **72 giây cho mỗi câu**.
+- Các câu hỏi mẫu kèm theo nghị quyết đều là **tình huống lâm sàng** có 4 lựa chọn A, B, C, D.
+- Mỗi câu mẫu được ghi rõ chuyên ngành, bệnh lý hoặc tình huống, năng lực cần đo và mức độ nhận thức. Phần lớn ở mức **áp dụng**; một số câu ở mức phân tích và đánh giá.
+Vì vậy đề ít khi hỏi thẳng "thành phần của GIC là gì". Đề thường mô tả một bệnh nhân rồi hỏi bạn **chọn vật liệu nào**, **xử lý bề mặt ra sao**, hoặc **vì sao phục hồi thất bại**.
+!vd Ví dụ cách đề chuyển lý thuyết thành tình huống: Lý thuyết: GIC dính hóa học với răng, phóng thích fluor, ít nhạy ẩm hơn composite nhưng kém bền và kém thẩm mỹ. // Tình huống: bệnh nhân 72 tuổi, khô miệng, sâu chân răng 33 sát nướu, khó cách ly. Vật liệu nào phù hợp? // Người học thuộc lòng thấy hai câu khác nhau. Người hiểu cơ chế thấy đó là một câu.
+# 2. Đề yêu cầu gì về vật liệu?
+Sách **Vấn đề thiết yếu** nêu ba mục tiêu cốt lõi của môn Vật liệu nha khoa. NQ 24 nêu các chuẩn đầu ra lâm sàng có dùng kiến thức vật liệu. Bảng dưới ghép hai nguồn lại và chỉ ra bài cần đọc.
+|Yêu cầu của đề|Học ở bài|
+|Giải thích thành phần, phản ứng đông cứng và tính chất của xi măng, composite, sứ, hợp kim, hệ thống dán, vật liệu lấy dấu, đổ mẫu, cách ly|1, 3, 4, 5, 8–13|
+|Phân tích tính tương hợp sinh học, các thử nghiệm và tác động lên môi trường miệng|2|
+|Chọn vật liệu trám theo xoang I–V, khả năng cách ly, nguy cơ sâu và tuổi|4, 5, 6, 16, 17|
+|Che tủy: calcium hydroxide, MTA, calcium silicate|7|
+|Chọn vật liệu phục hình: hợp kim, sứ – kim loại, zirconia, lithium disilicate; độ bền, thẩm mỹ, mài mòn răng đối diện, độ dày cần thiết|9, 10, 17|
+|Chọn xi măng gắn (GIC, xi măng nhựa) và cơ chế dán|3, 8|
+|Lấy dấu bằng alginate, silicone; sai sót thao tác làm phục hình không chính xác|12, 13|
+|Nhựa nền hàm và hợp kim khung cho hàm tháo lắp|9, 11|
+|Bơm rửa, băng thuốc, trám bít ống tủy; chốt sợi và chốt kim loại|14|
+|Vật liệu ghép, màng, implant, chỉ khâu, vật liệu cầm máu, nẹp cố định|15|
+|Fluor, sealant, SDF|16|
+## Từ ngữ trong đề
+Nghị quyết 24 dùng từ theo cách gọi miền Bắc, có ghi kèm từ miền Nam. Bạn nên quen cả hai để không mất thời gian khi làm bài.
+|Từ trong đề|Từ dùng trong sách này|
+|Hàn răng, vật liệu hàn|Trám răng, vật liệu trám|
+|Chụp răng|Mão răng|
+|Lợi|Nướu|
+|Hàn bít hố rãnh|Trám bít hố rãnh (sealant)|
+|Lấy cao răng|Lấy vôi răng|
+# 3. Cách dùng sách
+1) Đọc phần lý thuyết. Mỗi mục đi theo thứ tự: **cơ chế → tính chất → ứng dụng**. Thuật ngữ được giải thích ngay lần đầu gặp.
+2) Đọc ô **Nhớ nhanh** cuối mỗi mục. Đây là phần cần thuộc.
+3) Đọc truyện vui. Mỗi truyện chỉ giữ một ý, là ý dễ sai nhất của bài.
+4) Làm câu hỏi tự lượng giá trước khi xem đáp án. Phần giải thích nói rõ vì sao đáp án đúng và vì sao các lựa chọn khác sai.
+5) Trước ngày thi, đọc lại Bài 17. Bài này gom toàn bộ sách thành các bảng quyết định.
+!warn **Lưu ý:** con số trong sách (độ bền, thời gian đông, nồng độ) là giá trị tham khảo từ tài liệu. Khi làm lâm sàng, bạn luôn theo hướng dẫn của nhà sản xuất cho đúng sản phẩm đang dùng.

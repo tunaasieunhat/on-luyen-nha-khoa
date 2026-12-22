@@ -1,0 +1,92 @@
+> Tủy sống là "vật liệu" tốt nhất mà bác sĩ cần giữ lại. Bài này trả lời ba câu hỏi: khi nào cần lót, dùng vật liệu gì khi lộ tủy, và vì sao các khuyến cáo mới ưu tiên calcium silicate.
+^ chỉ định và thực hiện che tủy gián tiếp, trực tiếp và lấy tủy buồng; chọn calcium hydroxide, MTA, calcium silicate phù hợp tình huống.
+# 1. Khái niệm
+|Thuật ngữ|Nghĩa|Vật liệu|
+|**Trám lót** (liner)|Lớp rất mỏng đặt sát ngà gần tủy|Ca(OH)₂, calcium silicate, GIC lai|
+|**Trám nền** (base)|Lớp dày hơn, thay ngà đã mất, cách nhiệt, chịu lực|GIC, GIC lai, calcium silicate|
+|**Che tủy gián tiếp**|Che phủ khi tủy **chưa lộ**|Ca(OH)₂, calcium silicate, GIC lai|
+|**Che tủy trực tiếp**|Che phủ khi tủy **đã lộ**|Calcium silicate (ưu tiên), Ca(OH)₂|
+|**Lấy tủy buồng**|Cắt bỏ tủy buồng, giữ tủy chân|MTA, calcium silicate|
+Tủy tự bảo vệ bằng cách tạo **ngà thứ ba**. Nếu nguyên bào ngà còn sống, chúng tự tạo ngà **phản ứng**. Nếu nguyên bào ngà đã chết, tế bào gốc của tủy biệt hóa thành tế bào giống nguyên bào ngà và tạo ngà **sửa chữa**. Vật liệu che tủy tốt là vật liệu thuận lợi cho quá trình này và **bít kín vi khuẩn**.
+!nn Chưa lộ tủy: gián tiếp. Đã lộ: trực tiếp. // Vật liệu tốt = kích thích tạo ngà + bít kín. // Bít kín vi khuẩn quan trọng không kém bản thân vật liệu.
+# 2. Calcium hydroxide – Ca(OH)₂
+**Cơ chế**: phóng thích ion OH⁻, pH khoảng 12,5. pH cao diệt khuẩn và gây hoại tử một lớp tủy rất mỏng. Bên dưới lớp này, tủy tạo **cầu ngà**.
+- **Ưu điểm**: rẻ, dễ dùng, nhiều năm kinh nghiệm.
+- **Nhược điểm**: tan dần theo thời gian, không dính vào ngà, độ bền thấp, cầu ngà thường có **khuyết dạng đường hầm** nên không kín.
+Vì tan, Ca(OH)₂ chỉ đặt một chấm nhỏ ở nơi sâu nhất, không để ra bờ xoang, và phải có lớp nền kín phủ lên trên.
+# 3. MTA và xi măng calcium silicate
+Nhóm này gồm **MTA**, **Biodentine** và các sản phẩm tương tự. Thành phần chính là tricalcium silicate và dicalcium silicate. Vật liệu đông bằng cách **phản ứng với nước**, vì vậy **đông được trong môi trường ẩm**, kể cả khi có dịch mô.
+Khi đông, vật liệu sinh ra Ca(OH)₂ tại chỗ. Nhờ vậy nó có tác dụng sinh học giống Ca(OH)₂, nhưng khối vật liệu **ít tan và bít kín hơn**.
+|Tiêu chí|Ca(OH)₂|MTA|Biodentine|
+|Thời gian đông|Vài phút (dạng hai bột nhão)|Khoảng 2–3 giờ hoặc hơn|Khoảng 12 phút|
+|Độ tan|Cao|Thấp|Thấp|
+|Bít kín|Kém|Tốt|Tốt|
+|Cầu ngà|Có khuyết đường hầm|Dày, đều hơn|Dày, đều hơn|
+|Nhược điểm riêng|Tiêu dần dưới miếng trám|**Đổi màu răng**, khó thao tác, đắt|Đắt|
+MTA cổ điển chứa **bismuth oxide** để cản quang. Chất này có thể làm răng xám đi. Vì vậy ở răng cửa nên chọn loại không có bismuth.
+!nn Calcium silicate đông nhờ nước, dùng được khi ẩm. // Ít tan và kín hơn Ca(OH)₂. // MTA có bismuth: tránh ở răng cửa. // Biodentine đông nhanh, khoảng 12 phút.
+# 4. ZOE (oxit kẽm – eugenol)
+Eugenol làm dịu tủy và kháng khuẩn khi còn **lớp ngà ngăn cách**. Vật liệu này dùng trám tạm rất tốt. Có hai điều cấm cần nhớ:
+- **Không đặt trực tiếp lên tủy lộ** ở răng vĩnh viễn: eugenol gây độc tế bào.
+- **Không đặt dưới composite**: eugenol dư ức chế trùng hợp nhựa.
+!truyen Eugenol dịu tủy khi còn lớp ngà ngăn cách. Khi tủy đã lộ, chọn calcium silicate hoặc Ca(OH)₂, rồi phục hồi kín bên trên.
+# 5. Quyết định khi gặp sâu sâu
+Nguyên tắc hiện nay là **không cố lấy sạch ngà mềm sát tủy** nếu làm vậy có thể lộ tủy. Lấy sạch mô sâu ở quanh bờ để dán kín; ở đáy sát tủy, để lại lớp ngà mềm hoặc dai rồi phục hồi kín ngay. Đây là **lấy mô sâu chọn lọc**.
+|Tình huống|Xử trí|Vật liệu|
+|Sâu sâu, chưa lộ, tủy bình thường hoặc viêm có hồi phục|Lấy mô sâu chọn lọc, phục hồi kín|Có thể phủ calcium silicate hoặc GIC lai ở vùng sâu nhất|
+|Lộ tủy nhỏ do sửa soạn hoặc chấn thương mới, tủy cầm máu được|Che tủy trực tiếp|MTA, Biodentine; Ca(OH)₂ nếu không có|
+|Lộ tủy do sâu, chảy máu khó cầm|Lấy tủy buồng một phần hoặc toàn phần|MTA, Biodentine|
+|Viêm tủy không hồi phục, hoại tử|Điều trị tủy (hoặc lấy tủy buồng ở ca chọn lọc)|Xem Bài 14|
+Hướng dẫn châu Âu năm 2026 (EFCD, ESE, ORCA) có hai điểm mới nên nhớ:
+- Che tủy và lấy tủy buồng: **ưu tiên calcium silicate hơn Ca(OH)₂** vì kết quả lâm sàng tốt hơn.
+- **Lót thường quy** cho mọi xoang sâu không cho thấy lợi ích rõ. Phục hồi dán kín mới là yếu tố quyết định.
+!tip Khi làm bài thi: nếu các lựa chọn có cả MTA (hoặc calcium silicate) và Ca(OH)₂ cho **che tủy trực tiếp**, nghiêng về calcium silicate. Nếu chỉ có Ca(OH)₂, đó vẫn là đáp án chấp nhận được.
+## 5.1. Các bước che tủy trực tiếp
+1) Đặt đê cao su, sát khuẩn xoang.
+2) Cầm máu bằng bông ẩm tẩm **NaOCl** ấn nhẹ, tối đa khoảng 5–10 phút. Không cầm được máu nghĩa là tủy viêm sâu hơn, chuyển sang lấy tủy buồng.
+3) Phủ calcium silicate lên điểm lộ, dày khoảng 1,5–2 mm và phủ rộng ra ngà quanh.
+4) Trám nền GIC lai, rồi phục hồi composite kín ngay trong buổi hẹn nếu được.
+5) Tái khám 6 tháng, 12 tháng: hỏi triệu chứng, thử tủy, chụp phim.
+# 6. Răng sữa
+|Thủ thuật|Vật liệu|Lưu ý|
+|Lấy tủy buồng răng sữa|**MTA** (kết quả tốt nhất), sắt sulfate, formocresol|Ca(OH)₂ dễ gây **nội tiêu** ở răng sữa nên không ưu tiên|
+|Trám bít ống tủy răng sữa|ZOE không có chất tăng cường, Ca(OH)₂ + iodoform|Vật liệu phải **tiêu được** cùng chân răng sữa|
+Formocresol hiệu quả nhưng chứa formaldehyde, có lo ngại về độc tính, nên ngày càng ít dùng.
+!vd Ca lâm sàng: Nam 16 tuổi, sâu lớn răng 36, đau thoáng qua khi uống lạnh. Khi lấy mô sâu, lộ tủy 0,8 mm, máu đỏ tươi, ép bông tẩm NaOCl 3 phút thì cầm. // Phân tích: triệu chứng gợi ý viêm tủy có hồi phục, cầm được máu, có đê. // Xử trí: phủ Biodentine hoặc MTA, trám nền GIC lai, composite kín. Hẹn tái khám 6 và 12 tháng.
+!nn Lấy mô sâu chọn lọc để tránh lộ tủy. // Cầm máu trong 5–10 phút là điều kiện che tủy trực tiếp. // Răng sữa: MTA cho lấy tủy buồng; Ca(OH)₂ dễ gây nội tiêu.
+?h Vì sao xi măng calcium silicate như MTA dùng được ở nơi có dịch mô, trong khi composite thì không?
+A. MTA chứa nhiều hạt độn nên đẩy được dịch mô ra khỏi xoang
+B. MTA đông bằng phản ứng với nước nên độ ẩm không cản trở
+C. MTA trùng hợp nhờ ánh sáng xanh xuyên được qua lớp dịch
+D. MTA có eugenol làm khô bề mặt mô trước khi đông cứng
+=B Calcium silicate là xi măng thủy hóa: nước là chất tham gia phản ứng. Composite trùng hợp gốc tự do và cần bề mặt cách ly để dán.
+?h Nhược điểm nào của calcium hydroxide khiến nó phải được phủ một lớp nền kín bên trên?
+A. Co ngót trùng hợp mạnh nên tách khỏi đáy xoang ngay sau khi đặt
+B. Dẫn nhiệt rất cao nên truyền nóng lạnh thẳng vào buồng tủy
+C. Ức chế trùng hợp composite do còn nhiều gốc phenol tự do
+D. Tan dần theo thời gian và không dính nên không bít kín được
+=D Ca(OH)₂ tan, yếu và không dính vào ngà. Lớp nền GIC lai ở trên giúp chịu lực và bít kín. C mô tả eugenol.
+?h MTA cổ điển thường tránh dùng ở răng cửa vì lý do gì?
+A. Bismuth oxide trong thành phần có thể làm răng đổi màu xám
+B. Vật liệu này nở rất mạnh khi đông nên dễ làm nứt thân răng
+C. Vật liệu này không cản quang nên khó theo dõi trên phim
+D. Độ pH của vật liệu quá thấp nên gây tiêu cổ răng về sau
+=A Bismuth oxide là chất cản quang, có thể phản ứng làm sậm màu răng. MTA có pH kiềm và cản quang rõ, nên C và D sai.
+?v Nữ 9 tuổi, răng 11 gãy thân lộ tủy 2 mm cách đây 5 giờ, chóp chưa đóng, tủy đỏ hồng, chảy máu cầm được. Hướng xử trí nào phù hợp nhất?
+A. Lấy tủy toàn bộ và trám bít bằng gutta-percha trong một hẹn
+B. Đặt ZOE trực tiếp lên tủy lộ để giảm đau rồi theo dõi
+C. Lấy tủy buồng một phần, phủ calcium silicate, phục hồi kín
+D. Nhổ răng 11 và làm hàm giữ khoảng cho đến khi trưởng thành
+=C Răng chưa đóng chóp cần giữ tủy sống để chân răng tiếp tục phát triển. Lộ tủy trên 1 mm và đã vài giờ thì lấy tủy buồng một phần cho kết quả tốt. Chọn calcium silicate không có bismuth để tránh đổi màu. ZOE không đặt trực tiếp lên tủy.
+?v Khi lấy mô sâu răng 46 ở bệnh nhân 22 tuổi, tủy đáp ứng lạnh bình thường, phim thấy sâu sát tủy. Quanh bờ đã sạch và cứng, đáy còn lớp ngà dai, bác sĩ lo sẽ lộ tủy nếu lấy tiếp. Cách làm nào đúng?
+A. Lấy tiếp đến khi ngà cứng hoàn toàn, lộ tủy thì che tủy sau
+B. Dừng lại, giữ lớp ngà dai ở đáy và phục hồi dán kín ngay
+C. Lấy tủy dự phòng để tránh viêm tủy trong những năm sau đó
+D. Đặt bông tẩm eugenol và để hở xoang cho đến khi hết ê buốt
+=B Đây là lấy mô sâu chọn lọc. Vi khuẩn còn lại ở đáy bị cắt nguồn dinh dưỡng khi phục hồi kín, tủy có thời gian tạo ngà thứ ba. Lấy sạch đến ngà cứng ở đáy làm tăng nguy cơ lộ tủy.
+?c Che tủy trực tiếp răng 26 cho bệnh nhân 40 tuổi, lộ tủy do sâu. Sau khi ép bông tẩm NaOCl 10 phút, máu vẫn chảy đỏ sậm. Bệnh nhân có đau tự phát nhẹ tuần trước. Quyết định nào hợp lý nhất?
+A. Đặt Ca(OH)₂ dày để cầm máu bằng tác dụng hoại tử rồi trám
+B. Đặt MTA ngay trên điểm lộ vì vật liệu này đông được khi có máu
+C. Đặt composite lỏng trực tiếp lên tủy để bít kín điểm lộ tức thì
+D. Lấy tủy buồng, đánh giá cầm máu ở miệng ống tủy rồi quyết định
+=D Không cầm được máu và có đau tự phát cho thấy viêm đã lan sâu hơn điểm lộ. Che tủy trực tiếp có nguy cơ thất bại cao dù dùng vật liệu tốt. Lấy tủy buồng để bỏ phần viêm; nếu tủy chân cầm máu được thì phủ calcium silicate, nếu không thì điều trị tủy toàn bộ.

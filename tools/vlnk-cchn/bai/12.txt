@@ -1,0 +1,92 @@
+> Phục hình không thể chính xác hơn dấu. Bài này giúp bạn chọn đúng vật liệu lấy dấu và nhận ra lỗi trên dấu trước khi gửi labo.
+^ lựa chọn vật liệu lấy dấu (alginate, silicone); phân tích sai sót thao tác vật liệu ảnh hưởng độ chính xác của phục hình; lấy dấu implant.
+# 1. Phân loại
+|Nhóm|Vật liệu|Đặc điểm chung|
+|**Không đàn hồi**|Thạch cao lấy dấu, ZOE, hợp chất nhiệt dẻo (compound)|Không qua được vùng lẹm; dùng cho hàm mất răng|
+|**Đàn hồi – hydrocolloid**|Agar (hoàn nguyên), **alginate** (không hoàn nguyên)|Chứa nhiều nước, kém ổn định kích thước|
+|**Đàn hồi – elastomer**|**Silicone cộng (PVS)**, silicone trùng ngưng, **polyether**, polysulfide|Chính xác, ổn định hơn|
+"Hoàn nguyên" nghĩa là đun nóng thì lỏng, để nguội thì đông, dùng lại được. Alginate đông bằng phản ứng hóa học nên không hoàn nguyên.
+# 2. Alginate
+**Phản ứng**: natri hoặc kali alginate gặp ion canxi tạo thành **calcium alginate** không tan, ở dạng gel. **Natri phosphate** được thêm vào để làm chậm phản ứng, cho bác sĩ có thời gian thao tác.
+- Nước **ấm** thì đông **nhanh**, nước **mát** thì đông **chậm**. Đây là cách an toàn nhất để chỉnh thời gian. Không chỉnh bằng cách đổi tỷ lệ bột – nước.
+- Lớp alginate cần dày ít nhất **3 mm** giữa khay và răng.
+- Giữ yên khoảng 2–3 phút sau khi gel hóa rồi gỡ **dứt khoát một động tác**. Kéo từ từ hoặc lắc làm rách và biến dạng.
+**Vì sao phải đổ mẫu ngay?** Alginate chứa phần lớn là nước.
+- Để ngoài không khí: mất nước, **co lại** (syneresis).
+- Ngâm trong nước: hút nước, **nở ra** (imbibition).
+Nên đổ mẫu trong khoảng **10–15 phút**, chậm nhất 30 phút. Trong lúc chờ, bọc khăn giấy ẩm và cho vào túi kín.
+**Dùng cho**: mẫu nghiên cứu, mẫu hàm đối, khay cá nhân, hàm tháo lắp nền nhựa, chỉnh nha. **Không dùng** lấy dấu sau cùng cho mão và cầu.
+!nn Nước ấm: đông nhanh; nước mát: đông chậm. // Dày ≥ 3 mm. // Gỡ dứt khoát. // Khô thì co, ngâm thì nở: đổ mẫu sớm.
+# 3. Elastomer
+|Tiêu chí|Silicone cộng (PVS)|Polyether|Silicone trùng ngưng|
+|Sản phẩm phụ|Không (có thể sinh khí hydro)|Không|**Cồn** bay hơi|
+|Co sau 24 giờ|Ít nhất, khoảng 0,15%|Khoảng 0,2%|Khoảng 0,4–0,6%|
+|Tính ưa nước|Kỵ nước, có loại cải tiến|**Ưa nước nhất**|Kỵ nước|
+|Độ cứng khi gỡ|Vừa|**Cứng, khó gỡ ở vùng lẹm**|Vừa|
+|Đổ mẫu|Được sau vài ngày; đổ nhiều lần|Trong vài ngày, giữ khô|Trong 30 phút|
+|Cần tránh|**Lưu huỳnh** (găng latex)|Nước, ẩm lâu|Để lâu mới đổ|
+!fig 18-5 | Hình 12.1. Độ co sau 24 giờ của các vật liệu lấy dấu đàn hồi: silicone trùng ngưng co nhiều nhất, silicone cộng co ít nhất. Con số thay đổi theo sản phẩm và cách đo, bạn cần nhớ thứ tự. | 120
+**Vì sao silicone cộng ổn định nhất?** Phản ứng cộng không sinh ra chất bay hơi. Silicone trùng ngưng sinh ra cồn; cồn bay đi thì dấu co lại.
+**Vì sao lưu huỳnh cản trở đông?** Silicone cộng cần **xúc tác platin**. Hợp chất lưu huỳnh trong găng latex và một số chất co nướu làm hỏng xúc tác này. Vì vậy trộn putty bằng găng không chứa lưu huỳnh (ví dụ vinyl) và rửa sạch rãnh nướu trước khi bơm.
+!truyen Silicone cộng không đông hoặc dính nhão bề mặt: nghĩ ngay đến lưu huỳnh từ găng latex hoặc chất cầm máu còn sót.
+!nn Silicone cộng: ổn định nhất, sợ lưu huỳnh. // Polyether: ưa nước nhất, cứng, giữ khô. // Silicone trùng ngưng: đổ trong 30 phút.
+# 4. Kỹ thuật lấy dấu mão, cầu
+1) **Tách nướu**: chỉ co nướu tẩm nhôm clorua hoặc sắt sulfate, để khoảng 5 phút. Không dùng chỉ có adrenaline cho người bệnh tim mạch, cường giáp.
+2) **Rửa sạch và làm khô**. Lấy chỉ ra khi còn hơi ẩm để không gây chảy máu lại.
+3) Bôi keo dán khay, chờ khô.
+4) Bơm vật liệu **lỏng** quanh đường hoàn tất, đầu bơm luôn nằm trong vật liệu để tránh bọt.
+5) Đặt khay chứa vật liệu **đặc**. Giữ yên, không cho bệnh nhân cắn.
+6) Đủ thời gian mới gỡ, theo trục răng.
+|Kỹ thuật|Cách làm|Lỗi hay gặp|
+|**Một thì** (đặc và lỏng cùng lúc)|Hai lớp đông cùng nhau|Phải phối hợp nhanh; nếu trễ sẽ có đường ranh|
+|**Hai thì** (putty – wash)|Lấy putty trước, chừa khoảng, rồi lấy lớp lỏng|Không chừa khoảng thì putty bị ép, bật lại, dấu **nhỏ hơn** thật|
+# 5. Đọc lỗi trên dấu
+|Dấu hiệu|Nguyên nhân|Cách sửa|
+|Bọt tròn ở đường hoàn tất|Bơm kẹt khí, còn máu hoặc dịch|Lấy lại|
+|Rách ở rãnh nướu|Rãnh hẹp, gỡ sớm|Tách nướu thêm, chờ đủ thời gian|
+|Đường ranh, bậc giữa hai lớp|Lớp lỏng đã đông một phần|Phối hợp nhanh hơn|
+|Vật liệu bong khỏi khay|Thiếu keo dán khay|Lấy lại; không dán vá|
+|Thấy đáy khay lộ ra|Ép quá mạnh, khay nhỏ|Đổi khay, lấy lại|
+|Bề mặt dính nhão|Ức chế do lưu huỳnh|Đổi găng, rửa sạch|
+**Khử khuẩn dấu**: rửa nước, xịt hoặc ngâm dung dịch phù hợp. Alginate và polyether chỉ ngâm **ngắn, dưới 10 phút** vì hút nước. Silicone ngâm được lâu hơn.
+# 6. Trường hợp riêng
+- **Implant**: lấy dấu **khay mở** (chụp dấu nằm lại trong dấu) khi nhiều implant hoặc trục không song song. **Khay đóng** đơn giản hơn, hợp với ít implant, há miệng hạn chế. Vật liệu: polyether hoặc silicone cộng vì cứng và giữ chụp dấu tốt.
+- **Hàm mất răng**: lấy dấu vành khít bằng compound, rồi lấy dấu sau cùng bằng ZOE hoặc silicone lỏng. ZOE dính vào môi khô và gây rát: bôi vaseline trước.
+- **Lấy dấu kỹ thuật số**: không có co ngót vật liệu, nhưng vẫn cần khô và tách nướu rõ. Quét toàn cung dài có thể cộng dồn sai số.
+!nn Trễ giữa hai lớp: có đường ranh. // Bong khỏi khay: bỏ dấu, lấy lại. // Nhiều implant không song song: khay mở. // Alginate, polyether: khử khuẩn ngắn.
+?h Vì sao silicone cộng ổn định kích thước tốt hơn silicone trùng ngưng?
+A. Phản ứng đông không tạo chất phụ bay hơi nên khối dấu ít co
+B. Vật liệu này ưa nước nên hút ẩm từ không khí bù lại độ co
+C. Vật liệu này cứng hơn nên khối dấu không thể co lại được nữa
+D. Vật liệu này không trùng hợp mà chỉ đông lại do nhiệt độ giảm
+=A Silicone trùng ngưng sinh cồn; cồn bay hơi làm dấu co. Silicone cộng không có sản phẩm phụ dạng này. Bản chất nó kỵ nước.
+?h Trời nóng, alginate đông quá nhanh khi bác sĩ chưa kịp đặt khay. Cách chỉnh nào đúng nhất?
+A. Thêm nhiều nước hơn tỷ lệ hướng dẫn để hỗn hợp loãng ra
+B. Giảm lượng bột đi một nửa và trộn nhanh trong 15 giây
+C. Dùng nước mát hơn, giữ nguyên tỷ lệ bột và nước
+D. Trộn thật lâu trên 2 phút để phá các sợi gel vừa tạo
+=C Nhiệt độ nước là cách chỉnh thời gian an toàn vì không đổi cơ tính. Đổi tỷ lệ làm giảm độ bền và độ chi tiết. Trộn quá lâu phá mạng gel.
+?h Dấu putty – wash hai thì không chừa khoảng cho lớp lỏng. Mão làm từ dấu này thường bị lỗi gì?
+A. Mão quá rộng vì putty nở ra sau khi được gỡ khỏi miệng
+B. Mão quá chật vì putty bị ép khi lấy lần hai rồi bật lại
+C. Mão bị đổi màu vì lớp lỏng bị trộn lẫn với putty phía dưới
+D. Mão thiếu điểm chạm bên vì lớp putty không thể ghi mặt bên
+=B Lớp lỏng không có chỗ thoát, ép putty đàn hồi giãn ra. Gỡ dấu xong, putty bật lại nên khuôn nhỏ hơn răng thật. Vì vậy phải chừa khoảng khoảng 1–2 mm.
+?v Bác sĩ dùng găng latex nhồi putty silicone cộng để lấy dấu răng 26. Sau 8 phút trong miệng, lớp tiếp xúc găng vẫn dính nhão. Bước tiếp theo đúng là gì?
+A. Giữ thêm 10 phút trong miệng cho đến khi vật liệu đông hẳn
+B. Gỡ dấu ra, sấy nóng bên ngoài rồi đổ mẫu như thường lệ
+C. Bôi thêm chất xúc tác lên vùng nhão rồi đặt lại vào miệng
+D. Bỏ dấu, rửa sạch răng, đổi găng không lưu huỳnh, lấy lại
+=D Xúc tác platin đã bị lưu huỳnh làm mất hoạt tính, chờ thêm cũng không đông. Phải lấy lại. Rửa răng để loại lưu huỳnh còn bám trên bề mặt răng.
+?v Lấy dấu alginate lúc 11 giờ, để trên bàn đến 13 giờ mới đổ mẫu. Khay cá nhân làm từ mẫu này nhiều khả năng sẽ sai thế nào và vì sao?
+A. Sai do alginate mất nước và co lại, mẫu bị biến dạng
+B. Sai do alginate hút ẩm và nở ra, mẫu bị phồng to đều
+C. Không sai vì alginate ổn định kích thước trong 24 giờ
+D. Không sai vì thạch cao nở ra bù đúng phần alginate co
+=A Alginate để khô bị mất nước, co không đều nên mẫu biến dạng. Sự nở của thạch cao rất nhỏ và không bù được. Nên đổ mẫu trong 10–15 phút.
+?c Lấy dấu sau cùng cho 4 implant hàm dưới, trục hai implant phía sau nghiêng khác nhau rõ. Bệnh nhân há miệng bình thường. Kế hoạch lấy dấu nào hạn chế sai lệch tốt nhất?
+A. Alginate với khay làm sẵn vì dễ gỡ khi các trục không song song
+B. Khay đóng và silicone trùng ngưng, đổ mẫu vào ngày hôm sau
+C. Khay mở, nối cứng các chụp dấu, dùng polyether hoặc silicone cộng
+D. Khay mở với silicone lỏng một mình để chảy kín quanh chụp dấu
+=C Trục lệch nhau khiến khay đóng dễ biến dạng khi gỡ và khi cắm lại chụp dấu. Khay mở giữ chụp dấu trong dấu; nối cứng các chụp hạn chế xoay. Vật liệu cần đủ cứng và ổn định. Silicone lỏng một mình quá mềm để giữ chụp dấu.

@@ -1,0 +1,125 @@
+> Bài cuối gom cả sách thành các bảng quyết định. Khi gặp câu hỏi chọn vật liệu, bạn đi theo bốn bước dưới đây, rồi đối chiếu với bảng tương ứng.
+^ lựa chọn vật liệu theo tình huống lâm sàng: vị trí, lực nhai, nghiến răng, thẩm mỹ, khả năng cách ly, nguy cơ sâu, tuổi, chi phí; phân tích sai sót thao tác.
+# 1. Bốn bước trả lời câu hỏi chọn vật liệu
+1) **Loại trừ theo an toàn**: dị ứng (niken, latex, nhựa), thai kỳ và trẻ em (amalgam), tủy lộ (không ZOE, không composite trực tiếp).
+2) **Xét điều kiện tại chỗ**: cách ly được không, bờ trên men hay ngà, còn bao nhiêu mô răng, khoảng phục hình bao nhiêu.
+3) **Xét lực**: răng cối, nghiến răng, cầu dài.
+4) **Xét mong muốn**: thẩm mỹ, chi phí, khả năng tái khám.
+Đề thường cài một dữ kiện ở bước 1 hoặc 2 để loại phương án "đẹp nhất" hoặc "bền nhất". Hãy tìm dữ kiện đó trước.
+!truyen Vật liệu đẹp nhất hoặc bền nhất không phải lúc nào cũng đúng. Vật liệu đúng là vật liệu hợp với lực nhai, khoảng phục hình và mong muốn của người bệnh.
+# 2. Phục hồi trực tiếp
+|Tình huống|Ưu tiên|Tránh|
+|Xoang I, II vừa, cách ly tốt|Composite nano-lai, từng lớp|GIC truyền thống|
+|Xoang III, IV răng trước|Composite nhiều màu|GIC|
+|Xoang V, bờ trên men|Composite|–|
+|Xoang V, bờ nướu trên ngà, khó khô|GIC lai|Composite khi không khô|
+|Sâu chân răng, khô miệng|GIC, GIC lai, fluor cao|Composite nhiều răng cùng lúc|
+|Trẻ kém hợp tác, xoang nhỏ|GIC độ nhớt cao (ART), SDF|Composite nhiều bước|
+|Răng cối sữa sâu nhiều mặt|Mão thép làm sẵn|GIC, composite rộng|
+|Mất nhiều múi|Onlay, mão|Composite khối lớn|
+# 3. Phục hình cố định
+|Tình huống|Ưu tiên|Xử lý bề mặt và gắn|
+|Mặt dán răng cửa|Feldspar, lithium disilicate|HF + silane, xi măng nhựa quang trùng hợp|
+|Mão răng trước, cùi màu bình thường|Lithium disilicate|HF + silane, xi măng nhựa|
+|Mão răng trước, cùi sậm màu|Zirconia có lớp che, sứ – kim loại|Thổi cát + MDP|
+|Inlay, onlay|Lithium disilicate, composite gián tiếp, vàng|Dán xi măng nhựa lưỡng trùng hợp|
+|Mão răng cối, nghiến răng|Zirconia 3Y nguyên khối, kim loại|GIC lai hoặc xi măng nhựa có MDP|
+|Khoảng phục hình dưới 1,5 mm|Kim loại, zirconia 3Y|Cùi ngắn thì dán|
+|Cầu răng sau|Zirconia 3Y, sứ – kim loại|Theo vật liệu|
+|Dị ứng niken|Co-Cr không niken, zirconia, vàng|Thử áp da trước|
+# 4. Các mốc số hay hỏi
+|Nội dung|Số cần nhớ|
+|Xoi mòn men; ngà bằng axit phosphoric 37%|15–30 giây; không quá 15 giây|
+|Lớp composite; năng lượng chiếu|≤ 2 mm; khoảng 16 J/cm²|
+|Chờ dán sau tẩy trắng|Khoảng 2 tuần|
+|HF 5% trên lithium disilicate|20 giây|
+|Màng xi măng gắn|≤ 25 micromet|
+|Mặt nhai: kim loại; sứ – kim loại|1,0–1,5 mm; 1,5–2,0 mm|
+|Độ bền uốn: feldspar; LS₂; zirconia 3Y|70–90; 350–400; ≥ 900 MPa|
+|Alginate: dày; đổ mẫu|≥ 3 mm; 10–15 phút|
+|EDTA 17%|Khoảng 1 phút|
+|GP còn lại vùng chóp; vòng ngà|4–5 mm; 1,5–2 mm|
+|Vecni NaF 5%; kem nồng độ cao|22.600 ppm; 5.000 ppm|
+|Nấu PMMA chậm|74°C trong 8 giờ|
+# 5. Những cặp "không đi chung"
+|Cặp|Hậu quả|
+|Eugenol – composite, xi măng nhựa|Nhựa không trùng hợp đủ|
+|Latex – silicone cộng|Vật liệu không đông|
+|NaOCl – chlorhexidine|Kết tủa nâu cam|
+|NaOCl – EDTA (trộn chung)|Mất khả năng hòa tan mô|
+|Axit phosphoric – zirconia|Giảm bám của MDP|
+|Gel APF – sứ thủy tinh, composite|Bề mặt nhám|
+|Clo – khung Co-Cr|Ăn mòn rỗ|
+|Vàng – amalgam|Dòng galvanic|
+|Oxy còn lại sau tẩy trắng – keo dán|Giảm độ bền dán|
+# 6. Từ thất bại suy ra sai sót
+|Bệnh nhân than phiền|Nghĩ đến|
+|Đau nhói khi cắn sau trám composite|Chạm sớm; ứng suất co ngót; răng nứt|
+|Ê lạnh kéo dài sau trám|Hở đáy, trùng hợp thiếu, tủy viêm|
+|Mão sút, xi măng còn trên cùi|Chưa xử lý mặt trong phục hình|
+|Mão sút, xi măng còn trong mão|Dán vào răng kém, còn eugenol|
+|Mẻ lớp sứ phủ, sườn còn nguyên|Thiếu sườn đỡ, quá tải|
+|Nướu viền đỏ, ngứa sau gắn mão|Dị ứng niken; xi măng dư|
+|Rát lan tỏa dưới hàm mới|Monome dư|
+|Hàm trên gãy đường giữa|Mỏi do uốn, hàm bập bênh|
+!nn Bốn bước: an toàn → điều kiện tại chỗ → lực → mong muốn. // Tìm dữ kiện loại trừ trước khi chọn. // Thuộc bảng số và bảng "không đi chung".
+?h Dữ kiện nào trong bệnh án đủ để loại ngay phương án composite cho một xoang V?
+A. Không thể kiểm soát nước bọt và dịch nướu
+B. Bệnh nhân muốn miếng trám có màu răng
+C. Bờ xoang nằm hoàn toàn trên men răng
+D. Xoang nông dưới 1,5 mm và rộng 3 mm
+=A Composite cần bề mặt cách ly để dán. Không khô được thì thất bại gần như chắc chắn, phải chọn GIC lai. Ba dữ kiện còn lại đều thuận lợi cho composite.
+?h Trong các cặp vật liệu sau, cặp nào dùng nối tiếp nhau mà không gây phản ứng bất lợi?
+A. Trám tạm có eugenol, ngày hôm sau dán sứ bằng xi măng nhựa
+B. Bơm rửa NaOCl rồi bơm ngay chlorhexidine vào cùng ống tủy
+C. Lót GIC lai ở đáy xoang rồi phủ composite lên bên trên
+D. Nhồi putty silicone cộng bằng tay đang mang găng latex
+=C GIC lai có HEMA nên liên kết tốt với composite, đây là kỹ thuật sandwich. A: eugenol dư ức chế trùng hợp. B: tạo kết tủa. D: lưu huỳnh ức chế xúc tác platin.
+?v Nữ 32 tuổi, mang thai 24 tuần, xoang II răng 36 chưa sát tủy, cách ly được. Chọn vật liệu nào?
+A. Amalgam nhiều đồng vì bền nhất cho vùng răng cối
+B. Trám tạm ZOE cho tới khi sinh và cai sữa cho con
+C. Mão Ni-Cr toàn diện để không cần phải tái khám nữa
+D. Composite đắp từng lớp, cách ly bằng đê cao su
+=D Tam cá nguyệt giữa là thời điểm phù hợp để điều trị. Composite với cách ly tốt là lựa chọn chuẩn. Amalgam không dùng cho phụ nữ mang thai theo khuyến cáo tại Việt Nam. ZOE không đủ bền trong nhiều tháng.
+?v Nam 40 tuổi cần mão răng 21, cùi đã chữa tủy, sậm màu xám và có chốt kim loại. Răng 11 bên cạnh có độ trong cao. Phương án nào xử lý đúng khó khăn chính?
+A. Mão feldspar trong suốt để hòa hợp với độ trong của răng 11
+B. Che màu cùi, dùng sườn zirconia đủ đục rồi phủ sứ thẩm mỹ
+C. Mão lithium disilicate loại rất trong, dán xi măng nhựa trong
+D. Mão kim loại toàn diện để chắc chắn che được màu của cùi răng
+=B Khó khăn chính là màu cùi ánh qua sứ trong. Cần lớp nền đục để che, bên ngoài phủ sứ để có độ trong. Ở vùng răng cửa lực vừa phải nên lớp phủ chấp nhận được. Có thể thay chốt kim loại bằng chốt sợi nếu an toàn.
+?c Nam 52 tuổi, nghiến răng, răng 47 đã chữa tủy, còn thành ngoài và gần cao 3 mm, hai thành còn lại sát nướu. Thân răng ngắn, khoảng tới răng đối diện 1,2 mm. Dị ứng niken đã xác nhận. Kế hoạch nào hợp lý nhất?
+A. Chốt kim loại Ni-Cr đúc và mão sứ – kim loại phủ sứ mặt nhai
+B. Composite tái tạo toàn bộ thân răng, không cần làm mão bên ngoài
+C. Làm dài thân răng, cùi composite, mão zirconia 3Y dán, máng nhai
+D. Mão lithium disilicate 1,2 mm gắn GIC, không cần thay đổi cùi răng
+=C Phải có vòng ngà và đủ chiều cao cùi nên cần làm dài thân răng. Khoảng 1,2 mm và nghiến răng hợp với zirconia 3Y nguyên khối hoặc kim loại không niken. Cùi ngắn nên dán bằng xi măng có MDP. A vi phạm dị ứng niken và thiếu khoảng. D quá mỏng và gắn không phù hợp.
+?c Nữ 26 tuổi, bốn mặt dán lithium disilicate răng 12–22 vừa thử xong, dính nước bọt. Hai tuần trước đã tẩy trắng xong. Trình tự nào đúng cho mặt trong sứ và cho răng?
+A. Sứ: làm sạch, HF 20 giây, silane; răng: axit phosphoric, keo, xi măng nhựa
+B. Sứ: thổi cát mạnh, MDP; răng: axit polyacrylic, không keo, dùng GIC lai
+C. Sứ: axit phosphoric, không silane; răng: chờ thêm 6 tuần nữa mới dán
+D. Sứ: rửa nước rồi dán ngay; răng: HF 5% 20 giây rồi keo và xi măng nhựa
+=A Sứ thủy tinh cần HF và silane sau khi làm sạch. Men cần axit phosphoric và keo. Đã qua khoảng 2 tuần sau tẩy trắng nên dán được. Thổi cát mạnh có thể làm nứt mặt dán mỏng. HF không dùng trên răng.
+?c Sáu tháng qua, một phòng khám có 5 ca mão zirconia sút. Cả 5 ca xi măng nằm trên cùi, lòng mão sạch. Bác sĩ dùng xi măng nhựa tự dán, thử mão trong miệng, sau đó bôi axit phosphoric 37% vào lòng mão, rửa rồi gắn. Biện pháp khắc phục nào nhắm đúng nguyên nhân?
+A. Đổi sang xi măng kẽm phosphate vì có độ bền nén cao hơn
+B. Mài cùi thuôn hơn để mão xuống dễ và lớp xi măng mỏng đi
+C. Tăng thời gian bôi axit phosphoric trong lòng mão lên 60 giây
+D. Bỏ axit phosphoric, thổi cát nhẹ sau khi thử rồi dùng MDP
+=D Xi măng còn trên cùi nghĩa là giao diện với zirconia thất bại. Phosphate từ axit chiếm chỗ bám của MDP. Thổi cát sau khi thử vừa làm sạch vừa tạo nhám. Mài cùi thuôn hơn làm giảm lưu giữ.
+?c Nam 63 tuổi, mất răng 46, răng 45 và 47 lành, đái tháo đường kiểm soát tốt, hút thuốc 10 điếu mỗi ngày. Bệnh nhân hỏi giữa cầu răng và implant. Nhận định nào cân bằng nhất?
+A. Implant là chống chỉ định tuyệt đối vì bệnh nhân có đái tháo đường
+B. Implant giữ được răng lành, nhưng cần tư vấn bỏ thuốc và tái khám đều
+C. Cầu răng luôn tốt hơn vì không cần phẫu thuật và không bao giờ hỏng
+D. Hàm tháo lắp là lựa chọn duy nhất vì bệnh nhân đã trên 60 tuổi
+=B Hai răng kế lành nên làm cầu phải mài mất mô răng lành. Đái tháo đường kiểm soát tốt không phải chống chỉ định tuyệt đối. Hút thuốc làm tăng nguy cơ thất bại và viêm quanh implant nên phải tư vấn. Quyết định cuối theo nguyện vọng và chi phí sau khi được giải thích đủ.
+?c Bé 7 tuổi, răng 46 mất chất do kém khoáng hóa men răng cối – răng cửa (MIH), men vàng nâu, vỡ một múi, ê buốt nhiều, răng mọc chưa hết. Lựa chọn nào phù hợp cho giai đoạn này?
+A. Composite ba mặt dán lên toàn bộ vùng men vàng nâu còn lại
+B. Onlay lithium disilicate dán ngay trong tuần này để dùng lâu dài
+C. GIC lai hoặc mão thép tạm, vecni fluor, phục hồi lâu dài sau này
+D. Nhổ răng 46 ngay vì men kém khoáng hóa không phục hồi được nữa
+=C Men MIH xốp, nhiều protein nên dán kém; răng chưa mọc hết nên khó cách ly. Cần giảm ê, bảo vệ răng và giữ chiều cao bằng giải pháp tạm. Phục hồi dán hoặc onlay xét lại khi răng mọc đủ và bờ đặt được trên men lành. Nhổ răng 6 chỉ cân nhắc khi tiên lượng rất xấu và có kế hoạch chỉnh nha.
+?c Nữ 58 tuổi mang hàm khung Co-Cr đã 3 năm. Móc răng 34 gãy hai lần sau mỗi lần uốn chỉnh cho chặt. Khảo sát mẫu cho thấy đầu móc nằm ở vùng lẹm 0,6 mm. Giải thích và hướng xử trí nào đúng?
+A. Co-Cr quá mềm nên móc bị giãn; đúc móc mới dày gấp đôi như cũ
+B. Khung bị ăn mòn galvanic; mạ thêm một lớp vàng lên trên móc cũ
+C. Nhựa nền co lại kéo móc; đệm lại nền hàm bằng nhựa tự cứng là đủ
+D. Lẹm quá sâu với móc Co-Cr cứng; đặt lại móc hoặc dùng vật liệu dẻo hơn
+=D Co-Cr có mô đun cao và ít dẻo, chỉ hợp với lẹm khoảng 0,25 mm. Ở lẹm 0,6 mm, móc bị uốn quá mức mỗi lần tháo lắp và gãy mỏi; uốn chỉnh làm nhanh gãy hơn. Hướng xử trí: hạ điểm lẹm, đổi vị trí móc, hoặc dùng móc dây dẻo hơn như dây uốn, hợp kim vàng.

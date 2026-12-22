@@ -1,0 +1,90 @@
+> Ba nhóm vật liệu này thuộc về labo, nhưng lỗi của chúng lại hiện ra trên ghế nha khoa: mão không khít, hàm kênh, mẫu mẻ. Bài này chỉ giữ những gì bác sĩ cần để đọc lỗi.
+^ giải thích thành phần, phản ứng đông của vật liệu đổ mẫu, vật liệu cách ly; phân tích sai sót thao tác ảnh hưởng độ chính xác của phục hình.
+# 1. Thạch cao
+**Phản ứng đông**: calcium sulfate **hemihydrate** gặp nước, tạo lại **dihydrate** và tỏa nhiệt.
+CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O + nhiệt
+Tinh thể dihydrate mọc dài, đan vào nhau và đẩy nhau. Vì vậy khối thạch cao **cứng lại và nở nhẹ**.
+|Loại|Tên|Dùng cho|
+|I|Thạch cao lấy dấu|Ít dùng; gắn mẫu lên giá khớp|
+|II|Thạch cao thường (màu trắng)|Vô khuôn hàm giả, mẫu nghiên cứu|
+|III|Thạch cao cứng (dental stone)|Mẫu hàm làm hàm tháo lắp, mẫu đối|
+|IV|Siêu cứng, **giãn nở thấp**|**Đai cho mão, cầu, inlay**|
+|V|Siêu cứng, **giãn nở cao**|Đai cho hợp kim co nhiều khi đúc|
+Các loại cùng công thức hóa học. Khác nhau ở **hình dạng và độ xốp của hạt bột**. Hạt đặc, đều cần ít nước để trộn hơn. Ít nước dư thì ít lỗ rỗ, mẫu cứng hơn.
+|Thay đổi|Thời gian đông|Độ cứng|
+|**Nhiều nước** hơn hướng dẫn|Chậm hơn|**Giảm**|
+|Ít nước hơn|Nhanh hơn|Tăng, nhưng khó đổ, dễ bọt|
+|Trộn lâu, nhanh hơn|Nhanh hơn|Nở nhiều hơn|
+|Thêm bột thạch cao đã đông|Nhanh hơn|–|
+|Máu, nước bọt, alginate còn trên dấu|Chậm|Bề mặt mềm, dễ bong phấn|
+Các bước đổ mẫu đúng:
+1) Rửa sạch dấu, thổi bớt nước, không để đọng.
+2) Đong đúng tỷ lệ. Cho **bột vào nước**, để thấm rồi trộn, tốt nhất trộn chân không.
+3) Đổ từng ít một từ một phía, trên **máy rung**, để khí thoát ra.
+4) Chờ 45–60 phút mới gỡ mẫu.
+Với silicone cộng, một số sản phẩm **sinh khí hydro**. Đổ mẫu quá sớm thì mặt mẫu bị rỗ. Làm theo thời gian hãng khuyến cáo, thường chờ khoảng 30–60 phút.
+!nn Đông = hemihydrate + nước → dihydrate, tỏa nhiệt, nở nhẹ. // Nhiều nước: mẫu yếu. // Đai cho mão: loại IV. // Bột vào nước, đổ trên máy rung.
+!truyen Alginate và thạch cao là một cặp phải làm liền tay. Dấu để khô thì co, ngâm nước thì nở, cả hai đều cho mẫu sai.
+# 2. Sáp
+Sáp là hỗn hợp chất hữu cơ, mềm khi nóng và cứng khi nguội. Hai tính chất cần nhớ:
+- **Giãn nở nhiệt lớn nhất** trong các vật liệu nha khoa. Sáp co nhiều khi nguội.
+- **Ứng suất dư**: sáp bị ép, uốn khi còn cứng sẽ dần trở về hình cũ, gây biến dạng.
+|Nhóm|Ví dụ|Dùng cho|
+|Sáp tạo mẫu|Sáp inlay, sáp nền hàm (sáp lá hồng), sáp đúc khung|Mẫu mão, lên răng, mẫu khung|
+|Sáp gia công|Sáp hộp, sáp tiện ích, sáp dính|Bao dấu, sửa viền khay, cố định tạm|
+|Sáp lấy dấu|Sáp cắn, sáp hiệu chỉnh|Ghi khớp cắn, lấy dấu vùng yên|
+Ứng dụng: mẫu sáp mão cần **vô khuôn sớm**, tốt nhất trong vòng 30 phút. Sáp phải mềm đều khi tạo hình. Khớp cắn ghi bằng sáp dễ biến dạng khi vận chuyển hoặc gặp nóng, vì vậy hiện nay thường ghi bằng **silicone ghi khớp**.
+# 3. Vật liệu cách ly
+Vật liệu cách ly là lớp mỏng ngăn hai vật liệu dính vào nhau.
+|Vị trí|Chất cách ly|Nếu quên|
+|Thạch cao – nhựa nền hàm khi ép|**Dung dịch alginate** (tạo màng calcium alginate)|Nhựa dính thạch cao; nước thấm vào làm nhựa đục, yếu|
+|Thạch cao – thạch cao khi vô khuôn|Xà phòng, vaseline, dung dịch cách ly|Không tách được khuôn|
+|Đai thạch cao – sáp|Dầu tách|Mẫu sáp vỡ khi lấy ra|
+|Cùi răng – nhựa tạm trong miệng|Vaseline mỏng|Nhựa tạm dính vào composite hoặc cùi nhựa|
+Lưu ý: chất cách ly dính lên **cổ răng giả** sẽ làm răng **không dính vào nền hàm** và bong ra sau này.
+**Lớp chừa khoảng cho xi măng** (die spacer) là lớp sơn mỏng 25–40 micromet quét lên đai, cách đường hoàn tất khoảng 1 mm. Nhờ có khoảng này, mão xuống hết khi gắn.
+!nn Sáp: giãn nở nhiệt lớn nhất, có ứng suất dư, vô khuôn sớm. // Cách ly thạch cao – nhựa: dung dịch alginate. // Không để chất cách ly dính lên răng giả.
+# 4. Từ lỗi trên ghế, lần về labo
+|Bạn thấy|Có thể do|
+|Mão không xuống hết, thử trên mẫu thì vừa|Dấu biến dạng, mẫu sai; đai bị xước hoặc mẻ|
+|Mão kênh cả trên mẫu lẫn trong miệng|Bọt thừa trong lòng mão, thiếu khoảng cho xi măng, mẫu sáp co|
+|Nhiều phục hình đều cao khớp|Vô khuôn không khít, ghi khớp bằng sáp bị biến dạng|
+|Răng giả bong khỏi nền|Sáp hoặc chất cách ly còn trên cổ răng|
+|Bờ mẫu mềm, bong phấn|Nhiều nước, dấu còn máu hoặc nước bọt|
+!vd Ca lâm sàng: Mão răng 16 vừa khít trên đai nhưng trong miệng kênh 1 mm. Điểm chạm bên bình thường. Dấu được lấy bằng silicone trùng ngưng, gửi labo ngày hôm sau mới đổ. // Phân tích: mão khớp với đai, nên lỗi nằm ở trước khâu đổ mẫu. Silicone trùng ngưng co do cồn bay hơi, đai nhỏ hơn cùi thật. // Xử trí: lấy dấu lại bằng silicone cộng. Không mài lòng mão để cố đặt xuống.
+?h Kỹ thuật viên thêm nhiều nước để thạch cao loại IV dễ chảy hơn. Mẫu thu được sẽ thế nào?
+A. Cứng hơn vì phản ứng hydrat hóa được diễn ra hoàn toàn hơn
+B. Đông nhanh hơn vì có nhiều nước cho phản ứng tạo tinh thể
+C. Yếu và dễ mẻ hơn vì nước dư để lại nhiều lỗ rỗ khi bay hơi
+D. Không đổi vì nước dư luôn được đẩy hết ra ngoài khi rung
+=C Phản ứng chỉ cần một lượng nước nhất định. Nước dư nằm giữa các tinh thể, bay hơi để lại lỗ rỗ. Nhiều nước cũng làm đông chậm hơn.
+?h Vì sao mẫu sáp của mão nên được vô khuôn sớm sau khi hoàn tất?
+A. Vì sáp giải phóng ứng suất dư theo thời gian và bị biến dạng
+B. Vì sáp hút ẩm từ không khí rồi trương nở lên rất nhiều lần
+C. Vì sáp trùng hợp tiếp tục nên cứng lại và không thể đốt cháy
+D. Vì sáp bay hơi nhanh ở nhiệt độ phòng làm bờ mẫu mỏng dần
+=A Sáp có ứng suất dư và giãn nở nhiệt lớn. Để lâu hoặc đổi nhiệt độ thì mẫu biến dạng, mão đúc ra sẽ không khít.
+?h Chất cách ly thường dùng giữa thạch cao và nhựa nền hàm khi ép nhựa là gì?
+A. Dung dịch silane pha loãng trong cồn tuyệt đối
+B. Dung dịch alginate tạo màng calcium alginate mỏng
+C. Sơn chừa khoảng cho xi măng dày 25–40 micromet
+D. Axit polyacrylic 10% quét một lớp rồi rửa sạch
+=B Alginate phản ứng với canxi của thạch cao tạo màng không tan, ngăn nước vào nhựa và ngăn monome vào thạch cao.
+?v Hàm toàn bộ mới giao hai tháng thì răng cửa 11 và 21 bong ra nguyên vẹn. Cổ răng giả nhẵn, không có nhựa nền bám. Nguyên nhân hợp lý nhất là gì?
+A. Lực cắn quá mạnh làm gãy phần nhựa nền bao quanh cổ răng
+B. Bệnh nhân ngâm hàm trong nước nên răng giả bị hòa tan dần
+C. Màu răng không hợp nên labo đã phủ thêm một lớp nhựa màu
+D. Cổ răng còn sáp hoặc chất cách ly nên nhựa nền không dính
+=D Nếu do lực, thường còn nhựa bám trên răng hoặc nền vỡ. Bề mặt cổ răng nhẵn chứng tỏ hai lớp chưa hề dính. Phòng ngừa: dội sạch sáp, không để chất cách ly dính răng, bôi monome lên cổ răng trước khi ép.
+?v Mẫu đổ từ dấu silicone cộng có nhiều lỗ nhỏ li ti khắp mặt cùi răng. Dấu nhìn sạch, không bọt. Hồ sơ cho thấy mẫu được đổ 5 phút sau khi gỡ dấu. Giải thích phù hợp là gì?
+A. Vật liệu dấu còn sinh khí hydro, khí thoát vào thạch cao đang đông
+B. Vật liệu dấu bị co mạnh trong 5 phút đầu nên kéo rách thạch cao
+C. Thạch cao loại IV luôn có lỗ li ti nên không cần phải đổ lại mẫu
+D. Dấu bị khử khuẩn quá lâu nên bề mặt silicone bị hòa tan từng điểm
+=A Một số silicone cộng giải phóng hydro sau khi đông. Chờ theo hướng dẫn của hãng hoặc chọn sản phẩm có chất bắt hydro. Có thể đổ mẫu thứ hai từ cùng dấu vì vật liệu ổn định.
+?c Ba mão đơn lẻ của ba bệnh nhân cùng tuần đều cao khớp khoảng 0,5–1 mm, bờ khít tốt, điểm chạm bên tốt. Ba ca đều ghi khớp bằng sáp lá và gửi labo bằng xe máy giữa trưa. Hành động nào giải quyết gốc vấn đề nhất?
+A. Yêu cầu labo mài thấp mặt nhai mọi mão 1 mm trước khi giao
+B. Đổi hợp kim sườn sang loại có độ co ngót khi đúc ít hơn trước
+C. Đổi sang silicone ghi khớp, bảo quản mát khi gửi mẫu đến labo
+D. Đổi sang lấy dấu bằng alginate để mẫu hàm đổ được nhanh hơn
+=C Bờ khít và điểm chạm tốt cho thấy dấu và đai đúng. Lỗi chung là tương quan hai hàm: sáp mềm khi nóng nên sai khớp cắn. Mài thấp hàng loạt chỉ che lỗi. Các lựa chọn còn lại không liên quan khớp cắn.

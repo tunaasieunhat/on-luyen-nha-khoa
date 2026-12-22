@@ -1,0 +1,92 @@
+> Xi măng là lớp mỏng nhất của phục hình nhưng quyết định phục hình có ở lại hay không. Đề thi hay hỏi hai điều: chọn xi măng nào cho phục hình nào, và xử lý bề mặt bên trong phục hình ra sao.
+^ lựa chọn xi măng gắn (GIC, xi măng nhựa) và cơ chế dán; xử lý bề mặt sứ, composite, kim loại; phân tích nguyên nhân sút phục hình, hở bờ.
+# 1. Gắn và dán khác nhau thế nào?
+- **Gắn** (luting): xi măng lấp khe giữa phục hình và răng. Phục hình đứng vững chủ yếu nhờ **hình dạng cùi**: cao, ít thuôn.
+- **Dán** (bonding): xi măng nhựa bám vào cả răng và phục hình. Có thể giữ phục hình ngay cả khi cùi thấp hoặc thuôn.
+Vì vậy câu đầu tiên cần hỏi là: **cùi răng có đủ lưu giữ không?** Cùi cao từ 4 mm ở răng cối và độ thuôn tổng khoảng 10–20 độ thì có thể gắn thường. Cùi thấp, thuôn nhiều hoặc phục hình mỏng thì phải dán.
+!nn Gắn: dựa vào hình dạng cùi. Dán: dựa vào liên kết. // Cùi ngắn, thuôn nhiều hoặc phục hình mỏng: phải dán.
+# 2. Các loại xi măng
+|Xi măng|Cơ chế bám|Ưu điểm|Hạn chế|Dùng cho|
+|**Kẽm phosphate**|Cơ học|Cứng, kinh nghiệm lâu nhất|pH thấp lúc đầu (khoảng 2), không dính|Mão kim loại, sứ – kim loại cùi tốt|
+|**Kẽm polycarboxylate**|Hóa học với răng|Ít kích thích tủy|Độ bền thấp|Răng nhạy cảm, gắn lâu tạm|
+|**GIC**|Hóa học với răng|Phóng thích fluor, dễ dùng|Nhạy ẩm lúc đầu|Mão kim loại, sứ – kim loại, zirconia cùi tốt|
+|**GIC lai**|Hóa học với răng và trùng hợp|Ít tan, bền hơn GIC|Hút nước, giãn nở|Như GIC; không dùng cho sứ yếu|
+|**Xi măng nhựa có keo dán**|Dán răng và phục hình|Bền nhất, ít tan, thẩm mỹ|Nhiều bước, nhạy ẩm, khó lấy phần thừa|Mặt dán, inlay, onlay, sứ thủy tinh, cùi kém lưu giữ|
+|**Xi măng nhựa tự dán**|Monome axit, thường có MDP|Một bước|Dán men yếu hơn loại có keo|Zirconia, kim loại, chốt sợi|
+|**ZOE, xi măng tạm không eugenol**|Cơ học yếu|Dễ tháo|Eugenol ức chế trùng hợp nhựa|Gắn tạm; sắp dán nhựa thì chọn loại **không eugenol**|
+Xi măng nhựa có ba kiểu trùng hợp:
+- **Quang trùng hợp**: chỉ dùng cho mặt dán mỏng, ánh sáng xuyên qua được. Màu ổn định.
+- **Lưỡng trùng hợp**: dùng khi ánh sáng tới không đủ như inlay dày, chốt sợi.
+- **Hóa trùng hợp**: dùng dưới kim loại, sứ rất đục.
+Màng xi măng gắn cần mỏng, tiêu chuẩn **không quá 25 micromet**. Xi măng quá dày làm mão bị kênh và hở bờ.
+!fig 7-4 | Hình 8.1. Các kiểu thất bại ở lớp xi măng: nứt trong lớp xi măng hoặc bong ở giao diện. | 120
+!nn GIC, GIC lai: đủ cho mão kim loại, sứ – kim loại, zirconia trên cùi tốt. // Mặt dán sứ: xi măng nhựa quang trùng hợp. // Chốt sợi, inlay dày: lưỡng trùng hợp. // Màng xi măng ≤ 25 micromet.
+# 3. Xử lý bề mặt trong phục hình
+Nguyên tắc: **có pha thủy tinh thì xoi mòn bằng HF rồi silane; không có pha thủy tinh thì thổi cát rồi MDP**.
+|Phục hình|Tạo nhám|Hóa chất nối|
+|Sứ feldspar, sứ leucite|HF, thời gian dài hơn (khoảng 60 giây, theo nồng độ)|Silane|
+|**Lithium disilicate**|**HF 5% trong 20 giây**|Silane|
+|**Zirconia**|**Thổi cát** alumina 50 micromet, áp lực thấp|Primer hoặc xi măng có **MDP**|
+|Hợp kim thường|Thổi cát|Primer kim loại, MDP|
+|Composite gián tiếp|Thổi cát|Silane, keo|
+|Chốt sợi thủy tinh|Lau cồn; theo hướng dẫn hãng|Silane|
+**Vì sao HF không có tác dụng trên zirconia?** HF hòa tan **pha thủy tinh** (silica) để tạo lỗ nhỏ. Zirconia gần như toàn tinh thể, không có pha thủy tinh để hòa tan.
+**Vì sao MDP bám được zirconia?** Nhóm phosphate của MDP liên kết với oxit trên bề mặt zirconia. Đầu còn lại trùng hợp với xi măng nhựa.
+!truyen Trước khi dán phải biết phục hình làm bằng gì. Sứ thủy tinh: HF và silane. Zirconia: thổi cát và MDP.
+## 3.1. Bề mặt bị nhiễm nước bọt sau khi thử
+Nước bọt chứa phosphate và protein, bám vào mặt trong phục hình khi thử trong miệng.
+- **Sứ thủy tinh**: rửa sạch, làm sạch bằng axit phosphoric hoặc dung dịch chuyên dụng, rồi bôi silane lại.
+- **Zirconia**: **không dùng axit phosphoric** để làm sạch, vì phosphate chiếm chỗ mà MDP cần bám. Hãy thổi cát lại nhẹ hoặc dùng dung dịch làm sạch chuyên dụng.
+!warn HF gây bỏng sâu và không đau ngay. Chỉ xử lý ở ngoài miệng, đeo găng dày và kính, trung hòa trước khi đổ bỏ. Khi dính da phải rửa nhiều nước và bôi gel canxi gluconate, đi khám ngay.
+# 4. Các bước gắn mão
+1) Thử mão: kiểm tra điểm chạm bên → bờ → khớp cắn → thẩm mỹ. Theo đúng thứ tự này.
+2) Làm sạch cùi, bỏ hết xi măng tạm.
+3) Xử lý mặt trong phục hình theo vật liệu.
+4) Cho xi măng một lớp mỏng quanh thành trong, không đổ đầy.
+5) Đặt mão, ép đều đến khi xuống hết, kiểm tra bờ.
+6) **Lấy sạch xi măng thừa**: xi măng nhựa chiếu sơ 1–2 giây rồi lấy cả mảng; dùng chỉ nha khoa ở mặt bên.
+7) Kiểm tra khớp lại. Chụp phim nếu nghi còn xi măng dưới nướu.
+# 5. Khi phục hình sút: đọc dấu vết
+|Xi măng nằm ở đâu?|Gợi ý nguyên nhân|
+|Chủ yếu **trên cùi răng**, lòng mão sạch|Chưa xử lý mặt trong phục hình (ví dụ chưa thổi cát zirconia)|
+|Chủ yếu **trong lòng mão**, cùi sạch|Dán vào răng kém: cùi dính ẩm, còn eugenol, keo sai bước|
+|**Cả hai phía**, xi măng nứt đôi|Lực quá lớn, cùi ngắn, xi măng yếu hoặc đã tan|
+|Cùi mềm, có mùi|Sâu tái phát|
+!vd Ca lâm sàng: Mão zirconia răng 47 sút sau 4 tháng. Lòng mão sạch bóng, xi măng nhựa còn nguyên trên cùi. Cùi cao 3 mm. // Phân tích: xi măng bám vào răng nhưng không bám vào zirconia, tức là mặt trong chưa được thổi cát và chưa dùng MDP. Cùi ngắn làm lỗi này lộ sớm. // Xử trí: thổi cát lòng mão, dùng xi măng nhựa có MDP. Cân nhắc thêm rãnh lưu giữ hoặc làm dài thân răng.
+!nn Thử mão: điểm chạm bên → bờ → khớp → thẩm mỹ. // Zirconia nhiễm nước bọt: không dùng axit phosphoric. // Sút mão: xem xi măng nằm phía nào để tìm lỗi.
+?h Vì sao axit hydrofluoric tạo được bề mặt nhám trên lithium disilicate nhưng không hiệu quả trên zirconia?
+A. Zirconia có màng oxit dày nên trung hòa hết axit trước khi phản ứng
+B. Lithium disilicate mềm hơn men nên bị axit bào mòn dễ dàng hơn
+C. Lithium disilicate có pha thủy tinh để hòa tan, zirconia thì gần như không
+D. Zirconia dẫn nhiệt kém nên phản ứng với axit không đủ nhiệt để xảy ra
+=C HF hòa tan silica trong pha thủy tinh, để lộ tinh thể và tạo vi lưu. Zirconia là sứ đa tinh thể, không có pha này. Vì vậy phải thổi cát và dùng MDP.
+?h Trước khi dán mặt sứ mỏng ở răng cửa, răng được mang phục hình tạm. Vì sao nên chọn xi măng tạm không eugenol?
+A. Eugenol dư trên răng ức chế phản ứng trùng hợp của xi măng nhựa
+B. Eugenol làm men răng bị khử khoáng nên giảm độ bền của mặt sứ
+C. Eugenol làm tủy hoại tử ngay cả khi lớp ngà còn rất dày
+D. Eugenol bám vào sứ và làm sứ đổi sang màu nâu vĩnh viễn
+=A Eugenol là phenol, bắt gốc tự do nên cản trở trùng hợp. Đây là lý do thực hành chính. Eugenol không khử khoáng men và không gây hoại tử khi còn ngà dày.
+?h Mão kim loại toàn diện răng 36, cùi cao 5 mm, thuôn ít, bệnh nhân khó giữ khô lâu. Vì sao GIC là lựa chọn hợp lý mà không cần xi măng nhựa?
+A. GIC dán vào kim loại quý bền hơn mọi loại xi măng nhựa hiện có
+B. GIC có màu trong nên giúp mão kim loại trông tự nhiên hơn hẳn
+C. GIC không cần lấy phần thừa vì sẽ tự tan hết trong nước bọt
+D. Cùi đã đủ lưu giữ cơ học, GIC dính răng và quy trình đơn giản
+=D Khi hình dạng cùi tốt, xi măng chỉ cần lấp khe và chịu nén. GIC ít bước, ít phụ thuộc cách ly tuyệt đối hơn xi măng nhựa. Phần thừa vẫn phải lấy sạch.
+?v Thử mão zirconia trong miệng xong, mặt trong dính nước bọt. Trợ thủ định bôi axit phosphoric 37% để làm sạch trước khi bôi primer MDP. Bác sĩ nên làm gì?
+A. Đồng ý, vì axit phosphoric loại protein và làm tăng độ nhám zirconia
+B. Không đồng ý, thổi cát lại nhẹ hoặc dùng dung dịch làm sạch chuyên dụng
+C. Đồng ý, nhưng thay axit phosphoric bằng axit hydrofluoric 5% 20 giây
+D. Không cần làm sạch, vì MDP bám được cả khi có nước bọt trên bề mặt
+=B Phosphate từ axit bám vào zirconia, chiếm mất vị trí của MDP nên độ bền dán giảm. Thổi cát nhẹ vừa làm sạch vừa tạo nhám. HF không có tác dụng trên zirconia.
+?v Cần gắn chốt sợi thủy tinh cho răng 21 đã chữa tủy. Loại xi măng nào phù hợp nhất?
+A. Xi măng nhựa chỉ quang trùng hợp để kiểm soát thời gian
+B. Kẽm phosphate vì có độ bền nén cao nhất nhóm xi măng
+C. Xi măng nhựa lưỡng trùng hợp vì ánh sáng khó tới đáy ống tủy
+D. ZOE vì dễ tháo chốt khi cần chữa tủy lại sau này
+=C Chốt sợi giữ được nhờ dán. Ánh sáng giảm nhanh theo chiều sâu ống tủy nên phần đáy phải đông bằng phản ứng hóa học. Kẽm phosphate không dán. ZOE còn ức chế trùng hợp nhựa.
+?c Bệnh nhân có mặt dán lithium disilicate răng 11 bong sau 3 tuần. Mặt trong mảnh sứ không còn xi măng, bóng láng; toàn bộ xi măng nằm trên men. Phòng khám kể: labo trả sứ, bác sĩ thử trong miệng, rửa nước, bôi keo rồi dán. Sai sót chính và cách sửa là gì?
+A. Mặt trong sứ chưa được xoi mòn HF và silane; xử lý lại rồi dán
+B. Men chưa được xoi mòn đủ; mài thêm men rồi xoi mòn phosphoric 60 giây
+C. Xi măng quang trùng hợp không đủ cứng; đổi sang kẽm phosphate
+D. Sứ quá mỏng; bắt buộc đổi sang zirconia và gắn bằng GIC
+=A Xi măng nằm hết trên men chứng tỏ dán vào men tốt, còn giao diện sứ – xi măng thất bại. Mặt trong bóng láng cho thấy chưa xoi mòn. Quy trình đúng: làm sạch, HF 5% trong 20 giây, rửa, silane, rồi xi măng nhựa. Mặt dán zirconia gắn GIC sẽ không đủ lưu giữ.

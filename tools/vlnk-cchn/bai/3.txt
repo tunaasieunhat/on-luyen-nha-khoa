@@ -1,0 +1,97 @@
+> Dán là nền của nha khoa hiện đại: trám composite, mặt dán sứ, mão toàn sứ, chốt sợi đều cần dán. Phần lớn thất bại không do keo kém mà do sai một bước. Bài này giải thích từng bước để bạn biết sai ở đâu.
+^ trình bày cơ chế dán; nhận biết mô cứng bất thường ảnh hưởng đến dán; chọn và thực hiện đúng quy trình dán; phân tích nguyên nhân hở bờ, ê buốt sau trám.
+# 1. Nguyên tắc dán
+Muốn dán tốt, keo phải **làm ướt** bề mặt, nghĩa là chảy lan sát vào mọi chỗ gồ ghề. Bề mặt sạch và nhám có **năng lượng bề mặt** cao nên dễ được làm ướt. Bề mặt dính nước bọt, dầu hoặc máu thì ngược lại.
+Có hai cách bám:
+- **Vi lưu cơ học**: nhựa chảy vào các lỗ nhỏ, đông lại và cài chặt. Đây là cơ chế chính.
+- **Liên kết hóa học**: một số monome như **10-MDP** gắn được với ion canxi của răng.
+Ba việc mà lớp dán phải làm được: giữ phục hồi không bong, phân tán lực, và **bít kín** bờ để vi khuẩn không lọt vào.
+# 2. Men và ngà khác nhau ở đâu?
+|Đặc điểm|Men|Ngà|
+|Khoáng|Khoảng 96% trọng lượng|Khoảng 50% thể tích|
+|Collagen, nước|Rất ít|Khoảng 30% hữu cơ và 20% nước theo thể tích|
+|Bề mặt sau xoi mòn|Lỗ nhỏ dạng tổ ong|Lưới sợi collagen lộ ra|
+|Làm khô|Khô hoàn toàn, thấy trắng đục|Giữ **ẩm vừa đủ**|
+|Độ tin cậy khi dán|Cao, ổn định lâu dài|Thấp hơn, giảm dần theo thời gian|
+**Lớp mùn** (smear layer) là lớp mảnh vụn bám trên bề mặt sau khi mài. Lớp này bám yếu nên cần được loại bỏ hoặc biến đổi trước khi dán.
+## 2.1. Xoi mòn men
+Axit phosphoric 37% hòa tan một phần trụ men, tạo lỗ sâu khoảng 10–30 micromet. Keo chảy vào và tạo **đuôi nhựa**. Thời gian xoi mòn men thường 15–30 giây.
+!fig 14-3 | Hình 3.1. Trụ men trước xoi mòn, sau xoi mòn và sau khi nhựa trùng hợp trong các lỗ nhỏ. | 125
+## 2.2. Xoi mòn ngà và lớp lai
+Axit lấy khoáng ở bề mặt ngà, để lộ lưới collagen. Lưới này được nước nâng đỡ. Primer và keo thấm vào thay chỗ nước, rồi trùng hợp. Vùng collagen trộn với nhựa gọi là **lớp lai** (hybrid layer).
+- Ngà **quá khô**: lưới collagen xẹp, keo không thấm vào được.
+- Ngà **quá ướt**: nước chiếm chỗ của nhựa, lớp lai có bọt nước.
+- Xoi mòn ngà **quá 15 giây**: vùng khử khoáng sâu hơn khả năng thấm của keo, để lại vùng collagen trần, dễ thoái biến.
+!fig 14-6 | Hình 3.2. Xử lý ngà: lấy lớp mùn, làm lộ collagen, keo thấm vào tạo lớp lai. | 130
+!nn Men: xoi mòn 15–30 giây, thổi khô đến trắng đục. // Ngà: xoi mòn không quá 15 giây, giữ ẩm vừa đủ. // Lớp lai = collagen + nhựa. // Dán men bền hơn dán ngà.
+!truyen Sau khi xoi mòn, ngà cần ẩm vừa đủ. Khô quá thì collagen xẹp, keo không thấm vào được. Lỡ thổi khô thì làm ẩm lại rồi mới bôi primer.
+# 3. Các hệ thống keo dán
+|Hệ thống|Các bước|Ưu điểm|Hạn chế|
+|**Xoi mòn và rửa, 3 bước**|Axit → rửa → primer → keo|Chuẩn so sánh, bền lâu nhất|Nhiều bước, nhạy độ ẩm ngà|
+|**Xoi mòn và rửa, 2 bước**|Axit → rửa → primer và keo chung lọ|Gọn hơn, dán men tốt|Dán ngà kém ổn định theo thời gian|
+|**Tự xoi mòn, 2 bước**|Primer có tính axit → keo|Không rửa, ít ê buốt, dán ngà tốt|Xoi mòn men nông|
+|**Tự xoi mòn, 1 bước**|Tất cả trong một lọ|Nhanh nhất|Lớp keo ưa nước, dễ thoái biến|
+|**Keo đa năng** (universal)|Dùng được cả ba kiểu|Linh hoạt, thường có MDP|Phải theo đúng chỉ dẫn từng loại|
+!fig 14-4 | Hình 3.3. Phân loại keo dán theo số bước lâm sàng (van Meerbeek, 2003). | 130
+**Xoi mòn chọn lọc men** là chỉ xoi mòn viền men bằng axit phosphoric, sau đó bôi keo tự xoi mòn cho cả men và ngà. Cách này lấy được ưu điểm của hai hệ: men bám chắc, ngà ít ê buốt.
+## 3.1. Vì sao lớp dán ngà yếu dần?
+- Nước thấm vào làm nhựa bị **thủy phân**.
+- Enzyme **MMP** có sẵn trong ngà cắt các sợi collagen trần.
+Cách hạn chế: không xoi mòn ngà quá lâu, bôi và chà keo đủ thời gian, thổi bay hết dung môi, chiếu đèn đủ, giữ bờ phục hồi trên men khi có thể. Chlorhexidine 2% có thể ức chế MMP.
+!nn "Xoi mòn và rửa" có bước rửa axit; "tự xoi mòn" không rửa. // Tự xoi mòn dán ngà tốt, dán men yếu hơn. // Xoi mòn chọn lọc men: axit chỉ ở men, sau đó keo tự xoi mòn. // Lớp lai thoái biến do nước và enzyme MMP.
+# 4. Quy trình dán trên lâm sàng
+Ví dụ với keo đa năng, xoi mòn chọn lọc men:
+1) Cách ly bằng **đê cao su**. Làm sạch răng bằng bột đá bọt không dầu.
+2) Đặt gel axit phosphoric 37% **chỉ trên men**, 15–30 giây.
+3) Rửa nước kỹ, ít nhất bằng thời gian xoi mòn. Men khô phải trắng đục.
+4) Thấm bớt nước, để ngà còn bóng ẩm nhẹ.
+5) Bôi keo và **chà chủ động** khoảng 20 giây.
+6) Thổi hơi nhẹ đến khi keo không còn gợn sóng để **bay hết dung môi**.
+7) Chiếu đèn theo hướng dẫn, thường 10–20 giây.
+Nếu nước bọt dính lên men **đã xoi mòn**: rửa sạch, thổi khô, xoi mòn lại khoảng 10 giây rồi làm tiếp.
+## 4.1. Khi mô răng không bình thường
+|Tình huống|Vì sao khó dán|Cách xử trí|
+|Răng nhiễm fluor|Lớp men ngoài giàu fluorapatite, kháng axit|Mài nhẹ lớp ngoài, kéo dài xoi mòn|
+|Răng sữa|Lớp men ngoài ít trụ men|Mài nhẹ bề mặt hoặc kéo dài xoi mòn|
+|Ngà xơ cứng ở cổ răng|Ống ngà bị khoáng bít, ít chỗ cho nhựa thấm|Làm nhám bằng mũi khoan, chà keo kỹ, dùng keo có MDP|
+|Răng vừa tẩy trắng|Oxy còn trong men **ức chế trùng hợp**|Chờ khoảng **2 tuần** rồi mới dán|
+|Vừa trám tạm bằng vật liệu có eugenol|Eugenol dư ức chế trùng hợp nhựa|Làm sạch cơ học kỹ, nên chọn trám tạm không eugenol|
+|Men kém khoáng hóa (MIH)|Men xốp, nhiều protein|Đặt bờ vào men lành, cân nhắc GIC hoặc mão|
+!vd Ca lâm sàng: Bệnh nhân tẩy trắng tại nhà, kết thúc hôm qua, muốn trám lại răng 21 ngay hôm nay để dự tiệc. // Phân tích: oxy còn lại trong men ức chế trùng hợp nên độ bền dán giảm rõ. Màu răng cũng chưa ổn định, dễ chọn màu sai. // Xử trí: hẹn sau khoảng 2 tuần. Nếu bắt buộc, làm phục hồi tạm và giải thích sẽ làm lại.
+!nn Sai ở cách ly thì các bước sau đều vô ích. // Chà keo chủ động và thổi bay dung môi là hai bước hay bị bỏ qua. // Sau tẩy trắng: chờ khoảng 2 tuần. // Eugenol dư ức chế trùng hợp nhựa.
+?h Sau khi xoi mòn và rửa ngà, bác sĩ thổi hơi mạnh liên tục 15 giây cho ngà khô trắng rồi mới bôi primer. Hậu quả trực tiếp là gì?
+A. Lưới collagen bung rộng nên keo thấm quá sâu vào tủy răng
+B. Lưới collagen xẹp xuống nên keo thấm kém, lớp lai yếu
+C. Bề mặt ngà tái khoáng nên phải xoi mòn lại từ đầu
+D. Lớp mùn được tạo lại nên bít kín các ống ngà
+=B Nước là chất nâng đỡ lưới collagen sau khi khoáng bị lấy đi. Mất nước thì lưới xẹp, khe giữa các sợi đóng lại. Cách khắc phục là làm ẩm lại bề mặt trước khi bôi primer.
+?h Bệnh nhân ê buốt nhẹ sau các lần trám trước. Bác sĩ chuyển sang kỹ thuật xoi mòn chọn lọc men kết hợp keo tự xoi mòn. Lý do chính là gì?
+A. Men bám chắc nhờ axit phosphoric, ngà không bị khử khoáng quá sâu
+B. Keo tự xoi mòn không cần chiếu đèn nên ít sinh nhiệt cho tủy
+C. Axit phosphoric chỉ có tác dụng trên men, không tác dụng lên ngà
+D. Keo tự xoi mòn bám men mạnh hơn axit phosphoric 37%
+=A Men được xoi mòn mạnh nên bờ bám chắc. Trên ngà, monome axit nhẹ vừa khử khoáng vừa thấm vào cùng một độ sâu, nên ít để lại collagen trần và ít mở ống ngà. D ngược với thực tế.
+?h Thành phần 10-MDP trong keo dán và xi măng nhựa có vai trò nào?
+A. Hấp thụ ánh sáng xanh để khởi động phản ứng trùng hợp
+B. Làm loãng khuôn nhựa để keo chảy vào ống ngà dễ hơn
+C. Gắn hóa học với canxi của răng và oxit của zirconia
+D. Hòa tan pha thủy tinh của sứ để tạo bề mặt nhám
+=C MDP có nhóm phosphate, gắn được với canxi trong hydroxyapatite và với oxit kim loại, zirconia. A mô tả camphorquinone, B mô tả HEMA hoặc dung môi, D mô tả axit hydrofluoric.
+?v Bệnh nhân 60 tuổi có tổn thương cổ răng 34, đáy bóng, màu vàng sậm, không sâu. Miếng composite trám ở đây đã bong hai lần. Biện pháp nào giải quyết đúng nguyên nhân nhất?
+A. Đổi sang composite có màu đậm hơn để hấp thụ ánh sáng
+B. Tăng thời gian chiếu đèn lên gấp ba lần cho lớp cuối
+C. Bôi vecni có nhựa tự nhiên lên đáy xoang trước khi dán
+D. Làm nhám lớp ngà xơ cứng, chà keo kỹ và cách ly tốt
+=D Đáy bóng, vàng sậm là ngà xơ cứng: ống ngà bị khoáng bít nên keo khó thấm. Cần làm nhám để lấy lớp mặt, dùng keo phù hợp và chà chủ động. Vecni còn cản trở dán. Ngoài ra nên kiểm tra khớp cắn vì lực uốn ở cổ răng cũng góp phần gây bong.
+?v Đang dán mặt sứ răng 12, sau khi xoi mòn men và thổi khô thì nước bọt tràn vào một góc răng. Bước xử trí đúng là gì?
+A. Rửa sạch, thổi khô, xoi mòn lại khoảng 10 giây rồi dán tiếp
+B. Lau bằng gòn khô rồi bôi keo ngay để tránh mất thời gian
+C. Bôi thêm một lớp keo dày để keo phủ lên phần nước bọt
+D. Thổi hơi mạnh cho nước bọt khô lại rồi bôi keo như thường
+=A Protein nước bọt phủ lên men, làm giảm năng lượng bề mặt và lấp các lỗ nhỏ. Rửa đơn thuần hoặc thổi khô không lấy hết lớp này. Cần xoi mòn lại ngắn, và phải cách ly lại trước khi làm tiếp.
+?c Một phòng khám nhận thấy nhiều miếng trám composite xoang II bị đổi màu bờ ở thành nướu sau 3 năm, trong khi bờ men mặt nhai vẫn tốt. Quy trình đang dùng: keo một bước, bôi một lớp, thổi rất nhẹ vì sợ bay mất keo. Phân tích nào hợp lý nhất?
+A. Bờ nướu hỏng do composite đậm màu, chỉ cần đổi sang màu sáng hơn
+B. Bờ nướu nằm trên ngà, keo ưa nước còn dung môi nên lớp dán thoái biến
+C. Bờ mặt nhai còn tốt vì chịu lực nén, bờ nướu hỏng vì không chịu lực
+D. Keo một bước quá kỵ nước nên không thấm được vào men ở mặt nhai
+=B Thành nướu xoang II thường nằm trên ngà hoặc xê măng, nơi dán kém bền hơn men. Keo một bước ưa nước, dễ bị thủy phân. Thổi quá nhẹ thì dung môi và nước còn lại, lớp keo trùng hợp kém. Cải tiến: cách ly tốt, chà keo, thổi đủ, thêm lớp keo kỵ nước hoặc đổi hệ keo, cân nhắc lót GIC ở thành nướu.

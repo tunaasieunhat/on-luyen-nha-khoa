@@ -1,0 +1,95 @@
+> Vật liệu bền và đẹp vẫn thất bại nếu cơ thể không dung nạp. Bài này giúp bạn phân biệt phản ứng độc, phản ứng dị ứng và kích thích do vi khuẩn, là ba nhóm nguyên nhân rất dễ nhầm.
+^ phân tích khái niệm và các yếu tố liên quan đến tương hợp sinh học; các thử nghiệm đánh giá; tác động của vật liệu lên môi trường miệng.
+# 1. Khái niệm và các yếu tố ảnh hưởng
+**Tương hợp sinh học** là khả năng của vật liệu thực hiện đúng chức năng và tạo ra đáp ứng phù hợp của mô trong một ứng dụng cụ thể. Điểm cần nhớ là cụm "ứng dụng cụ thể". Cùng một vật liệu có thể an toàn ở chỗ này nhưng gây hại ở chỗ khác.
+Ví dụ: eugenol đặt trên lớp ngà còn dày thì làm dịu tủy. Eugenol chạm trực tiếp vào mô tủy thì gây độc tế bào.
+Sáu yếu tố quyết định:
+- Thành phần hóa học của vật liệu.
+- Tính chất vật lý của vật liệu.
+- Vị trí và loại mô tiếp xúc.
+- Thời gian tiếp xúc.
+- Đặc điểm bề mặt: bề mặt nhám giữ mảng bám và phóng thích nhiều chất hơn.
+- Loại và lượng chất được phóng thích khi vật liệu thoái biến.
+!nn Không có vật liệu nào tương hợp sinh học trong mọi hoàn cảnh. // Phải xét: chất gì, chạm mô nào, bao lâu, bề mặt ra sao. // Đánh bóng tốt cũng là một cách tăng tương hợp sinh học.
+# 2. Các thử nghiệm đánh giá
+Một vật liệu mới đi qua ba nhóm thử nghiệm, từ đơn giản đến gần với thực tế nhất.
+|Nhóm|Ví dụ|Ưu điểm|Hạn chế|
+|**Trong ống nghiệm** (in vitro)|Độc tế bào, gây đột biến|Nhanh, rẻ, kiểm soát tốt|Không có tuần hoàn, miễn dịch như cơ thể|
+|**Trên động vật**|Kích thích, mẫn cảm, cấy dưới da hoặc vào xương|Có đáp ứng của cơ thể sống|Khác loài, tốn kém, vấn đề đạo đức|
+|**Thử nghiệm sử dụng và lâm sàng**|Đặt vật liệu đúng vị trí sẽ dùng|Gần thực tế nhất|Lâu, đắt, khó kiểm soát|
+!fig 2-1 | Hình 2.1. Tháp thử nghiệm: càng lên cao càng ít vật liệu vượt qua. | 105
+Kết quả ở ống nghiệm không phải lúc nào cũng đúng trên lâm sàng. Xi măng kẽm phosphate độc với tế bào nuôi cấy, nhưng trong miệng có lớp ngà ngăn cách nên tủy thường dung nạp được.
+!nn Trình tự: ống nghiệm → động vật → lâm sàng. // Thử nghiệm lâm sàng có giá trị quyết định cao nhất. // Độc trong ống nghiệm chưa chắc độc trên lâm sàng.
+# 3. Độc tính khác dị ứng như thế nào?
+|Tiêu chí|Phản ứng độc|Phản ứng dị ứng|
+|Cơ chế|Chất phóng thích gây tổn thương tế bào trực tiếp|Hệ miễn dịch nhận diện chất lạ|
+|Ai bị?|Bất kỳ ai, nếu đủ liều|Chỉ người đã mẫn cảm|
+|Liên quan liều|Rõ ràng|Liều rất nhỏ cũng có thể gây phản ứng|
+|Vị trí|Ngay chỗ tiếp xúc|Chỗ tiếp xúc, có thể lan ra nơi khác|
+Hai típ quá mẫn hay gặp trong nha khoa:
+- **Típ I – tức thì**: xuất hiện trong vài phút, qua kháng thể IgE. Ví dụ điển hình: protein trong **găng latex**. Có thể gây phản vệ.
+- **Típ IV – muộn**: xuất hiện sau 24–72 giờ, qua tế bào lympho T. Ví dụ: **niken**, monome nhựa (HEMA, MMA), eugenol. Biểu hiện là viêm da hoặc viêm niêm mạc tiếp xúc.
+## 3.1. Niken
+Niken là kim loại gây dị ứng thường gặp nhất. Tỷ lệ mẫn cảm trong dân số được ghi nhận khoảng 15% và cao hơn ở nữ do đeo trang sức. Niken có trong hợp kim Ni-Cr và thép không gỉ.
+!fig 2-8 | Hình 2.2. Dị ứng niken quanh phục hình: niêm mạc đỏ ở viền nướu và vùng tiếp xúc. | 115
+Cách hỏi tiền sử dễ nhất: "Anh chị có bị ngứa hoặc nổi mẩn khi đeo bông tai, đồng hồ, dây nịt không?". Nếu nghi ngờ, chuyển khám da liễu để làm **thử nghiệm áp da** (patch test).
+## 3.2. Tổn thương dạng lichen
+Một số bệnh nhân có vệt trắng, đỏ ở niêm mạc má nằm **đúng chỗ áp vào miếng trám amalgam**. Đây là tổn thương dạng lichen do tiếp xúc. Khi thay miếng trám, phần lớn trường hợp cải thiện. Lichen phẳng thật sự thì thường ở hai bên và không phụ thuộc vị trí miếng trám.
+!vd Ca lâm sàng: Nữ 35 tuổi, ba ngày sau khi gắn cầu răng Ni-Cr thì nướu viền đỏ, ngứa, rát. Bệnh nhân từng nổi mẩn ở dái tai khi đeo bông tai. // Phân tích: xuất hiện sau nhiều giờ đến vài ngày, có tiền sử tiếp xúc kim loại, vị trí khớp với phục hình. Nghĩ đến quá mẫn típ IV với niken. // Xử trí: tháo phục hình, gửi thử nghiệm áp da, làm lại bằng vật liệu không chứa niken.
+!nn Độc: ai cũng bị nếu đủ liều. Dị ứng: chỉ người mẫn cảm. // Latex: thường típ I, nguy cơ phản vệ. // Niken, HEMA, MMA: típ IV, muộn 24–72 giờ. // Tổn thương dạng lichen: đúng chỗ tiếp xúc amalgam.
+!truyen Dị ứng niken là quá mẫn muộn. Một câu hỏi về tiền sử đeo trang sức có thể tránh được cả một cầu răng phải làm lại.
+# 4. Tủy răng và vi lậu
+Khi bệnh nhân ê buốt sau trám, nhiều người nghĩ ngay tới vật liệu độc. Thực tế có ba nhóm nguyên nhân:
+- **Kích thích hóa học**: axit, monome dư, eugenol đậm đặc.
+- **Kích thích nhiệt và cơ học**: mài thiếu nước, chạm sớm, kim loại dẫn nhiệt.
+- **Vi khuẩn xâm nhập qua khe hở**: đây là nguyên nhân quan trọng của viêm tủy kéo dài sau phục hồi.
+**Độ dày ngà còn lại** là yếu tố bảo vệ tủy tốt nhất. Càng gần tủy, ống ngà càng nhiều và càng rộng, nên chất từ vật liệu dễ đi vào hơn.
+|Tiêu chí|Vi lậu (microleakage)|Siêu lậu (nanoleakage)|
+|Vị trí|Khe giữa phục hồi và răng|Trong lớp lai, nơi nhựa không lấp hết lưới collagen|
+|Kích thước|Vài micromet|Dưới 0,1 micromet|
+|Vi khuẩn lọt qua?|Có|Không, chỉ dịch đi qua|
+|Hậu quả|Đổi màu bờ, sâu tái phát, viêm tủy|Lớp lai thoái biến dần, giảm độ bền dán|
+!fig 2-5 | Hình 2.3. Miếng trám composite xoang I và sơ đồ vi lậu, siêu lậu ở giao diện dán. | 120
+# 5. An toàn cho nhân viên nha khoa
+- **Monome nhựa** (HEMA, MMA) đi xuyên qua găng mỏng trong vài phút. Không chạm tay vào keo dán chưa trùng hợp; dính thì thay găng ngay.
+- **Hơi thủy ngân** khi tháo amalgam: phun nước, hút mạnh, thông thoáng.
+- **Bụi** khi mài hợp kim, sứ, composite: đeo khẩu trang phù hợp, hút tại chỗ.
+- **Ánh sáng xanh** của đèn trám: dùng tấm chắn màu cam, không nhìn trực tiếp.
+- **HF** (axit hydrofluoric) gây bỏng sâu, hạn chế dùng trong miệng, luôn có gel canxi gluconate dự phòng.
+!nn Ngà còn lại càng dày, tủy càng an toàn. // Vi lậu cho vi khuẩn đi qua; siêu lậu thì không. // Monome đi xuyên găng: thay găng khi dính keo.
+?h Tính chất nào giúp phân biệt phản ứng dị ứng với phản ứng độc của vật liệu nha khoa?
+A. Dị ứng chỉ xảy ra ở người đã mẫn cảm, độc tính phụ thuộc liều
+B. Dị ứng xảy ra ở mọi người, độc tính chỉ ở người có cơ địa
+C. Dị ứng luôn xuất hiện trong vài phút, độc tính luôn xuất hiện muộn
+D. Dị ứng chỉ gây triệu chứng toàn thân, độc tính chỉ gây tại chỗ
+=A Độc tính là tổn thương trực tiếp theo liều. Dị ứng cần hệ miễn dịch đã nhận diện chất đó từ trước. C sai vì quá mẫn típ IV xuất hiện sau 24–72 giờ.
+?h Vì sao kẽm phosphate độc với tế bào nuôi cấy nhưng vẫn dùng được để gắn mão trên răng còn tủy sống?
+A. Trong miệng, xi măng này trùng hợp nhanh hơn nên không phóng thích axit
+B. Lớp ngà còn lại ngăn cách và đệm bớt axit trước khi đến tủy răng
+C. Nước bọt hòa tan hết phần axit trước khi mão được gắn vào răng
+D. Tế bào tủy có khả năng kháng axit cao hơn các tế bào nuôi cấy
+=B Ngà là lớp chắn có khả năng đệm. Đây là lý do kết quả ống nghiệm không suy trực tiếp ra lâm sàng. Khi ngà còn quá mỏng, sự bảo vệ này mất đi và cần bảo vệ tủy.
+?h Siêu lậu (nanoleakage) khác vi lậu (microleakage) ở điểm nào?
+A. Xảy ra ở men răng nhiều hơn ở ngà răng
+B. Do phục hồi co ngót tách khỏi thành xoang
+C. Cho vi khuẩn đi qua và gây sâu tái phát
+D. Nằm trong lớp lai, chỉ cho dịch đi qua
+=D Siêu lậu nằm trong lớp lai, tại nơi nhựa không thấm hết lưới collagen. Khe dưới 0,1 micromet nên vi khuẩn không qua được. A, B, C đều mô tả vi lậu hoặc sai vị trí; men không có lưới collagen nên không có siêu lậu.
+?v Nam 58 tuổi có vệt trắng xen đỏ, rát ở niêm mạc má phải, đúng vùng áp vào miếng trám amalgam lớn răng 46. Niêm mạc má trái và lưỡi bình thường. Hướng xử trí hợp lý nhất là gì?
+A. Kê corticoid bôi kéo dài và giữ nguyên miếng trám
+B. Kết luận lichen phẳng và chỉ cần hẹn theo dõi mỗi năm
+C. Nghĩ tổn thương dạng lichen do tiếp xúc, cân nhắc thay miếng trám
+D. Tháo toàn bộ phục hồi kim loại trong miệng ngay trong buổi hẹn
+=C Tổn thương một bên và đúng vị trí tiếp xúc gợi ý phản ứng dạng lichen do amalgam. Cân nhắc thay miếng trám đó, theo dõi; nếu không lành sau vài tuần đến vài tháng hoặc có dấu hiệu nghi ngờ thì sinh thiết. D quá mức vì chưa có bằng chứng liên quan các phục hồi khác.
+?v Trợ thủ nha khoa bị nứt nẻ, ngứa đầu ngón tay phải sáu tháng nay, nặng hơn vào cuối tuần làm việc. Người này thường cầm cọ bôi keo dán và vẫn đeo găng. Yếu tố nào cần nghĩ đến đầu tiên?
+A. Ion canxi trong calcium hydroxide thấm qua găng tay
+B. Monome HEMA thấm qua găng gây viêm da tiếp xúc
+C. Ánh sáng xanh của đèn trám làm bỏng da đầu ngón
+D. Hạt độn trong composite gây dị ứng tức thì qua IgE
+=B HEMA là monome nhỏ, đi qua găng mỏng trong vài phút và là dị nguyên gây viêm da tiếp xúc típ IV ở nhân viên nha khoa. Phòng ngừa bằng kỹ thuật không chạm và thay găng ngay khi dính keo.
+?c Nữ 29 tuổi, có tiền sử nổi mẩn khi đeo đồng hồ kim loại, cần cầu răng 3 đơn vị vùng răng 35–37. Bệnh nhân muốn chi phí vừa phải, lực nhai bình thường. Lựa chọn nào hợp lý nhất về sinh học và cơ học?
+A. Sườn Ni-Cr vì mô đun cao, chỉ cần phủ sứ kín toàn bộ
+B. Sườn Ni-Cr nhưng cho bệnh nhân dùng thuốc kháng histamin trước
+C. Sứ feldspar toàn phần vì không có kim loại và đẹp nhất
+D. Sườn Co-Cr không niken hoặc zirconia, sau khi thử áp da
+=D Tiền sử gợi ý mẫn cảm niken. Co-Cr không niken và zirconia đều đủ bền cho cầu răng sau. Phủ sứ không loại trừ được tiếp xúc ở bờ và mặt trong. Kháng histamin không ngăn được quá mẫn típ IV. Sứ feldspar quá yếu cho cầu răng sau. Lưu ý: một số người dị ứng niken cũng mẫn cảm với coban, vì vậy nên thử áp da trước.

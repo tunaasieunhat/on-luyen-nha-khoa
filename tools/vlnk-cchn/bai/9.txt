@@ -1,0 +1,90 @@
+> Hợp kim vẫn là vật liệu phục hình đáng tin cậy nhất khi lực nhai lớn hoặc khoảng phục hình hẹp. Bài này giúp bạn chọn đúng loại hợp kim cho mão, cầu, sườn sứ và hàm khung.
+^ vận dụng thành phần, tính chất của hợp kim để lựa chọn theo tình huống; hợp kim cho sứ – kim loại và hàm khung; chống chỉ định, tương tác với môi trường miệng.
+# 1. Phân loại
+Kim loại **quý** trong nha khoa là vàng, palladium, bạch kim và vài nguyên tố cùng nhóm. **Bạc không được tính là kim loại quý** vì dễ xỉn trong miệng.
+|Nhóm|Hàm lượng|Ví dụ|
+|**Hợp kim quý cao** (high noble)|Kim loại quý ≥ 60%, trong đó vàng ≥ 40%|Au-Pt-Pd|
+|**Hợp kim bán quý** (noble)|Kim loại quý ≥ 25%|Pd-Ag, Ag-Pd|
+|**Hợp kim thường** (base metal)|Kim loại quý < 25%|Co-Cr, Ni-Cr, titan|
+Hợp kim đúc còn được chia theo cơ tính. Số loại càng lớn thì càng cứng và càng ít dẻo.
+|Loại|Đặc điểm|Dùng cho|
+|I|Mềm, dễ miết bờ|Inlay không chịu lực|
+|II|Trung bình|Inlay, onlay|
+|III|Cứng|Mão, onlay, cầu ngắn|
+|IV|Rất cứng|Cầu dài, hàm khung|
+!nn Bạc không phải kim loại quý. // Quý cao: ≥ 60% kim loại quý, vàng ≥ 40%. // Loại I mềm → loại IV cứng: từ inlay đến cầu dài và hàm khung.
+# 2. Tính chất cần cho từng phục hình
+|Phục hình|Tính chất ưu tiên|Lý do|
+|Mão, onlay|Độ bền yield đủ, có thể miết bờ|Bờ khít, không biến dạng|
+|Cầu dài|**Mô đun đàn hồi cao**|Ít võng, không nứt sứ|
+|Khung hàm tháo lắp|Mô đun cao, nhẹ, chống ăn mòn|Thanh nối mỏng mà vẫn cứng|
+|Móc của hàm khung|Đủ dẻo, kháng mỏi|Uốn qua vùng lẹm hàng ngày|
+Vì sao Co-Cr chiếm ưu thế ở hàm khung? Mô đun của nó cao gấp khoảng **hai lần** hợp kim vàng, lại nhẹ hơn khoảng một nửa. Nhờ vậy thanh nối làm mỏng mà vẫn không võng. Nhược điểm là móc Co-Cr cứng, chỉ đặt được ở vùng **lẹm nông**, khoảng 0,25 mm. Uốn chỉnh nhiều lần dễ gãy.
+!truyen Nhịp cầu càng dài càng cần vật liệu có mô đun đàn hồi cao. Sau khi chọn theo cơ học, phải kiểm tra tiền sử dị ứng.
+# 3. Các hợp kim thường gặp
+|Hợp kim|Ưu điểm|Cần lưu ý|
+|**Vàng loại III**|Bền, bờ rất khít, ít mòn răng đối diện, tương hợp tốt|Đắt, màu vàng|
+|**Co-Cr**|Cứng, nhẹ, rẻ, không có niken ở phần lớn loại hiện nay|Khó mài chỉnh; một số người mẫn cảm coban|
+|**Ni-Cr**|Cứng, rẻ, liên kết sứ tốt|**Dị ứng niken**; một số loại cũ có **bery** gây độc khi hít bụi|
+|**Titan và hợp kim titan**|Nhẹ, tương hợp sinh học rất tốt, tích hợp xương|Khó đúc vì phản ứng với oxy ở nhiệt độ cao; thường gia công CAD/CAM|
+|**Ni-Ti**|Siêu đàn hồi, nhớ hình|Dây chỉnh nha, trâm nội nha; có chứa niken|
+**Crom** tạo màng oxit thụ động, giúp hợp kim chống ăn mòn. **Molypden** tăng độ bền và chống ăn mòn. Clo phá màng oxit crom, nên dặn bệnh nhân không ngâm hàm khung trong nước tẩy.
+!nn Co-Cr: lựa chọn chính cho hàm khung. // Ni-Cr: phải hỏi tiền sử dị ứng niken. // Titan: màng TiO₂ giúp tương hợp và tích hợp xương.
+# 4. Sứ – kim loại
+Mão sứ – kim loại có ba lớp: **sườn kim loại** (0,3–0,5 mm), **sứ che màu** (opaque) và **sứ tạo hình** (dentin, men).
+!fig 8-10 | Hình 9.1. Các lớp của mão sứ – kim loại. | 105
+Hợp kim muốn phủ sứ phải thỏa **ba điều kiện**:
+1) Tạo được **lớp oxit mỏng** để sứ bám hóa học. Hợp kim quý phải thêm sắt, thiếc, indium. Hợp kim thường tự tạo oxit; nếu lớp oxit **quá dày** thì sứ bong.
+2) **Nhiệt độ nóng chảy cao hơn** nhiệt độ nướng sứ để sườn không biến dạng.
+3) **Hệ số giãn nở nhiệt cao hơn sứ một chút** để sứ chịu nén sau khi nguội.
+!fig 16-2 | Hình 9.2. Khi hệ số giãn nở của sứ thấp hơn kim loại một chút, lớp sứ ở trạng thái nén sau khi nguội. | 115
+## 4.1. Sứ bong, vỡ: đọc mặt gãy
+|Mặt gãy|Nguyên nhân gợi ý|
+|Lộ kim loại **sạch**|Bám kém: nhiễm bẩn sườn, thiếu oxit|
+|Lộ kim loại phủ lớp oxit **sậm màu**|Oxit quá dày|
+|Gãy **trong lòng sứ**|Quá tải, sứ dày không có sườn đỡ, chạm sớm|
+Sườn phải nâng đỡ sứ đều. Sứ dày quá **2 mm** mà không có kim loại bên dưới dễ vỡ. Điểm chạm khớp nên cách đường nối sứ – kim loại ít nhất 1,5 mm.
+**Sửa sứ vỡ trong miệng** bằng composite: đặt đê; tạo nhám sứ và kim loại (thổi cát); xử lý sứ bằng HF nếu bảo vệ mô mềm được, rồi silane; bôi primer kim loại có MDP; che màu bằng opaque; đắp composite. Đây là giải pháp kéo dài thời gian, không thay thế việc làm lại khi vỡ lớn.
+# 5. Lượng mô răng phải mài
+|Phục hình|Mặt nhai|Thành bên|
+|Mão kim loại toàn diện|1,0 mm; 1,5 mm ở múi chịu|Khoảng 0,5–1,0 mm|
+|Sứ – kim loại|1,5–2,0 mm|1,2–1,5 mm ở mặt có sứ|
+Khi khoảng phục hình hẹp (răng ngắn, răng đối diện trồi), **mão kim loại** là lựa chọn ít tốn mô răng nhất.
+!vd Ca lâm sàng: Nam 55 tuổi, răng 37 vỡ, thân răng ngắn, khoảng cách tới răng đối diện 1 mm, nghiến răng, không quan tâm thẩm mỹ ở vị trí này. // Phân tích: không đủ chỗ cho sứ – kim loại (cần 1,5–2 mm). Nghiến răng làm sứ dễ vỡ. // Chọn mão kim loại toàn diện, kèm máng nhai ban đêm.
+!nn Sứ bám kim loại nhờ lớp oxit mỏng. // Oxit quá dày cũng gây bong sứ. // Sứ không có sườn đỡ quá 2 mm: dễ vỡ. // Khoảng hẹp và nghiến răng: ưu tiên kim loại.
+?h Vì sao thanh nối chính của hàm khung thường làm bằng Co-Cr thay vì hợp kim vàng loại IV?
+A. Co-Cr dẻo hơn vàng nên thanh nối dễ uốn chỉnh trong miệng
+B. Co-Cr có mô đun cao và nhẹ nên làm mỏng được mà vẫn cứng
+C. Co-Cr là hợp kim quý nên không bao giờ bị xỉn trong nước bọt
+D. Co-Cr dẫn nhiệt kém nên bệnh nhân không thấy nóng khi ăn
+=B Thanh nối chính cần cứng chắc để phân tán lực sang hai bên cung hàm. Mô đun của Co-Cr gấp khoảng hai lần vàng. Co-Cr ít dẻo hơn vàng và là hợp kim thường.
+?h Vì sao nhà sản xuất thêm một lượng nhỏ sắt, thiếc, indium vào hợp kim vàng dùng cho sứ – kim loại?
+A. Để hạ nhiệt độ nóng chảy xuống dưới nhiệt độ nướng sứ
+B. Để hợp kim có màu trắng nên không cần dùng sứ che màu
+C. Để làm hợp kim mềm hơn, giúp bác sĩ miết bờ mão dễ hơn
+D. Để tạo lớp oxit trên bề mặt giúp sứ liên kết hóa học
+=D Vàng gần như không oxy hóa nên sứ không có gì để bám. Các nguyên tố này tạo oxit mỏng ở giao diện. Nhiệt độ nóng chảy phải cao hơn nhiệt độ nướng sứ, nên A sai.
+?h Hợp kim nào dưới đây cần hỏi kỹ tiền sử nổi mẩn khi đeo trang sức trước khi chỉ định?
+A. Hợp kim Ni-Cr dùng làm sườn sứ – kim loại
+B. Hợp kim vàng loại III dùng làm mão toàn diện
+C. Titan nguyên chất dùng làm trụ phục hình implant
+D. Hợp kim Au-Pt-Pd dùng làm sườn sứ – kim loại
+=A Niken là kim loại gây viêm da tiếp xúc thường gặp nhất. Vàng và titan hiếm gây dị ứng hơn nhiều.
+?v Mão sứ – kim loại răng 14 bong một mảng sứ lớn. Mặt gãy lộ kim loại, phủ lớp màu xám đen dày, không còn sứ bám. Lỗi nhiều khả năng nhất nằm ở khâu nào?
+A. Bác sĩ gắn mão bằng GIC thay vì xi măng nhựa có MDP
+B. Bệnh nhân dùng kem đánh răng có hạt mài quá thô mỗi ngày
+C. Labo nung oxy hóa sườn quá mức làm lớp oxit quá dày
+D. Bác sĩ mài cùi quá nhiều nên mão bị thiếu lưu giữ cơ học
+=C Lớp oxit dày và giòn, nứt trong chính lớp oxit và kéo sứ bong theo. Xi măng và cùi răng chỉ liên quan đến việc mão có sút hay không.
+?v Bệnh nhân mang hàm khung Co-Cr ngâm hàm mỗi đêm trong nước tẩy gia dụng pha loãng. Sau vài tháng, khung bị rỗ và sậm màu. Giải thích và dặn dò đúng là gì?
+A. Clo phá màng oxit crom; chuyển sang viên ngâm không có clo
+B. Nước làm Co-Cr trương nở; chỉ cần để hàm khô qua đêm là đủ
+C. Niken trong khung bị rửa trôi; cần mạ vàng lại toàn bộ khung
+D. Do mảng bám; tiếp tục ngâm nhưng tăng nồng độ dung dịch lên
+=A Khung Co-Cr chống ăn mòn nhờ màng oxit crom. Ion clo phá màng này gây ăn mòn rỗ. Nên chải hàm bằng bàn chải mềm, xà phòng, dùng viên ngâm phù hợp cho hàm có kim loại.
+?c Cầu sứ – kim loại 5 đơn vị (33–37) bị nứt sứ ở phần nối giữa nhịp sau một năm. Sườn làm bằng hợp kim vàng, phần nối cao 2,5 mm do thân răng ngắn. Không có chạm sớm. Khi làm lại, thay đổi nào tác động đúng nguyên nhân nhất?
+A. Giữ nguyên thiết kế, thêm một lớp sứ dày 1 mm ở vùng bị nứt
+B. Giữ nguyên hợp kim, đổi xi măng gắn sang loại xi măng nhựa
+C. Giữ nguyên thiết kế, đổi sứ phủ sang loại sứ có màu sáng hơn
+D. Dùng sườn có mô đun cao hơn và tăng chiều cao phần nối
+=D Sứ nứt vì sườn võng khi nhai. Độ võng tăng theo lũy thừa ba của chiều dài nhịp và giảm theo lũy thừa ba của chiều cao phần nối. Vì vậy tăng chiều cao phần nối và chọn hợp kim có mô đun cao như Co-Cr là đúng nguyên nhân. Thêm sứ không có sườn đỡ chỉ làm dễ vỡ hơn. Có thể cân nhắc làm dài thân răng hoặc implant để rút ngắn nhịp.

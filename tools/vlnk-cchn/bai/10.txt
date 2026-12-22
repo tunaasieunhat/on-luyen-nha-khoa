@@ -1,0 +1,83 @@
+> Chọn sứ là chọn điểm cân bằng giữa **đẹp** và **bền**. Càng nhiều pha thủy tinh thì càng trong và đẹp nhưng yếu. Càng nhiều tinh thể thì càng bền nhưng càng đục. Nắm được trục này là hiểu toàn bộ bài.
+^ lựa chọn sứ theo tình huống: zirconia, sứ thủy tinh (lithium disilicate), sứ – kim loại; độ bền, thẩm mỹ, mài mòn răng đối diện, độ dày cần thiết; sai sót làm vỡ sứ.
+# 1. Cấu trúc và phân loại
+Sứ nha khoa gồm **pha thủy tinh** (vô định hình, trong) và **pha tinh thể** (các hạt cứng, chặn vết nứt).
+|Loại sứ|Pha tinh thể|Độ bền uốn (MPa)|Thẩm mỹ|Dán bằng HF?|
+|**Feldspar**|Rất ít|70–90|Đẹp nhất|Có|
+|**Sứ thủy tinh leucite**|Khoảng 35%|85–180|Rất đẹp|Có|
+|**Lithium disilicate** (LS₂)|Khoảng 70%|Khoảng 350–400|Đẹp|Có|
+|**Zirconia 3Y** (sứ đa tinh thể)|Gần 100%|900 trở lên|Đục|Không|
+|**Zirconia trong** (4Y, 5Y)|Gần 100%|Thấp hơn 3Y, tùy loại|Trong hơn 3Y|Không|
+!fig 8-2 | Hình 10.1. Bốn nhóm sứ theo cấu trúc: từ nhiều thủy tinh đến hoàn toàn tinh thể. | 120
+!nn Nhiều thủy tinh: đẹp, yếu, dán được bằng HF. // Nhiều tinh thể: bền, đục, phải dùng MDP. // Thứ tự độ bền: feldspar < leucite < lithium disilicate < zirconia.
+# 2. Vì sao zirconia bền đến vậy?
+Zirconia có ba dạng tinh thể: khối, **tứ giác** và **đơn nghiêng**. Ở nhiệt độ phòng, dạng bền tự nhiên là đơn nghiêng. Người ta thêm khoảng 3 mol% yttria để **giữ lại dạng tứ giác**. Vật liệu này gọi là **3Y-TZP**.
+Khi có vết nứt, ứng suất ở đầu vết nứt làm tinh thể tứ giác chuyển sang đơn nghiêng. Thể tích **nở ra khoảng 3–5%**, tạo lực nén bóp đầu vết nứt lại. Cơ chế này gọi là **gia cứng chuyển dạng** (transformation toughening).
+!fig 8-7 | Hình 10.2. Gia cứng chuyển dạng: tinh thể ở đầu vết nứt đổi dạng, nở ra và chặn vết nứt. | 115
+Ba điều cần nhớ khi dùng zirconia:
+- Loại **trong hơn** (4Y, 5Y) chứa nhiều pha khối. Pha khối **không chuyển dạng**, nên loại này đẹp hơn nhưng yếu hơn 3Y.
+- **Lão hóa ở nhiệt độ thấp**: ẩm lâu ngày làm bề mặt tự chuyển dạng từ từ, giảm độ bền.
+- Mài chỉnh bằng mũi mịn, **có nước, lực nhẹ**, sau đó **đánh bóng**. Mài khô, mài thô tạo vết nứt sâu.
+!truyen Zirconia chặn được vết nứt nhờ tinh thể đổi dạng và nở ra. Nhưng mài xong mà không đánh bóng thì bề mặt nhám sẽ làm mòn răng đối diện.
+# 3. Sứ có làm mòn răng đối diện không?
+Nhiều người nghĩ sứ càng cứng thì càng làm mòn răng đối diện. Thực tế, **độ nhám** quan trọng hơn độ cứng. Zirconia được **đánh bóng kỹ** làm mòn men đối diện ít hơn sứ feldspar nhám. Lớp bóng (glaze) mòn dần sau vài tháng, để lộ bề mặt nhám bên dưới nếu trước đó chưa đánh bóng.
+Vì vậy sau khi chỉnh khớp: **đánh bóng bằng bộ mũi dành cho sứ**, từ thô đến mịn, có nước.
+!nn Độ nhám gây mòn nhiều hơn độ cứng. // Chỉnh khớp xong luôn đánh bóng. // Glaze không thay được đánh bóng.
+# 4. Chọn sứ theo vị trí
+|Chỉ định|Lựa chọn thường dùng|Độ dày tối thiểu tham khảo|
+|Mặt dán răng cửa, răng ít đổi màu|Feldspar, lithium disilicate|0,3–0,7 mm|
+|Mão răng trước|Lithium disilicate|1,0–1,5 mm|
+|Inlay, onlay|Lithium disilicate|1,5–2,0 mm mặt nhai (có thể mỏng hơn khi dán lên men)|
+|Mão răng cối nhỏ|Lithium disilicate, zirconia|1,5 mm; zirconia khoảng 1,0 mm|
+|Mão răng cối lớn, nghiến răng|Zirconia 3Y nguyên khối, kim loại|Zirconia khoảng 0,7–1,0 mm|
+|Cầu răng sau|Zirconia 3Y, sứ – kim loại|Phần nối đủ tiết diện|
+|Che cùi sậm màu, cùi kim loại|Zirconia đục, sứ – kim loại|Theo vật liệu|
+Lithium disilicate **không dùng** cho cầu răng cối lớn. Phần nối của cầu là nơi chịu căng lớn nhất, và thường gãy từ **phía nướu của phần nối**.
+**Mão nguyên khối** (monolithic) làm bằng một loại sứ. **Mão nhiều lớp** có sườn zirconia phủ sứ feldspar bên ngoài. Biến chứng hay gặp nhất của mão nhiều lớp là **mẻ lớp sứ phủ** (chipping), vì lớp phủ yếu hơn sườn rất nhiều. Ở răng sau, nên chọn nguyên khối.
+# 5. Vì sao mão sứ vỡ?
+|Nhóm nguyên nhân|Ví dụ|
+|Chọn sai vật liệu|Feldspar cho răng cối; lithium disilicate cho cầu răng sau|
+|Mài cùi sai|Thiếu độ dày, góc nhọn, đường hoàn tất hình lưỡi dao|
+|Gắn sai|Sứ thủy tinh mỏng gắn bằng xi măng thường, không dán|
+|Khớp cắn|Chạm sớm, nghiến răng không có máng|
+|Hoàn tất|Mài khô, không đánh bóng|
+Sứ thủy tinh mỏng cần **dán** vì lớp nhựa truyền lực xuống răng, giúp sứ chịu lực tốt hơn. Cùi cho phục hình sứ phải có đường hoàn tất dạng **bờ vai trong bo tròn hoặc bờ xuôi sâu**, góc cạnh tròn.
+Gel fluor có tính axit (APF 1,23%) ăn mòn sứ thủy tinh, làm bề mặt nhám. Bệnh nhân có nhiều phục hình sứ nên dùng **fluor trung tính**.
+!vd Ca lâm sàng: Nữ 28 tuổi, răng 11 và 21 nhiễm màu nhẹ, men còn nguyên, khớp cắn bình thường, muốn sáng và đều. // Phân tích: men còn nhiều nên dán rất tốt; không cần độ bền cao; cần độ trong. // Chọn mặt dán feldspar hoặc lithium disilicate mỏng, xử lý HF và silane, xi măng nhựa quang trùng hợp. Trước đó nên bàn phương án tẩy trắng vì ít xâm lấn hơn.
+!nn Răng cửa còn men: feldspar hoặc lithium disilicate. // Răng cối lớn, nghiến răng: zirconia nguyên khối hoặc kim loại. // Mão nhiều lớp: hay mẻ lớp sứ phủ. // Gel APF làm nhám sứ thủy tinh.
+?h Yttria được thêm vào zirconia nhằm mục đích gì?
+A. Tạo pha thủy tinh để có thể xoi mòn bằng axit hydrofluoric
+B. Tạo màu ngà giúp phục hình giống với màu răng tự nhiên hơn
+C. Giữ tinh thể ở dạng tứ giác tại nhiệt độ phòng và khi sử dụng
+D. Làm giảm nhiệt độ nóng chảy để có thể đúc zirconia như hợp kim
+=C Yttria ổn định pha tứ giác. Nhờ còn pha này, zirconia mới có thể chuyển dạng và chặn vết nứt khi chịu lực. Zirconia không có pha thủy tinh.
+?h Vì sao zirconia trong (5Y) đẹp hơn nhưng yếu hơn zirconia 3Y?
+A. 5Y có nhiều pha khối hơn, pha này không tham gia gia cứng chuyển dạng
+B. 5Y có nhiều pha thủy tinh hơn nên giống với sứ feldspar truyền thống
+C. 5Y được nung ở nhiệt độ thấp hơn nên bên trong còn nhiều lỗ rỗ lớn
+D. 5Y được phủ thêm lớp sứ mỏng bên ngoài nên dễ bị mẻ khi ăn nhai
+=A Pha khối truyền sáng tốt hơn nhưng không chuyển dạng, nên mất cơ chế chặn vết nứt. Cả hai loại đều là sứ đa tinh thể, không có pha thủy tinh.
+?h Biến chứng thường gặp nhất của mão răng sau có sườn zirconia phủ sứ feldspar là gì?
+A. Sườn zirconia bị ăn mòn làm đổi màu nướu viền quanh mão
+B. Mẻ lớp sứ phủ bên ngoài trong khi sườn vẫn còn nguyên vẹn
+C. Sườn zirconia biến dạng dẻo khiến bờ mão bị hở dần theo năm
+D. Mão bong do xi măng nhựa không thể đông dưới lớp zirconia
+=B Lớp phủ chỉ bền khoảng 70–90 MPa trong khi sườn trên 900 MPa. Lớp yếu mẻ trước. Mão nguyên khối tránh được biến chứng này. Zirconia không biến dạng dẻo và không ăn mòn như kim loại.
+?v Bệnh nhân 50 tuổi, nghiến răng, cần mão răng 46. Khoảng mài mặt nhai chỉ được 1 mm. Bệnh nhân muốn phục hình cùng màu răng. Lựa chọn nào phù hợp nhất?
+A. Mão feldspar dán bằng xi măng nhựa
+B. Mão sứ – kim loại phủ sứ mặt nhai
+C. Mão lithium disilicate nguyên khối gắn GIC
+D. Mão zirconia 3Y nguyên khối, đánh bóng kỹ
+=D Zirconia 3Y nguyên khối đủ bền ở độ dày khoảng 1 mm. Sứ – kim loại cần 1,5–2 mm mặt nhai. Lithium disilicate ở 1 mm với người nghiến răng có nguy cơ vỡ, nhất là khi gắn bằng GIC. Cần thêm máng nhai ban đêm.
+?v Bệnh nhân có tám mặt dán sứ thủy tinh vùng răng trước, nguy cơ sâu răng trung bình. Bác sĩ muốn bôi fluor chuyên nghiệp. Lựa chọn nào phù hợp?
+A. Gel APF 1,23% pH khoảng 3 trong 4 phút, mỗi 3 tháng
+B. Không dùng fluor vì mọi loại fluor đều phá hủy sứ
+C. Fluor trung tính hoặc vecni, tránh gel APF trên sứ
+D. Dùng SDF 38% bôi quanh bờ của các mặt dán sứ
+=C Fluor axit xoi mòn pha thủy tinh, làm sứ nhám và bám màu. Fluor trung tính không gây hiện tượng này. SDF làm đen tổn thương sâu và không phù hợp vùng thẩm mỹ.
+?c Cầu lithium disilicate 3 đơn vị răng 45–47 gãy sau 14 tháng. Đường gãy bắt đầu ở phía nướu phần nối gần răng 47, chiều cao phần nối 3 mm. Khớp cắn không có chạm sớm. Đánh giá nào đầy đủ nhất?
+A. Lỗi do xi măng quá yếu; chỉ cần làm lại cầu cũ và dán chắc hơn
+B. Sai chỉ định vật liệu và phần nối thiếu tiết diện ở vùng chịu căng
+C. Lỗi do bệnh nhân nhai thức ăn cứng; làm lại thiết kế y như trước
+D. Lỗi do sứ quá trong; đổi sang màu đục hơn là khắc phục được ngay
+=B Lithium disilicate không chỉ định cho cầu răng cối lớn. Khi nhai, phía nướu của phần nối chịu căng, và phần nối cao 3 mm là quá nhỏ. Hướng làm lại: zirconia 3Y hoặc sứ – kim loại, tăng tiết diện phần nối, bo tròn khoang kẽ; hoặc thay bằng implant.

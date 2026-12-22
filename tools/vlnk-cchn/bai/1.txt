@@ -1,0 +1,100 @@
+> Bài này trả lời một câu hỏi: vì sao có vật liệu rất cứng mà vẫn gãy? Hiểu được điều đó, bạn sẽ chọn được vật liệu cho răng chịu lực, cầu dài và người nghiến răng.
+^ giải thích tính chất cơ học, quang học, nhiệt của vật liệu phục hồi làm cơ sở để lựa chọn vật liệu; giải thích tương tác của vật liệu với môi trường miệng.
+# 1. Tính chất cơ học
+## 1.1. Ứng suất và biến dạng
+**Ứng suất** là lực chia cho diện tích chịu lực. Đơn vị là megapascal (MPa). Cùng một lực nhai, diện tích tiếp xúc càng nhỏ thì ứng suất càng lớn.
+**Biến dạng** là mức thay đổi chiều dài so với chiều dài ban đầu. Có hai loại chính:
+- **Biến dạng đàn hồi**: hết lực thì vật liệu trở lại hình dạng cũ.
+- **Biến dạng dẻo**: hết lực vẫn giữ hình dạng mới, tức là biến dạng vĩnh viễn.
+Có ba kiểu ứng suất: **nén** (ép lại), **căng** (kéo ra) và **xé** (trượt lên nhau). Khi một cầu răng bị uốn, mặt nhai chịu nén còn mặt phía nướu chịu căng.
+!fig 12-2 | Hình 1.1. Ứng suất trên cầu ba đơn vị (A) và cầu với hai đơn vị (B). Phía chịu căng là phía dễ nứt. | 120
+## 1.2. Vì sao vật liệu giòn dễ gãy?
+Sứ, composite, amalgam và xi măng đều là **vật liệu giòn**: gần như không biến dạng dẻo trước khi gãy. Trên bề mặt chúng luôn có vết trầy, lỗ rỗ rất nhỏ. Khi chịu căng, ứng suất dồn vào đầu vết trầy. Hiện tượng này gọi là **tập trung ứng suất**.
+Kim loại dẻo có thể biến dạng ở đầu vết trầy nên ứng suất giảm bớt. Vật liệu giòn không làm được như vậy, nên vết nứt lan nhanh và gãy đột ngột. Khi chịu nén thì ngược lại: vết nứt bị ép kín, vì vậy vật liệu giòn chịu nén tốt.
+Phần lớn phục hồi không gãy ngay trong một lần nhai. Vết nứt nhỏ lớn dần qua hàng triệu lần nhai rồi mới gãy. Đó là **gãy mỏi**. Nước bọt làm quá trình này nhanh hơn ở sứ.
+|Nguyên nhân tập trung ứng suất|Cách phòng ngừa trên lâm sàng|
+|Vết trầy, vết mài trên bề mặt|Đánh bóng kỹ sau khi mài chỉnh|
+|Bọt khí bên trong|Trộn và đắp đúng kỹ thuật|
+|Góc xoang nhọn, thay đổi độ dày đột ngột|Bo tròn góc trong, chuyển tiếp dần|
+|Múi răng đối diện nhọn, tiếp xúc điểm|Làm tròn múi, chỉnh khớp|
+## 1.3. Các chỉ số cần phân biệt
+|Chỉ số|Trả lời câu hỏi|Ý nghĩa lâm sàng|
+|**Mô đun đàn hồi**|Có cứng chắc, khó uốn không?|Cầu dài cần mô đun cao để ít võng, tránh nứt sứ|
+|**Độ bền uốn**|Chịu được ứng suất bao nhiêu thì gãy?|So sánh các loại sứ, composite|
+|**Độ kháng gãy** (K_IC)|Vết nứt có dễ lan không?|Sứ feldspar khoảng 0,75; zirconia từ 8 MPa·m½ trở lên|
+|**Độ cứng bề mặt**|Có dễ bị lõm, trầy không?|Quá cứng và nhám thì làm mòn răng đối diện|
+|**Độ bền yield**|Chịu được bao nhiêu trước khi biến dạng vĩnh viễn?|Hợp kim trong miệng nên trên 300 MPa|
+|**Độ dẻo**|Kéo giãn được bao nhiêu trước khi đứt?|Cần khi uốn móc, miết bờ mão|
+Mô đun đàn hồi và độ bền là hai chuyện khác nhau. Một vật liệu có thể rất khó uốn nhưng lại dễ gãy, ví dụ sứ feldspar.
+!vd Ca lâm sàng: Bệnh nhân nghiến răng, mão sứ răng 46 gắn hai năm thì vỡ một mảng. Bệnh nhân nói "chỉ ăn cơm bình thường". // Giải thích: đây là gãy mỏi. Lực nghiến lặp lại làm vết nứt nhỏ lớn dần, đến một ngày lực nhai bình thường cũng đủ gây vỡ. Khi làm lại cần tìm điểm chạm nặng, chọn vật liệu kháng gãy cao và làm máng nhai.
+!nn Vật liệu giòn chịu nén tốt, chịu căng kém. // Vết trầy bề mặt làm tập trung ứng suất, vì vậy phải đánh bóng. // Cầu dài: ưu tiên mô đun đàn hồi cao. // Độ cứng bề mặt cao không đồng nghĩa với bền. // Phục hồi thường hỏng do mỏi, không phải do một lần quá tải.
+!truyen Độ cứng bề mặt chỉ nói vật liệu khó bị trầy. Muốn biết vật liệu có dễ gãy không, bạn phải xem độ bền uốn và độ kháng gãy.
+# 2. Tính chất nhiệt
+**Độ dẫn nhiệt** cho biết nhiệt truyền qua vật liệu nhanh hay chậm. Kim loại dẫn nhiệt tốt, còn GIC, composite dẫn nhiệt kém, gần với ngà răng. Vì vậy dưới miếng trám kim loại trong xoang sâu cần có lớp nền cách nhiệt để bảo vệ tủy.
+**Hệ số giãn nở nhiệt** cho biết vật liệu nở ra bao nhiêu khi nóng lên. Nếu phục hồi và răng nở khác nhau, giao diện bị kéo đẩy mỗi khi ăn nóng, uống lạnh. Lâu ngày bờ phục hồi bị hở.
+|Vật liệu|Hệ số giãn nở nhiệt (ppm/K)|So với men|
+|Men răng|11,4|1|
+|Ngà răng|8,3|0,75|
+|Glass-ionomer|11,0|0,96 (gần men nhất)|
+|Amalgam|25|2,2|
+|Composite|14–50|1,2–4,4|
+|Nhựa nền hàm|81|7,1|
+Ở mão sứ – kim loại, hai lớp phải nở gần bằng nhau. Kim loại được chọn để co **nhiều hơn sứ một chút** khi nguội. Khi đó sứ bị ép nén nhẹ. Sứ chịu nén tốt nên được bảo vệ. Nếu ngược lại, sứ bị kéo căng và nứt.
+!nn GIC có hệ số giãn nở gần men nhất. // Kim loại dẫn nhiệt: xoang sâu cần lớp nền cách nhiệt. // Sứ – kim loại: hệ số giãn nở của kim loại cao hơn sứ một chút để sứ chịu nén.
+# 3. Màu sắc và tính chất quang học
+Màu có ba thuộc tính:
+- **Sắc màu** (hue): đỏ, vàng, xanh…
+- **Độ sáng** (value): từ đen đến trắng. Đây là thuộc tính quan trọng nhất khi so màu răng, vì lệch độ sáng thì mắt nhận ra ngay.
+- **Độ bão hòa** (chroma): màu đậm hay nhạt.
+Hai miếng màu có thể giống nhau dưới đèn này nhưng khác nhau dưới đèn khác. Hiện tượng đó gọi là **metamerism**. Vì vậy cần so màu dưới ít nhất hai nguồn sáng, trong đó có ánh sáng ban ngày.
+Các bước so màu đúng:
+1) So màu **đầu buổi hẹn**, trước khi đặt đê và mài răng. Răng khô sẽ trắng và đục hơn thật.
+2) Lau sạch răng, tháo son môi đậm.
+3) Nhìn nhanh dưới 5–7 giây mỗi lần để tránh mỏi mắt.
+4) Chọn độ sáng trước, rồi mới chọn sắc màu và độ bão hòa.
+**Độ cản quang** giúp thấy vật liệu trên phim. Composite cần cản quang ít nhất bằng nhôm cùng độ dày để phân biệt với sâu răng tái phát. Nhựa nền hàm thường không cản quang, nên mảnh hàm gãy bị nuốt rất khó thấy trên phim.
+!nn So màu trước khi răng bị khô. // Độ sáng quan trọng nhất. // Dùng ít nhất hai nguồn sáng để tránh metamerism. // Composite phải cản quang để phân biệt với sâu tái phát.
+# 4. Ăn mòn và dòng galvanic
+**Ăn mòn** là kim loại bị phá hủy do phản ứng với môi trường. **Xỉn màu** chỉ là lớp màng bám trên bề mặt, làm mất bóng.
+Khi hai kim loại khác nhau cùng nằm trong nước bọt, chúng tạo thành một pin. Kim loại kém quý hơn là cực dương và bị ăn mòn. Dòng điện nhỏ sinh ra gọi là **dòng galvanic**. Bệnh nhân có thể đau nhói khi hai phục hồi chạm nhau hoặc thấy vị kim loại.
+!fig 12-10 | Hình 1.2. Pin điện hóa trong miệng: amalgam là cực dương, hợp kim vàng là cực âm, nước bọt là chất điện phân. | 105
+- Phòng ngừa: tránh đặt mão vàng đối diện hoặc sát miếng trám amalgam.
+- Đánh bóng kim loại. Hố nhỏ trên bề mặt là nơi ít oxy, dễ thành ổ ăn mòn.
+- Titan và hợp kim chứa crom tự bảo vệ nhờ **màng oxit thụ động**. Chất tẩy có clo phá màng oxit crom, nên không ngâm hàm khung Co-Cr trong nước tẩy.
+!nn Hai kim loại khác nhau và nước bọt tạo thành pin. // Kim loại kém quý hơn bị ăn mòn. // Không ngâm hàm khung crom trong dung dịch có clo.
+?h Bệnh nhân vừa gắn mão hợp kim vàng răng 36. Răng 26 đối diện có miếng trám amalgam cũ. Từ hôm đó, bệnh nhân đau nhói thoáng qua mỗi khi hai răng chạm nhau và thấy vị kim loại. Khám không có sâu răng, gõ không đau, không chạm sớm. Cơ chế phù hợp nhất là gì?
+A. Mão vàng dẫn nhiệt kém nên nhiệt tích lại quanh tủy
+B. Hai kim loại khác nhau tạo dòng galvanic qua nước bọt
+C. Quá mẫn tức thì qua trung gian IgE với kim loại vàng
+D. Mão vàng giãn nở nhiệt lớn làm nứt răng trụ bên dưới
+=B Hai kim loại có điện thế khác nhau, nối với nhau qua nước bọt, tạo thành pin. Khi chạm nhau thì dòng điện tăng đột ngột nên đau nhói. A sai vì vàng dẫn nhiệt rất tốt. C sai vì quá mẫn không gây đau theo từng lần chạm. D sai vì không có dấu hiệu nứt răng.
+?h Vì sao sau khi mài chỉnh khớp trên mão sứ, bác sĩ phải đánh bóng lại thật kỹ?
+A. Vết mài làm sứ dẫn nhiệt nhanh hơn nên dễ gây viêm tủy
+B. Vết mài làm sứ mất màu do các oxit kim loại bị hòa tan
+C. Vết mài là nơi tập trung ứng suất căng, từ đó vết nứt lan
+D. Vết mài làm mô đun đàn hồi của sứ giảm và sứ bị võng
+=C Sứ là vật liệu giòn, không biến dạng dẻo ở đầu vết mài nên ứng suất dồn lại và vết nứt lan. Bề mặt nhám còn làm mòn răng đối diện. Mô đun đàn hồi là hằng số của vật liệu, không đổi do vết mài.
+?h Trong mão sứ – kim loại, hợp kim sườn thường có hệ số giãn nở nhiệt cao hơn sứ một chút. Mục đích là gì?
+A. Khi nguội, kim loại co nhiều hơn nên ép sứ ở trạng thái nén
+B. Khi nguội, sứ co nhiều hơn nên bám chặt hơn vào kim loại
+C. Khi nướng, kim loại chảy nhẹ và hàn dính vào lớp sứ lót
+D. Khi nhai, kim loại nóng lên và lấp kín khoảng hở ở bờ mão
+=A Kim loại co nhiều hơn một chút sẽ ép lớp sứ lại. Vật liệu giòn chịu nén tốt nên lớp sứ được bảo vệ trước lực căng khi nhai. B là tình huống ngược lại, sứ sẽ chịu căng và nứt.
+?v Bác sĩ định làm mão sứ cho răng 11. Sau 40 phút sửa soạn dưới đê cao su, bác sĩ mới so màu theo răng 21. Khi gắn, mão trắng và đục hơn răng 21. Nguyên nhân hợp lý nhất là gì?
+A. Kỹ thuật viên nung sứ quá nhiều lần làm sứ đục
+B. Răng 21 bị khô khi so màu nên trông sáng hơn thật
+C. Mắt bác sĩ kém nhạy với sắc màu vàng của răng
+D. Xi măng nhựa màu trong làm mão sứ sáng thêm
+=B Răng mất nước thì men đục và sáng hơn. So màu lúc đó sẽ chọn màu quá sáng. Vì vậy so màu phải làm đầu buổi hẹn. Các nguyên nhân khác có thể gặp nhưng không giải thích được dữ kiện so màu sau 40 phút cô lập.
+?v Bệnh nhân cần cầu răng 4 đơn vị vùng răng sau, chiều cao thân răng hạn chế nên phần nối phải mỏng. Để giảm độ võng của cầu, tính chất nào của vật liệu sườn cần được ưu tiên?
+A. Độ dẻo cao
+B. Độ dẫn nhiệt thấp
+C. Độ cứng bề mặt cao
+D. Mô đun đàn hồi cao
+=D Độ võng của cầu phụ thuộc chiều dài nhịp, độ dày phần nối và mô đun đàn hồi. Khi không tăng được độ dày, phải chọn vật liệu có mô đun cao như hợp kim Co-Cr. Độ cứng bề mặt chỉ nói về khả năng chống lõm, chống trầy.
+?c Một mão sứ nguyên khối ở răng 37 bị vỡ sau 18 tháng. Mặt gãy cho thấy vết nứt bắt đầu từ mặt trong của mão, tại một vết mài thô do labo chỉnh lòng mão, rồi lan ra ngoài. Răng đối diện có múi nhọn, chạm một điểm. Nhận định nào đúng nhất?
+A. Mặt trong mão chịu căng khi nhai, vết mài thô là nơi khởi đầu nứt mỏi
+B. Mặt trong mão chịu nén khi nhai, nên nguyên nhân chính là lỗi xi măng
+C. Sứ bị ăn mòn galvanic do tiếp xúc trực tiếp với múi của răng đối diện
+D. Sứ có mô đun đàn hồi quá thấp nên võng xuống và gãy dưới lực nén
+=A Khi múi đối diện ấn vào một điểm, mão bị uốn: mặt nhai chịu nén, mặt trong chịu căng. Vết mài thô ở mặt trong là nơi tập trung ứng suất, nứt lan dần theo kiểu mỏi. Xử trí khi làm lại: tránh mài thô lòng mão, làm tròn múi đối diện, bảo đảm đủ độ dày và dán tốt.

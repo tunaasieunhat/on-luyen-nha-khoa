@@ -1,0 +1,107 @@
+> Trong phẫu thuật, vật liệu phải làm việc cùng quá trình lành thương. Bài này gom các vật liệu bạn cần nhận biết: titan của implant, vật liệu ghép, màng, chỉ khâu và chất cầm máu.
+^ đặc điểm vật liệu cấy ghép và phục hình trên implant; lựa chọn vật liệu ghép, màng; lựa chọn kim, chỉ khâu và vật liệu cầm máu.
+# 1. Vật liệu implant
+**Titan** (nguyên chất hoặc hợp kim Ti-6Al-4V) là vật liệu chuẩn. Titan tạo ngay màng **TiO₂** trên bề mặt. Màng này chống ăn mòn và cho phép xương bám trực tiếp, gọi là **tích hợp xương** (osseointegration).
+Bề mặt **nhám vừa** (thổi cát và xoi mòn axit) giúp xương bám nhanh và nhiều hơn bề mặt nhẵn. Đổi lại, nếu bề mặt nhám lộ ra miệng thì mảng bám khó làm sạch.
+**Zirconia** là lựa chọn không kim loại: màu trắng, ít bám mảng, nhưng giòn hơn và dữ liệu dài hạn ít hơn titan.
+!nn Tích hợp xương: xương tiếp xúc trực tiếp với titan, không qua mô mềm. // Bề mặt nhám vừa: xương bám nhanh hơn. // Titan được bảo vệ bởi màng TiO₂.
+## 1.1. Phục hình trên implant
+|Tiêu chí|Bắt vít|Gắn xi măng|
+|Tháo ra được|**Dễ**|Khó|
+|Xi măng dư dưới nướu|Không có|**Có, là nguy cơ viêm quanh implant**|
+|Thẩm mỹ|Lỗ vít có thể lộ|Tốt khi trục implant lệch|
+|Khoảng phục hình thấp|Phù hợp|Kém lưu giữ|
+Khi gắn xi măng: đường hoàn tất không quá sâu, **không quá 1–1,5 mm dưới nướu**; dùng ít xi măng, loại **cản quang**; lấy sạch phần dư và chụp phim kiểm tra.
+Xi măng yếu (tạm) giúp dễ tháo về sau. Xi măng nhựa giữ rất chắc nhưng phần dư khó thấy và khó lấy.
+# 2. Vật liệu ghép xương
+|Tính chất|Nghĩa|
+|**Sinh xương** (osteogenesis)|Có tế bào sống tạo xương|
+|**Kích tạo xương** (osteoinduction)|Có tín hiệu làm tế bào gốc biệt hóa thành nguyên bào xương|
+|**Dẫn tạo xương** (osteoconduction)|Làm khung cho xương mọc vào|
+Vật liệu ghép có bốn nguồn:
+|Loại ghép|Nguồn|Có tính chất|Đặc điểm|
+|**Tự thân**|Chính bệnh nhân|**Cả ba**|Chuẩn vàng; thêm vùng mổ, tiêu nhanh|
+|**Đồng loại**|Người khác|Dẫn tạo; có thể kích tạo|Đông khô, khử khoáng|
+|**Dị loại**|Bò, lợn|Dẫn tạo|Tiêu chậm, giữ thể tích tốt|
+|**Tổng hợp**|HA, β-TCP|Dẫn tạo|HA tiêu rất chậm, β-TCP tiêu nhanh hơn|
+Khuyết hổng lớn thường **trộn** xương tự thân (tạo xương nhanh) với xương dị loại (giữ thể tích).
+!nn Chỉ xương tự thân có đủ ba tính chất. // Dị loại: giữ thể tích lâu. // HA tiêu chậm, β-TCP tiêu nhanh.
+# 3. Màng ngăn
+Biểu mô và mô liên kết tăng sinh nhanh hơn xương. Nếu không chặn lại, chúng lấp kín khuyết hổng trước. **Màng** giữ chỗ cho tế bào tạo xương.
+- **GTR**: tái sinh mô nha chu quanh răng (xê măng, dây chằng, xương).
+- **GBR**: tái sinh xương cho implant.
+|Tiêu chí|Màng tiêu (collagen)|Màng không tiêu (PTFE, có thể gia cố titan)|
+|Tháo màng|Không cần|**Phải mổ lần hai**|
+|Giữ khoảng|Kém, cần ghép xương bên dưới|Tốt|
+|Khi bị lộ|Ít nghiêm trọng, thường tự lành|Dễ nhiễm khuẩn, nhất là ePTFE|
+|Dùng khi|Đa số trường hợp|Khuyết lớn, cần tăng chiều cao|
+!fig 11-3 | Hình 15.1. Nguyên lý tái sinh có hướng dẫn: màng chặn biểu mô và mô liên kết, giữ khoảng cho xương và dây chằng. | 125
+!truyen Màng không tạo ra xương. Màng giữ khoảng và ngăn mô mềm, để tế bào tạo xương có đủ thời gian.
+# 4. Kim và chỉ khâu
+**Kim**: phẫu thuật miệng thường dùng kim cong 3/8 hoặc 1/2 vòng tròn, thiết diện **tam giác ngược**. Cạnh cắt nằm ở phía lồi nên ít xé mô khi kéo chỉ.
+**Cỡ chỉ**: số trước số 0 **càng lớn thì chỉ càng nhỏ**. Trong miệng thường dùng 3/0 đến 5/0; vi phẫu nướu dùng 6/0, 7/0.
+|Chỉ|Tiêu?|Cấu trúc|Đặc điểm|
+|**Silk**|Không|Đa sợi|Mềm, dễ buộc; giữ mảng bám, phản ứng mô cao|
+|**Nylon**, polypropylene|Không|Đơn sợi|Sạch, ít phản ứng; cứng, nút dễ tuột|
+|**PTFE**|Không|Đơn sợi|Mềm, sạch; dùng cho ghép xương, màng; đắt|
+|**Polyglactin 910** (Vicryl)|Có (thủy phân)|Đa sợi|Giữ lực khoảng 2–3 tuần; khâu lớp sâu, trẻ em|
+|**Chromic gut**|Có (enzyme)|–|Giữ lực khoảng 7–10 ngày|
+**Đơn sợi** ít dẫn dịch và vi khuẩn hơn **đa sợi**. Hiện tượng dịch thấm dọc sợi chỉ gọi là **mao dẫn**. Chỉ không tiêu trong miệng thường cắt sau 7–10 ngày; vùng ghép xương cắt sau khoảng 10–14 ngày.
+!nn 5/0 nhỏ hơn 3/0. // Kim tam giác ngược: ít xé mô. // Đơn sợi sạch hơn đa sợi. // Vùng ghép xương, màng: PTFE hoặc nylon.
+# 5. Nẹp cố định
+**Răng chấn thương** cần nẹp **bán cứng** (flexible): dây thép mảnh, đường kính khoảng 0,4 mm trở xuống, gắn vào mặt ngoài răng bằng composite. Răng vẫn nhúc nhích nhẹ khi nhai. Sự vận động nhẹ này giúp dây chằng lành và giảm nguy cơ **cứng khớp** (chân răng dính vào xương).
+|Chấn thương|Thời gian nẹp tham khảo (IADT 2020)|
+|Răng rơi khỏi ổ, cắm lại|2 tuần|
+|Trật khớp trồi răng|2 tuần|
+|Trật khớp sang bên|4 tuần|
+|Gãy xương ổ răng|4 tuần|
+Trước khi dán nẹp vẫn phải xoi mòn men và giữ khô. Đặt nẹp cách nướu để dễ vệ sinh. Khi tháo, mài composite sát răng rồi đánh bóng, không bẩy.
+**Gãy xương hàm**: nẹp và vít **titan** cố định bên trong vì bền, nhẹ, tương hợp sinh học. Cố định tạm bằng băng cằm – đầu hoặc cung thép trước khi chuyển viện.
+!nn Răng chấn thương: nẹp bán cứng, không nẹp cứng. // Răng cắm lại: khoảng 2 tuần. // Gãy xương ổ răng: khoảng 4 tuần. // Nẹp vít xương hàm: titan.
+# 6. Vật liệu cầm máu tại chỗ
+|Vật liệu|Cơ chế|Lưu ý|
+|Gạc ép|Nén mạch|**Luôn là bước đầu tiên**, 15–30 phút|
+|**Gelatin xốp** (Gelfoam)|Khung cho cục máu đông|Đặt trong ổ răng, khâu giữ, tự tiêu|
+|**Cellulose oxy hóa** (Surgicel)|Khung cho cục máu, pH thấp|Có thể kích thích thần kinh, chậm lành ổ răng|
+|**Collagen**|Hoạt hóa tiểu cầu|Hiệu quả, đắt|
+|**Sáp xương**|Bít cơ học lỗ chảy máu trong xương|Dùng lượng nhỏ; cản trở lành xương|
+|**Axit tranexamic 5%**|Chống tiêu sợi huyết|Ngậm hoặc tẩm gạc; hữu ích ở người dùng thuốc chống đông|
+|Nhôm clorua, sắt sulfate|Co mạch, kết tủa protein|Dùng ở nướu khi lấy dấu; rửa sạch trước khi dán hoặc bơm silicone|
+!vd Ca lâm sàng: Nam 67 tuổi uống warfarin, INR 2,6, cần nhổ răng 36. // Phân tích: INR trong ngưỡng điều trị; ngừng thuốc có nguy cơ huyết khối. // Xử trí: không tự ý ngừng warfarin; nhổ ít sang chấn; đặt gelatin xốp hoặc collagen trong ổ răng, khâu, cắn gạc tẩm axit tranexamic; dặn dò và theo dõi. Trao đổi với bác sĩ điều trị khi INR cao hoặc có bệnh kèm.
+!nn Ép gạc trước, vật liệu sau. // Người dùng chống đông: cầm máu tại chỗ, không tự ngừng thuốc. // Sáp xương chỉ dùng lượng nhỏ.
+?h Vì sao xương tự thân được xem là chuẩn vàng trong ghép xương?
+A. Không cần vùng mổ thứ hai nên bệnh nhân ít đau hơn
+B. Tiêu chậm nhất nên luôn giữ nguyên thể tích ghép
+C. Có đủ sinh xương, kích tạo xương và dẫn tạo xương
+D. Có sẵn với số lượng không giới hạn trong khoang miệng
+=C Chỉ xương tự thân mang theo tế bào sống nên có cả ba tính chất. Nhược điểm của nó chính là cần vùng mổ thứ hai, lượng hạn chế và tiêu khá nhanh.
+?h Trong tái sinh xương có hướng dẫn, vai trò chính của màng là gì?
+A. Phóng thích canxi để xương mới khoáng hóa nhanh hơn
+B. Ngăn mô mềm chiếm chỗ và giữ khoảng cho tế bào xương
+C. Tiết yếu tố tăng trưởng làm tế bào gốc di chuyển đến
+D. Thay thế cho vật liệu ghép ở mọi loại khuyết hổng xương
+=B Màng là hàng rào cơ học. Nó không tạo xương và không thay được vật liệu ghép khi khuyết hổng không tự giữ khoảng.
+?h Vì sao chỉ đơn sợi thường được ưu tiên hơn silk khi khâu vùng ghép xương?
+A. Đơn sợi ít dẫn dịch và vi khuẩn dọc theo sợi chỉ
+B. Đơn sợi mềm hơn silk nên bệnh nhân dễ chịu hơn
+C. Đơn sợi tự tiêu trong vòng ba ngày nên khỏi cắt
+D. Đơn sợi buộc nút chắc hơn silk nên không bị tuột
+=A Silk bện nhiều sợi, có mao dẫn và giữ mảng bám. Đơn sợi như nylon cứng hơn và nút dễ tuột hơn, nhưng sạch hơn. PTFE vừa sạch vừa mềm.
+?v Mão gắn xi măng trên implant 46 được 8 tháng. Nướu quanh implant sưng, chảy máu và có mủ khi thăm. Phim thấy một mảnh cản quang sát cổ implant và tiêu xương nhẹ. Việc cần làm trước tiên là gì?
+A. Kê kháng sinh toàn thân hai tuần rồi đánh giá lại
+B. Tháo implant ngay và ghép xương trong cùng một thì
+C. Bơm rửa bằng fluor quanh implant mỗi ngày tại nhà
+D. Lấy sạch xi măng dư, làm sạch bề mặt và theo dõi
+=D Xi măng dư là dị vật giữ mảng bám và gây viêm quanh implant. Loại bỏ nguyên nhân là bước đầu. Kháng sinh đơn thuần không lấy được dị vật. Khi làm lại nên cân nhắc phục hình bắt vít.
+?v Sau nhổ răng 38, máu rỉ liên tục từ một lỗ nhỏ trên thành xương ổ răng dù đã cắn gạc 30 phút. Biện pháp tại chỗ nào nhắm đúng nguồn chảy nhất?
+A. Miết một lượng nhỏ sáp xương vào lỗ chảy máu
+B. Bôi nhôm clorua đậm đặc lên toàn bộ ổ răng
+C. Khâu kín niêm mạc phía trên mà không xử lý gì
+D. Cho bệnh nhân súc miệng nước ấm liên tục 30 phút
+=A Máu chảy từ mạch trong xương không cầm được bằng ép mô mềm. Sáp xương bít cơ học lỗ mạch, chỉ dùng lượng nhỏ vì cản trở lành xương. Có thể ép nghiền xương quanh lỗ. Súc miệng làm trôi cục máu đông.
+?c Bệnh nhân cần đặt implant vùng 36, sống hàm thiếu 5 mm chiều cao. Bác sĩ dự định đặt màng collagen mỏng một mình, không ghép xương, để tránh phải mổ lần hai. Đánh giá nào đúng nhất?
+A. Hợp lý, vì collagen kích thích tạo xương theo chiều cao rất tốt
+B. Hợp lý nếu dùng hai lớp màng collagen chồng lên nhau để tăng độ dày
+C. Không hợp lý, màng sẽ sập xuống; cần vật liệu ghép và cách giữ khoảng
+D. Không hợp lý, vì màng collagen không bao giờ tiêu nên phải mổ lấy ra
+=C Tăng chiều cao cần một khoảng trống ổn định. Màng collagen mềm nên sập vào khuyết hổng. Phải có vật liệu ghép và cách giữ khoảng, ví dụ màng PTFE gia cố titan, lưới titan, vít chống. Bệnh nhân cần được giải thích về lần mổ thứ hai. Nếu chiều cao xương còn lại cho phép, có thể bàn phương án implant ngắn.
