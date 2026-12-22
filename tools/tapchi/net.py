@@ -100,7 +100,7 @@ def ong(d, w):
 def _lin(c): c /= 255; return c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4
 def _gam(c): c = max(0, min(1, c)); return round(255 * (12.92 * c if c <= .0031308 else 1.055 * c ** (1 / 2.4) - .055))
 _dm = {}
-def diu(h, manh=1.0):
+def diu(h, manh=.62):
     if not isinstance(h, str) or not re.fullmatch(r'#[0-9a-fA-F]{6}|#[0-9a-fA-F]{3}', h): return h
     if (h, manh) in _dm: return _dm[h, manh]
     v = h[1:] if len(h) == 7 else ''.join(c * 2 for c in h[1:]); r, g, b = (_lin(int(v[i:i + 2], 16)) for i in (0, 2, 4))

@@ -1,10 +1,10 @@
 # Bộ vẽ tạp chí "Vì Răng?": nhân vật người, nhân vật li ti, bối cảnh, bong bóng thoại tự xếp chỗ.
-import math, html, os, random
+import math, html, os, random, re
 from fontTools.ttLib import TTFont
 import net
 from net import diu
 D = os.path.dirname(os.path.abspath(__file__))
-INK = '#3A2F38'
+INK = '#1F171E'
 XANH, CAM, SAN, VANG, BACHA, TIM = '#1F5EFF', '#FF7A1A', '#F2616B', '#FFC145', '#17B794', '#7A5AF8'
 W, H = 1000, 1412
 
@@ -68,10 +68,13 @@ def dong(ds, cx, y0, size, mau=INK, lh=1.12, nhan='#D6351F', neo='middle'):
 
 # ---------- hình cơ bản (nét cọ) ----------
 K0 = 'none'
-NHAT = [False]      # đang vẽ bối cảnh: nét mảnh và nhạt hơn
+NHAT = [0]          # đang vẽ bối cảnh: nét mảnh, nhạt; số = mức pha trắng để nền lùi ra sau nhân vật
 def P(d, f='none', k=INK, sw=5, them=''):
     f, k = diu(f), diu(k) if k != INK else INK; o = ''
-    if NHAT[0] and k == INK: k, sw = '#8D8289', sw * .62
+    if NHAT[0]:
+        if k == INK: k, sw = '#A2989D', sw * .6
+        elif k != K0: k = mix_(k, '#FFFEFA', NHAT[0])
+        if f != K0 and len(f) == 7: f = mix_(f, '#FFFEFA', NHAT[0])
     a = max(.45, min(1.5, .22 * sw)) if k != K0 else 1.0
     if 'dasharray' in them or 'linecap' in them or (f == K0 and sw >= 14):
         return f'<path d="{net.giua(d, a)}" fill="{f}" stroke="{k}" stroke-width="{sw:.2f}" stroke-linejoin="round" stroke-linecap="round" {them}/>'
@@ -174,9 +177,9 @@ def do_ve(ten, sw):
     return ''
 
 # ---------- người (góc 3/4, quay về bên phải) ----------
-DA = dict(nga='#F6DAC4', men='#E4BA97', tuy='#F2CFB4', bay='#D3A27D', tu='#DDB08F', ship='#D8AA85')
-AO = dict(nga='#9CC9B9', men='#8FA9D2', tuy='#FBF8F1', bay='#E6C071', tu='#B29AC2', ship='#DD9A69')
-TOC = dict(nga='#54424F', men='#3F4458', tuy='#85514C', bay='#9A9490', tu='#463A42', ship='#463A42')
+DA = dict(nga='#F9D8BD', men='#E6B48A', tuy='#F6CDAC', bay='#CF9568', tu='#DDA57C', ship='#D79F72')
+AO = dict(nga='#5FB79C', men='#5E86C9', tuy='#FFFFFF', bay='#EDB23F', tu='#A67CC0', ship='#E5853F')
+TOC = dict(nga='#46323F', men='#2F3550', tuy='#8A4338', bay='#8F8885', tu='#382C34', ship='#382C34')
 def dung(h): return h  # màu nhân vật đã dịu sẵn
 TAYCU = {
  'xuoi': ((-104, 246), (100, 246)), 'chong': ((-70, 222), (70, 222)), 'dang': ((-160, 130), (164, 118)), 'nhun': ((-142, 92), (142, 84)),
@@ -209,8 +212,14 @@ def canhtay(S, E1, Hh, w0, w1):
         return s
     return ve
 DEM = [0]
+_hinh = re.compile(r'<path d="([^"]*)" fill="([^"]*)"[^>]*/>|<circle[^>]*/>|<text.*?</text>')
+def vien(o, sw, ngoai=.36, sang=7.0, mau='#FFFEFA'):
+    """viền bóng: bao quanh cả hình một nét mực dày rồi một viền sáng, để nhân vật nổi khỏi nền"""
+    v = _hinh.sub(lambda m: f'<path d="{m[1]}"/>' if m[2] and m[2] not in ('none', INK) and len(m[1]) > 90 else '', o); v = re.sub(r'<g[^>]*></g>', '', v)
+    m = lambda c, w: f'<g fill="{c}" stroke="{c}" stroke-width="{w:.1f}" stroke-linejoin="round">{v}</g>'
+    return (m(mau, sw * (1 + 2 * ngoai) + 2 * sang) if sang else '') + m(INK, sw * (1 + 2 * ngoai)) + o
 def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, ngh=None, do=None, do2=None, chan=False, them=(), gang=False, may=None, khau=False, ngoi=False):
-    DEM[0] += 1; net.dat(DEM[0] * .37); sw = 4.3 / max(s, .4) if s < 1.3 else 4.3 / s * 1.25
+    DEM[0] += 1; net.dat(DEM[0] * .37); sw = 5.3 / max(s, .4) if s < 1.3 else 5.3 / s * 1.2
     if ngh is None: ngh = round(3.2 * math.sin(DEM[0] * 2.4), 1) + (2 if mat in ('gian',) else 0)
     da, ao, toc = DA[ten], AO[ten], TOC[ten]; mda = mix_(da, '#8A4B45', .28); mao = mix_(ao, '#4A3A55', .22); o = ''; day = 268 if chan else 470; G_ = G
     nam = ten in ('men', 'bay', 'ship'); sx = 1.2 if ten == 'bay' else 1.08 if nam else .94
@@ -222,7 +231,7 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     if ten == 'tu': o += P('M-62,-30 C-82,10 -70,60 -46,78 C-20,92 10,86 20,60 L-10,0 Z', toc, INK, sw)
     # ----- chân -----
     if chan:
-        qu = dict(nga='#7FAE9E', men='#7189B4', tuy='#6B6478', bay='#8C99A5', tu='#5B4F5C', ship='#6F7C92')[ten]
+        qu = dict(nga='#4C9D85', men='#486FAE', tuy='#5A5270', bay='#7A8B9C', tu='#4E4150', ship='#5A6A88')[ten]
         for a, b in ((-1, 0), (1, 6)): o += P(f'M{a*4+b},256 C{a*6+b},300 {a*10+b},330 {a*12+b},358 L{a*54*sx+b},358 C{a*62*sx+b},320 {a*72*sx+b},290 {a*78*sx+b},252 Z', qu, INK, sw) + P(f'M{a*30*sx+b-26},374 C{a*30*sx+b-28},356 {a*30*sx+b-8},352 {a*30*sx+b+6},354 C{a*30*sx+b+28},356 {a*30*sx+b+42},364 {a*30*sx+b+42},375 Z', '#F6F1E8' if ten != 'bay' else '#A07A5C', INK, sw)
     # ----- cổ, thân -----
     o += P('M-20,58 C-20,82 -24,94 -34,106 L36,108 C26,94 24,82 24,58 Z', da, K0, 0) + P('M-20,60 C-20,82 -24,94 -34,104 M24,60 C24,82 26,94 36,104', K0, INK, sw * .95) + P('M-20,68 C-6,92 14,94 24,80 L24,98 C6,106 -14,100 -22,88 Z', mda, K0, 0, 'opacity=".55"')
@@ -251,7 +260,7 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     if 'do' in them or ten in ('nga', 'tuy', 'tu'): h += them_ve(('do',), sw, ox=ox)
     h += mat_ve(mat, sw, da, 27, 4, may, INK, ox, .88, 1.35 if nam else 1.0)
     h += P('M28,18 C36,26 36,32 24,32' if ten != 'bay' else 'M24,14 C40,22 42,36 24,36 C18,36 16,33 16,30', K0, INK, sw * .85)
-    if ten == 'tuy': h += ''.join(P(_e(ox + a, 6, b, 20), K0, '#7A6A72', sw * .75) for a, b in ((-28, 21), (27, 19))) + P('M6,2 q7,-5 14,0 M-36,2 L-58,-4', K0, '#7A6A72', sw * .7)
+    if ten == 'tuy': h += ''.join(P(_e(ox + a, 6, b, 20), K0, '#4B3B46', sw * .75) for a, b in ((-28, 21), (27, 19))) + P('M6,2 q7,-5 14,0 M-36,2 L-58,-4', K0, '#4B3B46', sw * .7)
     if khau: h += P('M-50,20 C-24,8 40,6 66,16 C68,44 54,74 20,80 C-16,80 -44,56 -50,20 Z', '#CFE3EC', INK, sw) + P('M-30,36 C-6,28 30,27 52,32 M-24,50 C-4,44 26,43 46,47', K0, '#9FBFCC', sw * .7) + P('M-50,22 L-66,10', K0, INK, sw * .6)
     else: h += G_(f'translate({ox+3},0) rotate(-3 0 {ym})', mieng_ve(mieng, sw, ym, 1.1 if ten == 'bay' else .98))
     if ten == 'bay':
@@ -290,7 +299,7 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
         o += ve(0, t_, 5.5 if not dai else 4.5, ao, sw * .95, .3 if not dai else .17, True)
         q = (S[0] + (El[0] - S[0]) * .92, S[1] + (El[1] - S[1]) * .92); o += P(f'M{q[0]-ben*4:.0f},{q[1]-12:.0f} q{ben*7},8 {ben*3},18' if dai else f'M{S[0]-ben*20:.0f},{S[1]+30:.0f} q{ben*4},10 {ben*2},20', K0, mao if ten != 'tuy' else '#B9AFB4', sw * .8)
     f = -1 if lat else 1
-    svg = G(f'translate({x:.1f},{y:.1f}) scale({f*s:.3f},{s:.3f}) rotate({ngh*.45:.1f} 0 200)', o)
+    svg = G(f'translate({x:.1f},{y:.1f}) scale({f*s:.3f},{s:.3f}) rotate({ngh*.45:.1f} 0 200)', vien(o, sw, sang=6.5 / s))
     tren = -152 if ten in ('nga', 'tu') else -126 if ten == 'men' else -112; rong = (84, 80) if ten != 'tu' else (96, 96)
     if f < 0: rong = rong[::-1]
     return svg, dict(dau=(x - rong[0] * s, y + tren * s, x + rong[1] * s, y + 92 * s), mieng=(x + f * 22 * s, y + (ym + 4) * s))

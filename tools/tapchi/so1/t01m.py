@@ -7,16 +7,16 @@ def ban(o):
 A = ([(1.0, [1]), (1.0, [1, 1.12], 12)], [
   dict(boi='quan', tren=lambda o: ban(o), nv=[('bay', .3, .5, .84, dict(mat='cuoi', mieng='cuoito', tay=((-104, 246), (138, 60)))), ('tu', .76, .5, .82, dict(mat='to', mieng='noi', tay='cam', do='trada'))],
     noi=[(0, 'Cô Tư ơi, cho tui ly trà đá coi!'), (1, 'Ủa, hôm qua chú mới đi trám răng mà. Uống đá được chưa đó?')]),
-  dict(boi='mau:#F6E3C2', nv=[('bay', .5, .62, 1.0, dict(mat='nham', mieng='cuoi', tay=((-104, 246), (6, 206)), lat=False))], noi=[(0, 'Răng trám rồi thì phải chắc hơn răng thường chớ!', dict(n=2))]),
-  dict(boi='mau:#EBD3A8', nv=[('bay', .5, .62, 1.3, dict(mat='nham', mieng='o', tay='uong', do='trada', lat=False))], sfx=[('ực… ực… ực…', .5, .13, 50, '#5E93B5', -3)]),
+  dict(boi='mau:#BFDDE0', nv=[('bay', .5, .62, 1.0, dict(mat='nham', mieng='cuoi', tay=((-104, 246), (6, 206)), lat=False))], noi=[(0, 'Răng trám rồi thì phải chắc hơn răng thường chớ!', dict(n=2))]),
+  dict(boi='mau:#A9CBDD', nv=[('bay', .5, .62, 1.3, dict(mat='nham', mieng='o', tay='uong', do='trada', lat=False))], sfx=[('ực… ực… ực…', .5, .13, 54, '#2F6C96', -3)]),
 ])
 B = ([(1.1, [.8, 1.2], 14), (1.1, [1]), (1.1, [1.12, 1], 12)], [
   dict(boi='mau:#DCE6EC', nv=[('bay', .5, .58, 1.12, dict(mat='soc', mieng='ngang', tay='cam', do='trada', lat=False, them=('mohoi',)))], noi=[(0, '…', dict(co=44))]),
-  dict(boi='tia:#5C8BFF,#8FB0FF', nv=[('bay', .44, .62, 1.22, dict(mat='xiet', mieng='hela', tay='omma2', lat=False, them=('khoc', 'nhoi'))), ('tu', .88, .86, .7, dict(mat='lim', mieng='ngang'))], sfx=[('Ui da daaa!', .46, .13, 70, '#C4574A', -5)], noi=[(1, 'Đó, tui nói rồi.')]),
+  dict(boi='tia:#5C8BFF,#8FB0FF', nv=[('bay', .44, .62, 1.22, dict(mat='xiet', mieng='hela', tay='omma2', lat=False, them=('khoc', 'nhoi'))), ('tu', .88, .86, .7, dict(mat='lim', mieng='ngang'))], sfx=[('Ui da daaa!', .46, .13, 70, '#C8402F', -5)], noi=[(1, 'Đó, tui nói rồi.')]),
   dict(boi='pk2', chu='Lát sau, ở phòng khám', nv=[('bay', .27, .5, .86, dict(mat='lolang', mieng='noi', tay='omma')), ('tuy', .78, .48, .86, dict(mat='thuong', mieng='cuoi', tay='chingang'))],
     noi=[(0, 'Hồi chưa trám uống đá có sao đâu. Trám xong nó buốt lên tới óc luôn bác sĩ!'), (1, 'Dạ, chú ngồi xuống đây con coi cho.')]),
-  dict(boi='pk3', nv=[('nga', .27, .62, .84, dict(mat='lolang', mieng='noi', tay='suynghi')), ('men', .77, .62, .84, dict(mat='lim', mieng='ngang', tay='chong'))],
-    noi=[(0, 'Men cũng đụng đá lạnh mà. Sao có mình ngà bị ê ta?'), (1, 'Hỏi tui hả?')]),
+  dict(boi='pk3', nv=[('nga', .25, .68, .8, dict(mat='lolang', mieng='noi', tay='suynghi')), ('men', .77, .68, .8, dict(mat='lim', mieng='ngang', tay='chong'))],
+    noi=[(0, 'Men cũng đụng đá lạnh mà. Sao có mình ngà bị ê ta?', dict(o=(.32, .19), n=3)), (1, 'Hỏi tui hả?', dict(o=(.82, .22), n=2))]),
   dict(boi='pk1', nv=[('men', .5, .62, .96, dict(mat='nham', mieng='noi', tay='khoanh', lat=False))], noi=[(0, 'Tui tên Men thôi, chớ có phải men răng đâu mà biết.', dict(o=(.5, .15), n=2))]),
 ])
 def ongnam(o):  # các ống ngà nằm ngang, đầu hẹp phía ngoài (trái)
@@ -30,8 +30,8 @@ C_ = ([(1.0, [1, 1.12], 12), (1.12, [.72, 1.4], 12), (1.05, [1.1, 1], 12)], [
   dict(duoi=lambda o: ongnam(o) + mui(o.X(.62), o.Y(.93), -170, 0, '#6E9DBB', 8), nv=[('giot', .24, .54, .8, dict(mat='xiet', mieng='hela', tay='keo', ngh=-16)), ('giot', .53, .6, .76, dict(mat='soc', mieng='hela', tay='keo', ngh=-12)), ('giot', .82, .54, .74, dict(mat='lolang', mieng='meo', tay='keo', ngh=-15))],
     tren=lambda o: bando(o.X(.08), o.Y(.3), .8, '#7FA9C9') + bando(o.X(.07), o.Y(.76), .6, '#7FA9C9'), noi=[(1, 'Trời ơi lạnh! Chạy ra ngoài lẹ đi!')]),
   dict(boi='mau:#F7DFA6', nv=[('ad', .5, .6, 1.0, dict(mat='gian', mieng='hela', tay='len', nhan='dây thần kinh'))], noi=[(0, 'Ê ê, đứa nào giật dây tui đó?!')]),
-  dict(boi='pk2', nv=[('tuy', .2, .68, .84, dict(mat='thuong', mieng='noi', tay='cam', do='guong')), ('bay', .81, .69, .82, dict(mat='to', mieng='noi', tay='cam2'))],
+  dict(boi='pk2', nv=[('tuy', .2, .68, .84, dict(mat='thuong', mieng='noi', tay='xuoi')), ('bay', .81, .69, .82, dict(mat='to', mieng='noi', tay='cam2'))],
     noi=[(0, 'Dịch chạy một cái là dây thần kinh giật mình, vậy là chú thấy buốt đó.', dict(o=(.3, .19), n=3)), (1, 'Hèn chi! Mà mấy bữa nữa có hết không?', dict(o=(.795, .19), n=3)), (0, 'Dạ, mỗi ngày mỗi bớt là chú yên tâm.', dict(o=(.515, .66), n=3))]),
   dict(boi='pk3', nv=[('men', .26, .72, .8, dict(mat='lim', mieng='nhech', tay='khoanh')), ('nga', .76, .73, .8, dict(mat='gian', mieng='noi', tay='chong'))], noi=[(0, 'Men răng đặc cứng, đâu có ống nên nó lì. Y chang tui.', dict(o=(.26, .23), n=4)), (1, 'Còn tui là Ngà nên tui nhạy, được chưa?', dict(o=(.745, .2), n=3))]),
-  dict(boi='mau:#EFE6F0', nv=[('men', .25, .62, .82, dict(mat='liec', mieng='nhech', tay='chingang')), ('nga', .77, .62, .8, dict(mat='xiet', mieng='hela', tay='nhun'))], noi=[(0, 'Nhạy cỡ nào? Khều thử coi…'), (1, 'UI DA!!!', dict(co=42))]),
+  dict(boi='mau:#EFE6F0', nv=[('men', .2, .66, .78, dict(mat='liec', mieng='nhech', tay='chingang')), ('nga', .77, .68, .76, dict(mat='xiet', mieng='hela', tay='omma2'))], noi=[(0, 'Nhạy cỡ nào? Khều thử coi…', dict(o=(.285, .17), n=2)), (1, 'UI DA!!!', dict(co=42, k='het', o=(.76, .17), n=1))]),
 ])

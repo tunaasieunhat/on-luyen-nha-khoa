@@ -32,5 +32,5 @@ def ca_so():
     ds += [gt(phu.tudien(), 78, ve2.XANH, 'Từ điển bỏ túi', '26 thuật ngữ'), gt(phu.nguon(ms), 79, ve2.XANH, 'Nguồn', 'Tra lại ở đây'), tr(phu.biasau())]
     assert len(ds) == 80, len(ds); return ds
 if __name__ == '__main__':
-    if 'nhap' in sys.argv: print(xuat([tr(bia.bia())] + cau_moi(importlib.import_module('t01m'), 2), D + '/out/ViRang-so1-nhap2.pdf'))
+    if 'nhap' in sys.argv: print(xuat([tr(bia.bia())] + cau_moi(importlib.import_module('t01m'), 2), D + '/out/ViRang-so1-nhap3.pdf'))
     else: print(xuat(ca_so(), D + '/out/ViRang-so1.pdf'))

@@ -18,7 +18,7 @@ def tayli(kieu, sw, a=44, y=14, k=INK):
     return s
 def chanli(sw, y=60, a=18): return P(f'M{-a},{y} v22 q-2,8 -14,8 M{a},{y} v22 q2,8 14,8', K0, INK, sw * 1.35)
 def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0, mau=None, chan=False, them=(), nhan=None, may=None, **kw):
-    DEM[0] += 1; net.dat(DEM[0] * .37); ngh = ngh or round(4 * math.sin(DEM[0] * 1.9), 1); sw = 4.2 / max(s, .5); o = ''; hop = (-52, -78, 52, 66); mx, my, fs = 0, 34, .62; tren = ''
+    DEM[0] += 1; net.dat(DEM[0] * .37); ngh = ngh or round(4 * math.sin(DEM[0] * 1.9), 1); sw = 5.0 / max(s, .5); o = ''; hop = (-52, -78, 52, 66); mx, my, fs = 0, 34, .62; tren = ''
     if ten == 'giot': b = P(GIOT, mau or '#5EC1FF', INK, sw) + P('M-30,8 q0,26 16,38', K0, '#fff', 6, 'opacity=".75"'); fy = 8
     elif ten in ('ad', 'c'):
         cl = mau or (VANG if ten == 'ad' else '#A78BDB'); fy = 0
@@ -77,7 +77,7 @@ def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0,
     o += G(f'translate(0,{fy}) scale({fs})', mat_ve(mat, sw / fs, '#ffffff66', 26, -2, may, INK) + (mieng_ve(mieng, sw / fs, 30, 1) if mieng else '') + them_ve(them, sw / fs))
     o += tren
     f = -1 if lat else 1
-    sv = G(f'translate({x:.1f},{y:.1f}) rotate({ngh}) scale({f*s:.3f},{s:.3f})', o)
+    sv = G(f'translate({x:.1f},{y:.1f}) rotate({ngh}) scale({f*s:.3f},{s:.3f})', vien(o, sw, .3, 5.5 / s))
     if nhan:
         nw = TAY.w(nhan, 25) + 18; yy = y + (hop[3] + (30 if chan else 8)) * s + 6
         if ten in ('ad', 'c', 'cola'): yy = y + 56 * s
@@ -115,13 +115,12 @@ def loang(x, y, w, h, mau, n=5, dam=.16, hat=1):
         s += f'<path d="M{g[-1][0]:.0f},{g[-1][1]:.0f} ' + ' '.join(f'Q{pt[i][0]:.0f},{pt[i][1]:.0f} {g[i][0]:.0f},{g[i][1]:.0f}' for i in range(m)) + f'Z" fill="{diu(mau)}" opacity="{dam*(.6+.7*r.random()):.2f}"/>'
     return s
 def boi(ten, x, y, w, h):
-    NHAT[0] = True; net.dat(x * .01 + y * .013)
+    t = ten.split(':')[0]; NHAT[0] = {'pk1': .46, 'pk2': .46, 'pk3': .46, 'quan': .42, 'lab': .4, 'lop': .3, 'tia': .3, 'mau': .3, 'dem': .001, 'mieng': .12}.get(t, .2); net.dat(x * .01 + y * .013)
     try: s = _boi(ten, x, y, w, h)
-    finally: NHAT[0] = False
-    t = ten.split(':')[0]
+    finally: NHAT[0] = 0
     if t == 'tia': return s
     tr = {'dem': '#8A92D8', 'tuy': '#FFE0DE', 'mieng': '#E48A92'}.get(t, '#FFFFFF')
-    return s + loang(x, y, w, h, tr, 4, .3) + (loang(x, y + h * .4, w, h * .6, {'quan': '#D79A62', 'pk1': '#7FB3A6', 'pk2': '#7FB3A6', 'pk3': '#7FB3A6'}.get(t, '#8A7F92'), 3, .10, 5))
+    return s + loang(x, y, w, h, tr, 4, .3) + (loang(x, y + h * .4, w, h * .6, {'quan': '#D79A62', 'pk1': '#7FB3A6', 'pk2': '#7FB3A6', 'pk3': '#7FB3A6', 'mau': mix(ten[4:11], INK, .3) if t == 'mau' else ''}.get(t, '#8A7F92'), 3, .10 if t != 'mau' else .06, 5))
 def _boi(ten, x, y, w, h):
     t, *q = ten.split(':'); q = q[0].split(',') if q else []
     if t == 'mau': return R(x, y, w, h, 0, q[0], K0, 0) + cham(x, y, w, h, mix(q[0], '#ffffff' if len(q) > 1 else INK, .16 if len(q) < 2 else .4))
@@ -276,7 +275,7 @@ def bongbong(B, ds, mg, tc):
             than = P(pt + 'Z', nen, INK, 6)
         else: than = R(x0, y0, w, h, min(h / 2, 46), nen, INK, 3.9, 'stroke-dasharray="13 9"' if k == 'thi' else '')
         s = duoi + than + (duoi2 if k != 'het' else '')
-        if k == 'het': s = duoi + than + (P(f'M{cx+(px-cx)*.3+nx*14:.1f},{cy+(py-cy)*.3+ny*14:.1f} L{px-dx/d*12:.1f},{py-dy/d*12:.1f} L{cx+(px-cx)*.3-nx*14:.1f},{cy+(py-cy)*.3-ny*14:.1f} Z', nen, K0, 0) if mg else '')
+        if k == 'het': s = duoi + than + (P(f'M{cx+(px-cx)*.3+nx*(rr-5):.1f},{cy+(py-cy)*.3+ny*(rr-5):.1f} L{px-dx/d*20:.1f},{py-dy/d*20:.1f} L{cx+(px-cx)*.3-nx*(rr-5):.1f},{cy+(py-cy)*.3-ny*(rr-5):.1f} Z', nen, K0, 0) if mg else '')
     return s + dong(ds, cx, cy - (len(ds) - 1) * size * 1.12 / 2 + size * .33, size, tc.get('mau', INK))
 PAY = Do('paytone-one-*-400-normal.woff2')
 def sfx(t, x, y, size, mau, ngh=0):
@@ -326,7 +325,7 @@ def khung(dg, kh, ten='', phong=1.0):
         a, t = q[0], q[1]; tc = q[2] if len(q) > 2 else {}
         th.append((t, tt[a]['mieng'] if a is not None else tc.get('toi') and (o.X(tc['toi'][0]), o.Y(tc['toi'][1])), tt[a]['dau'] if a is not None else None, tc))
     bb = ''.join(bongbong(B, ds, mg, tc) for _, B, ds, tc, mg in xep(o, th, [i['dau'] for i in tt], can_, ten)) if th else ''
-    return f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{s}</g>' + P(d, K0, INK, 5.6) + ng + bb
+    return f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{s}</g>' + P(d, K0, INK, 7) + ng + bb
 def trangtruyen(hang, ds, ten, nen='#fff', **kw):
     dg = luoi(hang, **kw); assert len(dg) == len(ds), (ten, len(dg), len(ds))
     return R(0, 0, W, H, 0, nen, K0, 0) + ''.join(khung(a, k, f'{ten} khung {i+1}', 1.2) for i, (a, k) in enumerate(zip(dg, ds)))
