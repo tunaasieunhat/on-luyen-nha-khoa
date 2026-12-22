@@ -1,5 +1,5 @@
-Ôn Luyện Nha Khoa – Version 2.9.7.
+Ôn Luyện Nha Khoa – Version 2.9.8.
 
-- Giáo trình mới "Tiếng Anh mất gốc → B2 VSTEP" (nút riêng ở menu chính): 80 bài, 4 chặng Lấy gốc → A1–A2 → B1 → B2, theo câu chuyện nhân vật.
-- Khoảng 850 câu bài tập bấm trong app, nút nghe hội thoại/bài nghe/từ vựng, hình minh hoạ; kiểm tra cuối chặng nhận huy hiệu, thanh tiến độ.
-- Anh văn chuyên ngành 3: thay bằng giáo trình ôn thi cuối học phần 12 bài (bảng trọng tâm, bẫy hay gặp, tự kiểm tra nhanh); bỏ ngân hàng câu hỏi AVCN3.
+- Môn mới "Mô Phôi Răng Miệng" (tab Chuyên ngành): giáo trình 11 bài, 123 hình minh hoạ đã Việt hoá.
+- Tai - Mũi - Họng thực hành: rà soát, bổ sung cả 10 bài theo bài giảng mới.
+- Chương mới "Ôn luyện TMH thực hành": cách làm tình huống lâm sàng, kiến thức từng bệnh theo 6 mục có biện luận; có bản PDF để in.

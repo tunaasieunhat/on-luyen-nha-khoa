@@ -3,7 +3,7 @@ import sys, json, statistics, textwrap
 from PIL import Image, ImageDraw, ImageFont
 import os
 R=os.environ.get('VIBASE','/home/claude/on-luyen-nha-khoa/slides/')
-FONT='/home/claude/on-luyen-nha-khoa/tools/mpnk/BeVietnamPro-Medium.ttf'
+FONT=os.environ.get('VIFONT','/home/claude/on-luyen-nha-khoa/tools/shm/BeVietnamPro-Medium.ttf')
 def bg(im,x0,y0,x1,y1):
     px=[]
     W,H=im.size
