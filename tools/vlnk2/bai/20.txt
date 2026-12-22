@@ -1,0 +1,75 @@
+> Mẫu thạch cao là bản sao của miệng bệnh nhân ở labo. Một phản ứng hóa học đơn giản tạo ra năm loại thạch cao khác nhau. Hiểu vì sao chúng khác nhau thì bạn sẽ chọn đúng loại và trộn đúng cách.
+# Thạch cao nha khoa là gì?
+Thạch cao tự nhiên là **calcium sulfate dihydrate** (CaSO₄·2H₂O). Khi nung ở khoảng 110–130°C, một phần nước mất đi và ta có bột **hemihydrate** (CaSO₄·½H₂O). Đây là bột thạch cao nha khoa.
+Cách nung quyết định hình dạng hạt bột:
+|Loại hạt|Cách nung|Hình dạng|Lượng nước cần khi trộn|
+|**β-hemihydrate**|Nung hở|Hạt không đều, xốp|Nhiều (khoảng 45–50 ml/100 g)|
+|**α-hemihydrate**|Nung kín, có áp suất hơi nước|Hạt đặc, đều hơn|Ít hơn (khoảng 28–30 ml/100 g)|
+|**α cải tiến**|Nung trong dung dịch muối|Hạt đặc, dạng khối|Ít nhất (khoảng 19–24 ml/100 g)|
+!fig 20-1 | Ba loại tinh thể: A, hạt xốp của thạch cao thường; B, C, hạt đặc hơn của thạch cao cứng và siêu cứng. | 125
+**Hạt đặc cần ít nước hơn để trộn. Ít nước dư thì ít lỗ rỗ và mẫu cứng hơn.** Đây là ý quan trọng nhất của bài. Công thức hóa học của các loại giống nhau, chỉ khác hình dạng hạt.
+!nn Dihydrate nung mất nước thành hemihydrate. // Hạt β xốp, cần nhiều nước. Hạt α đặc, cần ít nước. // Ít nước dư thì mẫu cứng.
+# Phản ứng đông
+CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O + nhiệt
+Quá trình diễn ra theo cơ chế **hòa tan – kết tủa**:
+1) Hemihydrate tan trong nước.
+2) Dihydrate khó tan hơn nên dung dịch trở nên quá bão hòa.
+3) Dihydrate kết tinh quanh các **mầm tinh thể**, mọc thành hình kim đan vào nhau.
+4) Hemihydrate tiếp tục tan cho đến khi hết.
+**Cách nhận biết trên lâm sàng**: khi mặt mẫu **mất bóng**, phản ứng đã bắt đầu đông. Mẫu ấm lên khi phản ứng mạnh nhất. Khi mẫu nguội trở lại thì đông gần xong, có thể gỡ sau khoảng 45–60 phút.
+## Yếu tố ảnh hưởng thời gian đông
+|Yếu tố|Tác động|Giải thích|
+|Ít nước hơn|**Nhanh**|Nhiều mầm tinh thể hơn trên cùng thể tích|
+|Trộn lâu hơn, nhanh hơn|**Nhanh**|Tinh thể bị bẻ thành nhiều mầm mới|
+|Bột lẫn thạch cao đã đông|**Nhanh**|Có sẵn mầm tinh thể|
+|Nước ấm đến khoảng 37°C|Nhanh nhẹ|Ion di chuyển nhanh hơn|
+|Nhiều nước hơn|**Chậm**|Mầm thưa hơn|
+|Borax, citrate|**Chậm**|Cản trở kết tinh|
+|Máu, nước bọt, alginate dính trên dấu|**Chậm**, mặt mẫu mềm|Protein và gel bám vào tinh thể|
+!vd Ví dụ: Trợ thủ dùng chén trộn còn dính thạch cao cũ. Hỗn hợp đông nhanh bất thường, chưa kịp đổ hết dấu. // Thạch cao cũ là dihydrate, trở thành mầm tinh thể làm phản ứng nhanh hơn. // Vì vậy chén và bay trộn phải sạch trước mỗi lần trộn.
+!nn Đông theo cơ chế hòa tan – kết tủa, tỏa nhiệt. // Mất bóng: bắt đầu đông. // Ít nước, trộn lâu, bột lẫn thạch cao cũ: đông nhanh. // Máu, nước bọt: mặt mẫu mềm.
+# Giãn nở khi đông
+Tính theo hóa học, thể tích phải giảm. Thực tế khối thạch cao **nở ra**, vì các tinh thể hình kim đẩy nhau khi mọc và để lại khoảng trống ở giữa.
+- **Giãn nở khi đông**: 0,06–0,5% tùy loại.
+- **Giãn nở hút ẩm**: nếu ngâm khối đang đông vào nước, độ nở tăng khoảng gấp đôi. Nước bù vào giúp tinh thể mọc tự do hơn.
+!fig 20-2 | Thay đổi kích thước khi đông: co lúc mới trộn, qua điểm thấp nhất (mũi tên) thì bắt đầu nở. | 110
+Giãn nở có hai mặt. Mẫu hàm cần nở **ít** để đúng kích thước. Khuôn đúc lại cần nở **nhiều** để bù độ co của kim loại.
+# Năm loại thạch cao
+|Loại|Tên thường gọi|Hạt|Đặc điểm|Dùng cho|
+|**I**|Thạch cao lấy dấu|β|Đông nhanh, nở rất ít, yếu|Hiếm dùng; gắn mẫu lên giá khớp|
+|**II**|Thạch cao thường|β|Màu trắng, yếu|Mẫu nghiên cứu, vô khuôn hàm giả|
+|**III**|Thạch cao cứng (stone)|α|Độ bền nén từ 20 MPa sau 1 giờ|Mẫu hàm tháo lắp, mẫu đối|
+|**IV**|Siêu cứng, **giãn nở thấp**|α cải tiến|Cứng, chống trầy|**Đai cho mão, cầu, inlay, implant**|
+|**V**|Siêu cứng, **giãn nở cao**|α cải tiến|Cứng hơn, nở nhiều hơn|Đai cho hợp kim co nhiều khi đúc|
+**Vì sao không dùng loại II làm đai cho mão?** Đai phải chịu dao điêu khắc sáp cọ vào bờ. Thạch cao yếu bị trầy, bờ đai mất hình dạng và mão sẽ hở bờ.
+!nn Số loại càng lớn thì càng cứng. // Loại III: hàm tháo lắp. Loại IV: đai cho mão, cầu. // Loại V nở nhiều để bù co kim loại.
+# Độ bền của mẫu
+- **Độ bền ướt**: khi còn nước dư. **Độ bền khô**: sau khi nước bay hơi, cao gấp khoảng hai lần độ bền ướt. Vì vậy nên chờ mẫu khô trước khi điêu khắc trên đai.
+- Độ bền **căng** rất thấp, nên răng trên mẫu dễ gãy khi gỡ khỏi dấu, nhất là răng dài và mảnh.
+- Thêm nước cho dễ trộn là lỗi thường gặp nhất. Mẫu dễ chảy hơn nhưng **yếu hơn rõ rệt**.
+# Trộn và đổ mẫu
+1) Rửa sạch dấu, khử khuẩn, thổi bớt nước đọng.
+2) Đong **đúng tỷ lệ** nước và bột theo hướng dẫn.
+3) Cho nước vào chén trước, rắc **bột vào nước** trong 20–30 giây để khí thoát ra.
+4) Trộn khoảng 1 phút, ép thạch cao vào thành chén. Trộn **chân không** 20–30 giây cho kết quả tốt hơn.
+5) Đổ từng ít một ở một đầu của dấu trên **máy rung**, để thạch cao chảy dần và đẩy khí ra.
+6) Chờ 45–60 phút rồi gỡ thẳng theo trục răng.
+!fig 20-5 | Các bước trộn thạch cao và đổ mẫu. | 125
+|Lỗi trên mẫu|Nguyên nhân|
+|Bọt trên mặt nhai, bờ đai|Đổ quá nhanh, không rung, dấu kỵ nước|
+|Mặt mẫu mềm, bong phấn|Dấu còn máu, nước bọt; nhiều nước; để quá lâu trong alginate|
+|Răng gãy khi gỡ|Gỡ sớm, gỡ lệch trục|
+|Mẫu rỗ li ti với silicone cộng|Đổ quá sớm khi dấu còn sinh khí hydro|
+|Mẫu yếu toàn bộ|Sai tỷ lệ nước, bột bị ẩm|
+**Bảo quản**: thạch cao hút ẩm từ không khí. Bột bị ẩm có một phần đã chuyển thành dihydrate, lúc đầu đông nhanh hơn, để lâu thì đông chậm và mẫu yếu. Phải để trong thùng kín.
+Không ngâm mẫu lâu trong nước máy vì thạch cao tan nhẹ và mất chi tiết bề mặt.
+!nn Bột vào nước, đúng tỷ lệ, đổ trên máy rung. // Gỡ sau 45–60 phút. // Bột phải để kín, tránh ẩm. // Không ngâm mẫu lâu trong nước.
+!truyen Thêm nước giúp hỗn hợp dễ chảy, nhưng nước dư bay hơi để lại lỗ rỗ. Muốn dễ đổ thì dùng máy rung, không thêm nước.
+# Mẫu in 3D
+Từ dữ liệu quét trong miệng, mẫu hàm có thể được in bằng nhựa. Mẫu in không vỡ và lưu trữ dễ. Độ chính xác phụ thuộc máy in, hướng in, cách rửa và chiếu đèn sau khi in. Mẫu in từ nhựa có thể biến dạng dần, vì vậy nên dùng sớm.
+?? Hai kỹ thuật viên dùng cùng loại IV. Người thứ nhất đong nước, người thứ hai ước lượng bằng mắt. Vì sao kết quả của người thứ hai khó đoán?
+=> Loại IV chỉ cần khoảng 19–24 ml nước cho 100 g bột. Sai vài ml đã là thay đổi lớn. Thừa nước làm mẫu yếu và nở ít hơn; thiếu nước làm hỗn hợp đặc, dễ bọt và nở nhiều hơn. Cả độ cứng lẫn kích thước đai đều thay đổi giữa các lần trộn.
+?? Mẫu đổ từ alginate được để nguyên qua đêm rồi mới gỡ. Mặt mẫu bong phấn. Giải thích.
+=> Alginate mất nước dần và hút nước từ mặt thạch cao, đồng thời các muối trong gel cản trở kết tinh. Lớp bề mặt thiếu nước nên hydrat hóa không hoàn toàn và mềm. Nên gỡ mẫu sau khoảng 45–60 phút.
+?? Vì sao thạch cao siêu cứng lại có thể gãy răng khi gỡ dấu trong khi độ bền nén rất cao?
+=> Khi gỡ, răng mẫu chịu lực uốn và căng, không phải nén. Thạch cao là vật liệu giòn, độ bền căng thấp hơn độ bền nén nhiều lần. Vì vậy phải gỡ thẳng trục và chờ đủ thời gian.

@@ -1,0 +1,61 @@
+> Amalgam không còn là lựa chọn ưu tiên, nhưng rất nhiều bệnh nhân vẫn đang mang miếng trám này. Đây cũng là vật liệu tốt để hiểu cách một hợp kim đông cứng trong miệng và vì sao một pha yếu có thể quyết định tuổi thọ phục hồi.
+@lay 6 1-1
+# Thành phần
+**Amalgam** là hợp kim của thủy ngân. Trong nha khoa, thủy ngân lỏng được trộn với **mạt hợp kim** rồi nhồi vào xoang khi còn dẻo.
+|Kim loại|Tỷ lệ trong mạt|Vai trò|Hạn chế|
+|**Bạc (Ag)**|40–70%|Tăng bền, giảm rão|Tăng giãn nở khi đông|
+|**Thiếc (Sn)**|12–30%|Dễ kết hợp với thủy ngân|Tạo pha yếu γ₂, làm giảm độ bền|
+|**Đồng (Cu)**|Dưới 6% hoặc 12–30%|Tăng bền; hàm lượng cao thì **loại bỏ γ₂**|–|
+|**Kẽm (Zn)**|0–2%|Bắt oxy khi nấu hợp kim|Gặp nước sinh khí hydro|
+|**Palladium, indium**|Rất ít|Chống ăn mòn, giảm hơi thủy ngân|–|
+## Hình dạng mạt hợp kim
+|Loại mạt|Đặc điểm khi nhồi|Tạo tiếp xúc bên|
+|**Mạt tiện** (không đều)|Cần lực nhồi mạnh, cần nhiều thủy ngân|Tốt|
+|**Mạt cầu**|Nhồi nhẹ, ít thủy ngân, đông nhanh|**Khó**, vì khối vật liệu trượt dưới cây nhồi|
+|**Mạt hỗn hợp**|Trung gian, dễ kiểm soát|Tốt|
+# Phản ứng đông cứng
+Thủy ngân thấm vào bề mặt hạt hợp kim, hòa tan bạc và thiếc, rồi kết tinh thành pha mới. Hạt hợp kim không phản ứng hết. Phần lõi còn lại được pha mới bao quanh.
+|Loại amalgam|Phản ứng rút gọn|Kết quả|
+|**Ít đồng**|γ + Hg → γ₁ + **γ₂** + γ dư|Có pha γ₂|
+|**Nhiều đồng**|γ + Cu + Hg → γ₁ + η (Cu₆Sn₅) + γ dư|Gần như không có γ₂|
+Đặc điểm của từng pha:
+|Pha|Công thức|Độ bền và ăn mòn|
+|**γ**|Ag₃Sn|Bền nhất|
+|**γ₁**|Ag₂Hg₃|Nền chính, bền vừa|
+|**γ₂**|Thiếc – thủy ngân|**Yếu nhất, dễ ăn mòn và dễ rão nhất**|
+Thứ tự độ bền: γ > γ₁ > γ₂. Loại bỏ γ₂ là lý do amalgam nhiều đồng trở thành tiêu chuẩn.
+**Lượng thủy ngân cuối cùng** trong khối trám nên khoảng 44–48%. Nhồi mạnh giúp đẩy thủy ngân dư lên bề mặt để gạt bỏ. Thủy ngân dư nhiều làm khối trám yếu và rão nhiều.
+!nn γ₂ là pha yếu nhất. Nhiều đồng thì không có γ₂. // Mạt cầu khó tạo tiếp xúc bên. // Thủy ngân dư làm amalgam yếu.
+!truyen Trong amalgam ít đồng, thiếc kết hợp với thủy ngân tạo γ₂. Khi có đủ đồng, thiếc ưu tiên kết hợp với đồng nên γ₂ không hình thành.
+# Yêu cầu về tính chất
+|Tính chất|Mức yêu cầu|Ý nghĩa|
+|Thay đổi kích thước|−0,1% đến +0,2%|Co nhiều thì hở bờ; giãn nhiều thì trồi, đau|
+|Độ bền nén|Khoảng 300 MPa sau 24 giờ|Không nhai mạnh bên trám trong ngày đầu|
+|Rão|Không quá 3%, loại nhiều đồng thường dưới 1%|Rão nhiều làm bờ trồi và gãy|
+@lay 6 3-3
+# Tạo xoang và quy trình
+Amalgam không dính vào răng, nên xoang phải tự giữ được miếng trám:
+- Xoang **hội tụ nhẹ** về phía mặt nhai, đáy phẳng.
+- Sâu ít nhất 1,5–2 mm để đủ độ dày.
+- Góc bờ xoang gần **90°**. Bờ amalgam mỏng dễ mẻ, vì vậy **không vát bờ men**.
+- Bo tròn các góc trong để giảm tập trung ứng suất.
+Trình tự: đặt đê → lót nền nếu xoang sâu → đặt khuôn và chêm → trộn → nhồi từng phần nhỏ, ép mạnh → điêu khắc → tháo khuôn → chỉnh khớp. **Đánh bóng sau 24 giờ**, khi vật liệu đã đạt độ bền.
+!vd Ví dụ: Bệnh nhân cắn lại ngay sau khi trám amalgam rộng răng 46, một góc gờ bên bị mẻ. // Sau một giờ, amalgam mới đạt một phần độ bền cuối cùng. Độ bền căng lại rất thấp. // Phòng ngừa: chỉnh khớp trước khi cho cắn mạnh, dặn không nhai bên đó trong 24 giờ, bảo đảm đủ độ dày ở gờ bên.
+!nn Xoang hội tụ, góc bờ 90°, không vát men. // Nhồi mạnh từng phần nhỏ. // Đánh bóng sau 24 giờ.
+@lay 6 4-5
+# So sánh với composite
+|Tiêu chí|Amalgam|Composite|
+|Thẩm mỹ|Kém|Tốt|
+|Mô răng phải lấy|Nhiều hơn|Ít hơn|
+|Nhạy với nước bọt|Ít hơn|Rất nhạy|
+|Lưu giữ|Cơ học|Dán|
+|Dẫn nhiệt|Cao|Thấp|
+|Thay đổi kích thước|Nhỏ; bờ dần được sản phẩm ăn mòn bít lại|Co ngót khi trùng hợp|
+|Môi trường|Chứa thủy ngân|Không có thủy ngân|
+Trong một thử nghiệm lâm sàng ở răng vĩnh viễn của trẻ em, tỷ lệ còn tồn tại sau 7 năm là khoảng 94% với amalgam và 86% với composite. Khác biệt chủ yếu do sâu tái phát. Vì vậy khi chuyển sang composite, **kiểm soát nguy cơ sâu và cách ly** trở nên quan trọng hơn.
+?? Một miếng trám amalgam có kẽm được nhồi khi xoang dính nước bọt. Vì sao triệu chứng không xuất hiện ngay mà vài ngày sau?
+=> Kẽm phản ứng với nước sinh khí hydro từ từ. Khí tích lại trong khối vật liệu đã đông cứng, áp lực tăng dần và đẩy khối trám giãn ra sau khoảng 3–5 ngày. Khi đó mới có đau và miếng trám trồi.
+?? Cùng một amalgam nhưng miếng nhồi yếu tay hỏng sớm hơn. Giải thích.
+=> Nhồi yếu để lại lỗ rỗ và nhiều thủy ngân dư. Lỗ rỗ là nơi khởi đầu vết nứt. Thủy ngân dư làm tăng pha nền yếu và giảm phần hạt γ bền. Kết quả là độ bền giảm, rão tăng và bờ dễ mẻ.
+?? Vì sao bờ amalgam cũ có rãnh nông mà phim không thấy sâu thì chưa cần thay?
+=> Rãnh hình thành do rão và ăn mòn ở bờ. Sản phẩm ăn mòn bên dưới có thể vẫn bít kín giao diện. Thay miếng trám làm mất thêm mô răng và phóng thích thủy ngân. Đánh bóng, kiểm soát mảng bám và theo dõi là đủ khi không có sâu hoặc triệu chứng.

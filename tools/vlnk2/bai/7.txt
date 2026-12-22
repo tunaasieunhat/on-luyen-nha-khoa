@@ -1,0 +1,68 @@
+> Xi măng nha khoa có ba việc: gắn phục hình, bảo vệ tủy và trám răng. Không có loại nào tốt nhất cho mọi việc. Bài này đi qua từng loại để bạn biết loại nào mạnh ở điểm nào.
+# Khái quát
+Đa số xi măng nha khoa gồm **bột và lỏng**. Bột có tính bazơ (oxit kẽm, thủy tinh). Lỏng có tính axit. Trộn vào nhau thì xảy ra **phản ứng axit – bazơ** và khối vật liệu cứng lại. Riêng **xi măng nhựa** đông bằng trùng hợp như composite, còn **calcium silicate** đông bằng phản ứng với nước.
+Khối xi măng đã đông gồm các **hạt bột chưa phản ứng hết** nằm trong **khuôn** do phản ứng tạo ra. Hạt thì bền, khuôn thì yếu và dễ tan. Vì vậy trộn **đủ bột** cho xi măng bền hơn và ít tan hơn.
+|Xi măng|Bột|Lỏng|Dính vào răng?|
+|Kẽm phosphate|Oxit kẽm|Axit phosphoric|Không, chỉ cơ học|
+|Kẽm polycarboxylate|Oxit kẽm|Axit polyacrylic|Có|
+|GIC|Thủy tinh fluoroaluminosilicate|Axit polyacrylic|Có|
+|GIC lai|Như GIC|Axit polyacrylic và HEMA|Có|
+|ZOE|Oxit kẽm|Eugenol|Không|
+|Xi măng nhựa|Hạt độn|Monome|Có, nhờ keo hoặc monome axit|
+!nn Bột bazơ, lỏng axit. // Đủ bột thì bền và ít tan. // Có axit polyacrylic thì dính được với canxi của răng.
+# Yêu cầu của xi măng gắn
+Phục hình và cùi răng chỉ chạm nhau ở vài đỉnh nhỏ. Xi măng phải lấp mọi khoảng còn lại để chặn dịch và vi khuẩn.
+!fig 7-3 | Khi ép phục hình xuống, xi măng dư thoát ra qua khe ngày càng hẹp ở bờ. | 115
+- **Màng mỏng**: không quá 25 micromet. Màng dày làm phục hình kênh và hở bờ.
+- **Độ bền nén** đủ, **ít tan**.
+- **Thời gian làm việc** đủ để đặt phục hình.
+- **Tương hợp** với tủy.
+|Xi măng|Độ bền nén 24 giờ (MPa)|Độ tan (%)|Đáp ứng tủy|
+|Kẽm phosphate|Khoảng 104|0,06|Trung bình|
+|Kẽm polycarboxylate|Khoảng 55|0,06|Nhẹ|
+|GIC|Khoảng 86|1,25|Nhẹ đến trung bình|
+|GIC lai|85–185|1,00|Nhẹ đến trung bình|
+|Xi măng nhựa|70–172|0–0,01|Trung bình|
+|ZOE|6–28|0,04|Nhẹ|
+Số liệu độ tan đo trong nước. Trong miệng, axit của mảng bám làm xi măng tan nhanh hơn, nhất là kẽm phosphate ở bờ hở.
+# Kẽm phosphate
+Đây là xi măng gắn lâu đời nhất, thường dùng làm mốc so sánh.
+- **Phản ứng**: axit phosphoric hòa tan bề mặt oxit kẽm, tạo khuôn kẽm phosphate. Phản ứng **tỏa nhiệt**.
+- **Độ axit**: pH khoảng 2 sau vài phút, tăng lên khoảng 5,5 sau 24 giờ. Có thể gây ê ở răng còn tủy, cùi mài sâu.
+- **Bám**: chỉ cơ học. Cùi phải đủ cao và ít thuôn.
+**Cách trộn**: dùng **tấm kính dày, mát**, cho bột vào **từng phần nhỏ**, miết trên diện rộng để tản nhiệt. Trộn nóng làm đông nhanh, không kịp cho đủ bột, xi măng yếu đi.
+!fig2 7-5 | Chia bột nhiều phần trên kính trộn và thử độ đặc bằng cách kéo sợi. | 80 || 7-6 | Giảm lượng bột thì độ bền nén giảm. | 75
+!truyen Kính mát làm phản ứng chậm lại nên trộn được nhiều bột hơn. Nhiều bột thì xi măng bền hơn, ít tan và bớt axit.
+# Kẽm polycarboxylate
+Đây là xi măng đầu tiên **dính hóa học** với răng. Nhóm carboxyl gắn với ion canxi.
+- **Hiền với tủy**: axit polyacrylic là phân tử lớn, khó đi vào ống ngà, và pH tăng nhanh sau khi trộn.
+- **Yếu hơn** kẽm phosphate.
+- Chỉ dùng khi hỗn hợp **còn bóng**. Khi kéo ra thành sợi tơ hoặc mờ đi thì đã mất khả năng dính.
+- Có **giai đoạn cao su** khi đang đông. Không lấy phần thừa lúc này vì sẽ kéo xi măng ra khỏi bờ.
+!nn Kẽm phosphate: bền, chua lúc đầu, không dính. Trộn trên kính mát, từng phần bột nhỏ. // Polycarboxylate: dính răng, hiền với tủy, yếu hơn. // Không lấy phần thừa ở giai đoạn cao su.
+# Glass-ionomer (GIC)
+GIC là xi măng vừa dính hóa học với răng, vừa phóng thích fluor. Vật liệu này dùng được để gắn, để lót và để trám.
+@lay 5 1-6 +
+# Oxit kẽm – eugenol (ZOE)
+Oxit kẽm kết hợp với eugenol tạo **kẽm eugenolate**. Phản ứng cần một ít nước để bắt đầu, vì vậy xi măng **đông nhanh hơn trong miệng** ấm và ẩm.
+- **Ưu điểm**: làm dịu tủy khi còn lớp ngà ngăn cách, kháng khuẩn, bít kín tốt lúc đầu.
+- **Hạn chế**: yếu, tan dần do bị thủy phân. Eugenol dư **ức chế trùng hợp nhựa**.
+- **Dùng cho**: trám tạm, gắn tạm, xi măng trám bít ống tủy, băng nha chu.
+- **Không** đặt trực tiếp lên tủy lộ ở răng vĩnh viễn. **Không** đặt dưới composite.
+Có loại **không eugenol** để gắn tạm khi sắp dán sứ hoặc trám composite. Loại tăng cường bằng nhựa hoặc EBA bền hơn, dùng trám trung hạn.
+# Vật liệu bảo vệ tủy
+Nhóm này đặt giữa ngà và phục hồi khi xoang sâu, hoặc đặt lên tủy khi tủy bị lộ.
+@lay 7 1-3 +
+# Xi măng nhựa
+Xi măng nhựa là composite loãng, gần như không tan và bền nhất trong các xi măng gắn.
+|Loại|Cách dùng|Hợp với|
+|**Có keo riêng**|Xoi mòn, bôi keo, rồi xi măng|Mặt dán, sứ mỏng, cùi kém lưu giữ|
+|**Tự dán**|Không cần xử lý răng riêng; có monome axit|Zirconia, kim loại, chốt sợi trên cùi tốt|
+Xi măng tự dán có tính axit lúc đầu, sau đó pH tăng dần khi phản ứng với hạt bazơ.
+@lay 8 3-5
+?? Trợ thủ trộn kẽm phosphate trên kính ấm, thấy đông nhanh nên bớt bột để kịp gắn. Mão sút sau một năm, xi măng ở bờ đã tan.
+=> Kính ấm làm phản ứng nhanh. Bớt bột làm khuôn nhiều, hạt ít nên xi măng yếu, tan nhanh và axit hơn. Cần làm mát kính (không để đọng sương) và cho đủ bột theo từng phần nhỏ.
+?? Vì sao GIC lai không nên dùng gắn mão sứ feldspar mỏng?
+=> GIC lai chứa HEMA, hút nước và giãn nở, đẩy sứ từ bên trong và gây ứng suất căng. Sứ feldspar mỏng chịu căng kém nên có thể nứt. Sứ này cần dán bằng xi măng nhựa.
+?? Một răng cần trám tạm hai tuần rồi dán onlay sứ. Chọn vật liệu trám tạm nào và vì sao?
+=> Chọn GIC hoặc xi măng tạm không eugenol. Eugenol dư trong ngà bắt gốc tự do, làm xi măng nhựa trùng hợp kém. Nếu đã lỡ dùng ZOE thì phải lấy sạch và làm sạch ngà kỹ trước khi dán.

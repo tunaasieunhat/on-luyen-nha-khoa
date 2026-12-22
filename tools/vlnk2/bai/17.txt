@@ -1,0 +1,84 @@
+> Dây cung chỉnh nha, trâm nội nha, móc uốn và mão thép cho răng sữa đều làm từ **hợp kim mềm**. Cùng là dây kim loại nhưng dây Ni-Ti cho lực nhẹ và đều, còn dây thép cho lực mạnh. Bài này giải thích vì sao.
+# Hợp kim mềm là gì?
+**Hợp kim mềm** (wrought alloy) là hợp kim đã được cán, kéo hoặc uốn thành dây, tấm, ống sau khi đúc. Từ "mềm" ở đây chỉ **cách gia công**, không có nghĩa là hợp kim yếu.
+**Gia công nguội** là làm biến dạng kim loại ở nhiệt độ thấp. Các hạt bị kéo dài thành sợi, các khuyết tật trong mạng chồng chéo và cản trở lẫn nhau. Hậu quả: hợp kim **bền hơn, cứng hơn nhưng kém dẻo hơn**. Hiện tượng này gọi là **biến cứng**.
+!vd Ví dụ quen thuộc: Bẻ qua bẻ lại một cái kẹp giấy. Lúc đầu dễ bẻ, sau đó cứng dần rồi gãy. // Đó là biến cứng. Móc hàm giả và dây chỉnh nha cũng gãy theo cách này nếu bị uốn chỉnh nhiều lần tại một điểm.
+Khi nung nóng, hợp kim trải qua ba giai đoạn:
+|Giai đoạn|Thay đổi bên trong|Tính chất|
+|**Phục hồi**|Giảm ứng suất dư, hạt vẫn dạng sợi|Độ bền gần như giữ nguyên, dây ổn định hình dạng|
+|**Tái kết tinh**|Hạt mới hình thành thay hạt sợi|**Mất độ bền**, mềm đi|
+|**Lớn hạt**|Hạt to dần|Yếu và dễ gãy|
+Vì vậy khi hàn dây phải dùng nhiệt độ thấp và thời gian ngắn, để dây không tới giai đoạn tái kết tinh.
+!nn Gia công nguội: bền hơn, kém dẻo hơn. // Nung nhẹ: phục hồi, bỏ ứng suất dư. Nung mạnh: tái kết tinh, dây mềm đi. // Không uốn đi uốn lại tại một điểm.
+# Các tính chất quan trọng của dây chỉnh nha
+- **Độ cứng của dây**: phụ thuộc mô đun đàn hồi, đường kính và chiều dài dây. Dây tròn to gấp đôi thì cứng gấp khoảng 16 lần. Dây dài gấp đôi giữa hai mắc cài thì mềm hơn khoảng 8 lần.
+- **Tầm hoạt động**: dây uốn được bao xa mà vẫn trở lại hình cũ. Tầm hoạt động tỷ lệ với độ bền yield chia cho mô đun đàn hồi (YS/E).
+- **Khả năng tạo hình**: có bẻ loop, bẻ góc được không.
+- **Khả năng hàn** và **ma sát** với mắc cài.
+|Dây|Mô đun (GPa)|Độ bền yield (GPa)|Lực|Tầm hoạt động|
+|Thép không gỉ|Khoảng 179|1,6|Lớn|Ngắn|
+|Co-Cr-Ni (Elgiloy)|Khoảng 184|1,4|Lớn|Ngắn|
+|**Ni-Ti**|**Khoảng 41**|0,43|**Nhẹ**|**Rất dài**|
+|β-titan (TMA)|Khoảng 72|0,93|Trung bình|Dài|
+# Thép không gỉ
+## Crom chống gỉ như thế nào?
+Thép thường gồm sắt và dưới 2,1% carbon, rất dễ gỉ. Khi thêm từ khoảng **12% crom** trở lên, bề mặt có lớp **oxit crom Cr₂O₃** mỏng, trong suốt và bám chặt. Lớp này ngăn oxy đi vào. Khi bị trầy, lớp oxit tự tạo lại nếu có oxy.
+|Loại|Cấu trúc|Đặc điểm|Ứng dụng|
+|**Ferrit**|Tâm khối|Rẻ, chống ăn mòn tốt, không gia cứng được|Ít dùng trong nha khoa|
+|**Martensit**|Tứ giác tâm khối|Rất cứng, giữ cạnh sắc, chống ăn mòn kém nhất|Dụng cụ cắt, dụng cụ phẫu thuật|
+|**Austenit**|Tâm diện|Dẻo, chống ăn mòn tốt nhất, **18% Cr và 8% Ni**|Dây chỉnh nha, trâm tay, mão răng sữa|
+Thép dùng trong miệng chủ yếu là **austenit 18-8**. Niken giúp giữ cấu trúc austenit ở nhiệt độ phòng. Vì có niken, thép này có thể gây dị ứng ở người mẫn cảm.
+## Nhạy ăn mòn khi hàn
+Khi thép bị nung ở **400–900°C**, crom kết hợp với carbon và tập trung ở biên hạt. Vùng cạnh biên hạt **mất crom** nên không còn được bảo vệ. Thép bị ăn mòn dọc biên hạt và dễ gãy. Hiện tượng này gọi là **nhạy hóa** (sensitization).
+Phòng ngừa: hàn nhanh, không quá nóng; dùng thép ít carbon hoặc thép có thêm titan để titan bắt lấy carbon.
+!vd Ví dụ lâm sàng: Khí cụ có mối hàn bị gãy ngay sát mối hàn sau vài tháng, chỗ gãy sậm màu. // Vùng cạnh mối hàn đã bị nung quá lâu: vừa tái kết tinh nên mềm, vừa mất crom ở biên hạt nên bị ăn mòn. // Cách sửa: hàn nhanh, dùng vảy hàn bạc nóng chảy thấp và đủ thuốc hàn, sau đó đánh bóng.
+!nn Crom từ khoảng 12%: tạo màng Cr₂O₃ tự bảo vệ. // Austenit 18-8: dây chỉnh nha, mão răng sữa. Martensit: dụng cụ cắt. // Nung 400–900°C lâu: mất crom ở biên hạt, dễ ăn mòn.
+# Hợp kim Co-Cr-Ni (Elgiloy)
+Dây này có bốn mức độ cứng theo màu: **xanh dương** (mềm nhất), vàng, xanh lá và **đỏ** (cứng nhất). Loại xanh dương được dùng nhiều vì **bẻ dễ khi còn mềm**, sau đó **xử lý nhiệt** khoảng 480°C trong vài phút để tăng độ đàn hồi.
+Sau khi xử lý, tính chất gần với thép không gỉ. Dây vẫn chứa niken.
+# Hợp kim Ni-Ti
+Thành phần gồm khoảng 55% niken và 45% titan theo trọng lượng. Ni-Ti có hai dạng cấu trúc:
+- **Austenit**: bền ở nhiệt độ cao, cứng hơn.
+- **Martensit**: bền ở nhiệt độ thấp hoặc khi chịu lực, mềm và dễ biến dạng hơn.
+Hai dạng chuyển đổi qua lại, tạo nên hai tính chất đặc biệt.
+## Siêu đàn hồi
+Khi uốn dây austenit, lực làm một phần chuyển sang martensit. Trong lúc chuyển, dây biến dạng thêm nhiều mà **lực gần như không tăng**. Khi thả ra, martensit trở lại austenit và dây cho **lực gần như không đổi**.
+!fig 17-3 | Đường cong của dây Ni-Ti: đoạn nằm ngang là vùng siêu đàn hồi khi tải và khi ngưng tải. | 115
+Ý nghĩa: răng lệch nhiều vẫn gắn được dây, răng nhận lực **nhẹ và liên tục** trong nhiều tuần. Vì vậy Ni-Ti thích hợp giai đoạn đầu, khi cần **làm đều răng**.
+## Nhớ hình
+Dây được định hình ở nhiệt độ cao. Khi làm lạnh, dây chuyển sang martensit và bẻ được dễ. Khi ấm lên trong miệng, dây trở lại austenit và **về hình dạng ban đầu**.
+!fig 17-4 | Tính nhớ hình: làm lạnh, bẻ cong, rồi gặp nhiệt thì trở lại hình cũ. | 115
+## Hạn chế
+- Khó bẻ tạo hình, không hàn được bằng cách thông thường.
+- Bề mặt nhám hơn thép nên **ma sát cao**.
+- Chứa nhiều niken; tuy nhiên màng oxit titan làm giảm lượng niken phóng thích.
+## Trâm nội nha Ni-Ti
+Mô đun thấp giúp trâm đi theo ống tủy cong, ít làm lệch ống tủy hơn trâm thép. Nhược điểm: trâm có thể gãy **không báo trước**, do **mỏi vòng quay** trong ống cong hoặc do **xoắn** khi đầu trâm bị kẹt.
+!fig 17-5 | Trâm Ni-Ti sau sử dụng: rãnh xoắn bị biến dạng và có khiếm khuyết bề mặt. | 105
+Phòng ngừa: tạo đường trượt bằng trâm tay trước, không ấn mạnh, đúng tốc độ và lực xoắn, giới hạn số lần dùng, bơm rửa nhiều.
+!nn Siêu đàn hồi: biến dạng nhiều, lực gần như không đổi. // Nhớ hình: ấm lên thì về hình cũ. // Ni-Ti khó bẻ, khó hàn, ma sát cao. // Trâm Ni-Ti gãy do mỏi hoặc do xoắn, thường không có dấu hiệu trước.
+!truyen Lực mạnh không làm răng di chuyển nhanh hơn. Dây Ni-Ti cho lực nhẹ và gần như không đổi nên phù hợp giai đoạn làm đều răng.
+# Hợp kim β-titan (TMA)
+Titan nguyên chất ở nhiệt độ phòng có cấu trúc α. Thêm **molypden** giúp giữ cấu trúc β ở nhiệt độ phòng, làm dây mềm hơn và dễ tạo hình.
+- Mô đun bằng khoảng **40%** thép, cho lực trung bình.
+- Bẻ được loop và **hàn điểm được** mà không cần vảy hàn.
+- **Không chứa niken**: lựa chọn cho bệnh nhân dị ứng niken.
+- Nhược điểm: ma sát cao, giá cao.
+# Chọn dây theo giai đoạn
+|Giai đoạn|Yêu cầu|Dây phù hợp|
+|Làm đều răng|Lực nhẹ, tầm hoạt động dài|Ni-Ti tròn, đường kính nhỏ|
+|Đóng khoảng|Dây cứng, ma sát thấp để răng trượt|Thép không gỉ chữ nhật|
+|Bẻ loop đóng khoảng, chỉnh torque|Bẻ được, lực vừa|TMA|
+|Hoàn tất|Tạo hình chính xác|Thép không gỉ hoặc TMA|
+|Dị ứng niken|Không có niken|TMA|
+!nn Ni-Ti: làm đều răng. Thép: đóng khoảng, hoàn tất. TMA: bẻ loop, dị ứng niken. // Dây to gấp đôi cứng gấp khoảng 16 lần.
+# Hàn kim loại
+- **Hàn vảy**: dùng hợp kim nóng chảy thấp hơn làm trung gian. Khe hở giữa hai phần nên nhỏ, vì lớp vảy mỏng thì mối hàn chắc hơn. Cần **thuốc hàn** để lấy oxit; thép không gỉ cần thuốc hàn có fluor để hòa tan oxit crom.
+- **Hàn điểm**: dòng điện làm nóng chảy tại chỗ tiếp xúc, không cần vảy.
+- **Hàn laser**: vùng nóng rất nhỏ, ít ảnh hưởng dây; dùng tốt cho titan khi có khí argon bảo vệ.
+?? Bệnh nhân chỉnh nha giai đoạn đầu, răng nanh lệch nhiều. Nếu dùng dây thép cùng kích thước thay cho Ni-Ti thì có vấn đề gì?
+=> Thép có mô đun gấp khoảng bốn lần Ni-Ti và tầm hoạt động ngắn. Kéo dây tới răng lệch nhiều sẽ tạo lực quá lớn, gây đau, có nguy cơ tiêu chân răng, hoặc dây biến dạng vĩnh viễn và không còn tác dụng. Ni-Ti cho lực nhẹ, đều trong cả quãng đường răng di chuyển.
+?? Vì sao dụng cụ phẫu thuật bằng thép martensit phải được lau khô ngay sau khi rửa?
+=> Thép martensit ít crom hơn và không có niken nên chống ăn mòn kém. Nước đọng, nhất là nước có clo, phá lớp oxit và gây rỗ. Cạnh sắc bị ăn mòn sẽ cùn nhanh.
+?? Trâm Ni-Ti nhìn bằng mắt vẫn bình thường có chắc chắn an toàn để dùng tiếp không?
+=> Không. Gãy do mỏi vòng quay thường không có biến dạng thấy được trước đó, vì vết nứt nhỏ tích lũy ở bề mặt. Vì vậy cần giới hạn số lần dùng và bỏ sớm sau ống tủy cong nhiều, không chỉ dựa vào quan sát.

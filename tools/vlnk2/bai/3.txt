@@ -1,0 +1,88 @@
+> Vì sao kim loại uốn được còn sứ thì vỡ? Vì sao sáp mềm ở nhiệt độ thấp? Vì sao nước bọt làm keo dán thất bại? Các câu hỏi này đều quay về một điểm: các nguyên tử liên kết với nhau và sắp xếp như thế nào.
+# Các trạng thái của vật chất
+Vật chất chuyển từ khí sang lỏng rồi sang rắn khi chuyển động của phân tử giảm dần.
+- **Nhiệt độ nóng chảy**: nhiệt độ mà chất rắn chuyển thành lỏng.
+- **Nhiệt nóng chảy**: năng lượng cần cung cấp để chuyển thành lỏng. Khi đông lại, năng lượng này được **trả ra dưới dạng nhiệt**.
+Vì vậy khi hợp kim đông trong khuôn đúc, nhiệt độ có lúc đứng yên dù vẫn đang nguội. Bạn sẽ gặp lại hiện tượng này ở Bài 13.
+# Liên kết giữa các nguyên tử
+Nguyên tử bền khi lớp electron ngoài cùng đủ 8 electron. Để đạt được, nguyên tử cho, nhận hoặc dùng chung electron. Từ đó tạo thành **liên kết sơ cấp**, là liên kết mạnh.
+|Liên kết|Cách tạo thành|Tính chất vật liệu|Ví dụ trong nha khoa|
+|**Ion**|Một bên cho, một bên nhận electron|Cứng, giòn, cách điện|Thạch cao, một phần trong sứ|
+|**Cộng hóa trị**|Dùng chung electron|Bền, có hướng nhất định|Chuỗi polymer, một phần trong sứ|
+|**Kim loại**|Electron tự do dùng chung cho cả khối|Dẫn điện, dẫn nhiệt, dẻo, ánh kim|Hợp kim, dây chỉnh nha|
+!fig 3-2 | Ba loại liên kết sơ cấp: A, ion; B, cộng hóa trị; C, kim loại. | 125
+**Vì sao kim loại uốn được?** Electron tự do bao quanh các ion dương. Khi các lớp nguyên tử trượt lên nhau, electron vẫn giữ chúng gắn kết. Liên kết kim loại **không có hướng cố định** nên khối kim loại biến dạng mà không gãy.
+**Vì sao sứ vỡ?** Trong liên kết ion, khi một lớp trượt đi, các ion cùng dấu nằm cạnh nhau và đẩy nhau. Khối vật liệu tách ra và gãy.
+**Liên kết thứ cấp** yếu hơn nhiều, xuất hiện giữa các phân tử:
+- **Lực van der Waals**: lực hút do phân bố điện tích không đều.
+- **Liên kết hydro**: hydro mang điện dương nhẹ của phân tử này hút oxy hoặc nitơ của phân tử khác. Đây là lý do nhựa **hút nước** và nước bám được vào collagen của ngà.
+!nn Ion: cho và nhận. Cộng hóa trị: dùng chung. Kim loại: electron tự do. // Liên kết kim loại không có hướng nên kim loại dẻo. // Liên kết hydro giải thích việc nhựa hút nước.
+# Sắp xếp nguyên tử
+## Cấu trúc tinh thể
+**Tinh thể** là chất rắn có nguyên tử sắp xếp đều đặn, lặp lại. Đơn vị nhỏ nhất lặp lại gọi là **ô mạng**.
+|Kiểu mạng|Mô tả|Ví dụ|
+|**Lập phương tâm khối**|Nguyên tử ở góc và ở tâm khối|Sắt ở nhiệt độ phòng, titan β|
+|**Lập phương tâm diện**|Nguyên tử ở góc và ở tâm mỗi mặt|Vàng, bạc, đồng, palladium|
+|**Lục giác xếp chặt**|Các lớp xếp sát nhau|Titan α, kẽm|
+!fig 3-4 | Các ô mạng dạng khối: A, lập phương đơn; B, lập phương tâm khối; C, lập phương tâm diện. | 115
+Mạng tâm diện có nhiều mặt trượt dễ hoạt động. Vì vậy vàng rất dẻo.
+## Cấu trúc vô định hình
+**Vô định hình** nghĩa là nguyên tử chỉ có trật tự trong phạm vi ngắn. Thủy tinh, nhựa và một phần của sáp thuộc nhóm này.
+Chất vô định hình **không có nhiệt độ nóng chảy cố định**, mà mềm dần khi nóng lên. Nhiệt độ bắt đầu mềm rõ gọi là **nhiệt độ chuyển thủy tinh** (Tg). Dưới Tg vật liệu cứng, trên Tg vật liệu mềm và dễ biến dạng.
+!fig 3-5 | Dạng tinh thể (A) và vô định hình (B) của SiO₂. | 110
+Nhiều vật liệu có **cả hai pha**. Sứ thủy tinh gồm tinh thể nằm trong nền thủy tinh. Tinh thể làm tăng độ bền, nền thủy tinh cho độ trong.
+!vd Ví dụ lâm sàng: Bệnh nhân ngâm hàm giả vào nước sôi để khử khuẩn, sau đó hàm bị vênh. // Nhựa nền hàm là chất vô định hình. Khi gần tới Tg, các chuỗi di động được và ứng suất bên trong được giải phóng, làm hàm đổi hình dạng. // Dặn bệnh nhân dùng nước thường hoặc dung dịch chuyên dụng.
+!nn Tinh thể: trật tự dài, có điểm nóng chảy. // Vô định hình: mềm dần, có Tg. // Vàng, đồng: tâm diện. Sắt: tâm khối. Titan α: lục giác. // Sứ thủy tinh có cả pha tinh thể và pha thủy tinh.
+# Năng lượng liên kết quyết định tính chất nhiệt và cơ học
+Giữa hai nguyên tử luôn có lực hút và lực đẩy. Khoảng cách mà hai lực cân bằng là khoảng cách bền nhất. Khi nóng lên, nguyên tử dao động mạnh hơn và khoảng cách trung bình tăng. Đó là **giãn nở nhiệt**.
+Liên kết càng mạnh thì:
+- Giãn nở nhiệt càng **thấp**.
+- Nhiệt độ nóng chảy càng **cao**.
+- Mô đun đàn hồi càng **cao**, tức vật liệu càng khó uốn.
+Sứ có liên kết mạnh nên ít giãn nở. Sáp có liên kết yếu giữa các phân tử nên giãn nở rất nhiều và mềm ở nhiệt độ thấp.
+# Khuếch tán
+**Khuếch tán** là sự di chuyển của nguyên tử hoặc phân tử từ nơi này sang nơi khác. Trong chất rắn, khuếch tán xảy ra nhờ các **vị trí trống** trong mạng tinh thể.
+Khuếch tán nhanh hơn khi nhiệt độ cao, chênh lệch nồng độ lớn, hoặc cấu trúc vô định hình.
+|Hiện tượng|Vai trò của khuếch tán|
+|Amalgam đông trong miệng|Thủy ngân lỏng hòa tan và khuếch tán vào hạt hợp kim, tạo pha rắn mới|
+|Xử lý nhiệt hợp kim|Nguyên tử phân bố đều lại, hợp kim đồng nhất hơn|
+|Sứ bám kim loại|Oxit của kim loại khuếch tán vào lớp sứ|
+|Nhựa hút nước|Phân tử nước đi vào giữa các chuỗi polymer|
+!nn Liên kết mạnh: giãn nở thấp, nóng chảy cao, cứng. // Khuếch tán tăng theo nhiệt độ. // Amalgam đông được ở nhiệt độ miệng nhờ khuếch tán của thủy ngân.
+# Dính và dán
+- **Dính bám** (adhesion): lực hút giữa các phân tử của **hai chất khác nhau**.
+- **Kết dính nội tại** (cohesion): lực hút giữa các phân tử **cùng một chất**.
+- **Chất dán** (adhesive) là keo; **vật được dán** (adherend) là men, ngà, sứ…
+Khi miếng dán thất bại, người ta phân biệt hai kiểu. Nứt ngay tại ranh giới hai vật là **thất bại dính bám**. Nứt bên trong lớp keo hoặc vật liệu là **thất bại kết dính nội tại**.
+## Năng lượng bề mặt
+Nguyên tử ở bên trong được hút đều mọi phía. Nguyên tử ở bề mặt thì không, nên còn dư năng lượng. Phần dư này gọi là **năng lượng bề mặt**. Bề mặt có năng lượng cao sẽ hút chất lỏng tốt hơn.
+|Bề mặt|Năng lượng bề mặt (mJ/m²)|Ý nghĩa|
+|Men sạch|92|Dễ được keo làm ướt|
+|Ngà sạch|87|Khá, nhưng có nước|
+|Titan|50|Trung bình|
+|Teflon|20|Gần như không dán được|
+Nước bọt, dầu từ tay khoan và mảnh vụn làm **giảm năng lượng bề mặt**. Đây là lý do phải làm sạch và cách ly trước khi dán.
+## Thấm ướt và góc tiếp xúc
+Hai bề mặt trông nhẵn vẫn gồ ghề ở mức phân tử và chỉ chạm nhau ở vài điểm. Lực hút phân tử chỉ có tác dụng ở khoảng cách dưới một nanomet. Vì vậy cần **chất lỏng** chảy vào lấp đầy các khe. Khả năng chất lỏng lan ra trên bề mặt gọi là **thấm ướt**.
+Thấm ướt được đo bằng **góc tiếp xúc** giữa giọt lỏng và bề mặt:
+- Góc **nhỏ**: giọt lan rộng, thấm ướt tốt.
+- Góc **lớn hơn 90°**: giọt co tròn, thấm ướt kém.
+!fig 3-9 | Góc tiếp xúc của nước trên kính sạch (0°), nhựa acrylic (75°) và teflon (110°). | 125
+!vd Ví dụ lâm sàng: Đổ thạch cao vào dấu silicone thường dễ có bọt khí. // Silicone kỵ nước, góc tiếp xúc với nước lớn. Hỗn hợp thạch cao chứa nước nên không lan đều và nhốt khí lại. // Cách khắc phục: chọn silicone có thêm chất hoạt diện, hoặc xịt chất giảm sức căng bề mặt trước khi đổ.
+## Lưu giữ vi cơ học
+Đa số trường hợp dán trong nha khoa dựa trên **lưu giữ vi cơ học**: keo chảy vào các lỗ rất nhỏ rồi đông lại. Axit phosphoric tạo ra các lỗ đó trên men, đồng thời làm sạch và tăng năng lượng bề mặt.
+Nếu bọt khí bị nhốt dưới lớp keo, ứng suất sẽ tập trung quanh bọt khi nhai hoặc khi đổi nhiệt độ, và lớp dán bong dần từ đó.
+!truyen Keo dán chỉ bám được khi chảy lan sát vào bề mặt. Bề mặt sạch có năng lượng cao nên keo lan tốt. Bề mặt dính dầu hoặc nước bọt thì keo co lại thành giọt.
+!fig 3-10 | Bọt khí bị nhốt trong chỗ gồ ghề dưới lớp keo dù góc tiếp xúc nhỏ. | 110
+# Vì sao dán vào ngà khó hơn men?
+- Men gần như toàn khoáng và khô được. Ngà có collagen và **dịch ống ngà**, luôn ẩm.
+- Sau khi mài, bề mặt ngà bị phủ **lớp mùn** gồm mảnh khoáng và collagen vỡ.
+- Keo phải **ưa nước** để len vào bề mặt ẩm, nhưng lại phải đủ **kỵ nước** để bền lâu. Hai yêu cầu này trái ngược nhau.
+Bài 14 trình bày cách các hệ thống dán giải quyết mâu thuẫn này.
+!nn Dính tốt cần: bề mặt sạch, năng lượng bề mặt cao, góc tiếp xúc nhỏ. // Cơ chế chính khi dán răng: lưu giữ vi cơ học. // Ngà khó dán vì ẩm, có collagen và lớp mùn.
+?? Hai tấm kính khô đặt chồng lên nhau tách ra dễ dàng. Nhỏ một giọt nước vào giữa thì rất khó tách. Hiện tượng này giúp giải thích điều gì về hàm giả toàn hàm?
+=> Nước lấp đầy các chỗ gồ ghề và tạo lực mao dẫn, sức căng bề mặt giữ hai tấm kính. Hàm giả toàn hàm cũng được giữ nhờ màng nước bọt mỏng giữa nền hàm và niêm mạc. Bệnh nhân khô miệng mất màng này nên hàm dễ lỏng dù nền hàm vẫn khít.
+?? Sứ và kim loại đều có thể rất cứng. Vì sao chỉ kim loại miết được bờ để khít hơn?
+=> Miết bờ cần biến dạng dẻo. Liên kết kim loại không có hướng nên các lớp nguyên tử trượt được. Liên kết ion và cộng hóa trị trong sứ có hướng, không trượt được, nên sứ nứt thay vì biến dạng.
+?? Vì sao không thể dán chắc một miếng trám lên bề mặt có lớp dầu mỏng từ tay khoan, dù dùng keo rất tốt?
+=> Dầu có năng lượng bề mặt thấp, làm keo không lan được. Keo chỉ chạm vào dầu chứ không chạm vào men. Dù độ bền nội tại của keo cao, lớp dán vẫn bong ở ranh giới.

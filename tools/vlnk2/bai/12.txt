@@ -1,0 +1,117 @@
+> Bài này cho bạn bộ khái niệm để mô tả và so sánh mọi vật liệu: chịu lực ra sao, trông giống răng đến đâu, truyền nhiệt thế nào, có bị ăn mòn không và chảy như thế nào khi thao tác.
+# Ứng suất và biến dạng
+**Ứng suất** (σ) là lực chia cho diện tích chịu lực, đơn vị megapascal (1 MPa = 1 N/mm²). **Biến dạng** (ε) là mức thay đổi chiều dài so với chiều dài ban đầu, không có đơn vị.
+!vd Ví dụ tính: Lực 200 N kéo một dây có tiết diện 2 mm². Ứng suất = 200 : 2 = 100 MPa. // Cùng lực 200 N nhưng tiết diện chỉ 0,5 mm² thì ứng suất là 400 MPa. // Vì vậy điểm chạm khớp càng nhỏ thì ứng suất trên phục hình càng lớn.
+|Loại ứng suất|Tác dụng|Ví dụ lâm sàng|
+|**Căng**|Kéo dài vật thể|Phía nướu của phần nối cầu răng|
+|**Nén**|Ép ngắn vật thể|Mặt nhai dưới múi đối diện|
+|**Xé**|Làm hai phần trượt lên nhau|Lực làm bong mắc cài khỏi men|
+|**Uốn**|Kết hợp căng, nén và xé|Cầu răng, nền hàm khi nhai|
+!fig 12-2 | Ứng suất do lực uốn trên cầu ba đơn vị (A) và cầu với (B). | 120
+Ở **cầu ba đơn vị**, mặt nhai chịu nén, phía nướu chịu căng. Ở **cầu với** thì ngược lại: phía mặt nhai chịu căng. Vùng chịu căng là vùng dễ nứt, nên đó là nơi cần đủ độ dày và vật liệu bền.
+# Đường cong ứng suất – biến dạng
+Kéo dần một thanh kim loại và ghi lại ứng suất cùng biến dạng, ta được một đường cong. Đường cong này cho biết hầu hết tính chất cơ học của vật liệu.
+!fig 12-5 | Đường cong của một thanh kim loại: vùng đàn hồi và toàn bộ diện tích dưới đường cong. | 110
+|Khái niệm|Đọc trên đường cong|Ý nghĩa|
+|**Mô đun đàn hồi** (E)|Độ dốc của đoạn thẳng|Vật liệu khó uốn đến mức nào|
+|**Giới hạn tỷ lệ**|Điểm cuối của đoạn thẳng|Dưới mức này vật liệu hồi phục hoàn toàn|
+|**Độ bền yield**|Ứng suất gây 0,1% hoặc 0,2% biến dạng vĩnh viễn|Mức chịu lực dùng được trên thực tế|
+|**Độ bền tối đa**|Điểm cao nhất|Ứng suất lớn nhất trước khi gãy|
+|**Phần trăm kéo dài**|Chiều dài vùng dẻo|Dẻo hay giòn|
+|**Năng lượng đàn hồi** (resilience)|Diện tích dưới đoạn thẳng|Năng lượng hấp thụ mà không biến dạng vĩnh viễn|
+|**Độ dai** (toughness)|Toàn bộ diện tích dưới đường cong|Năng lượng hấp thụ đến khi gãy|
+!fig 12-6 | Ba vật liệu khác nhau: A bền, cứng và dẻo; B ít dẻo hơn; C giòn hoàn toàn. | 115
+**Mô đun đàn hồi không phải là độ bền.** Mô đun cho biết vật liệu uốn nhiều hay ít. Độ bền cho biết vật liệu gãy ở mức nào. Tăng độ dày làm phục hình khó uốn hơn nhưng không làm thay đổi mô đun của vật liệu.
+!vd Ví dụ lâm sàng: Bác sĩ miết bờ mão vàng để khép khe hở. Khi buông dụng cụ, khe hở trở lại một phần. // Phần biến dạng dẻo được giữ lại. Phần biến dạng đàn hồi bật trở lại. // Muốn khép được khe, ứng suất phải vượt độ bền yield. Vì vậy hợp kim mềm, dẻo dễ miết bờ hơn hợp kim Co-Cr.
+!nn Mô đun là độ dốc, độ bền là chiều cao, độ dẻo là chiều dài của đường cong. // Dưới giới hạn tỷ lệ: hồi phục hoàn toàn. // Vật liệu giòn không có vùng dẻo nên không có độ bền yield.
+# Vì sao phục hồi gãy?
+## Tập trung ứng suất
+Vết trầy, bọt khí, góc nhọn làm ứng suất tại chỗ tăng cao gấp nhiều lần ứng suất trung bình. Vật liệu dẻo biến dạng ở đầu vết nứt nên ứng suất giảm bớt. Vật liệu giòn không làm được, nên vết nứt lan.
+!fig 12-3 | Ứng suất căng mở rộng vết nứt ở vật liệu giòn; ứng suất nén ép vết nứt lại. | 115
+|Nguyên nhân|Cách giảm|
+|Vết mài, bề mặt rỗ|Đánh bóng|
+|Bọt khí bên trong|Trộn đúng, đắp đúng kỹ thuật|
+|Góc xoang nhọn|Bo tròn góc trong|
+|Điểm chạm quá nhỏ|Làm tròn múi răng đối diện|
+|Hai vật liệu giãn nở khác nhau nhiều|Chọn cặp vật liệu tương thích|
+## Gãy mỏi
+Rất ít phục hồi gãy sau một lần cắn mạnh. Đa số gãy do **mỏi**: vết nứt nhỏ lớn dần qua hàng triệu chu kỳ nhai, rồi gãy đột ngột dưới lực bình thường. Bề mặt càng nhẵn thì sức chống mỏi càng cao. Nước làm vết nứt ở sứ lan nhanh hơn.
+## Độ kháng gãy
+**Độ kháng gãy** (ký hiệu KIC) đo khả năng chống vết nứt lan. Với vật liệu giòn, chỉ số này đáng tin hơn độ bền.
+|Vật liệu|Độ kháng gãy (MPa·m½), gần đúng|
+|Sứ feldspar|0,75|
+|Composite|1–2|
+|Zirconia|8 trở lên|
+|Hợp kim|25–60|
+!nn Vật liệu giòn gãy do căng tại vết trầy. // Đa số phục hồi gãy do mỏi. // So sánh vật liệu giòn nên dùng độ kháng gãy.
+# Độ cứng bề mặt
+**Độ cứng** là khả năng chống lõm. Độ cứng cho biết vật liệu dễ trầy hay không và có thể làm mòn răng đối diện hay không.
+|Thử nghiệm|Đầu thử|Dùng cho|
+|Brinell|Bi thép|Kim loại|
+|Rockwell|Bi thép hoặc nón kim cương|Kim loại, đo nhanh|
+|**Vickers**|Kim cương chóp vuông|Hợp kim, vật liệu giòn, mô răng|
+|**Knoop**|Kim cương chóp thoi|Cả vật liệu rất cứng và rất mềm, mô răng|
+# Lực nhai và mô răng
+Lực cắn tối đa thay đổi theo vị trí răng: răng cối khoảng 400–890 N, răng cối nhỏ 222–445 N, răng nanh 133–334 N, răng cửa 89–111 N. Người nghiến răng có thể tạo lực cao hơn nhiều lần.
+Men có mô đun đàn hồi cao hơn ngà nhiều lần nên cứng và giòn. Ngà có thể biến dạng một chút và hấp thụ lực. **Men không có ngà nâng đỡ bên dưới sẽ dễ gãy**. Đây là lý do phải xử lý phần men treo khi tạo xoang.
+# Màu sắc và tính chất quang học
+## Ba thuộc tính của màu
+- **Sắc màu** (hue): đỏ, vàng, xanh.
+- **Độ sáng** (value): từ đen đến trắng. Mắt người nhận ra sai lệch độ sáng dễ nhất.
+- **Độ bão hòa** (chroma): màu đậm hay nhạt.
+!fig2 12-8 | Không gian màu: độ sáng theo trục đứng, độ bão hòa từ tâm ra ngoài. | 75 || 12-9 | Bảng so màu VITA với các nhóm A, B, C, D. | 75
+Bảng VITA cổ điển chia bốn nhóm: **A** đỏ nâu, **B** đỏ vàng, **C** xám, **D** đỏ xám. Số 1 đến 4 đi từ sáng đến tối.
+Hệ **CIE Lab** mô tả màu bằng ba số: L là độ sáng, a là trục đỏ – xanh lá, b là trục vàng – xanh dương. Máy đo màu dùng hệ này.
+## So màu đúng cách
+1) So màu đầu buổi hẹn, khi răng còn ẩm.
+2) Bệnh nhân tháo son môi đậm, che áo màu sặc sỡ.
+3) Dùng ít nhất hai nguồn sáng, trong đó có ánh sáng ban ngày.
+4) Nhìn nhanh 5–7 giây, nghỉ mắt giữa các lần.
+5) Chọn độ sáng trước, sau đó đến sắc màu và độ bão hòa.
+6) Chụp ảnh cây so màu đặt cạnh răng gửi labo.
+**Metamerism** là hiện tượng hai vật giống màu dưới nguồn sáng này nhưng khác màu dưới nguồn sáng khác.
+## Huỳnh quang và độ cản quang
+- **Huỳnh quang**: răng tự nhiên hấp thụ tia cực tím và phát ra ánh sáng xanh trắng. Vật liệu không có tính chất này sẽ trông tối dưới đèn cực tím.
+- **Độ cản quang**: giúp phân biệt vật liệu với sâu răng trên phim. Composite cần cản quang ít nhất bằng nhôm cùng độ dày. Ngà cản quang tương đương nhôm, men khoảng gấp đôi.
+!nn Chọn độ sáng trước. // Hai nguồn sáng để tránh metamerism. // So màu khi răng còn ẩm. // Composite phải cản quang ít nhất bằng nhôm.
+# Tính chất nhiệt
+|Vật liệu|Dẫn nhiệt (W/m·K)|Hệ số giãn nở nhiệt (ppm/K)|
+|Ngà răng|0,57|8,3|
+|Men răng|0,93|11,4|
+|Glass-ionomer|0,51–0,72|11,0|
+|Composite|1,09–1,37|14–50|
+|Amalgam|22,6|25|
+|Vàng nguyên chất|297|14,0|
+|Nhựa nền hàm|Khoảng 0,2|81|
+|Sáp inlay|–|400|
+- **Dẫn nhiệt cao** (kim loại): cần lớp nền cách nhiệt khi ngà còn mỏng. Ngược lại, với nền hàm, dẫn nhiệt tốt lại có lợi vì bệnh nhân cảm nhận được nhiệt độ thức ăn.
+- **Khuếch tán nhiệt** cho biết nhiệt độ thay đổi lan đi nhanh hay chậm. Khi ăn uống nóng lạnh trong thời gian ngắn, chỉ số này phản ánh thực tế tốt hơn độ dẫn nhiệt.
+- **Giãn nở nhiệt khác răng**: bờ phục hồi bị kéo đẩy lặp lại và dần hở. GIC gần men nhất.
+- **Sứ – kim loại**: kim loại co nhiều hơn sứ **một chút** khi nguội để sứ ở trạng thái **nén** nhẹ. Chênh lệch quá lớn thì sứ nứt.
+!nn Kim loại dẫn nhiệt cao, cần lớp nền khi ngà mỏng. // GIC giãn nở gần men nhất, sáp nhiều nhất. // Sứ phủ kim loại phải chịu nén nhẹ.
+# Tính chất điện hóa
+**Xỉn màu** là lớp màng mỏng trên bề mặt làm mất bóng. **Ăn mòn** là kim loại bị phá hủy do phản ứng với môi trường.
+Ăn mòn trong miệng là quá trình **điện hóa**: cần **anode**, **cathode** và chất điện phân (nước bọt). Anode là nơi kim loại mất electron và tan ra. Kim loại có điện thế thấp hơn, tức **kém quý hơn**, làm anode và bị ăn mòn. Nhiều sách tiếng Việt dịch anode là "cực dương"; trong pin, anode mang dấu âm.
+!fig 12-11 | Dòng galvanic giữa hai phục hồi kim loại khác nhau qua nước bọt và dịch mô. | 115
+|Dạng ăn mòn|Cơ chế|Phòng ngừa|
+|Hai kim loại khác nhau|Pin giữa hai phục hồi|Không đặt vàng đối diện amalgam|
+|Khác biệt nồng độ oxy|Đáy hố thiếu oxy thành anode, tạo **ăn mòn rỗ**|Đánh bóng, vệ sinh tốt|
+|Ăn mòn kẽ|Khe hở bờ phục hồi|Bờ khít|
+|Ăn mòn ứng suất|Vùng bị uốn, gõ quá mức|Không uốn chỉnh nhiều lần|
+!fig 12-12 | Hố nhỏ trên bề mặt kim loại thành pin ăn mòn: đáy hố là anode (dấu –) nên bị tan dần, rìa hố là cathode (dấu +). | 110
+**Thụ động hóa** là hiện tượng kim loại tự tạo màng oxit bền che chắn bên ngoài. Crom và titan có tính chất này. Ion clo phá màng oxit crom, vì vậy không ngâm hàm khung trong nước tẩy.
+**Sốc galvanic** là cơn đau nhói khi hai kim loại khác nhau chạm nhau. Triệu chứng thường tự giảm sau vài ngày. Nếu kéo dài, có thể phủ vecni cách điện tạm thời hoặc thay một trong hai phục hồi.
+!truyen Vàng và amalgam đặt đối diện nhau tạo thành pin. Amalgam kém quý hơn nên bị ăn mòn, còn bệnh nhân thấy đau nhói và có vị kim loại.
+!nn Kim loại kém quý hơn làm anode và bị ăn mòn. // Đáy hố ít oxy nên bị ăn mòn rỗ: phải đánh bóng. // Crom, titan tự tạo màng oxit bảo vệ.
+# Tính lưu biến
+**Tính lưu biến** mô tả cách vật liệu chảy và biến dạng. **Độ nhớt** là khả năng kháng lại sự chảy.
+- **Giả dẻo**: khuấy hoặc bơm càng nhanh thì càng loãng. Vật liệu lấy dấu lỏng chảy tốt khi bơm quanh cùi răng, nhưng không chảy khi đứng yên.
+- **Xúc biến** (thixotropy): loãng dần khi bị khuấy hoặc rung, để yên thì đặc lại. Ví dụ: thạch cao trên máy rung, gel fluor trong khay.
+- **Rão** (creep): biến dạng chậm và tăng dần dưới lực không đổi. Amalgam bị rão vì nhiệt độ miệng gần với nhiệt độ nóng chảy của một số pha trong khối.
+!nn Giả dẻo: bơm thì loãng, đứng yên thì đặc. // Rão: biến dạng tăng dần dưới lực không đổi, gặp ở amalgam và sáp.
+?? Hai vật liệu có cùng độ bền tối đa. Vật liệu thứ nhất kéo dài 20% trước khi gãy, vật liệu thứ hai chỉ 1%. Chọn vật liệu nào làm móc hàm khung?
+=> Chọn vật liệu thứ nhất, vì móc bị uốn nhiều lần khi tháo lắp và cần chỉnh lại khi lỏng. Vật liệu thứ hai giòn, có thể gãy khi chỉnh. Tuy nhiên cũng cần xem độ bền yield đủ cao để móc không giãn vĩnh viễn trong lúc sử dụng.
+?? Vì sao nhà sản xuất công bố độ bền trung bình 400 MPa nhưng bác sĩ không nên thiết kế phục hình chịu ứng suất gần 400 MPa?
+=> Trị trung bình nghĩa là khoảng một nửa số mẫu đã gãy ở mức đó. Mẫu thử lại được đánh bóng kỹ, không chịu mỏi và không ngâm nước lâu. Trong miệng, ứng suất làm việc phải thấp hơn nhiều.
+?? Một mão vàng và một miếng trám composite có cùng độ dày trên răng còn tủy sống. Răng nào dễ ê khi uống lạnh hơn và vì sao?
+=> Răng có mão vàng, vì vàng dẫn nhiệt cao hơn composite hàng trăm lần. Composite dẫn nhiệt gần với ngà nên bảo vệ tủy tốt hơn. Nếu răng trám composite ê kéo dài, cần nghĩ đến hở bờ hoặc dán kém thay vì dẫn nhiệt.

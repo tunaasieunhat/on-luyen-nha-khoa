@@ -1,0 +1,53 @@
+> Dấu là bản âm của răng và mô mềm. Mẫu đổ từ dấu là bản dương dùng để làm phục hình. Dấu sai bao nhiêu thì phục hình sai bấy nhiêu, vì vậy cần hiểu vật liệu thay đổi thế nào từ lúc trộn đến lúc đổ mẫu.
+# Yêu cầu của vật liệu lấy dấu
+- **Chảy tốt** khi đưa vào miệng để ghi chi tiết.
+- **Đông trong vài phút** ở nhiệt độ miệng.
+- **Hồi phục đàn hồi** khi gỡ qua vùng lẹm.
+- **Đủ bền rách** ở phần mỏng dưới nướu.
+- **Ổn định kích thước** cho đến khi đổ mẫu.
+- Tương hợp với mô và với thạch cao, dễ chịu cho bệnh nhân.
+@lay 12 1-1
+**Độ hồi phục đàn hồi** cho biết dấu trở lại hình cũ bao nhiêu sau khi bị kéo giãn. Silicone cộng hồi phục tốt nhất, trên 99%. Alginate khoảng 95–98%.
+Các vật liệu này có tính **nhớt đàn hồi**: bị kéo càng nhanh thì càng đàn hồi, kéo chậm thì biến dạng giữ lại nhiều hơn. Đây là lý do phải gỡ dấu **nhanh, dứt khoát**.
+!nn Gỡ nhanh thì ít biến dạng vĩnh viễn. // Silicone cộng hồi phục đàn hồi tốt nhất.
+@lay 12 2-2
+## Thành phần của bột alginate
+|Thành phần|Vai trò|
+|Kali hoặc natri alginate|Tan trong nước, tạo gel|
+|Calcium sulfate|Cung cấp ion canxi để tạo gel|
+|**Natri phosphate**|Giữ canxi lại lúc đầu, làm **chậm** đông|
+|Đất diatomit|Hạt độn, tăng độ cứng của gel; **không hít bụi**|
+|Kali titan fluoride|Giúp mặt thạch cao cứng|
+## Agar
+Agar là hydrocolloid **hoàn nguyên**: đun sôi thì lỏng, nguội còn khoảng 40°C thì thành gel. Phải có bể ổn nhiệt ba ngăn: đun lỏng khoảng 100°C, giữ khoảng 65°C, và hạ khoảng 45°C trước khi đưa vào miệng. Agar ghi chi tiết tốt và ưa nước, nhưng cần thiết bị nên nay ít dùng ở phòng khám. Trong labo, agar vẫn dùng để **sao mẫu**.
+@lay 12 3-3
+## Phản ứng đông của từng loại
+|Vật liệu|Phản ứng|Xúc tác|Sản phẩm phụ|
+|Polysulfide|Oxy hóa nhóm –SH|Chì dioxide (màu nâu, mùi khó chịu)|**Nước**|
+|Silicone trùng ngưng|Trùng ngưng|Hợp chất thiếc|**Cồn ethylic**|
+|**Silicone cộng**|Cộng|**Platin**|Không|
+|Polyether|Mở vòng cation|Sulfonate thơm|Không|
+Quy tắc chung: **có sản phẩm phụ bay hơi thì dấu co theo thời gian**.
+## Độ đặc và tính giả dẻo
+Elastomer có các độ đặc: rất loãng, **loãng**, vừa, **đặc**, **putty**. Loại loãng ghi chi tiết nhưng co nhiều hơn vì ít hạt độn. Loại đặc co ít và đẩy loại loãng vào rãnh nướu. Khi bơm qua đầu nhỏ, vật liệu loãng ra; khi nằm trên răng thì đặc lại nên không chảy. Đó là **tính giả dẻo**.
+!truyen Phản ứng trùng ngưng tạo ra cồn. Cồn bay hơi thì dấu co lại. Phản ứng cộng không có sản phẩm phụ nên silicone cộng ổn định nhất.
+@lay 12 4-5
+# Đổ mẫu từ dấu
+|Vật liệu|Khi nào đổ|Đổ lại lần hai|
+|Alginate|Trong 10–15 phút|Không nên|
+|Silicone trùng ngưng, polysulfide|Trong 30 phút|Không nên|
+|**Silicone cộng**|Theo hãng, thường chờ 30–60 phút; để được nhiều ngày|**Được, nhiều lần**|
+|Polyether|Trong vài ngày, giữ khô|Được, nhưng cứng nên dễ gãy răng mẫu|
+Silicone kỵ nước, thạch cao khó chảy lan nên dễ có bọt. Có thể xịt **chất hoạt diện** lên dấu trước khi đổ.
+!nn Có sản phẩm phụ thì phải đổ sớm. // Silicone cộng đổ được nhiều lần. // Xịt chất hoạt diện để bớt bọt.
+# Vật liệu không đàn hồi
+- **Compound** (hợp chất nhiệt dẻo): mềm khi ngâm nước khoảng 55–60°C, cứng ở nhiệt độ miệng. Dùng làm **vành khít**. Dẫn nhiệt kém nên phải làm mềm đều và chờ nguội hết mới gỡ.
+- **ZOE lấy dấu**: chảy tốt, ít ép niêm mạc, rất ổn định. Dùng lấy dấu sau cùng hàm mất răng không có vùng lẹm. Gây rát và dính môi khô.
+- **Thạch cao lấy dấu**: ép niêm mạc ít nhất, nhưng giòn; nay hầu như không dùng.
+@lay 12 6-6
+?? Hai dấu silicone cộng lấy cùng lúc. Một dấu gỡ bằng cách lắc nhẹ nhiều lần, một dấu gỡ dứt khoát. Dấu nào chính xác hơn?
+=> Dấu gỡ dứt khoát. Vật liệu nhớt đàn hồi bị giữ dưới lực càng lâu thì biến dạng vĩnh viễn càng nhiều. Lắc nhiều lần kéo dài thời gian chịu lực và kéo theo nhiều hướng. Lắc còn dễ làm rách phần mỏng ở rãnh nướu.
+?? Vì sao polyether được ưa dùng cho dấu implant nhưng dễ gây khó khăn ở bệnh nhân có răng lung lay và vùng lẹm sâu?
+=> Polyether cứng nên giữ chụp dấu chắc, không xoay khi vặn bản sao. Cũng vì cứng, vật liệu khó giãn qua vùng lẹm và tạo lực kéo lớn lên răng khi gỡ. Cần che bớt vùng lẹm bằng sáp hoặc chọn silicone cộng.
+?? Trợ thủ đổ mẫu ngay sau khi gỡ dấu silicone cộng, mặt mẫu đầy lỗ kim. Đổ lại lần hai sau một giờ thì đẹp. Giải thích.
+=> Lúc đầu dấu còn giải phóng khí hydro, khí chui vào thạch cao đang đông tạo lỗ kim. Sau một giờ, khí thoát gần hết. Silicone cộng ổn định nên lần đổ thứ hai vẫn đúng kích thước.

@@ -1,0 +1,87 @@
+> Kim loại nguyên chất thường quá mềm hoặc dễ bị ăn mòn. Vì vậy hầu hết phục hình dùng **hợp kim**. Bài này giải thích điều xảy ra bên trong khi hợp kim nguội đi và vì sao điều đó quyết định độ bền, độ dẻo và màu sắc.
+# Hợp kim là gì?
+**Hợp kim** là vật liệu có tính chất kim loại, gồm hai nguyên tố trở lên, trong đó ít nhất một nguyên tố là kim loại. Ví dụ: sắt thêm một ít carbon thành thép; thép thêm crom thành thép không gỉ.
+Các trường hợp gần với kim loại nguyên chất: vàng lá và titan thương mại nguyên chất. Titan thương mại vẫn chứa một ít oxy, sắt, carbon.
+|Tiêu chí|Hợp kim|Sứ|
+|Độ kháng gãy (MPa·m½)|25–60|0,75–12|
+|Khi quá tải|Biến dạng dẻo trước khi gãy|Gãy đột ngột|
+|Dẫn điện, dẫn nhiệt|Tốt|Kém|
+|Ăn mòn|Có thể|Gần như không|
+!nn Hợp kim: từ hai nguyên tố, ít nhất một kim loại. // Hợp kim kháng gãy cao hơn sứ rất nhiều.
+# Phân loại
+|Cách phân loại|Ví dụ|
+|Theo hàm lượng kim loại quý|Quý cao, bán quý, hợp kim thường|
+|Theo ứng dụng|Mão, cầu, sứ – kim loại, hàm khung, implant|
+|Theo nguyên tố chính|Nền vàng, palladium, coban, niken, titan|
+|Theo số pha|Một pha (dung dịch rắn), nhiều pha (eutectic, peritectic)|
+**Pha** là phần có cấu trúc và thành phần đồng nhất, có ranh giới rõ với phần khác.
+# Vai trò của từng nguyên tố
+|Nguyên tố|Vai trò chính|Lưu ý|
+|**Vàng (Au)**|Chống ăn mòn, dẻo, màu vàng|Nguyên chất quá mềm|
+|**Palladium (Pd)**|Tăng độ bền, tăng nhiệt độ nóng chảy, chống xỉn cho hợp kim có bạc|Làm hợp kim **trắng** đi|
+|**Platin (Pt)**|Tăng độ cứng, tăng nhiệt độ nóng chảy|Đắt|
+|**Bạc (Ag)**|Bù bớt màu đỏ của đồng, tăng giãn nở nhiệt|Dễ xỉn; có thể làm **sứ ngả xanh**|
+|**Đồng (Cu)**|Tăng độ bền, giúp gia cứng bằng nhiệt, làm đỏ|Oxit sẫm, tránh trong hợp kim vàng cao để phủ sứ|
+|**Kẽm (Zn)**|Bắt oxy khi đúc, giảm rỗ|Lượng nhỏ|
+|**Thiếc, indium, sắt**|Tạo **oxit giúp bám sứ**|Lượng nhỏ|
+|**Iridium, ruthenium**|Làm **mịn hạt**|Lượng rất nhỏ|
+|**Crom (Cr)**|Tạo màng oxit chống ăn mòn|Thành phần chính ở Co-Cr, Ni-Cr|
+|**Bery (Be)**|Giúp dễ đúc|**Độc**, bụi gây bệnh phổi; tránh dùng|
+!nn Vàng chống ăn mòn; palladium tăng bền, làm trắng; đồng tăng bền, làm đỏ. // Thiếc, indium, sắt tạo oxit bám sứ. // Iridium, ruthenium làm mịn hạt. // Bery độc.
+# Điều gì xảy ra khi kim loại nguội?
+## Kim loại nguyên chất
+Kim loại nguyên chất đông ở **một nhiệt độ duy nhất**. Trên đường cong nhiệt độ – thời gian, có đoạn nằm ngang. Trong đoạn này, nhiệt nóng chảy được trả ra nên nhiệt độ không giảm cho đến khi khối kim loại đông hết.
+!fig 13-2 | Đường nguội của kim loại nguyên chất: đoạn nằm ngang BC là lúc đang đông. | 110
+## Hình thành hạt
+1) Khi đủ lạnh, các cụm nguyên tử nhỏ xuất hiện. Cụm đủ lớn sẽ trở thành **nhân kết tinh**.
+2) Mỗi nhân lớn dần, thường có dạng **cành cây** (dendrite).
+3) Các tinh thể lớn lên đến khi chạm nhau. Mỗi tinh thể gọi là một **hạt**, ranh giới giữa chúng gọi là **biên hạt**.
+!fig 13-4 | Các giai đoạn hình thành hạt: từ nhân riêng lẻ đến khi các hạt chạm nhau. | 120
+**Vì sao hạt mịn thì hợp kim bền hơn?** Biến dạng dẻo xảy ra khi các lớp nguyên tử trượt đi. Biên hạt chặn sự trượt đó. Hạt càng nhỏ thì biên hạt càng nhiều và hợp kim càng khó biến dạng. Muốn hạt mịn: làm nguội nhanh hơn hoặc thêm iridium, ruthenium.
+## Hợp kim đông trong một khoảng nhiệt độ
+- **Nhiệt độ hóa lỏng** (liquidus): trên mức này, tất cả là lỏng.
+- **Nhiệt độ hóa rắn** (solidus): dưới mức này, tất cả là rắn.
+- Giữa hai mức, lỏng và rắn cùng tồn tại.
+Trong thực hành: phải đúc **trên** liquidus. Khi hàn hoặc nướng sứ, nhiệt độ phải **dưới** solidus của sườn, nếu không sườn sẽ biến dạng hoặc chảy.
+!vd Ví dụ lâm sàng: Sườn cầu vừa khít khi thử, nhưng sau khi nướng sứ thì hở bờ. // Nhiệt độ nướng sứ quá gần solidus của hợp kim. Sườn mềm đi và võng nhẹ dưới trọng lượng của chính nó. Hiện tượng này gọi là **rão ở nhiệt độ cao**. // Cần chọn hợp kim có solidus cao hơn nhiệt độ nướng sứ đủ xa.
+!nn Kim loại nguyên chất đông ở một nhiệt độ, hợp kim đông trong một khoảng. // Đúc trên liquidus; hàn, nướng sứ dưới solidus. // Hạt mịn thì bền hơn.
+# Dung dịch rắn
+Khi hai kim loại hòa tan hoàn toàn vào nhau ở trạng thái rắn, ta có **dung dịch rắn**, chỉ có một pha. Phần lớn hợp kim vàng nha khoa thuộc loại này.
+Có hai kiểu:
+- **Thay thế**: nguyên tử này chiếm chỗ của nguyên tử kia, ví dụ vàng – đồng.
+- **Xen kẽ**: nguyên tử nhỏ chen vào khe giữa các nguyên tử lớn, ví dụ carbon trong sắt.
+Muốn hòa tan tốt theo kiểu thay thế, hai nguyên tố cần: kích thước nguyên tử chênh dưới 15%, cùng kiểu mạng tinh thể, hóa trị tương tự và ít ái lực tạo hợp chất.
+**Vì sao dung dịch rắn bền hơn kim loại nguyên chất?** Nguyên tử khác kích thước làm mạng bị méo, các lớp nguyên tử khó trượt hơn. Vàng nguyên chất rất mềm, chỉ cần thêm một ít đồng là cứng lên rõ rệt.
+!fig 13-5 | A, dung dịch rắn ngẫu nhiên của vàng và đồng. B, cấu trúc trật tự AuCu₃. | 110
+## Tạo lõi và xử lý đồng nhất
+Khi hợp kim nguội nhanh, phần đông trước và phần đông sau có thành phần khác nhau. Hiện tượng này gọi là **tạo lõi** (coring). Hợp kim không đồng nhất **dễ bị ăn mòn** hơn, vì các vùng khác thành phần tạo thành pin nhỏ.
+**Xử lý nhiệt đồng nhất** là nung dưới solidus đủ lâu để nguyên tử khuếch tán và phân bố đều lại.
+!fig 13-6 | Sơ đồ pha hệ Pd–Ag: đường trên là liquidus, đường dưới là solidus. | 115
+**Cách đọc sơ đồ pha**: trục ngang là thành phần, trục đứng là nhiệt độ. Chọn thành phần hợp kim, đi thẳng từ trên xuống. Chạm đường trên là bắt đầu đông, chạm đường dưới là đông xong.
+!nn Dung dịch rắn: một pha, bền hơn kim loại nguyên chất. // Điều kiện hòa tan: kích thước chênh dưới 15%, cùng kiểu mạng. // Nguội nhanh dễ tạo lõi; xử lý nhiệt giúp đồng nhất.
+# Eutectic và peritectic
+|Tiêu chí|Eutectic|Peritectic|
+|Khi nguội|Lỏng → rắn α + rắn β|Lỏng + rắn β → rắn α|
+|Nhiệt độ đông|Một nhiệt độ, **thấp nhất** trong hệ|Phản ứng ở một nhiệt độ|
+|Đặc điểm|Cứng, giòn, dễ ăn mòn hơn dung dịch rắn|Dễ tạo lõi khi nguội nhanh|
+|Ví dụ|Ag–Cu (72% Ag, 28% Cu, 779°C)|Ag–Sn (nền của amalgam), Ag–Pt|
+|Ứng dụng|Vảy hàn; hạt trong amalgam nhiều đồng|Hạt hợp kim Ag₃Sn của amalgam|
+"Eutectic" nghĩa là dễ nóng chảy. Nhờ nhiệt độ nóng chảy thấp nhất hệ, hợp kim eutectic phù hợp làm **vảy hàn**: vảy chảy ra trong khi phục hình chưa bị ảnh hưởng.
+!truyen Trong hệ bạc – đồng, thành phần eutectic nóng chảy ở nhiệt độ thấp hơn cả bạc và đồng nguyên chất. Vì vậy hợp kim này thích hợp làm vảy hàn.
+!fig 13-7 | Sơ đồ pha hệ Ag–Cu với điểm eutectic E ở 28% Cu, 779°C. | 115
+# Gia cứng bằng nhiệt
+Hợp kim vàng có đủ đồng (**loại III và IV**) có thể mềm hoặc cứng tùy cách xử lý nhiệt:
+- **Làm mềm**: nung khoảng 700°C rồi nhúng nước ngay. Nguyên tử không kịp sắp xếp trật tự. Hợp kim mềm, dễ chỉnh và miết bờ.
+- **Gia cứng**: nguội chậm hoặc nung lại ở khoảng 200–450°C. Vàng và đồng sắp xếp trật tự, làm hợp kim cứng hơn nhưng giòn hơn.
+Loại I và II không gia cứng được bằng cách này vì có quá ít đồng.
+# Màu của hợp kim
+Trong hệ Au–Ag–Cu: nhiều vàng cho màu vàng, nhiều đồng cho màu đỏ, nhiều bạc cho màu trắng. Palladium làm hợp kim trắng nhanh dù lượng ít.
+!fig 13-8 | Màu của hợp kim Au–Ag–Cu theo thành phần. | 105
+**Màu không cho biết hợp kim có quý hay không.** Hợp kim nhiều palladium có màu trắng bạc giống Co-Cr, nhưng vẫn là hợp kim có kim loại quý. Cần đọc bảng thành phần của nhà sản xuất.
+!nn Loại III, IV gia cứng được nhờ đồng. // Nhúng nước nhanh: mềm. Nguội chậm: cứng. // Màu trắng không có nghĩa là hợp kim thường.
+?? Vì sao dùng bản ghi "1,8% bery theo trọng lượng" để kết luận lượng bery không đáng kể là sai?
+=> Bery là nguyên tử rất nhẹ. Tỷ lệ 1,8% khối lượng có thể tương ứng khoảng 11% số nguyên tử. Phản ứng hóa học và sinh học phụ thuộc số nguyên tử, vì vậy nguy cơ khi mài và đúc cao hơn con số 1,8% gợi ra.
+?? Labo báo hợp kim đã đúc lại nhiều lần từ phần thừa. Vì sao chất lượng giảm?
+=> Mỗi lần nung chảy, các nguyên tố dễ oxy hóa như kẽm, thiếc, indium mất bớt. Hợp kim mất khả năng tạo oxit bám sứ, dễ rỗ và lẫn tạp chất. Thường phải thêm ít nhất một nửa hợp kim mới hoặc theo hướng dẫn của hãng.
+?? Hai mão vàng loại III cùng lô. Một mão miết bờ rất dễ, mão kia cứng, khó miết. Có thể do đâu?
+=> Có thể do cách làm nguội khác nhau. Mão nhúng nước ngay sau khi đúc thì mềm. Mão để nguội chậm trong khuôn đã được gia cứng do vàng và đồng sắp xếp trật tự. Nung làm mềm rồi nhúng nước có thể đưa hợp kim trở lại trạng thái dễ miết.

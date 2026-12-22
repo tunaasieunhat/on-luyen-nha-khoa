@@ -1,0 +1,53 @@
+> Mục tiêu của điều trị tủy là làm sạch và bít kín hệ thống ống tủy. Dụng cụ chỉ chạm được một phần thành ống tủy. Phần còn lại phải nhờ **vật liệu**: dung dịch bơm rửa, thuốc băng và vật liệu trám bít.
+# Ba giai đoạn, ba nhóm vật liệu
+|Giai đoạn|Vật liệu|Nhiệm vụ|
+|**Làm sạch**|NaOCl, EDTA, chlorhexidine|Hòa tan mô, lấy lớp mùn, diệt khuẩn|
+|**Băng thuốc** giữa hai hẹn|Ca(OH)₂ là chính|Diệt khuẩn còn sót, ngăn tái nhiễm|
+|**Trám bít**|Gutta-percha và xi măng trám bít|Bít kín, không cho vi khuẩn và dịch đi qua|
+Dung dịch bơm rửa lý tưởng phải diệt khuẩn, hòa tan mô, lấy lớp mùn, không độc và rẻ. **Chưa dung dịch nào đạt hết**, nên phải phối hợp.
+@lay 14 1-1
+# NaOCl hoạt động như thế nào?
+NaOCl trong nước tạo **axit hypochlorous (HOCl)** và ion hypochlorite. Các chất này:
+- Oxy hóa enzyme của vi khuẩn.
+- Phản ứng với axit amin, làm protein bị thủy phân.
+- Biến chất béo thành xà phòng, giúp dung dịch lan tốt hơn.
+Trong khi phản ứng, **clo hoạt tính bị tiêu hao**. Vì vậy phải thay dung dịch liên tục.
+|Yếu tố|Ảnh hưởng|
+|**Nồng độ** cao|Hòa tan mô nhanh hơn, nhưng độc hơn khi quá chóp|
+|**Nhiệt độ** cao|Tăng hòa tan mô|
+|**Lượng và thời gian**|Thay dung dịch thường xuyên bù được cho nồng độ thấp|
+|**Kích hoạt** siêu âm|Đưa dung dịch vào ống tủy phụ và eo nối|
+!vd Ví dụ: Phòng khám chỉ có NaOCl 1%. Có điều trị tốt được không? // Có thể, nếu bơm nhiều, thay liên tục và kích hoạt. Thử nghiệm cho thấy NaOCl 1% làm ấm 45°C hòa tan mô tủy tương đương loại 5,25% ở 20°C. // Điều cần tránh là bơm ít, để lâu và nghĩ rằng dung dịch vẫn còn tác dụng.
+# Chlorhexidine và EDTA
+**Chlorhexidine (CHX)** mang điện tích dương, bám vào màng tế bào vi khuẩn mang điện tích âm và làm màng bị rò rỉ. CHX còn bám vào hydroxyapatite rồi phóng thích dần, nên tác dụng **kéo dài**. Hạn chế lớn nhất là **không hòa tan mô**, vì vậy không thay được NaOCl.
+**EDTA** giữ ion canxi theo kiểu **chelat hóa**, tức là "kẹp" ion kim loại trong cấu trúc của nó. Nhờ vậy EDTA lấy được phần khoáng của lớp mùn. Phản ứng tự giới hạn khi EDTA đã bắt đủ canxi. Tuy nhiên để quá lâu vẫn làm mòn ngà, nên chỉ dùng khoảng 1 phút.
+!nn NaOCl: clo hoạt tính bị tiêu hao, phải thay liên tục. // CHX: bám lâu, không hòa tan mô. // EDTA: chelat canxi, khoảng 1 phút.
+@lay 14 2-2
+## Cơ chế của Ca(OH)₂ trong ống tủy
+Ion OH⁻ làm pH rất cao, gây ba tổn thương cho vi khuẩn: hỏng màng tế bào, biến tính protein, tổn thương DNA. Ca(OH)₂ còn làm mất hoạt tính **nội độc tố (LPS)** của vi khuẩn chết. Ngà có khả năng đệm nên pH ở sâu trong ống ngà tăng chậm. Vì vậy phải **đặt đủ lâu và lấp đầy** ống tủy.
+## Thuốc băng khác
+|Thuốc|Đặc điểm|
+|**CHX 2% gel**|Dùng khi nghi vi khuẩn kháng Ca(OH)₂|
+|**Kháng sinh phối hợp** (TAP)|Dùng trong tái sinh tủy; minocycline làm **đổi màu răng**|
+|**Corticoid và kháng sinh** (Ledermix)|Giảm đau khi viêm cấp|
+|Phenol, formocresol, CMCP|Độc, bay hơi; **không còn khuyến cáo** cho răng vĩnh viễn|
+@lay 14 3-3
+## Gutta-percha: dạng α và β
+Côn GP ở nhiệt độ phòng ở dạng **β**, cứng vừa. Khi nung nóng, GP chuyển sang dạng **α**, dính và chảy được, rồi vô định hình khi nóng hơn nữa. Kỹ thuật **lèn nhiệt** dựa vào tính chất này. Khi nguội, GP **co lại**, vì vậy phải giữ lực ép trong lúc nguội.
+|Kỹ thuật|Cách làm|Ưu điểm|Hạn chế|
+|**Lèn ngang nguội**|Côn chính, thêm côn phụ|Kiểm soát chiều dài tốt|Còn khe giữa các côn|
+|**Lèn dọc nhiệt**|GP nóng ép từng đoạn|Lấp tốt chỗ không đều|Dễ quá chóp|
+|**Côn đơn với sealer calcium silicate**|Một côn khớp kích thước, nhiều sealer|Nhanh, ít lực|Phụ thuộc sealer|
+!truyen Gutta-percha không dính vào ngà. Xi măng trám bít lấp khe giữa côn và thành ống tủy, vì vậy hai vật liệu này luôn đi cùng nhau.
+## Yêu cầu của xi măng trám bít
+Grossman đưa ra các tiêu chí: dính, kín, cản quang, không co, không nhuộm màu, diệt khuẩn, đông chậm vừa đủ, không tan, tương hợp với mô và **tan được trong dung môi** để chữa lại khi cần. Chưa có loại nào đạt tất cả.
+@lay 14 4-4
+# Tái tạo sau điều trị tủy
+Răng sau đã điều trị tủy dễ gãy vì **mất mô răng**, nhất là mất gờ bên, chứ không phải vì ngà "khô đi" nhiều. Vì vậy răng cối đã mất gờ bên nên được **phủ múi** bằng onlay hoặc mão. Phục hồi thân răng kín cũng quan trọng như trám bít: vi khuẩn từ miệng có thể đi xuống nếu miếng trám tạm hở lâu.
+!nn Răng sau tủy yếu do mất mô răng. // Răng cối mất gờ bên: phủ múi. // Phục hồi thân răng kín và sớm.
+?? Bác sĩ bơm EDTA trước rồi bơm NaOCl một ít, không bơm lại nhiều. Vì sao tác dụng hòa tan mô kém?
+=> EDTA còn trong ống tủy phản ứng với clo tự do và làm NaOCl mất hoạt tính. Lượng NaOCl ít bị tiêu hao hết. Muốn rửa lần cuối bằng NaOCl thì phải bơm lượng đủ lớn để đẩy hết EDTA và thay dung dịch nhiều lần.
+?? Phim sau điều trị thấy trám bít đẹp, cách chóp 1 mm, nhưng miếng trám tạm bị vỡ và bệnh nhân bốn tháng sau mới quay lại. Nguy cơ là gì?
+=> Vi khuẩn và nội độc tố đi dọc theo khe giữa sealer và ngà, tái nhiễm ống tủy từ phía thân răng. Phim đẹp không chứng minh ống tủy còn sạch. Cần đánh giá lại và cân nhắc điều trị tủy lại trước khi làm phục hình vĩnh viễn.
+?? Vì sao sealer calcium silicate hợp với kỹ thuật côn đơn hơn sealer ZOE?
+=> Kỹ thuật côn đơn để lại lớp sealer dày. ZOE co và tan dần nên lớp dày sẽ tạo khe. Calcium silicate đông nhờ ẩm, gần như không co, ít tan và bám với ngà, nên chịu được lớp dày hơn. Nhược điểm là khó lấy ra khi phải chữa lại.

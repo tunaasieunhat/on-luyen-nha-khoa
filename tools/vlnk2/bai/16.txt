@@ -1,0 +1,67 @@
+> Bài 13 đã giải thích cấu trúc bên trong hợp kim. Bài này dùng kiến thức đó để trả lời câu hỏi thực tế: mão, cầu, sườn sứ và hàm khung nên làm bằng hợp kim nào, và labo làm ra chúng bằng cách nào.
+@lay 9 1-1
+Tiêu chuẩn ISO 22674 xếp loại theo **độ bền yield** và **độ kéo dài** thay vì theo thành phần, nên áp dụng được cho mọi hợp kim:
+|Loại ISO|Độ bền yield tối thiểu (MPa)|Độ kéo dài tối thiểu (%)|Ứng dụng|
+|1|80|18|Inlay chịu lực ít|
+|2|180|10|Inlay, onlay|
+|3|270|5|Mão, cầu ngắn|
+|4|360|2–3|Cầu dài, hàm khung|
+|5|500|2|Phần mỏng chịu lực cao, móc|
+@lay 9 2-2
+# Yêu cầu chung của hợp kim đúc
+1) **Tương hợp sinh học**: ít phóng thích ion, không chứa chất độc như bery.
+2) **Chống ăn mòn**: nhờ kim loại quý hoặc nhờ màng oxit crom, titan.
+3) **Dễ đúc**: chảy vào mọi chi tiết khuôn, ít rỗ.
+4) **Co khi nguội bù được** bằng giãn nở của khuôn.
+5) **Dễ mài, đánh bóng, hàn**.
+6) Nếu phủ sứ: thêm ba điều kiện về oxit, nhiệt độ và giãn nở.
+# Hợp kim quý và bán quý
+|Hợp kim|Thành phần chính|Đặc điểm|Dùng cho|
+|**Au-Ag-Cu**|Vàng 60–80%|Màu vàng, dễ miết bờ, gia cứng được|Mão kim loại, onlay|
+|**Au-Pt-Pd**|Vàng trên 80%|Màu vàng nhạt, bám sứ tốt; dễ võng khi nướng sứ|Mão sứ – kim loại đơn lẻ|
+|**Au-Pd**|Vàng khoảng 50%, palladium khoảng 40%|Trắng, bền hơn, ít võng|Mão, cầu sứ – kim loại|
+|**Pd-Ag**|Palladium 50–60%, bạc 30–40%|Rẻ hơn; bạc có thể làm **sứ ngả xanh**|Mão, cầu sứ – kim loại|
+|**Ag-Pd**|Bạc khoảng 70%, palladium 25%|Rẻ, dễ xỉn hơn|Mão kim loại|
+**Vì sao sứ bị ngả xanh?** Khi nướng, hơi bạc khuếch tán vào sứ và tạo hạt bạc nhỏ làm đổi màu. Cách phòng: dùng sứ có thành phần chống ngả màu, làm sạch lò nướng, hoặc chọn hợp kim không có bạc.
+# Hợp kim thường
+|Tiêu chí|Ni-Cr|Co-Cr|Titan (nguyên chất)|Vàng loại IV|
+|Khối lượng riêng (g/cm³)|Khoảng 8|Khoảng 8|**4,5**|Khoảng 15|
+|Mô đun đàn hồi (GPa)|Khoảng 200|**Khoảng 220**|Khoảng 105|Khoảng 90–100|
+|Chống ăn mòn nhờ|Cr₂O₃|Cr₂O₃|**TiO₂**|Kim loại quý|
+|Nhiệt độ nóng chảy|1.200–1.400°C|1.300–1.450°C|**1.668°C**|900–950°C|
+|Dị ứng|**Niken**|Coban, crom (ít)|Hiếm|Hiếm|
+Vai trò của các nguyên tố thêm vào Co-Cr và Ni-Cr:
+- **Crom**: tạo màng oxit chống ăn mòn. Dưới khoảng 16–20% thì bảo vệ kém, trên 30% thì khó đúc và giòn.
+- **Molypden**: tăng độ bền, chống ăn mòn rỗ.
+- **Carbon**: tăng độ cứng nhưng nhiều quá thì giòn. Chênh lệch 0,1% cũng ảnh hưởng rõ.
+- **Silic, mangan**: giúp kim loại lỏng chảy tốt hơn.
+## Titan
+Titan nguyên chất thương mại có **bốn loại** theo lượng oxy và sắt. Loại 1 mềm nhất, loại 4 bền nhất. Hợp kim **Ti-6Al-4V** bền hơn titan nguyên chất, dùng cho implant và khớp nối.
+**Vì sao titan khó đúc?** Ở nhiệt độ cao, titan phản ứng mạnh với oxy, nitơ và cả bột khuôn. Bề mặt tạo một **lớp vỏ α** cứng, giòn, dễ nứt và làm sứ bong. Vì vậy phải đúc trong khí argon hoặc chân không. Hiện nay thường **phay CAD/CAM** để tránh vấn đề này.
+!nn Hợp kim quý: dễ làm, đắt. Hợp kim thường: cứng, nhẹ, rẻ, khó làm. // Bạc trong Pd-Ag có thể làm sứ ngả xanh. // Titan nhẹ, tương hợp tốt nhưng khó đúc. // Crom chống ăn mòn; molypden tăng bền.
+@lay 9 4-4
+!truyen Lớp oxit mỏng nối kim loại với sứ. Không có oxit thì sứ không bám. Oxit quá dày thì gãy ngay trong lớp oxit.
+# Hợp kim cho hàm khung
+Mỗi phần của hàm khung cần tính chất khác nhau:
+|Phần|Cần|Vì sao|
+|**Thanh nối chính**|Cứng, mô đun cao|Phân tán lực sang hai bên cung hàm|
+|**Tựa mặt nhai**|Đủ dày, bền|Truyền lực xuống răng trụ|
+|**Móc**|Đủ dẻo, chống mỏi|Uốn qua vùng lẹm mỗi lần tháo lắp|
+|**Lưới yên**|Mỏng, có lỗ|Giữ nhựa nền|
+Co-Cr rất tốt cho ba phần đầu cần độ cứng, nhưng móc Co-Cr **kém dẻo**. Có ba cách giải quyết: đặt đầu móc ở vùng lẹm nông 0,25 mm; làm móc dài và thuôn dần; hoặc dùng **móc dây uốn** hàn vào khung khi cần vùng lẹm 0,5 mm.
+!vd Ca lâm sàng: Bệnh nhân mang hàm khung Co-Cr hai năm, tự bẻ móc nhiều lần vì hàm lỏng, nay móc gãy. // Mỗi lần bẻ làm hợp kim biến cứng tại một điểm và giòn hơn. Co-Cr chỉ kéo dài được vài phần trăm trước khi gãy. // Xử trí: hàn móc dây hoặc làm móc mới; dặn bệnh nhân không tự chỉnh; kiểm tra lại độ lưu giữ và sự ổn định của hàm.
+!nn Thanh nối cần cứng, móc cần dẻo. // Móc đúc Co-Cr: lẹm 0,25 mm. Móc dây uốn: 0,5 mm. // Không uốn chỉnh móc nhiều lần.
+# Công nghệ chế tác
+|Công nghệ|Cách làm|Ưu điểm|Hạn chế|
+|**Đúc thay thế sáp**|Mẫu sáp → khuôn → nung → đúc|Quen thuộc, làm được mọi hợp kim|Nhiều bước, dễ rỗ, co ngót|
+|**Phay CAD/CAM**|Cắt từ khối đặc|Đồng nhất, không rỗ|Hao vật liệu, mòn mũi, giới hạn hình dạng|
+|**Nung chảy laser chọn lọc** (SLM)|Laser nung chảy từng lớp bột kim loại|Ít hao, làm được hình phức tạp|Ứng suất dư, cần xử lý nhiệt, bề mặt nhám|
+|**Hàn**|Nối các phần|Sửa khung, nối cầu|Mối hàn là điểm yếu, dễ ăn mòn|
+Khi đúc: hợp kim quý dùng khuôn **thạch cao** (nung đến khoảng 700°C). Hợp kim nóng chảy cao dùng khuôn **phosphate**, vì khuôn thạch cao bị phân hủy ở nhiệt độ cao, sinh khí lưu huỳnh làm hợp kim giòn và rỗ.
+@lay 9 5-5
+?? Labo thay hợp kim Au-Pd bằng Au-Pt-Pd cho cầu bốn đơn vị sứ – kim loại mà không báo. Nguy cơ là gì?
+=> Au-Pt-Pd mềm hơn và dễ rão ở nhiệt độ nướng sứ. Cầu dài có thể võng nhẹ khi nướng, gây hở bờ và làm sứ nứt khi chịu lực. Loại này hợp với mão đơn lẻ hoặc cầu ngắn hơn. Bác sĩ nên ghi rõ loại hợp kim trên phiếu labo.
+?? Vì sao cùng một thiết kế thanh nối, bằng titan phải làm dày hơn Co-Cr?
+=> Độ cứng của thanh phụ thuộc mô đun và lũy thừa ba của độ dày. Mô đun titan chỉ khoảng một nửa Co-Cr, nên muốn cứng tương đương phải tăng độ dày khoảng 26% (vì 1,26³ ≈ 2). Titan nhẹ nên tăng dày không làm hàm nặng hơn.
+?? Mão sứ Ni-Cr bị bong cả mảng, mặt gãy trên kim loại phủ lớp xanh sậm. Phân tích và cách phòng.
+=> Lớp sậm là oxit dày. Ni-Cr oxy hóa nhanh khi nung, lớp oxit dày giòn và gãy ngay trong lớp đó. Phòng bằng cách nung oxy hóa đúng thời gian, thổi cát bớt oxit theo hướng dẫn, dùng chất nối phù hợp và tránh nướng nhiều lần.

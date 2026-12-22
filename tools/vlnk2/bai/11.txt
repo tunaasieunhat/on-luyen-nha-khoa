@@ -1,0 +1,74 @@
+> Sau khi mất xương quanh răng hoặc quanh implant, cơ thể thường lấp chỗ trống bằng mô mềm thay vì xương. Vật liệu tái sinh giúp thay đổi kết quả đó. Bài này giải thích vì sao cần màng, vật liệu ghép làm gì, và khi nào cần cả hai.
+# Sửa chữa và tái sinh khác nhau thế nào?
+|Tiêu chí|Sửa chữa|Tái sinh|
+|Kết quả|Vết thương lành, nhưng cấu trúc khác ban đầu|Mô mới giống cấu trúc và chức năng ban đầu|
+|Ví dụ ở nha chu|**Biểu mô bám dính dài** dọc chân răng|Xê măng, dây chằng nha chu và xương mới|
+**Vì sao điều trị nha chu thông thường ít tạo ra tái sinh?** Sau khi làm sạch chân răng, bốn loại tế bào cùng di chuyển vào vết thương với tốc độ khác nhau.
+|Tế bào đến bề mặt chân răng trước|Kết quả|
+|**Biểu mô** (nhanh nhất)|Biểu mô bám dính dài|
+|Mô liên kết nướu|Bám sợi không đúng hướng, có thể tiêu chân răng|
+|Xương|Cứng khớp, tiêu chân răng|
+|**Tế bào dây chằng nha chu** (chậm)|**Tái sinh thật sự**|
+Đây là nguyên lý do Melcher nêu năm 1976. Từ đó có ý tưởng dùng **màng** để chặn hai loại tế bào nhanh, dành thời gian cho tế bào chậm.
+!nn Sửa chữa: lành nhưng khác cấu trúc. Tái sinh: có xê măng, dây chằng, xương mới. // Biểu mô đến nhanh nhất. // Chỉ tế bào dây chằng nha chu tạo được bám dính mới.
+# Tái sinh có hướng dẫn
+- **GTR** (tái sinh mô có hướng dẫn): quanh răng, nhằm tạo lại xê măng, dây chằng và xương.
+- **GBR** (tái sinh xương có hướng dẫn): cho sống hàm và implant, chỉ cần tạo xương.
+!fig 11-3 | Màng chặn biểu mô và mô liên kết, giữ khoảng cho xương và dây chằng phát triển. | 125
+Bốn điều kiện để GBR thành công, thường gọi là nguyên tắc **PASS**:
+1) **Đóng kín vết thương** không căng (Primary closure).
+2) **Nuôi dưỡng tốt**: khoan nhỏ vỏ xương để máu chảy vào (Angiogenesis).
+3) **Giữ khoảng** (Space maintenance).
+4) **Ổn định** cục máu và vật liệu ghép (Stability).
+# Màng ngăn
+Màng tốt cần: tương hợp sinh học, chặn được tế bào, giữ được khoảng, gắn được với mô, dễ thao tác.
+|Loại màng|Thời gian|Ưu điểm|Hạn chế|
+|**ePTFE** (xốp)|Không tiêu|Nhiều nghiên cứu lâu dài|Lộ thì dễ nhiễm khuẩn; phải tháo|
+|**dPTFE** (đặc)|Không tiêu|Lỗ rất nhỏ, vi khuẩn khó qua; có thể để lộ có kiểm soát|Phải tháo|
+|**PTFE gia cố titan**|Không tiêu|Giữ khoảng tốt, tăng được chiều cao|Kỹ thuật khó|
+|**Lưới titan**|Không tiêu|Rất cứng|Lỗ to, không chặn được mô mềm; hay lộ|
+|**Collagen**|Tiêu sau vài tuần đến vài tháng|Dễ dùng, cầm máu, không cần tháo|Mềm, không tự giữ khoảng|
+|**PLA, PGA**|Tiêu bằng thủy phân|Ổn định, không nguồn gốc động vật|Sản phẩm tiêu có tính axit, có thể gây viêm nhẹ|
+**Collagen liên kết chéo** tiêu chậm hơn collagen thường, giữ được chức năng chặn lâu hơn. Đổi lại, mạch máu mọc qua chậm hơn và khi lộ thì lâu lành hơn.
+!nn GTR: quanh răng. GBR: sống hàm, implant. // Collagen: dễ dùng, không giữ khoảng. // PTFE gia cố titan: khuyết lớn cần chiều cao. // Lưới titan không chặn được tế bào.
+# Vật liệu ghép xương
+## Ba tính chất
+|Tính chất|Cần có|Ý nghĩa|
+|**Sinh xương**|Tế bào sống|Tự tạo xương ngay|
+|**Kích tạo xương**|Tín hiệu, ví dụ BMP|Gọi tế bào gốc và biến thành nguyên bào xương|
+|**Dẫn tạo xương**|Khung xốp|Mạch máu và tế bào mọc vào theo khung|
+**Lỗ xốp** trong hạt ghép phải đủ lớn, khoảng 100–300 micromet, để mạch máu mọc vào. Hạt quá nhỏ bị tiêu nhanh. Hạt quá to để lại khoảng trống lớn.
+## Bốn nguồn vật liệu
+|Nguồn|Ví dụ|Tiêu|Điểm mạnh|Điểm yếu|
+|**Tự thân**|Cằm, cành lên xương hàm dưới, mào chậu|Nhanh|Có đủ ba tính chất|Thêm vùng mổ, lượng ít|
+|**Đồng loại**|FDBA, DFDBA|Vài tháng đến một năm|Không cần vùng mổ thứ hai|Lo ngại lây bệnh, dù rất hiếm|
+|**Dị loại**|Xương bò khử protein|**Rất chậm**, còn sau nhiều năm|Giữ thể tích|Chỉ dẫn tạo xương|
+|**Tổng hợp**|HA, β-TCP, thủy tinh sinh học|HA rất chậm, β-TCP 6–24 tháng|Không lo lây bệnh|Chỉ dẫn tạo xương|
+**DFDBA** đã khử khoáng nên lộ protein BMP, có thể kích tạo xương nhưng thay đổi theo từng lô. **FDBA** còn khoáng nên giữ khoảng tốt hơn.
+!vd Ca lâm sàng: Cần nâng xoang hàm để đặt implant răng 26. Bác sĩ trộn xương tự thân lấy từ cành lên với xương bò. // Xương tự thân cung cấp tế bào và tín hiệu nên tạo xương nhanh, nhưng tiêu mất thể tích. // Xương bò tiêu chậm nên giữ chiều cao vùng nâng. // Hai vật liệu bù nhược điểm cho nhau.
+!truyen Vật liệu ghép giữ khoảng và làm khung. Màng chặn mô mềm. Tế bào tạo xương mới là thành phần thật sự tạo ra xương.
+!nn Tự thân: đủ ba tính chất, tiêu nhanh. // Dị loại: giữ thể tích lâu. // DFDBA lộ BMP, FDBA giữ khoảng tốt hơn. // Lỗ xốp cần trên 100 micromet cho mạch máu.
+# Yếu tố hỗ trợ sinh học
+|Vật liệu|Nguồn|Tác dụng|Dùng khi|
+|**EMD** (dẫn xuất khuôn men)|Mầm răng lợn, chủ yếu amelogenin|Kích thích tạo xê măng và dây chằng|Khuyết hổng xương hai hoặc ba vách, phủ chân răng|
+|**PRF** (fibrin giàu tiểu cầu)|Máu bệnh nhân, quay ly tâm, không thêm chất chống đông|Phóng thích yếu tố tăng trưởng trong khoảng 1–2 tuần|Ổ răng sau nhổ, trộn với vật liệu ghép|
+|**rhBMP-2**|Tái tổ hợp|Kích tạo xương mạnh|Nâng xoang, sống hàm; có thể sưng nhiều, đắt|
+|**rhPDGF**|Tái tổ hợp|Gọi tế bào, tăng mạch máu|Khuyết hổng nha chu|
+PRF giúp mô mềm lành tốt hơn và giảm khó chịu. Bằng chứng về tăng xương khi dùng **một mình** còn hạn chế.
+# Chọn vật liệu theo khuyết hổng
+|Khuyết hổng|Lựa chọn thường dùng|
+|Trong xương, hẹp, **ba vách**|EMD hoặc màng collagen; vách xương tự giữ khoảng|
+|Trong xương, rộng, một đến hai vách|Vật liệu ghép và màng collagen, có thể thêm EMD|
+|Vùng chẽ độ II|Vật liệu ghép và màng|
+|Vùng chẽ độ III|Tái sinh khó dự đoán, cân nhắc phương án khác|
+|Lộ ren implant, còn vách|Xương dị loại và màng collagen|
+|Thiếu chiều cao sống hàm|PTFE gia cố titan hoặc lưới titan, ghép có tự thân|
+**Số vách xương còn lại** càng nhiều thì tiên lượng càng tốt, vì có nhiều nguồn tế bào và cục máu được giữ ổn định.
+Yếu tố làm giảm thành công: hút thuốc, kiểm soát mảng bám kém, đái tháo đường chưa ổn định, vết mổ đóng căng.
+!nn Càng nhiều vách, tiên lượng càng tốt. // Khuyết ba vách hẹp: có thể không cần ghép. // Hút thuốc và mảng bám làm giảm kết quả.
+?? Vì sao chỉ đặt vật liệu ghép mà không có màng thì đôi khi thu được khối hạt ghép nằm trong mô sợi?
+=> Mô liên kết nướu tăng sinh nhanh, len vào giữa các hạt trước khi xương kịp mọc. Hạt chỉ dẫn tạo xương nên không tự tạo xương. Màng chặn mô mềm trong vài tuần đầu, giúp xương mọc từ thành khuyết hổng vào khung.
+?? Màng collagen bị lộ sau 10 ngày nhưng không có mủ. Khác gì với màng ePTFE bị lộ?
+=> Collagen lộ thường tiêu nhanh hơn, mô mềm vẫn có thể mọc phủ kín nếu giữ vệ sinh bằng chlorhexidine, tuy thể tích xương có thể giảm. ePTFE xốp để vi khuẩn đi vào cấu trúc màng, dễ nhiễm khuẩn và thường phải lấy ra sớm.
+?? Khuyết hổng ba vách, sâu 5 mm, hẹp, ở mặt xa răng 35. Một bác sĩ đề nghị ghép xương tự thân lấy từ cằm. Bạn nghĩ sao?
+=> Có thể quá mức cần thiết. Khuyết ba vách hẹp giữ được cục máu và có nhiều nguồn tế bào. EMD hoặc màng collagen thường cho kết quả tốt mà không thêm vùng mổ. Trước hết phải kiểm soát mảng bám và tình trạng hút thuốc.

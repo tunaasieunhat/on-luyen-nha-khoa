@@ -1,0 +1,53 @@
+> Phần lớn nền hàm giả làm bằng **PMMA**. Bài này theo từng bước ở labo: trộn, ép, nấu, làm nguội. Mỗi bước sai để lại một dấu vết trên hàm giả mà bác sĩ có thể đọc được.
+@lay 11 1-1
+## Năm giai đoạn của hỗn hợp
+|Giai đoạn|Bạn thấy|Điều đang xảy ra|
+|**Cát**|Rời rạc như cát ướt|Monome chưa vào hạt|
+|**Sợi**|Dính, kéo thành sợi|Monome hòa tan bề mặt hạt|
+|**Dẻo**|Hết dính tay, mềm|**Thời điểm ép**|
+|**Cao su**|Kéo ra thì co lại|Monome đã thấm sâu và bay bớt|
+|**Cứng**|Không tạo hình được|Bỏ|
+Ép quá sớm thì hỗn hợp chảy hết ra ngoài và dễ rỗ. Ép quá muộn thì không ghi được chi tiết, răng giả bị xô lệch và khớp cắn cao lên. Muốn kéo dài giai đoạn dẻo thì giữ hỗn hợp lạnh, nhưng phải để về nhiệt độ phòng mới mở hộp để tránh đọng nước.
+@lay 11 2-2
+!truyen Nhựa tự cứng tiện cho sửa và đệm hàm nhưng còn nhiều monome dư hơn. Nhựa nấu mất thời gian hơn và là lựa chọn cho nền hàm chính thức.
+# Quy trình ép và nấu
+1) Lên răng, tạo hình nền sáp, thử trên miệng.
+2) **Vô khuôn** bằng thạch cao trong hộp kim loại.
+3) Ngâm nước nóng khoảng 4–5 phút, tách khuôn, dội sạch sáp.
+4) Bôi **chất cách ly alginate** lên thạch cao, không để dính lên cổ răng giả.
+5) Trộn bột – lỏng, chờ giai đoạn dẻo, ép thử, cắt phần dư, ép lần cuối.
+6) **Nấu** theo chu trình, làm nguội chậm.
+7) Gỡ khuôn, lên giá khớp lại để chỉnh khớp, đánh bóng, ngâm nước.
+**Vì sao phải cách ly thạch cao với nhựa?** Nếu không có màng ngăn, monome thấm vào thạch cao làm nhựa dính chặt, còn nước từ thạch cao đi vào nhựa làm nền đục và rạn.
+@lay 11 3-3
+# Sự thay đổi kích thước
+Nền hàm co ở hai thời điểm:
+- **Co do trùng hợp**: khoảng 7% thể tích khi trộn 3 : 1. Do co đều nên độ khít ít bị ảnh hưởng hơn con số gợi ý. Co theo chiều dài trên thực tế thường dưới 1%.
+- **Co do nguội**: từ khoảng 105°C (nhiệt độ hóa thủy tinh) xuống nhiệt độ phòng, nhựa cứng dần và co theo. Đây là nguồn gây ứng suất dư chính.
+Vùng dễ hở nhất là **bờ sau hàm trên**, giữa khẩu cái, vì nền co kéo lên khỏi mẫu. Labo thường khắc đường hậu hàm trên mẫu để bù.
+Sau đó hàm hút nước và nở nhẹ, bù một phần độ co. Vì vậy hàm mới nên được **ngâm nước** trước khi giao.
+@lay 11 4-4
+# Răng giả
+|Tiêu chí|Răng nhựa|Răng sứ|
+|Bám vào nền|**Hóa học**, tốt|Cơ học (chốt, lỗ)|
+|Chống mòn|Kém hơn; loại composite khá hơn|Rất tốt|
+|Mài chỉnh|Dễ|Khó, dễ mẻ|
+|Tiếng khi nhai|Êm|Có tiếng lách cách|
+|Răng đối diện|Ít mòn|**Mòn men răng thật**|
+|Dùng khi|Đa số trường hợp|Hiếm dùng hiện nay|
+**Răng nhựa bong khỏi nền** thường do sáp hoặc chất cách ly còn trên cổ răng. Phòng bằng cách dội sạch sáp, mài nhám cổ răng và bôi monome trước khi ép.
+!nn Bong răng giả: còn sáp hoặc chất cách ly. // Răng đối diện là răng thật: chọn răng nhựa. // Co do nguội gây hở ở bờ sau hàm trên.
+@lay 11 5-5
+# Vật liệu phục hình hàm mặt
+Dùng để làm tai, mũi, hốc mắt giả sau chấn thương hoặc phẫu thuật ung thư.
+|Vật liệu|Ưu điểm|Hạn chế|
+|**Silicone**|Mềm, giống da, dùng phổ biến nhất|Bờ dễ rách, phai màu sau 1–2 năm|
+|**PMMA**|Bền, dễ sửa, dễ dán|Cứng, không cử động theo mô|
+|**Polyurethane**|Mềm, bờ mỏng tốt|Khó chế tác, dễ hỏng do ẩm|
+Phục hình hàm mặt giữ bằng keo dán da, kính đeo, hoặc **implant**. Phải dặn bệnh nhân làm sạch hàng ngày, tránh nắng gắt và khói thuốc vì làm phai màu.
+?? Hàm mới khít tốt trên mẫu, nhưng trong miệng hở ở bờ sau hàm trên. Kể hai nguyên nhân liên quan đến vật liệu.
+=> Nền nhựa co khi trùng hợp và khi nguội, kéo phần giữa khẩu cái lên khỏi mô. Mở khuôn khi còn nóng làm biến dạng tăng thêm. Ngoài ra có thể do dấu alginate co trước khi đổ mẫu. Cách bù thường dùng là tạo đường hậu hàm trên mẫu và làm nguội chậm.
+?? Hàm giả ngâm nước nóng già để "diệt khuẩn" rồi bị kênh. Vì sao?
+=> Nhiệt độ gần nhiệt độ hóa thủy tinh làm các chuỗi nhựa di chuyển được. Ứng suất dư từ lúc chế tác được giải phóng và nền cong vênh. Chỉ nên ngâm nước ở nhiệt độ phòng hoặc ấm nhẹ và dùng viên làm sạch phù hợp.
+?? Vì sao nền hàm phay CAD/CAM thường khít hơn nền ép và nấu?
+=> Khối nhựa được trùng hợp trước ở áp suất và nhiệt độ cao, nên phần co đã xảy ra trước khi phay. Khi phay, chỉ còn sai số của máy và dữ liệu quét. Lượng monome dư và rỗ cũng thấp hơn.

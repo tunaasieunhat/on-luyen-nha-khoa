@@ -1,0 +1,77 @@
+> Chỉ khâu giữ hai mép vết thương sát nhau cho đến khi mô tự giữ được. Chọn sai chỉ có thể làm vết thương bung sớm hoặc nhiễm khuẩn. Bài này giúp bạn chọn đúng kim và chỉ cho phẫu thuật trong miệng.
+# Kim khâu
+## Cấu tạo
+Kim gồm ba phần: **đuôi** (nơi nối với chỉ), **thân** (nơi kẹp kim) và **mũi**.
+- **Kim liền chỉ**: chỉ được gắn sẵn vào đuôi kim, dùng một lần. Đuôi không to hơn thân nên ít làm rách mô. Đây là loại dùng phổ biến hiện nay.
+- **Kim xỏ chỉ**: dùng lại được, nhưng đuôi to và sợi chỉ gập đôi nên gây sang chấn nhiều hơn. Kim còn cùn và dễ gãy sau nhiều lần tiệt khuẩn.
+!fig 9-2 | Trái: các phần của kim khâu. Phải: thiết diện thân kim. | 125
+## Độ cong và thiết diện
+|Độ cong|Phù hợp|
+|**3/8 vòng tròn**|Đa số vị trí trong miệng, khâu từ mặt ngoài sang mặt trong qua kẽ răng|
+|**1/2 vòng tròn**|Vùng hẹp, sâu như phía sau răng khôn|
+Thiết diện thân kim quyết định kim tách mô hay cắt mô khi đi qua:
+|Thiết diện|Đặc điểm|Dùng cho|
+|**Tròn**|Tách mô, không cắt|Mô mềm dễ xuyên: cơ, mỡ|
+|**Tam giác**|Cạnh cắt ở phía **lõm**|Dễ làm rách mô về phía mép vết thương|
+|**Tam giác ngược**|Cạnh cắt ở phía **lồi**|**Nướu, niêm mạc** và da; ít xé mô|
+**Vì sao tam giác ngược ít xé mô?** Khi thắt chỉ, sợi chỉ kéo về phía mép vết thương, tức phía lõm của đường kim. Kim tam giác thường để lại đường cắt đúng phía đó nên chỉ dễ xé mô ra. Kim tam giác ngược để lại mặt phẳng ở phía lõm nên mô chắc hơn.
+## Cách cầm kim
+Kẹp kim ở khoảng **1/3 đến 1/2 tính từ đuôi**. Kẹp sát đuôi thì kim dễ gãy. Kẹp sát mũi thì làm cùn mũi. Đưa mũi kim **vuông góc** với mô và xoay cổ tay theo độ cong của kim.
+!nn Kim liền chỉ ít sang chấn. // Trong miệng: 3/8 vòng, tam giác ngược. // Kẹp kim 1/3 đến 1/2 từ đuôi, xoay theo độ cong.
+# Phân loại chỉ khâu
+Khi gặp một loại chỉ, hãy hỏi ba câu: **có tiêu không, đơn sợi hay đa sợi, tự nhiên hay tổng hợp**.
+|Tiêu chí|Đơn sợi|Đa sợi (bện, xoắn)|
+|Ví dụ|Nylon, polypropylene, PTFE|Silk, polyglactin 910|
+|Kéo qua mô|Trơn, dễ|Có ma sát|
+|Mao dẫn|Rất ít|**Có**, dẫn dịch và vi khuẩn|
+|Mềm mại|Cứng (trừ PTFE)|Mềm, dễ buộc|
+|Độ chắc của nút|Dễ tuột, cần nhiều vòng|Chắc|
+!fig 9-3 | Phân loại chỉ theo cấu trúc: đơn sợi, giả đơn sợi, bện và xoắn. | 120
+**Chỉ tiêu** mất dần trong cơ thể theo hai cách:
+- Chỉ tự nhiên (chromic gut): **enzyme** của tế bào viêm phân hủy, nên phản ứng viêm nhiều và thời gian tiêu thay đổi.
+- Chỉ tổng hợp (polyglactin): **thủy phân** bằng nước, phản ứng viêm nhẹ và dễ dự đoán hơn.
+Phân biệt hai mốc thời gian: **thời gian giữ lực** là lúc chỉ còn đủ chắc để giữ vết thương. **Thời gian tiêu hết** dài hơn nhiều. Khi chọn chỉ, mốc đầu mới quan trọng.
+!vd Ví dụ: Polyglactin 910 tiêu hết sau khoảng 56–70 ngày. Có phải chỉ giữ được vết thương suốt hai tháng không? // Không. Sau khoảng 3 tuần, chỉ còn khoảng một nửa độ bền. Phần còn lại nằm trong mô nhưng không còn tác dụng giữ.
+# Tính chất của chỉ
+- **Độ bền kéo**: lực tối đa trước khi đứt. Chỉ không cần bền hơn mô; chỉ quá chắc và thắt quá chặt sẽ cắt đứt mô.
+- **Tính nhớ hình**: chỉ có xu hướng trở lại dạng cũ, làm nút dễ tuột. Nylon có tính nhớ hình cao.
+- **Độ co giãn**: giúp chỉ chịu được khi mô sưng.
+- **Phản ứng mô**, giảm dần theo thứ tự: chromic gut, silk, nylon, polypropylene, PTFE.
+**Cỡ chỉ** ghi theo số X/0. **Số càng lớn, chỉ càng nhỏ.**
+|Cỡ|Đường kính khoảng|Dùng|
+|3/0|0,2 mm|Nhổ răng khôn, vạt dày, cần giữ căng|
+|4/0|0,15 mm|Đa số phẫu thuật trong miệng|
+|5/0|0,1 mm|Phẫu thuật nha chu, vùng thẩm mỹ|
+|6/0, 7/0|0,07 và 0,05 mm|Vi phẫu nướu|
+!nn Đơn sợi sạch hơn, đa sợi dễ buộc hơn. // Chỉ tổng hợp tiêu bằng thủy phân, ít viêm hơn. // Số X/0 càng lớn, chỉ càng nhỏ. // Xem thời gian giữ lực, không phải thời gian tiêu hết.
+# Các loại chỉ thường dùng
+|Chỉ|Tiêu|Sợi|Ưu điểm|Hạn chế|Dùng khi|
+|**Silk**|Không|Đa|Mềm, dễ buộc, rẻ, không cọ môi|Mao dẫn, bám mảng, phản ứng mô|Vết thương sạch, cắt chỉ sớm|
+|**Nylon**|Không|Đơn|Sạch, bền|Cứng, đầu chỉ cọ niêm mạc, nút dễ tuột|Da, nướu, vùng có nguy cơ nhiễm khuẩn|
+|**Polypropylene**|Không|Đơn|Rất ít phản ứng mô|Trơn, nút dễ tuột|Vi phẫu nướu, da mặt|
+|**PTFE**|Không|Đơn|Mềm, sạch, ít bám mảng|Đắt|**Ghép xương, đặt màng, implant**|
+|**Chromic gut**|Có|–|Không cần cắt chỉ|Giữ lực khoảng 7–10 ngày, trong miệng có thể nhanh hơn|Nhổ răng, trẻ em|
+|**Polyglactin 910**|Có|Đa, có phủ|Giữ lực 2–3 tuần, dễ buộc|Có mao dẫn|Khâu lớp sâu, vạt cần giữ lâu, trẻ em|
+|**Poliglecaprone**|Có|Đơn|Trơn, ít phản ứng|Mất lực nhanh, khoảng 1–2 tuần|Khâu dưới niêm, dưới da|
+!fig2 9-4 | Vi khuẩn bám trên các loại chỉ dưới kính hiển vi điện tử. | 75 || 9-5 | Chỉ silk đa sợi và mảng bám trên chỉ sau nhổ răng. | 75
+!truyen Chỉ đa sợi có khe giữa các sợi nên dẫn dịch và vi khuẩn vào vết thương. Vùng ghép xương cần chỉ đơn sợi như PTFE hoặc nylon.
+# Chọn chỉ theo tình huống
+|Tình huống|Lựa chọn|Lý do|
+|Nhổ răng đơn giản ở trẻ|Chromic gut 4/0|Không phải cắt chỉ|
+|Phẫu thuật răng khôn|Silk, nylon 3/0–4/0 hoặc polyglactin|Giữ vạt tốt, dễ buộc|
+|Ghép xương, đặt màng|PTFE 4/0–5/0|Sạch, giữ được lâu mà ít viêm|
+|Ghép nướu|Polypropylene, nylon 6/0–7/0|Nhỏ, ít sang chấn|
+|Vết thương môi nhiều lớp|Polyglactin 4/0 lớp cơ; nylon 6/0 ngoài da|Lớp sâu tự tiêu, da cắt chỉ sớm để ít sẹo|
+**Thời gian cắt chỉ** thường gặp: niêm mạc miệng 7–10 ngày; da mặt khoảng 5 ngày; vùng ghép xương 10–14 ngày hoặc theo tình trạng lành.
+Nguyên tắc khi khâu:
+- Khâu từ **vạt di động** sang **vạt cố định**.
+- Mũi khâu cách mép khoảng 2–3 mm, cách nhau khoảng 3–5 mm.
+- Thắt vừa đủ để hai mép chạm nhau. Mép vết thương **trắng ra** là đã thắt quá chặt, máu không tới được.
+- Đặt nút **sang một bên**, không nằm trên đường rạch.
+!nn Ghép xương, màng: PTFE. // Khâu từ vạt di động sang vạt cố định. // Mép trắng là thắt quá chặt. // Niêm mạc cắt chỉ sau 7–10 ngày, da mặt khoảng 5 ngày.
+?? Sau ghép xương, một bác sĩ dùng silk và cắt chỉ sau 14 ngày. Vết thương sưng đỏ quanh các mũi khâu. Nguyên nhân hợp lý là gì?
+=> Silk là chỉ đa sợi, hút dịch và giữ mảng bám. Để càng lâu thì vi khuẩn theo sợi chỉ vào sâu và phản ứng mô càng nhiều. Vùng ghép xương cần giữ chỉ lâu, vì vậy nên dùng chỉ đơn sợi ít phản ứng như PTFE.
+?? Vì sao nút chỉ nylon cần nhiều vòng hơn silk?
+=> Nylon trơn và có tính nhớ hình, sợi có xu hướng duỗi thẳng nên nút lỏng dần. Silk mềm, nhiều ma sát giữa các sợi nên nút giữ chắc với ít vòng hơn.
+?? Chỉ càng bền thì vết thương càng an toàn. Nhận định này đúng hay sai?
+=> Sai. Chỉ chỉ cần bền tương đương mô được khâu. Niêm mạc miệng mỏng, chỉ quá to hoặc thắt quá chặt sẽ xé mô hoặc làm thiếu máu mép vết thương. Nên chọn cỡ nhỏ nhất vẫn đủ giữ hai mép sát nhau.

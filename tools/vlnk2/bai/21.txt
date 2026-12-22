@@ -1,0 +1,57 @@
+> Vật liệu dự phòng được dùng trước khi răng bị hỏng. Chúng rẻ, ít xâm lấn và hiệu quả rõ nếu dùng đúng người, đúng nồng độ, đúng cách.
+# Bột và kem đánh bóng tại phòng khám
+Đánh bóng nhằm lấy mảng bám và vết màu còn lại sau cạo vôi. Thành phần chính là **chất mài mòn**.
+|Chất mài mòn|Mức mài mòn|Dùng khi|
+|**Đá bọt** (pumice)|Cao|Vết màu nặng trên men; làm sạch trước khi trám bít hố rãnh|
+|**Zirconium silicate**|Vừa, làm bóng tốt|Đánh bóng thường quy|
+|**Calcium carbonate, silica**|Vừa đến thấp|Đánh bóng thường quy|
+|**Glycine, erythritol** (máy thổi bột)|Thấp|Mảng bám trên và dưới nướu, quanh implant|
+Mài mòn phụ thuộc bốn yếu tố: **độ cứng hạt, kích thước hạt, lực ấn và tốc độ quay**. Ngà và xê măng mòn nhanh hơn men nhiều lần. Vì vậy phải ấn nhẹ, tốc độ thấp, và tránh chân răng lộ.
+!warn Không dùng bột thô trên composite, sứ và hàm nhựa. Bề mặt bị xước sẽ bám mảng và mất bóng. Trước khi dán hoặc trám bít hố rãnh, dùng bột **không dầu, không fluor**.
+!nn Hạt to, cứng, ấn mạnh, quay nhanh: mòn nhiều. // Ngà, xê măng mòn nhanh hơn men. // Trước khi dán: bột không dầu, không fluor.
+# Kem đánh răng
+|Thành phần|Tỷ lệ gần đúng|Vai trò|
+|**Chất mài mòn**|20–40%|Lấy mảng bám, vết màu|
+|**Nước, chất giữ ẩm** (sorbitol, glycerin)|Phần lớn còn lại|Giữ kem không khô|
+|**Chất tạo bọt** (SLS)|1–2%|Làm lỏng mảng bám|
+|**Chất kết dính**|Khoảng 1–2%|Giữ kem đồng nhất|
+|**Hương, vị**|1–2%|Dễ chịu khi dùng|
+|**Chất có tác dụng**|Dưới 5%|Fluor, giảm ê, chống mảng bám|
+**SLS** có thể làm niêm mạc khô rát ở một số người. Nếu bệnh nhân hay bị loét áp-tơ, có thể thử kem không có SLS.
+**RDA** là chỉ số mài mòn ngà của kem đánh răng. Số càng cao thì mài càng nhiều. Mức tối đa được chấp nhận là 250. Người mòn cổ răng nên chọn loại thấp, khoảng dưới 70–80.
+|Chất|Tác dụng|
+|**Natri fluoride, thiếc fluoride, natri monofluorophosphate**|Ngừa sâu răng|
+|**Thiếc fluoride**|Thêm kháng khuẩn, bít ống ngà; có thể gây nhuộm màu nhẹ|
+|**Kali nitrate**|Giảm ê bằng cách làm dịu thần kinh|
+|**Arginine, strontium, NovaMin**|Giảm ê bằng cách bít ống ngà|
+|**Pyrophosphate, kẽm citrate**|Làm chậm tạo vôi răng trên nướu, không lấy được vôi đã có|
+**Triclosan** từng được dùng để giảm mảng bám nhưng nhiều hãng đã bỏ vì lo ngại về an toàn và môi trường.
+!vd Tính lượng fluor nuốt vào: Kem 1.000 ppm có 1 mg F trong 1 g kem. // Lượng bằng hạt gạo khoảng 0,1 g, tức 0,1 mg F. Lượng bằng hạt đậu khoảng 0,25 g, tức 0,25 mg F. // Nếu dùng đầy bàn chải, khoảng 1 g kem, trẻ nuốt hết sẽ nhận 1 mg F mỗi lần. Vì vậy lượng kem quan trọng không kém nồng độ.
+!nn Chất mài mòn chiếm 20–40%. // RDA càng cao càng mài mòn ngà. // Thiếc fluoride: ngừa sâu, kháng khuẩn, bít ống ngà. // Pyrophosphate không lấy được vôi đã có.
+@lay 16 1-1
+## Cách dùng gel và vecni
+|Bước|Gel APF 1,23%|Vecni NaF 5%|
+|Tuổi|Từ 6 tuổi|Mọi tuổi khi đã có răng|
+|Chuẩn bị|Lau khô răng, máng vừa, không đổ quá 1/3–1/2 máng|Lau sơ, không cần khô tuyệt đối|
+|Thời gian|**4 phút**, ngồi thẳng, hút nước bọt|Quét một lớp mỏng, đông khi gặp nước bọt|
+|Sau khi làm|Nhổ ra, không ăn uống 30 phút|Tránh thức ăn cứng, không chải răng đến tối hoặc sáng hôm sau|
+!truyen Ở trẻ nhỏ, vecni fluor dính vào răng và lượng dùng rất ít nên an toàn hơn gel, dù nồng độ cao hơn.
+## Xử trí khi nuốt quá nhiều fluor
+|Lượng nuốt|Xử trí|
+|Dưới 5 mg F/kg|Cho uống sữa hoặc sản phẩm chứa canxi, theo dõi vài giờ|
+|Từ 5 mg F/kg|Cho uống sữa, **đến bệnh viện ngay**|
+|Từ 15 mg F/kg|Cấp cứu ngay, có thể tử vong do hạ canxi máu và loạn nhịp|
+!vd Ví dụ tính: Bé 15 kg nuốt hết tuýp kem 75 g loại 1.000 ppm. // Lượng F = 75 g × 1 mg/g = 75 mg. Chia cho 15 kg = 5 mg/kg. // Đã đến ngưỡng phải đưa vào viện. Cho uống sữa trên đường đi. Để kem đánh răng ngoài tầm với của trẻ.
+@lay 16 2-3
+# Dự phòng theo nguy cơ
+|Nguy cơ sâu răng|Tại nhà|Tại phòng khám|
+|**Thấp**|Kem 1.000–1.500 ppm, 2 lần mỗi ngày|Khám định kỳ|
+|**Trung bình**|Thêm nước súc miệng fluor nếu từ 6 tuổi|Vecni mỗi 6 tháng; trám bít hố rãnh sâu|
+|**Cao**|Kem 5.000 ppm cho người lớn; điều chỉnh chế độ ăn|Vecni mỗi 3 tháng; trám bít; SDF cho tổn thương ngà|
+Vật liệu không thay thế được thói quen. Giảm số lần ăn đường trong ngày và chải răng đúng vẫn là nền tảng.
+?? Một phụ huynh dùng kem không fluor cho con 2 tuổi vì sợ nhiễm fluor răng. Bạn tư vấn thế nào?
+=> Nguy cơ nhiễm fluor phụ thuộc tổng lượng nuốt. Dùng kem 1.000 ppm với lượng bằng hạt gạo, hai lần mỗi ngày, trẻ chỉ nhận khoảng 0,2 mg F dù nuốt hết. Mức này thấp và giúp giảm sâu răng rõ. Người lớn lấy kem và giám sát, không để trẻ tự bóp.
+?? Vì sao đánh bóng bằng bột có fluor và dầu ngay trước khi trám bít hố rãnh có thể làm sealant bong?
+=> Dầu phủ lên men làm axit và nhựa khó làm ướt bề mặt. Fluor làm lớp men ngoài khó tan hơn trong axit. Cả hai làm giảm vi lưu. Nên dùng bột đá bọt trộn nước, rửa sạch rãnh rồi mới xoi mòn.
+?? Người lớn tuổi khô miệng do thuốc có 5 tổn thương sâu chân răng, còn tự chải răng được. Nên kết hợp những vật liệu nào?
+=> Kem 5.000 ppm hàng ngày, vecni fluor mỗi 3 tháng. Tổn thương hoạt động, khó trám có thể bôi SDF sau khi giải thích về màu đen, hoặc trám GIC. Đồng thời xử lý khô miệng: uống nước thường xuyên, kẹo xylitol không đường, trao đổi với bác sĩ về thuốc đang dùng.

@@ -1,0 +1,97 @@
+> Vật liệu nha khoa phải làm việc trong môi trường ẩm, nhiều vi khuẩn, nóng lạnh thất thường và chịu lực nhai hàng triệu lần. Bài này cho bạn cái nhìn chung: vật liệu gồm những nhóm nào, được đánh giá ra sao và ai kiểm soát chất lượng.
+# Vật liệu nha khoa là gì?
+**Vật liệu nha khoa** là vật liệu dùng để thay thế, sửa chữa hoặc bảo vệ mô răng, mô nha chu và các cấu trúc của hệ thống nhai. **Khoa học vật liệu nha khoa** nghiên cứu thành phần, tính chất, cơ chế hoạt động và cách dùng các vật liệu đó.
+Bác sĩ dùng vật liệu để đạt ba mục tiêu:
+- Phòng bệnh và giảm đau.
+- Phục hồi chức năng nhai, phát âm.
+- Phục hồi thẩm mỹ.
+**Vì sao chọn vật liệu lại quan trọng?** Mỗi lần thay một miếng trám hỏng, bác sĩ phải mài rộng thêm một ít mô răng. Sau vài lần thay, thành răng mỏng dần. Răng có thể phải bọc mão, chữa tủy hoặc nhổ. Phục hồi càng bền thì số lần thay càng ít và răng càng được giữ lâu.
+Phục hồi thất bại thường do một trong hai nguyên nhân: **chọn sai vật liệu**, hoặc **thao tác sai quy trình** ở phòng khám hay ở labo.
+!vd Ví dụ: Răng 36 được trám composite trong điều kiện không cách ly. Sau hai năm, bờ miếng trám hở và sâu tái phát. // Vật liệu không kém. Lỗi nằm ở thao tác: bề mặt dính nước bọt nên không dán được. // Muốn phân tích thất bại, luôn hỏi hai câu: vật liệu có đúng chỉ định không, và quy trình có đúng không.
+!nn Vật liệu nha khoa thay thế, sửa chữa hoặc bảo vệ mô răng và mô quanh răng. // Thất bại do chọn sai vật liệu hoặc sai thao tác. // Mỗi lần thay phục hồi là mất thêm mô răng.
+# Các mốc lịch sử
+|Thời gian|Sự kiện|Ý nghĩa|
+|Khoảng 2.500 năm TCN|Người Phoenic dùng dây vàng buộc răng|Phục hình sớm nhất còn dấu vết|
+|1728|Fauchard xuất bản sách về phẫu thuật nha khoa|Được xem là cha đẻ của nha khoa hiện đại|
+|1756|Pfaff lấy dấu bằng sáp, đổ mẫu thạch cao|Mở đầu cho phục hình gián tiếp|
+|1816|Taveau trộn bạc với thủy ngân|Amalgam đầu tiên|
+|1839|Cao su lưu hóa|Vật liệu nền hàm đầu tiên dùng rộng rãi|
+|1895|G.V. Black đề xuất nguyên tắc tạo xoang và thành phần amalgam|Khởi đầu của khoa học vật liệu nha khoa|
+|1907|Taggart giới thiệu kỹ thuật đúc inlay bằng mẫu sáp|Nền tảng của phục hình đúc|
+|1935–1936|Nhựa acrylic (PMMA)|Thay cao su làm nền hàm|
+|1955|Buonocore xoi mòn men bằng axit|Mở đầu cho nha khoa dán|
+|Cuối thập niên 1950|Bowen tổng hợp bis-GMA và tạo composite|Nền tảng của trám thẩm mỹ|
+|Thập niên 1980 trở đi|CAD/CAM, zirconia, implant tích hợp xương|Phục hình không kim loại, chế tác số|
+!fig 1-1 | Răng cấy bằng vỏ sò ở Honduras (trái) và răng gắn đá trang trí của người Maya (phải). | 120
+!nn Fauchard: nha khoa hiện đại. Black: nha khoa phục hồi. // Buonocore: xoi mòn men, 1955. Bowen: bis-GMA, composite. // Taggart: đúc inlay, 1907.
+# Phân loại
+## Theo bản chất
+|Nhóm|Liên kết chính|Điểm mạnh|Điểm yếu|Ví dụ|
+|**Kim loại, hợp kim**|Kim loại|Bền, dẻo, chịu lực căng tốt|Không thẩm mỹ, có thể bị ăn mòn|Mão, khung hàm, implant, dây chỉnh nha|
+|**Sứ**|Ion và cộng hóa trị|Đẹp, cứng, trơ về hóa học|Giòn, chịu căng kém|Mặt dán, mão, cầu|
+|**Polymer**|Cộng hóa trị trong chuỗi|Nhẹ, dễ tạo hình, dễ sửa|Yếu, hút nước, co khi trùng hợp|Nền hàm, keo dán, vật liệu lấy dấu|
+|**Composite**|Kết hợp nhiều pha|Phối hợp ưu điểm các pha|Phụ thuộc giao diện giữa các pha|Composite trám, GIC|
+**Composite** theo nghĩa chung là vật liệu gồm **hai pha trở lên khác nhau rõ rệt**, khi kết hợp cho tính chất tốt hơn từng pha riêng lẻ. Men và ngà cũng là composite tự nhiên: khoáng kết hợp với chất hữu cơ. Trong nha khoa, khi nói "composite" mà không giải thích thêm, người ta hiểu là composite nhựa để trám răng.
+## Theo mục đích sử dụng
+- **Vật liệu dự phòng**: sealant, vecni fluor, vật liệu kháng khuẩn.
+- **Vật liệu phục hồi**: thay mô răng đã mất. Chia theo kỹ thuật thành **trực tiếp** (làm ngay trong miệng: composite, GIC, amalgam) và **gián tiếp** (làm ở labo rồi gắn: inlay, onlay, mão, cầu, mặt dán).
+- **Vật liệu phụ trợ**: dùng trong quá trình làm nhưng không ở lại trong miệng, ví dụ gel xoi mòn, vật liệu lấy dấu, thạch cao, sáp, bột đúc.
+- **Vật liệu tạm**: xi măng tạm, mão tạm, dùng trong thời gian ngắn.
+!vd Ví dụ làm một mão sứ: Vật liệu lấy dấu ghi lại hình răng, thạch cao tạo mẫu, sáp tạo hình mão. Cả ba là vật liệu phụ trợ. // Sứ và xi măng gắn ở lại trong miệng. Hai thứ này là vật liệu phục hồi.
+!nn Bốn nhóm theo bản chất: kim loại, sứ, polymer, composite. // Kim loại dẻo, chịu căng tốt. Sứ đẹp nhưng giòn. // Trực tiếp: làm trong miệng. Gián tiếp: làm ở labo.
+# Ba nhóm tính chất
+|Nhóm|Gồm những gì|Câu hỏi lâm sàng tương ứng|
+|**Sinh học**|Độc tính, dị ứng, đáp ứng của tủy và nướu|Vật liệu có an toàn cho mô không?|
+|**Vật lý**|Cơ học, nhiệt, quang học, điện|Có chịu được lực nhai? Có dẫn nhiệt tới tủy? Có giống màu răng?|
+|**Hóa học**|Ăn mòn, độ tan, hút nước, khả năng dính|Có bền trong nước bọt và thức ăn có axit không?|
+Các tính chất này được học kỹ ở Bài 2 và Bài 12.
+**Vật liệu phục hồi lý tưởng** phải tương hợp sinh học, dính bền với mô răng, có màu tự nhiên, có tính chất gần với men và ngà, và có khả năng giúp mô sửa chữa hoặc tái sinh. Hiện nay **chưa có vật liệu nào đạt đủ** các tiêu chí này. Vì vậy chọn vật liệu luôn là cân nhắc giữa ưu điểm và nhược điểm trong từng ca.
+# Tiêu chuẩn và quản lý chất lượng
+## Tiêu chuẩn quốc tế
+**ISO** (Tổ chức Tiêu chuẩn hóa Quốc tế) có ban kỹ thuật **TC 106 – Dentistry** phụ trách nha khoa. Tiêu chuẩn quy định cách thử và mức tối thiểu phải đạt. Ví dụ:
+|Tiêu chuẩn|Áp dụng cho|
+|ISO 4049|Vật liệu phục hồi gốc polymer (composite)|
+|ISO 9917|Xi măng gốc nước (GIC, kẽm phosphate)|
+|ISO 6872|Sứ nha khoa|
+|ISO 22674|Hợp kim cho phục hình|
+|ISO 20795-1|Nhựa nền hàm|
+|ISO 7405, ISO 10993|Đánh giá sinh học|
+**Dấu CE** cho biết sản phẩm đáp ứng yêu cầu của châu Âu. Tại Hoa Kỳ, **ADA** xây dựng tiêu chuẩn và **FDA** quản lý lưu hành.
+## Phân loại theo FDA
+|Nhóm|Mức nguy cơ và kiểm soát|Ví dụ|
+|**I**|Thấp, kiểm soát chung|Găng khám, nhiều dụng cụ cầm tay|
+|**II**|Trung bình, kiểm soát đặc biệt|Phần lớn vật liệu nha khoa: composite, amalgam, implant, phần lớn vật liệu ghép xương|
+|**III**|Cao, phải duyệt trước khi lưu hành|Vật liệu ghép xương có chứa thuốc sinh học điều trị|
+!tip Nhiều sách cũ xếp implant nha khoa vào nhóm III. FDA đã chuyển implant dạng chân răng sang nhóm II từ năm 2004, và implant dạng lưỡi từ năm 2014.
+## Tại Việt Nam
+Bộ Y tế quản lý vật liệu nha khoa như **thiết bị y tế**. Nghị định 98/2021/NĐ-CP (đã sửa đổi các năm 2023 và 2025) chia thiết bị y tế thành **bốn loại A, B, C, D** theo mức rủi ro tăng dần. Sản phẩm phải có số lưu hành.
+Khi mua vật liệu, bác sĩ cần kiểm tra: nguồn gốc, số lưu hành, hạn dùng, điều kiện bảo quản. Hàng xách tay không rõ nguồn gốc có thể đã hỏng do nhiệt độ hoặc là hàng giả.
+!nn ISO TC 106 phụ trách tiêu chuẩn nha khoa. // FDA: I thấp, II trung bình, III cao; implant hiện thuộc nhóm II. // Việt Nam: bốn loại A, B, C, D theo rủi ro.
+# An toàn vật liệu
+An toàn chỉ mang tính **tương đối**. Bất kỳ chất nào cũng có thể gây hại nếu liều đủ lớn. Chọn vật liệu là chấp nhận nguy cơ nhỏ để đổi lấy lợi ích lớn hơn.
+Phản ứng bất lợi với vật liệu nha khoa hiếm gặp, được ghi nhận khoảng **0,14%** ở bệnh nhân nói chung và **0,33%** ở bệnh nhân phục hình.
+**Vì sao lần tiếp xúc đầu thường chưa bị dị ứng?** Hệ miễn dịch cần khoảng 1–2 tuần để nhận diện chất lạ. Giai đoạn này gọi là **mẫn cảm**. Từ lần tiếp xúc sau, chỉ một lượng rất nhỏ cũng có thể gây phản ứng.
+Trách nhiệm của bác sĩ:
+- Dùng đúng chỉ định, đúng tỷ lệ trộn, đúng thời gian đông và thời gian chiếu đèn.
+- Cách ly tốt, nhất là khi dán.
+- Hỏi tiền sử dị ứng trước khi chọn vật liệu.
+- Không dùng vật liệu quá hạn, bảo quản đúng nhiệt độ.
+# Vì sao một vật liệu bị thay thế?
+|Vật liệu|Từng được dùng vì|Bị thay thế vì|
+|**Xi măng silicat**|Màu giống răng, phóng thích fluor|Tan, đổi màu, hở bờ|
+|**Inlay vàng**|Rất bền, bờ khít|Đắt, màu vàng, tốn mô răng|
+|**Amalgam**|Bền, rẻ, dễ dùng|Chứa thủy ngân gây ô nhiễm, không thẩm mỹ, không dán|
+!fig2 1-2 | Miếng trám silicat đổi màu và hở bờ. | 75 || 1-3 | Phục hồi vàng khít tốt nhưng lộ màu kim loại. | 75
+!truyen Không có vật liệu hoàn hảo cho mọi răng. Mỗi vật liệu chỉ phù hợp khi được đặt đúng vị trí và làm đúng quy trình.
+Các xu hướng hiện nay:
+- **Can thiệp tối thiểu**: phòng bệnh, sửa một phần thay vì làm lại toàn bộ.
+- **Vật liệu có hoạt tính sinh học**: phóng thích fluor, canxi, phosphate để hỗ trợ tái khoáng.
+- **Chế tác số**: CAD/CAM và in 3D giảm nhu cầu lấy dấu, thạch cao và sáp.
+- **Thân thiện môi trường**: hạn chế thủy ngân. Các nước thành viên Công ước Minamata đã thống nhất ngừng amalgam nha khoa vào năm 2034, có ngoại lệ theo nhu cầu của người bệnh.
+!nn An toàn là tương đối: cân nhắc lợi ích và nguy cơ. // Mẫn cảm cần 1–2 tuần, nên lần đầu thường chưa có phản ứng. // Xu hướng: ít xâm lấn, có hoạt tính sinh học, chế tác số.
+?? Hai bác sĩ cùng dùng một loại composite. Phục hồi của người thứ nhất bền 10 năm, của người thứ hai hỏng sau 2 năm. Có thể kết luận composite này kém không?
+=> Không. Tuổi thọ phục hồi phụ thuộc vật liệu, chỉ định, thao tác và nguy cơ sâu của bệnh nhân. Cùng vật liệu mà kết quả khác nhau thì phải so sánh cách ly, quy trình dán, chiếu đèn và đối tượng bệnh nhân trước.
+?? Men răng được xem là một composite tự nhiên. Vì sao?
+=> Composite là vật liệu gồm nhiều pha khác nhau phối hợp. Men gồm tinh thể hydroxyapatite cứng và một ít chất hữu cơ cùng nước. Cách sắp xếp các trụ men làm vết nứt khó lan hơn so với khoáng thuần túy.
+?? Một sản phẩm đạt tiêu chuẩn ISO có chắc chắn thành công trên lâm sàng không?
+=> Không chắc. Tiêu chuẩn chỉ bảo đảm mức tối thiểu trong điều kiện thử nghiệm. Kết quả lâm sàng còn phụ thuộc mỏi, thao tác và môi trường miệng, vì vậy cần thêm nghiên cứu lâm sàng theo thời gian.

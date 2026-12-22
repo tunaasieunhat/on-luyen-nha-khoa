@@ -1,0 +1,61 @@
+> Sứ đẹp gần như răng thật, bền hóa học và tương hợp tốt. Điểm yếu duy nhất nhưng rất lớn là **giòn**. Toàn bộ bài này xoay quanh một câu hỏi: làm sao dùng vật liệu giòn mà phục hình không vỡ.
+# Vì sao sứ đẹp mà giòn?
+Sứ là hợp chất của kim loại hoặc silic với **oxy**. Liên kết ion và cộng hóa trị trong sứ rất mạnh và **có hướng cố định**. Vì vậy sứ cứng, không dẫn điện, hầu như không tan. Nhưng các lớp nguyên tử không trượt lên nhau được như kim loại.
+Khi có vết nứt nhỏ, ứng suất tập trung ở đầu vết nứt. Kim loại biến dạng dẻo để giảm ứng suất. Sứ không làm được, nên vết nứt lan nhanh và vỡ.
+!vd Con số để so sánh: Sứ feldspar chịu nén tốt nhưng độ bền uốn chỉ khoảng 70–90 MPa. Độ kháng gãy khoảng 0,75 MPa·m½, thấp hơn hợp kim hàng chục lần. // Vì vậy phục hình sứ được thiết kế để chịu **nén**, hạn chế chịu **căng**.
+Nước làm vết nứt lan nhanh hơn. Nước phản ứng với liên kết Si–O ở đầu vết nứt. Hiện tượng này gọi là **gãy chậm**, giải thích vì sao mão sứ có thể vỡ sau vài năm mà không có chấn thương.
+!nn Sứ bền nén, yếu căng. // Vết nứt lan vì sứ không biến dạng dẻo. // Nước làm vết nứt lan dần.
+@lay 10 1-1
+# Các cách làm sứ bền hơn
+|Cách|Cơ chế|Ví dụ|
+|**Thêm tinh thể**|Tinh thể cứng chặn hoặc làm vết nứt đổi hướng|Leucite, lithium disilicate|
+|**Gia cứng chuyển dạng**|Tinh thể nở ra ở đầu vết nứt|Zirconia 3Y|
+|**Tạo ứng suất nén bề mặt**|Chọn hệ số giãn nở sườn cao hơn sứ một chút|Sứ – kim loại|
+|**Dán vào răng**|Lực truyền xuống răng, lấp vết nứt ở mặt trong|Mặt dán, onlay sứ thủy tinh|
+|**Đánh bóng, làm bóng**|Giảm vết trầy là nơi bắt đầu nứt|Mọi loại sứ|
+|**Có sườn đỡ**|Sườn chịu phần căng|Sứ – kim loại, sứ trên zirconia|
+@lay 10 2-2
+# Thành phần và vai trò các oxit
+|Chất|Vai trò|
+|**Silica (SiO₂)**|Tạo mạng thủy tinh|
+|**Alumina (Al₂O₃)**|Tăng độ cứng, tăng độ nhớt để giữ hình khi nướng|
+|**Kali, natri oxit**|Hạ nhiệt độ nướng, tăng giãn nở nhiệt; quá nhiều thì sứ dễ tan|
+|**Leucite**|Tinh thể có hệ số giãn nở cao, giúp sứ hợp với hợp kim|
+|**Oxit kim loại**|Tạo màu: sắt cho nâu, titan cho vàng nâu, coban cho xanh|
+|**Oxit thiếc, titan, zirconi, xeri**|Làm đục để che màu bên dưới|
+**Vì sao không nướng sứ nhiều lần?** Mỗi lần nướng, lượng leucite thay đổi, làm hệ số giãn nở lệch khỏi sườn. Sứ dễ nứt và mất độ trong tự nhiên.
+# Tính chất nhiệt và quang học
+**Nhiệt độ nướng** chia sứ thành loại cao (trên 1.300°C), trung bình (1.100–1.300°C), thấp (850–1.100°C) và cực thấp (dưới 850°C). Sứ phủ sườn thuộc nhóm thấp và cực thấp, để không làm biến dạng sườn.
+!fig 8-4 | Sườn co nhiều hơn sứ một chút khi nguội thì lớp sứ chịu nén; ngược lại thì sứ chịu căng và nứt. | 120
+Về ánh sáng:
+- **Trong mờ**: ánh sáng đi vào, bị tán xạ rồi một phần đi ra. Đây là đặc điểm của men răng và sứ nhiều pha thủy tinh.
+- **Đục**: ánh sáng không đi qua. Cần khi phải che cùi sậm hoặc kim loại.
+!truyen Sứ càng trong thì màu cùi bên dưới càng lộ ra. Phiếu gửi labo phải ghi cả màu cùi răng, không chỉ màu mong muốn.
+!fig 8-5 | Bốn cách ánh sáng tương tác với sứ: phản xạ, bị cản, đi qua và tán xạ. | 115
+Sứ quá trong đặt trên cùi sậm màu sẽ trông **xám**. Vì vậy phải cho labo biết màu cùi răng, không chỉ màu mong muốn.
+!nn Leucite tăng giãn nở để hợp với kim loại. // Nướng nhiều lần làm sứ lệch giãn nở. // Cùi sậm màu cần sứ đục hoặc sườn che.
+# Các phương pháp chế tác
+|Phương pháp|Cách làm|Đặc điểm|Ví dụ|
+|**Đắp lớp**|Trộn bột sứ với nước, đắp, rung, hút nước, nướng chân không|Đẹp, nhiều lớp màu; co nhiều khi nướng, phụ thuộc tay nghề|Sứ feldspar phủ sườn|
+|**Ép nóng**|Thỏi sứ nung mềm, ép vào khuôn từ mẫu sáp|Khít, ít rỗ|Lithium disilicate ép|
+|**Phay CAD/CAM**|Phay từ khối công nghiệp|Đồng nhất, nhanh|Lithium disilicate, zirconia|
+|**Thấm thủy tinh**|Khung xốp được thấm thủy tinh nóng chảy|Nay ít dùng|In-Ceram|
+**Thiêu kết** là nung để các hạt sứ dính lại với nhau và giảm lỗ rỗng. Khi thiêu kết, khối vật liệu co lại.
+!fig 8-8 | Quá trình thiêu kết: hạt sứ chảy ở bề mặt, dính vào nhau, lỗ rỗng giảm dần. | 115
+Điểm cần nhớ của hai vật liệu CAD/CAM thông dụng:
+- **Lithium disilicate** phay khi còn ở trạng thái mềm (khối màu xanh tím), sau đó nung kết tinh khoảng 840–850°C để đạt độ bền và màu cuối cùng.
+- **Zirconia** thường phay khi mới thiêu kết một phần, khối còn mềm. Phục hình được phay **lớn hơn khoảng 20–25%**, rồi thiêu kết ở khoảng 1.450–1.550°C và co về đúng kích thước.
+!nn Đắp lớp: đẹp nhất, co nhiều. Ép: khít. CAD/CAM: đồng nhất, nhanh. // Zirconia phay lớn hơn rồi co khi thiêu kết.
+@lay 10 3-5
+# Khi nào không nên chọn toàn sứ?
+- Khoảng phục hình không đủ độ dày tối thiểu của vật liệu.
+- Cầu dài nhiều đơn vị ở răng sau.
+- Nghiến răng nặng mà bệnh nhân không mang máng.
+- Không cách ly được khi vật liệu bắt buộc phải dán.
+Trong các trường hợp này, nên cân nhắc kim loại hoặc sứ – kim loại (Bài 16).
+?? Labo gửi về cầu ba đơn vị răng sau bằng lithium disilicate vì "đẹp hơn zirconia". Bạn quyết định thế nào?
+=> Không nên gắn. Phần nối của cầu răng sau chịu căng lớn ở phía nướu. Lithium disilicate có độ kháng gãy thấp hơn zirconia nhiều lần và không được chỉ định cho cầu răng cối lớn. Nên làm lại bằng zirconia 3Y hoặc sứ – kim loại với phần nối đủ tiết diện.
+?? Mão sứ thủy tinh 0,8 mm dán bằng xi măng nhựa chịu lực tốt hơn cùng mão đó gắn bằng GIC. Vì sao?
+=> Khi dán, sứ và răng làm việc như một khối, lực truyền xuống răng và mặt trong sứ ít bị kéo căng. Nhựa còn lấp các vết nứt nhỏ sau xoi mòn HF. GIC chỉ lấp khe, không giữ mặt trong sứ, nên vết nứt dễ bắt đầu từ mặt đó.
+?? Bệnh nhân có răng 11 chết tủy, cùi xám đậm. Bác sĩ chọn sứ rất trong để giống răng 21. Kết quả có thể ra sao và cách khắc phục?
+=> Ánh sáng đi qua lớp sứ trong, gặp cùi xám và phản xạ ra màu xám. Mão trông tối hơn răng bên. Có thể tẩy trắng trong buồng tủy trước, tạo cùi bằng composite sáng màu, mài đủ chỗ cho lớp che, hoặc chọn sứ đục hơn hay sườn zirconia phủ sứ.

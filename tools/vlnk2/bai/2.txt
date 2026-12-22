@@ -1,0 +1,53 @@
+> Vật liệu bền và đẹp vẫn thất bại nếu cơ thể không dung nạp. Bài này giúp bạn hiểu vật liệu tác động lên mô ra sao, phân biệt phản ứng độc với dị ứng, và biết nhóm vật liệu nào cần thận trọng ở điểm nào.
+@lay 2 1-4
+# Tương hợp sinh học của từng nhóm vật liệu
+## Amalgam và thủy ngân
+Thủy ngân có ba dạng, với độc tính khác nhau:
+|Dạng|Gặp ở đâu|Hấp thu|
+|**Kim loại** (hơi Hg)|Khi trộn, nhồi, mài, tháo amalgam|Chủ yếu **qua phổi**|
+|**Vô cơ** (ion)|Sản phẩm ăn mòn|Kém qua ruột|
+|**Hữu cơ** (methyl thủy ngân)|Cá lớn ở biển|**Rất tốt qua ruột, độc nhất**|
+Miếng trám amalgam phóng thích lượng rất nhỏ, ước tính khoảng 1–3 microgam được hấp thu mỗi ngày. Hiện chưa có bằng chứng thuyết phục rằng lượng này gây bệnh toàn thân ở người trưởng thành nói chung. Các hạn chế với amalgam hiện nay chủ yếu xuất phát từ **ô nhiễm môi trường** và nguyên tắc thận trọng với trẻ em, thai phụ.
+## Hợp kim
+- **Niken**: gây dị ứng nhiều nhất. Người dị ứng palladium hầu như đều dị ứng niken. Chiều ngược lại chỉ đúng một phần.
+- **Bery**: bụi và khói gây bệnh phổi mạn tính ở kỹ thuật viên. Tránh dùng hợp kim chứa bery.
+- **Coban, crom**: có thể gây dị ứng tiếp xúc nhưng ít hơn niken.
+- **Titan, hợp kim vàng cao**: tương hợp tốt, dị ứng hiếm.
+Hợp kim ăn mòn nhiều hơn khi pH thấp và khi đặt cạnh hợp kim khác loại.
+## Sứ và zirconia
+Đây là nhóm tương hợp tốt nhất vì rất ít tan. Kích thích nướu quanh mão sứ thường do bờ dư, bề mặt nhám hoặc xi măng thừa, không phải do bản thân sứ. Gel fluor có axit làm sứ thủy tinh bị nhám, vì vậy nên dùng fluor trung tính.
+## Nhựa methacrylate
+- **HEMA** và các monome nhỏ là dị nguyên chính. Monome đi xuyên qua găng thông thường trong vài phút.
+- Composite và keo dán chưa trùng hợp đủ gây độc cho tủy. Không đặt trực tiếp lên tủy lộ.
+- **Bisphenol A (BPA)**: là nguyên liệu để tổng hợp bis-GMA, không phải thành phần được thêm vào composite. Lượng phóng thích rất nhỏ và chủ yếu ngay sau khi trám. Cách giảm: chiếu đèn đủ, lau hoặc rửa sạch lớp ức chế do oxy trên bề mặt.
+## Latex
+Protein trong mủ cao su gây **quá mẫn típ I**, có thể dẫn đến phản vệ. Hóa chất lưu hóa trong găng gây viêm da tiếp xúc **típ IV**. Bệnh nhân dị ứng latex cần găng nitrile và đê không latex. Hỏi thêm về dị ứng chuối, bơ, kiwi, hạt dẻ vì có thể phản ứng chéo.
+!nn Hơi thủy ngân vào cơ thể qua phổi. Methyl thủy ngân độc nhất và chủ yếu đến từ cá. // Niken: dị ứng nhiều nhất. Bery: bệnh phổi nghề nghiệp. // Sứ ít tan nên tương hợp tốt. // Latex: có thể típ I hoặc típ IV.
+# An toàn nghề nghiệp
+|Nguy cơ|Ai dễ gặp|Phòng ngừa|
+|**Bụi silic, bụi hợp kim**|Kỹ thuật viên labo|Hút bụi tại chỗ, khẩu trang lọc bụi mịn, mài ướt|
+|**Hơi thủy ngân**|Bác sĩ, trợ thủ khi tháo amalgam|Đê, phun nước, hút mạnh, thông gió|
+|**Monome**|Bác sĩ, trợ thủ khi dán|Không chạm keo, thay găng ngay khi dính|
+|**Ánh sáng xanh**|Người chiếu đèn trám|Tấm chắn màu cam|
+|**HF**|Người xử lý sứ|Kính, găng dày, tấm che mặt, gel canxi gluconate sẵn sàng|
+## Xử trí khi tiếp xúc axit hydrofluoric
+HF nguy hiểm vì ion fluor đi sâu vào mô và **lấy canxi** của tế bào, xương. Nồng độ thấp có thể **không đau ngay** mà đau dữ dội sau vài giờ.
+1) Cởi ngay găng, quần áo bị dính. Rửa dưới vòi nước nhiều và liên tục.
+2) Da: bôi **gel canxi gluconate 2,5%**, xoa nhiều lần. Người bôi phải mang găng.
+3) Mắt: rửa nước liên tục ít nhất 15 phút, **không bôi gel** vào mắt.
+4) Đến cơ sở y tế ngay, kể cả khi chưa đau.
+!nn HF ít đau lúc đầu nhưng phá hủy mô sâu. // Da: rửa nước rồi gel canxi gluconate. Mắt: chỉ rửa nước và đi cấp cứu.
+# Chọn vật liệu an toàn trên lâm sàng
+1) **Hỏi tiền sử**: dị ứng trang sức, găng, thuốc, mỹ phẩm; phản ứng sau lần làm răng trước.
+2) **Đọc bảng thành phần** và bảng dữ liệu an toàn (SDS). Hỏi labo dùng hợp kim gì.
+3) **Dùng đúng chỉ định** đã được thử nghiệm.
+4) **Cân nhắc lợi ích và nguy cơ**, giải thích các phương án và ghi vào hồ sơ.
+5) **Theo dõi** sau khi gắn. Nghi dị ứng thì gửi khám da liễu làm thử nghiệm áp da.
+!truyen Dị ứng latex típ I xảy ra trong vài phút. Hỏi tiền sử trước khi đeo găng khám là bước đơn giản nhất để tránh phản vệ.
+!nn Hỏi tiền sử dị ứng trước khi chọn vật liệu. // Biết rõ thành phần hợp kim. // Thử nghiệm áp da do bác sĩ da liễu thực hiện.
+?? Bệnh nhân yêu cầu tháo hết miếng trám amalgam vì sợ thủy ngân. Dựa vào đường hấp thu, bạn giải thích thế nào?
+=> Thủy ngân hấp thu chủ yếu khi hít hơi. Miếng trám ổn định phóng thích rất ít. Khi khoan tháo, lượng hơi và bụi tăng cao trong thời gian ngắn. Tháo miếng trám còn tốt vì vậy làm tăng phơi nhiễm và mất thêm mô răng. Chỉ thay khi có lý do lâm sàng.
+?? Nướu quanh một mão răng đỏ kéo dài. Làm sao phân biệt dị ứng với kích thích do bờ mão?
+=> Kích thích do bờ mão thường khu trú ở chỗ bờ dư, hở hoặc còn xi măng, và giảm khi sửa bờ, vệ sinh tốt. Dị ứng thường đỏ đều quanh phần kim loại, có thể ngứa, có tiền sử dị ứng kim loại, không giảm dù bờ tốt. Loại trừ nguyên nhân cơ học và mảng bám trước, sau đó mới thử áp da.
+?? Vì sao cùng một keo dán có thể an toàn ở xoang nông nhưng gây ê buốt ở xoang rất sâu?
+=> Gần tủy, ống ngà nhiều và rộng hơn, lớp ngà ngăn cách mỏng, nên monome dễ đi tới tủy. Bề mặt ngà ẩm hơn nên keo cũng trùng hợp kém và dư nhiều monome hơn. Tương hợp sinh học luôn gắn với vị trí sử dụng.

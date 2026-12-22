@@ -1,0 +1,78 @@
+> Composite là vật liệu trám trực tiếp được dùng nhiều nhất hiện nay. Gần như mọi tính chất của nó đều phụ thuộc vào ba câu hỏi: có bao nhiêu hạt độn, hạt to hay nhỏ, và hạt có gắn chắc vào nhựa không.
+# Composite ra đời như thế nào?
+**Composite** là vật liệu gồm hai pha khác nhau được gắn với nhau, có tính chất tốt hơn từng pha riêng lẻ.
+|Thời kỳ|Vật liệu|Vấn đề còn lại|
+|Đầu thế kỷ 20|Xi măng silicat|Tan và mòn sau vài năm|
+|Thập niên 1940–1950|Nhựa PMMA|Co ngót lớn, hở bờ, mòn nhanh|
+|1962|**Bowen: bis-GMA và hạt độn phủ silane**|Mở ra composite hiện đại|
+|Thập niên 1970|Hạt độn lớn, quang trùng hợp|Bề mặt nhám|
+|Từ thập niên 1980|Hạt siêu mịn, lai, nano, bulk-fill|Vẫn còn co ngót và sâu tái phát|
+# Thành phần
+## Khuôn nhựa
+**Bis-GMA** và **UDMA** là phân tử lớn. Phân tử lớn thì số liên kết phải tạo ra ít hơn trên cùng thể tích, nên **co ít**. Nhược điểm là rất đặc.
+**TEGDMA** là phân tử nhỏ, loãng, được thêm vào để dễ trộn hạt độn. Càng nhiều TEGDMA thì càng dễ thao tác nhưng càng **co nhiều**.
+!vd Ví dụ so sánh: Bis-GMA nguyên chất đặc khoảng 800.000 centipoise. Pha một nửa TEGDMA thì còn khoảng 200 centipoise. // Nhà sản xuất phải chọn điểm cân bằng: đủ loãng để thêm nhiều hạt độn, nhưng không quá loãng để tránh co ngót.
+## Hạt độn
+|Tác dụng của hạt độn|Vì sao|
+|Tăng độ bền, độ cứng, chống mòn|Hạt vô cơ cứng hơn nhựa|
+|Giảm co ngót|Hạt không trùng hợp, chỉ nhựa mới co|
+|Giảm giãn nở nhiệt, giảm hút nước|Phần nhựa ít đi|
+|Tăng độ đặc|Nhiều hạt thì vật liệu ít chảy|
+|Tạo cản quang|Hạt chứa bari, stronti, ytterbi|
+**Vì sao không thêm hạt độn đến 100%?** Nhựa phải bao kín từng hạt. Hạt càng nhỏ thì tổng diện tích bề mặt càng lớn, cần càng nhiều nhựa để bao. Vì vậy composite siêu mịn chứa được ít hạt vô cơ hơn composite lai.
+!fig 5-4 | Độ đặc của khuôn nhựa tăng theo lượng hạt độn; hạt càng nhỏ thì tăng càng nhanh. | 110
+## Silane: chất kết nối
+**Silane** có hai đầu. Một đầu gắn với silica trên bề mặt hạt độn, đầu kia trùng hợp cùng nhựa. Nhờ vậy lực truyền được từ nhựa mềm sang hạt cứng. Nếu không có silane, hạt độn giống như lỗ trống trong khối nhựa và vết nứt sẽ đi dọc bề mặt hạt.
+!fig 5-6 | Vết nứt lan qua khuôn nhựa và đổi hướng khi gặp hạt độn. | 115
+## Hệ khơi mào
+|Tiêu chí|Hóa trùng hợp|Quang trùng hợp|Lưỡng trùng hợp|
+|Khởi động bằng|Trộn hai phần: peroxide và amin|Ánh sáng xanh kích hoạt **camphorquinone**|Cả hai|
+|Ưu điểm|Đông đều cả khối dày|Tự chọn lúc đông, ít bọt, ổn định màu|Đông được nơi đèn không tới|
+|Nhược điểm|Lẫn bọt khí, đổi màu do amin|Chỉ sâu khoảng 2 mm mỗi lớp|Màu kém ổn định hơn|
+|Dùng cho|Tái tạo cùi|Trám trực tiếp|Gắn inlay, chốt sợi|
+**Độ chuyển đổi** là tỷ lệ liên kết đôi đã phản ứng, thường khoảng 50–70%. Phần còn lại đa số vẫn gắn vào mạng nhựa, chỉ một phần nhỏ là monome tự do. Độ chuyển đổi càng cao thì vật liệu càng bền và phóng thích càng ít.
+!nn Bis-GMA đặc, co ít. TEGDMA loãng, co nhiều. // Hạt độn tăng bền và giảm co. // Silane truyền lực từ nhựa sang hạt. // Độ chuyển đổi khoảng 50–70%.
+# Phân loại
+|Loại theo hạt|Kích thước hạt|Bóng|Bền|Dùng khi|
+|Hạt lớn (cũ)|Trên 10 micromet|Kém|Tốt|Không còn dùng|
+|**Siêu mịn** (microfill)|Khoảng 0,04 micromet|Rất tốt|Thấp|Lớp men răng trước, xoang V|
+|**Lai** (hybrid)|Trộn hạt nhỏ và siêu mịn|Khá|Tốt|Răng trước và răng sau|
+|**Nano-lai, nano**|Có hạt dưới 0,1 micromet|Tốt|Tốt|Đa dụng, xoang I–V|
+Theo cách dùng trên lâm sàng:
+- **Composite lỏng**: ít hạt độn hơn, chảy tốt. Dùng lót mỏng, xoang nhỏ. Co nhiều hơn và yếu hơn, không chịu lực một mình.
+- **Composite đặc** (nhồi được): không sụm, dễ giữ hình nhưng không giúp tạo tiếp xúc bên như amalgam.
+- **Bulk-fill**: cho ánh sáng đi sâu hơn và giảm ứng suất co. Mỗi lớp dày đến 4–5 mm tùy sản phẩm.
+- **Composite tái tạo cùi**: thường có màu khác răng để dễ nhận ra khi mài.
+- **Composite gián tiếp**: trùng hợp ngoài miệng bằng ánh sáng và nhiệt, độ chuyển đổi cao hơn, sau đó dán vào răng.
+@lay 4 3-3
+!truyen Độ co phụ thuộc phần nhựa. Đắp từng lớp mỏng và hiểu yếu tố C giúp giảm ứng suất kéo lên thành xoang.
+# Đèn trám
+|Loại đèn|Đặc điểm|
+|**LED**|440–480 nm, ít nóng, gọn, dùng pin; phổ biến nhất hiện nay|
+|Halogen|Phổ rộng 400–500 nm, nóng, bóng yếu dần theo thời gian|
+|Plasma, laser|Cường độ rất cao, đắt, ít dùng|
+Một số composite dùng chất khơi mào hấp thụ ánh sáng **tím** (dưới 420 nm) để tránh màu vàng của camphorquinone. Đèn LED chỉ phát ánh sáng xanh sẽ không làm đông đủ loại này. Vì vậy cần kiểm tra đèn có hợp với vật liệu không.
+@lay 4 4-4
+# Tính chất cần biết khi dùng
+- **Mòn**: tăng ở điểm chạm khớp và ở người nghiến răng. Trùng hợp thiếu làm mòn nhanh hơn.
+- **Hút nước**: nhựa hút nước, nở nhẹ và bám màu. Composite ít hạt độn hút nước nhiều hơn.
+- **Giãn nở nhiệt**: lớn hơn răng, làm bờ phục hồi bị kéo đẩy lặp lại.
+- **Dẫn nhiệt thấp**: bảo vệ tủy tốt hơn kim loại.
+- **Tương hợp**: tốt khi trùng hợp đủ. Phần không đông ở đáy xoang gây kích thích tủy.
+@lay 4 5-5
+# Hoàn tất, đánh bóng và sửa chữa
+**Hoàn tất** là chỉnh hình dạng và khớp cắn. **Đánh bóng** là làm nhẵn bề mặt. Đi từ mũi mịn đến đĩa rồi bột đánh bóng. Dùng nước để tránh nóng, vì nhiệt làm mềm nhựa và hở bờ.
+Bề mặt nhám gây ba hậu quả: bám mảng, bám màu và viêm nướu.
+**Sửa composite cũ**: composite cũ còn ít liên kết đôi để dán lớp mới. Cần làm theo bốn bước:
+1) Mài nhám hoặc thổi cát bề mặt cũ.
+2) Xoi mòn axit để làm sạch.
+3) Bôi silane (hoặc keo đa năng có silane) để gắn vào hạt độn lộ ra.
+4) Bôi keo, chiếu đèn, đắp composite mới.
+Sửa giữ lại nhiều mô răng hơn thay toàn bộ. Nên ưu tiên sửa khi miếng trám chỉ hỏng một phần.
+@lay 4 6-6
+?? Composite siêu mịn bóng đẹp nhưng dễ mẻ ở góc cắn. Giải thích từ cấu tạo.
+=> Hạt rất nhỏ có tổng diện tích bề mặt lớn, cần nhiều nhựa để bao, nên lượng hạt vô cơ thấp. Phần nhựa nhiều làm mô đun và độ bền thấp. Hạt nhỏ hơn bước sóng ánh sáng nên bề mặt giữ độ bóng tốt. Vì vậy loại này hợp với lớp men mặt ngoài, không hợp cho góc cắn chịu lực.
+?? Hai phòng khám dùng cùng composite. Một nơi chiếu 10 giây bằng đèn 400 mW/cm², nơi kia chiếu 20 giây bằng đèn 1.000 mW/cm². So sánh lớp 2 mm.
+=> Nơi thứ nhất cung cấp 0,4 × 10 = 4 J/cm², thấp hơn nhiều so với mức khoảng 16 J/cm². Đáy lớp trùng hợp kém, dễ ê và bong. Nơi thứ hai cung cấp 20 J/cm², đủ năng lượng, nhưng cần chú ý nhiệt ở xoang sâu.
+?? Vì sao đắp từng lớp chéo tốt hơn đắp từng lớp ngang ở xoang I sâu?
+=> Lớp ngang chạm cùng lúc thành ngoài và thành trong, khi co sẽ kéo hai thành lại gần nhau. Lớp chéo chỉ chạm một thành và đáy, có nhiều mặt tự do hơn nên ứng suất thấp hơn. Mỗi lớp mỏng cũng nhận đủ ánh sáng.

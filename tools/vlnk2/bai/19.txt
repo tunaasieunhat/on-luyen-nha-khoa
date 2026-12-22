@@ -1,0 +1,62 @@
+> Sáp không nằm lại trong miệng bệnh nhân. Nhưng mẫu sáp sai thì phục hình đúc cũng sai theo đúng hình dạng đó. Hiểu ba tính chất của sáp giúp bạn giải thích được phần lớn phục hình không khít.
+# Sáp nha khoa gồm những gì?
+**Sáp nha khoa** là hỗn hợp chất hữu cơ nhiệt dẻo: mềm khi nóng, cứng lại khi nguội mà không thay đổi về hóa học. Nhà sản xuất phối hợp nhiều loại sáp để có độ cứng và nhiệt độ mềm mong muốn.
+|Thành phần|Nguồn gốc|Vai trò|
+|**Paraffin**|Dầu mỏ|Thành phần chính; mềm, nóng chảy khoảng 50–70°C|
+|**Sáp vi tinh thể**|Dầu mỏ|Dẻo hơn, ít co khi đông|
+|**Sáp ong**|Côn trùng|Giúp sáp chảy ở nhiệt độ miệng|
+|**Carnauba**|Lá cọ|**Tăng độ cứng** và nhiệt độ nóng chảy|
+|Nhựa, dầu, chất màu|Phụ gia|Tăng độ dính, độ dẻo, tạo màu tương phản|
+!nn Paraffin là thành phần chính, có nguồn gốc dầu mỏ. // Carnauba làm sáp cứng hơn. // Sáp là vật liệu nhiệt dẻo.
+# Bốn tính chất cần nhớ
+## Khoảng nóng chảy
+Sáp gồm nhiều phân tử khác nhau nên **không có một điểm nóng chảy** mà mềm dần trong một khoảng nhiệt độ. Khi mới ấm, một phần phân tử đã mềm trong khi phần khác còn rắn. Tạo hình ở giai đoạn này dễ tạo ứng suất bên trong.
+## Giãn nở nhiệt
+Sáp có hệ số giãn nở nhiệt **lớn nhất** trong các vật liệu nha khoa, khoảng 300–400 ppm/K, gấp hơn 25 lần men răng.
+!vd Ví dụ tính: Mẫu sáp dài 10 mm, nguội từ 37°C xuống 25°C, hệ số giãn nở 350 ppm/K. // Độ co = 10 mm × 350/1.000.000 × 12 = 0,042 mm, tức 42 micromet. // Khe hở bờ mong muốn của mão thường nhỏ hơn 100 micromet. Chỉ riêng việc nguội đi đã chiếm gần một nửa.
+!fig 19-1 | Sáp giãn khi nóng, co khi nguội nhưng không trở về đúng kích thước ban đầu. | 110
+## Tính chảy
+**Tính chảy** là sự biến dạng của sáp dưới lực nhẹ. Tính chảy tăng mạnh khi gần khoảng nóng chảy. Sáp tạo mẫu cần chảy tốt khi nóng để ghi chi tiết, nhưng gần như **không chảy ở nhiệt độ phòng** để giữ hình dạng.
+!fig 19-2 | Đặt vật nặng lên khối sáp: nhiệt độ càng cao, sáp biến dạng càng nhiều. | 105
+## Ứng suất dư
+Sáp dẫn nhiệt kém. Lớp ngoài nguội và cứng trước, lõi còn nóng và tiếp tục co. Lực bị giữ lại bên trong gọi là **ứng suất dư**. Uốn hoặc ép sáp khi chưa đủ mềm cũng tạo ứng suất dư. Theo thời gian, ứng suất được giải phóng và **mẫu sáp biến dạng**.
+|Cách giảm biến dạng|Lý do|
+|Làm mềm đều, không hơ một phía|Giảm chênh lệch nhiệt giữa ngoài và trong|
+|Nhỏ sáp từng lớp mỏng|Mỗi lớp co ít|
+|Giữ mẫu sáp trên đai đến khi vô khuôn|Đai giữ mẫu không biến dạng|
+|**Vô khuôn sớm**, tốt nhất trong vòng 30 phút sau khi hoàn tất bờ|Không để ứng suất kịp giải phóng|
+!truyen Sáp có ứng suất dư nên tự biến dạng theo thời gian. Mẫu sáp hoàn tất phải được vô khuôn sớm và không để ở nơi thay đổi nhiệt độ.
+!nn Sáp không có điểm nóng chảy cố định. // Giãn nở nhiệt lớn nhất trong các vật liệu nha khoa. // Ứng suất dư làm mẫu tự biến dạng. // Vô khuôn sớm.
+# Các loại sáp và ứng dụng
+|Nhóm|Loại|Đặc điểm|Ứng dụng|
+|**Tạo mẫu**|Sáp inlay|Cứng, cháy hết không để lại cặn|Mẫu inlay, mão, cầu để đúc hoặc ép|
+||Sáp đúc khung|Tấm mỏng, thanh làm sẵn|Mẫu hàm khung|
+||Sáp nền hàm (sáp lá hồng)|Dễ uốn khi hơ nóng|Gối sáp, lên răng|
+|**Gia công**|Sáp hộp|Mềm, dạng tấm hoặc dải|Bao quanh dấu trước khi đổ mẫu|
+||Sáp tiện ích|Dính, rất dẻo|Sửa viền khay, che mắc cài khi cọ má|
+||Sáp dính|Dính khi nóng, **giòn khi nguội**|Cố định tạm các mảnh hàm gãy|
+|**Lấy dấu**|Sáp ghi khớp|Mềm vừa, có thể có hạt kim loại|Ghi khớp cắn|
+||Sáp hiệu chỉnh|Chảy ở nhiệt độ miệng|Lấy dấu vùng yên của hàm khung|
+!fig2 19-3 | Sáp đúc dùng cho khung hàm (trái) và sáp nền hàm dạng tấm (phải). | 80 || 19-4 | Sáp tiện ích (trái) và sáp lấy dấu hiệu chỉnh (phải). | 80
+**Vì sao sáp dính phải giòn khi nguội?** Khi ghép hai mảnh hàm gãy, nếu ghép sai, sáp sẽ gãy chứ không uốn cong. Nhờ vậy kỹ thuật viên nhận ra ngay. Sáp dẻo sẽ biến dạng âm thầm và cho kết quả sai.
+# Kỹ thuật đúc thay thế sáp
+1) Tạo mẫu sáp trên đai và gắn que rót.
+2) **Vô khuôn**: đổ bột đúc bao quanh mẫu.
+3) **Nung** để sáp cháy hết, để lại khoang rỗng; khuôn nở ra để bù độ co của kim loại.
+4) **Đúc** hợp kim nóng chảy vào khoang.
+5) Phá khuôn, làm sạch, đánh bóng.
+Kim loại co khoảng 1,4–2,3% khi nguội tùy hợp kim. Vì vậy **khuôn phải nở bù** đúng bằng lượng đó. Nở thiếu thì mão chật, nở thừa thì mão rộng.
+|Lỗi vật đúc|Nguyên nhân thường gặp|
+|Mão chật, không xuống hết|Khuôn nở thiếu, mẫu sáp co|
+|Hạt kim loại trong lòng mão|Bọt khí trên mẫu sáp khi đổ bột đúc|
+|Bờ tròn, thiếu kim loại|Hợp kim chưa đủ nóng, khuôn nguội, sáp chưa cháy hết|
+|Rỗ gần que rót|Que rót quá nhỏ, kim loại đông không đúng thứ tự|
+# Ghi khớp cắn bằng sáp: cần cẩn thận
+Sáp dễ biến dạng khi gỡ khỏi miệng, khi vận chuyển trong trời nóng và khi ép mẫu vào quá mạnh. Hiện nay **silicone ghi khớp** được ưa dùng vì đông cứng, ổn định và ít cản lực cắn.
+!nn Sáp dính phải giòn để không ghép sai mà không biết. // Khuôn đúc nở bù độ co của kim loại. // Ghi khớp nên ưu tiên silicone.
+?? Gối cắn bằng sáp được lên răng rất chuẩn buổi chiều ở labo nóng. Sáng hôm sau trong phòng lạnh, vài răng bị lệch. Vì sao?
+=> Sáp co nhiều khi nhiệt độ giảm và giải phóng ứng suất dư qua đêm. Răng giả gắn trong sáp vì vậy dịch chuyển theo. Nên giữ nhiệt độ ổn định, thử hàm sớm và kiểm tra lại khớp trước khi vô khuôn.
+?? Có thể sửa mẫu sáp bị biến dạng bằng cách ấn trở lại vị trí cũ khi sáp nguội không?
+=> Không nên. Ấn khi nguội tạo thêm ứng suất dư, mẫu sẽ tiếp tục bật lại sau đó. Cần làm mềm đều hoặc làm lại phần bờ trên đai.
+?? Vì sao CAD/CAM giúp giảm lỗi liên quan đến sáp nhưng không loại bỏ hết lỗi phục hình?
+=> CAD/CAM bỏ qua bước tạo mẫu sáp bằng tay nên không còn co và ứng suất dư của sáp. Tuy nhiên vẫn còn sai số do lấy dấu hoặc quét, giới hạn của mũi phay, độ co khi thiêu kết zirconia và thao tác gắn.

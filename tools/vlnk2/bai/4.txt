@@ -1,0 +1,79 @@
+> Nền hàm giả, composite, keo dán, vật liệu lấy dấu, đê cao su, gutta-percha đều là polymer. Hiểu một phản ứng trùng hợp là hiểu được cả nhóm: vì sao nhựa co, vì sao bề mặt còn dính, vì sao phải chiếu đèn đủ.
+# Polymer là gì?
+**Monome** là phân tử nhỏ. Khi nhiều monome nối lại thành chuỗi rất dài, ta có **polymer**. Quá trình nối đó gọi là **trùng hợp**. Trước trùng hợp, vật liệu lỏng hoặc dẻo nên dễ tạo hình. Sau trùng hợp, vật liệu trở thành rắn hoặc đàn hồi.
+|Chuyên ngành|Polymer được dùng|
+|Phục hình|Nền hàm, răng giả nhựa, khay cá nhân, mão tạm, vật liệu lấy dấu|
+|Chữa răng|Composite, keo dán, xi măng nhựa, sealant|
+|Nội nha|Gutta-percha, sealer nhựa epoxy, đê cao su|
+|Chỉnh nha|Thun, khay trong suốt, keo dán mắc cài|
+|Phẫu thuật|Chỉ khâu, màng PTFE|
+!nn Monome nối lại thành polymer. // Trước trùng hợp: lỏng, dẻo. Sau trùng hợp: rắn hoặc đàn hồi.
+# Cấu trúc chuỗi quyết định tính chất
+## Chiều dài chuỗi
+Chuỗi càng dài thì càng đan vào nhau nhiều và khó trượt. Vì vậy độ bền, độ cứng và nhiệt độ mềm đều tăng. Cần khoảng 150–200 đơn vị lặp lại thì polymer mới có độ bền cơ học đáng kể.
+**Monome dư** là monome chưa phản ứng còn nằm lại trong khối nhựa. Monome dư làm nhựa yếu đi và có thể gây kích thích hoặc dị ứng.
+## Chuỗi thẳng, chuỗi nhánh và liên kết ngang
+!fig 4-2 | Ba dạng chuỗi polymer: thẳng, nhánh và liên kết ngang. | 120
+**Liên kết ngang** là liên kết hóa học nối các chuỗi với nhau thành mạng ba chiều. Liên kết ngang làm vật liệu cứng hơn, ít tan và ít hút nước hơn.
+|Tiêu chí|Nhựa nhiệt dẻo|Nhựa nhiệt rắn|
+|Cấu trúc|Chuỗi thẳng hoặc nhánh|Liên kết ngang|
+|Khi đun nóng|Mềm ra, nguội thì cứng lại, lặp lại được|Không mềm lại; nóng quá thì phân hủy|
+|Trong dung môi|Tan được|Không tan, chỉ trương nhẹ|
+|Ví dụ|Gutta-percha, PMMA chuỗi thẳng, khay chỉnh nha trong|Composite, keo dán, nhựa nền hàm có chất nối chéo|
+**Vật liệu đàn hồi** (elastomer) có **ít** liên kết ngang. Các chuỗi duỗi ra khi kéo và co lại nhờ các điểm nối. Vật liệu lấy dấu cần tính chất này để qua được vùng lẹm rồi trở lại hình cũ.
+## Copolymer và chất làm dẻo
+- **Copolymer** được tạo từ hai loại monome trở lên. Mục đích là phối hợp tính chất, ví dụ thêm cao su vào nhựa nền hàm để tăng độ bền va đập.
+- **Chất làm dẻo** nằm giữa các chuỗi, giúp chuỗi trượt dễ hơn nên nhựa mềm. Nhược điểm: chất này tan dần ra nước bọt, vì vậy vật liệu đệm mềm **cứng lại theo thời gian**.
+!nn Chuỗi dài: bền hơn. Liên kết ngang: cứng hơn, ít tan. // Nhiệt dẻo mềm lại khi nóng, nhiệt rắn thì không. // Elastomer: ít liên kết ngang nên co giãn được. // Chất làm dẻo mất dần thì nhựa mềm cứng lại.
+# Tính chất cần lưu ý
+- **Nhớt đàn hồi**: polymer vừa biến dạng ngay vừa biến dạng chậm theo thời gian. Gỡ dấu phải **nhanh và dứt khoát** để phần biến dạng chậm không kịp xảy ra.
+- **Hút nước**: nước chen vào giữa các chuỗi, làm nhựa nở nhẹ và mềm hơn.
+- **Tg**: gần Tg, nhựa mềm và biến dạng. PMMA nguyên chất có Tg khoảng 105–125°C tùy phương pháp đo và loại nhựa; nền hàm thực tế có thể biến dạng ở nhiệt độ thấp hơn do còn monome và ứng suất dư.
+- **Giãn nở nhiệt lớn**: khoảng 7 lần men răng.
+- **Dẫn nhiệt kém**: bệnh nhân mang hàm nhựa khó cảm nhận độ nóng của thức ăn.
+# Phản ứng trùng hợp
+## Trùng hợp cộng
+Đây là cơ chế của composite, keo dán và nhựa nền hàm. Monome có **liên kết đôi C=C**. **Gốc tự do** là phân tử có một electron chưa ghép đôi, nên rất dễ phản ứng. Gốc tự do mở liên kết đôi và chuỗi bắt đầu dài ra.
+|Giai đoạn|Diễn biến|Điều cần nhớ|
+|**1. Khởi tạo**|Chất khơi mào tách ra thành gốc tự do|Cần năng lượng: nhiệt, hóa chất hoặc ánh sáng|
+|**2. Lan truyền**|Monome lần lượt nối vào đầu chuỗi|Rất nhanh, **tỏa nhiệt**, thể tích **co lại**|
+|**3. Chuyển chuỗi**|Gốc tự do chuyển sang phân tử khác|Tạo nhánh|
+|**4. Kết thúc**|Hai gốc tự do kết hợp với nhau|Chuỗi ngừng dài ra|
+Có ba cách khởi tạo:
+|Cách|Chất khơi mào|Chất kích hoạt|Ứng dụng|
+|**Nhiệt**|Benzoyl peroxide|Nhiệt trên 60°C|Nhựa nền hàm nấu|
+|**Hóa học**|Benzoyl peroxide|Amin bậc ba|Nhựa tự cứng, xi măng nhựa hai thành phần|
+|**Ánh sáng**|Camphorquinone và amin|Ánh sáng xanh khoảng 470 nm|Composite, keo dán|
+**Vì sao co ngót?** Trước phản ứng, các monome cách nhau bằng khoảng cách của lực van der Waals. Sau phản ứng, chúng nối bằng liên kết cộng hóa trị ngắn hơn. Cả khối vì vậy nhỏ lại. MMA nguyên chất co khoảng **21%** thể tích. Đây là lý do người ta trộn thêm bột PMMA đã trùng hợp sẵn hoặc hạt độn vô cơ.
+## Các chất ức chế
+- **Hydroquinone**: thêm lượng rất nhỏ vào monome để không tự trùng hợp khi bảo quản.
+- **Oxy**: phản ứng với gốc tự do nhanh hơn monome. Vì vậy bề mặt nhựa luôn có **lớp ức chế do oxy**, còn dính.
+- **Eugenol**: bắt gốc tự do, làm nhựa không đông hoàn toàn.
+!vd Ví dụ lâm sàng: Sau khi chiếu đèn lớp composite cuối, bác sĩ chạm vào thấy bề mặt còn dính. // Đây là lớp ức chế do oxy, không phải do đèn hỏng. // Giữa các lớp, lớp dính này giúp lớp sau nối vào lớp trước. Ở lớp cuối, phủ gel glycerin để ngăn oxy rồi chiếu thêm, sau đó đánh bóng.
+## Trùng hợp ngưng tụ
+Hai phân tử nối lại và **sinh ra chất phụ** như nước hoặc cồn. Chất phụ bay hơi làm vật liệu co thêm. Silicone trùng ngưng dùng để lấy dấu là ví dụ điển hình (Bài 18).
+|Tiêu chí|Trùng hợp cộng|Trùng hợp ngưng tụ|
+|Sản phẩm phụ|Không|Có (cồn, nước)|
+|Ổn định kích thước sau khi đông|Tốt hơn|Kém hơn|
+|Ví dụ|PMMA, composite, silicone cộng|Silicone trùng ngưng, polysulfide|
+!truyen Trùng hợp cộng cần gốc tự do. Oxy bắt gốc tự do trước monome, nên bề mặt nhựa tiếp xúc không khí luôn còn một lớp mỏng chưa đông.
+!nn Bốn giai đoạn: khởi tạo, lan truyền, chuyển chuỗi, kết thúc. // Khơi mào: nhiệt, hóa học (amin), ánh sáng (camphorquinone). // Trùng hợp luôn co và tỏa nhiệt. // Oxy, hydroquinone, eugenol ức chế trùng hợp.
+# Các monome thường gặp
+|Monome|Đặc điểm|Dùng ở đâu|
+|**MMA**|Nhỏ, rất loãng, dễ bay hơi, sôi ở 100,8°C, co nhiều|Phần lỏng của nhựa nền hàm|
+|**Bis-GMA**|Phân tử lớn, lõi cứng, có nhóm OH nên **rất nhớt**|Khuôn nhựa composite|
+|**TEGDMA**|Dài, linh hoạt, **loãng**; làm tăng co ngót và hút nước|Pha loãng bis-GMA|
+|**UDMA**|Linh hoạt hơn bis-GMA, ít nhớt hơn|Composite, khay cá nhân|
+|**HEMA**|Nhỏ, **ưa nước**, dễ gây dị ứng tiếp xúc|Keo dán, GIC lai|
+|**10-MDP**|Có nhóm phosphate, gắn được với canxi và oxit|Keo dán, xi măng cho zirconia|
+!fig 4-6 | Bis-GMA có lõi cứng và nhóm OH nên rất nhớt (trên). TEGDMA có chuỗi linh hoạt nên loãng (dưới). | 125
+**Mức độ chuyển đổi** là tỷ lệ liên kết đôi đã phản ứng. Composite chiếu đèn thường đạt khoảng 50–70%, không bao giờ đạt 100%. Mức chuyển đổi thấp thì vật liệu yếu, dễ đổi màu và còn nhiều monome dư.
+!nn Bis-GMA nhớt, TEGDMA loãng, UDMA ở giữa. // HEMA ưa nước, dễ gây dị ứng. // Mức chuyển đổi không bao giờ đạt 100%.
+# Tiêu chí chọn polymer cho nha khoa
+Một polymer tốt cần đủ bền, ổn định kích thước, dễ thao tác, có màu tự nhiên, trơ trong miệng, không gây hại cho mô và có giá hợp lý. Không polymer nào đạt đủ các tiêu chí. PMMA dễ làm và đẹp nhưng dễ gãy. Composite bền hơn nhưng co ngót và khó dán hơn.
+?? Vì sao phải đậy kín và tránh ánh sáng cho lọ keo dán, dù chưa chiếu đèn trám?
+=> Ánh sáng phòng và đèn ghế có một phần ánh sáng xanh, đủ kích hoạt camphorquinone từ từ. Mở nắp còn làm dung môi bay hơi, keo đặc lại và thấm kém. Vì vậy chỉ nhỏ keo ngay trước khi dùng và đậy nắp ngay.
+?? Một nền hàm bị nứt li ti sau khi bệnh nhân lau bằng cồn mỗi ngày. Giải thích bằng cấu trúc polymer.
+=> Dung môi như cồn thấm vào giữa các chuỗi, làm giảm lực liên kết ở bề mặt. Ứng suất dư sẵn có được giải phóng thành các vết nứt nhỏ. Nhựa có nhiều liên kết ngang thì chống hiện tượng này tốt hơn.
+?? Bác sĩ muốn composite loãng để dễ thao tác nên chọn loại có nhiều TEGDMA. Phải chấp nhận điều gì?
+=> TEGDMA là phân tử nhỏ, có nhiều liên kết đôi trên cùng thể tích nên co ngót tăng. TEGDMA cũng ưa nước hơn nên vật liệu hút nước và đổi màu nhiều hơn. Dễ thao tác đổi lấy nguy cơ hở bờ cao hơn.

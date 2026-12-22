@@ -1,0 +1,51 @@
+> Nhờ dán, miếng trám không còn cần xoang to để tự giữ. Bài này giải thích hệ thống dán gồm những gì, vì sao ngà khó dán hơn men, và vì sao mỗi bước trên lâm sàng đều có lý do.
+# Dính, dán và bít kín
+|Thuật ngữ|Nghĩa|
+|**Dính** (adhesion)|Lực hút giữa hai bề mặt khi tiếp xúc rất sát|
+|**Dán** (bonding)|Quá trình gắn vật liệu vào răng qua một chất trung gian|
+|**Bít kín** (sealing)|Không còn khe cho dịch và vi khuẩn đi qua|
+Dán chắc chưa chắc đã kín. Một phục hồi có thể không bong nhưng vẫn có khe nhỏ ở bờ.
+!fig 14-2 | Băng keo dính chặt trên mặt bàn nhưng vẫn còn bọt khí ở giao diện: dính mà chưa kín. | 105
+Dán vào răng là quá trình **trao đổi**: lấy đi một phần khoáng của răng, thay bằng nhựa, rồi nhựa trùng hợp và cài vào mô răng.
+@lay 3 2-2
+!fig 14-7 | Men sau xoi mòn 30 giây và 60 giây: xoi mòn lâu hơn không làm lỗ sâu thêm đáng kể. | 105
+# Thành phần của hệ thống dán
+|Thành phần|Chất điển hình|Nhiệm vụ|
+|**Chất xoi mòn**|Axit phosphoric 37% dạng gel|Lấy lớp mùn, tạo lỗ nhỏ|
+|**Primer**|HEMA, monome axit, dung môi|Thấm vào ngà ẩm, giữ lưới collagen mở|
+|**Keo** (bond)|Bis-GMA, UDMA, HEMA|Phủ kín, nối với composite|
+|**Chất khơi mào**|Camphorquinone|Trùng hợp khi chiếu đèn|
+|**Hạt độn nano**|Silica|Lớp keo bền hơn, bớt lớp ức chế oxy|
+**Vì sao cần primer?** Ngà ướt nên ưa nước, còn composite kỵ nước. Primer có hai đầu: đầu ưa nước đi vào ngà, đầu kia trùng hợp được với nhựa. Nhờ vậy hai bề mặt khác nhau nối được với nhau.
+**Vì sao axit ở dạng gel?** Gel nằm đúng chỗ, không chảy lên nướu và ngà. Gel có màu để dễ thấy và rửa sạch.
+!fig 14-8 | Axit lỏng chảy ra ngoài vùng cần xoi mòn; gel nằm đúng vị trí. | 105
+## Dung môi của primer
+|Dung môi|Ưu điểm|Cần lưu ý|
+|**Acetone**|Kéo nước đi mạnh, bay hơi nhanh|Rất nhạy với độ ẩm; ngà khô thì thấm kém; đóng nắp lọ ngay|
+|**Ethanol**|Cân bằng|Phải thổi đủ lâu|
+|**Nước**|Làm lưới collagen bị xẹp nở lại|Khó bay hơi, thổi lâu hơn|
+Dung môi còn sót làm keo trùng hợp kém và để lại lỗ nước. Vì vậy phải thổi đến khi lớp keo **không còn gợn sóng**.
+!truyen Acetone bay hơi rất nhanh. Để mở nắp thì keo đặc lại và khó thấm vào ngà. Nhỏ keo ngay trước khi dùng và đậy nắp liền.
+!nn Primer nối ngà ưa nước với nhựa kỵ nước. // Acetone nhạy với độ ẩm nhất. // Thổi hết dung môi trước khi chiếu đèn.
+@lay 3 3-3
+@lay 3 4-4
+# Độ bền dán: hiểu con số thế nào?
+Độ bền dán đo bằng lực kéo hoặc lực xé chia cho diện tích, đơn vị MPa. Dán men sau xoi mòn thường khoảng 20 MPa trở lên. Dán ngà với hệ keo tốt có thể tương đương lúc đầu nhưng **giảm dần theo thời gian**.
+Ba điều cần thận trọng khi đọc quảng cáo:
+- Số đo thay đổi theo cách thử. Mẫu càng nhỏ thì số MPa càng cao. Không so sánh số liệu từ hai nghiên cứu khác phương pháp.
+- Số đo sau 24 giờ không cho biết độ bền sau 5 năm.
+- Bằng chứng tốt nhất là **tỷ lệ còn giữ được của phục hồi cổ răng không sâu** trên lâm sàng, vì loại xoang này không có lưu giữ cơ học.
+# Dán trong những trường hợp khác
+## Dán mắc cài
+Xoi mòn men 15–30 giây → rửa → thổi khô → bôi primer → đặt mắc cài với xi măng nhựa → lấy phần thừa → chiếu đèn từ nhiều phía. Độ bền dán khoảng 6–8 MPa là đủ dùng. Dán **quá chắc** cũng không tốt, vì khi tháo có thể vỡ men.
+## Dán trong ống tủy
+Ống tủy có rất nhiều thành và gần như không có mặt tự do, nên **C-factor rất cao**. Ánh sáng khó tới đáy. NaOCl dùng khi bơm rửa để lại oxy, cản trở trùng hợp. Vì vậy nên rửa kỹ, dùng xi măng nhựa **lưỡng trùng hợp** và không kỳ vọng dán giúp chân răng chắc hơn nhiều.
+## Trám bít hố rãnh
+Đây là ứng dụng dán đơn giản và hiệu quả nhất. Men được xoi mòn, nhựa lỏng chảy vào rãnh. Thất bại hầu hết do **nhiễm nước bọt** khi làm (Bài 21).
+!nn Dán chắc chưa chắc đã kín. // Dán mắc cài không cần quá chắc. // Trong ống tủy: C-factor cao, dùng lưỡng trùng hợp.
+?? Cùng một lọ keo dung môi acetone, để mở nắp cả buổi. Miếng trám buổi chiều bong nhiều hơn buổi sáng. Giải thích.
+=> Acetone bay hơi làm keo đặc lại. Keo đặc khó thấm vào lưới collagen và ít kéo nước ra. Lớp lai mỏng, còn nước nên dán kém. Cần đóng nắp ngay và chỉ nhỏ keo khi sắp dùng.
+?? Vì sao xoi mòn ngà 60 giây "cho chắc" lại làm phục hồi mau hỏng?
+=> Axit khử khoáng ngà sâu hơn mức keo có thể thấm tới. Đáy vùng khử khoáng còn collagen trần, không có khoáng và không có nhựa bảo vệ. Vùng này bị nước và enzyme MMP phân hủy, lớp dán yếu dần và rò rỉ.
+?? Răng sữa và răng nhiễm fluor đều cần xoi mòn lâu hơn hoặc mài nhẹ trước. Lý do có giống nhau không?
+=> Không. Răng sữa thường có lớp men ngoài ít cấu trúc trụ, axit tạo ít lỗ. Răng nhiễm fluor có lớp ngoài giàu fluorapatite, khó tan trong axit. Cả hai đều dẫn tới ít vi lưu, vì vậy mài nhẹ lớp ngoài giúp ích cho cả hai.
