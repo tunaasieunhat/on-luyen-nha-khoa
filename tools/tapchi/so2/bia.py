@@ -8,7 +8,7 @@ def bia():
     s += P('M112,770 C20,760 10,580 104,560 C124,640 118,710 112,770 Z M888,770 C980,760 990,580 896,560 C876,640 882,710 888,770 Z', '#9A9490', INK, 7.5)
     s += P('M300,640 q80,-42 170,-40', K0, '#fff', 20, 'opacity=".5"') + P('M460,586 q20,-70 74,-60 M520,584 q26,-54 70,-34', K0, INK, 9)
     for i in (-1, 1):
-        x = 500 + i * 190; s += P(f'M{x+i*76},{700} L{x-i*60},{746} L{x+i*76},{792}', K0, INK, 13) + P(f'M{x+i*92},{640} Q{x},{606} {x-i*76},{664}', K0, INK, 13.5)
+        x = 500 + i * 190; s += P(f'M{x+i*76},{700} L{x-i*60},{746} L{x+i*76},{792}', K0, INK, 13) + P(f'M{x+i*104},{672} Q{x+i*10},{640} {x-i*72},{704}', K0, INK, 13.5)
     s += P('M470,770 q30,34 60,0', K0, INK, 9) + P('M330,556 C420,540 580,540 676,558 M380,524 C440,512 560,512 622,526', K0, '#B98560', 7)
     # miệng
     s += P('M168,900 C300,850 700,850 832,900 C900,1080 830,1420 500,1424 C170,1420 100,1080 168,900 Z', '#8A3B42', INK, 8.5)
@@ -29,7 +29,6 @@ def bia():
     s += R(-14, -14, W + 28, 406, 0, '#4F83D9', K0, 0) + loang(0, 0, W, 392, '#8FB5F0', 6, .3, 4) + P('M-10,392 C300,386 700,398 1010,391', K0, INK, 9)
     s += f'<g transform="translate(500,290) rotate(-1.6)">' + ''.join(f'<text class="to" font-size="190" text-anchor="middle" x="{a}" y="{b}" fill="{f}" stroke="{k}" stroke-width="{q}" stroke-linejoin="round" textLength="880" lengthAdjust="spacingAndGlyphs">VÌ RĂNG?</text>' for a, b, f, k, q in ((7, 9, INK, INK, 24), (0, 0, INK, INK, 24), (0, 0, '#FFF3CF', 'none', 0))) + '</g>'
     s += logo(50, 24, 76, 5) + f'<text class="tua" x="142" y="76" font-size="42" fill="#fff">Ôn Luyện Nha Khoa</text>' + T('Số 2', 950, 76, 40, '#fff', neo='end') + T('Tạp chí truyện tranh Răng - Hàm - Mặt', 500, 366, 42, '#fff')
-    s += chuto(['Trám xong', 'sao vẫn *ê*?'], 54, 500, 106)
-    s += G('translate(822,492) rotate(7)', C(0, 0, 118, '#FFE27A', INK, 8) + T('10', 0, 22, 112, INK, 'to') + T('câu hỏi', 0, 66, 42))
+    s += chuto(['Trám xong', 'sao vẫn *ê*?'], 500, 494, 106, neo='middle')
     s += G('translate(500,1360)', R(-262, -34, 524, 66, 12, '#fff', INK, 6) + T('Tài liệu mang tính tham khảo', 0, 12, 38))
     return s
