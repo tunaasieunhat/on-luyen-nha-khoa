@@ -25,16 +25,17 @@ h3{font-size:14pt;color:#fff;background:AC;padding:4px 10px;border-radius:4px;ma
 h4{font-size:13pt;color:AC;margin:12px 0 4px;break-after:avoid}
 p{margin:4px 0}ul,ol{margin:3px 0 6px;padding-left:22px}li{margin:2px 0}
 figure{margin:8px auto;text-align:center;break-inside:avoid}
-figure img{max-width:100%;max-height:92mm;border:1px solid #cfd8e3;border-radius:4px}
+figure img{max-width:min(100%,135mm);max-height:68mm;padding:5px;background:#fff;border:1px solid #cfd8e3;border-radius:4px}
 figcaption{font-size:10.5pt;font-style:italic;color:#444;margin-top:3px}
-.row2,.row3{display:flex;gap:10px;align-items:flex-start;break-inside:avoid}.row2 figure,.row3 figure{flex:1;min-width:0}
+.row2,.row3{display:flex;gap:10px;align-items:flex-start;break-inside:avoid}.row2 figure,.row3 figure{flex:1;min-width:0}.row2 img,.row3 img{max-height:46mm}
 .tip,.warn,.th-note{border-left:5px solid #2E75B6;background:#eef4fb;padding:6px 10px;border-radius:4px;margin:8px 0;break-inside:avoid}
 .tip,.th-note.tip{background:#eaf4ea;border-color:#2e7d32}.warn,.th-note.warn{background:#fff3e0;border-color:#e65100}
 .th-note p{margin:3px 0}
-table{border-collapse:collapse;width:100%;margin:8px 0;font-size:11.5pt}tr{break-inside:avoid}tr:first-child{break-after:avoid}
+table{border-collapse:collapse;width:calc(100% - 2px);margin:8px 0;font-size:11.5pt}tr{break-inside:avoid}tr:first-child{break-after:avoid}
 th,td{border:1px solid #9fb3c8;padding:4px 6px;vertical-align:top}th{background:#dbe7f3}
 table.qa td:nth-child(2){font-family:Consolas,'DejaVu Sans Mono',monospace;font-size:10pt;color:#1F4E79;font-weight:bold;word-break:break-all}
-.bk{background:#f6f8fb;border:1px dashed #9fb3c8;padding:6px 10px;border-radius:4px}
+.vd{background:#fff8e6;border-left:5px solid #c98a00;padding:6px 10px;border-radius:4px;margin:8px 0;break-inside:avoid}
+.vd p,.bk p,.tip p{margin:3px 0}.bk{break-inside:avoid;margin:10px 0;background:#f6f8fb;border:1px dashed #9fb3c8;padding:6px 10px;border-radius:4px}
 code{font-family:Consolas,'DejaVu Sans Mono',monospace;font-size:10pt;background:#f3f5f8;padding:1px 3px;border-radius:3px}
 .tocp h2{font-size:22pt;color:AC;margin:0 0 4px}.tocp .sj{font-size:13pt;margin:0 0 12px;color:#444}
 .tocp td.n{white-space:nowrap;font-weight:700}.tocp td.pg{text-align:right;white-space:nowrap}.tocp td.s{font-size:10.5pt;color:#333}
