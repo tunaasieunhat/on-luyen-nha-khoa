@@ -26,7 +26,6 @@ def bia():
     s += R(-14, -14, W + 28, 406, 0, '#5E9E8B', K0, 0) + loang(0, 0, W, 392, '#9CD0BF', 6, .3, 4) + P('M-10,392 C300,386 700,398 1010,391', K0, INK, 9)
     s += f'<g transform="translate(500,290) rotate(-1.6)">' + ''.join(f'<text class="to" font-size="190" text-anchor="middle" x="{a}" y="{b}" fill="{f}" stroke="{k}" stroke-width="{q}" stroke-linejoin="round" textLength="880" lengthAdjust="spacingAndGlyphs">VÌ RĂNG?</text>' for a, b, f, k, q in ((7, 9, INK, INK, 24), (0, 0, INK, INK, 24), (0, 0, '#FFF3CF', 'none', 0))) + '</g>'
     s += logo(50, 24, 76, 5) + f'<text class="tua" x="142" y="76" font-size="42" fill="#fff">Ôn Luyện Nha Khoa</text>' + T('Số 1', 950, 76, 40, '#fff', neo='end') + T('Tạp chí truyện tranh Răng - Hàm - Mặt', 500, 366, 42, '#fff')
-    s += chuto(['*Lần đầu*'], 50, 516, 134) + chuto(['của sinh viên', 'Răng Hàm Mặt'], 54, 588, 56, lh=1.14)
-    s += G('translate(836,520) rotate(7)', C(0, 0, 112, '#FFE27A', INK, 8) + T('20', 0, 20, 100, INK, 'to') + T('lần đầu', 0, 64, 42))
+    s += chuto(['*Lần đầu*'], 500, 528, 146, neo='middle') + chuto(['của sinh viên Răng Hàm Mặt'], 500, 604, 58, neo='middle')
     s += G('translate(500,1372)', R(-262, -34, 524, 62, 12, '#fff', INK, 6) + T('Tài liệu mang tính tham khảo', 0, 9, 38))
     return s
