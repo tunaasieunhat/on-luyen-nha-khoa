@@ -4,32 +4,6 @@ SO, MAU = 2, BACHA
 HOI = ['Vì sao *thổi khô*', 'ngà lại hỏng?']
 TUA = 'Sợi mì hết nước'
 def hoi_(o, x0, y0, x1, n=4, cach=34): return ''.join(P(f'M{o.X(x0):.0f},{o.Y(y0)+i*cach:.0f} Q{o.X((x0+x1)/2):.0f},{o.Y(y0)+i*cach-24:.0f} {o.X(x1):.0f},{o.Y(y0)+i*cach:.0f}', K0, '#fff', 9, 'opacity=".9" stroke-dasharray="60 22"') for i in range(n))
-MO = dict(boi='tia:#17B794,#35C9A8,.3,.5', nv=[('men', .27, .5, 1.75, dict(mat='gian', mieng='cuoito', tay=((-92, 232), (128, 150)), do='xit', gang=True)),
-   ('cola', .62, .66, 1.25, dict(mat='xiet', mieng='meo', ngh=38, h=200)), ('cola', .78, .74, 1.3, dict(mat='chong', mieng='hela', ngh=62, h=200)), ('cola', .9, .62, 1.15, dict(mat='soc', mieng='o', ngh=30, h=200)), ('giot', .74, .47, 1.0, dict(mat='khoc' if 0 else 'xiet', mieng='hela', tay='len', ngh=24)), ('giot', .92, .42, .8, dict(mat='soc', mieng='o', tay='len', ngh=30))],
-   duoi=lambda o: hoi_(o, .5, .5, 1.0, 6, 60), sfx=[('XÌÌÌ!', .72, .335, 118, '#fff', -8)])
-T1 = ([(1, [1.35, 1], 18), (1.15, [1]), (1.05, [1, 1.1], 16)], [
-  dict(boi='lab', chu='Giờ thực tập dán', nv=[('nga', .27, .72, .9, dict(mat='thuong', mieng='noi', tay='cam', do='so')), ('men', .76, .72, .92, dict(mat='cuoi', mieng='cuoito', tay='gio', do='xit', gang=True))],
-    noi=[(0, 'Rửa axit xong rồi. Bước tiếp theo là…'), (1, 'Thổi cho *khô queo*, vậy mới dính chắc!')]),
-  dict(boi='tia:#1F5EFF,#5C8BFF,.4,.6', nv=[('men', .36, .64, 1.15, dict(mat='gian', mieng='nghien', tay=((-92, 232), (120, 130)), do='xit', gang=True))], duoi=lambda o: hoi_(o, .66, .5, 1.02, 4, 38), sfx=[('XÌÌÌÌ!', .56, .16, 78, '#FFE45C', -5)]),
-  dict(boi='lai', chu='Cùng lúc đó, trên mặt ngà…', nv=[('cola', .16, .42, 1.0, dict(mat='cuoi', mieng='cuoito', h=170, tay='len')), ('giot', .3, .56, .62, dict(mat='cuoi', mieng='cuoi')), ('cola', .44, .46, 1.0, dict(mat='thuong', mieng='noi', h=160)), ('giot', .59, .52, .66, dict(mat='thuong', mieng='cuoi')), ('cola', .74, .43, 1.0, dict(mat='nham', mieng='cuoi', h=168)), ('giot', .89, .6, .6, dict(mat='cuoi', mieng='cuoito'))],
-    nhan=[('ngà bên dưới', .5, .94), ('sợi collagen', .1, .8)], noi=[(2, 'Axit lấy hết khoáng rồi. Tụi mình đứng thẳng được là nhờ có *nước*.')]),
-  dict(boi='lai', duoi=lambda o: hoi_(o, -.02, .2, .9, 5, 50), nv=[('giot', .2, .58, .7, dict(mat='xiet', mieng='hela', tay='len', ngh=30)), ('giot', .85, .5, .66, dict(mat='soc', mieng='o', tay='len', ngh=36)), ('cola', .52, .62, .85, dict(mat='soc', mieng='hela', h=110, ngh=16, tay='len'))],
-    noi=[(2, 'Nước ơi, đừng đi!', dict(n=1, o=(.5, .17)))]),
-  dict(boi='lai', nv=[('cola', .2, .6, .95, dict(mat='chong', mieng='meo', h=150, ngh=-72)), ('cola', .5, .72, .95, dict(mat='nham', mieng='meo', h=150, ngh=-84)), ('cola', .74, .56, .95, dict(mat='chong', mieng='mim', h=140, ngh=-64))], sfx=[('XẸP…', .72, .18, 78, '#F0CF9A', 6)],
-    noi=[(0, 'Xẹp… hết… rồi…')]),
-])
-T2 = ([(1.1, [1]), (1.08, [1, 1.1], 16), (1.08, [1, 1.15], 14)], [
-  dict(boi='lai', chu='Primer và nhựa dán tới', nv=[('moi', .16, .5, .85, dict(mat='soc', mieng='noi', tay='len', nhan='primer')), ('mono', .36, .52, .75, dict(mat='lolang', mieng='mim', tay='chong', nhan='monome nhựa')), ('cola', .53, .72, .8, dict(mat='nham', mieng='meo', h=150, ngh=-82)), ('cola', .78, .66, .85, dict(mat='chong', mieng='noi', h=140, ngh=-76))],
-    noi=[(0, 'Cho tụi tui *thấm vô* với!'), (3, 'Sợi dính chùm rồi, hết chỗ chen…')]),
-  dict(boi='ong1', nv=[('giot', .3, .56, .85, dict(mat='cuoi', mieng='cuoito', tay='day')), ('giot', .56, .64, .75, dict(mat='lap', mieng='cuoito', tay='day')), ('ad', .84, .62, .85, dict(mat='xiet', mieng='hela', tay='len', nhan='sợi Aδ'))],
-    noi=[(0, 'Dưới lớp keo còn *trống* nè, chạy thôi!'), (2, 'LẠI NỮA?!', dict(k='het'))]),
-  dict(boi='pk3', nv=[('tuy', .3, .66, 1.0, dict(mieng='noi', tay='cam', do='bong', gang=True))],
-    noi=[(0, 'Thấm, đừng thổi khô. Mặt ngà phải còn *ẩm bóng* mà không đọng vũng.')]),
-  dict(boi='lai', nv=[('cola', .2, .44, .95, dict(mat='lap', mieng='cuoito', h=150, tay='len')), ('giot', .42, .56, .66, dict(mat='cuoi', mieng='cuoito', tay='len')), ('cola', .64, .5, .95, dict(mat='cuoi', mieng='cuoito', h=140, tay='len')), ('moi', .87, .58, .62, dict(mat='cuoi', mieng='cuoi'))],
-    noi=[(0, 'Có nước là *đứng dậy* liền!')]),
-  dict(boi='mau:#FFE7B8', nv=[('men', .3, .74, .92, dict(mat='chong', mieng='meo', tay='omdau')), ('nga', .76, .74, .9, dict(mat='lim', mieng='nhech', tay='khoanh'))],
-    noi=[(0, 'Khô quá hỏng, ướt quá cũng hỏng?!'), (1, 'Y như nấu mì. Ông nấu lần nào cũng *nhão*.')]),
-])
 def h_baam():
     s = R(0, 0, 1000, 330, 0, '#fff', K0, 0)
     for i, (t, m) in enumerate((('Quá khô', '#C62F22'), ('Ẩm vừa đủ', '#0C7A5A'), ('Quá ướt', '#C62F22'))):

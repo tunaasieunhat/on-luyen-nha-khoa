@@ -26,10 +26,10 @@ def bia():
     s += P('M500,846 C440,790 330,806 262,896 C330,882 420,900 500,872 C580,900 670,882 738,896 C670,806 560,790 500,846 Z', '#4E4448', INK, 7)
     for x, y, k in ((82, 560, 1.7), (924, 500, 2.0), (70, 860, 1.2), (940, 850, 1.3)): s += bando(x, y, k)
     # tên tạp chí
-    s += R(0, 0, W, 392, 0, '#4F83D9', K0, 0) + loang(0, 0, W, 392, '#8FB5F0', 6, .3, 4) + P('M-10,392 C300,386 700,398 1010,391', K0, INK, 9)
+    s += R(-14, -14, W + 28, 406, 0, '#4F83D9', K0, 0) + loang(0, 0, W, 392, '#8FB5F0', 6, .3, 4) + P('M-10,392 C300,386 700,398 1010,391', K0, INK, 9)
     s += f'<g transform="translate(500,290) rotate(-1.6)">' + ''.join(f'<text class="to" font-size="190" text-anchor="middle" x="{a}" y="{b}" fill="{f}" stroke="{k}" stroke-width="{q}" stroke-linejoin="round" textLength="880" lengthAdjust="spacingAndGlyphs">VÌ RĂNG?</text>' for a, b, f, k, q in ((7, 9, INK, INK, 24), (0, 0, INK, INK, 24), (0, 0, '#FFF3CF', 'none', 0))) + '</g>'
-    s += logo(50, 24, 76, 5) + f'<text class="tua" x="142" y="76" font-size="42" fill="#fff">Ôn Luyện Nha Khoa</text>' + T('Số 1 · tháng 12/2026', 950, 76, 40, '#fff', neo='end') + T('Tạp chí truyện tranh Răng - Hàm - Mặt', 500, 366, 42, '#fff')
+    s += logo(50, 24, 76, 5) + f'<text class="tua" x="142" y="76" font-size="42" fill="#fff">Ôn Luyện Nha Khoa</text>' + T('Số 2', 950, 76, 40, '#fff', neo='end') + T('Tạp chí truyện tranh Răng - Hàm - Mặt', 500, 366, 42, '#fff')
     s += chuto(['Trám xong', 'sao vẫn *ê*?'], 54, 500, 106)
-    s += G('translate(822,492) rotate(7)', C(0, 0, 118, '#FFE27A', INK, 8) + T('10', 0, 6, 100, INK, 'to') + T('câu hỏi', 0, 46, 38) + T('80 trang', 0, 82, 34))
+    s += G('translate(822,492) rotate(7)', C(0, 0, 118, '#FFE27A', INK, 8) + T('10', 0, 22, 112, INK, 'to') + T('câu hỏi', 0, 66, 42))
     s += G('translate(500,1360)', R(-262, -34, 524, 66, 12, '#fff', INK, 6) + T('Tài liệu mang tính tham khảo', 0, 12, 38))
     return s

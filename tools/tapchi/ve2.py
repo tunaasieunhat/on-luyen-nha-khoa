@@ -2,6 +2,7 @@
 import re
 from ve import *
 from ve import mix_, DEM, NHAT
+SOBAO = os.environ.get('SO', '2')    # số báo đang dựng
 def Ong(d, w, mau, sw): return P(net.ong(d, w), mau, INK, sw)
 
 # ---------- nhân vật li ti ----------
@@ -120,7 +121,7 @@ def boi(ten, x, y, w, h):
     finally: NHAT[0] = 0
     if t == 'tia': return s
     tr = {'dem': '#8A92D8', 'tuy': '#FFE0DE', 'mieng': '#E48A92'}.get(t, '#FFFFFF')
-    return s + loang(x, y, w, h, tr, 4, .3) + (loang(x, y + h * .4, w, h * .6, {'quan': '#D79A62', 'pk1': '#7FB3A6', 'pk2': '#7FB3A6', 'pk3': '#7FB3A6', 'mau': mix(ten[4:11], INK, .3) if t == 'mau' else ''}.get(t, '#8A7F92'), 3, .10 if t != 'mau' else .06, 5))
+    return s + loang(x, y, w, h, tr, 4, .3) + (loang(x, y + h * .4, w, h * .6, {'quan': '#D79A62', 'pk1': '#7FB3A6', 'pk2': '#7FB3A6', 'pk3': '#7FB3A6', 'mau': mix(ten[4:11], INK, .3) if t == 'mau' else ''}.get(t, '#8A7F92'), 3, .10 if t in ('pk1', 'pk2', 'pk3', 'quan') else .05, 5))
 def _boi(ten, x, y, w, h):
     t, *q = ten.split(':'); q = q[0].split(',') if q else []
     if t == 'mau': return R(x, y, w, h, 0, q[0], K0, 0) + cham(x, y, w, h, mix(q[0], '#ffffff' if len(q) > 1 else INK, .16 if len(q) < 2 else .4))
@@ -210,18 +211,21 @@ def xep(o, thoai, dau, vatcan, ten):
         if not ung: ds = can(ws, size, 8); ung = [(ds, max(d[1] for d in ds) + 46, len(ds) * size * 1.12 + 30)]
         ks = []
         for ds, bw, bh in ung:
-            r0 = abs(math.log((bw / bh) / 2.0)) * 26
-            if 'o' in tc: vt = [(o.X(tc['o'][0]) - bw / 2, o.Y(tc['o'][1]) - bh / 2)]
+            r0 = abs(math.log((bw / bh) / 2.2)) * 40 + max(0, len(ds) - 3) * 45; goc_ = None
+            if 'o' in tc:   # chỗ gợi ý, được nhích quanh đó để khỏi đè chữ khác
+                goc_ = (o.X(tc['o'][0]) - bw / 2, o.Y(tc['o'][1]) - bh / 2); a0, a1, b0, b1 = o.ix0 + 8, o.ix1 - 8 - bw, o.y + 9, o.y + o.h - 9 - bh
+                vt = list({(min(max(goc_[0] + a * 18, a0), max(a0, a1)), min(max(goc_[1] + b * 14, b0), max(b0, b1))) for a in range(-7, 8) for b in range(-5, 6)})
             else:
                 x0, x1, y0, y1 = o.ix0 + 9, o.ix1 - 9 - bw, o.y + 9, o.y + o.h - 9 - bh
                 vt = [(x0 + (x1 - x0) * a / 13, y0 + (y1 - y0) * b / 17) for a in range(14) for b in range(18)] if x1 >= x0 and y1 >= y0 else [(max(x0, (x0 + x1) / 2), y0)]
             for bx, by in vt:
-                B = (bx, by, bx + bw, by + bh); c = r0 + (by - o.y) * .05
+                B = (bx, by, bx + bw, by + bh); c = r0 + (by - o.y) * .05 + (math.hypot(bx - goc_[0], by - goc_[1]) * .5 if goc_ else 0)
                 for h in dau: c += giao(B, h) / 90 * (1.0)
                 for v in vatcan: c += giao(B, v) / 60
                 if mg:
                     ex, ey = min(max(mg[0], B[0]), B[2]), min(max(mg[1], B[1]), B[3]); c += math.hypot(ex - mg[0], ey - mg[1]) * .42
                     if by + bh > mg[1] - 10: c += 60
+                    if dn and by + bh > dn[1] + 14 and not goc_: c += 55
                     if by > mg[1]: c += 90
                     ct = ((B[0] + B[2]) / 2, (B[1] + B[3]) / 2)
                     for h in dau:

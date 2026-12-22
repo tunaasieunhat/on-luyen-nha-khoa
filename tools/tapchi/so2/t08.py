@@ -4,24 +4,7 @@ SO, MAU = 8, '#E0322B'
 HOI = ['Vì sao uống không đau,', '*cắn mới đau?*']
 TUA = 'Lần này là êm'
 def rangtren(x, y, s, mat, mieng, **k): return li('rang', x, y, s, mat, mieng, None, ngh=180, **k)
-MO = dict(boi='tia:#E0322B,#EC5A54,.5,.62', nv=[('bay', .5, .53, 2.3, dict(mat='xiet', mieng='hela', tay=((-120, 180), (30, 128)), do='banhmi', them=('nhoi',)))], sfx=[('CỤP!', .19, .4, 120, '#FFE45C', -12), ('Á!', .85, .44, 100, '#fff', 10)])
 def lx2(o, x, y, k=0): return ''.join(P(f'M{o.X(x)-86+i*26:.0f},{o.Y(y)+40:.0f} l{(-12,12)[i%2]},22 l{(24,-24)[i%2]},18 l{(-12,12)[i%2]},22', K0, '#FF9EAE', 8) for i in range(0, 7) if i in (0, 1, 5, 6))
-T1 = ([(1.05, [1]), (1.1, [1, 1.1], 18), (1.1, [1])], [
-  dict(boi='quan', chu='Một ngày sau khi trám răng 46', nv=[('bay', .36, .68, 1.02, dict(mat='cuoi', mieng='cuoito', tay=((-92, 232), (112, 140)), do='banhmi')), ('ship', .8, .7, .92, dict(mat='thuong', mieng='cuoito', tay='nhun'))],
-    noi=[(0, 'Uống đá *hết ê* rồi. Giờ tới lượt ổ bánh mì!'), (1, 'Bánh mì nóng giòn luôn chú!')]),
-  dict(boi='mau:#FFD98F', nv=[('bay', .5, .62, 1.3, dict(mat='nham', mieng='cuoito', tay='an', do='banhmi'))], sfx=[('CỤP!', .5, .14, 88, '#E0322B', -5)]),
-  dict(boi='tia:#E0322B,#EC5A54', nv=[('bay', .5, .64, 1.35, dict(mat='soc', mieng='hela', tay='omma', them=('nhoi', 'mohoi')))], sfx=[('Á Á Á!', .5, .15, 88, '#fff', 6)]),
-  dict(boi='pk2', nv=[('bay', .18, .74, .92, dict(mat='lolang', mieng='mim', tay='omma')), ('men', .5, .73, .92, dict(mat='gian', mieng='hela', tay='gio')), ('tuy', .82, .72, .92, dict(mat='gian', mieng='noi', tay='gio', lat=True))],
-    noi=[(1, 'Đau khi cắn là *viêm tủy!* Khoan lấy tủy liền!', dict(o=(.36, .17), n=2)), (2, '*Khoan đã*, đừng khoan!', dict(o=(.82, .16)))]),
-])
-T2 = ([(1.25, [1]), (1.05, [1.05, 1], 16), (.95, [1, 1.25], 14)], [
-  dict(boi='mau:#B9364B', phong=1.0, duoi=lambda o: P(f'M{o.x-9},{o.Y(.8)} Q{o.X(.5)},{o.Y(.74)} {o.x+o.w+9},{o.Y(.8)} V{o.y+o.h+9} H{o.x-9} Z', '#FF9FAA', INK, 6) + P(f'M{o.x-9},{o.Y(.12)} Q{o.X(.5)},{o.Y(.18)} {o.x+o.w+9},{o.Y(.12)} V{o.y-9} H{o.x-9} Z', '#FF9FAA', INK, 6), nv=[('rang', .22, .27, 1.0, dict(mat='gian', mieng='noi', nguoc=True)), ('rang', .22, .72, 1.0, dict(mat='xiet', mieng='meo', tram='cao', them=('mohoi',))), ('rang', .82, .24, .95, dict(mat='nham', mieng='cuoi', nguoc=True)), ('rang', .82, .79, .95, dict(mat='nham', mieng='cuoi'))],
-    noi=[(0, 'Sao bữa nay mày *cao* dữ vậy? Đụng tao hoài!', dict(o=(.52, .2), n=2)), (1, 'Tại hôm qua người ta đội cho em cái *mũ*…', dict(o=(.53, .78), n=2))], nhan=[('răng 16', .07, .3), ('răng 46', .07, .72), ('miếng trám cao', .47, .5, .27, .505)]),
-  dict(boi='mau:#FFE3E0', nv=[('lx', .26, .5, .95, dict(mat='xiet', mieng='hela')), ('lx', .52, .58, .95, dict(mat='chong', mieng='meo')), ('lx', .78, .52, .95, dict(mat='lolang', mieng='mim'))], nhan=[('dây chằng nha chu', .5, .92)], noi=[(0, 'Bữa nào cũng bị *giã*, chịu hết nổi!')]),
-  dict(boi='pk3', nv=[('tuy', .33, .71, .95, dict(mat='thuong', mieng='noi', tay='cam', do='giaycan', gang=True))], noi=[(0, 'Cắn nhẹ nha chú… Thấy chưa, giấy in một chấm *đậm* ngay đây.')]),
-  dict(boi='mau:#FFF6DF', duoi=lambda o: li('rang', o.X(.5), o.Y(.66), 1.1, 'nham', 'cuoi', None, tram='com')[0] + P(f'M{o.X(.86)},{o.Y(.12)} L{o.X(.61)},{o.Y(.32)}', K0, INK, 26) + P(f'M{o.X(.86)},{o.Y(.12)} L{o.X(.61)},{o.Y(.32)}', K0, '#C8D3E0', 17) + C(o.X(.58), o.Y(.345), 14, '#8E9BB0', INK, 5), sfx=[('RÈ RÈ…', .3, .2, 56, '#1398C7', -6)]),
-  dict(boi='tia:#17B794,#35C9A8', nv=[('bay', .33, .72, .95, dict(mat='cuoi', mieng='cuoito', tay=((-92, 232), (112, 140)), do='banhmi')), ('nga', .8, .76, .8, dict(mat='cuoi', mieng='cuoito', tay='nhun'))], noi=[(0, 'Hết *ê*, giờ chỉ còn *êm*!')]),
-])
 def h_cao():
     s = R(0, 0, 1000, 350, 0, '#fff', K0, 0)
     for i in (0, 1):

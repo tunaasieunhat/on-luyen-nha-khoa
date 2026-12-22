@@ -11,7 +11,7 @@ def dongbo(t, x, y, w, size=26, f=INK, lh=1.25, font=None, cls='tay', neo='start
     ds.append(cur)
     return ''.join(f'<text x="{x}" y="{y+i*size*lh:.0f}" class="{cls}" font-size="{size}" fill="{f}" text-anchor="{neo}"{f" font-weight=%s" % dam if dam else ""}>{e(d)}</text>' for i, d in enumerate(ds)), len(ds)
 def nhanvat(so):
-    s = R(0, 0, W, H, 0, '#1F5EFF', K0, 0) + cham(0, 0, W, 500, '#3E77FF', 9, 'tr', 13) + chuto(['Dàn nhân vật'], 54, 140, 96) + T('Gặp mặt sáu người trước khi vào truyện', 58, 192, 36, '#fff', neo='start')
+    s = R(-14, -14, W + 28, H + 28, 0, '#6F8FCB', K0, 0) + cham(0, 0, W, 500, '#3E77FF', 9, 'tr', 13) + chuto(['Dàn nhân vật'], 54, 140, 96) + T('Gặp mặt sáu người trước khi vào truyện', 58, 192, 36, '#fff', neo='start')
     ds = [('nga', 'Ngà', 'Sinh viên năm 4', 'Nhạy cảm, hay hỏi “vì sao”. Đụng chút là la, y như ngà răng.', 'lap', 'cuoito', 'chi', {}), ('men', 'Men', 'Sinh viên năm 4', 'Cứng đầu, tỉnh bơ, thích làm cho lẹ. Ít khi thấy ê.', 'lim', 'nhech', 'khoanh', {}), ('tuy', 'Cô Tủy', 'Bác sĩ hướng dẫn', 'Ở trung tâm mọi chuyện. Bình tĩnh, trừ lúc 2 giờ sáng.', 'thuong', 'cuoi', 'chong', {}),
           ('bay', 'Chú Bảy', 'Bệnh nhân ruột', 'Chủ nhân răng 36, răng 46. Ghiền trà đá và bánh mì.', 'cuoi', 'cuoito', 'cam', dict(do='trada')), ('tu', 'Cô Tư', 'Bán chè đầu hẻm', 'Răng đau kiểu lạ, là khách mời của ca khó đoán số 1.', 'thuong', 'cuoi', 'cam', dict(do='che')), ('ship', 'Anh Shipper', 'Giao hàng', 'Chạy xe cả ngày ngoài gió. Khách mời của ca khó đoán số 2.', 'cuoi', 'cuoito', 'xuoi', {})]
     for i, (k, t, v, m, a, b, c, kw) in enumerate(ds):
@@ -21,7 +21,7 @@ def nhanvat(so):
         s += T(t, x + 144, y + 366, 38, INK, 'tua') + T(v, x + 144, y + 400, 28, '#D6351F') + dongbo(m, x + 144, y + 436, 250, 26, neo='middle')[0]
     return s + chantrang(so, '#fff')
 def tihon(so):
-    s = R(0, 0, W, H, 0, '#FFF6DF', K0, 0) + chuto(['Dàn nhân vật *tí hon*'], 54, 130, 82, nhan='#FFE45C') + T('Bạn chỉ gặp họ khi phóng to miếng trám. Nhớ mặt để đọc truyện cho dễ.', 58, 180, 31, neo='start')
+    s = R(-14, -14, W + 28, H + 28, 0, '#FFF6DF', K0, 0) + chuto(['Dàn nhân vật *tí hon*'], 54, 130, 82, nhan='#FFE45C') + T('Bạn chỉ gặp họ khi phóng to miếng trám. Nhớ mặt để đọc truyện cho dễ.', 58, 180, 31, neo='start')
     ds = [('giot', 'Dịch ngà', 'Chất lỏng trong ống ngà. Chạy đi đâu là ê theo đó.', 'cuoi', 'cuoito', {}), ('ad', 'Sợi Aδ', 'Thần kinh dẫn nhanh. Báo đau nhói, ngắn.', 'gian', 'cuoito', {}), ('c', 'Sợi C', 'Thần kinh dẫn chậm. Báo đau âm ỉ, dai.', 'lim', 'noi', {}), ('nbn', 'Nguyên bào ngà', 'Tế bào tạo ngà, xếp hàng ở rìa tủy.', 'thuong', 'cuoi', {}),
           ('cola', 'Sợi collagen', 'Lưới sợi còn lại sau khi axit lấy khoáng.', 'cuoi', 'cuoi', dict(h=84)), ('moi', 'Keo dán', 'Primer và nhựa dán, bắc cầu giữa răng và composite.', 'gian', 'cuoito', {}), ('mono', 'Monome', 'Phân tử nhựa. Nối nhau thành chuỗi khi có đèn.', 'cuoi', 'cuoito', {}), ('goc', 'Gốc tự do', 'Có electron lẻ, rủ mọi người nắm tay.', 'gian', 'cuoito', {}),
           ('bot', 'Nước bọt', '99% nước, còn lại là protein dính dai.', 'lap', 'cuoito', {}), ('vl', 'Vi lậu', 'Đi qua khe hở, dẫn cả vi khuẩn.', 'liec', 'nhech', {}), ('sl', 'Siêu lậu', 'Không cần khe, chui trong lớp lai.', 'gian', '', {}), ('lx', 'Dây chằng nha chu', 'Tấm nệm treo răng vào xương, rất nhạy với lực.', 'lolang', 'mim', {})]
@@ -31,7 +31,7 @@ def tihon(so):
         s += dongbo(t, x + 146, y + 70, 136, 29, INK, 1.12, ve.Do('paytone-one-*-400-normal.woff2'), 'tua')[0] + dongbo(m, x + 20, y + 188, 256, 26.5, lh=1.2)[0]
     return s + chantrang(so)
 def mucluc(so, ms):
-    s = R(0, 0, W, H, 0, '#fff', K0, 0) + R(0, 0, W, 196, 0, CAM, K0, 0) + P('M0,196 H1000', K0, INK, 9) + chuto(['Trong số này'], 54, 132, 94) + G('translate(866,104) rotate(8)', C(0, 0, 74, '#FFE27A', INK, 6) + T('SỐ', 0, -14, 34, INK, 'to') + T('1', 0, 46, 66, INK, 'to'))
+    s = R(-14, -14, W + 28, H + 28, 0, '#fff', K0, 0) + R(-14, -14, W + 28, 210, 0, '#E79C68', K0, 0) + P('M0,196 H1000', K0, INK, 9) + chuto(['Trong số này'], 54, 132, 94) + G('translate(866,104) rotate(8)', C(0, 0, 74, '#FFE27A', INK, 6) + T('SỐ', 0, -14, 34, INK, 'to') + T('2', 0, 46, 66, INK, 'to'))
     y = 226
     def dg(tr, t, phu, m, y, cao=71):
         return R(54, y, 892, cao, 16, mx(m, '#ffffff', .86), INK, 4) + R(54, y, 96, cao, 16, m, INK, 4) + T(str(tr), 102, y + cao / 2 + 15, 40, INK if m == VANG else '#fff', 'to') + T(t, 170, y + (33 if phu else cao / 2 + 11), 32 if len(t) < 44 else 29, INK, 'tua', 'start') + (T(phu, 170, y + 60, 25, '#44476b', neo='start') if phu else '')
@@ -40,7 +40,7 @@ def mucluc(so, ms):
     for tr, t in ((68, 'Hai ca khó đoán'), (72, 'Bảng tra: đau kiểu nào, nghĩ tới gì'), (73, 'Nhầm hoài: 8 cặp dễ lẫn'), (74, 'Đố nhanh 10 câu, đáp án có giải thích'), (78, 'Từ điển bỏ túi và nguồn')): s += dg(tr, t, '', '#1B1B3A', y, 44); y += 50
     return s + chantrang(so)
 def bando(so, ms):
-    s = R(0, 0, W, H, 0, '#EAF6FF', K0, 0) + chuto(['Bản đồ *cơn ê*'], 54, 126, 92, nhan='#FFE45C') + T('Mười chỗ có thể sinh chuyện sau khi trám một cái răng', 58, 178, 33, neo='start')
+    s = R(-14, -14, W + 28, H + 28, 0, '#EAF6FF', K0, 0) + chuto(['Bản đồ *cơn ê*'], 54, 126, 92, nhan='#FFE45C') + T('Mười chỗ có thể sinh chuyện sau khi trám một cái răng', 58, 178, 33, neo='start')
     # răng cắt dọc
     s += P('M0,900 Q160,850 250,870 L250,1412 H0 Z M1000,900 Q840,850 750,870 L750,1412 H1000 Z', '#FF9FAA', INK, 7) + P('M0,1010 Q120,960 246,980 V1412 H0 Z M1000,1010 Q880,960 754,980 V1412 H1000 Z', '#F7D9A6', INK, 6)
     s += P('M244,1412 C256,1200 240,1040 226,930 M756,1412 C744,1200 760,1040 774,930', K0, '#FFD0D8', 34)
@@ -61,7 +61,7 @@ def bando(so, ms):
     s += L('men', 768, 640, 24, 'middle', dam=800) + L('ngà', 262, 1000, 26, dam=800) + L('tủy', 482, 1200, 28, dam=800) + L('composite', 446, 640, 24, dam=700) + L('nướu', 876, 958, 25, dam=700) + L('xương', 80, 1130, 25, dam=700)
     return s + R(0, 1362, W, 60, 0, '#fff', K0, 0, 'opacity=".85"') + chantrang(so)
 def tim(so):
-    s = R(0, 0, W, H, 0, '#fff', K0, 0) + R(0, 0, W, 190, 0, '#1F5EFF', K0, 0) + P('M0,190 H1000', K0, INK, 9) + chuto(['Bắt đầu từ *cơn đau*'], 54, 124, 82) + T('Hỏi từ trên xuống. Gặp “Có” thì rẽ phải.', 58, 170, 32, '#fff', neo='start')
+    s = R(-14, -14, W + 28, H + 28, 0, '#fff', K0, 0) + R(-14, -14, W + 28, 204, 0, '#6F8FCB', K0, 0) + P('M0,190 H1000', K0, INK, 9) + chuto(['Bắt đầu từ *cơn đau*'], 54, 124, 82) + T('Hỏi từ trên xuống. Gặp “Có” thì rẽ phải.', 58, 170, 32, '#fff', neo='start')
     TU = ve.Do('paytone-one-*-400-normal.woff2')
     def hoi(y, t, cao=176): d, n = dongbo(t, 214, y + cao / 2 - 22, 292, 31, INK, 1.16, TU, 'tua', 'middle'); return R(54 + 6, y + 7, 320, cao, 26, INK, K0, 0) + R(54, y, 320, cao, 26, '#FFE27A', INK, 6) + dongbo(t, 214, y + cao / 2 - (n - 1) * 18 + 11, 292, 31, INK, 1.16, TU, 'tua', 'middle')[0]
     def kq(y, ds, cao):
@@ -80,20 +80,20 @@ def tim(so):
     s += R(60, y4 + 45, 320, 124, 26, INK, K0, 0) + R(54, y4 + 38, 320, 124, 26, '#fff', INK, 6) + dongbo('Đau mơ hồ nhiều răng? Có thể không phải do răng.', 214, y4 + 94, 292, 30, neo='middle', lh=1.14)[0] + mui(384, y4 + 118, 74, 0, '#17B794', 11) + kq(y4 + 74, [('Ê nhiều răng trên, cúi xuống đau hơn', 'Ca khó đoán số 2', 'trang 70', '#1398C7')], 108)
     return s + chantrang(so)
 def biasau():
-    s = tia(0, 0, W, H, '#1F5EFF', '#3E77FF', .5, .42, 26)
+    s = tia(0, 0, W, H, '#5C7DBD', '#7A98D2', .5, .42, 26)
     s += R(54, 50, 892, 560, 0, '#fff', INK, 8) + f'<clipPath id="bs"><rect x="54" y="50" width="892" height="560"/></clipPath><g clip-path="url(#bs)">' + boi('quan', 54, 50, 892, 560) + nguoi('bay', 250, 380, 1.12, 'cuoi', 'cuoito', 'cam', do='trada')[0] + nguoi('men', 520, 400, 1.0, 'lim', 'nhech', 'cam', do='che')[0] + nguoi('nga', 770, 390, 1.05, 'cuoi', 'cuoito', 'cam', do='trada')[0] + '</g>' + R(54, 50, 892, 560, 0, K0, INK, 8)
     for B, t, mg in (((84, 118, 400, 218), 'Hết ê rồi, cho tui ly *nhiều đá!*', (250, 440)), ((560, 112, 916, 212), 'Số sau mình hỏi *chuyện gì* đây ta?', (770, 432))): s += bongbong(B, can(tu(t), 33, 2), mg, {})
-    s += chuto(['Số 2 bạn muốn hỏi gì?'], 500, 712, 74, neo='middle')
+    s += chuto(['Số sau bạn muốn hỏi gì?'], 500, 706, 66, neo='middle')
     for i, (t, p) in enumerate((('Nhổ răng khôn xong sao sưng?', 'viêm, đông máu, ổ răng khô'), ('Tê rồi sao vẫn đau?', 'thuốc tê, thần kinh, mô viêm'), ('Lấy tủy rồi sao vẫn nhức?', 'nội nha, quanh chóp, ống tủy sót'))):
         y = 748 + i * 104; s += R(54, y, 892, 90, 20, '#fff', INK, 6) + R(80, y + 23, 44, 44, 9, '#FFE27A', INK, 5) + T(t, 150, y + 43, 34, INK, 'tua', 'start') + T(p, 150, y + 74, 27, '#44476b', neo='start')
     s += R(54, 1068, 892, 180, 20, '#FFE27A', INK, 6) + T('Câu tui thắc mắc hoài mà chưa dám hỏi:', 84, 1112, 32, neo='start') + ''.join(P(f'M84,{1156+i*38} H916', K0, INK, 3, 'stroke-dasharray="2 9"') for i in range(3))
-    return s + logo(54, 1282, 92, 6) + f'<text class="tua" x="168" y="1326" font-size="44" fill="#fff">Ôn Luyện Nha Khoa</text>' + T('Vì Răng? · Số 1 · tháng 12/2026 · Tài liệu mang tính tham khảo', 168, 1364, 30, '#fff', neo='start')
+    return s + logo(54, 1282, 92, 6) + f'<text class="tua" x="168" y="1326" font-size="44" fill="{INK}">Ôn Luyện Nha Khoa</text>' + T('Vì Răng? · Số 2 · Tài liệu mang tính tham khảo', 168, 1364, 30, INK, neo='start')
 
 NGO = '''
 > “Vì răng?” là cách người miền Trung hỏi “vì sao?”. Tạp chí này hỏi vì sao về cái răng, nên lấy luôn tên đó.
 # Vì sao có tạp chí này?
 Trong giờ lâm sàng có những câu ai cũng thắc mắc mà ít ai dám hỏi: men với ngà cùng gặp lạnh, sao chỉ ngà ê? Sao thổi khô lại hỏng? Sách có trả lời, nhưng nằm rải rác ở nhiều môn.
-Mỗi số **Vì Răng?** chọn **một chủ đề chính** rồi gom khoảng mười câu hỏi xoay quanh nó. Số đầu tiên bắt đầu từ câu bệnh nhân hỏi nhiều nhất: “Trám xong sao vẫn ê?”.
+Mỗi số **Vì Răng?** chọn **một chủ đề chính** rồi gom nhiều câu hỏi xoay quanh nó. Số này bắt đầu từ câu bệnh nhân hỏi nhiều nhất: “Trám xong sao vẫn ê?”.
 # Mỗi câu hỏi có gì?
 |Phần|Số trang|Đọc để làm gì|
 |**Truyện tranh**|3|Hiểu cơ chế bằng hình, nhớ lâu|

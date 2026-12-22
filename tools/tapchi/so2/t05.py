@@ -4,27 +4,8 @@ SO, MAU = 5, XANH
 HOI = ['Vì sao *chiếu đèn*', 'qua loa là hư?']
 TUA = 'Bánh nướng chưa chín'
 def chum(o, x, y, x2, y2, r=60, m='#8FE0FF'): return P(f'M{o.X(x):.0f},{o.Y(y):.0f} L{o.X(x2)-r:.0f},{o.Y(y2):.0f} L{o.X(x2)+r:.0f},{o.Y(y2):.0f} Z', m, K0, 0, 'opacity=".75"')
-MO = dict(boi='tia:#1F5EFF,#3E77FF,.62,.52', nv=[('nga', .27, .55, 1.75, dict(mat='to', mieng='o', tay=((-92, 232), (120, 110)), do='den', gang=True)), ('mono', .79, .8, 1.3, dict(mat='cuoi', mieng='cuoito', tay='len')), ('mono', .93, .87, 1.15, dict(mat='lap', mieng='cuoito', mau='#FFC145')), ('mono', .9, .6, 1.15, dict(mat='lolang', mieng='mim', mau='#FFC145'))],
-  duoi=lambda o: chum(o, .635, .665, .86, .9, 150), sfx=[('BÍP!', .78, .4, 100, '#FFE45C', 10)])
-T1 = ([(1.05, [1]), (1.2, [1]), (1.0, [1, 1.05], 16)], [
-  dict(boi='pk2', nv=[('men', .23, .7, 1.0, dict(mat='liec', mieng='nhech', tay=((-34, 190), (150, 96)), do='den', do2='phone', gang=True)), ('bay', .57, .76, .92, dict(mat='nham', mieng='hela')), ('nga', .86, .74, .82, dict(mat='gian', mieng='noi', tay='xuoi'))],
-    noi=[(0, 'Hai mươi giây hả? Đếm nhanh: 3… 2… 1… *xong!*'), (2, 'Đèn ông đang chiếu vô *má* chú Bảy kìa!')]),
-  dict(boi='xoang', chu='Trong lớp composite dày 4 mm', duoi=lambda o: P(f'M{o.X(.2)},{o.y-8} H{o.X(.8)} L{o.X(.76)},{o.Y(.42)} H{o.X(.24)} Z', '#BFE9FF', K0, 0, 'opacity=".9"') + P(f'M{o.X(.24)},{o.Y(.42)} H{o.X(.76)} L{o.X(.72)},{o.Y(.62)} H{o.X(.28)} Z', '#DDF3FF', K0, 0, 'opacity=".8"'), phong=1.0,
-    nv=[('mono', .33, .32, .72, dict(mat='cuoi', mieng='cuoito', tay='len')), ('mono', .47, .28, .72, dict(mat='lap', mieng='cuoito', mau='#FFC145', tay='len')), ('mono', .61, .33, .72, dict(mat='cuoi', mieng='noi')), ('mono', .38, .68, .72, dict(mat='lolang', mieng='mim')), ('mono', .53, .7, .72, dict(mat='gian', mieng='noi', mau='#FFC145')), ('mono', .67, .68, .72, dict(mat='buon' if 0 else 'lolang', mieng='meo'))],
-    nhan=[('mặt trên: đủ sáng', .87, .28, .7, .36), ('đáy: tối', .88, .72, .74, .73)], noi=[(2, 'Tới trước được *nắm tay* trước nha!', dict(o=(.72, .13))), (4, 'Ê! Dưới này *tối thui* nè!', dict(o=(.5, .5)))]),
-  dict(boi='mau:#3B3F63', nv=[('mono', .24, .66, .8, dict(mat='nham', mieng='mim')), ('mono', .5, .72, .8, dict(mat='lolang', mieng='mim', mau='#FFC145')), ('mono', .77, .66, .8, dict(mat='khoc' if 0 else 'xiet', mieng='meo'))], noi=[(1, 'Tụi mình *chưa ai* được nối hết…')]),
-  dict(boi='ongnga', nv=[('ad', .7, .5, .95, dict(mat='gian', mieng='nghien', tay='chong', nhan='sợi Aδ')), ('mono', .28, .72, .62, dict(mat='chong', mieng='meo'))], noi=[(0, 'Monome dư ở đâu *rỉ xuống* đây?')]),
-])
 def baanh(o, x, y, s=1):
     return G(f'translate({o.X(x):.0f},{o.Y(y):.0f}) scale({s})', E(0, 74, 150, 22, '#fff', INK, 5) + P('M-120,60 V0 Q-124,-62 0,-64 Q124,-62 120,0 V60 Q0,80 -120,60 Z', '#F6E2B0', INK, 6) + P('M-120,4 Q-124,-62 0,-64 Q124,-62 120,4 Q92,20 64,4 T0,6 T-64,4 T-120,4 Z', '#C9782B', INK, 5) + ''.join(C(a, b, 5, '#E0C27E', K0, 0) for a, b in ((-70, 40), (-20, 50), (30, 36), (80, 46))))
-T2 = ([(1.05, [1.1, 1], 16), (1.15, [1]), (1.0, [1, 1.1], 14)], [
-  dict(boi='mau:#FFE9C7', duoi=lambda o: baanh(o, .72, .76, .78), nv=[('tuy', .27, .7, .9, dict(mieng='noi', tay='chong'))], can=[(.5, .6, .96, .98)], noi=[(0, 'Mặt trên vàng ươm, bên trong còn *bột sống*. Composite cũng vậy.')]),
-  dict(boi='pk3', nv=[('men', .32, .74, .88, dict(mat='gian', mieng='noi', tay='cam', do='co', gang=True)), ('tuy', .8, .76, .8, dict(mat='lim', mieng='ngang'))], noi=[(0, 'Em gõ thám trâm rồi, *cứng ngắc* mà!'), (1, 'Em mới gõ *mặt trên*.')]),
-  dict(boi='mau:#EAF1FF', chu='Làm lại cho đúng', tren=lambda o: P(f'M{o.X(.5)-34},{o.Y(.5)} L{o.X(.5)-64},{o.Y(.68)} H{o.X(.5)+64} L{o.X(.5)+34},{o.Y(.5)} Z', '#8FE0FF', K0, 0, 'opacity=".8"') + R(o.X(.5) - 34, o.Y(.12), 68, o.h * .39, 10, '#fff', INK, 6) + E(o.X(.5), o.Y(.51), 34, 10, '#5EC1FF', INK, 5) + E(o.X(.5), o.Y(.3), 96, 26, CAM, INK, 6, 'fill-opacity=".85"') + G(f'translate({o.X(.5):.0f},{o.Y(.84):.0f}) scale(1.0)', P(RANG, '#fff', INK, 6) + P('M-46,-90 C-34,-58 34,-58 46,-90 C30,-96 24,-88 20,-86 C6,-78 -6,-78 -20,-86 C-26,-90 -32,-94 -46,-90 Z', '#A9D4FF', INK, 5)),
-    nhan=[('kính chắn màu cam', .8, .2, .59, .3), ('đầu đèn sát, thẳng góc', .82, .46, .54, .5), ('lớp ≤ 2 mm', .84, .7, .53, .67), ('đủ giây theo hãng', .17, .36), ('đầu đèn sạch', .16, .56)]),
-  dict(boi='mau:#CFE0FF', nv=[('men', .5, .74, .95, dict(mat='lap', mieng='cuoito', tay='nhun'))], noi=[(0, 'Từ nay tui sẽ *nhìn chăm chú* vô đèn luôn!')]),
-  dict(boi='tia:#FF9A4D,#FFC79A', nv=[('nga', .33, .72, .98, dict(mat='gian', mieng='hela', tay='chi', them=('tuc',))), ('men', .82, .78, .74, dict(mat='soc', mieng='o'))], tren=lambda o: R(o.X(.82) - 52, o.Y(.78) - 16, 104, 36, 14, CAM, INK, 5, 'fill-opacity=".8"'), noi=[(0, 'KÍNH CAM ĐÂU! ĐEO VÔ!', dict(k='het'))]),
-])
 def h_sau():
     s = R(0, 0, 1000, 330, 0, '#fff', K0, 0)
     for i, (t, mm) in enumerate((('Đắp một lớp 4 mm', 4), ('Hai lớp 2 mm, chiếu từng lớp', 2))):

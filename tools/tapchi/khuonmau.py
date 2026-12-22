@@ -22,25 +22,15 @@ def chuto(ds, x, y, size, mau='#FFFDF6', nhan='#F6DC8E', lh=1.12, neo='start', v
         if vien: s += (f'<text {at} x="{x+size*.06:.0f}" y="{yy+size*.07:.0f}" fill="{vien}" stroke="{vien}" stroke-width="{size*vsw:.1f}" stroke-linejoin="round">{tr}</text>' if bong else '') + f'<text {at} x="{x}" y="{yy:.0f}" fill="{vien}" stroke="{vien}" stroke-width="{size*vsw:.1f}" stroke-linejoin="round">{tr}</text>'
         s += f'<text {at} x="{x}" y="{yy:.0f}">{tg}</text>'
     return s
-def trangmo(m):
-    dg = [(-10, -10), (W + 10, -10), (W + 10, H + 10), (-10, H + 10)]
-    s = khung(dg, m.MO, f'mở {m.SO}')
-    size = getattr(m, 'COCHU', 0) or min(104, *[104 * 900 / max(1, TUAF.w(d.replace('*', ''), 104) + 10.4 * d.count(' ')) for d in m.HOI])
-    s += R(54, 50, 236, 62, 31, INK, K0, 0) + T(f'CÂU HỎI {m.SO}', 172, 93, 34, '#fff', 'to')
-    s += chuto(m.HOI, 54, 118 + size, size)
-    tw = TO.w(m.TUA.upper(), 40) + 60; cw = min(tw, 880)
-    s += G(f'translate(500,1322) rotate(-1.5)', R(-cw / 2 + 8, -34, cw, 82, 0, INK, K0, 0) + R(-cw / 2, -42, cw, 82, 0, '#FFE27A', INK, 6) + f'<text class="to" font-size="{40*min(1, 820/ (tw-60)):.0f}" text-anchor="middle" y="14" fill="{INK}">{e(m.TUA.upper())}</text>') + R(500 - 92, 1240, 184, 42, 21, '#fff', INK, 5) + T('truyện tranh', 500, 1270, 28)
-    return s
+
 def logo(x, y, a, vien=2.4):
     IDC[0] += 1; i = f'lg{IDC[0]}'; return f'<clipPath id="{i}"><rect x="{x}" y="{y}" width="{a}" height="{a}" rx="{a*.25}"/></clipPath><image href="file://{os.path.normpath(D + "/../../icon-" + ("512" if a > 60 else "192") + ".png")}" x="{x}" y="{y}" width="{a}" height="{a}" clip-path="url(#{i})"/>' + R(x, y, a, a, a * .25, K0, INK, vien)
 def chantrang(so, mau=INK, chu='VÌ RĂNG?'):
     if not so: return ''
-    return (T(f'{chu}', 966 if so % 2 else 34, 1394, 22, mau, 'to', 'end' if so % 2 else 'start') if 0 else '') + T(str(so), 966 if so % 2 else 34, 1394, 26, mau, 'to', 'end' if so % 2 else 'start') + T('Vì Răng? · số 1', 912 if so % 2 else 124, 1393, 24, mau, 'tay', 'end' if so % 2 else 'start') + logo(912 - 172 if so % 2 else 88, 1370, 29)
-def batrang(m, so=None):
-    return [svg(trangmo(m)), svg(trangtruyen(*m.T1, f'{m.__name__} tr1', '#fff') + chantrang(so and so + 1)), svg(trangtruyen(*m.T2, f'{m.__name__} tr2', '#fff') + chantrang(so and so + 2))]
+    return (T(f'{chu}', 966 if so % 2 else 34, 1394, 22, mau, 'to', 'end' if so % 2 else 'start') if 0 else '') + T(str(so), 966 if so % 2 else 34, 1394, 26, mau, 'to', 'end' if so % 2 else 'start') + T(f'Vì Răng? · số {SOBAO}', 912 if so % 2 else 124, 1393, 24, mau, 'tay', 'end' if so % 2 else 'start') + logo(912 - 172 if so % 2 else 88, 1370, 29)
 def trangca(c, n):
     """trang truyện có dải tên 'Ca khó đoán' ở trên"""
-    hang, ds = c; dg = luoi(hang, tren=138); s = R(0, 0, W, H, 0, '#1B1B3A', K0, 0) + R(0, 1366, W, 60, 0, '#fff', K0, 0)
+    hang, ds = c; dg = luoi(hang, tren=138); s = R(-14, -14, W + 28, H + 28, 0, '#2B2A45', K0, 0) + R(-14, 1366, W + 28, 80, 0, '#fff', K0, 0)
     s += chuto([f'Ca khó đoán *số {n}*'], 34, 98, 68, vien=None) + T('đọc truyện, xem hồ sơ, đoán bệnh', 966, 96, 28, '#FFE27A', neo='end')
     return s + ''.join(khung(a, q, f'ca {n} khung {i+1}', 1.2) for i, (a, q) in enumerate(zip(dg, ds)))
 def trangdau(m, hang, ds, so=None):

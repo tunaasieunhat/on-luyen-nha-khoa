@@ -1,6 +1,6 @@
 # python3 thu2.py bia | t01 [t02…] : chụp các trang giải thích (và bìa) + đo độ đầy
 import sys, os, importlib, subprocess, json
-D = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [D, D + '/so1']
+D = os.path.dirname(os.path.abspath(__file__)); SO = os.environ.get('SO', '2'); sys.path[:0] = [D, D + '/so' + SO]
 import khuonmau as k, giai as g
 ra = []
 for a in sys.argv[1:]:

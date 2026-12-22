@@ -82,5 +82,5 @@ LOGO = 'file://' + os.path.normpath(D + '/../../icon-192.png')
 def dam(m): return mix(m, INK, .42)
 def tranggiai(nd, so, m, muc, cau):
     m = diu(m, 1.0)
-    chu = INK if m == diu(VANG) else '#fff'
-    return f'<section class="tr gt" style="--m:{m};--m2:{mix(m,"#ffffff",.87)};--dam:{dam(m)};--chu:{chu}"><div class="dinh" style="color:{chu}"><span>{e(muc)}</span><span style="color:#fff">{e(cau)}</span></div><div class="than-trang">{nd}</div><div class="chan{" le" if so%2 else ""}"><b>{so}</b><span><img src="{LOGO}">Vì Răng? · số 1</span></div></section>'
+    chu = INK if m == diu(VANG, 1.0) else '#fff'
+    return f'<section class="tr gt" style="--m:{m};--m2:{mix(m,"#ffffff",.87)};--dam:{dam(m)};--chu:{chu}"><div class="dinh" style="color:{chu}"><span>{e(muc)}</span><span style="color:#fff">{e(cau)}</span></div><div class="than-trang">{nd}</div><div class="chan{" le" if so%2 else ""}"><b>{so}</b><span><img src="{LOGO}">Vì Răng? · số {SOBAO}</span></div></section>'

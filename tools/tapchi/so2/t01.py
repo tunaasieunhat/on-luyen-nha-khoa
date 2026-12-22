@@ -2,36 +2,6 @@ from chung import *
 SO, MAU, MAU2 = 1, CAM, '#FFF0E2'
 HOI = ['Vì sao *ngà* ê', 'mà *men* không ê?']
 TUA = 'Ly trà đá định mệnh'
-MO = dict(boi='tia:#FF7A1A,#FF9A4D,.5,.68', nv=[('bay', .5, .56, 2.35, dict(mat='xiet', mieng='hela', tay='omma2', them=('nhoi', 'khoc')))],
-  tren=lambda o: G(f'translate({o.X(.82)},{o.Y(.86)}) rotate(16) scale(2.5)', do_ve('trada', 3)) + bando(o.X(.12), o.Y(.62), 1.7) + bando(o.X(.9), o.Y(.52), 1.3) + bando(o.X(.16), o.Y(.84), 1.1),
-  sfx=[('ÊÊÊ!', .2, .47, 120, '#fff', -14)])
-T1 = ([(1.05, [1]), (1.1, [1, 1.15], 20), (1.1, [1.25, 1], 14)], [
-  dict(boi='quan', chu='Một ngày sau khi trám răng 36…', nv=[('bay', .43, .66, 1.05, dict(mat='cuoi', mieng='cuoito', tay='chong')), ('tu', .8, .62, 1.0, dict(mieng='cuoito', tay='cam', do='trada'))],
-    noi=[(0, 'Cô Tư, cho ly trà đá! Răng mới trám hôm qua, *ngon lành* rồi!'), (1, 'Nhiều đá nghen chú Bảy!')]),
-  dict(boi='mau:#FFD98F', nv=[('bay', .46, .6, 1.35, dict(mat='nham', mieng='o', tay='uong', do='trada'))], sfx=[('ỰC… ỰC…', .5, .14, 62, '#5EC1FF', -5)]),
-  dict(boi='tia:#1F5EFF,#5C8BFF', nv=[('bay', .5, .63, 1.4, dict(mat='soc', mieng='hela', tay='gio2', them=('nhoi',)))], sfx=[('ÊÊÊ!!!', .5, .15, 104, '#FFE45C', 6)],
-    tren=lambda o: bando(o.X(.12), o.Y(.4)) + bando(o.X(.9), o.Y(.36), .8) + bando(o.X(.1), o.Y(.78), .7)),
-  dict(boi='pk2', nv=[('bay', .28, .64, 1.0, dict(mat='lolang', mieng='mim', tay='omma')), ('tuy', .74, .64, .98, dict(mieng='noi', tay='xuoi'))],
-    noi=[(0, 'Bác sĩ trám sao mà uống miếng nước *thấy ông bà* luôn!'), (1, 'Chú bình tĩnh. Ê này có lý do đàng hoàng.')]),
-  dict(boi='pk3', nv=[('nga', .32, .66, .98, dict(mat='to', mieng='noi', tay='suynghi')), ('men', .8, .74, .8, dict(mat='lim', mieng='ngang'))],
-    noi=[(0, 'Men cũng gặp lạnh. Sao *men* im re mà *ngà* lại ê?'), (1, 'Ai kêu tui đó?')]),
-])
-T2 = ([(1.2, [1]), (1.15, [1.1, 1], 16), (.95, [1.5, .95, 1.02], 10)], [
-  dict(duoi=lambda o: menvanga(o), nv=[('tuy', .12, .7, .86, dict(mieng='noi', tay='chingang')), ('hat', .33, .72, .8, dict(mat='nham', mieng='cuoi', mau='#DCE9F7')), ('giot', .58, .64, .62, dict(mat='thuong', mieng='cuoi')), ('giot', .73, .88, .6, dict(mat='cuoi', mieng='cuoito')), ('giot', .9, .64, .62, dict(mat='to', mieng='o'))],
-    nhan=[('Men: đặc, không có ống', .27, .94), ('Ngà: đầy ống, trong ống có dịch', .74, .4)],
-    noi=[(0, 'Men không có ống, không có tế bào, không có *thần kinh*. Ngà thì có *ống ngà* chứa *dịch*.')]),
-  dict(boi='ong1', nv=[('giot', .3, .6, .82, dict(mat='xiet', mieng='hela', tay='keo', ngh=-14)), ('giot', .56, .66, .8, dict(mat='soc', mieng='o', tay='keo', ngh=-10)), ('giot', .82, .62, .8, dict(mat='lolang', mieng='meo', tay='keo', ngh=-14))],
-    tren=lambda o: bando(o.X(.07), o.Y(.5), .9, '#3F8CFF') + bando(o.X(.1), o.Y(.8), .7, '#3F8CFF') + mui(o.X(.62), o.Y(.9), -190, 0, '#1F5EFF', 9), chu='Lạnh đến. Trong ống ngà…', noi=[(1, 'Lạnh quá! Dồn ra ngoài lẹ lên!')]),
-  dict(boi='tia:#FFE9A8,#FFD45C', nv=[('ad', .3, .6, 1.1, dict(mat='xiet', mieng='hela', tay='len', nhan='sợi Aδ')), ('nbn', .78, .74, .85, dict(mat='lolang', mieng='meo', nhan='nguyên bào ngà'))],
-    noi=[(0, 'Ai giật tui đó?! *BÁO ĐỘNG!*', dict(k='het'))]),
-  dict(boi='pk1', nv=[('bay', .24, .74, .82, dict(mat='to', mieng='noi', tay='chong')), ('tuy', .77, .74, .82, dict(mieng='noi', tay='gio', lat=True))],
-    noi=[(0, 'Trám là bịt rồi mà?'), (1, 'Chỗ nào chưa kín, dịch vẫn chạy.')]),
-  dict(boi='mau:#CFE0FF', nv=[('men', .5, .73, .95, dict(mat='lim', mieng='nhech', tay='khoanh'))],
-    noi=[(0, 'Hèn chi tui tỉnh bơ, còn *Ngà* đụng chút là la.')]),
-  dict(boi='tia:#FF9AA2,#FFC2C6', nv=[('nga', .4, .74, .92, dict(mat='gian', mieng='hela', tay='nhun', them=('tuc',))), ('bay', .88, .9, .6, dict(mat='liec', mieng='mim', lat=True))],
-    noi=[(0, 'TUI CÓ LA HỒI NÀO!', dict(k='het'))]),
-])
-
 # ---------- giải thích ----------
 from giai import L, dan
 def h_ong():

@@ -17,3 +17,11 @@ def mui(x, y, dx, dy, mau='#E0322B', sw=11):
     return P(f'M{x:.0f},{y:.0f} L{X:.0f},{Y:.0f} M{X-h*math.cos(a-.6):.0f},{Y-h*math.sin(a-.6):.0f} L{X:.0f},{Y:.0f} L{X-h*math.cos(a+.6):.0f},{Y-h*math.sin(a+.6):.0f}', K0, INK, sw + 8) + P(f'M{x:.0f},{y:.0f} L{X:.0f},{Y:.0f} M{X-h*math.cos(a-.6):.0f},{Y-h*math.sin(a-.6):.0f} L{X:.0f},{Y:.0f} L{X-h*math.cos(a+.6):.0f},{Y-h*math.sin(a+.6):.0f}', K0, mau, sw)
 def bando(x, y, s=1, mau='#fff'):  # bông tuyết
     return G(f'translate({x},{y}) scale({s})', ''.join(G(f'rotate({q})', P('M0,0 V-34 M-9,-26 L0,-17 L9,-26', K0, mau, 6)) for q in range(0, 360, 60)))
+
+def banlab(o, y=.87, do=()):
+    """bàn thực tập ở tiền cảnh; do = [(món, x)]"""
+    Y = o.Y(y); s = P(f'M{o.x-9},{Y:.0f} C{o.X(.3):.0f},{Y-6:.0f} {o.X(.7):.0f},{Y+4:.0f} {o.x+o.w+9},{Y-3:.0f} L{o.x+o.w+9},{o.y+o.h+9} L{o.x-9},{o.y+o.h+9} Z', '#B9C7D3', INK, 5) + P(f'M{o.X(.06):.0f},{Y+22:.0f} q90,-6 170,2 M{o.X(.56):.0f},{Y+28:.0f} q100,7 210,-3', K0, '#8296A6', 3.2)
+    for m, x in do:
+        t = f'translate({o.X(x):.0f},{Y-26:.0f}) scale(.8)'
+        s += {'rang': lambda: G(f'translate({o.X(x):.0f},{Y-34:.0f}) scale(.42)', P(RANG, '#FFF9EA', INK, 9) + P('M-40,-91 C-30,-60 30,-60 40,-91', K0, INK, 7)), 'lo': lambda: G(t, R(-20, -34, 40, 66, 8, '#7A5C86', INK, 5) + R(-14, -50, 28, 18, 4, '#F4F0E6', INK, 4.5) + R(-20, -14, 40, 22, 0, '#F4F0E6', K0, 0)), 'tube': lambda: G(t + ' rotate(80)', P('M-12,34 L12,34 L8,-30 L-8,-30 Z', '#E9F0F5', INK, 5) + R(-8, -44, 16, 14, 3, '#D9786A', INK, 4.5)), 'khay': lambda: G(t, R(-62, 6, 124, 22, 8, '#E9F0F5', INK, 5) + P('M-44,4 L-20,-22 M-14,4 L10,-24 M18,4 L42,-20', K0, INK, 5))}[m]()
+    return s

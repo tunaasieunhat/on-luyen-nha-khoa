@@ -4,25 +4,7 @@ SO, MAU = 9, TIM
 HOI = ['Vì sao cắn trúng', '*giấy bạc* lại giật?']
 TUA = 'Cục pin trong miệng'
 def set_(x, y, s=1, m='#FFE45C'): return G(f'translate({x:.0f},{y:.0f}) scale({s})', P('M12,-60 L-30,8 L-4,8 L-14,60 L32,-12 L4,-12 Z', m, INK, 6))
-MO = dict(boi='tia:#7A5AF8,#9478FA,.5,.6', nv=[('bay', .5, .55, 2.3, dict(mat='chong', mieng='nghien', tay='gio2'))], tren=lambda o: ''.join(set_(o.X(a), o.Y(b), c) for a, b, c in ((.12, .5, 1.7), (.88, .52, 1.6), (.23, .36, 1.1), (.79, .37, 1.2), (.1, .76, 1.2), (.91, .74, 1.3))), sfx=[('TÁCH!', .5, .345, 124, '#FFE45C', -4)])
 def giaybac(o, x, y, s=1): return G(f'translate({o.X(x):.0f},{o.Y(y):.0f}) scale({s})', P('M-90,-34 L-40,-52 L10,-36 L64,-54 L92,-14 L70,30 L20,20 L-34,40 L-88,16 Z', '#D9DEE8', INK, 6) + P('M-70,-20 L-30,10 L0,-24 L40,8 L74,-20 M-60,18 L-34,-8', K0, '#9AA7BB', 4))
-T1 = ([(1.02, [1]), (1.1, [1, 1.1], 18), (1.12, [1])], [
-  dict(boi='quan', nv=[('tu', .24, .66, .96, dict(mat='cuoi', mieng='cuoito', tay='dua', do='giaybac')), ('bay', .72, .68, 1.0, dict(mat='lap', mieng='cuoito', tay='nhun'))],
-    noi=[(0, 'Tặng chú Bảy cây *kẹo cao su* nè!'), (1, 'Quý quá! Tui bỏ vô miệng liền.')]),
-  dict(boi='mau:#E9E2FF', nv=[('bay', .5, .66, 1.2, dict(mat='nham', mieng='meo', tay='omma'))], noi=[(0, 'Nhai nhai… sao có gì *lạo xạo*…')]),
-  dict(boi='tia:#7A5AF8,#9478FA', nv=[('bay', .5, .64, 1.3, dict(mat='chong', mieng='nghien', tay='gio2'))], tren=lambda o: set_(o.X(.1), o.Y(.42), 1.0) + set_(o.X(.9), o.Y(.46), 1.0), sfx=[('TÁCH!', .5, .15, 96, '#FFE45C', -5)]),
-  dict(boi='pk1', nv=[('ship', .14, .74, .84, dict(mat='soc', mieng='hela', tay='gio')), ('bay', .47, .72, .95, dict(mat='lolang', mieng='mim', tay='omma')), ('tuy', .82, .7, .95, dict(mieng='noi', tay='suynghi'))],
-    noi=[(0, 'Chú Bảy *phát điện* bác sĩ ơi!'), (2, 'Răng dưới bên trái có miếng *amalgam* cũ đúng không chú?')]),
-])
-T2 = ([(1.28, [1]), (1.02, [1, 1.1], 16), (.98, [1.15, 1], 14)], [
-  dict(boi='mau:#CFEBFF', phong=1.0, duoi=lambda o: li('rang', o.X(.7), o.Y(.62), 1.35, 'xiet', 'nghien', None, tram='ama')[0] + giaybac(o, .3, .36, 1.25) + P(f'M{o.X(.4)},{o.Y(.32)} Q{o.X(.55)},{o.Y(.14)} {o.X(.67)},{o.Y(.3)}', K0, '#E0A800', 9, 'stroke-dasharray="16 12"'),
-    nv=[('bot', .24, .76, .8, dict(mat='cuoi', mieng='cuoito', tay='dang')), ('e', .43, .27, .85, dict(mat='cuoi', mieng='cuoito')), ('e', .53, .2, .85, dict(mat='lap', mieng='cuoito')), ('e', .62, .25, .85, dict(mat='gian', mieng='cuoito'))],
-    nhan=[('nhôm: anode, nhả electron', .24, .53), ('amalgam: cathode', .88, .27, .74, .34), ('nước bọt: chất điện phân', .24, .95), ('chạm nhau: mạch đóng', .3, .1, .47, .33)], noi=[(2, 'Cửa mở! *Chạy* tụi bây!', dict(o=(.78, .1)))]),
-  dict(boi='tuy', nv=[('ad', .3, .56, 1.0, dict(mat='chong', mieng='hela', tay='len', nhan='sợi Aδ')), ('nbn', .76, .76, .8, dict(mat='soc', mieng='o'))], tren=lambda o: set_(o.X(.52), o.Y(.4), .8), noi=[(0, 'Điện nhỏ xíu mà *giật dữ vậy!*')]),
-  dict(boi='lop', duoi=lambda o: G(f'translate({o.X(.72)},{o.Y(.3)}) scale(.9)', R(-80, -34, 150, 68, 10, '#17B794', '#fff', 5) + R(70, -14, 14, 28, 3, '#fff', '#fff', 3) + T('−      +', -4, 14, 46, '#fff', 'to')), nv=[('tuy', .26, .72, .9, dict(mieng='noi', tay='chingang'))], can=[(.5, .06, .95, .52)], noi=[(0, 'Hai *kim loại khác nhau* cộng nước bọt là thành cục pin.', dict(o=(.66, .74)))]),
-  dict(boi='pk3', nv=[('bay', .4, .72, .98, dict(mat='lap', mieng='cuoito', tay='cam', do='phone'))], noi=[(0, 'Vậy tui *sạc điện thoại* được hông?')]),
-  dict(boi='tia:#FF9AA2,#FFC2C6', nv=[('men', .28, .76, .8, dict(mat='xiet', mieng='hela', tay='omdau')), ('nga', .74, .77, .78, dict(mat='gian', mieng='hela'))], noi=[(1, 'KHÔÔÔNG!', dict(k='het'))]),
-])
 def h_mach():
     s = R(0, 0, 1000, 350, 0, '#DDF1FF', K0, 0)
     s += P('M0,262 H1000 V350 H0 Z', '#FF9FAA', INK, 5) + G('translate(560,216) scale(1.22)', P(RANG, '#fff', INK, 5) + P('M-46,-90 C-34,-52 34,-52 46,-90 C30,-96 24,-88 20,-86 C6,-78 -6,-78 -20,-86 C-26,-90 -32,-94 -46,-90 Z', '#8D97A8', INK, 4) + P('M-16,96 C-30,60 -30,20 -26,0 Q0,-16 26,0 C30,20 30,60 16,96', '#FF8A97', INK, 3.5))

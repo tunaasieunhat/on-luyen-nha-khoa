@@ -4,25 +4,8 @@ SO, MAU = 6, '#3B4392'
 HOI = ['Nhầm hoài:', '*vi lậu* và *siêu lậu*']
 TUA = 'Hai tên trộm'
 def den_(o, x, y, x2, y2, r): return P(f'M{o.X(x):.0f},{o.Y(y):.0f} L{o.X(x2)-r:.0f},{o.Y(y2)-r*.5:.0f} L{o.X(x2)+r:.0f},{o.Y(y2)+r*.7:.0f} Z', '#FFF3A6', K0, 0, 'opacity=".55"')
-MO = dict(boi='dem', nv=[('vl', .32, .62, 2.7, dict(mat='liec', mieng='nhech', tay='chong')), ('sl', .79, .72, 1.5, dict(mat='gian', tay='chi')), ('vk', .14, .83, .9, dict(mat='lap', mieng='cuoito')), ('vk', .5, .84, .8, dict(mat='cuoi', mieng='cuoito')), ('vk', .32, .88, .7, dict(mat='thuong', mieng='cuoi'))], sfx=[('SUỴT…', .74, .5, 84, '#fff', 8)])
 KHE = lambda o, x, w=.1: R(o.X(x), o.y - 9, o.w * 1.1, o.h + 18, 0, '#A9D4FF', INK, 6) + P(f'M{o.X(x-w)},{o.y-9} l{-10},{o.h*.25} l16,{o.h*.25} l-14,{o.h*.27} l10,{o.h*.3} H{o.X(x)} V{o.y-9} Z', '#22243F', INK, 5)
-T1 = ([(1.1, [1]), (1.12, [1.05, 1], 18), (1.05, [1])], [
-  dict(boi='mau:#2A2F66', chu='Bờ miếng trám, lúc nửa đêm', duoi=lambda o: R(o.X(.62), o.y - 9, o.w * .5, o.h + 18, 0, '#A9D4FF', INK, 6) + R(o.x - 9, o.Y(.55), o.w * .5, o.h, 0, '#F9DF9C', INK, 6) + P(f'M{o.X(.5)-14},{o.Y(.55)} H{o.X(.62)} V{o.y+o.h+9} H{o.X(.5)-6} l12,{-o.h*.15} l-14,{-o.h*.15} Z', '#22243F', INK, 5), nv=[('vl', .34, .4, 1.0, dict(mat='liec', mieng='noi', tay='chi')), ('vk', .16, .42, .72, dict(mat='lap', mieng='cuoito')), ('vk', .06, .46, .6, dict(mat='cuoi', mieng='cuoi'))],
-    nhan=[('composite', .82, .2), ('răng', .2, .86), ('khe hở', .75, .7, .56, .74)], noi=[(0, 'Có *khe* rồi. Gọi anh em vô!', dict(o=(.55, .16)))]),
-  dict(boi='mau:#F9DF9C', duoi=lambda o: KHE(o, .78, .3), nv=[('vl', .62, .56, .9, dict(mat='xiet', mieng='nghien', tay='len')), ('vk', .6, .84, .6, dict(mat='cuoi', mieng='cuoito'))], noi=[(0, 'Khe rộng vài *micromet*, vác cả băng vô được!')]),
-  dict(boi='mau:#CFE0FF', nv=[('men', .3, .72, .92, dict(mat='gian', mieng='noi', tay='cam', do='guong', gang=True)), ('nga', .77, .73, .88, dict(mat='to', mieng='noi', tay='suynghi'))], noi=[(0, 'Bờ miếng trám *đen thui* kìa!'), (1, 'Có dấu vết rồi.')]),
-  dict(boi='tia:#FF7A1A,#FF9A4D', nv=[('men', .13, .7, .84, dict(mat='gian', mieng='hela', tay=((-92, 232), (140, 130)), gang=True)), ('vl', .43, .64, .98, dict(mat='xiet', mieng='meo', tay='len')), ('nga', .85, .74, .8, dict(mat='cuoi', mieng='cuoito', tay='nhun'))], sfx=[('TÓM!', .66, .18, 84, '#FFE45C', 7)],
-    noi=[(1, 'Còn *thằng em* tui, mấy người không thấy được đâu…')]),
-])
 MI = lambda o, n=9: ''.join(P(f'M{o.X((i+.5)/n):.0f},{o.Y(.86):.0f} q-26,{-o.h*.2:.0f} 0,{-o.h*.4:.0f} t0,{-o.h*.36:.0f}', K0, INK, 30) + P(f'M{o.X((i+.5)/n):.0f},{o.Y(.86):.0f} q-26,{-o.h*.2:.0f} 0,{-o.h*.4:.0f} t0,{-o.h*.36:.0f}', K0, '#F0CF9A', 21) for i in range(n))
-T2 = ([(1.12, [1]), (1.08, [1.1, 1], 16), (1.12, [1.35, 1], 12)], [
-  dict(boi='mau:#FFB57E', chu='Trong lớp lai, không có khe nào', duoi=lambda o: MI(o) + R(o.x - 9, o.Y(.84), o.w + 18, o.h, 0, '#F4C95D', INK, 6), nv=[('sl', .42, .6, 1.0, dict(mat='gian', tay='chi')), ('cola', .87, .56, .85, dict(mat='to', mieng='noi', h=130))],
-    noi=[(0, 'Không khe thì *đi xuyên lớp lai*.'), (1, 'Ai mới chạy ngang vậy?')]),
-  dict(boi='mau:#FFB57E', duoi=lambda o: MI(o, 5), nv=[('sl', .3, .6, .85, dict(mat='liec', tay='day')), ('giot', .62, .72, .62, dict(mat='cuoi', mieng='cuoito', tay='day')), ('vk', .86, .62, .72, dict(mat='gian', mieng='nghien'))], noi=[(0, 'Lỗ dưới *0,1 micromet*. Chỉ nước theo nổi tui.'), (2, 'Kẹt!')]),
-  dict(boi='mau:#C98F66', chu='Vài năm sau…', nv=[('cola', .3, .62, .95, dict(mat='nham', mieng='mim', h=130, mau='#CDB48A')), ('cola', .7, .68, .95, dict(mat='chong', mieng='meo', h=110, mau='#CDB48A', ngh=-16))], noi=[(0, 'Lưng tui… *mục* rồi…')]),
-  dict(boi='lop', nv=[('vl', .57, .5, .62, dict(mat='nham', mieng='mim', nhan='có khe')), ('sl', .82, .52, .7, dict(mat='lim', nhan='không khe')), ('tuy', .2, .72, .86, dict(mieng='noi', tay='chingang'))], noi=[(2, 'Thằng anh cần *khe*. Thằng em ở trong *lớp lai*.', dict(o=(.66, .86), n=2))]),
-  dict(boi='mau:#E4E7FF', nv=[('men', .5, .74, .9, dict(mat='gian', mieng='cuoito', tay='chong'))], noi=[(0, 'Bắt thằng anh trước, *canh* thằng em sau!')]),
-])
 def h_lau():
     s = R(0, 0, 1000, 370, 0, '#fff', K0, 0)
     for i, t in enumerate(('Vi lậu (microleakage)', 'Siêu lậu (nanoleakage)')):

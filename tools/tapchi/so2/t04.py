@@ -3,30 +3,7 @@ from giai import L, dan
 SO, MAU = 4, SAN
 HOI = ['Vì sao *composite*', 'co lại?']
 TUA = 'Nắm tay là xích lại'
-MO = dict(boi='tia:#F2616B,#F77F88,.5,.6', nv=[('mono', .2, .56, 2.1, dict(mat='cuoi', mieng='cuoito', tay='keo')), ('mono', .5, .6, 2.1, dict(mat='xiet', mieng='nghien', tay='keo', mau='#FFC145')), ('mono', .8, .56, 2.1, dict(mat='soc', mieng='hela', tay='keo')), ('men', .22, .82, .92, dict(mat='lim', mieng='nhech', tay='cam', do='den', gang=True)), ('nga', .8, .83, .92, dict(mat='gian', mieng='hela', tay='chi'))], sfx=[('KÉÉÉO!', .5, .43, 100, '#fff', -4)])
 DAY = lambda o, xs, y, m='#FF9F5A': ''.join(P(f'M{o.X(a):.0f},{o.Y(y):.0f} L{o.X(b):.0f},{o.Y(y):.0f}', K0, INK, 16) + P(f'M{o.X(a):.0f},{o.Y(y):.0f} L{o.X(b):.0f},{o.Y(y):.0f}', K0, '#fff', 7) for a, b in zip(xs, xs[1:]))
-T1 = ([(1.05, [1]), (1.02, [1]), (1.12, [1, 1.1], 18)], [
-  dict(boi='pk2', nv=[('men', .23, .7, 1.0, dict(mat='cuoi', mieng='cuoito', tay='cam', do='den', gang=True)), ('nga', .76, .71, .96, dict(mat='lolang', mieng='noi', tay='nhun'))],
-    noi=[(0, 'Đắp *một cục*, chiếu cái rẹt là xong!', dict(o=(.24, .15), n=2)), (1, 'Khoan! Nó *co* đó!', dict(o=(.76, .16))), (0, 'Có giặt đâu mà co?', dict(o=(.5, .5), n=2))]),
-  dict(boi='xoang', chu='Trong xoang trám', nv=[('mono', .28, .5, .74, dict(mat='cuoi', mieng='cuoi')), ('mono', .43, .62, .74, dict(mat='nham', mieng='cuoi', mau='#FFC145')), ('hat', .55, .44, .6, dict(mat='lim', mieng='ngang')), ('mono', .66, .6, .74, dict(mat='thuong', mieng='noi')), ('mono', .79, .44, .7, dict(mat='cuoi', mieng='cuoito', mau='#FFC145'))],
-    nhan=[('hạt độn', .55, .64)], noi=[(3, 'Đứng *xa xa* cho thoáng nghen mấy bạn!')]),
-  dict(boi='tia:#1F5EFF,#5C8BFF', nv=[('goc', .34, .66, 1.2, dict(mat='gian', mieng='cuoito', tay='len', nhan='gốc tự do')), ('mono', .82, .78, .8, dict(mat='soc', mieng='o'))], sfx=[('TÁCH!', .3, .14, 74, '#FFE45C', -8)],
-    noi=[(0, 'Đèn bật rồi! Ai *nắm tay* tui trước?', dict(n=3))]),
-  dict(boi='xoang', duoi=lambda o: DAY(o, (.32, .44, .56, .68), .6), nv=[('mono', .32, .6, .7, dict(mat='xiet', mieng='nghien')), ('mono', .44, .6, .7, dict(mat='chong', mieng='meo', mau='#FFC145')), ('mono', .56, .6, .7, dict(mat='soc', mieng='noi')), ('mono', .68, .6, .7, dict(mat='lolang', mieng='mim', mau='#FFC145'))],
-    noi=[(2, 'Ủa… nắm tay rồi sao *chật* dữ vậy?')]),
-])
-T2 = ([(1.1, [1]), (1.08, [1, 1.15], 16), (1.0, [1.1, 1], 14)], [
-  dict(boi='xoang', duoi=lambda o: DAY(o, (.4, .5, .6), .52) + mui(o.X(.3), o.Y(.28), 90, 0) + mui(o.X(.72), o.Y(.28), -90, 0), nv=[('moi', .25, .66, .66, dict(mat='xiet', mieng='hela', tay='keo', nhan='keo dán', mau='#FFB36B')), ('mono', .4, .52, .72, dict(mat='gian', mieng='nghien')), ('mono', .5, .52, .72, dict(mat='gian', mieng='nghien', mau='#FFC145')), ('mono', .6, .52, .72, dict(mat='gian', mieng='nghien')), ('moi', .75, .66, .66, dict(mat='soc', mieng='hela', tay='keo', nhan='keo dán', mau='#FFB36B'))],
-    noi=[(0, 'Kéo từ từ thôi, tui *tuột tay* bây giờ!'), (4, 'Bên này cũng vậy!')]),
-  dict(boi='mau:#F9DF9C', duoi=lambda o: R(o.X(.62), o.y - 9, o.w * .4, o.h + 18, 0, '#A9D4FF', INK, 6) + P(f'M{o.X(.5)},{o.y-9} l-18,{o.h*.2} l26,{o.h*.2} l-22,{o.h*.22} l20,{o.h*.2} l-10,{o.h*.24} H{o.X(.62)} V{o.y-9} Z', '#1B1B3A', INK, 5), nv=[('vk', .24, .52, .85, dict(mat='lap', mieng='cuoito', tay='day')), ('giot', .3, .8, .72, dict(mat='cuoi', mieng='cuoito', tay='day'))], sfx=[('RẮC!', .68, .17, 76, '#FFE45C', 8)],
-    noi=[(0, 'Có *khe* kìa. Vô tụi bây!')]),
-  dict(boi='lop', duoi=lambda o: G(f'translate({o.X(.7)},{o.Y(.3)}) scale(.86)', P('M-100,-70 V60 H100 V-70', K0, '#fff', 8) + R(-92, -52, 184, 104, 4, SAN, '#fff', 4) + mui(-84, 0, 46, 0, '#FFE45C', 7) + mui(84, 0, -46, 0, '#FFE45C', 7) + mui(0, 48, 0, -40, '#FFE45C', 7)), nv=[('tuy', .24, .72, .9, dict(mieng='noi', tay='chingang'))], can=[(.5, .06, .92, .52)],
-    noi=[(0, 'Dính năm mặt cùng lúc: muốn co mà *không có chỗ* để co.', dict(o=(.62, .74)))]),
-  dict(boi='pk3', nv=[('men', .3, .7, .96, dict(mat='nham', mieng='noi', tay='cam', do='den', gang=True))],
-    noi=[(0, 'Dạ, từng lớp *2 mm*, đắp xéo, chiếu từng lớp.')]),
-  dict(boi='tia:#FFD3D6,#FFE7E8', nv=[('men', .28, .74, .86, dict(mat='lolang', mieng='mim', tay='cam2')), ('nga', .76, .75, .84, dict(mat='lim', mieng='nhech', tay='khoanh'))],
-    noi=[(0, 'Áo tui cũng *co* nè.'), (1, 'Áo không co. Tại *ba tô phở*.')]),
-])
 def h_khoangcach():
     s = R(0, 0, 1000, 250, 0, '#fff', K0, 0)
     for i in range(4): s += C(80 + i * 118, 90, 34, '#FF9F5A' if i % 2 == 0 else '#FFC145', INK, 5) + P(f'M{66+i*118},84 h28 M{66+i*118},96 h28', K0, INK, 4)

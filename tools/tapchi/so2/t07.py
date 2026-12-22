@@ -4,15 +4,6 @@ SO, MAU = 7, VANG
 HOI = ['Xoang nào', 'cũng phải *lót* hả?']
 TUA = 'Tấm nệm thừa'
 def nem(o, x, y, n, w=230, h=34, sc=1): return ''.join(R(o.X(x) - w / 2 + (i % 2) * 14 - 7, o.Y(y) - (i + 1) * h, w, h, 14, ('#E7DFC8', '#F2616B', '#A9D4FF', '#BFE8B0')[i % 4], INK, 5) + P(f'M{o.X(x)-w/2+30+(i%2)*14},{o.Y(y)-(i+.5)*h} h{w-60}', K0, '#ffffff', 4, 'stroke-dasharray="10 10"') for i in range(n))
-MO = dict(boi='tia:#FFC145,#FFD270,.5,.6', nv=[('lot', .72, .36, 1.35, dict(mat='cuoi', mieng='cuoito', tay='len')), ('men', .27, .58, 1.6, dict(mat='cuoi', mieng='cuoito', tay=((-92, 232), (150, 120)))), ('nga', .87, .83, .85, dict(mat='lim', mieng='ngang'))], duoi=lambda o: nem(o, .7, .9, 9, 400, 66), sfx=[('BỊCH!', .2, .33, 84, '#fff', -10)])
-T1 = ([(1.05, [1]), (1.1, [1, 1.15], 16), (1.05, [1])], [
-  dict(boi='lab', chu='Bàn pha vật liệu', duoi=lambda o: nem(o, .5, .98, 4, 210, 30), nv=[('men', .23, .7, .98, dict(mat='gian', mieng='cuoito', tay='nhun')), ('nga', .8, .72, .92, dict(mat='lim', mieng='noi', tay='chong'))],
-    noi=[(0, 'Lót calcium hydroxide, lót GIC, *lót thêm lớp nữa* cho chắc!'), (1, 'Ông trám răng hay *trải nệm* vậy?')]),
-  dict(boi='xoang', nv=[('lot', .5, .6, 1.0, dict(mat='cuoi', mieng='noi', tay='dang', nhan='lớp lót'))], noi=[(0, 'Có tui là *êm*, hết ê liền!')]),
-  dict(boi='xoang', phong=1.05, nv=[('lot', .5, .64, 1.05, dict(mat='lim', mieng='cuoi')), ('mono', .28, .4, .62, dict(mat='gian', mieng='noi')), ('mono', .73, .4, .62, dict(mat='lolang', mieng='mim', mau='#FFC145'))], noi=[(1, 'Ông nằm vậy tụi tui *dán vô đâu*?', dict(n=2, o=(.52, .16)))]),
-  dict(boi='ongnga', nv=[('giot', .2, .62, .8, dict(mat='lim', mieng='ngang')), ('nbn', .5, .74, .8, dict(mat='thuong', mieng='noi', nhan='nguyên bào ngà')), ('ad', .84, .56, .85, dict(mat='nham', mieng='cuoi', tay='chong', nhan='sợi Aδ'))],
-    noi=[(1, 'Ngà phía trên còn *dày cui*, tụi này có thấy gì đâu mà lót?')]),
-])
 def ba_xoang(o):
     s = ''
     for i, (d, t) in enumerate(((.2, 'nông'), (.42, 'vừa'), (.62, 'sát tủy'))):
@@ -20,13 +11,6 @@ def ba_xoang(o):
         s += R(x - w / 2, y0, w, h, 10, '#F4C95D', INK, 6) + R(x - w / 2 + 3, y0 + 3, w - 6, h * .13, 0, '#fff', K0, 0) + P(f'M{x-w*.38},{y0+h+3} Q{x-w*.36},{y0+h*.74} {x},{y0+h*.74} Q{x+w*.36},{y0+h*.74} {x+w*.38},{y0+h+3} Z', '#FF8A97', INK, 5)
         s += P(f'M{x-w*.24},{y0-6} L{x-w*.2},{y0+h*d} H{x+w*.2} L{x+w*.24},{y0-6} Z', '#EAF6FF', INK, 5) + P(f'M{x+w*.31},{y0+h*d} V{y0+h*.74}', K0, '#C62F22', 6)
     return s
-T2 = ([(1.18, [1]), (1.08, [1, 1.12], 16), (.95, [1, 1.1], 14)], [
-  dict(boi='mau:#FFF6DF', duoi=ba_xoang, nv=[('tuy', .115, .68, .92, dict(mieng='noi', tay='chingang'))], nhan=[('nông: dán kín là đủ', .36, .95), ('vừa: tùy ca', .615, .95), ('sát tủy: cần che', .87, .95)], noi=[(0, 'Trước khi hỏi “lót gì”, hãy hỏi: *ngà còn lại dày bao nhiêu?*', dict(o=(.25, .16), n=2))]),
-  dict(boi='xoang', nv=[('moi', .5, .56, .95, dict(mat='gian', mieng='cuoito', tay='chong', mau='#FFB36B', nhan='keo dán'))], chu='Xoang nông, vừa', noi=[(0, 'Dán kín là *đủ*. Để tui lo!')]),
-  dict(boi='tuy', chu='Xoang sát tủy', duoi=lambda o: R(o.x - 9, o.Y(.36), o.w + 18, o.h * .09, 0, '#F4C95D', INK, 5), nv=[('lot', .6, .29, .72, dict(mat='gian', mieng='noi', tay='len')), ('nbn', .28, .76, .8, dict(mat='cuoi', mieng='cuoito')), ('nbn', .78, .82, .7, dict(mat='lap', mieng='cuoito'))], noi=[(1, 'Tường mỏng quá, *có anh che* đỡ sợ!'), ]),
-  dict(boi='pk3', nv=[('men', .5, .72, .95, dict(mat='lolang', mieng='mim', tay='cam2'))], noi=[(0, 'Vậy đống *nệm* này em cất đâu?')]),
-  dict(boi='mau:#CFE0FF', duoi=lambda o: nem(o, .5, 1.02, 3, 400, 32), nv=[('men', .27, .66, .74, dict(mat='nham', mieng='cuoi', ngh=-78, tay='xuoi')), ('nga', .84, .76, .66, dict(mat='lim', mieng='ngang'))], sfx=[('KHÒ…', .58, .2, 66, '#8FE0FF', -6)], noi=[(1, 'Biết ngay.')]),
-])
 def h_day():
     s = R(0, 0, 1000, 340, 0, '#fff', K0, 0)
     for i, (d, t, a, b) in enumerate(((70, 'Ngà còn trên 1,5 mm', 'dán kín, không lót', '#0C7A5A'), (124, 'Còn khoảng 0,5–1,5 mm', 'tùy ca, GIC lai nhựa là đủ', '#A66A00'), (168, 'Còn dưới 0,5 mm', 'đặt chất che tủy trước', '#C62F22'))):

@@ -5,25 +5,8 @@ HOI = ['Ê tới chừng nào', 'thì *phải lo?*']
 TUA = 'Cuộc gọi lúc 2 giờ sáng'
 def gio2(o, x, y, s=1): return G(f'translate({o.X(x):.0f},{o.Y(y):.0f}) scale({s})', R(-86, -40, 172, 80, 14, '#1B1B3A', '#fff', 5) + T('02:00', 0, 16, 44, '#FF6F61', 'to'))
 def giuong(o, y=.8): return R(o.x - 9, o.Y(y), o.w + 18, o.h, 0, '#F2616B', INK, 6) + P(f'M{o.x},{o.Y(y+.09)} q{o.w*.12},26 {o.w*.25},0 t{o.w*.25},0 t{o.w*.25},0 t{o.w*.27},0', K0, '#fff', 7, 'opacity=".7"')
-MO = dict(boi='dem', nv=[('bay', .5, .58, 2.2, dict(mat='lolang', mieng='hela', tay=((-92, 232), (88, 40)), do='phone', them=('mohoi',)))], tren=lambda o: gio2(o, .18, .44, 1.5), sfx=[('RENG!', .82, .4, 88, '#FFE45C', 10)])
 def tudien(o, x=.5): return P(f'M{o.X(x)},{o.y-9} l-26,{o.h*.5} l52,{o.h*.1} l-26,{o.h*.6}', K0, '#fff', 13) + P(f'M{o.X(x)},{o.y-9} l-26,{o.h*.5} l52,{o.h*.1} l-26,{o.h*.6}', K0, INK, 5)
-T1 = ([(1.1, [1]), (1.05, [1, 1.05], 16), (1.05, [1.05, 1], 16)], [
-  dict(boi='mau:#2A2F66', chu='2 giờ sáng', duoi=lambda o: R(o.X(.5), o.y - 9, o.w * .55, o.h + 18, 0, '#3B4392', K0, 0) + G('', R(o.x - 9, o.Y(.88), o.w * .52, 80, 0, BACHA, INK, 6) + R(o.X(.5), o.Y(.88), o.w * .55, 80, 0, SAN, INK, 6)) + tudien(o), nv=[('bay', .24, .66, .96, dict(mat='lolang', mieng='noi', tay=((-92, 232), (80, 46)), do='phone')), ('tuy', .76, .68, .94, dict(mat='nham', mieng='mim', tay=((-80, 46), (92, 232)), do2='phone', them=('mohoi',)))],
-    noi=[(0, 'Bác sĩ ơi, răng tui *còn ê!* Tui có chết không?'), (1, 'Chú Bảy… *2 giờ sáng* rồi…')]),
-  dict(boi='mau:#3B4392', nv=[('tuy', .5, .72, 1.06, dict(mat='lim', mieng='noi', tay='chi'))], noi=[(0, 'Câu một: *tự nhiên* đau, hay có lạnh mới ê?')]),
-  dict(boi='mau:#4C57B0', nv=[('bay', .45, .68, 1.14, dict(mat='thuong', mieng='noi', tay='suynghi'))], noi=[(0, 'Có *uống lạnh* mới ê.')]),
-  dict(boi='mau:#3B4392', nv=[('tuy', .5, .72, 1.06, dict(mat='thuong', mieng='noi', tay='chi'))], noi=[(0, 'Câu hai: hết lạnh thì *mấy giây* hết ê?')]),
-  dict(boi='mau:#4C57B0', nv=[('bay', .45, .68, 1.14, dict(mat='nham', mieng='noi', tay='nhun'))], noi=[(0, 'Một… hai… *hết rồi* đó.')]),
-])
 def den3(o, x, y, s=1): return G(f'translate({o.X(x):.0f},{o.Y(y):.0f}) scale({s})', R(-42, -120, 84, 230, 22, '#1B1B3A', '#fff', 5) + C(0, -76, 29, '#E0322B', '#fff', 4) + C(0, -5, 29, '#FFC145', '#fff', 4) + C(0, 66, 29, '#17B794', '#fff', 4))
-T2 = ([(1.12, [1]), (1.1, [1, 1.12], 16), (1.0, [1.12, 1], 14)], [
-  dict(boi='tuy', chu='Hai người báo tin trong tủy', nv=[('ad', .25, .54, 1.05, dict(mat='gian', mieng='cuoito', tay='chi', nhan='sợi Aδ: nhanh, nhói')), ('c', .7, .54, 1.05, dict(mat='lim', mieng='noi', nhan='sợi C: chậm, âm ỉ'))],
-    noi=[(0, 'Tui la *một tiếng* rồi thôi!'), (1, 'Còn ta… chậm… mà *dai*… Ta nhức *cả đêm*…')]),
-  dict(boi='tuy', phong=1.1, duoi=lambda o: P(f'M{o.x-9},{o.y-9} H{o.x+o.w+9} V{o.Y(.99)} H{o.x-9} Z M{o.x+34},{o.Y(.3)} V{o.Y(.93)} H{o.x+o.w-34} V{o.Y(.3)} Z', '#F4C95D', INK, 6, 'fill-rule="evenodd"'), nv=[('giot', .22, .58, .62, dict(mat='xiet', mieng='meo', mau='#FF6B6B')), ('nbn', .42, .68, .66, dict(mat='xiet', mieng='nghien')), ('giot', .6, .6, .62, dict(mat='soc', mieng='o', mau='#FF6B6B')), ('giot', .79, .64, .62, dict(mat='chong', mieng='meo', mau='#FF6B6B'))], noi=[(2, 'Sưng lên mà vách *cứng ngắc*, không nở được!', dict(o=(.5, .15), n=2))]),
-  dict(boi='mau:#FFE3F1', duoi=lambda o: den3(o, .82, .56, 1.1), nv=[('tuy', .28, .72, .95, dict(mieng='noi', tay='chingang'))], can=[(.7, .1, .95, .98)], noi=[(0, 'Đau *tự phát*, đau *kéo dài*, đau *thức giấc*: đi khám liền!')]),
-  dict(boi='dem', nv=[('bay', .4, .74, .98, dict(mat='cuoi', mieng='cuoito', tay=((-92, 232), (88, 40)), do='phone'))], noi=[(0, 'Vậy tui khỏe re! Gọi giờ này có *phiền* không bác sĩ?')]),
-  dict(boi='mau:#3B4392', nv=[('tuy', .5, .7, 1.02, dict(mat='lim', mieng='nghien', tay=((-80, 46), (92, 232)), do2='phone', them=('tuc', 'uthe')))], noi=[(0, 'KHÔNG… PHIỀN…', dict(k='thi'))]),
-])
 def h_briso():
     s = R(0, 0, 1000, 270, 0, '#fff', K0, 0)
     for i, (t, v, m) in enumerate((('Xoang I (một mặt)', 5, '#F3B6D8'), ('Xoang II (hai mặt: MO, OD)', 15, '#DD6FB0'), ('Xoang II (ba mặt: MOD)', 26, '#C8388B'))):

@@ -4,28 +4,6 @@ SO, MAU = 3, '#1398C7'
 HOI = ['Vì sao dính *nước bọt*', 'là phải làm lại?']
 TUA = 'Vị khách không mời'
 def giotbot(o, ds): return ''.join(P(f'M{o.X(a):.0f},{o.Y(b)-r*1.5:.0f} q{r},{r*1.4} 0,{r*2.1} q{-r},{-r*.7} 0,{-r*2.1} Z', '#A9E4DE', INK, 4.5) for a, b, r in ds)
-MO = dict(boi='tia:#1398C7,#35ADD8,.5,.6', nv=[('bot', .5, .6, 3.9, dict(mat='lap', mieng='cuoito', tay='chao')), ('men', .15, .8, .95, dict(mat='soc', mieng='hela', tay='gio2', gang=True)), ('nga', .87, .81, .95, dict(mat='gian', mieng='nghien', tay='cam', do='xit', gang=True))],
-  tren=lambda o: giotbot(o, ((.16, .46, 22), (.86, .5, 26), (.8, .4, 16), (.24, .38, 14))), sfx=[('TÕM!', .8, .33, 100, '#fff', 8)])
-T1 = ([(1.05, [1]), (1.08, [.9, 1.25], 18), (1.05, [1])], [
-  dict(boi='pk2', chu='Đang dán composite răng 46', nv=[('men', .2, .68, .98, dict(mat='gian', mieng='ngang', tay=((-92, 232), (150, 150)), do='co', gang=True, khau=True)), ('bay', .52, .72, .98, dict(mat='lolang', mieng='hela')), ('nga', .83, .7, .92, dict(mat='to', mieng='noi', tay='cam', do='so'))],
-    noi=[(1, 'Ưỡi… ui… ỏi… á…', dict(nen='#FFF7D6')), (2, 'Chú nói “*lưỡi tui mỏi quá*” đó.')]),
-  dict(boi='xoang', nv=[('bot', .5, .5, 1.1, dict(mat='lap', mieng='cuoito', tay='len'))], tren=lambda o: giotbot(o, ((.24, .5, 12), (.76, .42, 14), (.7, .66, 10))), sfx=[('TÕM!', .5, .15, 84, '#8FE0FF', -6)]),
-  dict(boi='xoang', nv=[('bot', .33, .6, 1.05, dict(mat='cuoi', mieng='cuoito', tay='chao')), ('moi', .74, .64, .78, dict(mat='gian', mieng='mim', tay='chong', nhan='keo dán'))],
-    noi=[(0, 'Chào cả nhà! Tui gồm 99% nước, còn lại là *protein dính dai*.'), (1, 'Ai mời ông vô đây?')]),
-  dict(boi='lai', duoi=lambda o: P(f'M{o.x-9},{o.Y(.8)} q{o.w*.12},-22 {o.w*.25},0 t{o.w*.25},0 t{o.w*.25},0 t{o.w*.27},0 V{o.Y(.88)} H{o.x-9} Z', '#A9E4DE', INK, 5), nv=[('bot', .2, .58, .95, dict(mat='nham', mieng='cuoito', tay='dang')), ('moi', .55, .5, .78, dict(mat='xiet', mieng='hela', tay='len', ngh=26)), ('mono', .82, .5, .8, dict(mat='soc', mieng='o', tay='len', ngh=-22))],
-    nhan=[('màng protein nước bọt', .45, .93)], noi=[(0, 'Để tui trải thảm cho êm nghen.'), (2, 'Trơn quá, *bám không được*!')]),
-])
-T2 = ([(1, [1.2, 1], 16), (1.05, [1, 1.1], 16), (1.1, [1.2, 1], 14)], [
-  dict(boi='pk3', nv=[('men', .3, .72, .95, dict(mat='liec', mieng='nhech', tay='cam', do='xit', gang=True)), ('nga', .78, .74, .88, dict(mat='gian', mieng='noi', tay='chong'))],
-    noi=[(0, 'Có chút xíu, *thổi khô* cái là xong mà.'), (1, 'Nước bay, protein vẫn ở lại đó ông!')]),
-  dict(boi='lai', chu='Sau khi thổi khô', duoi=lambda o: P(f'M{o.x-9},{o.Y(.78)} q{o.w*.12},-14 {o.w*.25},0 t{o.w*.25},0 t{o.w*.25},0 t{o.w*.27},0 V{o.Y(.86)} H{o.x-9} Z', '#8CCFC8', INK, 5), nv=[('bot', .5, .7, 1.0, dict(mat='liec', mieng='nhech', mau='#8CCFC8'))], noi=[(0, 'Hề hề. Tui vẫn *còn đây* nè.')]),
-  dict(boi='tia:#8FD9F2,#C2ECFA', duoi=lambda o: ''.join(P(f'M{o.X(.5)},{o.Y(.3+i*.09)} L{o.X(1.0)},{o.Y(.42+i*.12)}', K0, '#fff', 12, 'stroke-dasharray="26 16"') for i in range(4)), nv=[('nga', .28, .7, 1.0, dict(mat='gian', mieng='hela', tay=((-92, 232), (126, 140)), do='xit', gang=True)), ('bot', .84, .74, .72, dict(mat='xiet', mieng='hela', tay='len', ngh=20))], sfx=[('XÈÈÈ!', .66, .15, 70, '#5EC1FF', 5)]),
-  dict(boi='mau:#E4F7EE', nv=[('tuy', .26, .68, .95, dict(mieng='noi', tay='chi'))], noi=[(0, 'Đúng rồi: *rửa* nước, *thấm*, rồi *bôi keo lại*. Ba bước, không bỏ bước nào.')]),
-  dict(boi='pk1', nv=[('tuy', .27, .72, .92, dict(mat='thuong', mieng='cuoito', tay='chong')), ('men', .77, .74, .86, dict(mat='lap', mieng='cuoito', tay='cam2'))],
-    noi=[(0, 'Muốn khỏi tiếp khách thì *đóng cửa* từ đầu: đặt *đê cao su*.'), (1, 'Dạ!')]),
-  dict(boi='mau:#CFEAF6', nv=[('bay', .5, .6, 1.08, dict(mat='cuoi', mieng=''))], tren=lambda o: R(o.X(.5) - 92, o.Y(.6) + 8, 184, 118, 14, '#2FA36B', INK, 6) + C(o.X(.5) - 84, o.Y(.6) + 16, 7, '#C8D3E0', INK, 4) + C(o.X(.5) + 84, o.Y(.6) + 16, 7, '#C8D3E0', INK, 4) + R(o.X(.5) - 21, o.Y(.6) + 42, 42, 40, 9, '#fff', INK, 5) + P(f'M{o.X(.5)-32},{o.Y(.6)+82} h64', K0, '#8E9BB0', 9),
-    chu='Dịch: “Êm ru luôn bác sĩ ơi”', vtchu='bl', rchu=.95, noi=[(0, 'Ưm ưm ưm!')]),
-])
 def h_mang():
     s = R(0, 0, 1000, 300, 0, '#fff', K0, 0)
     for i in (0, 1):
