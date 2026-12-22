@@ -1,5 +1,8 @@
 # Nhân vật li ti, bối cảnh, khung tranh và bong bóng thoại
+import re
 from ve import *
+from ve import mix_, DEM, NHAT
+def Ong(d, w, mau, sw): return P(net.ong(d, w), mau, INK, sw)
 
 # ---------- nhân vật li ti ----------
 GIOT = 'M0,-74 C22,-40 46,-14 46,18 C46,46 26,62 0,62 C-26,62 -46,46 -46,18 C-46,-14 -22,-40 0,-74 Z'
@@ -15,11 +18,11 @@ def tayli(kieu, sw, a=44, y=14, k=INK):
     return s
 def chanli(sw, y=60, a=18): return P(f'M{-a},{y} v22 q-2,8 -14,8 M{a},{y} v22 q2,8 14,8', K0, INK, sw * 1.35)
 def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0, mau=None, chan=False, them=(), nhan=None, may=None, **kw):
-    sw = 4.6 / max(s, .5); o = ''; hop = (-52, -78, 52, 66); mx, my, fs = 0, 34, .62; tren = ''
+    DEM[0] += 1; net.dat(DEM[0] * .37); ngh = ngh or round(4 * math.sin(DEM[0] * 1.9), 1); sw = 4.2 / max(s, .5); o = ''; hop = (-52, -78, 52, 66); mx, my, fs = 0, 34, .62; tren = ''
     if ten == 'giot': b = P(GIOT, mau or '#5EC1FF', INK, sw) + P('M-30,8 q0,26 16,38', K0, '#fff', 6, 'opacity=".75"'); fy = 8
     elif ten in ('ad', 'c'):
         cl = mau or (VANG if ten == 'ad' else '#A78BDB'); fy = 0
-        b = P('M0,40 C-26,80 28,110 0,150 S 10,210 0,260', K0, INK, 26 + sw * 2) + P('M0,40 C-26,80 28,110 0,150 S 10,210 0,260', K0, cl, 26) + C(0, 0, 50, cl, INK, sw)
+        b = Ong('M0,40 C-26,80 28,110 0,150 S 10,210 0,260', 26, cl, sw) + C(0, 0, 50, cl, INK, sw)
         if ten == 'ad': tren = P('M-49,-14 Q0,-34 49,-14 L48,-28 Q0,-48 -45,-27 Z', '#E0322B', INK, sw * .8) + P('M8,-92 L-14,-58 L2,-60 L-6,-36 L20,-72 L4,-70 Z', '#FFF07A', INK, sw * .8)
         else: tren = P('M-48,-18 Q-20,-74 24,-70 Q66,-62 74,-24 Q50,-48 44,-22 Q0,-40 -48,-18 Z', '#5B62A8', INK, sw) + C(74, -20, 9, '#fff', INK, sw * .8) + P('M-22,40 Q0,78 22,40 Q0,50 -22,40', '#fff', INK, sw * .7)
         hop = (-52, -80, 60, 60)
@@ -31,7 +34,7 @@ def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0,
     elif ten == 'cola':
         h = kw.get('h', 150)
         d = f'M0,{h} C-26,{h*.72} 26,{h*.5} 0,{h*.3} S -10,30 0,0'
-        b = P(d, K0, INK, 34 + sw * 2) + P(d, K0, mau or '#F0CF9A', 34) + E(0, 0, 36, 34, mau or '#F0CF9A', INK, sw) + P(f'M-10,{h*.55} h18 M-6,{h*.72} h16 M-10,{h*.88} h16', K0, '#C99B5B', sw * .8); fy = 0; hop = (-40, -40, 40, 40)
+        b = Ong(d, 34, mau or '#F0CF9A', sw) + E(0, 0, 36, 34, mau or '#F0CF9A', INK, sw) + P(f'M-10,{h*.55} h18 M-6,{h*.72} h16 M-10,{h*.88} h16', K0, '#C99B5B', sw * .8); fy = 0; hop = (-40, -40, 40, 40)
     elif ten == 'vk':
         b = ''.join(P(f'M{44*math.cos(q):.1f},{38*math.sin(q):.1f} L{60*math.cos(q):.1f},{54*math.sin(q):.1f}', K0, INK, sw * 1.2) + C(60 * math.cos(q), 54 * math.sin(q), 5, mau or '#7BC950', INK, sw * .7) for q in [i * .785 + .3 for i in range(8)]) + E(0, 0, 50, 44, mau or '#7BC950', INK, sw)
         tren = P('M-26,-36 L-34,-60 L-10,-44 Z M26,-36 L34,-60 L10,-44 Z', mau or '#7BC950', INK, sw * .8); fy = 2; hop = (-56, -60, 56, 50)
@@ -47,11 +50,11 @@ def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0,
         if kw.get('nguoc'): b = G('scale(1,-1)', b); fy = 18; hop = (-88, -118, 88, 100)
         if tr == 'nut': b += P('M2,-80 L-8,-62 L6,-46 L-6,-34', K0, '#C0392B', sw)
     elif ten == 'nbn':
-        b = P('M-34,-50 C-34,-78 34,-78 34,-50 L38,40 C38,66 -38,66 -38,40 Z', mau or '#C79BEF', INK, sw) + P('M0,-72 C-6,-110 10,-130 0,-170', K0, INK, 14 + sw * 2) + P('M0,-72 C-6,-110 10,-130 0,-170', K0, mau or '#C79BEF', 14); fy = -14; hop = (-42, -76, 42, 62)
+        b = P('M-34,-50 C-34,-78 34,-78 34,-50 L38,40 C38,66 -38,66 -38,40 Z', mau or '#C79BEF', INK, sw) + Ong('M0,-68 C-6,-110 10,-130 0,-170', 15, mau or '#C79BEF', sw); fy = -14; hop = (-42, -76, 42, 62)
     elif ten == 'e':
         b = C(0, 0, 30, '#FFE45C', INK, sw) + P('M-9,-40 h18', K0, INK, sw * 1.4); fy = 2; fs = .5; hop = (-32, -46, 32, 32)
     elif ten == 'lx':
-        b = P('M-14,64 C-44,54 -44,40 0,38 S 44,20 0,16 S -44,2 0,-4 M-14,64 C10,76 40,72 0,86', K0, INK, 15 + sw * 2) + P('M-14,64 C-44,54 -44,40 0,38 S 44,20 0,16 S -44,2 0,-4 M-14,64 C10,76 40,72 0,86', K0, mau or '#FF9EAE', 15) + E(0, -34, 44, 36, mau or '#FF9EAE', INK, sw); fy = -34; hop = (-46, -72, 46, 8)
+        b = Ong('M0,-4 C-44,2 -44,14 0,16 S 44,36 0,40 S -44,60 0,64 S 30,82 -4,92', 15, mau or '#FF9EAE', sw) + E(0, -34, 44, 36, mau or '#FF9EAE', INK, sw); fy = -34; hop = (-46, -72, 46, 8)
     elif ten == 'hat':
         b = P('M-40,-24 L-6,-48 L36,-30 L46,12 L16,46 L-30,38 L-50,6 Z', mau or '#B7C0CF', INK, sw) + P('M-30,-18 L-6,-34', K0, '#fff', 6); fy = 2; hop = (-50, -48, 46, 46)
     elif ten == 'moi':
@@ -86,13 +89,15 @@ def mix(a, b, t):
     A = [int(a[i:i+2], 16) for i in (1, 3, 5)]; B = [int(b[i:i+2], 16) for i in (1, 3, 5)]
     return '#' + ''.join(f'{round(p+(q-p)*t):02x}' for p, q in zip(A, B))
 def cham(x, y, w, h, mau, n=9, goc='br', r=11):
+    return ''
     s = ''; b = 26
     for i in range(n * 2):
         for j in range(n * 2 - i):
             q = 1 - (i + j) / (n * 2); X = x + w - i * b - (j % 2) * b / 2 if 'r' in goc else x + i * b + (j % 2) * b / 2; Y = y + h - j * b * .87 if 'b' in goc else y + j * b * .87
             if x - 20 < X < x + w + 20 and y - 20 < Y < y + h + 20 and q > .08: s += f'<circle cx="{X:.0f}" cy="{Y:.0f}" r="{r*q:.1f}"/>'
     return f'<g fill="{mau}">{s}</g>'
-def tia(x, y, w, h, a, b, cx=.5, cy=.55, n=22):
+def tia(x, y, w, h, a, b, cx=.5, cy=.55, n=30):
+    a, b = mix(a, '#ffffff', .52), mix(b, '#ffffff', .62)
     X, Y = x + w * cx, y + h * cy; L = w + h; s = R(x, y, w, h, 0, a, K0, 0)
     for i in range(n):
         t = i * 2 * math.pi / n; u = t + math.pi / n
@@ -102,7 +107,22 @@ def ghe(x, y, s=1, mau='#4FB6C9'):
     return G(f'translate({x},{y}) scale({s})', P('M-150,-150 C-176,-160 -190,-120 -170,-96 L-70,66 L150,66 L150,26 L-34,20 Z', mau, INK, 6) + P('M-172,-150 q-26,-44 14,-52 q40,2 34,40 Z', mau, INK, 6) + R(-20, 66, 60, 76, 6, '#C8D3E0', INK, 6) + R(-80, 138, 180, 24, 10, '#8E9BB0', INK, 6))
 def denrang(x, y, s=1, lat=1):
     return G(f'translate({x},{y}) scale({lat*s},{s})', P('M0,-400 L0,-90 L70,-50', K0, INK, 20) + P('M0,-400 L0,-90 L70,-50', K0, '#EEF3F8', 10) + P('M34,-60 L122,-22 L104,24 L10,-10 Z', '#fff', INK, 6) + P('M12,-10 L104,24 L100,36 L6,2 Z', '#FFF3A6', INK, 5))
+def loang(x, y, w, h, mau, n=5, dam=.16, hat=1):
+    r = random.Random(int(x * 7 + y * 13 + hat)); s = ''
+    for _ in range(n):
+        a, b, c, d = x + r.random() * w, y + r.random() * h, (.18 + .3 * r.random()) * w, (.14 + .26 * r.random()) * h; m = 9; pt = [(a + c * math.cos(i * 6.283 / m) * (.7 + .5 * r.random()), b + d * math.sin(i * 6.283 / m) * (.7 + .5 * r.random())) for i in range(m)]
+        g = [((pt[i][0] + pt[(i + 1) % m][0]) / 2, (pt[i][1] + pt[(i + 1) % m][1]) / 2) for i in range(m)]
+        s += f'<path d="M{g[-1][0]:.0f},{g[-1][1]:.0f} ' + ' '.join(f'Q{pt[i][0]:.0f},{pt[i][1]:.0f} {g[i][0]:.0f},{g[i][1]:.0f}' for i in range(m)) + f'Z" fill="{diu(mau)}" opacity="{dam*(.6+.7*r.random()):.2f}"/>'
+    return s
 def boi(ten, x, y, w, h):
+    NHAT[0] = True; net.dat(x * .01 + y * .013)
+    try: s = _boi(ten, x, y, w, h)
+    finally: NHAT[0] = False
+    t = ten.split(':')[0]
+    if t == 'tia': return s
+    tr = {'dem': '#8A92D8', 'tuy': '#FFE0DE', 'mieng': '#E48A92'}.get(t, '#FFFFFF')
+    return s + loang(x, y, w, h, tr, 4, .3) + (loang(x, y + h * .4, w, h * .6, {'quan': '#D79A62', 'pk1': '#7FB3A6', 'pk2': '#7FB3A6', 'pk3': '#7FB3A6'}.get(t, '#8A7F92'), 3, .10, 5))
+def _boi(ten, x, y, w, h):
     t, *q = ten.split(':'); q = q[0].split(',') if q else []
     if t == 'mau': return R(x, y, w, h, 0, q[0], K0, 0) + cham(x, y, w, h, mix(q[0], '#ffffff' if len(q) > 1 else INK, .16 if len(q) < 2 else .4))
     if t == 'tia': return tia(x, y, w, h, q[0], q[1], float(q[2]) if len(q) > 2 else .5, float(q[3]) if len(q) > 3 else .55)
@@ -245,7 +265,7 @@ def bongbong(B, ds, mg, tc):
             q = min((w / 2) / abs(dx) if dx else 9e9, (h / 2) / abs(dy) if dy else 9e9); q = min(q, 1); ex, ey = cx + dx * q, cy + dy * q; con = math.hypot(tx - ex, ty - ey)
             L = max(16, min(con - 34, 74)); px, py = ex + dx / d * L, ey + dy / d * L; bx, by = ex - dx / d * 16, ey - dy / d * 16; nx, ny = -dy / d, dx / d; rr = min(17, w * .16, h * .4)
             cg = 8 if dx * dy > 0 else -8
-            duoi = P(f'M{bx+nx*rr:.1f},{by+ny*rr:.1f} Q{(bx+px)/2+nx*cg:.1f},{(by+py)/2+ny*cg:.1f} {px:.1f},{py:.1f} Q{(bx+px)/2-nx*(rr*.6-cg):.1f},{(by+py)/2-ny*(rr*.6-cg):.1f} {bx-nx*rr:.1f},{by-ny*rr:.1f}', nen, INK, 5)
+            duoi = P(f'M{bx+nx*rr:.1f},{by+ny*rr:.1f} Q{(bx+px)/2+nx*cg:.1f},{(by+py)/2+ny*cg:.1f} {px:.1f},{py:.1f} Q{(bx+px)/2-nx*(rr*.6-cg):.1f},{(by+py)/2-ny*(rr*.6-cg):.1f} {bx-nx*rr:.1f},{by-ny*rr:.1f}', nen, INK, 3.9)
             r2 = rr - 2.6; p2, q2 = ex + dx / d * (L - 7), ey + dy / d * (L - 7)
             duoi2 = P(f'M{bx+nx*r2:.1f},{by+ny*r2:.1f} Q{(bx+p2)/2+nx*cg*.8:.1f},{(by+q2)/2+ny*cg*.8:.1f} {p2:.1f},{q2:.1f} Q{(bx+p2)/2-nx*(r2*.55-cg*.8):.1f},{(by+q2)/2-ny*(r2*.55-cg*.8):.1f} {bx-nx*r2:.1f},{by-ny*r2:.1f} Z', nen, K0, 0)
         if k == 'het':
@@ -254,17 +274,22 @@ def bongbong(B, ds, mg, tc):
                 t = i * 6.28318 / n; f = 1.0 if i % 2 == 0 else .84; c, sn = math.cos(t), math.sin(t); u = (abs(c) ** 2.8 + abs(sn) ** 2.8) ** (-1 / 2.8)
                 pt += f'{"M" if i == 0 else "L"}{cx+w/2*c*u*f:.1f},{cy+h/2*sn*u*f:.1f} '
             than = P(pt + 'Z', nen, INK, 6)
-        else: than = R(x0, y0, w, h, min(h / 2, 34), nen, INK, 5, 'stroke-dasharray="13 9"' if k == 'thi' else '')
+        else: than = R(x0, y0, w, h, min(h / 2, 46), nen, INK, 3.9, 'stroke-dasharray="13 9"' if k == 'thi' else '')
         s = duoi + than + (duoi2 if k != 'het' else '')
         if k == 'het': s = duoi + than + (P(f'M{cx+(px-cx)*.3+nx*14:.1f},{cy+(py-cy)*.3+ny*14:.1f} L{px-dx/d*12:.1f},{py-dy/d*12:.1f} L{cx+(px-cx)*.3-nx*14:.1f},{cy+(py-cy)*.3-ny*14:.1f} Z', nen, K0, 0) if mg else '')
     return s + dong(ds, cx, cy - (len(ds) - 1) * size * 1.12 / 2 + size * .33, size, tc.get('mau', INK))
 PAY = Do('paytone-one-*-400-normal.woff2')
 def sfx(t, x, y, size, mau, ngh=0):
-    """tiếng động: Paytone One để dấu tiếng Việt đọc rõ"""
-    size *= 1.06; w = PAY.w(t, size); a = math.radians(ngh); at = f'class="tua" font-size="{size:.0f}" text-anchor="middle" y="{size*.34:.0f}"'
-    s = f'<g transform="translate({x:.0f},{y:.0f}) rotate({ngh})"><text {at} x="{size*.06:.0f}" dy="{size*.07:.0f}" fill="{INK}" stroke="{INK}" stroke-width="{size*.2:.1f}" stroke-linejoin="round">{e(t)}</text><text {at} fill="{INK}" stroke="{INK}" stroke-width="{size*.2:.1f}" stroke-linejoin="round">{e(t)}</text><text {at} fill="{mau}">{e(t)}</text></g>'
+    """tiếng động viết tay: chữ màu dịu, viền kem mảnh, mỗi chữ nghiêng một chút"""
+    size *= 1.0; w = PAY.w(t, size) * 1.04; a = math.radians(ngh); s = ''; X = -w / 2; mau = diu(mau)
+    if mau in ('#fffefa', '#ffffff'): mau = '#FFFDF6'
+    sang = sum(int(mau[i:i+2], 16) for i in (1, 3, 5)) > 560; vien = INK if sang else '#FFFDF6'
+    for i, c in enumerate(t):
+        cw = PAY.w(c, size) * 1.04; k = 5 * math.sin(i * 2.3 + x); z = 1 + .07 * math.sin(i * 1.7 + y); at = f'class="tua" font-size="{size*z:.0f}" text-anchor="middle" transform="translate({X+cw/2:.1f},{size*.34+4*math.sin(i*1.9):.1f}) rotate({k:.1f})"'
+        s += f'<text {at} fill="{vien}" stroke="{vien}" stroke-width="{size*(.13 if sang else .16):.1f}" stroke-linejoin="round">{e(c)}</text>@@<text {at} fill="{mau}">{e(c)}</text>'; X += cw
+    q = s.split('@@'); s = ''.join(re.findall(r'<text[^>]*stroke=.*?</text>', s)) + ''.join(re.findall(r'<text(?![^>]*stroke=).*?</text>', s))
     ww, hh = abs(w * math.cos(a)) + abs(size * math.sin(a)), abs(w * math.sin(a)) + abs(size * .9 * math.cos(a))
-    return s, (x - ww / 2, y - hh / 2, x + ww / 2, y + hh / 2)
+    return f'<g transform="translate({x:.0f},{y:.0f}) rotate({ngh})">{s}</g>', (x - ww / 2, y - hh / 2, x + ww / 2, y + hh / 2)
 def nhanve(t, x, y, toi=None, size=26, nen='#fff', mau=INK):
     w = TAY.w(t, size) + 22; h = size * 1.32; s = ''
     if toi: s += P(f'M{x:.0f},{y:.0f} L{toi[0]:.0f},{toi[1]:.0f}', K0, INK, 3.5) + C(toi[0], toi[1], 5.5, INK, K0, 0)
@@ -279,6 +304,7 @@ def khung(dg, kh, ten='', phong=1.0):
     tt = []; can_ = []
     for nv in kh.get('nv', []):
         t, fx, fy, sc = nv[:4]; kw = dict(nv[4]) if len(nv) > 4 else {}
+        if t in NGUOI and 'lat' not in kw: kw['lat'] = (fx > .5 and len(kh['nv']) > 1) or (len(kh['nv']) == 1 and fx > .56)
         a = nv[5] if len(nv) > 5 else None
         g, i = (nguoi if t in NGUOI else li)(t, o.X(fx), o.Y(fy), sc * (1 if t in NGUOI else kh.get('phong', phong)), **kw); s += g; tt.append(i)
     if kh.get('tren'): s += kh['tren'](o)
@@ -300,7 +326,7 @@ def khung(dg, kh, ten='', phong=1.0):
         a, t = q[0], q[1]; tc = q[2] if len(q) > 2 else {}
         th.append((t, tt[a]['mieng'] if a is not None else tc.get('toi') and (o.X(tc['toi'][0]), o.Y(tc['toi'][1])), tt[a]['dau'] if a is not None else None, tc))
     bb = ''.join(bongbong(B, ds, mg, tc) for _, B, ds, tc, mg in xep(o, th, [i['dau'] for i in tt], can_, ten)) if th else ''
-    return f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{s}</g>' + P(d, K0, INK, 7) + ng + bb
+    return f'<clipPath id="{cid}"><path d="{d}"/></clipPath><g clip-path="url(#{cid})">{s}</g>' + P(d, K0, INK, 5.6) + ng + bb
 def trangtruyen(hang, ds, ten, nen='#fff', **kw):
     dg = luoi(hang, **kw); assert len(dg) == len(ds), (ten, len(dg), len(ds))
     return R(0, 0, W, H, 0, nen, K0, 0) + ''.join(khung(a, k, f'{ten} khung {i+1}', 1.2) for i, (a, k) in enumerate(zip(dg, ds)))

@@ -9,6 +9,9 @@ await p.pdf({path:o,width:'170mm',height:'240mm',printBackground:true,preferCSSP
 def cautrang(m, so):
     ts = g.giai(m.GIAI, m.HINH); assert len(ts) == 3, m.__name__
     return [f'<section class="tr">{s.replace("<svg ", "<svg class=day ", 1)}</section>' for s in k.batrang(m, so)] + [g.tranggiai(t, so + 3 + i, m.MAU, ('Nói cho đúng', 'Nói cho đúng', 'Ra phòng khám')[i], f'Câu hỏi {m.SO}') for i, t in enumerate(ts)]
+def cau_moi(m, so):
+    ts = g.giai(m.GIAI, m.HINH); L = [k.trangdau(m, *m.A), k.trangtruyen(*m.B, f'{m.__name__} tr2'), k.trangtruyen(*m.C_, f'{m.__name__} tr3')]
+    return [tr(s + k.chantrang(so + i)) for i, s in enumerate(L)] + [g.tranggiai(t, so + 3 + i, m.MAU, ('Nói cho đúng', 'Nói cho đúng', 'Ra phòng khám')[i], f'Câu hỏi {m.SO}') for i, t in enumerate(ts)]
 def tr(s): return f'<section class="tr">{k.svg(s).replace("<svg ", "<svg class=day ", 1)}</section>'
 def xuat(ds, ra):
     os.makedirs(D + '/out', exist_ok=True); h = D + '/out/_t.html'; open(h, 'w').write(f'<!doctype html><meta charset=utf-8><title>Vì Răng? số 1</title><style>{k.PHONG}{k.CHU}{g.CSS}</style>' + ''.join(ds))
@@ -29,5 +32,5 @@ def ca_so():
     ds += [gt(phu.tudien(), 78, ve2.XANH, 'Từ điển bỏ túi', '26 thuật ngữ'), gt(phu.nguon(ms), 79, ve2.XANH, 'Nguồn', 'Tra lại ở đây'), tr(phu.biasau())]
     assert len(ds) == 80, len(ds); return ds
 if __name__ == '__main__':
-    if 'nhap' in sys.argv: print(xuat([tr(bia.bia())] + cautrang(importlib.import_module('t01'), 2), D + '/out/ViRang-so1-nhap.pdf'))
+    if 'nhap' in sys.argv: print(xuat([tr(bia.bia())] + cau_moi(importlib.import_module('t01m'), 2), D + '/out/ViRang-so1-nhap2.pdf'))
     else: print(xuat(ca_so(), D + '/out/ViRang-so1.pdf'))

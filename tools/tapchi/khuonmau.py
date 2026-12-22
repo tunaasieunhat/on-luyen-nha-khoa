@@ -13,7 +13,7 @@ PHONG = _p()
 CHU = '.tay{font-family:Tay}.to{font-family:To}.tua{font-family:Tua}.than{font-family:Than}'
 def svg(s): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{s}</svg>'
 TUAF = Do('paytone-one-*-400-normal.woff2')
-def chuto(ds, x, y, size, mau='#fff', nhan='#FFE45C', lh=1.12, neo='start', vien=INK, vsw=.2, bong=True):
+def chuto(ds, x, y, size, mau='#FFFDF6', nhan='#F6DC8E', lh=1.12, neo='start', vien=INK, vsw=.15, bong=True):
     """chữ tựa nhiều dòng có viền mực; *từ* tô màu nhấn"""
     s = ''
     for i, d in enumerate(ds):
@@ -43,3 +43,14 @@ def trangca(c, n):
     hang, ds = c; dg = luoi(hang, tren=138); s = R(0, 0, W, H, 0, '#1B1B3A', K0, 0) + R(0, 1366, W, 60, 0, '#fff', K0, 0)
     s += chuto([f'Ca khó đoán *số {n}*'], 34, 98, 68, vien=None) + T('đọc truyện, xem hồ sơ, đoán bệnh', 966, 96, 28, '#FFE27A', neo='end')
     return s + ''.join(khung(a, q, f'ca {n} khung {i+1}', 1.2) for i, (a, q) in enumerate(zip(dg, ds)))
+def trangdau(m, hang, ds, so=None):
+    """trang đầu của một câu: khối tên câu hỏi dịu màu ở trên, truyện bắt đầu ngay bên dưới"""
+    dm = mix(diu(m.MAU), '#6B2A10' if m.MAU == CAM else INK, .24); H0 = 352; dg = luoi(hang, tren=H0)
+    s = R(0, 0, W, H, 0, '#FFFFFF', K0, 0) + f'<rect x="-5" y="-5" width="1010" height="{H0-16}" fill="{mix(diu(m.MAU), "#FFFDF8", .72)}"/>' + loang(0, 0, W, H0 - 40, m.MAU, 6, .14, 3)
+    size = min(92, *[92 * 880 / (TUAF.w(d.replace('*', ''), 92) + 9 * d.count(' ')) for d in m.HOI])
+    s += T(f'Câu hỏi {m.SO}', 40, 74, 42, dm, neo='start')
+    for i, d in enumerate(m.HOI):
+        s += f'<text class="tua" x="38" y="{100+size*(.86+i*1.1):.0f}" font-size="{size:.0f}" word-spacing="{size*.08:.0f}" xml:space="preserve">' + ''.join(f'<tspan fill="{dm if n else INK}">{e((" " if j else "") + w)}</tspan>' for j, (w, n) in enumerate(tu(d))) + '</text>'
+    y = 100 + size * (.86 + (len(m.HOI) - 1) * 1.1) + 48
+    s += T(f'Truyện: {m.TUA}', 40, y, 36, INK, neo='start')
+    return s + ''.join(khung(a, q, f'{m.__name__} đầu khung {i+1}', 1.2) for i, (a, q) in enumerate(zip(dg, ds)))
