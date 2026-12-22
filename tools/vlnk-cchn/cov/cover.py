@@ -13,7 +13,6 @@ art = '<ellipse cx="254" cy="368" rx="232" ry="20" fill="#C9DDEA"/>' + nv('gic',
 art += '<path d="M30 200H477" stroke="#8FB4CB" stroke-width="9" stroke-linecap="round"/><path d="M70 204v14M437 204v14" stroke="#8FB4CB" stroke-width="9"/>'
 art += nv('com', 92, 366, 'happy', 'laugh', .98) + nv('bs', 254, 370, 'happy', 'laugh', 1.16) + nv('zir', 416, 366, 'happy', 'smile', 1.0) + dovat('sao', 172, 58) + dovat('sao', 336, 58)
 s = re.sub(r'<div class="card">.*?</svg>\s*</div>', lambda m: f'<div class="card"><svg viewBox="0 0 507 403" width="507" height="403">{art}</svg></div>', s, count=1, flags=re.S)
-s = re.sub(r'<div class="ref">.*?</div>', '<div class="ref">17 bài · 106 câu hỏi tự lượng giá · 17 truyện vui</div>', s, flags=re.S)
 s = s.replace('@font-face{font-family:B2;', '@font-face{font-family:Baloo;src:url(baloo2.ttf);font-weight:400 800}\n@font-face{font-family:B2;', 1)
 s = s.replace('.card svg text{font-family:BV,sans-serif}', '')
 open(D + '/cover.html', 'w', encoding='utf8').write(s)
