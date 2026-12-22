@@ -1,7 +1,6 @@
 # Câu 9, truyện
 from chung import *
 from t09 import *
-from t08m import ban8
 def mach_(o): return li('rang', o.X(.7), o.Y(.62), 1.35, 'xiet', 'nghien', None, tram='ama', ngh=1)[0] + giaybac(o, .3, .4, 1.25) + P(f'M{o.X(.4)},{o.Y(.36)} Q{o.X(.55)},{o.Y(.18)} {o.X(.67)},{o.Y(.33)}', K0, '#C08A10', 9, 'stroke-dasharray="16 12"')
 A = ([(1.0, [1]), (1.0, [1.1, 1], 12)], [
   dict(boi='quan', tren=ban8, nv=[('tu', .25, .6, .82, dict(mat='cuoi', mieng='noi', tay='dua', do='giaybac')), ('bay', .76, .6, .86, dict(mat='lap', mieng='cuoito', tay='nhun'))],

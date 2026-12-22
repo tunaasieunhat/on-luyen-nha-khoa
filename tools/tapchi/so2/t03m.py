@@ -2,8 +2,6 @@
 from chung import *
 from t03 import *
 phim_ = lambda o, y=.8, m='#A9E4DE': P(f'M{o.x-9},{o.Y(y)} q{o.w*.12},-18 {o.w*.25},0 t{o.w*.25},0 t{o.w*.25},0 t{o.w*.27},0 V{o.Y(y+.08)} H{o.x-9} Z', m, INK, 5)
-def de_(o, x, y, s=1):  # tấm đê che miệng chú Bảy
-    X, Y = o.X(x), o.Y(y); return G(f'translate({X:.0f},{Y:.0f}) scale({s})', R(-88, 14, 176, 112, 14, '#4FA98A', INK, 6) + C(-80, 22, 7, '#C8D3E0', INK, 4) + C(80, 22, 7, '#C8D3E0', INK, 4) + R(-20, 46, 40, 38, 9, '#fff', INK, 5) + P('M-30,84 h60', K0, '#8E9BB0', 9))
 A = ([(1.0, [1]), (1.0, [1, 1.12], 12)], [
   dict(boi='pk2', chu='Đang dán răng 46 cho chú Bảy', nv=[('men', .19, .6, .84, dict(mat='gian', mieng='ngang', tay=((-104, 246), (140, 160)), do='co', gang=True, khau=True)), ('bay', .52, .66, .84, dict(mat='lolang', mieng='hela', lat=False)), ('nga', .84, .62, .82, dict(mat='to', mieng='noi', tay='cam', do='so'))],
     noi=[(1, 'Ưỡi ui ỏi á…', dict(o=(.5, .24), n=1)), (2, 'Chú nói lưỡi chú mỏi quá kìa.', dict(o=(.82, .2), n=2))]),

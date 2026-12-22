@@ -174,12 +174,29 @@ def do_ve(ten, sw):
     if ten == 'kem': return P('M-14,30 L14,30 L8,-30 L-8,-30 Z', '#fff', INK, sw) + R(-9, -42, 18, 13, 3, SAN, INK, sw * .8) + P('M-9,10 h18 M-8,-4 h16', K0, BACHA, 6)
     if ten == 'loa': return P('M-8,-24 L44,-52 L44,12 L-8,-12 Z', CAM, INK, sw) + R(-24, -26, 18, 18, 4, '#fff', INK, sw)
     if ten == 'che': return P('M-34,-20 H34 Q30,24 0,26 Q-30,24 -34,-20 Z', '#fff', INK, sw) + E(0, -20, 34, 9, '#7B3F2A', INK, sw * .8) + C(-10, -22, 6, '#F6D9E6', K0, 0) + C(9, -20, 6, '#BFE8B0', K0, 0)
+    if ten == 'tk': return P('M-9,36 C-14,10 -10,-16 -2,-34 L16,-30 C12,-10 12,12 9,36 Z', '#DDE5EC', INK, sw) + P('M-2,-34 L4,-62 L46,-74 L50,-60 L18,-48 L16,-30 Z', '#F4F7FA', INK, sw) + P('M42,-62 l4,24', K0, INK, 6) + P('M-9,20 h18 M-10,10 h19', K0, '#8296A6', 3.4)
+    if ten == 'sap': return R(-34, -62, 68, 74, 8, '#D9747A', INK, sw) + P('M-18,-62 C-14,-46 14,-46 18,-62 M-22,-30 C-8,-20 10,-22 22,-32', K0, '#A94A54', sw * .8)
+    if ten == 'dao': return P('M-5,34 L-4,-20 L6,-20 L7,34 Z', '#8A5E3B', INK, sw) + P('M-3,-20 C-10,-44 -4,-60 6,-68 C10,-52 10,-36 5,-20 Z', '#E9F0F5', INK, sw)
+    if ten == 'chen': return P('M-46,-30 H46 C44,8 24,28 0,28 C-24,28 -44,8 -46,-30 Z', '#6FA8D6', INK, sw) + E(0, -30, 46, 11, '#F2B8C2', INK, sw * .9) + P('M10,-32 L40,-84', K0, INK, 12 + sw) + P('M10,-32 L40,-84', K0, '#F4F0E6', 11)
+    if ten == 'khaylay': return P('M-44,-14 C-46,-58 46,-58 44,-14 L30,-8 C28,-34 -28,-34 -30,-8 Z', '#F2B8C2', INK, sw) + P('M-48,-10 C-50,-70 50,-70 48,-10', K0, '#8296A6', sw * 1.3) + P('M-8,-44 L-6,30 L8,30 L8,-44 Z', '#C8D3E0', INK, sw)
+    if ten == 'mauham': return P('M-44,24 L-38,-16 C-34,-56 34,-56 38,-16 L44,24 Z', '#F1DFA6', INK, sw) + ''.join(P(_e(34 * math.cos(q), -14 + 28 * math.sin(q), 9, 10), '#FFF6D8', INK, sw * .7) for q in [math.pi * (1 + i / 6) for i in range(7)])
+    if ten == 'kepde': return P('M-26,-34 C-34,-66 -10,-78 0,-78 C10,-78 34,-66 26,-34 L14,-34 C16,-52 10,-60 0,-60 C-10,-60 -16,-52 -14,-34 Z', '#C8D3E0', INK, sw) + P('M-34,-36 h24 l-4,12 h-18 Z M34,-36 h-24 l4,12 h18 Z', '#C8D3E0', INK, sw)
+    if ten == 'chich': return P('M-10,26 L10,26 L8,-34 L-8,-34 Z', '#E9F0F5', INK, sw) + P('M-6,14 L6,14 L5,-28 L-5,-28 Z', '#A9DCCB', K0, 0) + P('M0,-34 V-86', K0, INK, 3.4) + P('M-5,-34 h10 v-9 h-10 Z', '#E5853F', INK, sw * .7) + P('M0,26 v16 M-14,44 h28', K0, INK, sw * 1.4) + P('M-20,20 h40', K0, INK, sw * 1.3)
+    if ten == 'cao': return P('M-6,36 L-4,-26 L6,-26 L7,36 Z', '#C8D3E0', INK, sw) + P('M1,-26 C0,-44 16,-46 14,-60 C12,-70 0,-72 -8,-66', K0, INK, 5.5) + P('M-7,18 h14 M-7,8 h13 M-6,-2 h12', K0, '#8296A6', 3)
+    if ten == 'kemnho': return P('M-16,40 C-22,10 -12,-8 0,-18 C12,-8 24,10 18,40', K0, INK, 11 + sw) + P('M-16,40 C-22,10 -12,-8 0,-18 C12,-8 24,10 18,40', K0, '#C8D3E0', 9) + P('M-4,-14 C-20,-30 -16,-52 -6,-62 L0,-44 L8,-62 C18,-52 20,-30 6,-14 Z', '#C8D3E0', INK, sw) + C(0, -20, 6, '#8296A6', INK, sw * .7)
+    if ten == 'tram': return P('M0,-10 V-74', K0, INK, 4) + P('M-3,-60 l6,-5 M-3,-48 l6,-5 M-3,-36 l6,-5 M-3,-24 l6,-5', K0, INK, 2.6) + R(-10, -12, 20, 40, 7, '#D9574E', INK, sw) + P('M-9,0 h18 M-9,9 h18', K0, '#fff', 2.6) + R(-8, -24, 16, 9, 3, '#5E86C9', INK, sw * .6)
+    if ten == 'hurang': return R(-32, -54, 64, 78, 12, '#EAF4F8', INK, sw) + R(-28, -72, 56, 20, 5, '#D9747A', INK, sw) + ''.join(G(f'translate({a},{b}) rotate({c}) scale(.17)', P('M-84,-46 C-88,-96 -44,-102 -20,-86 C-6,-78 6,-78 20,-86 C44,-102 88,-96 84,-46 C82,-14 72,10 66,34 C60,70 54,112 38,116 C22,118 22,60 0,56 C-22,60 -22,118 -38,116 C-54,112 -60,70 -66,34 C-72,10 -82,-14 -84,-46 Z', '#FFF6E0', INK, 16)) for a, b, c in ((-14, 4, 20), (13, 6, -30), (-2, -20, 70), (18, -24, 10), (-19, -28, -14)))
+    if ten == 'gau': return C(-20, -66, 11, '#B98560', INK, sw) + C(20, -66, 11, '#B98560', INK, sw) + E(0, 2, 28, 32, '#C99668', INK, sw) + C(0, -44, 30, '#C99668', INK, sw) + E(0, -34, 14, 11, '#F1DCC0', INK, sw * .7) + C(-10, -50, 3.6, INK, K0, 0) + C(10, -50, 3.6, INK, K0, 0) + C(0, -39, 3.4, INK, K0, 0) + E(0, 6, 14, 17, '#F1DCC0', K0, 0) + E(-28, -2, 9, 13, '#B98560', INK, sw) + E(28, -2, 9, 13, '#B98560', INK, sw)
+    if ten == 'dongho': return C(0, -28, 32, '#fff', INK, sw * 1.2) + P('M0,-28 V-48 M0,-28 L14,-20', K0, INK, sw) + R(-7, -72, 14, 12, 3, '#C8D3E0', INK, sw)
+    if ten == 'rangnho': return G('translate(0,-30) scale(.36)', P('M-84,-46 C-88,-96 -44,-102 -20,-86 C-6,-78 6,-78 20,-86 C44,-102 88,-96 84,-46 C82,-14 72,10 66,34 C60,70 54,112 38,116 C22,118 22,60 0,56 C-22,60 -22,118 -38,116 C-54,112 -60,70 -66,34 C-72,10 -82,-14 -84,-46 Z', '#FFF9EA', INK, sw * 2.4))
+    if ten == 'gang': return P('M-34,40 L-34,-16 C-52,-32 -48,-52 -34,-46 L-22,-30 L-24,-66 C-22,-78 -8,-78 -6,-66 L-4,-38 L0,-72 C4,-82 18,-80 17,-68 L14,-36 L24,-60 C30,-68 42,-62 39,-52 L26,-4 L26,40 Z', '#A9CBDD', INK, sw) + P('M-34,26 H26', K0, INK, sw * .8)
+    if ten == 'dua': return P('M-10,34 L18,-70 M2,34 L34,-66', K0, INK, 7 + sw) + P('M-10,34 L18,-70 M2,34 L34,-66', K0, '#C58F5E', 6.5)
     return ''
 
 # ---------- người (góc 3/4, quay về bên phải) ----------
-DA = dict(nga='#F9D8BD', men='#E6B48A', tuy='#F6CDAC', bay='#CF9568', tu='#DDA57C', ship='#D79F72')
-AO = dict(nga='#5FB79C', men='#5E86C9', tuy='#FFFFFF', bay='#EDB23F', tu='#A67CC0', ship='#E5853F')
-TOC = dict(nga='#46323F', men='#2F3550', tuy='#8A4338', bay='#8F8885', tu='#382C34', ship='#382C34')
+DA = dict(nga='#F9D8BD', men='#E6B48A', tuy='#F6CDAC', bay='#CF9568', tu='#DDA57C', ship='#D79F72', be='#F9D8BD')
+AO = dict(nga='#5FB79C', men='#5E86C9', tuy='#FFFFFF', bay='#EDB23F', tu='#A67CC0', ship='#E5853F', be='#F2A08E')
+TOC = dict(nga='#46323F', men='#2F3550', tuy='#8A4338', bay='#8F8885', tu='#382C34', ship='#382C34', be='#4A3540')
 def dung(h): return h  # màu nhân vật đã dịu sẵn
 TAYCU = {
  'xuoi': ((-104, 246), (100, 246)), 'chong': ((-70, 222), (70, 222)), 'dang': ((-160, 130), (164, 118)), 'nhun': ((-142, 92), (142, 84)),
@@ -222,16 +239,17 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     DEM[0] += 1; net.dat(DEM[0] * .37); sw = 5.3 / max(s, .4) if s < 1.3 else 5.3 / s * 1.2
     if ngh is None: ngh = round(3.2 * math.sin(DEM[0] * 2.4), 1) + (2 if mat in ('gian',) else 0)
     da, ao, toc = DA[ten], AO[ten], TOC[ten]; mda = mix_(da, '#8A4B45', .28); mao = mix_(ao, '#4A3A55', .22); o = ''; day = 268 if chan else 470; G_ = G
-    nam = ten in ('men', 'bay', 'ship'); sx = 1.2 if ten == 'bay' else 1.08 if nam else .94
+    nam = ten in ('men', 'bay', 'ship'); sx = 1.2 if ten == 'bay' else 1.08 if nam else .72 if ten == 'be' else .94
     # ----- tóc sau -----
     if ten == 'nga':
         o += P('M-52,-96 C-72,-104 -74,-134 -50,-142 C-34,-152 -8,-146 -4,-126 C0,-108 -16,-94 -30,-92 Z', toc, INK, sw) + P('M-58,-116 C-48,-128 -30,-134 -16,-126 M-52,-104 C-42,-112 -26,-116 -12,-110', K0, mix_(toc, '#fff', .3), sw * .6) + P('M-66,-134 C-74,-140 -78,-148 -76,-154 M-14,-140 C-8,-146 -2,-148 4,-146', K0, INK, sw * .7)
         o += P('M-60,-40 C-84,0 -84,44 -70,78 C-58,90 -40,84 -34,66 L-20,10 Z', toc, INK, sw)
     if ten == 'tuy': o += P('M-40,-96 C-92,-86 -92,-20 -88,20 C-86,60 -104,84 -92,116 C-78,134 -48,126 -40,108 L40,96 C62,110 86,96 82,70 C76,46 88,20 76,-20 C70,-70 20,-108 -40,-96 Z', toc, INK, sw)
+    if ten == 'be': pass
     if ten == 'tu': o += P('M-62,-30 C-82,10 -70,60 -46,78 C-20,92 10,86 20,60 L-10,0 Z', toc, INK, sw)
     # ----- chân -----
     if chan:
-        qu = dict(nga='#4C9D85', men='#486FAE', tuy='#5A5270', bay='#7A8B9C', tu='#4E4150', ship='#5A6A88')[ten]
+        qu = dict(nga='#4C9D85', men='#486FAE', tuy='#5A5270', bay='#7A8B9C', tu='#4E4150', ship='#5A6A88', be='#7C89D6')[ten]
         for a, b in ((-1, 0), (1, 6)): o += P(f'M{a*4+b},256 C{a*6+b},300 {a*10+b},330 {a*12+b},358 L{a*54*sx+b},358 C{a*62*sx+b},320 {a*72*sx+b},290 {a*78*sx+b},252 Z', qu, INK, sw) + P(f'M{a*30*sx+b-26},374 C{a*30*sx+b-28},356 {a*30*sx+b-8},352 {a*30*sx+b+6},354 C{a*30*sx+b+28},356 {a*30*sx+b+42},364 {a*30*sx+b+42},375 Z', '#F6F1E8' if ten != 'bay' else '#A07A5C', INK, sw)
     # ----- cổ, thân -----
     o += P('M-20,58 C-20,82 -24,94 -34,106 L36,108 C26,94 24,82 24,58 Z', da, K0, 0) + P('M-20,60 C-20,82 -24,94 -34,104 M24,60 C24,82 26,94 36,104', K0, INK, sw * .95) + P('M-20,68 C-6,92 14,94 24,80 L24,98 C6,106 -14,100 -22,88 Z', mda, K0, 0, 'opacity=".55"')
@@ -257,7 +275,7 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     h += P(dau, da, INK, sw) + P('M-57,-40 C-68,-10 -66,22 -56,42 C-46,62 -26,78 -6,84 C-30,64 -44,40 -46,10 C-48,-10 -46,-30 -38,-48 Z', mda, K0, 0, 'opacity=".3"')
     if ten not in ('tuy', 'tu'): h += P('M-60,-2 C-74,-14 -86,-2 -82,14 C-80,28 -68,36 -58,28 Z', da, INK, sw) + P('M-64,6 C-72,2 -76,10 -72,16 C-70,20 -66,20 -64,18', K0, INK, sw * .6)
     ox = 13; ym = 46 if ten != 'bay' else 62
-    if 'do' in them or ten in ('nga', 'tuy', 'tu'): h += them_ve(('do',), sw, ox=ox)
+    if 'do' in them or ten in ('nga', 'tuy', 'tu', 'be'): h += them_ve(('do',), sw, ox=ox)
     h += mat_ve(mat, sw, da, 27, 4, may, INK, ox, .88, 1.35 if nam else 1.0)
     h += P('M28,18 C36,26 36,32 24,32' if ten != 'bay' else 'M24,14 C40,22 42,36 24,36 C18,36 16,33 16,30', K0, INK, sw * .85)
     if ten == 'tuy': h += ''.join(P(_e(ox + a, 6, b, 20), K0, '#4B3B46', sw * .75) for a, b in ((-28, 21), (27, 19))) + P('M6,2 q7,-5 14,0 M-36,2 L-58,-4', K0, '#4B3B46', sw * .7)
@@ -271,6 +289,8 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     if ten == 'nga':
         h += P('M-62,8 C-82,-48 -50,-102 4,-101 C52,-101 80,-64 71,-12 C66,-34 56,-48 42,-58 C36,-44 22,-32 2,-28 C10,-38 13,-46 12,-55 C-4,-36 -32,-26 -49,-26 C-57,-16 -59,-4 -62,8 Z', toc, INK, sw) + P('M-58,-8 C-70,20 -66,48 -54,68 C-50,48 -51,18 -47,-10 Z', toc, INK, sw * .85) + P('M-46,-52 C-34,-74 -14,-86 8,-88 M-34,-40 C-20,-54 0,-68 14,-72 M34,-84 C50,-74 60,-56 63,-40', K0, hl, sw * .75) + P('M-6,-100 C-2,-110 6,-114 14,-112 M66,-20 C74,-10 76,0 72,8', K0, INK, sw * .65)
         h += G_('translate(-44,-62) rotate(-24) scale(.5)', P('M-16,-14 C-20,-28 -6,-28 0,-22 C6,-28 20,-28 16,-14 C14,-2 12,12 7,14 C3,14 4,2 0,2 C-4,2 -3,14 -7,14 C-12,12 -14,-2 -16,-14 Z', '#fff', INK, sw * 1.2))
+    if ten == 'be':
+        h += P('M-62,2 C-80,-50 -46,-102 6,-101 C52,-100 80,-64 71,-14 C62,-30 60,-40 58,-48 C44,-34 26,-30 10,-32 C14,-38 15,-42 15,-46 C-2,-30 -26,-24 -48,-26 C-56,-18 -60,-8 -62,2 Z', toc, INK, sw) + P('M-44,-54 C-32,-74 -12,-86 8,-88 M28,-84 C44,-76 56,-62 60,-46', K0, hl, sw * .75)
     if ten == 'men':
         h += P('M-64,8 C-76,-22 -78,-60 -58,-82 C-60,-92 -68,-98 -76,-99 C-60,-106 -48,-104 -40,-99 C-35,-112 -26,-121 -12,-125 C-14,-116 -12,-111 -8,-108 C8,-121 30,-121 46,-112 C39,-110 36,-106 38,-101 C60,-96 79,-74 73,-30 C70,-42 64,-50 56,-56 C52,-46 44,-40 32,-37 C38,-46 38,-54 36,-61 C22,-42 0,-35 -20,-35 C-12,-42 -9,-48 -10,-55 C-26,-38 -42,-31 -52,-29 C-58,-20 -60,-6 -64,8 Z', toc, INK, sw) + P('M-54,-62 C-44,-78 -30,-88 -14,-92 M-32,-58 C-20,-72 -4,-80 10,-82 M20,-92 C36,-88 50,-78 58,-64', K0, hl, sw * .75)
     if ten == 'tuy':
@@ -282,6 +302,8 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
     if ten == 'ship':
         h += P('M-60,20 C-70,0 -68,-24 -62,-36 L-48,-34 C-54,-16 -54,4 -60,20 Z', toc, INK, sw * .8) + P('M-64,-30 C-74,-78 -38,-106 4,-104 C48,-104 76,-76 72,-36 C30,-46 -20,-44 -64,-30 Z', '#7D8FB3', INK, sw) + P('M18,-44 C50,-54 96,-48 122,-26 C96,-24 50,-28 20,-32 Z', '#66789E', INK, sw) + P('M4,-104 C2,-82 4,-60 8,-42 M-40,-90 C-46,-72 -48,-54 -46,-38', K0, '#5E6F94', sw * .65)
     h += them_ve([t for t in them if t != 'do'], sw, ox=ox)
+    if ten == 'be':
+        sau = ''.join(P(f'M{k*50},-50 C{k*84},-78 {k*122},-64 {k*118},-24 C{k*116},8 {k*104},30 {k*88},36 C{k*92},10 {k*80},-14 {k*52},-20 Z', toc, INK, sw) + C(k * 62, -42, 10, '#F2C14E', INK, sw * .8) for k in (-1, 1)); h = G_('translate(0,-19) scale(1.22)', sau + h)
     o += G_(f'rotate({ngh*.55+ (1.5 if mat in ("lim","liec") else -2 if mat in ("cuoi","lap") else 0):.1f} 0 80)', h)
     # ----- tay -----
     tl, tp = TAYCU[tay] if isinstance(tay, str) else tay; kt = KIEUTAY.get(tay, 'tn') if isinstance(tay, str) else 'tn'
@@ -300,7 +322,7 @@ def nguoi(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay='xuoi', lat=False, n
         q = (S[0] + (El[0] - S[0]) * .92, S[1] + (El[1] - S[1]) * .92); o += P(f'M{q[0]-ben*4:.0f},{q[1]-12:.0f} q{ben*7},8 {ben*3},18' if dai else f'M{S[0]-ben*20:.0f},{S[1]+30:.0f} q{ben*4},10 {ben*2},20', K0, mao if ten != 'tuy' else '#B9AFB4', sw * .8)
     f = -1 if lat else 1
     svg = G(f'translate({x:.1f},{y:.1f}) scale({f*s:.3f},{s:.3f}) rotate({ngh*.45:.1f} 0 200)', vien(o, sw, sang=6.5 / s))
-    tren = -152 if ten in ('nga', 'tu') else -126 if ten == 'men' else -112; rong = (84, 80) if ten != 'tu' else (96, 96)
+    tren = -152 if ten in ('nga', 'tu', 'be') else -126 if ten == 'men' else -112; rong = (84, 80) if ten not in ('tu', 'be') else (96, 96)
     if f < 0: rong = rong[::-1]
     return svg, dict(dau=(x - rong[0] * s, y + tren * s, x + rong[1] * s, y + 92 * s), mieng=(x + f * 22 * s, y + (ym + 4) * s))
 def mix_(a, b, t):

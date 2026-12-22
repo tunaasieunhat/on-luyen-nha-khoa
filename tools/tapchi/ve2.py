@@ -257,7 +257,10 @@ def xep(o, thoai, dau, vatcan, ten):
 def bongbong(B, ds, mg, tc):
     x0, y0, x1, y1 = B; cx, cy, w, h = (x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0; k = tc.get('k', ''); size = tc.get('co', 33); nen = tc.get('nen', '#fff'); s = ''
     if k == 'nghi':
-        n = max(8, int((w + h) / 44)); s = ''.join(C(cx + (w / 2 - 20) * math.cos(i * 6.283 / n), cy + (h / 2 - 16) * math.sin(i * 6.283 / n), 24, nen, INK, 5) for i in range(n)) + E(cx, cy, w / 2 - 14, h / 2 - 10, nen, K0, 0) + R(x0 + 16, y0 + 12, w - 32, h - 24, 20, nen, K0, 0)
+        n = max(10, int((w + h) / 40)); pt = []
+        for i in range(n):
+            a = i * 6.283 / n; c, q = math.cos(a), math.sin(a); u = (abs(c) ** 4 + abs(q) ** 4) ** -.25; pt.append((cx + (w / 2 - 4) * c * u, cy + (h / 2 - 2) * q * u))
+        s = ''.join(C(a, b, 27, nen, INK, 5) for a, b in pt) + ''.join(C(a, b, 23, nen, K0, 0) for a, b in pt) + R(x0 + 4, y0 + 4, w - 8, h - 8, 24, nen, K0, 0)
         if mg:
             for t, r in ((.62, 11), (.82, 7)): s = C(cx + (mg[0] - cx) * t, max(y1 + 8, cy + (mg[1] - cy) * t) if mg[1] > y1 else cy + (mg[1] - cy) * t, r, nen, INK, 4.5) + s
     else:
@@ -298,7 +301,7 @@ def nhanve(t, x, y, toi=None, size=26, nen='#fff', mau=INK):
     if toi: s += P(f'M{x:.0f},{y:.0f} L{toi[0]:.0f},{toi[1]:.0f}', K0, INK, 3.5) + C(toi[0], toi[1], 5.5, INK, K0, 0)
     return s + R(x - w / 2, y - h / 2, w, h, 9, nen, INK, 3.5) + T(t, x, y + size * .33, size, mau), (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
 
-NGUOI = ('nga', 'men', 'tuy', 'bay', 'tu', 'ship')
+NGUOI = ('nga', 'men', 'tuy', 'bay', 'tu', 'ship', 'be')
 IDC = [0]
 def khung(dg, kh, ten='', phong=1.0):
     o = O(dg); IDC[0] += 1; cid = f'k{IDC[0]}'; d = 'M' + ' L'.join(f'{a:.1f},{b:.1f}' for a, b in dg) + ' Z'

@@ -2,7 +2,6 @@
 from chung import *
 from t08 import *
 loi_ = lambda o: P(f'M{o.x-9},{o.Y(.8)} Q{o.X(.5)},{o.Y(.75)} {o.x+o.w+9},{o.Y(.8)} V{o.y+o.h+9} H{o.x-9} Z', '#F2A3AC', INK, 6) + P(f'M{o.x-9},{o.Y(.12)} Q{o.X(.5)},{o.Y(.17)} {o.x+o.w+9},{o.Y(.12)} V{o.y-9} H{o.x-9} Z', '#F2A3AC', INK, 6)
-def ban8(o): y = o.Y(.88); return P(f'M{o.x-9},{y:.0f} C{o.X(.3):.0f},{y-8:.0f} {o.X(.7):.0f},{y+4:.0f} {o.x+o.w+9},{y-4:.0f} V{o.y+o.h+9} H{o.x-9} Z', '#C58F5E', INK, 5) + P(f'M{o.X(.05):.0f},{y+24:.0f} q90,-7 180,2 M{o.X(.5):.0f},{y+30:.0f} q110,8 240,-3', K0, '#8A5E3B', 3.4)
 def daugiay(o):  # mặt nhai răng 46 với một chấm đậm
     X, Y = o.X(.5), o.Y(.6); s = P(f'M{X-150},{Y-20} C{X-160},{Y-100} {X-70},{Y-116} {X},{Y-100} C{X+80},{Y-116} {X+160},{Y-90} {X+150},{Y-10} C{X+158},{Y+80} {X+70},{Y+108} {X},{Y+94} C{X-80},{Y+108} {X-156},{Y+80} {X-150},{Y-20} Z', '#FFFDF6', INK, 7)
     s += P(f'M{X-88},{Y-6} C{X-50},{Y-50} {X-16},{Y-10} {X},{Y-14} C{X+20},{Y-60} {X+80},{Y-40} {X+92},{Y+2} C{X+70},{Y+52} {X+20},{Y+18} {X},{Y+22} C{X-20},{Y+56} {X-74},{Y+44} {X-88},{Y-6} Z', '#A9D4FF', INK, 5)

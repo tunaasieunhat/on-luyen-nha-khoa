@@ -38,9 +38,10 @@ def trangdau(m, hang, ds, so=None):
     dm = mix(diu(m.MAU), '#6B2A10' if m.MAU == CAM else INK, .24); H0 = 352; dg = luoi(hang, tren=H0)
     s = R(0, 0, W, H, 0, '#FFFFFF', K0, 0) + f'<rect x="-5" y="-5" width="1010" height="{H0-16}" fill="{mix(diu(m.MAU), "#FFFDF8", .72)}"/>' + loang(0, 0, W, H0 - 40, m.MAU, 6, .14, 3)
     size = min(92, *[92 * 880 / (TUAF.w(d.replace('*', ''), 92) + 9 * d.count(' ')) for d in m.HOI])
-    s += T(f'Câu hỏi {m.SO}', 40, 74, 42, dm, neo='start')
+    s += T(getattr(m, 'NHAN', f'Câu hỏi {m.SO}'), 40, 74, 42, dm, neo='start')
     for i, d in enumerate(m.HOI):
         s += f'<text class="tua" x="38" y="{100+size*(.86+i*1.1):.0f}" font-size="{size:.0f}" word-spacing="{size*.08:.0f}" xml:space="preserve">' + ''.join(f'<tspan fill="{dm if n else INK}">{e((" " if j else "") + w)}</tspan>' for j, (w, n) in enumerate(tu(d))) + '</text>'
     y = 100 + size * (.86 + (len(m.HOI) - 1) * 1.1) + 48
-    s += T(f'Truyện: {m.TUA}', 40, y, 36, INK, neo='start')
+    s += T(getattr(m, 'PHU', None) or f'Truyện: {m.TUA}', 40, y, 36 if len(getattr(m, 'PHU', '')) < 62 else 33, INK, neo='start')
+    if getattr(m, 'VAT', None): s += C(856, 168, 104, '#FFFEFA', K0, 0, 'opacity=".55"') + G(f'translate(856,{168 + getattr(m, "VATY", 26)}) scale({getattr(m, "VATS", 1.75)})', vien(do_ve(m.VAT, 3.4), 3.4, sang=4))
     return s + ''.join(khung(a, q, f'{m.__name__} đầu khung {i+1}', 1.2) for i, (a, q) in enumerate(zip(dg, ds)))
