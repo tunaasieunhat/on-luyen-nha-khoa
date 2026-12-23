@@ -68,11 +68,30 @@ def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0,
         b = R(-58, -46, 116, 96, 16, mau or '#E7DFC8', INK, sw); tren = P('M-58,30 Q0,54 58,30 L58,46 Q0,70 -58,46 Z', SAN, INK, sw * .8) + P('M30,48 l8,34 l16,-6 l-4,-34 Z', SAN, INK, sw * .8); fy = -10; hop = (-60, -48, 60, 66)
     elif ten == 'o2':
         b = C(-22, 0, 32, '#FF8F8F', INK, sw) + C(22, 0, 32, '#FF8F8F', INK, sw) + R(-20, -24, 40, 48, 0, '#FF8F8F', K0, 0); fy = 0; hop = (-56, -34, 56, 34)
+    elif ten == 'khon':   # răng khôn đội mũ cử nhân
+        b = P(RANG, mau or '#FFF1CC', INK, sw) + P('M-66,-52 C-64,-74 -44,-78 -34,-74', K0, '#FFFDF4', 8); fy = -10; hop = (-88, -134, 88, 118); fs = .8
+        if kw.get('nguoc'): b = G('scale(1,-1)', b); fy = 18; hop = (-88, -118, 88, 134)
+        q = -1 if kw.get('nguoc') else 1; mu = P('M-40,-94 L-40,-70 C-20,-58 20,-58 40,-70 L40,-94 Z', '#4A4F8E', INK, sw * .8) + P('M-76,-104 L0,-130 L76,-104 L0,-78 Z', '#33386B', INK, sw) + P('M2,-105 L54,-92 L56,-62', K0, INK, sw * 1.5) + P('M2,-105 L54,-92 L56,-62', K0, VANG, sw * .8) + C(56, -56, 7, VANG, INK, sw * .6)
+        tren = '' if kw.get('khongmu') else mu if q > 0 else ''
+    elif ten == 'cua':   # răng cửa
+        b = P('M-36,-72 C-30,-84 30,-84 36,-72 C41,-32 36,0 25,20 C20,60 10,104 0,108 C-10,104 -20,60 -25,20 C-36,0 -41,-32 -36,-72 Z', mau or '#FFFFFF', INK, sw) + P('M-26,-62 q-3,22 2,40', K0, '#DDE9F5', 6); fy = -30; fs = .5; hop = (-38, -84, 38, 108)
+    elif ten == 'mau':   # cục máu đông
+        b = P('M-58,22 C-76,-6 -56,-44 -28,-46 C-12,-64 26,-62 38,-42 C64,-40 76,-4 58,24 C46,48 -44,50 -58,22 Z', mau or '#C2413A', INK, sw) + P('M-52,-14 C-30,-34 -10,-24 6,-42 M20,-44 C30,-28 48,-26 58,-10 M-50,20 C-30,32 -10,30 0,40 M18,40 C30,30 44,30 54,18', K0, '#EFA59E', sw * .8); fy = -4; hop = (-68, -60, 68, 46)
+    elif ten == 'bc':   # bạch cầu
+        n = 9; pt = [(math.cos(i * 6.2832 / n), math.sin(i * 6.2832 / n)) for i in range(n)]; b = P('M' + f'{pt[0][0]*48:.0f},{pt[0][1]*46:.0f} ' + ' '.join(f'Q{(pt[i][0]+pt[(i+1)%n][0])*32:.0f},{(pt[i][1]+pt[(i+1)%n][1])*31:.0f} {pt[(i+1)%n][0]*48:.0f},{pt[(i+1)%n][1]*46:.0f}' for i in range(n)) + ' Z', mau or '#E9E3F6', INK, sw) + ''.join(C(x, y, 9, '#9C88C9', K0, 0) for x, y in ((-17, -30), (0, -35), (17, -30))); fy = 8; hop = (-54, -54, 54, 54)
+    elif ten == 'trum':   # lợi trùm
+        b = P('M-88,32 C-96,-30 -42,-62 0,-62 C46,-62 98,-28 88,32 C72,24 60,46 40,34 C22,22 8,46 -12,34 C-30,22 -46,48 -64,34 C-72,28 -80,38 -88,32 Z', mau or '#EE9BA6', INK, sw) + P('M-58,-22 C-44,-40 -26,-48 -10,-50', K0, '#FBD3D8', 7); fy = -14; hop = (-90, -64, 90, 40)
+    elif ten == 'xuong':   # xương ổ răng
+        b = R(-62, -46, 124, 92, 22, mau or '#F1E0B4', INK, sw) + ''.join(E(x, y, a, q, '#D9BE82', K0, 0) for x, y, a, q in ((-44, -30, 7, 5), (44, -32, 8, 6), (-48, 30, 8, 6), (-14, 37, 6, 4), (46, 28, 7, 6), (18, -38, 6, 4))); fy = 0; hop = (-64, -48, 64, 48)
+    elif ten == 'xg':   # xoang hàm
+        b = P('M-74,30 C-98,-10 -60,-66 0,-64 C60,-66 98,-10 74,30 C52,54 -52,54 -74,30 Z', mau or '#CDE9F4', INK, sw) + P('M-54,-18 q14,-26 40,-28 M34,38 q22,-2 32,-18', K0, '#fff', 7); fy = -4; hop = (-84, -66, 84, 48)
+    elif ten == 'mk':   # mũi khoan
+        b = P('M-9,-36 L-9,-112 L9,-112 L9,-36 Z', '#D5DCE5', INK, sw) + C(0, 0, 46, mau or '#B9C4D2', INK, sw) + P('M-30,-32 C-14,-24 14,-24 30,-32 M-40,20 C-20,34 20,34 40,20', K0, '#8292A6', sw * .9); fy = 0; hop = (-48, -114, 48, 48)
     else: raise KeyError(ten)
     if chan: b = chanli(sw, 54 if ten not in ('mono', 'goc', 'e') else 38 if ten != 'e' else 26) + b
     if ten in ('ad', 'c') and tay is None: tay = 'xuong'
-    aa = {'mono': 42, 'e': 28, 'rang': 74, 'cola': 34, 'nbn': 36, 'hat': 44, 'bot': 60, 'vl': 62, 'lot': 56, 'ad': 48, 'c': 48, 'lx': 42}.get(ten, 44)
-    ya = {'rang': -4, 'lx': -28, 'ad': 24, 'c': 24, 'nbn': 10, 'giot': 24, 'moi': 26}.get(ten, 12)
+    aa = {'mono': 42, 'e': 28, 'rang': 74, 'cola': 34, 'nbn': 36, 'hat': 44, 'bot': 60, 'vl': 62, 'lot': 56, 'ad': 48, 'c': 48, 'lx': 42, 'khon': 74, 'cua': 34, 'mau': 60, 'trum': 80, 'xuong': 58, 'xg': 76}.get(ten, 44)
+    ya = {'rang': -4, 'khon': -4, 'cua': -20, 'lx': -28, 'ad': 24, 'c': 24, 'nbn': 10, 'giot': 24, 'moi': 26}.get(ten, 12)
     o += tayli(tay, sw, aa, ya) + b
     cd = '#fff' if ten in ('vl',) else INK
     o += G(f'translate(0,{fy}) scale({fs})', mat_ve(mat, sw / fs, '#ffffff66', 26, -2, may, INK) + (mieng_ve(mieng, sw / fs, 30, 1) if mieng else '') + them_ve(them, sw / fs))

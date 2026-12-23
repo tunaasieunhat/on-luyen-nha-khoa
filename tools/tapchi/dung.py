@@ -33,11 +33,11 @@ def gt(nd, so, mau, muc, nhan):
 def ca_so():
     import phu, ca, bia
     ms = [importlib.import_module(f't{i:02d}m') for i in range(1, 11)]; g.CSS += phu.CSSPHU; M = '#1B1B3A'
-    ds = [tr(bia.bia()), gt(phu.NGO, 2, ve2.CAM, 'Mở số 2', 'Lời ngỏ'), tr(phu.nhanvat(3)), tr(phu.tihon(4)), tr(phu.mucluc(5, ms)), tr(phu.bando(6, ms)), tr(phu.tim(7))]
+    ds = [tr(bia.bia()), gt(phu.NGO, 2, ve2.CAM, f'Mở số {SO}', 'Lời ngỏ'), tr(phu.nhanvat(3)), tr(phu.tihon(4)), tr(phu.mucluc(5, ms)), tr(phu.bando(6, ms)), tr(phu.tim(7))]
     for m in ms: assert len(ds) + 1 == 8 + 6 * (m.SO - 1); ds += cau_moi(m, len(ds) + 1)
     for c, h, n in ((ca.CA1, ca.HS1, 1), (ca.CA2, ca.HS2, 2)):
         so = len(ds) + 1; ds += [tr(k.trangca(c, n) + k.chantrang(so)), gt(h, so + 1, M, 'Ca khó đoán', f'Ca số {n}')]
-    ds += [gt(phu.TRA, 72, '#E0322B', 'Đau kiểu nào, nghĩ gì?', 'Bảng tra'), gt(phu.NHAM, 73, ve2.TIM, 'Nhầm hoài', '8 cặp dễ lẫn')]
+    ds += [gt(phu.TRA, 72, '#E0322B', *getattr(phu, 'TENTRA', ('Đau kiểu nào, nghĩ gì?', 'Bảng tra'))), gt(phu.NHAM, 73, ve2.TIM, 'Nhầm hoài', '8 cặp dễ lẫn')]
     ds += [gt(phu.dohtml(0, 5), 74, ve2.BACHA, 'Đố nhanh', 'Câu 1–5'), gt(phu.dohtml(5, 10), 75, ve2.BACHA, 'Đố nhanh', 'Câu 6–10'), gt(phu.dapan(), 76, ve2.BACHA, 'Đáp án đố nhanh', '10 câu'), gt(phu.DAPCA, 77, M, 'Đáp án ca khó đoán', '2 ca')]
     ds += [gt(phu.tudien(), 78, ve2.XANH, 'Từ điển bỏ túi', '26 thuật ngữ'), gt(phu.nguon(ms), 79, ve2.XANH, 'Nguồn', 'Tra lại ở đây'), tr(phu.biasau())]
     assert len(ds) == 80, len(ds); return ds
