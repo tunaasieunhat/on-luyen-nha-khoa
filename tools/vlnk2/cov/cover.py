@@ -16,4 +16,7 @@ art += nv('keo', 92, 366, 'happy', 'laugh', .98) + nv('bs', 254, 370, 'happy', '
 s = re.sub(r'<div class="card">.*?</svg>\s*</div>', lambda m: f'<div class="card"><svg viewBox="0 0 507 403" width="507" height="403">{art}</svg></div>', s, count=1, flags=re.S)
 s = s.replace('@font-face{font-family:B2;', '@font-face{font-family:Baloo;src:url(baloo2.ttf);font-weight:400 800}\n@font-face{font-family:B2;', 1)
 s = s.replace('.card svg text{font-family:BV,sans-serif}', '')
+# Dòng lần biên soạn dưới tên sách (chủ dự án yêu cầu 24/12/2026)
+s = s.replace('.card{position:absolute;', '.ed{position:absolute;left:46px;top:303px;padding:3px 0 3px 11px;border-left:4px solid #FFD66B;font-weight:700;font-size:15px;color:#0B4A44;white-space:nowrap}\n.card{position:absolute;', 1)
+s = s.replace('</h1>\n', '</h1>\n<div class="ed">Bản biên soạn và sửa đổi lần thứ 2</div>\n', 1)
 open(D + '/cover.html', 'w', encoding='utf8').write(s)
