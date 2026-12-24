@@ -103,10 +103,35 @@ def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0,
         b = Ong('M0,-40 C-2,-70 34,-78 34,-106 C34,-122 22,-128 12,-124', 9, '#D5DCE5', sw) + P('M-30,-44 C-20,-52 20,-52 30,-44 L36,46 C24,58 -24,58 -36,46 Z', mau or '#8CC3C9', INK, sw) + P('M-33,30 C-14,40 14,40 34,30 M-32,40 C-14,50 14,50 34,40', K0, '#5B8F96', sw * .8) + P('M52,-116 q12,6 10,18 M46,-134 q26,6 28,34', K0, '#6FA8D6', sw * .9); fy = -6; hop = (-36, -122, 38, 54)
     elif ten == 'bchai':   # bàn chải
         b = P('M-22,-30 C-26,-52 -24,-128 -14,-138 C-4,-144 12,-144 18,-134 C26,-118 24,-52 22,-30 C38,-16 38,50 26,72 C12,84 -12,84 -26,72 C-38,50 -38,-16 -22,-30 Z', mau or '#F2A65A', INK, sw) + P('M22,-132 h26 M23,-118 h27 M24,-104 h26 M24,-90 h27 M24,-76 h26 M24,-62 h26', K0, INK, sw * 2) + P('M24,-132 h23 M24,-118 h25 M24,-104 h24 M24,-90 h25 M24,-76 h24 M24,-62 h24', K0, '#CFE7F2', sw * 1.1); fy = 12; fs = .55; hop = (-36, -142, 52, 82)
+    elif ten == 'rtren':   # răng hàm trên: chân ở trên, mặt nhai ở dưới
+        b = G('scale(1,-1)', P(RANG, mau or '#FFFFFF', INK, sw)) + P('M-66,42 C-66,60 -52,72 -40,70', K0, '#DDE9F5', 8); fy = 16; hop = (-88, -118, 88, 100); fs = .8
+    elif ten == 'imp':   # trụ implant titan
+        ren = [(54, -34), (54, -14), (42, -6), (50, 6), (39, 14), (46, 26), (35, 34), (41, 46), (31, 54), (35, 66), (26, 74), (27, 84)]
+        b = P('M-22,-78 L22,-78 L26,-58 L50,-58 L54,-34 ' + ' '.join(f'L{x},{y}' for x, y in ren[1:]) + ' Q0,112 -27,84 ' + ' '.join(f'L{-x},{y}' for x, y in ren[::-1][1:]) + ' L-50,-58 L-26,-58 Z', mau or '#B7C4D1', INK, sw) + P('M-26,-58 H26', K0, INK, sw * .7) + P('M-42,-46 V-20', K0, '#E9EFF4', 7) + P('M-39,14 C-14,22 16,20 45,8 M-35,34 C-10,42 14,40 41,28 M-31,54 C-8,62 12,60 36,48 M-26,74 C-8,80 8,78 30,68', K0, '#7F90A2', sw * .7); fy = -12; fs = .58; hop = (-56, -80, 56, 104)
+    elif ten == 'mao':   # mão răng (chụp răng)
+        b = P('M-80,44 C-92,10 -92,-42 -72,-60 C-54,-76 -34,-60 -18,-62 C-6,-64 6,-64 18,-62 C34,-60 54,-76 72,-60 C92,-42 92,10 80,44 C58,56 34,48 0,50 C-34,48 -58,56 -80,44 Z', mau or '#FFFFFF', INK, sw) + P('M-70,40 C-46,30 46,30 70,40', K0, '#B9C6D2', sw * .8) + P('M-68,-34 C-66,-50 -54,-54 -44,-52', K0, '#DDE9F5', 8) + P('M54,-50 l7,-13 l7,13 l13,7 l-13,7 l-7,13 l-7,-13 l-13,-7 Z', '#FFE27A', INK, sw * .6); fy = -8; fs = .74; hop = (-90, -76, 90, 54)
+    elif ten == 'cau':   # cầu răng ba đơn vị
+        o3 = 'M{a},36 C{b},8 {b},-34 {c},-48 C{d},-60 {e},-50 {f},-52 C{g},-50 {h},-60 {i},-48 C{j},-34 {j},8 {k},36 Z'
+        rg = lambda q, m: P(f'M{q-46},40 C{q-56},10 {q-54},-38 {q-40},-50 C{q-26},-62 {q-14},-50 {q},-52 C{q+14},-50 {q+26},-62 {q+40},-50 C{q+54},-38 {q+56},10 {q+46},40 C{q+26},50 {q-26},50 {q-46},40 Z', m, INK, sw)
+        b = rg(-94, mau or '#FFFFFF') + rg(94, mau or '#FFFFFF') + R(-54, -16, 108, 30, 6, mau or '#FFFFFF', K0, 0) + rg(0, '#FFF6DF') + P('M-126,-28 q2,-10 12,-12 M62,-28 q2,-10 12,-12', K0, '#DDE9F5', 7); fy = -6; fs = .66; hop = (-148, -62, 148, 50)
+    elif ten == 'hg':   # hàm giả tháo lắp
+        n = 8; zz = lambda i: (-98 + i * 24.5, 18 - 22 * math.sin((i + .5) * math.pi / n))
+        b = ''.join(P(f'M{zz(i)[0]:.0f},{zz(i)[1]-8:.0f} v{26 if 1 < i < 6 else 20} q12,13 24.5,0 v{-26 if 1 < i < 6 else -20} Z', '#FFFDF6', INK, sw * .8) for i in range(n)) + P('M-104,26 C-116,-34 -66,-74 0,-74 C66,-74 116,-34 104,26 C96,10 84,6 74,8 C52,-4 28,-8 0,-8 C-28,-8 -52,-4 -74,8 C-84,6 -96,10 -104,26 Z', mau or '#E98B96', INK, sw) + P('M-78,-24 C-66,-46 -44,-56 -22,-60', K0, '#F8C4C9', 8); fy = -36; fs = .56; hop = (-108, -76, 108, 58)
+    elif ten == 'tcb':   # tạo cốt bào: thợ xây đội nón bảo hộ
+        b = P('M-50,-26 C-52,-40 -34,-44 0,-44 C34,-44 52,-40 50,-26 C56,0 56,28 48,46 C30,56 -30,56 -48,46 C-56,28 -56,0 -50,-26 Z', mau or '#8FC3B4', INK, sw) + C(30, 34, 13, '#5B9E8D', K0, 0)
+        tren = P('M-56,-26 C-56,-66 -30,-82 0,-82 C30,-82 56,-66 56,-26 C30,-36 -30,-36 -56,-26 Z', '#F2C14E', INK, sw) + P('M-66,-24 C-30,-38 30,-38 66,-24 C62,-16 -62,-16 -66,-24 Z', '#F2C14E', INK, sw) + P('M-9,-81 V-42 M9,-81 V-42', K0, '#B98A24', sw * .7); fy = 4; hop = (-66, -84, 66, 56)
+    elif ten == 'hcb':   # hủy cốt bào: tế bào to, nhiều nhân, mép răng cưa
+        b = P('M-74,24 C-90,-16 -64,-60 -16,-62 C6,-74 34,-64 44,-52 C78,-46 90,-4 74,26 L62,46 L50,26 L38,50 L25,28 L12,52 L0,29 L-12,52 L-25,28 L-38,50 L-50,26 L-62,46 Z', mau or '#C9A0C8', INK, sw) + ''.join(E(x, y, 10, 8, '#8F6496', K0, 0) for x, y in ((-46, -36), (-24, -46), (2, -50), (28, -44), (50, -30))); fy = 2; hop = (-84, -68, 84, 54)
+    elif ten == 'oc':   # con ốc vặn trong implant
+        b = P('M-46,-52 C-46,-66 46,-66 46,-52 L46,-4 C46,6 30,10 22,12 L20,24 L26,32 L18,40 L23,49 L15,56 L19,66 L10,74 L0,86 L-10,74 L-19,66 L-15,56 L-23,49 L-18,40 L-26,32 L-20,24 L-22,12 C-30,10 -46,6 -46,-4 Z', mau or '#E6C15C', INK, sw) + P('M-12,-62 l12,-8 l12,8 l0,7 l-12,6 l-12,-6 Z', '#7A6126', INK, sw * .6) + P('M-34,-44 V-14', K0, '#FBEBB4', 6); fy = -26; fs = .54; hop = (-48, -72, 48, 88)
+    elif ten == 'moc':   # móc hàm khung: vòng kim loại ôm răng
+        b = P('M-60,30 C-76,-30 -36,-62 4,-60 C46,-58 72,-26 58,22', K0, INK, 24 + sw) + P('M-60,30 C-76,-30 -36,-62 4,-60 C46,-58 72,-26 58,22', K0, mau or '#C6D0DB', 22) + E(0, 0, 40, 36, mau or '#C6D0DB', INK, sw); fy = 0; hop = (-74, -72, 74, 44)
+    elif ten == 'tk2':   # dây thần kinh răng dưới
+        b = P('M-84,16 C-60,-14 -34,-22 0,-20 C36,-20 62,-10 86,20', K0, INK, 58 + sw * 2) + P('M-84,16 C-60,-14 -34,-22 0,-20 C36,-20 62,-10 86,20', K0, mau or '#F3C95B', 58) + P('M-80,2 C-56,-22 -30,-34 0,-34', K0, '#FBE7A6', 8); fy = -20; fs = .56; hop = (-100, -52, 100, 48)
     else: raise KeyError(ten)
     if chan: b = chanli(sw, 54 if ten not in ('mono', 'goc', 'e') else 38 if ten != 'e' else 26) + b
     if ten in ('ad', 'c') and tay is None: tay = 'xuong'
-    aa = {'mono': 42, 'e': 28, 'rang': 74, 'cola': 34, 'nbn': 36, 'hat': 44, 'bot': 60, 'vl': 62, 'lot': 56, 'ad': 48, 'c': 48, 'lx': 42, 'khon': 74, 'cua': 34, 'mau': 60, 'trum': 80, 'xuong': 58, 'xg': 76, 'voi': 66, 'nuou': 58, 'dc': 40, 'hc': 54, 'khoi': 66, 'duong': 44, 'dcao': 34, 'bchai': 32}.get(ten, 44)
+    aa = {'mono': 42, 'e': 28, 'rang': 74, 'cola': 34, 'nbn': 36, 'hat': 44, 'bot': 60, 'vl': 62, 'lot': 56, 'ad': 48, 'c': 48, 'lx': 42, 'khon': 74, 'cua': 34, 'mau': 60, 'trum': 80, 'xuong': 58, 'xg': 76, 'voi': 66, 'nuou': 58, 'dc': 40, 'hc': 54, 'khoi': 66, 'duong': 44, 'dcao': 34, 'bchai': 32, 'imp': 44, 'rtren': 74, 'mao': 82, 'cau': 140, 'hg': 98, 'tcb': 50, 'hcb': 76, 'oc': 42, 'moc': 60, 'tk2': 92}.get(ten, 44)
     ya = {'rang': -4, 'khon': -4, 'cua': -20, 'lx': -28, 'ad': 24, 'c': 24, 'nbn': 10, 'giot': 24, 'moi': 26}.get(ten, 12)
     o += tayli(tay, sw, aa, ya) + b
     cd = '#fff' if ten in ('vl',) else INK
@@ -336,7 +361,7 @@ def nhanve(t, x, y, toi=None, size=26, nen='#fff', mau=INK):
     if toi: s += P(f'M{x:.0f},{y:.0f} L{toi[0]:.0f},{toi[1]:.0f}', K0, INK, 3.5) + C(toi[0], toi[1], 5.5, INK, K0, 0)
     return s + R(x - w / 2, y - h / 2, w, h, 9, nen, INK, 3.5) + T(t, x, y + size * .33, size, mau), (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
 
-NGUOI = ('nga', 'men', 'tuy', 'bay', 'tu', 'ship', 'be')
+NGUOI = ('nga', 'men', 'tuy', 'bay', 'tu', 'ship', 'be', 'tam')
 IDC = [0]
 def khung(dg, kh, ten='', phong=1.0):
     o = O(dg); IDC[0] += 1; cid = f'k{IDC[0]}'; d = 'M' + ' L'.join(f'{a:.1f},{b:.1f}' for a, b in dg) + ' Z'
