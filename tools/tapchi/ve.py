@@ -122,6 +122,10 @@ def mat_ve(loai, sw, da, dx=30, y=5, may=None, k=INK, ox=0, xa=1.0, day=1.0):
 def mieng_ve(loai, sw, y=42, r=1.0, k=INK):
     do, luoi = '#8A3B42', '#E39A96'; q = lambda v: v * r
     if loai == 'cuoi': return P(f'M{-q(16)},{y-3} C{-q(8)},{y+q(8)} {q(9)},{y+q(9)} {q(18)},{y-5}', K0, k, sw * 1.05) + P(f'M{q(17)},{y-9} q4,3 3,8', K0, k, sw * .6)
+    if loai in ('nieng', 'niengnoi'):   # miệng đeo mắc cài
+        m = mieng_ve('cuoito', sw, y, r, k) if loai == 'nieng' else P(f'M{-q(17)},{y-6} C{-q(6)},{y-9} {q(8)},{y-9} {q(19)},{y-8} C{q(20)},{y+q(9)} {q(10)},{y+q(18)} {q(1)},{y+q(18)} C{-q(10)},{y+q(18)} {-q(18)},{y+q(8)} {-q(17)},{y-6} Z', do, k, sw) + P(f'M{-q(13)},{y-4} C{-q(5)},{y-6} {q(8)},{y-6} {q(15)},{y-5} L{q(14)},{y+4} C{q(6)},{y+5} {-q(5)},{y+5} {-q(12)},{y+4} Z', '#fff', K0, 0) + E(q(1), y + q(13), q(8), q(3.6), luoi, K0, 0)
+        d = 2 if loai == 'nieng' else 0; xs = (-12, -3, 7, 15) if loai == 'nieng' else (-9, -1, 7)
+        return m + P(f'M{q(xs[0]-3)},{y+d+.4} C{q(-3)},{y+d+1.6} {q(7)},{y+d+.6} {q(xs[-1]+3)},{y+d-1.4}', K0, '#6F8296', sw * .42) + ''.join(R(q(x) - 2.9, y + d - 2.5 - (i * .5 if loai == 'nieng' else 0), 5.8, 5.6, 1.2, '#9FB2C4', '#46505E', sw * .3) for i, x in enumerate(xs))
     if loai == 'cuoito':
         return (P(f'M{-q(22)},{y-7} C{-q(10)},{y-3} {q(12)},{y-4} {q(24)},{y-10} C{q(24)},{y+q(12)} {q(12)},{y+q(24)} {q(1)},{y+q(24)} C{-q(12)},{y+q(24)} {-q(21)},{y+q(10)} {-q(22)},{y-7} Z', do, k, sw)
               + P(f'M{-q(17)},{y-3} C{-q(7)},{y} {q(10)},{y-1} {q(19)},{y-5} L{q(17)},{y+3} C{q(8)},{y+7} {-q(7)},{y+7} {-q(15)},{y+5} Z', '#fff', K0, 0) + E(q(1), y + q(17), q(10), q(5), luoi, K0, 0))
@@ -216,6 +220,10 @@ def do_ve(ten, sw):
     if ten == 'keodan': return G('rotate(12)', P('M-20,34 L20,34 L15,-40 L-15,-40 Z', '#F7D9A0', INK, sw) + R(-9, -56, 18, 17, 3, '#5B8F96', INK, sw * .8) + P('M-14,2 h28 M-15,14 h30', K0, '#C8402F', 5) + R(-23, 32, 46, 9, 3, '#E9B65E', INK, sw * .8))
     if ten == 'tuavit': return P('M-9,38 L-9,-10 C-9,-18 11,-18 11,-10 L11,38 Z', '#D9574E', INK, sw) + P('M-3,34 V-6 M5,34 V-6', K0, '#8F2F2A', 3) + P('M1,-16 V-74', K0, INK, 8 + sw * .5) + P('M1,-16 V-74', K0, '#D5DCE5', 5) + P('M-5,-74 L7,-74 L4,-86 L-2,-86 Z', '#D5DCE5', INK, sw * .7)
     if ten == 'thuocx': return G('rotate(-6)', R(-34, -52, 68, 66, 6, '#EAF4F8', INK, sw) + R(-34, -52, 68, 20, 5, '#6C8FC4', INK, sw * .8) + P('M-22,-20 h44 M-22,-8 h30', K0, '#8296A6', 4) + G('translate(16,4) scale(.34)', P('M-52,-18 C-70,-44 -34,-60 -22,-38 C-6,-26 8,-26 22,-38 C36,-60 70,-44 52,-18 C70,8 36,24 22,2 C8,-10 -6,-10 -22,2 C-36,24 -70,8 -52,-18 Z', '#FFF6E0', INK, sw * 2)))
+    if ten == 'khay': return G('translate(0,-32)', P('M-50,12 C-58,-34 -30,-52 0,-52 C30,-52 58,-34 50,12 C44,24 34,22 31,12 C26,24 16,22 14,10 C10,20 -8,20 -12,10 C-16,22 -26,24 -31,12 C-34,22 -44,24 -50,12 Z', '#D3ECF5', INK, sw, 'fill-opacity=".9"') + P('M-34,-22 C-22,-34 -8,-36 6,-36 M-31,12 C-31,0 -29,-8 -26,-12 M-12,10 V-8 M14,10 V-8 M31,12 C31,0 29,-8 26,-12', K0, '#7FB5CF', sw * .7))
+    if ten == 'hopkhay': return R(-44, -44, 88, 54, 14, '#8C6BB1', INK, sw) + P('M-44,-18 H44', K0, INK, sw * .8) + R(-9, -24, 18, 12, 4, '#F6EEDC', INK, sw * .7) + P('M-30,-36 q8,-4 18,-4', K0, '#C9B4E0', 5)
+    if ten == 'thung': return R(-52, -66, 104, 78, 5, '#D7A66B', INK, sw) + P('M-52,-40 H52 M0,-66 V-40', K0, INK, sw * .7) + R(-10, -66, 20, 27, 0, '#F1DFB2', INK, sw * .6) + R(-40, -30, 46, 26, 3, '#fff', INK, sw * .6) + P('M-34,-22 h30 M-34,-13 h22', K0, '#8296A6', 3) + P('M22,-22 l8,-8 l8,8 M30,-30 v20', K0, INK, 4)
+    if ten == 'raucau': return E(0, 12, 60, 14, '#F4F7FA', INK, sw) + ''.join(P(f'M{x-13},{8} C{x-17},{-14} {x-13},{-30} {x},{-30} C{x+13},{-30} {x+17},{-14} {x+13},{8} Z', c, INK, sw * .8) + P(f'M{x-7},-16 q2,-7 7,-8', K0, '#fff', 3) for x, c in ((-32, '#F2A0AE'), (0, '#9AD3B8'), (32, '#F4CF7A')))
     if ten == 'mia': return G('rotate(10)', P('M-10,44 L-8,-96 L8,-96 L10,44 Z', '#9DBB6A', INK, sw) + P('M-9,8 h19 M-9,-28 h18 M-8,-62 h16', K0, INK, sw * .9) + P('M-2,36 V14 M-2,-34 V-56', K0, '#C9DDA0', 4))
     if ten == 'dua': return P('M-10,34 L18,-70 M2,34 L34,-66', K0, INK, 7 + sw) + P('M-10,34 L18,-70 M2,34 L34,-66', K0, '#C58F5E', 6.5)
     return ''
