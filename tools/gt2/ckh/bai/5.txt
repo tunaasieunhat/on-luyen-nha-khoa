@@ -1,0 +1,80 @@
+> Muốn lên giá khớp, mài chỉnh hay làm mão mà không tạo cản trở, bạn phải biết hàm dưới đi được tới đâu và đi bằng cách nào. Bài này xoay quanh hai vị trí gốc: **tương quan trung tâm** do khớp quyết định, và **lồng múi tối đa** do răng quyết định.
+# Hai kiểu vận động của lồi cầu
+|Kiểu|Diễn ra ở|Khi nào thấy rõ|
+|**Xoay**|Buồng khớp dưới (lồi cầu – đĩa)|Há nhẹ, khoảng 20 mm đầu tiên|
+|**Trượt** (tịnh tiến)|Buồng khớp trên (đĩa – xương thái dương)|Há lớn, đưa hàm ra trước|
+!fig2 c:f028 | Xoay quanh một trục ở lồi cầu. | 78 || c:f029 | Trượt: cả hàm dưới dời chỗ. | 78
+Vận động thật của hàm luôn **phối hợp cả hai**. Há nhẹ chủ yếu là xoay. Há tối đa là vừa xoay vừa trượt.
+Theo cách răng chạm nhau, vận động được chia làm ba loại:
+- **Vận động biên**: hàm đi tới giới hạn xa nhất có thể. Vận động này **lặp lại được**.
+- **Vận động tiếp xúc**: răng hai hàm vẫn chạm và trượt trên nhau.
+- **Vận động tự do**: răng không chạm và hàm chưa tới giới hạn. Phần lớn lúc nhai và nói thuộc loại này.
+!nn Xoay ở buồng dưới, trượt ở buồng trên. // Há nhẹ: xoay. Há lớn: xoay và trượt. // Vận động biên là giới hạn xa nhất, lặp lại được. Vận động chức năng nằm bên trong giới hạn đó.
+# Sơ đồ Posselt
+Posselt gắn bút vào răng cửa dưới rồi cho người bệnh vận động tới mọi giới hạn. Hình thu được trên mặt phẳng dọc giữa gọi là **sơ đồ Posselt**.
+!fig c:f030 | Sơ đồ Posselt: 1. bờ há sau; 2. bờ há trước; 3. bờ tiếp xúc trên; 4. vận động chức năng. | 95
+|Ký hiệu|Vị trí|Cách nhớ|
+|**S**|Tiếp xúc lui sau (TXLS)|Răng chạm đầu tiên khi lồi cầu ở tương quan trung tâm|
+|**L**|Lồng múi tối đa (LMTĐ)|Răng khít nhất|
+|**D**|Đối đầu răng cửa|Bờ cắn chạm bờ cắn|
+|**T**|Ra trước tối đa, còn tiếp xúc|Trước S khoảng 10–12 mm|
+|**B**|Hết vận động bản lề|Từ đây lồi cầu bắt đầu trượt|
+|**H**|Há tối đa|Khoảng 40–60 mm ở răng cửa|
+|**N**|Vị trí nghỉ|Dưới L vài mm|
+## Đoạn S – B: vận động bản lề
+Bác sĩ giữ hàm người bệnh lui sau và hướng dẫn há nhẹ. Lồi cầu **chỉ xoay** quanh một trục cố định, gọi là **trục bản lề**. Ở răng cửa, đoạn này dài khoảng 16–20 mm. Người Việt trung bình khoảng 20 mm.
+!fig c:f031 | Há bản lề thuần túy ở tương quan trung tâm. | 85
+## Đoạn B – H: há lớn
+Phần xiên dây chằng thái dương hàm đã căng, không cho xoay thêm. Lồi cầu phải **trượt ra trước và xuống dưới**. Vì vậy đường há có một điểm gập tại B.
+!tip **Há tối đa bình thường từ 40 mm trở lên**, đo ở răng cửa và cộng thêm độ cắn phủ. Dưới 40 mm là há hạn chế.
+## Đoạn S – L – D – T: răng quyết định
+Đây là đoạn duy nhất do **răng** quyết định, vì răng hai hàm chạm nhau suốt đường đi. Mặt nhai mòn hay được phục hồi thì đoạn này thay đổi theo.
+Đoạn ngắn từ S đến L gọi là **trượt trung tâm**: hàm trượt ra trước và lên trên.
+|Nghiên cứu|Độ dài trượt trung tâm|Tỷ lệ người có trượt|
+|Người châu Âu (Posselt)|1,25 ± 1 mm|Khoảng 90%|
+|Người Việt trẻ (Hoàng Tử Hùng, Nguyễn Phúc Diên Thảo)|0,72 ± 0,43 mm|Khoảng 95%|
+Như vậy **đa số người khỏe mạnh có một đoạn trượt ngắn**. Đoạn trượt này không phải là bệnh nếu nó ngắn và đi thẳng ra trước.
+!fig c:f032 | Trường hợp tương quan trung tâm trùng lồng múi tối đa: không có đoạn trượt. | 85
+## Vị trí nghỉ
+Ở **vị trí nghỉ**, cơ hoạt động rất ít, răng không chạm nhau. Khoảng cách giữa hai hàm răng lúc này gọi là **khoảng hở nghỉ**, thường 1–4 mm, người Việt trung bình khoảng 2,2 mm.
+!vd Ca ngắn: Người bệnh nói "răng con lúc nào cũng cắn khít, vậy mới đúng chớ". Khám thấy cơ cắn to và đau. // Bình thường răng hai hàm **không chạm nhau** khi nghỉ. Chỉ chạm khi nhai và nuốt. // Giữ răng khít cả ngày là siết răng. Cần dạy tư thế nghỉ: môi khép, răng hở, lưỡi thả lỏng.
+!nn S–B: xoay thuần túy, khoảng 20 mm. B–H: lồi cầu trượt. // Há tối đa bình thường từ 40 mm. // S–L là trượt trung tâm, đa số người có, khoảng 1 mm. // Lúc nghỉ răng không chạm, hở 1–4 mm.
+# Tương quan trung tâm và lồng múi tối đa
+Đây là hai khái niệm quan trọng nhất của môn học.
+|Tiêu chí|Tương quan trung tâm (TQTT)|Lồng múi tối đa (LMTĐ)|
+|Là quan hệ giữa|**Hàm và sọ**|**Răng và răng**|
+|Do đâu quyết định|Khớp, dây chằng, cơ|Mặt nhai của răng|
+|Có đổi theo thời gian không|**Ổn định, lặp lại được**|**Thay đổi** khi răng mòn, mất, được phục hồi|
+|Dùng để|Lên giá khớp, làm hàm giả toàn bộ, phục hồi lớn|Trám, mão đơn lẻ khi khớp cắn đang ổn|
+**Tương quan trung tâm** là vị trí lồi cầu ở **trên nhất và trước nhất** trong hõm khớp, tựa vào **sườn sau lồi khớp**, với đĩa khớp nằm đúng ở giữa. Vị trí này không phụ thuộc răng. Người mất hết răng vẫn có tương quan trung tâm.
+!warn Sách cũ mô tả lồi cầu ở vị trí "sau nhất, cao nhất". Quan niệm hiện nay là "**trên nhất, trước nhất**". Khi làm bài, hãy tìm đáp án có đủ ba ý: trên – trước, tựa sườn sau lồi khớp, đĩa đúng vị trí.
+**Vì sao phục hồi lớn phải dùng TQTT?** Khi mài hết mặt nhai, lồng múi tối đa cũ không còn. Bác sĩ cần một vị trí khác để làm mốc, và vị trí đó phải tìm lại được nhiều lần. Chỉ TQTT đáp ứng được điều này.
+!vd Ca ngắn: Người bệnh mất hết răng, bác sĩ hẹn ghi tương quan hai hàm. Người bệnh hỏi: "Tui đâu còn răng, lấy gì mà cắn cho đúng?" // Không còn LMTĐ, nhưng khớp vẫn còn, nên TQTT vẫn còn. // Bác sĩ hướng dẫn hàm về TQTT, ghi lại, rồi tạo lồng múi tối đa **mới** trên hàm giả trùng với vị trí đó.
+!truyen Lồng múi tối đa mất khi mất răng, còn tương quan trung tâm vẫn còn vì nó do khớp quyết định. Đó là mốc để dựng lại khớp cắn.
+!nn TQTT: hàm – sọ, trên nhất, trước nhất, tựa sườn sau lồi khớp, đĩa đúng chỗ. // LMTĐ: răng – răng, thay đổi suốt đời. // Mất răng thì mất LMTĐ, TQTT vẫn còn.
+# Vận động sang bên
+**Bên làm việc** là bên hàm đi tới. **Bên không làm việc** là bên còn lại. Hai lồi cầu làm hai việc khác nhau.
+|Đặc điểm|Lồi cầu bên làm việc|Lồi cầu bên không làm việc|
+|Vận động chính|**Xoay**, có dịch nhẹ ra ngoài|**Trượt** ra trước, xuống dưới, vào trong|
+|Biên độ|Nhỏ|Lớn|
+|Cơ|Thái dương sau giữ lại|Bó dưới chân bướm ngoài kéo|
+!fig2 c:f033 | Vận động biên sang trái trên mặt phẳng ngang. | 78 || c:f034 | Vận động Bennett và góc Bennett. | 78
+## Vận động Bennett và góc Bennett
+Hai tên này gần giống nhau nhưng thuộc **hai lồi cầu khác nhau**.
+|Khái niệm|Ở lồi cầu|Nghĩa|
+|**Vận động Bennett**|**Làm việc**|Cả hàm dịch ngang ra ngoài, thường dưới 1,5 mm|
+|**Góc Bennett**|**Không làm việc**|Góc giữa đường đi của lồi cầu này và mặt phẳng dọc giữa|
+**Vì sao bác sĩ phục hình quan tâm?** Hàm dịch ngang nhiều và sớm thì múi răng dưới quét ngang trên răng trên. Múi cao sẽ va nhau. Khi đó phục hồi cần **múi thấp hơn và rãnh rộng hơn**.
+!vd Ví dụ: Người bệnh gắn mão răng 46 xong, cắn thẳng thì êm. Khi đưa hàm sang trái lại cộm ở răng 46. // Sang trái thì bên phải là bên **không làm việc**. // Múi mão 46 nằm trên đường đi của múi răng đối diện. Đây là cản trở bên không làm việc, phải kiểm bằng giấy cắn khi trượt hàm chứ không chỉ khi cắn thẳng.
+## Đồ hình Gysi
+Ghi vận động biên trên mặt phẳng ngang sẽ được một **hình thoi**, gọi là **đồ hình Gysi** hay cung Gothic. Đỉnh phía sau nhọn như mũi tên, ứng với **tương quan trung tâm**. Đỉnh này được dùng để ghi TQTT ở người mất răng toàn bộ.
+!fig2 c:f035 | Đồ hình Gysi trên mặt phẳng ngang. | 78 || c:f036 | Vận động biên trên mặt phẳng đứng ngang. | 78
+Ghép ba hình chiếu lại sẽ được **hình bao vận động** ba chiều. Mọi vận động nhai, nói, nuốt đều nằm bên trong hình bao này.
+!fig c:f037 | Mô hình hình bao vận động ba chiều của hàm dưới. | 85
+!nn Bên làm việc: lồi cầu xoay. Bên không làm việc: lồi cầu trượt ra trước, xuống, vào trong. // Vận động Bennett: lồi cầu làm việc. Góc Bennett: lồi cầu không làm việc. // Dịch ngang nhiều thì cần múi thấp, rãnh rộng. // Đỉnh đồ hình Gysi là tương quan trung tâm.
+?? Trên sơ đồ Posselt, đoạn nào thay đổi sau khi người bệnh được làm lại toàn bộ mặt nhai?
+=> Đoạn tiếp xúc phía trên, từ S qua L, D đến T, vì đoạn này do răng quyết định. Các bờ há do dây chằng, khớp và cơ quyết định nên không đổi.
+?? Người bệnh há được 45 mm nhưng đường há luôn lệch phải ở cuối. Giới hạn há bình thường, vậy có gì cần chú ý?
+=> Có. Lệch phải ở cuối nghĩa là lồi cầu phải trượt ít hơn lồi cầu trái. Biên độ còn bình thường nhờ bên trái bù. Cần khám khớp và cơ bên phải.
+?? Vì sao làm một mão đơn lẻ thường theo lồng múi tối đa, không cần theo tương quan trung tâm?
+=> Vì các răng khác vẫn đang giữ lồng múi tối đa ổn định và người bệnh đã thích nghi. Mão mới chỉ cần khớp với vị trí đó. Tương quan trung tâm chỉ cần khi không còn lồng múi đáng tin hoặc khi phục hồi lớn.

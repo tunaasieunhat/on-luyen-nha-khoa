@@ -1,0 +1,72 @@
+> Sâu răng và nha chu được khám ở hầu hết phòng khám, còn bệnh lý khớp cắn hay bị bỏ sót. Trong khi đó dấu hiệu của nó lộ rõ từ sớm: mặt răng mòn bóng, men nứt, cơ cắn to. Bài này giúp bạn nhận ra chúng.
+# Bệnh lý khớp cắn là gì?
+**Bệnh lý khớp cắn** là tình trạng biến dạng hoặc rối loạn chức năng ở **bất kỳ cấu trúc nào** của hệ thống nhai, do mất cân bằng giữa khớp thái dương hàm, cơ nhai và mặt tiếp xúc của răng (Dawson).
+Như vậy bệnh lý khớp cắn **không chỉ là mòn răng**. Nó có thể biểu hiện ở răng, nha chu, cơ hoặc khớp.
+# Hoạt động cận chức năng
+**Hoạt động cận chức năng** là hoạt động lặp đi lặp lại của hệ thống nhai, có ý thức hoặc không, **không nhằm** nhai, nuốt hay nói.
+|Nhóm|Ví dụ|
+|**Có răng chạm răng**|**Siết răng** (cắn chặt tại chỗ), **nghiến răng** (trượt ngang hoặc ra trước), gõ răng|
+|**Không có hoặc chạm qua vật khác**|Cắn móng tay, cắn bút, mút ngón tay, cắn môi, má, chống cằm|
+Dạng phá hủy nhiều nhất là **nghiến răng sang bên**. Người bệnh thường **không biết** mình có thói quen này, vì nó hay xảy ra khi ngủ hoặc khi tập trung làm việc.
+## Khác gì với nhai?
+|Đặc điểm|Nhai, nuốt|Nghiến, siết răng|
+|Phản xạ bảo vệ|Có, hoạt động tốt|Yếu hoặc không có|
+|Kiểu co cơ|Co rồi duỗi luân phiên|**Co liên tục**, máu lưu thông kém|
+|Lực|Vừa phải, ngắn|Lớn, kéo dài|
+|Hướng lực|Gần trục răng|Có thành phần **ngang**|
+|Số răng chịu lực|Nhiều răng|Thường chỉ **vài răng**|
+!vd Ca ngắn: Anh lập trình viên 30 tuổi mỏi hai góc hàm vào buổi chiều. Anh khẳng định không nghiến răng. // Bác sĩ nhờ anh đặt nhắc giờ mỗi 30 phút và tự kiểm tra xem hai hàm răng có đang chạm nhau không. // Sau một tuần, anh nhận ra mình siết răng gần như suốt lúc gõ phím. Đây là **nghiến răng khi thức**, dạng rất hay bị bỏ sót.
+!nn Cận chức năng: lặp lại, không có mục đích chức năng. // Người bệnh thường không biết. // Lực lớn, kéo dài, có thành phần ngang, dồn lên ít răng.
+# Vì sao người ta nghiến răng?
+Quan niệm hiện nay: nghiến răng bắt nguồn từ **hệ thần kinh trung ương**. Khớp cắn chỉ giữ vai trò phụ.
+|Yếu tố|Điều cần biết|
+|**Tâm lý, stress**|Được đồng thuận nhiều nhất|
+|**Di truyền**|Hay gặp trong cùng gia đình|
+|**Giấc ngủ, chất kích thích**|Rượu, thuốc lá, cà phê, ngưng thở khi ngủ; một số thuốc chống trầm cảm|
+|**Toàn thân**|Một số rối loạn thần kinh, trào ngược|
+|**Nghề nghiệp**|Công việc gắng sức hoặc tập trung cao|
+|**Tại chỗ** (cản trở cắn khớp)|Từng được xem là nguyên nhân chính. Bằng chứng hiện nay **không ủng hộ**|
+!warn Đừng nói với người bệnh rằng "răng cắn không khớp nên mới nghiến" rồi mài răng để chữa. Nhiều người có cản trở cắn khớp mà không nghiến, và nhiều người nghiến có khớp cắn bình thường.
+!nn Nghiến răng do thần kinh trung ương, không phải do răng. // Stress là yếu tố được đồng thuận nhiều nhất. // Không mài răng để chữa nghiến.
+# Bốn kiểu mòn răng
+|Kiểu|Cơ chế|Hình ảnh thường gặp|Gợi ý nguyên nhân|
+|**Cọ mòn** (attrition)|Răng chà vào **răng**|Mặt phẳng, bóng, hai răng đối diện **khớp nhau**|Nghiến răng|
+|**Mài mòn** (abrasion)|Răng chà với **vật ngoài**|Rãnh chêm ở cổ răng, mặt nhẵn|Chải răng mạnh, bàn chải cứng, cắn tẩu|
+|**Xói mòn** (erosion)|**Axit**, không do vi khuẩn|Mặt lõm hình chén, nhẵn, miếng trám nhô cao|Trào ngược dạ dày, nước ngọt, đồ chua|
+|**Tiêu ngót cổ răng** (abfraction)|Răng bị **uốn** nhẹ khi chịu lực lệch, gây mất mô ở cổ răng|Khuyết hình chêm sắc cạnh|Lực quá mức; cơ chế này còn tranh luận|
+!fig2 c:f074 | Cọ mòn do nghiến răng. | 78 || c:f075 | Mài mòn cổ răng do chải răng. | 78
+!fig2 c:f076 | Xói mòn ở mặt trong răng trên. | 78 || c:f077 | Tiêu ngót cổ răng. | 78
+Trên một người bệnh, các kiểu mòn thường **phối hợp**. Axit làm mềm men, sau đó nghiến hoặc chải mạnh làm mất lớp men đã mềm nhanh hơn.
+!vd Ca để phân biệt: Nữ 26 tuổi, mặt trong răng cửa trên mòn nhẵn và lõm, răng dưới bình thường. Hay ợ chua về đêm. // Mặt trong răng trên là nơi axit từ dạ dày đi qua. Răng dưới được lưỡi che nên ít bị. // Nghĩ tới **xói mòn do trào ngược**. Cần phối hợp khám tiêu hóa, chỉ đắp răng thì sẽ mòn tiếp.
+!tip Nhìn thấy diện mòn, hãy cho người bệnh trượt hàm tới khi hai diện mòn **khớp vào nhau**. Khớp được thì đó là cọ mòn. Vị trí hàm lúc khớp cho bạn biết họ nghiến theo hướng nào.
+!nn Răng với răng: cọ mòn. Vật ngoài: mài mòn. Axit: xói mòn. Uốn răng: tiêu ngót cổ răng. // Diện cọ mòn ở hai răng đối diện khớp nhau. // Các kiểu mòn thường đi cùng nhau.
+# Dấu hiệu ở từng cấu trúc
+|Cấu trúc|Dấu hiệu|Vì sao|
+|**Răng**|Diện mòn, nứt men, gãy múi, ê buốt|Lực ngang trên sườn múi|
+|**Nha chu**|Lung lay, dây chằng nha chu dày trên phim, răng di chuyển|Lực vượt sức chịu của dây chằng|
+|**Cơ**|Mỏi, đau, co thắt, phì đại cơ cắn, đau đầu|Co liên tục, ứ chất chuyển hóa|
+|**Khớp TDH**|Đau, tiếng kêu, há hạn chế, kẹt hàm|Khớp chịu tải ở vị trí không vững|
+|**Mô mềm**|Đường trắng ở má, lưỡi có viền gợn sóng|Má, lưỡi bị ép vào răng. Chỉ gợi ý, không đặc hiệu|
+!fig2 c:f073 | Mòn, nứt, vỡ răng trong bệnh lý khớp cắn. | 78 || c:f078 | Mất răng sau: răng trước mòn, di chuyển ra trước và hở. | 78
+**Fremitus** là hiện tượng răng rung lên dưới ngón tay khi người bệnh cắn. Fremitus dương tính cho biết răng đang chịu lực quá mức.
+!vd Ca ngắn: Răng 24 lung lay độ 1, túi nha chu 2–3 mm, không chảy máu, phim không tiêu xương nhưng khoảng dây chằng dày. Răng 24 có mão mới gắn 3 tháng. // Lung lay mà không có viêm nha chu thì nghĩ tới lực. // Đặt ngón tay lên răng 24 khi cắn thấy rung. Đây là **chấn thương khớp cắn** do mão cao. Chỉnh mão rồi theo dõi, răng thường chắc lại.
+!fig c:f079 | Đau cơ hàm khi hoạt động cơ mất phối hợp. | 85
+!truyen Răng lung lay không phải lúc nào cũng do nha chu. Lực quá mức cũng làm răng lung lay, và chỉnh lực đúng thì răng có thể chắc lại.
+!nn Răng lung lay mà nha chu khỏe: nghĩ tới lực khớp cắn. // Fremitus: răng rung khi cắn. // Dấu ở má và lưỡi chỉ gợi ý.
+# Hướng xử trí
+**Không có thuốc chữa khỏi nghiến răng.** Mục tiêu là giảm yếu tố thúc đẩy, bảo vệ răng và khớp, sửa phần đã hỏng.
+|Biện pháp|Vai trò|Lưu ý|
+|**Giáo dục, thay đổi hành vi**|Nền tảng, nhất là với nghiến khi thức|Tập nhận ra lúc răng chạm nhau, giữ môi khép và răng hở|
+|**Quản lý stress, giấc ngủ**|Giảm yếu tố thúc đẩy|Hỏi ngáy, ngưng thở khi ngủ, chất kích thích|
+|**Máng nhai**|**Bảo vệ răng**, giảm triệu chứng ở một số người|Không chữa khỏi. Ngưng mang thì nghiến lại|
+|**Giảm đau, vật lý trị liệu**|Khi đau cơ, đau khớp|Đợt ngắn|
+|**Phục hồi răng mòn**|Trả lại hình thể và chức năng|Sau khi đã kiểm soát nguyên nhân|
+|**Mài chỉnh khớp cắn**|Chỉ khi có chỉ định rõ, ví dụ phục hình cao|**Không** dùng để chữa nghiến|
+!vd Thứ tự hợp lý: Người bệnh nghiến răng, mòn tám răng trước, muốn dán sứ ngay. // Dán sứ khi chưa kiểm soát lực thì sứ dễ nứt, bong. // Trình tự nên là: tìm nguyên nhân, đánh giá mòn axit, cho máng nhai, theo dõi, phục hồi, rồi **tiếp tục mang máng** bảo vệ sau phục hồi.
+!nn Không có thuốc chữa khỏi nghiến răng. // Máng nhai bảo vệ răng, không chữa nghiến. // Kiểm soát nguyên nhân trước, phục hồi sau.
+?? Vì sao lực nghiến răng ban đêm nguy hiểm hơn lực nhai ban ngày, dù cùng là cơ nhai tạo ra?
+=> Khi ngủ, phản xạ bảo vệ yếu nên cơ có thể co mạnh và lâu. Lực thường đi ngang và dồn lên vài răng. Không có thức ăn làm đệm giữa hai hàm.
+?? Miếng trám amalgam ở răng 46 nhô cao hơn men xung quanh dù ban đầu bằng nhau. Kiểu mòn nào giải thích điều này?
+=> Xói mòn do axit. Axit hòa tan men và ngà nhưng không hòa tan amalgam, nên miếng trám nhô lên. Trong cọ mòn, cả răng và miếng trám đều bị mài phẳng.
+?? Người bệnh mang máng nhai ba tháng, hết mỏi hàm và muốn bỏ máng. Nên trả lời thế nào?
+=> Máng làm giảm triệu chứng và bảo vệ răng, không chữa khỏi nghiến. Nếu yếu tố thúc đẩy còn, triệu chứng và mòn răng có thể quay lại. Có thể giảm dần và theo dõi, đồng thời duy trì kiểm soát stress, giấc ngủ và thói quen siết răng ban ngày.

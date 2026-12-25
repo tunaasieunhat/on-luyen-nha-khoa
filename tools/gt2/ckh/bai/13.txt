@@ -1,0 +1,85 @@
+> Trong miệng có nước bọt, má, lưỡi và phản xạ né tránh che mất nhiều chi tiết của khớp cắn. Giá khớp đưa hai mẫu hàm ra ngoài để bạn nhìn từ mọi phía và làm thử trước. Nhưng giá khớp chỉ đáng tin khi được lên đúng.
+# Giá khớp là gì?
+**Giá khớp** là dụng cụ cơ học thay cho khớp thái dương hàm và hai hàm. Mẫu hàm trên và hàm dưới được gắn vào đó để mô phỏng một phần hoặc toàn bộ vận động của hàm dưới.
+!fig2 c:f103 | Giá khớp mô phỏng vận động hàm dưới. | 78 || c:f104 | Giá khớp bán điều chỉnh đã lên hai mẫu hàm. | 78
+|Dùng để|Ví dụ|
+|**Chẩn đoán**|Nhìn khớp cắn từ phía lưỡi, xem diện mòn, tìm cản trở|
+|**Lập kế hoạch**|Đắp sáp thử (wax-up) để thấy trước kết quả|
+|**Điều trị**|Mài thử, làm mão, cầu, hàm giả, máng nhai|
+|**Tư vấn**|Cho người bệnh xem tình trạng và kế hoạch|
+## Cấu tạo
+|Bộ phận|Thay cho|
+|**Bi lồi cầu**|Lồi cầu|
+|**Hộp lồi cầu** (hoặc khe)|Hõm khớp và sườn sau lồi khớp|
+|**Cành trên**, **cành dưới**|Mang mẫu hàm trên, mẫu hàm dưới|
+|**Cây răng cửa và mâm răng cửa**|Hướng dẫn trước, và giữ kích thước dọc|
+!fig c:f107 | Cây răng cửa tựa trên mâm răng cửa. | 85
+!warn Trên giá khớp, **cành trên** di chuyển còn cành dưới đứng yên, ngược với cơ thể. Muốn mô phỏng hàm dưới sang **phải**, phải đẩy cành trên sang **trái**.
+!nn Giá khớp dùng để chẩn đoán, lập kế hoạch, điều trị, tư vấn. // Bi lồi cầu và hộp lồi cầu thay cho khớp. Cây và mâm răng cửa thay cho hướng dẫn trước. // Trên giá khớp, hàm trên di chuyển.
+# Hai góc cần cài đặt
+|Góc|Đo đường đi của lồi cầu khi|So với|Giá trị trung bình thường dùng|
+|**Góc H** (độ nghiêng lồi cầu)|**Ra trước**|Mặt phẳng **ngang**|Khoảng 30–45°|
+|**Góc L** (góc Bennett)|**Sang bên**, ở bên **không làm việc**|Mặt phẳng **dọc giữa**|Khoảng 15°|
+!fig2 c:f105 | Đường đi của lồi cầu khi ra trước (góc H). | 78 || c:f106 | Góc Bennett và vận động Bennett. | 78
+**Hai góc này ảnh hưởng gì tới hình dạng răng?**
+- Góc H lớn: khi ra trước, răng sau tách nhau nhiều. Múi răng có thể **cao** hơn.
+- Góc H nhỏ: răng sau tách nhau ít. Múi phải **thấp** để không va.
+- Góc L lớn: hàm dịch ngang nhiều. Múi phải **thấp**, rãnh phải **rộng**.
+!vd Ví dụ: Labo để góc H cao hơn thật rồi đắp múi mão rất cao. Trên giá khớp trượt êm. Vào miệng, mão vướng khi ra trước. // Giá khớp cho răng tách nhiều hơn thực tế nên che mất cản trở. // Khi không ghi được góc thật, nên chọn góc **thấp hơn** trung bình một chút cho an toàn.
+!nn Góc H: khi ra trước, so với mặt phẳng ngang. // Góc L: khi sang bên, lồi cầu không làm việc, so với mặt phẳng dọc giữa. // Góc H nhỏ hoặc góc L lớn thì múi phải thấp.
+# Các loại giá khớp
+|Loại|Làm được gì|Hạn chế|Dùng cho|
+|**Bản lề** (đơn giản)|Chỉ mở và khép|Trục bản lề khác người bệnh. Không trượt được|Xem mẫu, một mão nhỏ khi lồng múi rất ổn định|
+|**Góc định trước** (trung bình)|Trượt được với góc H, L cố định|Vận động trượt chỉ gần đúng|Phục hình nhỏ, một số hàm giả|
+|**Bán điều chỉnh**|Chỉnh được góc H, L; dùng với **cung mặt**|Đắt hơn, cần kỹ thuật|**Phần lớn phục hình lâm sàng**, máng nhai, phân tích khớp cắn|
+|**Điều chỉnh hoàn toàn**|Mô phỏng gần nhất, dùng cung mặt động|Rất đắt, phức tạp|Phục hồi toàn miệng phức tạp|
+!fig2 c:f108 | Giá khớp bản lề. | 78 || c:f109 | Giá khớp bán điều chỉnh. | 78
+**Vì sao giá khớp bản lề dễ sai?** Trên người, khớp nằm cách răng khoảng 10 cm. Giá khớp bản lề nhỏ, trục quay nằm sát răng. Khi khép lại, răng đi theo một **cung nhỏ hơn** so với thật. Nếu thay đổi chiều cao, ví dụ gỡ miếng sáp cắn dày ra, răng sẽ chạm sai chỗ.
+!fig c:f110 | Trục bản lề của người bệnh (PHA) khác trục của giá khớp (AHA) làm cung đóng khác nhau. | 95
+!warn Với giá khớp bản lề, chỉ tin được **đúng vị trí đã ghi**, thường là lồng múi tối đa. Không dùng sáp cắn dày ở tương quan trung tâm rồi khép lại để làm phục hình.
+## ARCON và non-ARCON
+|Đặc điểm|ARCON|Non-ARCON|
+|Bi lồi cầu nằm ở|**Cành dưới**, giống cơ thể|Cành trên|
+|Hộp lồi cầu nằm ở|**Cành trên**|Cành dưới|
+|Ví dụ|Quick Master, Whip Mix|Hanau H2, Dentatus|
+!nn Bản lề: chỉ mở khép, tin được ở một vị trí. // Bán điều chỉnh: chỉnh góc H, L, dùng cung mặt, dùng cho phần lớn ca. // Giá khớp nhỏ có cung đóng khác người bệnh.
+# Cung mặt
+**Cung mặt** là dụng cụ ghi lại vị trí của **hàm trên so với trục bản lề**, rồi chuyển vị trí đó sang giá khớp.
+**Vì sao cần?** Cung mặt đặt mẫu hàm trên vào giá khớp với khoảng cách tới khớp giống như trên người. Nhờ vậy khi khép giá khớp, răng đi theo cung gần giống thật.
+!fig2 c:f111 | Cung mặt chuyển vị trí hàm trên sang giá khớp. | 78 || c:f112 | Cung mặt có mũ tai. | 78
+Mặt phẳng tham chiếu cần **ba điểm**: hai điểm **sau** ở trục bản lề hai bên, một điểm **trước** thường ở dưới ổ mắt.
+|Loại|Trục bản lề|Đặc điểm|
+|**Cung mặt đơn giản**|**Ước lượng**|Hay dùng loại có mũ tai đặt vào ống tai ngoài|
+|**Cung mặt động**|**Thật**, xác định chính xác|Đi với giá khớp điều chỉnh hoàn toàn|
+!nn Cung mặt ghi hàm trên so với trục bản lề. // Ba điểm tham chiếu: hai sau, một trước. // Mũ tai cho trục bản lề ước lượng, đủ dùng cho phần lớn ca.
+# Lên giá khớp
+## Mẫu hàm trên
+|Cách|Nội dung|
+|**Tự ý**|Dùng bàn lên mẫu theo giá trị trung bình (tam giác Bonwill)|
+|**Bằng cung mặt**|Chính xác hơn|
+!fig c:f113 | Bàn lên mẫu theo tam giác Bonwill. | 85
+## Mẫu hàm dưới
+|Vị trí|Khi nào chọn|Cách làm|
+|**Lồng múi tối đa**|Lồng múi **ổn định**, phục hồi ít răng|Ghép hai mẫu khít nhau bằng tay|
+|**Tương quan trung tâm**|**Mất hết răng**, lồng múi không ổn định, đổi kích thước dọc, phục hồi lớn, phân tích khớp cắn, làm máng nhai|Dùng **khóa cắn** (dấu ghi tương quan hai hàm) với sự hỗ trợ của jig|
+!vd Chọn cách nào: Người bệnh làm một mão răng 36, các răng khác đủ và ăn khớp vững. // Lồng múi còn đáng tin nên ghép mẫu ở **lồng múi tối đa**. // Người bệnh khác cần làm lại 12 mão hai hàm do mòn nặng. Lồng múi cũ không còn giá trị nên phải lên ở **tương quan trung tâm**.
+## Quy trình với giá khớp bán điều chỉnh
+1) **Vô cung mặt**: ghi dấu răng trên lên nĩa cắn, đặt mũ tai, cố định điểm trước, chuyển sang giá khớp và gắn mẫu hàm trên.
+2) **Ghi khóa cắn ở tương quan trung tâm**: đặt jig, hướng dẫn hàm, ghi dấu răng sau. Khóa càng **mỏng** thì sai số càng ít.
+3) **Gắn mẫu hàm dưới** vào giá khớp theo khóa cắn.
+4) **Kiểm tra**: tiếp xúc trên mẫu có giống trong miệng không, kể cả khi trượt.
+5) **Cài góc H và góc L**: theo giá trị trung bình, hoặc theo dấu cắn ra trước và sang bên của chính người bệnh.
+!fig c:f114 | Khóa cắn ở tương quan trung tâm với jig. | 85
+!tip Sau khi lên mẫu ở tương quan trung tâm và gỡ khóa cắn, răng trên mẫu **không khít như lồng múi**. Đó không phải lỗi. Đó chính là tiếp xúc lui sau, thứ bạn cần phân tích.
+|Sai sót hay gặp|Nguyên nhân|
+|Mẫu không khớp với trong miệng|Khóa cắn sai do cơ chưa thư giãn, sáp quá mềm hoặc quá cứng|
+|Khóa cắn không xuống sát mẫu|Bọt thạch cao ở mặt nhai, khóa chạm niêm mạc|
+|Mặt phẳng nhai trên giá khớp nghiêng lạ|Sai khi chuyển cung mặt|
+!truyen Khi khóa cắn không xuống khít, hãy kiểm bọt trên mặt nhai mẫu trước. Một hạt thạch cao nhỏ có thể làm sai cả phục hình.
+!nn Mẫu trên: cung mặt chính xác hơn tự ý. // Mẫu dưới: lồng múi khi ổn định; tương quan trung tâm khi mất răng, phục hồi lớn, đổi kích thước dọc. // Khóa cắn mỏng, cơ thư giãn, mẫu sạch bọt.
+?? Labo nhận mẫu làm cầu răng 5 đơn vị và lên giá khớp bản lề nhỏ. Cầu gắn vào miệng phải mài rất nhiều khi hàm trượt sang bên. Vì sao?
+=> Giá khớp bản lề không mô phỏng được vận động trượt và có cung đóng khác người bệnh. Labo không thấy cản trở nên không sửa trước được. Cầu dài nên dùng giá khớp bán điều chỉnh với cung mặt.
+?? Vì sao khóa cắn ở tương quan trung tâm nên mỏng?
+=> Vì trục bản lề trên giá khớp chỉ gần đúng. Khóa càng dày thì khi gỡ ra, giá khớp phải khép một đoạn dài hơn và sai lệch do khác cung càng lớn.
+?? Có cung mặt thì giá khớp bản lề có chính xác hơn không?
+=> Không. Giá khớp bản lề quá nhỏ và không có chỗ nhận cung mặt. Muốn tận dụng cung mặt phải dùng giá khớp có khoảng cách lồi cầu gần với người thật, tức từ loại bán điều chỉnh.

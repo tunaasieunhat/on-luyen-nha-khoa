@@ -1,0 +1,85 @@
+> Khớp thái dương hàm (TDH) là khớp nằm ngay trước tai. Mỗi khi răng hai hàm cắn khít, răng quyết định luôn vị trí của lồi cầu trong khớp. Hiểu đĩa khớp, mô sau đĩa và dây chằng là bạn hiểu được tiếng kêu khớp, kẹt hàm và cơn đau trước tai.
+# Hàm dưới là một đòn bẩy
+Hàm dưới hoạt động như **đòn bẩy loại III**: lực cơ nằm **giữa** điểm tựa và vật cản. Điểm tựa là khớp TDH, vật cản là thức ăn giữa hai hàm răng.
+!fig c:f018 | Hàm dưới là đòn bẩy loại III: điểm tựa ở khớp (R), lực cơ ở giữa (E), lực cản ở răng (F). | 100
+Từ đó suy ra hai điều:
+- Càng cắn gần khớp và cơ, lực càng lớn. **Lực cắn ở răng cối lớn mạnh hơn ở răng cửa.**
+- Răng trước ở xa điểm tựa nên chịu lực nhẹ hơn. Đây là lý do răng trước được giao việc **hướng dẫn** vận động, còn răng sau **chịu lực nhai**.
+!warn So sánh với đòn bẩy chỉ gần đúng. Trong khớp, hai mặt xương không chạm trực tiếp vào nhau. Giữa chúng luôn có đĩa khớp.
+# Hai mặt xương của khớp
+## Lồi cầu xương hàm dưới
+|Đặc điểm|Nội dung|
+|Kích thước|Ngoài – trong **15–20 mm**, trước – sau **8–10 mm**|
+|Hai cực|Cực ngoài gần da, sờ được ngay trước tai. Cực trong dài hơn|
+|Trục dài|Hướng vào trong và ra sau. Trục hai bên gặp nhau gần bờ trước lỗ chẩm, tạo góc tù khoảng 145–170° tùy tài liệu|
+|Diện làm việc|Mặt **trước – trên**|
+!fig2 c:f019 | Trục dài của hai lồi cầu gặp nhau, tạo một góc tù. | 78 || c:f020 | Lồi khớp của xương thái dương. | 78
+Lồi cầu có thể thay đổi hình dạng từ từ để thích nghi với lực. Hiện tượng này gọi là **tái cấu trúc**.
+## Diện khớp trên sọ
+Diện khớp thuộc xương thái dương, nằm ngay trước ống tai ngoài, gồm hai phần:
+- **Lồi khớp** ở phía trước. **Sườn sau lồi khớp là diện chịu lực** của khớp.
+- **Hõm khớp** ở phía sau. Trần hõm khớp rất mỏng nên không phải nơi chịu lực.
+!fig c:f021 | Mặt cắt khớp thái dương hàm: lồi cầu, đĩa khớp, hõm khớp và lồi khớp. | 100
+Mặt khớp được phủ bằng **mô sợi** không có mạch máu, không phủ bằng sụn trong như khớp gối. Mô sợi chịu được lực đổi hướng và tự sửa chữa tốt hơn sụn trong.
+!vd Ứng dụng khi khám: Đặt đầu ngón tay ngay trước nắp tai rồi bảo người bệnh há ngậm. Phần xương trượt dưới ngón tay là **cực ngoài lồi cầu**. // Ấn vào đó mà người bệnh nhận ra đúng cơn đau quen thuộc thì nghĩ tới **đau khớp**.
+!nn Lồi cầu: 15–20 mm theo chiều ngoài – trong, 8–10 mm theo chiều trước – sau. // Diện chịu lực: mặt trước – trên lồi cầu và sườn sau lồi khớp. // Trần hõm khớp mỏng, không chịu lực. // Mặt khớp phủ mô sợi, không phải sụn trong.
+# Đĩa khớp
+Lồi cầu và lồi khớp đều là mặt lồi. Hai mặt lồi không thể khít nhau. **Đĩa khớp** lõm hai mặt nằm ở giữa để lấp khoảng trống, phân tán lực và giảm ma sát.
+## Ba vùng của đĩa
+|Vùng|Độ dày|Ghi nhớ|
+|**Dải trước**|Dày|Nối với bó trên cơ chân bướm ngoài|
+|**Vùng trung gian**|**Mỏng nhất**, khoảng 1 mm|Nằm giữa hai mặt chịu lực. Không có mạch máu, thần kinh|
+|**Dải sau**|**Dày nhất**|Nằm trên đỉnh lồi cầu, ở vị trí khoảng 12 giờ khi ngậm miệng|
+!fig c:f022 | Đĩa khớp nhìn từ trên: dải trước, vùng trung gian, dải sau. | 90
+**Vì sao vùng trung gian không có thần kinh?** Vì đây là nơi chịu lực. Nếu có thần kinh, mỗi lần nhai sẽ đau. Đổi lại, vùng này không có mạch máu nên **tổn thương gần như không tự lành**.
+## Xoay ở dưới, trượt ở trên
+Đĩa chia khớp thành hai buồng, mỗi buồng lo một kiểu vận động.
+|Buồng|Nằm giữa|Vận động|
+|**Buồng dưới**|Lồi cầu và đĩa|**Xoay**|
+|**Buồng trên**|Đĩa và xương thái dương|**Trượt**|
+!fig2 c:f024 | Buồng trên trượt, buồng dưới xoay. | 78 || c:f023 | Lồi cầu trượt ra trước, đĩa xoay về phía sau trên lồi cầu. | 78
+Khi há tối đa, lồi cầu đi ra trước khoảng 13–15 mm, đĩa chỉ đi 5–9 mm. Lồi cầu đi xa hơn nên đĩa **xoay về phía sau** so với lồi cầu. Hai cấu trúc luôn đi cùng nhau, gọi chung là **phức hợp lồi cầu – đĩa khớp**.
+!nn Đĩa lõm hai mặt, vùng trung gian mỏng nhất và chịu lực. // Vùng trung gian không có mạch máu, không có thần kinh. // Buồng dưới xoay, buồng trên trượt.
+# Mô sau đĩa
+Phía sau đĩa là một vùng mô lỏng lẻo, **giàu mạch máu và thần kinh**, gồm hai lá.
+|Cấu trúc|Bản chất|Chức năng|
+|**Lá trên**|Sợi **đàn hồi**|Kéo đĩa về phía sau khi há lớn. Đây là cấu trúc **duy nhất** kéo đĩa ra sau|
+|**Lá dưới**|Sợi **collagen**, không đàn hồi|Giữ đĩa không xoay quá ra trước trên lồi cầu|
+|Mô giữa hai lá|Đám rối tĩnh mạch|Phồng lên lấp chỗ trống khi lồi cầu đi ra trước|
+Bình thường mô sau đĩa **không chịu lực**.
+!vd Vì sao trật đĩa thì đau: Lá dưới bị giãn, đĩa trượt ra phía trước lồi cầu. // Khi ngậm miệng, lồi cầu không còn tựa vào vùng trung gian mà đè lên mô sau đĩa. // Mô này giàu thần kinh nên người bệnh đau trước tai khi nhai. Khi há, lồi cầu vượt qua dải sau để vào lại dưới đĩa, tạo tiếng "cụp".
+!fig v:diakhop | Vị trí đĩa khớp khi ngậm và khi há: bình thường, dời đĩa có hồi phục và dời đĩa không hồi phục. | 138
+!nn Lá trên đàn hồi, kéo đĩa ra sau. Lá dưới collagen, giữ đĩa. // Mô sau đĩa giàu thần kinh, bình thường không chịu lực. // Đĩa trật ra trước: lồi cầu đè lên mô sau đĩa gây đau.
+# Bao khớp và dịch khớp
+**Bao khớp** bọc quanh khớp, giữ dịch khớp và mang nhiều thụ thể báo vị trí của hàm. **Dịch khớp** có hai nhiệm vụ: **bôi trơn** và **nuôi** các mặt khớp vốn không có mạch máu.
+|Cách bôi trơn|Cơ chế|Khi nào|
+|**Bôi trơn màng**|Dịch luân chuyển và phủ lên mặt khớp|Khớp **đang vận động**|
+|**Bôi trơn rỉ**|Lực ép đẩy một ít dịch từ trong mô ra mặt khớp|Khớp **đang chịu lực**, thời gian ngắn|
+**Vì sao siết răng lâu làm cứng hàm?** Siết răng là chịu lực mà không vận động. Bôi trơn rỉ chỉ có một lượng dịch nhỏ nên cạn nhanh. Ma sát tăng, đĩa dễ dính vào mặt khớp. Người siết răng ban đêm vì thế hay thấy cứng hàm lúc mới dậy.
+!fig c:f025 | Mô sợi phủ mặt khớp; màng hoạt dịch lót các mặt không chịu lực. | 90
+# Dây chằng
+Dây chằng gồm sợi collagen, **không co giãn**. Dây chằng không kéo hàm mà chỉ **chặn** vận động quá mức. Khi đã bị kéo giãn, dây chằng không trở lại chiều dài cũ và khớp trở nên lỏng.
+|Dây chằng|Vị trí|Chức năng|
+|**Dây chằng đĩa** (trong, ngoài)|Nối hai bờ đĩa với hai cực lồi cầu|Cho đĩa xoay trên lồi cầu, không cho đĩa trượt khỏi lồi cầu|
+|**Dây chằng bao khớp**|Quanh khớp|Giữ hai mặt khớp không rời nhau|
+|**Dây chằng thái dương hàm**, phần xiên|Mặt ngoài khớp|Giới hạn phần **xoay** đầu tiên khi há, khoảng 20–25 mm|
+|**Dây chằng thái dương hàm**, phần ngang|Mặt ngoài khớp|**Chặn lồi cầu lùi ra sau**, bảo vệ mô sau đĩa|
+|**Trâm hàm** (phụ)|Mỏm trâm đến góc hàm|Giới hạn ra trước quá mức|
+|**Bướm hàm** (phụ)|Gai bướm đến gai Spix|Ít giới hạn vận động|
+!fig2 c:f027 | Phần xiên của dây chằng thái dương hàm giới hạn vận động há. | 78 || c:f026 | Dây chằng bướm hàm và trâm hàm. | 78
+!vd Tự cảm nhận trên chính mình: Đặt ngón tay trước tai rồi há từ từ. Trong khoảng 20 mm đầu, lồi cầu gần như chỉ xoay tại chỗ. // Há thêm, bạn thấy lồi cầu chạy ra trước. Lúc đó phần xiên dây chằng đã căng, không cho xoay thêm, nên lồi cầu buộc phải trượt.
+!truyen Đĩa khớp phải nằm giữa lồi cầu và lồi khớp. Khi đĩa lệch ra trước, há ngậm sẽ có tiếng kêu và lồi cầu có thể đè lên mô sau đĩa gây đau.
+# Khớp thái dương hàm khác các khớp khác ở đâu?
+1) Khớp nối **hai mặt lồi** nên cần đĩa lõm hai mặt.
+2) Khớp vừa **xoay** vừa **trượt**.
+3) Mặt khớp phủ **mô sợi**, không phủ sụn trong.
+4) Hai khớp hai bên **luôn vận động cùng nhau**. Một bên bị kẹt thì bên kia cũng đổi đường đi.
+5) **Răng quyết định vị trí khớp** khi cắn ở lồng múi tối đa. Không khớp nào khác trong cơ thể có đặc điểm này.
+Khớp nhận cảm giác chủ yếu từ **thần kinh tai – thái dương**, một nhánh của V3. Vì vậy đau khớp dễ bị nhầm với đau tai.
+!nn Dây chằng không co giãn, đã giãn thì không hồi lại. // Phần xiên giới hạn xoay ở khoảng 20–25 mm, phần ngang chặn lùi sau. // Khớp TDH: hai mặt lồi, vừa xoay vừa trượt, hai bên đi cùng nhau, chịu ảnh hưởng của răng.
+?? Vì sao lồi cầu không nên bị đẩy ra sau khi làm phục hình?
+=> Phía sau là mô sau đĩa, giàu mạch máu và thần kinh, không được cấu tạo để chịu lực. Lồi cầu bị đẩy ra sau sẽ đè lên vùng này, gây đau và làm giãn các dây chằng giữ đĩa.
+?? Vì sao đĩa khớp bị thủng ở vùng trung gian thường không tự lành?
+=> Vùng trung gian không có mạch máu nên không có nguồn tế bào và chất nuôi để sửa chữa. Vùng này lại luôn chịu lực khi nhai nên tổn thương tiếp tục rộng ra.
+?? Người bệnh chỉ há được khoảng 25 mm, sờ trước tai không thấy lồi cầu chạy ra trước. Phần vận động nào còn, phần nào mất?
+=> Còn phần xoay ở buồng dưới, mất phần trượt ở buồng trên. Tình huống này gợi ý có vật cản trước lồi cầu, thường gặp nhất là đĩa khớp trật ra trước và không trở lại được.

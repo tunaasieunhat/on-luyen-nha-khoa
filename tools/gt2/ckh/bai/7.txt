@@ -1,0 +1,69 @@
+> Răng cảm nhận được một vật chỉ dày vài chục micromet. Vì vậy một điểm cộm rất nhỏ cũng đủ làm não đổi cách đóng hàm. Bài này giải thích thông tin đi từ răng về não rồi ra cơ như thế nào, và vì sao có người chịu được khớp cắn xấu còn người khác thì không.
+# Đơn vị vận động
+**Đơn vị vận động** gồm **một tế bào thần kinh vận động** và **tất cả sợi cơ** do nó chi phối. Khi tế bào thần kinh phát xung, toàn bộ sợi cơ của nó cùng co.
+!fig2 c:f046 | Một tế bào thần kinh vận động và các sợi cơ nó chi phối. | 78 || c:f047 | Các đơn vị vận động nằm xen kẽ trong một cơ. | 78
+Số sợi cơ trên một tế bào thần kinh quyết định cơ đó **khéo** hay **khỏe**:
+|Số sợi cơ mỗi tế bào thần kinh|Ví dụ|Phù hợp với|
+|**Ít**|Cơ **chân bướm ngoài**|Điều chỉnh tinh tế vị trí lồi cầu|
+|**Nhiều**|Cơ **cắn**|Tạo lực lớn khi nhai|
+# Ba kiểu co cơ
+|Kiểu co|Chiều dài cơ|Ví dụ ở hàm|
+|**Đẳng trương**|Ngắn lại|Cơ cắn co để răng cắn xuyên thức ăn|
+|**Đẳng trường**|**Không đổi**|Siết răng, giữ vật cứng giữa hai hàm|
+|**Ly tâm**|**Dài ra** trong khi vẫn co|Cơ nâng hàm hãm lại để hàm hạ xuống êm|
+!fig c:f048 | Co cơ đẳng trương: cơ ngắn lại. | 70
+**Vì sao nhai cả buổi không đau mà siết răng vài phút đã mỏi?** Khi nhai, cơ co rồi duỗi luân phiên nên máu lưu thông tốt. Khi siết răng, cơ co liên tục mà không duỗi. Mạch máu trong cơ bị ép, chất chuyển hóa ứ lại, gây mỏi và đau.
+!vd Tự thử: Siết chặt hai hàm răng và đếm đến 60. Bạn sẽ thấy mỏi ở góc hàm và thái dương. // Người siết răng khi làm việc căng thẳng có thể giữ như vậy nhiều phút mỗi lần mà không nhận ra.
+!nn Đơn vị vận động: một tế bào thần kinh và các sợi cơ của nó. // Chân bướm ngoài: tinh tế. Cơ cắn: khỏe. // Siết răng là co đẳng trường: cơ không đổi chiều dài, máu lưu thông kém nên mau đau.
+# Các thụ thể cảm giác
+**Thụ thể** là nơi nhận kích thích rồi báo về thần kinh trung ương, chủ yếu qua **dây thần kinh sinh ba (V)**.
+|Thụ thể|Vị trí|Báo thông tin gì|
+|**Thoi cơ**|Trong cơ hàm|**Chiều dài** cơ và tốc độ bị kéo dài|
+|**Cơ quan gân Golgi**|Chỗ nối cơ với gân|**Sức căng** của gân|
+|**Thụ thể nha chu**|Dây chằng nha chu|**Áp lực** lên răng, hướng lực, đau|
+|**Ruffini, Pacini**|Khớp, niêm mạc|Vị trí, vận động, áp lực|
+|**Đầu thần kinh tự do**|Hầu hết các mô, **trừ vùng giữa đĩa khớp**|**Đau**|
+!vd Ứng dụng với implant: Implant không có dây chằng nha chu nên không có thụ thể nha chu. Người bệnh khó nhận ra mão trên implant bị cộm. // Bác sĩ không thể chỉ hỏi "có cộm không" mà phải kiểm tra kỹ bằng giấy cắn.
+!nn Thoi cơ: chiều dài. Golgi: sức căng. Nha chu: áp lực và hướng lực. // Giữa đĩa khớp không có thụ thể đau. // Implant không có thụ thể nha chu.
+# Đường điều khiển cơ hàm
+Thông tin đi theo một vòng: **thụ thể → dây V → thân não → vỏ não → thân não → dây V → cơ**.
+!fig2 c:f049 | Các nhân của dây thần kinh sinh ba ở thân não. | 78 || c:f050 | Vòng điều hòa: thụ thể, đường vào, trung ương, đường ra, cơ hàm. | 78
+|Thành phần|Vai trò|
+|**Thụ thể**|Nhận kích thích|
+|**Dây V, đường vào**|Thân tế bào nằm ở **hạch Gasser**. Riêng thoi cơ có thân tế bào ở **nhân trung não dây V**|
+|**Thân não**|Có **CPG** (bộ phát nhịp trung ương), nhóm tế bào tạo **nhịp** cho nhai, thở, đi|
+|**Vỏ não**|Đánh giá thông tin, quyết định bắt đầu, dừng hoặc đổi kiểu vận động|
+|**Dây V, đường ra**|Từ **nhân vận động dây V** tới cơ hàm|
+CPG nhai có thể tự chạy sau khi được khởi động. Nhờ đó bạn vừa nhai vừa nói chuyện được mà không cần nghĩ tới từng lần nhai.
+!fig c:f053 | Trung tâm nhai ở thân não và các thụ thể ngoại biên. | 85
+# Hai phản xạ cần thuộc
+|Đặc điểm|Phản xạ đóng hàm (căng cơ)|Phản xạ há hàm (cảm thụ đau)|
+|Kích thích|Cơ nâng bị **kéo dài đột ngột**|Cắn trúng **vật cứng**|
+|Thụ thể|**Thoi cơ**|**Thụ thể nha chu**|
+|Đường đi|**Một synap**, rất nhanh|**Nhiều synap**, qua tế bào trung gian|
+|Đáp ứng|Cơ nâng co, hàm khép lại|Cơ nâng **bị ức chế**, cơ hạ co, hàm mở ra|
+|Ý nghĩa|Giữ hàm ở tư thế nghỉ, chống trọng lực|**Bảo vệ răng** và mô quanh răng|
+!fig2 c:f051 | Phản xạ căng cơ của cơ nâng hàm. | 78 || c:f052 | Phản xạ há hàm khi cắn trúng vật cứng. | 78
+**Synap** là chỗ tiếp nối giữa hai tế bào thần kinh. Càng nhiều synap thì đáp ứng càng chậm.
+!vd Hai ví dụ đời thường: Ngồi trên xe chạy qua ổ gà, hàm bị giật xuống nhưng miệng không há ra. Đó là phản xạ **đóng hàm**. // Đang ăn cơm thì cắn trúng hạt sạn, hàm bật mở ngay trước khi bạn kịp nghĩ. Đó là phản xạ **há hàm**.
+Khi một nhóm cơ co, nhóm cơ ngược lại được ức chế. Hiện tượng này gọi là **ức chế đối vận**, giúp vận động trơn tru.
+!nn Đóng hàm: thoi cơ, một synap, giữ tư thế nghỉ. // Há hàm: thụ thể nha chu, nhiều synap, bảo vệ răng. // CPG ở thân não tạo nhịp nhai, vỏ não quyết định.
+# Thích nghi và mất bù
+**Engram** là kiểu phối hợp cơ đã được ghi nhớ (xem Bài 6). Khi khớp cắn thay đổi, não ghi một engram mới để né điểm cản trở. Nếu người bệnh vẫn ăn nhai bình thường, không đau, ta nói hệ thống đã **thích nghi**.
+Khả năng thích nghi có giới hạn. Vượt quá giới hạn thì xuất hiện đau cơ, tiếng kêu khớp, mòn răng, lung lay răng. Tình trạng đó gọi là **mất bù**.
+!fig c:f054 | Từ khỏe mạnh, thích nghi đến mất bù, và vai trò của điều trị. | 95
+|Yếu tố|Ảnh hưởng tới khả năng thích nghi|
+|**Căng thẳng, thiếu ngủ**|Giảm. Cơ căng sẵn, ngưỡng đau thấp hơn|
+|**Tuổi cao, bệnh toàn thân**|Có thể giảm|
+|**Thay đổi từ từ**|Dễ thích nghi, ví dụ răng mòn dần qua nhiều năm|
+|**Thay đổi đột ngột**|Khó thích nghi, ví dụ một mão mới bị cao|
+!vd Ca ngắn: Nữ sinh viên có cản trở khớp cắn từ lâu nhưng không đau. Tới mùa thi, em mất ngủ và bắt đầu đau hàm. // Khớp cắn không hề đổi. Cái thay đổi là khả năng thích nghi. // Điều trị cần giải quyết giấc ngủ, căng thẳng, thói quen siết răng trước, không vội mài răng.
+!truyen Cùng một khớp cắn, lúc bình thường thì chịu được, lúc căng thẳng thì đau. Điều thay đổi là khả năng thích nghi của người bệnh.
+!warn Không phải khớp cắn bất thường nào cũng cần điều trị. Chỉ can thiệp khi có dấu hiệu mất bù, hoặc khi phục hồi lớn buộc phải thiết lập lại khớp cắn.
+!nn Thích nghi: có bất thường nhưng vẫn hoạt động tốt. Mất bù: vượt giới hạn, có triệu chứng. // Stress làm giảm khả năng thích nghi. // Thay đổi từ từ dễ thích nghi hơn thay đổi đột ngột.
+?? Vì sao người bệnh đã gây tê răng thường cắn không đúng khi kiểm tra khớp cắn sau trám?
+=> Thuốc tê chặn tín hiệu từ thụ thể nha chu nên người bệnh không cảm nhận được điểm chạm. Vì vậy không nên chỉ tin vào lời "hết cộm" lúc còn tê. Cần kiểm bằng giấy cắn và dặn quay lại nếu thấy cộm khi hết tê.
+?? Phản xạ há hàm làm cơ nâng ngừng co. Ở người nghiến răng khi ngủ, phản xạ này có bảo vệ được răng không?
+=> Bảo vệ kém hơn khi thức, vì khi ngủ đáp ứng với tín hiệu từ răng bị giảm. Đây là một lý do lực nghiến ban đêm có thể rất lớn mà người bệnh không hay biết.
+?? Hai người cùng có một răng cộm. Người thứ nhất chỉnh hàm vài ngày rồi quên. Người thứ hai đau thái dương cả tháng. Khác nhau ở đâu?
+=> Khác ở khả năng thích nghi. Người thứ nhất tạo được engram mới mà không quá tải cơ. Người thứ hai có thể đang có thêm yếu tố khác như stress, nghiến răng, thiếu ngủ. Cả hai vẫn nên được chỉnh điểm cộm.

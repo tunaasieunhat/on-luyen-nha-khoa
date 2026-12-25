@@ -1,0 +1,84 @@
+> Khớp cắn không chỉ để cắn cho khít. Nó phục vụ nhai, nuốt và nói. Bài này giải thích hàm làm gì trong từng việc, và vì sao một cái răng đau có thể làm bạn đổi cả kiểu nhai mà không hay.
+# Nhai
+**Nhai** là làm vỡ thức ăn thành mảnh nhỏ và trộn với nước bọt để dễ nuốt. Đây là giai đoạn đầu của tiêu hóa. Nhai diễn ra gần như tự động, nhưng bạn vẫn chủ động điều khiển được khi muốn.
+## Cắt và nghiền
+|Giai đoạn|Răng làm việc|Hàm dưới đi thế nào|
+|**Cắt**|Răng cửa, răng nanh|Há và đưa ra trước tới đối đầu, rồi trượt lui về lồng múi|
+|**Nghiền**|Răng cối nhỏ, răng cối lớn|Hạ xuống, đưa sang bên nhai, rồi khép về lồng múi|
+Lưỡi, môi và má liên tục đẩy thức ăn vào giữa hai mặt nhai. Thiếu chúng, thức ăn sẽ rơi ra ngoài cung răng.
+!fig c:f038 | Lưỡi và má giữ thức ăn trên mặt nhai răng sau. | 85
+## Chu kỳ nhai
+Mỗi lần há rồi khép là một **chu kỳ nhai**. Nhìn từ trước, điểm răng cửa vẽ thành hình **giọt nước**.
+1) **Pha há**: hàm hạ khoảng 16–18 mm rồi lệch sang bên nhai 5–6 mm.
+2) **Pha làm dập**: hàm khép, thức ăn bị ép vỡ giữa răng sau.
+3) **Pha nghiền**: răng dưới trượt trên sườn nghiêng răng trên, về lồng múi tối đa.
+!fig2 c:f039 | Chu kỳ nhai nhìn thẳng: pha há, pha làm dập, pha nghiền. | 78 || c:f040 | Hình dạng chu kỳ thay đổi theo thức ăn. | 78
+|Thông số|Giá trị thường gặp|
+|Thời gian một chu kỳ|0,6–1 giây|
+|Thời gian răng chạm nhau|Khoảng 0,2 giây|
+|Lực nhai với phần lớn thức ăn|7–15 kg|
+|Lực cắn tối đa|Nam 54–64 kg, nữ 36–45 kg|
+|Răng chịu lực nhiều nhất|**Răng cối lớn thứ nhất**|
+**Yếu tố làm đổi hình dạng chu kỳ:**
+|Yếu tố|Chu kỳ nhai|
+|Múi cao, trũng sâu|Hẹp và đứng|
+|Răng mòn phẳng|Rộng và ngang|
+|Thức ăn cứng, dai|Lệch sang bên nhiều hơn, số lần nhai tăng|
+|Trẻ còn răng sữa|Ngang hơn người lớn, hàm hạ ít hơn|
+!fig c:f041 | Chu kỳ nhai ở người lớn (24 tuổi) và trẻ em (4 tuổi). | 90
+!vd Ứng dụng: Người bệnh có mặt nhai mòn phẳng, quen nhai với đường đi ngang rộng. Bác sĩ làm một mão có múi rất cao như hình trong sách. // Hàm vẫn quét ngang theo thói quen cũ nên va vào múi mão. // Hình thể mão phải hợp với các răng còn lại và răng đối diện của chính người đó.
+## Thói quen nhai một bên
+Nhai luân phiên hai bên là tốt nhất vì lực được chia đều. Nhai một bên lâu ngày thường có lý do: đau răng, mất răng, răng lung lay, cản trở cắn khớp. Khi hỏi bệnh, hãy hỏi thêm "từ khi nào" và "vì sao" chứ không chỉ hỏi "nhai bên nào".
+!nn Cắt bằng răng trước, nghiền bằng răng sau. // Chu kỳ nhai hình giọt nước: há, làm dập, nghiền. // Răng chỉ chạm khoảng 0,2 giây mỗi chu kỳ. // Răng cối lớn thứ nhất chịu lực nhiều nhất.
+# Vì sao ta nhai mà không cần nghĩ?
+Thụ thể ở dây chằng nha chu, niêm mạc, cơ và khớp gửi tin về thần kinh trung ương. Thân não và vỏ não xử lý rồi ra lệnh cho cơ. Sau nhiều lần lặp lại, kiểu vận động được ghi nhớ và chạy tự động. Bản ghi nhớ đó gọi là **engram** (chương trình cơ).
+!fig c:f042 | Vòng phản hồi điều khiển hoạt động nhai. | 85
+Engram có thể **bị ghi lại**. Chuỗi sự kiện thường là:
+1) Cắn trúng vật cứng hoặc răng đau.
+2) Phản xạ ngừng nhai ngay lập tức.
+3) Hàm học cách tránh răng đau.
+4) Kiểu nhai mới được lặp lại đủ nhiều và trở thành engram mới.
+!vd Ca ngắn: Răng 36 đau suốt một tháng nên người bệnh chuyển sang nhai bên phải. Răng 36 đã chữa xong hai tuần mà vẫn quen nhai bên phải. // Răng đã hết đau nhưng engram mới còn đó. // Nhắc người bệnh chủ động tập nhai lại bên trái, bắt đầu bằng thức ăn mềm.
+!truyen Hàm học cách né răng đau. Khi răng đã lành, kiểu nhai cũ không tự trở lại ngay mà cần được tập lại.
+!nn Engram là kiểu vận động đã học thuộc, chạy tự động. // Đau hoặc cản trở cắn khớp tạo ra engram né tránh. // Hết nguyên nhân rồi vẫn cần thời gian để bỏ thói quen cũ.
+# Bú
+Bú là phản xạ có sẵn từ trước khi sinh. Môi trẻ áp kín quầng vú, lưỡi nằm giữa hai gờ nướu, cả hàm dưới nâng và hạ.
+|Hàm dưới|Lưỡi|Kết quả|
+|Hạ xuống|Xuống dưới và ra trước|Tạo **áp lực âm** trong miệng, sữa chảy ra|
+|Nâng lên|Lên trên và ra sau|Đẩy sữa về phía họng, trẻ nuốt|
+!fig c:f043 | Bú diễn ra trong một khoang kín. | 80
+Khi bú mẹ, hàm dưới vận động ra trước và lui sau nhiều hơn bú bình. Đây là một trong những lý do khuyến khích bú mẹ.
+# Nuốt
+Người trưởng thành nuốt khoảng **590 lần mỗi ngày**: 146 lần khi ăn, 394 lần giữa các bữa và 50 lần khi ngủ. Mỗi lần nuốt, răng thường chạm nhau ở lồng múi tối đa.
+## Ba pha
+|Pha|Tính chất|Diễn biến|
+|**Miệng**|**Chủ động**|Môi khép, răng chạm, đầu lưỡi tựa khẩu cái sau răng cửa, lưỡi đẩy thức ăn ra sau|
+|**Hầu**|**Phản xạ**, rất nhanh|Khẩu cái mềm nâng lên đóng đường mũi. Nắp thanh quản đóng đường thở. Người ta ngưng thở trong chốc lát|
+|**Thực quản**|**Không tự chủ**|Nhu động đẩy thức ăn xuống dạ dày|
+!fig c:f044 | Các giai đoạn của động tác nuốt. | 105
+**Vì sao phải ngậm răng mới nuốt được dễ?** Khi nuốt, các cơ trên móng kéo xương móng và thanh quản lên. Các cơ này cũng bám vào hàm dưới. Nếu hàm không được giữ vững, chúng sẽ kéo hàm xuống thay vì kéo thanh quản lên. Người lớn giữ vững hàm bằng cách cho **răng chạm nhau**.
+## Nuốt người lớn và nuốt nhũ nhi
+|Đặc điểm|Nuốt người lớn|Nuốt nhũ nhi|
+|Giữ vững hàm bằng|**Răng chạm răng** ở lồng múi|**Lưỡi đặt giữa** hai cung răng hoặc hai gờ nướu|
+|Cơ chính|Cơ nhai (dây V)|Cơ môi, cơ mặt (dây VII)|
+|Môi|Thả lỏng|Co mạnh|
+Trẻ chuyển dần sang kiểu người lớn khi răng sau mọc và ăn khớp. Kiểu nhũ nhi có thể kéo dài nếu trẻ mút tay lâu, thở miệng, mất răng hoặc đau răng.
+!vd Ca ngắn: Bé 9 tuổi, răng cửa trên và dưới hở nhau 4 mm. Khi nuốt, bé nhăn môi và lưỡi thò ra giữa hai hàm. // Lưỡi đặt giữa hai cung răng hàng trăm lần mỗi ngày làm răng cửa không mọc tới nhau được, tạo **cắn hở phía trước**. // Chỉ niềng răng mà không tập lại lưỡi thì dễ tái phát.
+!nn Nuốt khoảng 590 lần mỗi ngày. // Miệng: chủ động. Hầu: phản xạ. Thực quản: không tự chủ. // Người lớn giữ hàm bằng răng chạm răng, trẻ nhũ nhi bằng lưỡi. // Nuốt nhũ nhi kéo dài dễ gây cắn hở phía trước.
+# Nói
+Luồng khí từ phổi làm rung dây thanh âm và tạo âm nguồn. Khoang hầu, miệng, mũi khuếch đại âm. Môi, răng, lưỡi, khẩu cái đổi hình dạng khoang miệng để tạo từng âm. Khi nói, răng hai hàm **hầu như không chạm nhau**.
+!fig c:f045 | Vị trí lưỡi, môi, răng khi phát các âm khác nhau. | 100
+Bác sĩ dùng phát âm để kiểm tra phục hình:
+|Âm|Bộ phận chạm nhau|Kiểm tra được gì|
+|**b, p, m**|Hai môi|Kích thước dọc, độ dày nền hàm phía môi|
+|**ph, v**|Bờ cắn răng cửa **trên** và môi dưới|Chiều dài và vị trí răng cửa trên|
+|**x, s**|Răng cửa hai hàm tiến sát, **không chạm**|Kích thước dọc. Khoảng hở khi nói thường 1–2 mm|
+**Kích thước dọc** là chiều cao tầng dưới mặt khi hai hàm cắn khít. Khái niệm này được học kỹ ở Bài 8.
+!vd Ca ngắn: Bà cụ mang hàm giả toàn bộ mới, nói chuyện nghe tiếng "lách cách", nhất là những từ có âm "x". // Răng hai hàm chạm nhau khi phát âm xuýt, nghĩa là **kích thước dọc quá lớn**. // Cần giảm chiều cao khớp cắn, không phải dặn bà nói chậm lại.
+!nn Khi nói, răng hầu như không chạm. // ph, v: kiểm tra răng cửa trên. // x, s: kiểm tra kích thước dọc, răng chạm nhau là quá cao.
+?? Vì sao tiếp xúc răng khi nuốt được chú ý, dù lực nuốt nhỏ hơn lực nhai?
+=> Vì nuốt xảy ra hàng trăm lần mỗi ngày, cả khi thức lẫn khi ngủ, và lần nào hàm cũng về lồng múi. Một điểm cộm ở lồng múi vì vậy được lặp lại rất nhiều lần.
+?? Người bệnh vừa gắn mão răng 26, nói "nhai không sao nhưng lâu lâu nuốt nước miếng là thấy cộm". Điểm cộm có thể nằm ở đâu?
+=> Ở vị trí lồng múi tối đa. Khi nhai có thức ăn đệm giữa hai hàm nên có thể không nhận ra. Khi nuốt nước bọt, răng chạm trực tiếp nên thấy cộm. Cần kiểm tra bằng giấy cắn mỏng ở lồng múi.
+?? Vì sao trẻ mất răng cửa sữa sớm có thể nói ngọng một thời gian?
+=> Răng cửa là điểm tựa cho môi dưới và đầu lưỡi khi phát một số âm. Mất răng cửa, luồng khí thoát ra khác đi. Phần lớn trẻ thích nghi hoặc trở lại bình thường khi răng vĩnh viễn mọc.

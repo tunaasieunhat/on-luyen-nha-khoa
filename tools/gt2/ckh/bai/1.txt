@@ -1,0 +1,86 @@
+> Trám, bọc mão, nhổ răng hay niềng răng đều làm đổi mặt nhai hoặc đổi vị trí hàm dưới. Hàm dưới tựa vào sọ ở hai nơi: phía trước qua **răng**, phía sau qua **lồi cầu** trong khớp thái dương hàm. Vì vậy một miếng trám cộm có thể làm mỏi cơ và đau khớp. Bài này cho bạn cái khung để hiểu mọi bài sau.
+# Hệ thống nhai
+## Định nghĩa
+**Hệ thống nhai** là một đơn vị chức năng gồm nhiều thành phần cùng làm việc:
+- bộ răng và nha chu;
+- xương hàm;
+- khớp thái dương hàm (khớp nối xương hàm dưới với sọ, viết tắt TDH);
+- các cơ hàm, tức cơ vận động hàm dưới;
+- hệ thống môi – má – lưỡi;
+- tuyến nước bọt;
+- thần kinh và mạch máu chi phối, nuôi dưỡng các phần trên.
+Tên gọi khác là **hệ thống hàm miệng** hoặc **bộ máy nhai**.
+**Vì sao gọi là một hệ thống?** Một răng đứng riêng không nhai được. Răng chỉ có ích khi ăn khớp với răng đối diện, được cơ kéo lại gần nhau và được khớp dẫn đường. Thay đổi một phần thì các phần còn lại phải thích nghi theo.
+!fig c:f000 | Hệ thống nhai: khớp thái dương hàm, cơ hàm và bộ răng là một thể thống nhất (theo Dawson). | 105
+## Chức năng
+|Nhóm|Nội dung|
+|**Nguyên thủy**|Nhai, bú, nuốt|
+|**Phát âm**|Tạo các âm cần môi, răng, lưỡi|
+|**Thẩm mỹ, biểu cảm**|Hình dáng khuôn mặt, nụ cười|
+|**Tư thế**|Giữ tư thế hàm dưới, liên quan tới đầu và cổ|
+|**Khác**|Góp phần hô hấp, vị giác, bảo vệ|
+!vd Ca ngắn: Chú 55 tuổi được trám răng 46. Hai ngày sau, chú mỏi vùng thái dương phải và phải đưa hàm lệch sang trái mới cắn được. // Miếng trám cao làm răng 46 chạm trước. Hàm phải né điểm chạm đó, nên cơ thái dương làm việc liên tục. // Chỗ hỏng nằm ở **răng**, còn triệu chứng xuất hiện ở **cơ**. Đây là lý do phải khám cả hệ thống nhai, không chỉ khám chỗ đau.
+!nn Hệ thống nhai gồm răng – nha chu, xương hàm, khớp TDH, cơ hàm, môi – má – lưỡi, tuyến nước bọt, thần kinh – mạch máu. // Các thành phần tác động qua lại lẫn nhau. // Triệu chứng có thể xuất hiện xa nơi gây ra nó.
+# Ăn khớp, khớp cắn, cắn khớp
+Ba từ này gần giống nhau nhưng nghĩa khác nhau.
+|Thuật ngữ|Nghĩa|Ví dụ|
+|**Ăn khớp, tiếp xúc** (articulation, contact)|Răng hai hàm chạm nhau, ở **bất kỳ tư thế nào**|Tiếp xúc khi đưa hàm sang bên|
+|**Khớp cắn**|Tiếp xúc ở **một vị trí nhất định**, thường là lồng múi tối đa. Đây là trạng thái **tĩnh**|Khớp cắn hạng I theo Angle, cắn chéo|
+|**Cắn khớp** (occlusion)|Nghĩa rộng và **động**: tiếp xúc răng cùng với quan hệ qua lại giữa mọi thành phần của hệ thống nhai|Cản trở cắn khớp gây co thắt cơ|
+**Lồng múi tối đa** (viết tắt LMTĐ) là vị trí các răng hai hàm ăn khớp với nhau nhiều nhất.
+**Cắn khớp** được định nghĩa là mối quan hệ giữa các thành phần của hệ thống nhai, có liên quan với sự tiếp xúc mặt nhai của răng hai hàm. Quan hệ này tích lũy theo thời gian và phụ thuộc thể chất, tinh thần của từng người.
+!fig c:f001 | Sự ăn khớp của hai cung răng: mỗi răng tiếp xúc với hai răng đối diện. | 105
+!tip Cách phân biệt nhanh: khớp cắn mô tả **một thời điểm**, giống một tấm ảnh. Cắn khớp mô tả **cả quá trình**, có vận động và có thời gian.
+Quan hệ này đi theo **hai chiều**:
+- **Từ răng đến cơ và khớp**: mặt nhai thay đổi thì vị trí lồng múi tối đa và vị trí lồi cầu thay đổi theo.
+- **Từ cơ và khớp đến răng**: cơ co thắt hoặc khớp đau làm hàm dưới không về đúng vị trí. Khi đó răng chạm nhau bất thường, dù bản thân răng không hề đổi.
+!vd Ví dụ về chiều thứ hai: Người bệnh nói "tự nhiên mấy hôm nay cắn không khớp". Khám thấy răng không mòn, không trám mới, nhưng cơ chân bướm ngoài một bên đau và co thắt. // Hàm bị cơ kéo lệch nên răng chạm sai chỗ. // Mài răng lúc này là sai, vì khi cơ hết co thắt thì khớp cắn sẽ trở lại như cũ.
+!nn Ăn khớp: chạm nhau ở bất kỳ tư thế nào. // Khớp cắn: một vị trí, trạng thái tĩnh. // Cắn khớp: nghĩa rộng, trạng thái động, có cơ, khớp và thần kinh. // Quan hệ đi hai chiều: răng ảnh hưởng cơ – khớp, cơ – khớp cũng ảnh hưởng răng.
+# Ba loại quan hệ trong hệ thống nhai
+Các quan hệ thể hiện rõ nhất ở ba thành phần chính: **răng – nha chu**, **khớp thái dương hàm** và **hệ thần kinh – cơ**.
+|Loại|Nội dung|Ví dụ|
+|**Chức năng**|Hoạt động bình thường, có mục đích|Nhai, nuốt, bú, nói|
+|**Cận chức năng**|Răng, môi, má hoạt động lặp đi lặp lại nhưng **không phục vụ chức năng nào**|Nghiến răng, siết răng, cắn móng tay, cắn bút|
+|**Loạn chức năng** (loạn năng)|Quan hệ bất thường, bệnh lý, biểu hiện bằng **đau** hoặc **khó chịu**|Rối loạn thái dương hàm (RLTDH)|
+**Vì sao cận chức năng nguy hiểm?** Khi nhai, răng chỉ chạm nhau rất ngắn. Khi siết hoặc nghiến, răng chạm lâu, lực lớn và thường theo hướng ngang. Cận chức năng **chưa phải là bệnh**. Nó chỉ thành loạn chức năng khi vượt quá **khả năng thích nghi** của người đó.
+**Khả năng thích nghi** rất khác nhau giữa các cá thể. Nhiều người có khớp cắn không hoàn hảo mà không hề đau. Ngược lại, có người chỉ cộm một chút đã khó chịu.
+!warn Điều trị cắn khớp phải tôn trọng đặc trưng của từng người. Không áp một khuôn mẫu "khớp cắn lý tưởng" cho mọi bệnh nhân, và không mài răng lành chỉ để khớp cắn giống trong sách.
+!fig c:f002 | Khi hàm đóng lại, lực cơ nâng hàm, khớp thái dương hàm và răng cùng tham gia. | 95
+!vd Ca ngắn: Hai chị em cùng nghiến răng ban đêm. Người chị mòn răng nhưng không đau. Người em thức dậy mỏi hàm, há miệng khó. // Cả hai có cùng hoạt động **cận chức năng**. // Chỉ người em bị **loạn chức năng**, vì lực đã vượt khả năng thích nghi của em.
+!truyen Răng, cơ và khớp luôn ảnh hưởng lẫn nhau. Một điểm cộm nhỏ trên răng có thể biểu hiện thành mỏi cơ hoặc đau khớp.
+!nn Chức năng: có mục đích. Cận chức năng: lặp lại, không mục đích. Loạn chức năng: có đau hoặc khó chịu. // Cận chức năng thành bệnh khi vượt khả năng thích nghi. // Điều trị theo từng người, không theo khuôn mẫu.
+# Môn Cắn khớp học
+**Cắn khớp học** là khoa học về cấu trúc và chức năng của hệ thống nhai, về quan hệ giữa các thành phần của hệ thống đó và giữa hệ thống nhai với toàn cơ thể. Môn này là nền tảng cho chữa răng, phục hình, chỉnh hình răng mặt, nha chu và phẫu thuật.
+|Phần|Nội dung|Bài trong sách|
+|**Cắn khớp cơ sở**|Xương, cơ, khớp, vận động hàm dưới, chức năng, thần kinh – cơ|2–7|
+|**Quan niệm và đặc điểm khớp cắn**|Các quan niệm khớp cắn; khớp cắn răng sữa và răng vĩnh viễn|8, 9|
+|**Cắn khớp lâm sàng**|Bệnh lý khớp cắn, khám tiếp xúc cắn khớp|10, 11|
+|**Điều trị và mô phỏng**|Mài điều chỉnh, giá khớp, cung mặt|12, 13|
+# Các mốc lịch sử
+Lịch sử môn học đi theo một hướng rõ ràng: từ nhìn khớp cắn như **máy móc**, đến nhìn nó như một phần của **cơ thể sống**.
+## Đến năm 1930: khái niệm cơ học và hình thái
+|Năm|Tác giả|Đóng góp|
+|1756|P. Pfaff|Lấy dấu hai hàm bằng sáp|
+|1805|J.B. Gariot|Lên giá khớp mẫu hàm đầu tiên|
+|Thập niên 1850|**W.G. Bonwill**|**Tam giác Bonwill**: tam giác đều cạnh 10 cm nối hai lồi cầu với điểm răng cửa|
+|1890|**F.G. von Spee**|Mô tả **đường cong Spee**|
+|1901|**C. Christensen**|**Hiện tượng Christensen**: răng sau hở ra khi đưa hàm ra trước|
+|1907|**W.G. Bennett**|**Vận động Bennett**: hàm dưới dịch ngang khi sang bên|
+|1918|**G.S. Monson**|**Thuyết chỏm cầu**: mặt nhai nằm trên một mặt cầu bán kính khoảng 10 cm|
+|Thập niên 1920|**R.L. Hanau**|Giá khớp Hanau và **bộ năm Hanau**, năm yếu tố tạo khớp cắn thăng bằng|
+|1926|**B.B. McCollum**|Lập trường phái **hàm học** (gnathology), lý thuyết trục bản lề|
+|1929|**C.H. Schuyler**|Nêu nguyên tắc đầu tiên của mài chỉnh khớp cắn|
+## Từ 1930 đến 1980: lý luận và thực hành
+- Hai quan niệm lớn ra đời: khớp cắn **lý tưởng** (răng nanh hướng dẫn khi sang bên) và khớp cắn **tối ưu** (một nhóm răng cùng hướng dẫn).
+- Schuyler (1935) đề xuất **mài chỉnh có chọn lọc** từng sườn nghiêng, thay cho mài phỏng đoán.
+- **Posselt** (thập niên 1950) ghi lại **vận động biên**, tức giới hạn xa nhất mà hàm dưới đi được.
+## Từ 1980 đến nay: nhìn nhận lại
+Quan điểm được ủng hộ là **cắn khớp phù hợp với chức năng** và **tôn trọng đặc trưng cá thể**. Bác sĩ điều trị từng bệnh nhân, không điều trị theo hình vẽ.
+!tip Hai con số 10 cm hay bị lẫn. **Tam giác Bonwill** có **cạnh** 10 cm. **Chỏm cầu Monson** có **bán kính** khoảng 10 cm.
+!nn Bonwill: tam giác đều 10 cm. Monson: chỏm cầu. // Spee: đường cong nhìn từ bên. Christensen: hở răng sau khi ra trước. Bennett: dịch ngang khi sang bên. // Schuyler: mài chỉnh. Posselt: vận động biên. // Quan điểm hiện nay: tôn trọng chức năng và từng cá thể.
+?? Một người có răng chen chúc, khớp cắn hạng II, đã 50 tuổi, ăn nhai tốt, không đau. Có cần điều trị khớp cắn để phòng rối loạn thái dương hàm không?
+=> Không, nếu chỉ vì lý do đó. Người này không có triệu chứng, nghĩa là hệ thống nhai đã thích nghi. Khớp cắn khác khuôn mẫu không đồng nghĩa với bệnh. Chỉ điều trị khi có nhu cầu chức năng, thẩm mỹ hoặc cần làm phục hình.
+?? Vì sao không nên mài răng ngay khi người bệnh đang đau cơ hàm cấp và nói "cắn không khớp"?
+=> Vì quan hệ đi hai chiều. Cơ co thắt có thể kéo lệch hàm và tạo ra điểm chạm giả. Mài răng là việc không hoàn lại được. Cần giảm đau, đưa cơ về bình thường trước rồi mới đánh giá lại tiếp xúc răng.
+?? Cắn bút khi suy nghĩ là hoạt động chức năng, cận chức năng hay loạn chức năng?
+=> Cận chức năng. Hoạt động này lặp đi lặp lại và không phục vụ nhai, nuốt hay nói. Nếu nó gây đau cơ hoặc đau khớp thì lúc đó mới có loạn chức năng đi kèm.

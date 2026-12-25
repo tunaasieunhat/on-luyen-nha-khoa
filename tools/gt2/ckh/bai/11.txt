@@ -1,0 +1,101 @@
+> Dấu giấy cắn xuất hiện ở khắp mặt nhai của mọi người, kể cả người hoàn toàn khỏe. Người mới học thường thấy dấu là muốn mài. Bài này dạy bạn đọc dấu: dấu nào bình thường, dấu nào là cản trở, và khám theo thứ tự nào để không sót.
+# Đánh giá chung trước khi dùng giấy cắn
+Khám khớp cắn gồm hai phần: **đánh giá chung** về mặt và miệng, sau đó mới **khám tiếp xúc cắn khớp**.
+## Ngoài miệng
+|Nhìn gì|Ghi nhận|Ý nghĩa|
+|**Mặt nhìn thẳng**|Rộng, trung bình hay hẹp dài; cân xứng không|Mặt rộng, ngắn: cơ nhai mạnh, hay có diện mòn. Mặt hẹp dài: cơ nhai yếu hơn|
+|**Mặt nhìn nghiêng**|Lồi, thẳng, lõm|Gợi ý lần lượt hạng II, hạng I, hạng III|
+|**Môi, lưỡi, thở**|Môi có khép kín, có thở miệng, có đẩy lưỡi|Thở miệng: hàm trên hẹp, cắn chéo. Đẩy lưỡi: cắn hở|
+!fig2 c:f080 | Ba kiểu mặt nhìn thẳng. | 78 || c:f081 | Mặt nhìn nghiêng: lồi, thẳng, lõm. | 78
+## Trong miệng
+- **Răng**: mất răng, răng trồi, nghiêng, xoay, phục hồi cũ, diện mòn, nứt mẻ.
+- **Nha chu**: lung lay, răng di chuyển, lồi xương.
+## Tương quan hai hàm theo ba chiều
+|Chiều|Đo gì|Giá trị bình thường|
+|**Trước – sau**|Phân loại Angle; **độ cắn chìa** (overjet)|2–3 mm|
+|**Đứng**|**Độ cắn phủ** (overbite)|2–3 mm|
+|**Ngang**|Cắn chéo, cắn kéo|Không có|
+!fig c:f082 | Độ cắn phủ: bình thường, cắn sâu, cắn phủ ít, cắn đối đầu, cắn hở. | 100
+**Độ cắn chìa** đo theo chiều **ngang**, từ mặt ngoài răng cửa dưới tới bờ cắn răng cửa trên. **Độ cắn phủ** đo theo chiều **đứng**, là phần răng cửa trên che răng cửa dưới.
+## Hai đường cong
+|Đường cong|Nhìn từ|Bình thường|Khi bất thường|
+|**Spee**|**Bên**|Sâu 1–2 mm|Răng trồi, nghiêng làm đường cong gãy khúc: cản trở khi **ra trước**|
+|**Wilson**|**Trước**|Lõm nhẹ lên trên|Quá cong: cản trở **bên không làm việc**|
+!fig2 c:f083 | Đường cong Spee. | 78 || c:f084 | Đường cong Wilson. | 78
+!vd Ca ngắn: Người bệnh mất răng 36 đã bốn năm. Răng 37 nghiêng về phía gần, răng 26 trồi xuống. // Đường cong Spee bên trái gãy khúc. // Khi đưa hàm ra trước, răng 26 và 37 dễ chạm nhau. Phải tính tới điều này **trước** khi làm cầu răng.
+!nn Cắn chìa: ngang, 2–3 mm. Cắn phủ: đứng, 2–3 mm. // Spee nhìn từ bên, liên quan ra trước. Wilson nhìn từ trước, liên quan sang bên. // Mất răng lâu ngày làm hai đường cong mất đều đặn.
+# Dụng cụ và trình tự khám
+Dụng cụ gồm **giấy cắn** mỏng khoảng 40 µm và **kẹp Miller**. Nên dùng **hai màu**: một màu cho cắn khít, một màu cho vận động trượt.
+!fig c:f085 | Giấy cắn và kẹp Miller. | 80
+Khám theo đúng thứ tự:
+1) Lồng múi tối đa.
+2) Tiếp xúc lui sau.
+3) Vận động sang bên.
+4) Vận động ra trước.
+5) Các diện mòn.
+!tip Lau khô mặt nhai trước khi đặt giấy cắn. Răng ướt thì giấy không in màu và bạn sẽ kết luận nhầm là thiếu tiếp xúc.
+# Khám ở lồng múi tối đa
+1) **Nhìn đường đóng hàm.** Cho người bệnh đóng mở vài lần. Bình thường hàm luôn về cùng một vị trí.
+2) **Nghe.** Bập nhẹ hai hàm. Tiếng gọn và trong nghĩa là răng chạm cùng lúc. Tiếng đục, lặp nghĩa là có răng chạm trước.
+3) **Sờ rung răng (fremitus).** Đặt ngón tay lên mặt ngoài răng nghi ngờ khi người bệnh cắn.
+4) **Ghi dấu bằng giấy cắn** rồi đọc dấu.
+!fig2 c:f086 | Vạch đường tham chiếu dọc trên răng cửa. | 78 || c:f087 | Khám rung răng bằng ngón tay. | 78
+## Đọc dấu
+**Dấu bình thường** có dạng **điểm**, đậm nhạt **đều nhau**, nằm ở đỉnh múi chịu và ở trũng hoặc gờ bên răng đối diện. Răng trước có thể chạm nhẹ hơn.
+|Tên|Dấu trông thế nào|Nghĩa|Có cần xử trí?|
+|**Tiếp xúc quá mức**|**Đậm hơn** các răng khác|Răng này chạm trước hoặc chạm mạnh|**Có**, đây là cản trở|
+|**Tiếp xúc xấu**|Cả **mảng**, nhưng đậm nhạt đều với răng khác|Diện mòn, hậu quả của nghiến|Không phải cản trở. Tìm nguyên nhân|
+|**Thiếu tiếp xúc**|Không có dấu|Răng không ăn khớp|Đánh giá phục hồi, nguy cơ trồi răng|
+!fig2 c:f088 | Tiếp xúc đỉnh múi – trũng (A) và tiếp xúc ba điểm (B). | 78 || c:f089 | Dấu giấy cắn ở lồng múi tối đa trên bệnh nhân. | 78
+!warn Dấu đậm có hình **nhẫn**, giữa trắng, viền đậm, thường là điểm chạm mạnh thật sự. Còn vệt loang mờ thường do giấy quệt vào răng. Kích thước dấu to không đồng nghĩa với lực mạnh.
+!vd Ca ngắn: Sau khi trám răng 36, dấu ở răng 36 đậm và tạo thành vòng tròn, các răng bên trái khác gần như không có dấu. // Răng 36 đang giữ hở cả bên trái. Đây là **tiếp xúc quá mức**. // Mài phần trám ở điểm đó, kiểm lại, tới khi các răng khác có dấu trở lại và đều nhau.
+!nn Dấu tốt: dạng điểm, đều nhau, nằm ở đỉnh múi chịu và trũng. // Quá mức: đậm hơn, cần xử trí. Xấu: mảng đều, do mòn. // Lau khô răng trước khi ghi dấu.
+# Khám ở tiếp xúc lui sau
+**Tiếp xúc lui sau** là điểm chạm đầu tiên khi hàm khép lại từ tương quan trung tâm. Muốn tìm được, cơ phải thư giãn trước.
+## Thư giãn cơ
+Đặt **tấm chặn trước** (jig) giữa các răng cửa trong 5–10 phút. Răng sau không chạm nhau nên cơ quên đi đường đóng quen thuộc. Nếu cơ đang đau hoặc co thắt, cần giảm đau hoặc mang máng nhai trước, chưa khám được chính xác.
+## Hướng dẫn hàm về tương quan trung tâm
+|Phương pháp|Cách làm|
+|**Hai tay (Dawson)**|Người bệnh nằm, bác sĩ ngồi phía sau. Bốn ngón mỗi tay đỡ nửa sau bờ dưới xương hàm dưới, hai ngón cái đặt ở khe cằm|
+|**Một tay**|Bác sĩ ngồi trước. Ngón cái đặt ở cằm, các ngón khác dưới cằm, cổ tay giữ thẳng|
+!fig c:f091 | Phương pháp một tay: cẳng tay và cổ tay thẳng hàng, xoay ở khuỷu. | 95
+Cho hàm mở ra và khép lại chậm, biên độ nhỏ, răng không chạm. Khi thấy hàm xoay nhẹ nhàng thì khép từ từ tới lúc răng đầu tiên chạm.
+!warn Không đẩy mạnh hàm ra sau. Tương quan trung tâm là vị trí **trên và trước**, không phải vị trí bị ép ra sau.
+## Đọc dấu và đánh giá đoạn trượt
+Bình thường, tiếp xúc đầu tiên có ở **cả hai bên**. Nếu chỉ **một cặp răng** chạm thì đó là **tiếp xúc sớm**. Sau đó bảo người bệnh cắn chặt và quan sát đoạn trượt về lồng múi.
+|Chiều trượt|Chấp nhận được|Vì sao|
+|**Trước – sau, đứng**|Tới khoảng 2 mm|Khớp chịu được dịch chuyển ra trước|
+|**Ngang**|Không quá **0,5 mm**|Lệch ngang kéo căng dây chằng, khớp thích nghi kém|
+!fig c:f092 | Sai biệt theo chiều ngang giữa lồng múi tối đa và tiếp xúc lui sau. | 90
+Hướng trượt chỉ ra chỗ chạm:
+|Hàm trượt|Hai mặt chạm nhau|
+|**Thẳng ra trước**|Sườn **gần** răng **trên** và sườn **xa** răng **dưới**|
+|**Lệch về phía má**|Mặt trong của hai múi chịu: múi trong trên và múi ngoài dưới|
+|**Lệch về phía lưỡi**|Một múi chịu và một múi hướng dẫn|
+!nn Thư giãn cơ bằng jig 5–10 phút rồi mới tìm tương quan trung tâm. // Tiếp xúc sớm: chỉ một cặp răng chạm. // Trượt ra trước nhỏ thì chấp nhận, trượt ngang quá 0,5 mm là đáng lo.
+# Khám khi hàm trượt
+## Sang bên
+Cho người bệnh trượt từ lồng múi sang phải, về lại, rồi sang trái. Xem **răng nào hướng dẫn** ở bên làm việc và bên không làm việc có **rời nhau** không.
+|Bên|Bình thường|Cản trở khi|
+|**Làm việc**|Răng nanh hoặc nhóm răng phía trước hướng dẫn|Răng **sau** đậm hơn răng trước; răng hướng dẫn đau hoặc lung lay; cặp **múi trong** chạm nhau|
+|**Không làm việc**|Rời hoàn toàn|Chạm **đậm hơn** bên làm việc, hoặc làm bên làm việc hở ra|
+!fig2 c:f093 | Tiếp xúc bên làm việc. | 78 || c:f094 | Tiếp xúc bên không làm việc. | 78
+## Ra trước
+Bình thường hàm trượt **thẳng**, do **hai răng cửa giữa trên** dẫn liên tục, và răng sau **rời nhau ngay**. Có cản trở khi răng sau chạm làm răng trước hở, hoặc hàm bị lệch khỏi đường thẳng.
+!fig c:f095 | Vận động ra trước được hướng dẫn bởi răng cửa giữa. | 85
+!vd Ca ngắn: Sau khi gắn mão răng 17, người bệnh thấy cộm khi đưa hàm sang **trái**. // Sang trái thì bên phải là bên không làm việc. // Dấu nằm ở mặt trong múi trong của mão 17: **cản trở bên không làm việc**. Lúc cắn thẳng hoàn toàn êm nên dễ bị bỏ sót nếu chỉ kiểm ở lồng múi.
+!truyen Cắn thẳng êm chưa chắc là xong. Phải cho người bệnh trượt hàm sang hai bên và ra trước để tìm cản trở.
+# Khám diện mòn
+Cho người bệnh trượt hàm tới khi diện mòn răng trên và răng dưới **khớp khít vào nhau**. Vị trí hàm lúc đó cho biết hướng nghiến.
+|Diện mòn khớp ở|Gợi ý|
+|Lồng múi tối đa|Siết răng|
+|Hàm lệch sang bên|Nghiến sang bên|
+|Hàm ra trước|Nghiến ra trước|
+!fig c:f096 | Các diện mòn trên đường vận động. | 90
+!nn Sang bên: xem răng hướng dẫn và bên không làm việc có rời nhau không. // Ra trước: đi thẳng, hai răng cửa giữa dẫn, răng sau rời nhau. // Diện mòn khớp nhau cho biết hướng nghiến.
+?? Giấy cắn in dấu ở cả múi ngoài và múi trong răng 46, mỗi dấu một điểm nhỏ, đậm nhạt như răng 45 và 47. Có cần mài không?
+=> Không. Dấu dạng điểm, đậm nhạt đều với răng bên cạnh là bình thường. Chỉ xử trí khi dấu đậm hơn hẳn răng khác hoặc người bệnh có triệu chứng phù hợp.
+?? Vì sao phải khám tiếp xúc lui sau ở người chuẩn bị làm phục hình lớn, dù họ không có triệu chứng?
+=> Vì phục hình lớn thường xóa lồng múi cũ. Nếu không biết có tiếp xúc sớm hay đoạn trượt lệch, bác sĩ có thể đưa chính cản trở đó vào phục hình mới.
+?? Người bệnh trượt sang phải thì răng 13 dẫn, bên trái rời nhau hoàn toàn. Đây là kiểu hướng dẫn gì, có bình thường không?
+=> Đây là hướng dẫn răng nanh, bình thường. Bên phải là bên làm việc, răng nanh phải trên dẫn đường, bên trái là bên không làm việc và rời nhau đúng như mong muốn.

@@ -1,0 +1,67 @@
+> Mỗi lần nhai, cung răng dưới di động ép thức ăn vào cung răng trên đứng yên. Khối xương mặt phải nhận lực đó và tỏa ra khắp nền sọ. Hiểu cấu trúc xương giúp bạn giải thích hướng của răng, vị trí gây tê và vì sao người mất răng lâu năm khó làm hàm giả.
+# Sọ và khối xương mặt
+## Thành phần
+Sọ là **phần cố định** của hệ thống nhai. Sọ gồm sọ não (8 xương) và sọ mặt (13 xương, không kể xương hàm dưới).
+|Sọ não – 8 xương|Sọ mặt – 13 xương|
+|1 xương trán|2 xương **hàm trên**|
+|2 xương đỉnh|2 xương **gò má**|
+|1 xương chẩm|2 xương **khẩu cái**|
+|2 xương **thái dương**|2 xương mũi|
+|1 xương **bướm**|2 xương lệ|
+|1 xương sàng|2 xương xoăn mũi dưới và 1 xương lá mía|
+!fig2 c:f003 | Các xương sọ mặt nhìn thẳng. | 78 || c:f004 | Các xương sọ nhìn nghiêng. | 78
+Các xương sọ nối nhau bằng khớp bất động nên khối sọ rất vững. **Hai khớp thái dương hàm là hai khớp động duy nhất của sọ.**
+!tip Sọ mặt có 6 đôi và 1 xương lẻ (lá mía), cộng lại là 13. Xương hàm dưới không tính vào 13 xương này vì nó là phần di động riêng.
+## Vì sao xương mặt mỏng mà không gãy khi nhai?
+Xương mặt có nhiều xoang rỗng nên nhẹ. Để chịu lực, xương được dày lên ở những đường nhất định, gọi là **trụ xương**. Lực nhai đi theo trụ xương, yếu dần rồi tan ở nền sọ.
+|Nhóm răng|Đường dẫn lực|
+|Răng trước, răng cối nhỏ, **chân ngoài** răng cối lớn|Theo **thành ngoài** sọ mặt: trụ mũi – trán và trụ gò má|
+|**Chân trong** răng cối lớn trên|Theo **thành trong** và **vòm miệng cứng**|
+!fig c:f005 | Các trụ xương dẫn lực nhai từ răng hàm trên lên sọ. | 95
+!vd Ví dụ lâm sàng: Người bệnh gãy xương gò má thường đau khi nhai răng cối lớn trên cùng bên, dù răng không tổn thương. // Răng cối lớn trên truyền lực lên trụ gò má. Trụ bị gãy nên mỗi lần nhai là một lần lực đi qua đường gãy.
+!nn Sọ não 8 xương, sọ mặt 13 xương, không kể xương hàm dưới. // Hai khớp thái dương hàm là khớp động duy nhất của sọ. // Lực nhai đi theo trụ xương: chân ngoài theo thành ngoài, chân trong theo vòm miệng.
+# Xương hàm dưới
+Xương hàm dưới là **phần di động**, mang cung răng dưới. Xương khớp với sọ qua hai khớp thái dương hàm. Hai khớp này luôn vận động cùng lúc.
+## Hình thể
+|Phần|Các mốc cần nhớ|
+|**Thân (cành ngang)**|Mặt ngoài có **lỗ cằm** và đường chéo ngoài. Mặt trong có **đường chéo trong** (đường hàm móng) và gai cằm. Bờ trên là xương ổ răng|
+|**Cành lên**|Đầu trên có hai mỏm: **mỏm vẹt** ở trước, **lồi cầu** ở sau, giữa là khuyết sigma. Mặt trong có **lỗ ống răng dưới** và **gai Spix**|
+|**Góc hàm**|Nơi thân nối với cành lên. Mặt ngoài có cơ cắn bám, mặt trong có cơ chân bướm trong bám|
+!fig2 c:f006 | Xương hàm dưới nhìn nghiêng: thân, cành lên, mỏm vẹt, lồi cầu. | 78 || c:f007 | Đường chéo ngoài, đường chéo trong, lỗ cằm và xương ổ răng. | 78
+## Ống răng dưới và trục quay
+**Ống răng dưới** chạy từ lỗ ống răng dưới (mặt trong cành lên) đến lỗ cằm. Thần kinh và mạch máu răng dưới đi trong ống này.
+**Vì sao há miệng rộng mà thần kinh không bị kéo căng?** Đường nối hai lỗ ống răng dưới nằm gần **trục quay** của hàm dưới khi há ngậm thông thường. Vùng gần trục quay di chuyển ít nhất. Nhờ vậy bó mạch thần kinh không bị kéo hay xoắn quá mức.
+!vd Ứng dụng: Gây tê gai Spix là đưa thuốc tê tới gần lỗ ống răng dưới, trước khi thần kinh chui vào xương. // Người bệnh phải há lớn để bác sĩ thấy rõ các mốc: bờ trước cành lên, đường chéo trong và mặt nhai răng cối dưới.
+## Chỗ bám của cơ
+|Vị trí trên xương hàm dưới|Cơ bám|
+|**Mỏm vẹt**|Cơ **thái dương**|
+|**Mặt ngoài góc hàm** và cành lên|Cơ **cắn**|
+|**Mặt trong góc hàm**|Cơ **chân bướm trong**|
+|**Cổ lồi cầu**, mặt trước (hố chân bướm)|Cơ **chân bướm ngoài**|
+|Đường chéo trong|Cơ hàm móng|
+|Gai cằm|Cơ cằm lưỡi (gai trên), cơ cằm móng (gai dưới)|
+|Hố nhị thân, bờ dưới mặt trong vùng cằm|Bụng trước cơ nhị thân|
+!tip Hai cơ ôm góc hàm: cơ cắn ở **ngoài**, cơ chân bướm trong ở **trong**. Hai cơ tạo thành một vòng đai nâng góc hàm.
+## Dây chằng phụ
+|Dây chằng|Đi từ|Đến|Tác dụng|
+|**Bướm hàm**|Gai xương bướm|Gai Spix|Hầu như không giới hạn vận động|
+|**Trâm hàm**|Mỏm trâm|Góc hàm|Căng khi đưa hàm ra trước tối đa|
+!fig2 c:f008 | Dây chằng thái dương hàm và bao khớp nhìn từ ngoài. | 78 || c:f009 | Dây chằng bướm hàm và trâm hàm. | 78
+!nn Mỏm vẹt: cơ thái dương. Góc hàm: cơ cắn ở ngoài, chân bướm trong ở trong. Cổ lồi cầu: chân bướm ngoài. // Lỗ ống răng dưới gần trục quay nên thần kinh ít bị kéo. // Dây chằng trâm hàm giới hạn ra trước quá mức.
+# Xương ổ răng, cung răng và cung nền hàm
+**Xương ổ răng** là phần xương mang răng. Xương này hình thành cùng với răng và **tiêu đi khi mất răng**. **Cung nền hàm** là phần xương nền bên dưới, tồn tại lâu dài.
+Hai hàm khác nhau ở tương quan giữa hai cung này:
+|Đặc điểm|Hàm trên|Hàm dưới (vùng răng cối lớn)|
+|So sánh hai cung|Cung xương ổ **rộng hơn** cung nền|Cung xương ổ **hẹp hơn** cung nền|
+|Trục răng cối lớn|Thân răng nghiêng ra **ngoài**|Thân răng nghiêng vào **trong**|
+|Khi mất răng toàn bộ|Cung hàm **nhỏ lại**: tiêu xương **hướng tâm**|Cung hàm **rộng ra** tương đối: tiêu xương **ly tâm**|
+**Vì sao tiêu xương ở hai hàm đi hai hướng ngược nhau?** Xương ổ mất đi thì chỉ còn xương nền. Ở hàm trên, xương nền nằm phía trong nên cung hàm thu nhỏ. Ở hàm dưới, xương nền nằm phía ngoài nên cung hàm trông rộng ra.
+!vd Ca ngắn: Bà 74 tuổi mất hết răng hơn 15 năm, đến làm hàm giả toàn bộ. Cung hàm trên nhỏ hẳn so với hàm dưới. // Nếu đặt răng cối trên phủ ngoài răng dưới như bình thường, răng sẽ nằm xa sống hàm và hàm trên dễ bật. // Bác sĩ có thể phải đặt răng sau theo kiểu **cắn chéo**, tức răng dưới phủ ngoài răng trên.
+!truyen Mất răng thì xương ổ răng tiêu dần. Cung hàm trên thu nhỏ, cung hàm dưới rộng ra tương đối, nên hàm giả ngày càng khó khít.
+!nn Xương ổ răng có mặt nhờ răng, mất răng thì tiêu. // Hàm trên tiêu hướng tâm: nhỏ lại. Hàm dưới tiêu ly tâm: rộng ra. // Người mất răng lâu năm dễ có tương quan cắn chéo ở vùng răng sau.
+?? Vì sao xương ổ răng tiêu sau khi nhổ răng, còn xương nền thì ít tiêu hơn?
+=> Xương ổ răng được duy trì nhờ lực truyền qua dây chằng nha chu. Mất răng thì mất kích thích đó, xương ổ không còn được duy trì. Xương nền có cơ bám và chịu lực cơ nên được giữ lại lâu hơn.
+?? Một người bệnh bị chấn thương, gãy cổ lồi cầu phải. Cơ nào bám gần vị trí gãy nhất và có thể kéo lệch mảnh gãy?
+=> Cơ chân bướm ngoài, vì cơ này bám ở mặt trước cổ lồi cầu. Cơ thường kéo đầu lồi cầu ra trước và vào trong.
+?? Vì sao trục răng cối lớn dưới nghiêng vào trong lại có lợi?
+=> Vì răng cối trên nghiêng ra ngoài. Hai hướng nghiêng khớp với nhau nên lực nhai đi gần trục của cả hai răng. Hướng nghiêng này cũng tạo đủ chỗ cho lưỡi.

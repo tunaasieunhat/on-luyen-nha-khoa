@@ -1,0 +1,100 @@
+> Khớp cắn không đứng yên mà thay đổi suốt đời. Biết thay đổi nào là bình thường, ví dụ khe hở răng sữa hay chen chúc tạm thời ở tuổi lên 8, bạn sẽ không can thiệp thừa. Biết thay đổi nào là bất thường, bạn sẽ không bỏ sót.
+# Răng sữa mọc và ăn khớp
+Răng sữa đầu tiên mọc khoảng **6 tháng tuổi**, thường là răng cửa giữa dưới. Bộ răng sữa đủ 20 răng lúc **24–36 tháng** và khớp cắn hoàn chỉnh khoảng **3 tuổi**.
+**Thứ tự mọc:** cửa giữa → cửa bên → **cối sữa I** (12–13 tháng) → **nanh** (15–16 tháng) → cối sữa II. Lưu ý răng nanh sữa mọc **sau** răng cối sữa I.
+## Hàm lớn lên bằng cách nào?
+Để có chỗ cho răng, hai hàm lớn lên theo mọi hướng, rõ nhất là theo chiều ngang:
+- **Hàm dưới**: nhờ sụn ở đường giữa. Sụn này cốt hóa trong nửa cuối năm đầu nên hàm chỉ rộng ra trong thời gian ngắn.
+- **Hàm trên**: nhờ đường khớp giữa khẩu cái, kéo dài tới hết tuổi phát triển mặt.
+!fig c:f061 | Xương hàm dưới lớn lên từ sơ sinh đến trưởng thành. | 95
+## Lần đầu tiên hai hàm ăn khớp
+Khoảng 15–16 tháng, răng **cối sữa I** trên và dưới chạm nhau. Múi gần trong của răng trên trượt vào trũng của răng dưới. Người ta gọi đây là **cơ chế nón – phễu**: múi răng là nón, trũng răng đối diện là phễu dẫn múi vào đúng chỗ.
+!fig v:nonpheu | Cơ chế nón – phễu: sườn nghiêng dẫn múi răng trên vào trũng răng dưới. | 145
+**Vì sao mốc này quan trọng?** Lần lồng múi đầu tiên này thiết lập **chiều cao khớp cắn** đầu tiên. Từ đó hai hàm lớn lên theo sự ăn khớp của răng.
+!nn Mọc từ 6 tháng, đủ lúc 24–36 tháng, khớp cắn hoàn chỉnh khoảng 3 tuổi. // Răng nanh sữa mọc sau cối sữa I. // Lồng múi đầu tiên ở răng cối sữa I, 15–16 tháng, theo cơ chế nón – phễu.
+# Khớp cắn lý tưởng ở bộ răng sữa
+Bốn đặc điểm:
+1) Có **khe hở giữa các răng cửa**.
+2) Có **khe hở linh trưởng**: ở phía **gần** răng nanh **trên** và phía **xa** răng nanh **dưới**.
+3) Răng cửa đứng gần thẳng.
+4) Mặt xa răng cối sữa II trên và dưới nằm **trên cùng một mặt phẳng**.
+!fig c:f063 | Khe hở linh trưởng ở bộ răng sữa. | 100
+**Vì sao răng sữa thưa lại tốt?** Răng cửa vĩnh viễn to hơn răng cửa sữa nhiều. Khe hở là chỗ dành sẵn. Trẻ có răng sữa khít, không khe hở thì dễ bị chen chúc khi thay răng.
+!vd Tình huống tư vấn: Mẹ đưa bé 4 tuổi đến vì "răng thưa, xấu quá", muốn đóng khe hở. // Đây là dấu hiệu bình thường và có lợi. // Giải thích cho mẹ, hướng dẫn vệ sinh và hẹn theo dõi khi bé thay răng. Không can thiệp.
+## Mặt phẳng tận cùng
+**Mặt phẳng tận cùng** là tương quan giữa mặt xa của răng cối sữa II trên và dưới. Nó dự báo tương quan răng cối lớn thứ nhất sau này, vì răng cối lớn thứ nhất mọc tựa vào mặt xa đó.
+!fig2 c:f064 | Ba kiểu mặt phẳng tận cùng. | 78 || c:f066 | Mặt phẳng tận cùng và tương quan răng cối lớn thứ nhất sau này. | 78
+|Kiểu|Răng dưới so với răng trên|Diễn tiến thường gặp|
+|**Phẳng**|Ngang nhau|Ban đầu đối đỉnh. Khoảng 56% thành hạng I, 44% thành hạng II. Cần **theo dõi**|
+|**Bậc xuống gần**|Răng dưới nằm về phía **gần**|Thường thành **hạng I**. Bậc quá lớn dễ thành hạng III|
+|**Bậc xuống xa**|Răng dưới nằm về phía **xa**|Thành **hạng II**|
+**Phân loại Angle** dựa vào múi gần ngoài răng cối lớn thứ nhất trên so với rãnh ngoài răng cối lớn thứ nhất dưới. **Hạng I**: múi trùng rãnh. **Hạng II**: răng dưới lùi về phía xa. **Hạng III**: răng dưới nhô về phía gần.
+## Bộ răng sữa cũng thay đổi
+|Thay đổi|Ý nghĩa|
+|Mòn mặt nhai, bờ cắn nhanh|Bình thường ở răng sữa|
+|Mặt phẳng tận cùng chuyển dần sang bậc gần|Do hàm dưới tăng trưởng ra trước nhanh hơn|
+|**Mút tay kéo dài**|Cắn chìa, cắn hở phía trước|
+|**Thở miệng**, thường do VA to|Lưỡi hạ thấp, hẹp cung răng trên, cắn chéo răng sau|
+|Nghiến răng|Hay gặp ở trẻ nhỏ, phần lớn tự giảm|
+!fig c:f065 | Kiểu nhai ở người lớn và trẻ em: trẻ nhai ngang hơn. | 85
+!nn Khe hở răng cửa sữa và khe hở linh trưởng là dấu hiệu tốt. // Khe linh trưởng: gần răng nanh trên, xa răng nanh dưới. // Bậc xa thành hạng II, bậc gần thường thành hạng I, phẳng thì theo dõi.
+# Từ răng sữa sang răng vĩnh viễn
+**Bộ răng hỗn hợp** kéo dài từ khoảng **6 đến 12 tuổi**, khi trong miệng có cả răng sữa và răng vĩnh viễn.
+- **Răng thay thế** mọc vào chỗ răng sữa: răng cửa, nanh, cối nhỏ.
+- **Răng kế tiếp** mọc phía sau, không thay răng nào: các răng cối lớn.
+|Hàm|Thứ tự mọc thường gặp|
+|**Trên**|Cối lớn 1, cửa giữa, cửa bên, **cối nhỏ 1, cối nhỏ 2, nanh**, cối lớn 2|
+|**Dưới**|Cối lớn 1, cửa giữa, cửa bên, **nanh, cối nhỏ 1, cối nhỏ 2**, cối lớn 2|
+!tip Khác nhau ở răng nanh: răng nanh **trên** mọc **sau** răng cối nhỏ, răng nanh **dưới** mọc **trước**. Vì mọc muộn nên răng nanh trên dễ thiếu chỗ và mọc lệch.
+## Giai đoạn 1: răng cối lớn thứ nhất và răng cửa (5,5–8 tuổi)
+Răng cối lớn thứ nhất mọc khoảng 6 tuổi và cần thêm khoảng một năm rưỡi mới ăn khớp hoàn toàn.
+**Răng cửa vĩnh viễn to hơn, vậy lấy chỗ ở đâu?**
+- Khe hở có sẵn giữa các răng cửa sữa.
+- Cung xương ổ rộng thêm theo chiều ngang.
+- Răng cửa vĩnh viễn mọc nghiêng ra phía môi hơn.
+Hai hiện tượng **bình thường** hay làm phụ huynh lo:
+|Hiện tượng|Tuổi|Diễn tiến|
+|**Giai đoạn "vịt con xấu xí"**: răng cửa trên xòe ra, có khe hở giữa|Khoảng 7–11|Khe thường tự đóng khi răng nanh trên mọc|
+|**Chen chúc nhẹ** răng cửa dưới|8–9|Thường giảm dần|
+!fig c:f067 | Giai đoạn "vịt con xấu xí": khe hở giữa hai răng cửa giữa trên. | 90
+!vd Ca ngắn: Bé 9 tuổi, hai răng cửa giữa trên hở 2 mm, thân răng xòe ra ngoài. Mẹ hỏi cắt thắng môi hay niềng liền. // Răng nanh trên chưa mọc, đang ép vào chân răng cửa bên nên thân răng xòe ra. // Theo dõi tới khi răng nanh mọc. Chụp phim nếu nghi có răng dư kẽ giữa hoặc khe hở lớn bất thường.
+## Giai đoạn 2: răng nanh, răng cối nhỏ, răng cối lớn thứ hai (10–13 tuổi)
+**Khoảng leeway** là phần chỗ dư ra khi răng sữa được thay. Tổng chiều gần – xa của răng nanh sữa, cối sữa I và cối sữa II **lớn hơn** tổng của răng nanh, cối nhỏ 1 và cối nhỏ 2 vĩnh viễn.
+!fig c:f068 | Khoảng leeway: chênh lệch kích thước răng sữa và răng thay thế. | 95
+|Hàm|Khoảng leeway mỗi bên|
+|**Trên**|Khoảng 0,9 mm|
+|**Dưới**|Khoảng 1,8 mm (nghiên cứu ở người Việt: 2,2 ± 0,9 mm)|
+Hàm dưới dư nhiều hơn nên răng cối lớn thứ nhất **dưới** di gần nhiều hơn. Hàm dưới cũng lớn ra trước nhiều hơn hàm trên. Nhờ hai điều này, nhiều trẻ chuyển từ tương quan đối đỉnh sang **hạng I**.
+!warn **Mất sớm răng cối sữa II dưới** làm răng cối lớn thứ nhất trượt về phía gần và chiếm mất chỗ. Răng cối nhỏ thứ hai sẽ thiếu chỗ mọc. Cần cân nhắc **khí cụ giữ khoảng**.
+!fig c:f069 | Mất sớm răng cối sữa II dưới: răng cối lớn thứ nhất di gần, cung răng ngắn lại. | 95
+!vd Ca ngắn: Bé 7 tuổi nhổ răng 75 vì sâu lớn. Sáu tháng sau, răng 36 nghiêng về phía gần, khoảng trống chỉ còn 5 mm. // Răng 35 cần khoảng 7 mm để mọc. Chỗ đã mất vì không giữ khoảng. // Răng cối sữa II nên được giữ tới tuổi thay. Nếu phải nhổ sớm thì đánh giá giữ khoảng ngay.
+## Giai đoạn 3: răng cối lớn thứ ba (18–25 tuổi)
+Răng khôn mọc là bước cuối. Nhiều người thiếu răng này hoặc răng bị mọc kẹt.
+!truyen Khe hở răng cửa trên ở tuổi 7–11 phần lớn tự đóng khi răng nanh mọc. Cần theo dõi đúng thời điểm trước khi quyết định can thiệp.
+!nn Răng nanh trên mọc sau răng cối nhỏ, răng nanh dưới mọc trước. // Vịt con xấu xí và chen chúc nhẹ răng cửa dưới: theo dõi. // Khoảng leeway dưới lớn hơn trên. // Mất sớm răng cối sữa II dưới: nghĩ tới giữ khoảng.
+# Bộ răng vĩnh viễn ăn khớp như thế nào?
+|Chiều|Đặc điểm|
+|**Ngoài – trong**|Răng trên phủ ngoài răng dưới|
+|**Gần – xa**|Mỗi răng chạm **hai răng** đối diện, **trừ răng cửa giữa dưới và răng cối lớn thứ ba trên**|
+|**Trên – dưới**|Múi ngoài răng dưới vào trũng giữa răng trên. Múi trong răng trên vào trũng giữa răng dưới|
+!fig2 c:f070 | Mỗi răng tiếp xúc với hai răng đối diện. | 78 || c:f071 | Các điểm tiếp xúc của múi chịu ở lồng múi tối đa. | 78
+**Hai múi chịu vững nhất**, mỗi múi nằm trong trũng giữa với ba điểm tiếp xúc:
+- **Múi gần trong** răng cối lớn **trên** → trũng giữa răng cối lớn dưới.
+- **Múi xa ngoài** răng cối lớn **dưới** → trũng giữa răng cối lớn trên.
+Các múi chịu còn lại thường tựa vào **gờ bên** hai răng liền kề, với hai điểm tiếp xúc.
+!nn Một răng chạm hai răng đối diện, trừ cửa giữa dưới và cối lớn 3 trên. // Múi gần trong cối lớn trên và múi xa ngoài cối lớn dưới nằm ở trũng giữa.
+# Thay đổi ở người trưởng thành
+|Thay đổi|Giải thích|
+|**Chen chúc răng cửa dưới** (17–25 tuổi trở đi)|Quan niệm hiện nay nghiêng về việc hàm dưới còn tăng trưởng và xoay, làm răng cửa dưới dời vào phía lưỡi. Răng khôn **không phải yếu tố quyết định**|
+|**Mòn và trồi mặt nhai**|Răng mòn tới đâu thì trồi lên bù tới đó, nên **kích thước dọc** thường được giữ|
+|**Di gần sinh lý**|Răng dời dần về phía gần để bù mòn mặt bên, giữ các răng luôn chạm nhau|
+|**Đổi trục răng**|Đường cong Spee phẳng dần|
+!fig c:f072 | Hàm dưới xoay trong tăng trưởng, răng cửa dưới tái định vị về phía lưỡi. | 85
+!vd Câu hỏi hay gặp: "Nhổ răng khôn để răng cửa dưới khỏi chen chúc được không bác sĩ?" // Người không có răng khôn vẫn có thể chen chúc răng cửa dưới. // Không nên nhổ răng khôn chỉ vì lý do này. Người đã chỉnh nha cần mang hàm duy trì.
+!nn Răng cửa dưới chen chúc dần theo tuổi, răng khôn không phải thủ phạm chính. // Răng mòn và trồi bù nhau nên kích thước dọc được giữ. // Răng luôn di gần nhẹ suốt đời.
+?? Bé 5 tuổi có mặt phẳng tận cùng kiểu bậc xuống xa. Có thể nói trước điều gì và nên làm gì?
+=> Răng cối lớn thứ nhất vĩnh viễn nhiều khả năng mọc vào tương quan hạng II. Cần hỏi thói quen mút tay, thở miệng, đánh giá tương quan xương và theo dõi hoặc chuyển chuyên khoa chỉnh hình răng mặt để chọn thời điểm can thiệp.
+?? Vì sao khoảng leeway của hàm dưới lớn hơn hàm trên lại có lợi?
+=> Vì răng cối lớn thứ nhất dưới có thể di gần nhiều hơn răng trên. Nhờ vậy tương quan đối đỉnh ban đầu chuyển thành hạng I.
+?? Người bệnh 45 tuổi mất răng 46 đã 5 năm, chưa phục hồi. Răng 47 và răng 16 có thể thay đổi thế nào?
+=> Răng 47 nghiêng về phía gần vào khoảng mất răng. Răng 16 mất răng đối diện nên trồi xuống. Khi làm phục hình phải đánh giá cả hai thay đổi này, vì chúng có thể tạo cản trở cắn khớp.

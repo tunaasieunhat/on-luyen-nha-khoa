@@ -1,0 +1,83 @@
+> Mài răng là việc **không hoàn lại được**. Men đã mất thì không mọc lại. Vì vậy trước khi cầm tay khoan, bạn phải trả lời được bốn câu: có nên mài không, mài ở đâu, mài răng nào trước và phải giữ lại điểm nào.
+# Điều chỉnh khớp cắn và mài điều chỉnh
+**Điều chỉnh khớp cắn** là mọi cách làm thay đổi tiếp xúc răng để hệ thống nhai hoạt động tốt hơn (Okeson). Mài chỉ là một trong các cách đó.
+|Nhóm|Phương pháp|Dùng khi|
+|**Lấy bớt**|**Mài điều chỉnh**, nhổ răng|Sai lệch nhỏ, còn trong lớp men|
+|**Thêm vào**|Đắp composite, mão|Thiếu tiếp xúc, mất hướng dẫn|
+|**Di chuyển**|Chỉnh hình răng mặt, phẫu thuật|Hai cung răng lệch nhiều|
+Nguyên tắc chọn: dùng cách **thay đổi răng ít nhất** mà vẫn đạt mục tiêu.
+**Mài điều chỉnh khớp cắn** là lấy đi **có chọn lọc** một lượng nhỏ mô răng để tiếp xúc trở nên hài hòa.
+# Khi nào mài, khi nào không?
+|Có thể mài khi|Chưa được mài khi|
+|Có **cản trở rõ** đi kèm dấu hiệu tổn thương|Người bệnh **đang đau khớp hoặc đau cơ** hàm|
+|Phục hồi mới bị cao|**Nghiệm pháp tải khớp** gây đau|
+|Chấn thương khớp cắn|Chưa xác định được vị trí hàm ổn định|
+|Chuẩn bị phục hồi lớn, hỗ trợ nha chu, chỉnh hình|Chỉ để phòng ngừa cho người khỏe, hoặc để chữa nghiến răng|
+**Nghiệm pháp tải khớp** (load test) là đặt lực nhẹ tăng dần lên khớp khi hàm ở tương quan trung tâm. Khớp khỏe chịu được lực này mà không đau.
+**Vì sao phải ổn định khớp trước rồi mới mài?** Khi cơ co thắt hoặc khớp viêm, hàm dưới không nằm đúng vị trí. Điểm chạm bạn thấy lúc đó là **điểm chạm tạm thời**. Mài theo nó thì khi khớp hồi phục, răng lại sai chỗ. Trường hợp này cần **máng nhai** trước, mài sau nếu còn chỉ định.
+!vd Ca ngắn: Nữ 35 tuổi đau trước tai phải ba tuần, cắn thấy răng 27 cộm. Cô muốn "mài cho hết cộm". // Khớp đang viêm nên lồi cầu phải bị đẩy lệch, răng sau bên trái chạm sớm là hậu quả. // Xử trí: giảm đau, ăn mềm, máng nhai. Hai tuần sau hết đau, răng 27 cũng hết cộm mà không cần mài.
+!nn Chỉ mài khi có cản trở rõ và khớp, cơ đang ổn định. // Đang đau khớp, tải khớp đau: không mài, làm máng nhai trước. // Không mài để phòng ngừa hoặc để chữa nghiến.
+# Chuẩn bị
+- **Giải thích và xin đồng ý.** Dùng lời dễ hiểu: "chỗ này vướng, em mài rất ít trong lớp men". Nói rõ mài là không hoàn lại.
+- **Ca khó thì lên giá khớp** và mài thử trên mẫu thạch cao trước.
+- **Dụng cụ**: giấy cắn hai màu, kẹp Miller, mũi khoan kim cương **hạt mịn**, luôn có nước.
+- **Sau khi mài**: đánh bóng và bôi fluor.
+- Ca nhiều điểm thì chia nhiều buổi, cách nhau 7–10 ngày để mô kịp thích ứng.
+!fig c:f097 | Tay khoan, mũi khoan mịn, giấy cắn và kẹp Miller. | 90
+# Bốn nguyên tắc
+1) **Giữ các điểm chịu** ở lồng múi tối đa.
+2) Mài **múi hướng dẫn trước**, múi chịu sau.
+3) Làm **sâu trũng** đối diện trước khi hạ múi chịu.
+4) Nếu phải mài múi chịu, mài răng **trên** trước, răng **dưới** sau.
+**Vì sao múi chịu được bảo vệ kỹ như vậy?** Múi chịu giữ **kích thước dọc**. Hạ đỉnh múi chịu thì răng đó mất tiếp xúc, răng đối diện có thể trồi lên và cản trở mới xuất hiện. Vì vậy ta **thu hẹp sườn nghiêng**, không **hạ thấp đỉnh múi**.
+!fig c:f100 | Thu hẹp sườn nghiêng múi chịu, giữ nguyên đỉnh múi. | 95
+!nn Không hoàn lại: phải có đồng ý, ca khó thử trên mẫu. // Giữ điểm chịu, thu hẹp sườn, không hạ đỉnh múi. // Múi hướng dẫn trước, múi chịu sau. Trũng trước, đỉnh sau.
+# Mài sơ khởi
+Trước khi mài theo tiếp xúc, sửa các bất thường dễ thấy:
+|Việc|Lý do|
+|Mài **răng trồi**|Trả lại đường cong Spee và Wilson|
+|Mài **múi chui** (múi nhọn chen vào kẽ răng đối diện)|Hết nhồi nhét thức ăn|
+|Chỉnh **gờ bên** hai răng kề cho ngang nhau|Hết nhồi nhét, tạo chỗ đặt múi chịu|
+|Chỉnh răng nghiêng, xoay|Chuẩn bị phục hình|
+|Mài **cạnh sắc**|Tránh làm đau lưỡi, má|
+|Chỉnh nhẹ bờ cắn răng trước|Thẩm mỹ|
+|Thu hẹp mặt nhai mòn rộng|Giảm lực, giảm cắn má|
+# Trình tự mài theo tiếp xúc
+|Bước|Vị trí|Mục tiêu|
+|1|**Tiếp xúc lui sau**|Hết tiếp xúc sớm, hàm trượt thẳng về lồng múi|
+|2|**Lồng múi tối đa**|Dấu dạng điểm, đều, cùng lúc hai bên|
+|3|**Sang bên**: bên không làm việc trước, bên làm việc sau|Trượt trơn, răng trước hướng dẫn|
+|4|**Ra trước**: răng sau trước, răng trước sau|Trượt thẳng, răng sau rời nhau|
+## Bước 1. Ở tiếp xúc lui sau
+|Hàm trượt|Mài ở đâu|
+|**Thẳng ra trước**|Quy tắc **MUDL**: sườn **gần** răng **trên**, sườn **xa** răng **dưới**|
+|**Lệch về phía má**|Mặt trong múi trong trên, mặt trong múi ngoài dưới|
+|**Lệch về phía lưỡi**|Sườn ngoài của múi chịu đang chạm, có thể thêm sườn trong của múi hướng dẫn|
+!fig c:f099 | Tiếp xúc sớm ở tiếp xúc lui sau làm hàm trượt về lồng múi tối đa. | 95
+!tip **MUDL** là viết tắt của Mesial Upper – Distal Lower, nghĩa là gần – trên, xa – dưới.
+Dừng khi có tiếp xúc ở **cả hai bên**, mỗi bên ít nhất một cặp răng sau, đậm nhạt đều nhau.
+## Bước 2. Ở lồng múi tối đa
+- Dấu đậm trên **sườn nghiêng**: mài sườn cho tới khi chỉ còn điểm ở đỉnh múi và đáy trũng. Lực sẽ đi theo trục răng.
+- Dấu đậm ở **đỉnh múi chịu dưới và trũng trên**: xem khi trượt sang bên. Nếu múi đó không gây cản trở khi trượt thì **làm sâu trũng**. Chỉ khi múi gây cản trở ở cả bên làm việc và bên không làm việc mới hạ múi.
+- Răng trước chỉ nên chạm **nhẹ hơn** răng sau.
+## Bước 3. Khi sang bên
+|Đặc điểm|Cản trở bên không làm việc|Cản trở bên làm việc|
+|Thứ tự|Mài **trước**|Mài **sau**|
+|Chỗ chạm|Mặt trong của **hai múi chịu**|Mặt trong múi ngoài trên với mặt ngoài múi ngoài dưới; hoặc cặp múi trong|
+|Mài ở đâu|Sườn trong múi chịu răng **trên**, giữ điểm chịu|Quy tắc **BULL**: múi **ngoài** răng **trên**, múi **trong** răng **dưới**|
+!fig2 c:f101 | Cản trở bên không làm việc. | 78 || c:f102 | Dấu cản trở bên làm việc trên mặt nhai. | 78
+!tip **BULL** là Buccal Upper – Lingual Lower, nghĩa là ngoài – trên, trong – dưới. Đây chính là hai **múi hướng dẫn**, nên mài theo BULL thì điểm chịu vẫn còn.
+!warn Người lớn tuổi có răng nanh mòn, chuyển sang chức năng nhóm là sự thích nghi bình thường. Không mài răng sau chỉ để "trả về" hướng dẫn răng nanh.
+## Bước 4. Khi ra trước
+- **Răng sau**: xóa điểm chạm làm răng trước hở, giữ điểm chịu.
+- **Răng trước**: mài **mặt trong răng cửa trên**. **Không mài bờ cắn răng cửa dưới**, vì đó là điểm chịu.
+- Thiếu hướng dẫn thì **đắp thêm** composite ở mặt trong răng trên, không mài các răng khác cho thấp bằng.
+!vd Ca ngắn: Mão răng 46 mới gắn. Lồng múi êm. Sang trái, dấu đỏ in ở mặt trong múi ngoài mão 46. // Bên phải là bên không làm việc. Dấu nằm trên **sườn trong múi chịu**. // Mài nhẹ sườn đó, giữ điểm màu xanh ở đỉnh múi (dấu ở lồng múi). Kiểm lại bằng hai màu giấy tới khi chỉ còn dấu xanh.
+!truyen Giấy cắn hai màu cho biết điểm nào phải giữ và điểm nào được mài. Giữ dấu ở lồng múi, mài dấu cản trở khi trượt.
+!nn Thứ tự: lui sau, lồng múi, sang bên, ra trước. // Trượt thẳng ra trước: MUDL. Cản trở bên làm việc: BULL. // Bên không làm việc mài trước bên làm việc. // Ra trước: mài mặt trong răng cửa trên, không mài bờ cắn răng cửa dưới.
+?? Sau khi trám răng 26, dấu quá mức nằm ngay trên miếng trám. Bốn nguyên tắc ở trên có còn áp dụng không?
+=> Có, nhưng đơn giản hơn: chỉ mài phần trám, không mài răng đối diện đang khỏe. Mục tiêu là đưa khớp cắn về đúng như trước khi trám.
+?? Vì sao BULL không dùng cho cản trở bên không làm việc?
+=> Vì ở bên không làm việc, hai múi chạm nhau là hai múi chịu: múi trong trên và múi ngoài dưới. BULL chỉ nói về múi hướng dẫn. Ở đây phải mài sườn trong múi chịu và cố giữ điểm chịu ở đỉnh múi.
+?? Một phòng khám quảng cáo "mài chỉnh khớp cắn phòng rối loạn thái dương hàm". Nhận xét thế nào?
+=> Không có cơ sở. Mài răng là thủ thuật không hoàn lại, và chưa có bằng chứng cho thấy mài răng ở người khỏe phòng được rối loạn thái dương hàm. Phòng ngừa nên dựa vào thay đổi thói quen và kiểm soát yếu tố nguy cơ.
