@@ -1,0 +1,77 @@
+> Khi ghi "sâu mặt xa răng 26, lan vào trũng giữa", người đọc phải hình dung được đúng chỗ. Bài này là từ điển của cả môn: hướng, mặt, chỗ lồi, chỗ lõm. Học chắc bài này thì các bài sau đọc rất nhanh.
+# Định hướng
+**Đường giữa** là đường tưởng tượng chia đôi cơ thể, đi qua giữa hai răng cửa giữa.
+|Hướng|Răng trước|Răng sau|
+|**Gần**|Về phía đường giữa|Về phía **trước**|
+|**Xa**|Xa đường giữa|Về phía **sau**|
+|**Ngoài**|Phía **môi**|Phía **má**|
+|**Trong**|Phía **lưỡi**; hàm trên còn gọi là phía **khẩu cái**|Tương tự|
+Theo chiều đứng có phía **nhai** (hoặc phía **cắn** ở răng trước), phía **nướu** (cổ) và phía **chóp**.
+!fig g:1-6 | Tên răng và các thuật ngữ định hướng trên cung răng. | 95
+!tip Đi dọc cung răng về phía đường giữa là **gần**, đi ngược lại là **xa**. Ở vùng răng cửa, "gần" là hướng ngang. Ở vùng răng cối, "gần" là hướng ra trước.
+## Năm mặt của thân răng
+|Mặt|Ghi chú|
+|**Ngoài**|Mặt môi hoặc mặt má|
+|**Trong**|Mặt lưỡi hoặc mặt khẩu cái|
+|**Gần**, **xa**|Gọi chung là **mặt bên**, nơi hai răng chạm nhau|
+|**Nhai**|Ở răng trước là **rìa cắn**|
+**Cạnh** là chỗ hai mặt gặp nhau, ví dụ cạnh gần ngoài. **Góc** là chỗ ba mặt gặp nhau, ví dụ góc gần nhai ngoài.
+!fig g:1-7 | Các cạnh và góc của thân răng: a. răng cửa; b. răng cối lớn. | 110
+!nn Gần là về phía đường giữa. Ở răng sau, gần là phía trước. // Hàm trên: trong là khẩu cái. // Thân răng có năm mặt.
+# Các chi tiết lồi
+|Chi tiết|Là gì|Ở đâu|
+|**Múi**|Phần nhô lớn ở mặt nhai|Nanh 1, cối nhỏ 2–3, cối lớn 3–5 múi|
+|**Núm (củ)**|Phần nhô nhỏ hơn múi, không cố định|**Núm Carabelli** ở răng cối lớn 1 trên|
+|**Cingulum**|Chỗ lồi ở phần ba cổ mặt trong|Răng cửa, răng nanh|
+|**Thùy**|Đơn vị hình thành thân răng lúc phát triển|Răng trước có 4 thùy: 3 ngoài, 1 trong|
+|**Nụ**|Ba chỗ nhô ở rìa cắn răng cửa mới mọc|Mòn dần, người lớn thường không còn|
+!fig2 g:1-13 | Các thùy của răng cửa và răng cối. | 78 || g:1-8 | Múi và chi tiết lồi: a. răng 46; b. răng 16; c. răng cửa trên. | 78
+## Các gờ
+**Gờ** là nếp men nổi thành đường. Đây là phần hay nhầm nhất, nên học theo vị trí:
+|Gờ|Chạy từ đâu tới đâu|Vì sao quan trọng|
+|**Gờ bên**|Viền phía gần và phía xa mặt nhai (hoặc mặt trong răng trước)|Giữ thức ăn không rơi vào kẽ. Mất gờ bên thì răng yếu đi rõ|
+|**Gờ múi**|Từ đỉnh múi đi về phía gần và phía xa|Tạo bờ ngoài và bờ trong của mặt nhai|
+|**Gờ tam giác**|Từ đỉnh múi đi **vào** giữa mặt nhai|Mỗi múi có một gờ|
+|**Gờ ngang**|Gờ tam giác múi ngoài nối thẳng với gờ tam giác múi trong|Rõ ở răng cối nhỏ 1 dưới|
+|**Gờ chéo**|Gờ tam giác múi **xa ngoài** nối với múi **gần trong**|**Chỉ có ở răng cối lớn trên**|
+|**Gờ cổ**|Chạy ngang ở phần ba cổ mặt ngoài|Rõ ở răng cối sữa|
+!fig2 g:1-12#0,.08,1,1 | Các gờ, khe và rãnh ở răng cối nhỏ và răng cối lớn. | 78 || g:1-10#0,0,1,.43 | Các gờ, cingulum và hõm lưỡi ở mặt trong răng cửa trên. | 78
+!vd Ứng dụng: Răng 26 sâu hố giữa và sâu hố xa, giữa hai lỗ sâu còn **gờ chéo** nguyên vẹn. // Gờ chéo là một dầm men – ngà chịu lực của mặt nhai. // Nên làm **hai xoang riêng** và giữ gờ chéo, không nối lại nếu gờ còn chắc.
+!nn Gờ tam giác đi vào giữa mặt nhai, gờ múi đi dọc theo bờ. // Gờ chéo: xa ngoài nối gần trong, chỉ ở răng cối lớn trên. // Răng trước có 4 thùy, cingulum là thùy trong.
+# Các chi tiết lõm
+|Chi tiết|Là gì|Ví dụ|
+|**Trũng (hõm)**|Chỗ lõm **rộng**|Trũng giữa, trũng tam giác, hõm lưỡi|
+|**Hố**|Chỗ lõm **nhỏ và sâu**, nơi các rãnh gặp nhau|Hố giữa, hố gần, hố xa, hố lưỡi|
+|**Khe**|Khoảng lõm giữa hai sườn nghiêng|Giữa hai múi|
+|**Rãnh chính**|Đường ở đáy khe, **chia ranh giới** các múi|Rãnh giữa, rãnh ngoài|
+|**Rãnh phụ**|Đường nông, **không** chia múi|Làm mặt nhai phức tạp hơn|
+!fig v:nhai16 | Mặt nhai răng cối lớn 1 trên phải (răng 16): múi, gờ, hố và rãnh. | 130
+Quan hệ giữa ba chi tiết: đáy **trũng** có **hố**, và các **rãnh** chạy về hố.
+**Vì sao hố rãnh dễ sâu?** Rãnh hẹp hơn đầu lông bàn chải nên mảng bám nằm lại. Men ở đáy rãnh lại mỏng. Đây là lý do **trám bít hố rãnh** cho răng cối mới mọc.
+!vd Ứng dụng: Sinh viên trám răng 36 và làm mặt nhai phẳng lì cho nhanh. // Mất múi và rãnh thì thức ăn không có đường thoát, răng phải nghiền bằng lực lớn hơn. // Khi trám, cần tạo lại sườn nghiêng của múi và rãnh chính.
+!truyen Mỗi chi tiết trên mặt nhai đều có việc: múi để nghiền, rãnh để thức ăn thoát, gờ bên để giữ thức ăn khỏi rơi vào kẽ răng.
+!nn Trũng rộng, hố nhỏ và sâu, rãnh là đường. // Rãnh chính chia múi, rãnh phụ thì không. // Hố rãnh sâu dễ sâu răng: trám bít sớm.
+# Chân răng
+|Thuật ngữ|Nghĩa|
+|**Thân chung chân răng**|Phần chân từ cổ răng tới chỗ chia chân|
+|**Chẽ hai**, **chẽ ba**|Chỗ chia thành hai hoặc ba chân|
+|**Vùng chẽ**|Vùng nha chu nằm giữa các chân răng|
+|**Chóp chân răng**|Đầu tận cùng, có lỗ chóp cho mạch máu và thần kinh|
+!fig g:1-14 | Răng 16 nhìn phía ngoài: thân chung chân răng, chẽ ba, các chân răng. | 90
+!tip Thân chung càng **ngắn** thì chẽ càng gần nướu. Bệnh nha chu nhẹ cũng dễ lan tới vùng chẽ.
+# Chia ba để định vị
+Mỗi mặt răng được chia thành **ba phần bằng nhau**, theo chiều đứng và theo chiều ngang.
+!fig g:1-15 | Các phần ba của thân răng và chân răng. | 95
+|Chiều|Ba phần|
+|Đứng, thân răng|Phần ba **nhai** (cắn), **giữa**, **cổ**|
+|Đứng, chân răng|Phần ba **cổ**, **giữa**, **chóp**|
+|Gần – xa|Phần ba gần, giữa, xa|
+|Ngoài – trong|Phần ba ngoài, giữa, trong|
+!vd Cách ghi: "Gãy ngang chân răng 11 ở phần ba giữa" cho biết ngay vị trí và tiên lượng. // Gãy ở phần ba chóp thường tốt hơn, gãy ở phần ba cổ thường xấu hơn vì phần thân răng dễ lung lay và thông với miệng.
+!nn Chia ba theo từng chiều để ghi vị trí chính xác. // Thân chung ngắn thì vùng chẽ dễ bị tổn thương.
+?? Răng 36 có một lỗ sâu ở "mặt gần". Lỗ sâu đó hướng về răng 35 hay răng 37?
+=> Hướng về răng 35. Ở răng sau, phía gần là phía trước, về phía đường giữa theo cung răng.
+?? Vì sao gờ chéo chỉ có ở răng cối lớn trên mà không có ở răng cối lớn dưới?
+=> Vì ở răng cối lớn trên, múi gần trong và múi xa ngoài nằm chéo nhau và gờ tam giác của chúng gặp nhau. Ở răng cối lớn dưới, các múi ngoài và trong nằm đối diện nhau và cách nhau bởi rãnh giữa rõ.
+?? Bé 7 tuổi có rìa cắn răng 11, 21 như răng cưa. Mẹ sợ răng bị mẻ. Giải thích thế nào?
+=> Đó là ba nụ, tương ứng ba thùy ngoài của răng cửa mới mọc. Nụ mòn dần khi răng cửa trên và dưới chạm nhau. Nếu tới tuổi trưởng thành nụ vẫn còn, cần xem có cắn hở phía trước không.

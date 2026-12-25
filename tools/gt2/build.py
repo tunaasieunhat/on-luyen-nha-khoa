@@ -33,11 +33,13 @@ def chinh(n): a = [float(x) for x in os.environ['CH'].split(',')] if os.environ.
 def il(s): return re.sub(r'\*(\w[^*]*)\*', r'<i>\1</i>', re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', E(s.strip())))
 SO = [0, 0]; DUNG = set()
 def hinh(a, c, w=125):
-    kho, ten = a.split(':'); f = next((x for x in (f'{KHO[kho]}/{ten}.{e}' for e in ('webp', 'png', 'jpg')) if os.path.exists(x)), None)
+    a, _, cat = a.partition('#'); kho, ten = a.split(':'); f = next((x for x in (f'{KHO[kho]}/{ten}.{e}' for e in ('webp', 'png', 'jpg')) if os.path.exists(x)), None)
     if not f: raise SystemExit(f'thiếu hình {a} (bài {SO[0]})')
-    p = f'{OUT}/fig/{kho}-{ten}.jpg'; DUNG.add(a)
+    p = f'{OUT}/fig/{kho}-{ten}{"-" + re.sub("[^0-9]", "", cat) if cat else ""}.jpg'; DUNG.add(a)
     if not os.path.exists(p) or os.path.getmtime(p) < os.path.getmtime(f):
-        im = Image.open(f); im = Image.alpha_composite(Image.new('RGBA', im.size, 'white'), im.convert('RGBA')).convert('RGB'); im.thumbnail((1500, 1500) if kho == 'v' else (1200, 1200)); im.save(p, quality=86)
+        im = Image.open(f)
+        if cat: q = [float(x) for x in cat.split(',')]; im = im.crop((int(q[0] * im.width), int(q[1] * im.height), int(q[2] * im.width), int(q[3] * im.height)))   # "khóa#trái,trên,phải,dưới" (tỷ lệ 0–1)
+        im = Image.alpha_composite(Image.new('RGBA', im.size, 'white'), im.convert('RGBA')).convert('RGB'); im.thumbnail((1500, 1500) if kho == 'v' else (1200, 1200)); im.save(p, quality=86)
     SO[1] += 1; return f'<figure><img src="file://{p}" style="max-width:{w}mm{';max-height:none' if kho == 'v' else ''}"><figcaption>Hình {SO[0]}.{SO[1]}. {il(c)}</figcaption></figure>'
 def lay(sach, n, r, con=''):
     a, b = (r.split('-') + [r])[:2]; o = []; k = 0; doi = getattr(M, 'DB', {}).get(sach, {})
@@ -114,7 +116,7 @@ def toc(start):
     for n, t, src in LESSONS:
         if n in PHAN: rows += f'<tr class="pt"><td colspan="4">{E(PHAN[n])}</td></tr>'
         rows += f'<tr><td class="n">{"Bài " + str(n) if n else "Mở đầu"}</td><td>{E(t)}</td><td class="s">{E(src)}</td><td class="pg">{s}</td></tr>'; s += npg[n]
-    return page(f'<div class="tocp"><h2>Mục lục</h2><p class="sj">{E(M.PHU)}</p><table><tr><th>Bài</th><th>Tên bài</th><th>Nguồn tài liệu biên soạn</th><th>Trang</th></tr>{rows}</table><p class="note">{M.GHI}</p></div>', 'Mục lục'), s
+    return page((f'<style>.tocp table{{font-size:10.5pt;margin:6px 0}}.tocp td,.tocp th{{padding:1.5px 6px}}.tocp td.s{{font-size:9.5pt}}.tocp .sj{{margin:0 0 6px}}</style>' if len(LESSONS) > 16 else '') + f'<div class="tocp"><h2>Mục lục</h2><p class="sj">{E(M.PHU)}</p><table><tr><th>Bài</th><th>Tên bài</th><th>Nguồn tài liệu biên soạn</th><th>Trang</th></tr>{rows}</table><p class="note">{M.GHI}</p></div>', 'Mục lục'), s
 ntoc = 1
 for _ in range(3):
     h, end = toc(2 + ntoc); open(f'{OUT}/toc.html', 'w', encoding='utf8').write(h); run([{'html': f'{OUT}/toc.html', 'pdf': f'{OUT}/toc.pdf', 'footer': ''}], 'jt'); k = len(PdfReader(f'{OUT}/toc.pdf').pages)

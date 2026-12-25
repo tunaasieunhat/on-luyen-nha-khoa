@@ -1,0 +1,61 @@
+> Vì sao người chỉ thay răng một lần, còn cá sấu thay cả đời? Vì sao có người mọc thêm múi, có người thiếu răng khôn? Câu trả lời nằm trong lịch sử rất dài của bộ răng. Bài này cho bạn từ khóa để đọc bốn bài tiếp theo.
+# Vì sao phải so sánh với động vật?
+Câu "răng nằm trong ổ xương nhờ dây chằng nha chu" đúng với người, nhưng **không đúng** với cá hay thằn lằn. Đặt răng người cạnh răng động vật giúp hiểu:
+- Vì sao răng người có hình dạng như bây giờ.
+- Vì sao có **biến thể**: răng dư, múi phụ, thiếu răng khôn.
+- Vì sao có những hiện tượng như **dính khớp** hay **răng mọc suốt đời**.
+Răng chỉ có ở **động vật có xương sống**. Chim ngày nay không còn răng.
+|Nhóm|Bộ răng|
+|**Cá**|Răng gần giống nhau, thay nhiều lần|
+|**Lưỡng cư, bò sát**|Răng hình nón, thay nhiều lần|
+|**Chim**|Không có răng, dùng mỏ và mề|
+|**Thú**, có người|Răng chia nhóm, thường hai loạt, có chân trong ổ xương|
+# Ba cặp từ cần thuộc
+|Hỏi về|Từ|Nghĩa|Ví dụ|
+|**Hình dạng**|**Homodont**|Các răng giống nhau|Cá sấu, cá heo|
+||**Heterodont**|Răng chia thành nhóm khác nhau|Người, chó|
+|**Số loạt**|**Monophyodont**|Một loạt|Một số thú gặm nhấm, cá voi có răng|
+||**Diphyodont**|Hai loạt|Người, chó, mèo|
+||**Polyphyodont**|Nhiều loạt|Cá, ếch, cá sấu|
+Người là **heterodont** và **diphyodont**.
+!tip Gốc từ giúp nhớ nhanh: *homo* là giống, *hetero* là khác, *mono* là một, *di* là hai, *poly* là nhiều, *odont* là răng.
+**Răng thay thế** mọc vào chỗ một răng sữa: răng cửa, nanh, cối nhỏ. **Răng kế tiếp** mọc phía sau và không thay răng nào: các răng cối lớn.
+!nn Hình dạng: homo, hetero. Số loạt: mono, di, poly. // Người: heterodont, diphyodont. // Răng cối lớn là răng kế tiếp, cùng loạt với răng sữa.
+# Công thức răng
+Công thức ghi số răng mỗi nhóm ở **một bên**, trên / dưới. Cộng lại rồi nhân đôi ra tổng số.
+|Loài|Cửa (I)|Nanh (C)|Tiền hàm (P)|Hàm (M)|Tổng|
+|Thú nguyên mẫu, ví dụ lợn|3/3|1/1|4/4|3/3|**44**|
+|Khỉ châu Mỹ (đa số)|2/2|1/1|3/3|3/3|36|
+|**Người**, khỉ châu Phi và châu Á|2/2|1/1|**2/2**|3/3|**32**|
+|Người, răng sữa|2/2|1/1|0|2/2 (m)|20|
+**Tiền hàm** ở động vật chính là **răng cối nhỏ** ở người. Thú nguyên mẫu có 4, người chỉ còn 2. Nhiều tác giả cho rằng hai răng còn lại ứng với P3 và P4.
+!vd Liên hệ lâm sàng: Răng dư vùng răng cối nhỏ dưới gặp không hiếm. // Một cách giải thích là sự xuất hiện lại của răng tiền hàm đã mất trong tiến hóa. Cách giải thích khác là lá răng hoạt động quá mức. // Với bác sĩ, điều quan trọng là đếm đủ mầm răng trên phim trước khi chỉnh nha.
+# Từ răng một múi đến răng nhiều múi
+Osborn (1888) đưa ra **thuyết ba củ**:
+!fig2 g:5-2 | Các giai đoạn tiến hóa của răng cối theo Osborn. | 78 || g:5-2b | Tên các múi răng cối lớn 1 theo Osborn. | 78
+|Giai đoạn|Hình dạng|
+|1. **Một múi**|Hình nón, như răng bò sát|
+|2. **Ba múi thẳng hàng**|Thêm một múi trước, một múi sau|
+|3. **Ba múi xếp tam giác**|Răng trên và dưới lồng nhau như lưỡi kéo. Đây là kiểu gốc của răng hàm thú|
+|4. **Thêm phần gót**|Răng trên thêm múi thứ tư. Răng dưới thêm phần nghiền phía xa|
+**Dấu vết còn lại ở người:** răng cối lớn trên vẫn có **tam giác múi** (trigon) và phần gót là **múi xa trong**. Múi xa trong đến sau nên cũng là múi dễ mất nhất ở răng 7 và răng 8.
+## Tên múi trong tài liệu nước ngoài
+|Răng cối lớn 1|Múi gần ngoài|Múi xa ngoài|Múi gần trong|Múi xa trong|Múi xa|
+|**Trên**|Paracone|Metacone|Protocone|Hypocone|–|
+|**Dưới**|Protoconid|Hypoconid|Metaconid|Entoconid|Hypoconulid|
+Đuôi **-id** luôn chỉ răng **dưới**.
+!warn Osborn cho rằng múi gốc của răng trên là protocone. Nghiên cứu về sau cho thấy **paracone** mới là múi có trước. Tên gọi cũ vẫn được dùng vì đã quen.
+## Chi tiết phụ có thể gặp ở người
+|Chi tiết|Ở đâu|
+|**Núm Carabelli**|Mặt trong múi gần trong, răng cối lớn 1 trên|
+|**Protostylid**|Mặt ngoài múi gần ngoài, răng cối lớn dưới|
+|**C6**|Giữa múi xa và múi xa trong|
+|**C7**|Giữa hai múi trong|
+!truyen Múi xa trong của răng cối lớn trên xuất hiện sau cùng trong tiến hóa nên cũng dễ biến mất trước, nhất là ở răng 7 và răng 8.
+!nn Một múi, ba múi thẳng, ba múi tam giác, thêm gót. // Đuôi -id: răng dưới. // Múi xa trong răng trên đến sau, dễ mất.
+?? Vì sao nói răng cối lớn vĩnh viễn "cùng loạt với răng sữa" về nguồn gốc?
+=> Răng cối lớn phát triển từ phần kéo dài ra sau của lá răng, giống như răng sữa, không phát triển từ răng nào đi trước. Răng cửa, nanh, cối nhỏ thì phát triển từ phần lá răng phía trong của răng sữa.
+?? Trong bài báo ghi "hypocone reduced in M2". Dịch và cho biết hình dạng mặt nhai?
+=> Múi xa trong của răng cối lớn 2 trên nhỏ đi. Mặt nhai chuyển từ hình thoi sang dạng gần tam giác hoặc hình tim.
+?? Cá heo thuộc lớp thú nhưng các răng giống hệt nhau. Có mâu thuẫn không?
+=> Không. Tổ tiên cá heo có răng chia nhóm. Khi chuyển sang bắt và nuốt cá, răng trở lại dạng nón giống nhau. Đây là tiến hóa thứ phát theo thức ăn.

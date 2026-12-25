@@ -1,0 +1,110 @@
+> Đọc mười lần không bằng gọt một lần. Khi tay bạn làm ra được đúng góc xa tròn hơn góc gần, bạn sẽ không bao giờ quên chi tiết đó nữa. Bài này hướng dẫn vẽ và gọt răng từ khối thạch cao.
+# Học để làm gì?
+|Mục tiêu|Cụ thể|
+|**Kiến thức**|Nhận ra và mô tả được từng răng|
+|**Kỹ năng**|Vẽ và gọt răng đúng kích thước, đúng hình, đúng tỷ lệ|
+|**Thái độ**|Chính xác, kiên nhẫn, làm theo trình tự|
+Thứ tự nên theo: **vẽ trước, gọt sau**. Vẽ giúp mắt nhìn ra hình khối trước khi tay làm.
+Các răng hay được giao: 11, 13, 14, 16, 41, 43, 44, 46.
+# Quy ước kích thước
+Kích thước dùng trong thực hành là số đo răng thật đã **làm tròn**, nhân lên 2–4 lần khi vẽ và gọt.
+|Số đo|Đo từ đâu tới đâu|
+|**Cao toàn bộ**|Rìa cắn hoặc đỉnh múi tới chóp chân răng|
+|**Cao thân răng**|Rìa cắn hoặc đỉnh múi tới chỗ thấp nhất của đường cổ răng mặt ngoài|
+|**Gần – xa thân**|Giữa hai điểm lồi tối đa gần và xa|
+|**Ngoài – trong thân**|Giữa hai điểm lồi tối đa ngoài và trong|
+|**Cổ răng**|Chỗ rộng nhất tại đường cổ răng|
+!warn Số đo thực hành trong bài này (theo sách Giải phẫu răng) **lớn hơn một chút** so với bảng của Wheeler ở Bài 7–11. Làm bài thực hành thì dùng bảng dưới đây.
+## Răng vĩnh viễn hàm trên (mm)
+|Răng|Cao toàn bộ|Cao thân|Gần – xa thân|Ngoài – trong thân|Gần – xa cổ|Ngoài – trong cổ|
+|Cửa giữa|25,5|11,3|9,0|7,8|6,5|7,0|
+|Cửa bên|22,5|10,1|7,0|6,7|5,0|6,3|
+|Nanh|**29,0**|11,4|8,4|8,8|6,0|8,0|
+|Cối nhỏ 1|22,5|9,3|7,5|9,7|5,3|8,7|
+|Cối nhỏ 2|22,2|8,8|7,2|9,5|5,3|8,8|
+|Cối lớn 1|21,5|8,0|11,3|**11,8**|8,0|11,0|
+|Cối lớn 2|20,5|7,8|10,0|11,5|7,5|10,5|
+|Cối lớn 3|18,5|7,5|9,8|11,2|7,5|10,4|
+## Răng vĩnh viễn hàm dưới (mm)
+|Răng|Cao toàn bộ|Cao thân|Gần – xa thân|Ngoài – trong thân|Gần – xa cổ|Ngoài – trong cổ|
+|Cửa giữa|22,0|10,0|**6,0**|6,3|3,8|5,7|
+|Cửa bên|24,0|10,6|6,5|6,7|4,0|6,3|
+|Nanh|29,0|11,5|7,3|8,3|5,5|8,0|
+|Cối nhỏ 1|24,0|9,5|7,8|8,5|5,0|7,3|
+|Cối nhỏ 2|24,0|9,0|7,8|9,0|5,2|7,7|
+|Cối lớn 1|22,0|8,2|**11,9**|10,8|9,2|9,5|
+|Cối lớn 2|21,0|8,0|11,0|10,3|9,2|9,0|
+|Cối lớn 3|19,0|7,5|10,7|10,0|8,7|9,0|
+## Răng sữa (mm)
+|Răng|Cao toàn bộ|Cao thân|Gần – xa thân|Ngoài – trong thân|Gần – xa cổ|Ngoài – trong cổ|
+|Cửa giữa trên|18|6,3|6,7|5,0|4,9|4,1|
+|Cửa bên trên|17|5,9|5,4|4,8|4,0|4,3|
+|Nanh trên|18|6,5|6,7|6,0|4,6|5,2|
+|Cối 1 trên|15|6,0|7,6|8,8|5,6|7,6|
+|Cối 2 trên|17,5|6,4|8,9|9,9|6,2|8,5|
+|Cửa giữa dưới|14|5,8|4,3|3,9|2,9|3,3|
+|Cửa bên dưới|16|6,5|4,9|4,4|3,4|4,2|
+|Nanh dưới|18|7,0|6,2|5,3|4,6|4,5|
+|Cối 1 dưới|16|6,0|7,7|7,2|6,5|6,4|
+|Cối 2 dưới|18|6,0|9,5|8,7|7,1|6,4|
+!nn Nanh dài nhất, 29 mm. // Răng 16 rộng ngoài – trong hơn. Răng 46 rộng gần – xa hơn. // Vẽ trước, gọt sau.
+# Vẽ răng
+Có ba kiểu vẽ:
+|Kiểu|Yêu cầu|
+|**Vẽ nét**|Đường viền đúng kích thước, đủ **năm phía**|
+|**Vẽ tô bóng**|Đậm nhạt để thấy lồi lõm|
+|**Vẽ nhanh**|Nhanh, cân đối, đúng độ nghiêng; không cần số đo tuyệt đối|
+!fig2 g:6-1 | Vẽ nét răng 11: khung chữ nhật chia phần. | 60 || g:6-4 | Vẽ nét răng 46 nhìn từ phía trong. | 70
+## Sáu bước vẽ nét
+1) Kẻ **khung chữ nhật** theo cao toàn bộ và chiều rộng.
+2) Kẻ đường ngang chia **thân và chân**. Đánh dấu bề rộng cổ răng.
+3) Chấm **điểm lồi tối đa** ở hai bên. Răng 11: phía gần ở phần ba cắn, phía xa ở chỗ nối phần ba cắn và giữa.
+4) Vẽ đường viền thân, rìa cắn, đường cổ răng.
+5) Vẽ chân, chóp hơi nghiêng xa.
+6) Vẽ chi tiết: gờ, rãnh, hố. Xóa khung.
+!fig2 g:6-6#0,0,1,.4 | Vẽ nhanh cung răng dưới nhìn từ phía ngoài. | 78 || g:6-7 | Vẽ nhanh cung răng dưới nhìn từ phía nhai. | 78
+!vd Lỗi hay gặp: Vẽ răng 11 đối xứng hai bên, giống cái xẻng. // Thiếu bước 3: không đặt hai điểm lồi khác mức. // Chỉ cần đặt đúng hai điểm lồi, góc xa tự nhiên sẽ tròn hơn.
+# Gọt răng bằng thạch cao
+Đây là phương pháp **gọt bớt**: đi từ khối lớn, bỏ dần phần thừa.
+## Chuẩn bị khối
+- **Khuôn** rộng hơn răng (đã phóng to) khoảng 5 mm mỗi chiều.
+- **Trộn thạch cao**: cho nước vào chén trước, rắc bột từ từ, trộn 30–60 giây, rung cho hết bọt, đổ khuôn. Từ lúc trộn tới lúc đổ xong không quá 2 phút.
+- **Gọt khối vuông**: chọn một mặt phẳng làm chuẩn, các mặt khác vuông góc với mặt đó.
+!tip Gọt khi thạch cao **đã đông nhưng còn ẩm**. Khô hẳn thì cứng, khó gọt. Đang ướt thì dễ vỡ cạnh.
+## Trình tự gọt răng 11
+!fig g:6-8b | Các bước gọt răng cửa giữa trên phải (11). | 140
+|Bước|Việc|
+|**1**|Gọt khối chữ nhật đúng kích thước. Ghi N, T, G, X lên các mặt|
+|**2**|Vẽ đường viền **mặt ngoài** lên khối. Đánh dấu X ở hai điểm lồi tối đa|
+|**3**|Gọt mặt **gần** và mặt **xa** theo đường viền. **Không gọt chỗ có dấu X**|
+|**4**|Vẽ đường viền **mặt gần**|
+|**5**|Gọt mặt **ngoài** và mặt **trong**. Được **khối răng vuông**|
+|**6**|**Làm tròn** các cạnh, kiểm tra từ phía cắn|
+|**7**|Tạo đường cổ răng, cong đúng mức ở hai mặt bên|
+|**8**|Chi tiết: cingulum, gờ bên, hõm lưỡi, rãnh mặt ngoài|
+|**9**|Đo lại, làm nhẵn|
+!warn Gọt thạch cao cũng như mài răng: **bỏ đi rồi không lấy lại được**. Điểm lồi tối đa là chỗ cuối cùng được chạm tới, vì mất nó là mất kích thước.
+## Răng 14 và răng 46
+Răng sau theo cùng trình tự, thêm bước tạo **mặt nhai** sau khi có khối răng vuông:
+1) Vẽ đường viền mặt nhai.
+2) Chấm vị trí **đỉnh múi**.
+3) Vẽ gờ bên và rãnh giữa.
+4) Gọt sườn múi từ đỉnh xuống rãnh.
+!fig2 g:6-11#0,.44,1,1 | Các bước gọt răng cối nhỏ 1 trên phải (14). | 82 || g:6-20b | Các bước gọt răng cối lớn 1 dưới phải (46). | 82
+|Răng|Chi tiết phải có để được điểm|
+|**11**|Góc gần vuông, góc xa tròn; tiếp điểm xa gần cổ hơn; cingulum hơi lệch xa; đường cổ mặt gần cong nhất|
+|**14**|Đỉnh múi ngoài lệch **xa**; lõm gần; rãnh gờ bên gần; múi ngoài cao hơn múi trong; hai chân|
+|**46**|**Năm múi**; hai rãnh ngoài, một rãnh trong; thân nghiêng trong; hai chân nghiêng xa|
+!fig2 v:nhai16 | Mặt nhai răng 16. | 78 || v:nhai36 | Mặt nhai răng 36. | 78
+|Mặt nhai|Chi tiết phải có|
+|**16**|Hình thoi, bốn múi, **gờ chéo**, rãnh xa trong|
+|**36**|Năm múi, rãnh chữ Y, hẹp dần về phía xa|
+|**45**|Một múi ngoài, thường hai múi trong, rãnh chữ Y; múi gần trong lớn hơn|
+!truyen Gọt răng phải theo trình tự và giữ dấu ở điểm lồi tối đa. Gọt quá tay thì không đắp lại được, giống như mài răng thật.
+!nn Khối chữ nhật, khối răng vuông, làm tròn, chi tiết. // Giữ vùng lồi tối đa đến cuối. // Răng sau: đặt đỉnh múi trước, gọt sườn sau.
+?? Bạn gọt xong răng 14 nhưng người chấm nói "đây là răng 15". Sai ở những chi tiết nào?
+=> Có thể thiếu lõm gần, đỉnh múi ngoài đặt giữa hoặc lệch gần, rãnh giữa ngắn, hai múi bằng nhau. Răng 14 phải có đỉnh múi ngoài lệch xa, lõm gần, rãnh giữa dài và múi ngoài cao hơn.
+?? Vì sao phải gọt mặt gần và mặt xa trước rồi mới gọt mặt ngoài và mặt trong?
+=> Đường viền mặt ngoài cho biết chiều cao, bề rộng và vị trí tiếp điểm, là khung chính của răng. Gọt hai mặt bên trước giữ được mặt ngoài phẳng để vẽ đường viền chính xác. Nếu gọt mặt ngoài cong trước thì không còn mặt phẳng để vẽ.
+?? Răng gọt xong ngắn hơn yêu cầu 2 mm ở chiều gần xa. Nguyên nhân thường gặp nhất?
+=> Gọt chạm vào vùng lồi tối đa đã đánh dấu. Lần sau đánh dấu rõ, gọt từ phía cổ và phía rìa cắn hướng về dấu, kiểm tra bằng thước kẹp sau mỗi mặt.

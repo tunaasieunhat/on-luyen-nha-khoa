@@ -1,0 +1,65 @@
+> Răng cối lớn là nơi nghiền thức ăn chính và giữ chiều cao tầng dưới mặt. Răng 6 là chiếc bạn sẽ gặp hằng ngày: trám, chữa tủy, bọc mão, nhổ. Bài này giúp bạn thuộc mặt nhai của nó.
+# Đặc điểm chung nhóm răng cối lớn
+Có **12 răng**, mọc phía sau răng cối sữa và **không thay** răng sữa nào.
+- Mặt nhai **lớn nhất**, từ **3 đến 5 múi**.
+- Có **ít nhất hai múi ngoài**. Chỉ nhóm này có đặc điểm đó.
+- Có 2 hoặc 3 chân lớn.
+- Từ răng 6 tới răng 8, kích thước nhỏ dần và hình dạng thay đổi nhiều dần.
+# Trên hay dưới?
+|Tiêu chí|Cối lớn **trên**|Cối lớn **dưới**|
+|Số chân|**3**: hai ngoài, một trong|**2**: gần, xa|
+|Chiều lớn hơn của thân|**Ngoài – trong**|**Gần – xa**|
+|Mặt nhai|Có **gờ chéo**|Không có gờ chéo|
+|Múi trong|Hai múi **không** bằng nhau|Hai múi **gần bằng** nhau|
+!nn Trên: 3 chân, gờ chéo, rộng ngoài – trong. // Dưới: 2 chân, rộng gần – xa, hai múi trong bằng nhau.
+# Răng cối lớn 1 trên (16, 26)
+!fig v:nhai16 | Mặt nhai răng 16: múi, hố, rãnh và gờ chéo. | 135
+|Kích thước (mm)|16, 26|17, 27|18, 28|
+|Cao thân răng|7,5|7,0|6,5|
+|Dài chân ngoài / chân trong|12 / 13|11 / 12|11|
+|Gần – xa thân răng|10,0|9,0|8,5|
+|Ngoài – trong thân răng|**11,0**|11,0|10,0|
+|Tuổi mọc|6|12–13|17–21|
+## Mặt nhai
+- Hình **thoi**, hai góc nhọn là **gần ngoài** và **xa trong**.
+- Thứ tự kích thước múi: **gần trong > gần ngoài > xa ngoài > xa trong**.
+- **Gờ chéo** nối múi gần trong với múi xa ngoài, chia mặt nhai thành **trũng giữa** (lớn) và **trũng xa** (nhỏ).
+- Ba múi gần trong, gần ngoài, xa ngoài hợp thành **tam giác múi** (trigon), là phần cổ xưa nhất. Múi xa trong xuất hiện sau nên nhỏ và dễ mất ở răng 7, 8.
+!fig2 g:3-129 | Tam giác múi (trigon) và phần gót (talon) ở răng cối lớn 1 trên. MB: gần ngoài, DB: xa ngoài, ML: gần trong, DL: xa trong. | 78 || g:3-136 | Núm Carabelli ở các mức độ khác nhau. | 78
+**Núm Carabelli** nằm ở mặt trong múi gần trong. Có khi là một rãnh nhỏ, có khi lớn như một múi.
+!warn Rãnh quanh núm Carabelli dễ sâu. Khi khám răng 16, 26 của trẻ, nhớ dùng gương nhìn **mặt trong**.
+## Các mặt khác
+|Nhìn từ|Điểm cần nhớ|
+|**Ngoài**|Hai múi, một rãnh ngoài. Chân gần ngoài cong về phía xa. Thấy chân trong ở giữa|
+|**Trong**|Múi gần trong lớn nhất, chân trong to, dang vào khẩu cái|
+|**Gần**|Thân rộng. Điểm lồi mặt ngoài ở phần ba cổ, mặt trong ở phần ba giữa|
+!fig2 g:1-14 | Răng 16 nhìn phía ngoài. | 78 || g:3-132 | Hốc tủy răng cối lớn 1 trên: a. cắt ngoài trong; b. cắt gần xa; c. cắt ngang cổ răng. | 78
+## Hốc tủy
+|Chân|Số ống tủy|
+|**Gần ngoài**|Thường **2** ống. Ống thứ hai gọi là **MB2**, gặp ở khoảng 50–90% răng tùy nghiên cứu|
+|**Xa ngoài**|1|
+|**Trong**|1, rộng nhất|
+!vd Ca ngắn: Răng 26 đã chữa tủy ba ống, tám tháng sau đau khi cắn, có tổn thương quanh chóp chân gần ngoài. // Tổn thương nằm đúng ở chân hay có hai ống: nghĩ tới **bỏ sót MB2**. // Tìm lỗ ống trên đường nối ống gần ngoài với ống trong, lệch về phía gần, dùng kính phóng đại và đầu siêu âm.
+!vd Ca ngắn: Nhổ răng 16, chân trong gãy ở 1/3 chóp. Sinh viên dùng nạy đẩy mạnh lên trên. // Chóp răng cối lớn trên nằm sát **sàn xoang hàm**, có khi chỉ cách một lớp niêm mạc. // Đẩy theo hướng chóp dễ đưa chân răng vào xoang hoặc gây thông xoang. Phải xem phim và lấy chân theo hướng ra ngoài.
+!nn Hình thoi, bốn múi, múi gần trong lớn nhất. // Gờ chéo: gần trong – xa ngoài. // Tìm MB2. Coi chừng xoang hàm.
+# Răng cối lớn 2 trên (17, 27)
+!fig2 g:3-130 | Răng 27, phía nhai: 62. hố giữa; 73. gờ chéo; 22. múi xa trong. | 78 || g:3-133 | Hốc tủy răng cối lớn 2 trên. | 78
+|Tiêu chí|**Răng 16**|**Răng 17**|
+|Múi xa trong|Rõ|**Nhỏ hoặc không có**|
+|Núm Carabelli|Thường có dấu vết|Hiếm|
+|Mặt nhai|Hình thoi|Thoi dẹt, hoặc **hình tim** khi mất múi xa trong|
+|Ba chân|**Dang** rộng|**Chụm** lại, nghiêng xa, có thể dính|
+# Răng cối lớn 3 trên (18, 28)
+!fig v:np6-22 | Răng cối lớn 3 trên phải (18) nhìn từ năm phía. | 142
+- **Thay đổi nhiều nhất** bộ răng. Hay thiếu, hay ngầm.
+- Thường ba múi, mặt nhai nhiều rãnh phụ.
+- Chân ngắn, hay **dính** thành khối hình nón cong về phía xa.
+!warn Phía sau răng 18, 28 là **lồi củ xương hàm trên**, xương xốp và mỏng. Nhổ răng bằng lực mạnh ra phía xa có thể làm vỡ lồi củ.
+!truyen Răng cối lớn 1 trên thường có bốn ống tủy dù chỉ có ba chân. Ống thứ hai của chân gần ngoài nhỏ và dễ bị bỏ sót.
+!nn Từ răng 6 tới răng 8: múi xa trong nhỏ dần, chân chụm dần. // Răng 8 biến đổi nhiều nhất. // Lồi củ dễ vỡ khi nhổ răng 8 trên.
+?? Vì sao khi trám răng 16 có sâu ở hố giữa và hố xa, người ta thường tạo hai xoang riêng?
+=> Để giữ gờ chéo. Gờ này nối hai múi lớn và giúp thân răng chống nứt. Chỉ nối hai xoang khi gờ chéo đã bị sâu hoặc còn quá mỏng.
+?? Một răng cối lớn trên có ba múi, mặt nhai hình tim, ba chân chụm lại. Đó là răng số mấy? Dấu hiệu nào loại trừ răng 6?
+=> Răng 7 hoặc răng 8. Răng 6 có múi xa trong rõ và chân dang rộng. Nếu chân ngắn, dính thành khối nón và mặt nhai nhiều rãnh phụ thì nghiêng về răng 8.
+?? Người bệnh viêm xoang hàm phải kéo dài, chỉ một bên, dịch mũi có mùi hôi. Nên khám răng nào?
+=> Răng cối lớn và răng cối nhỏ thứ hai trên bên phải, nhất là răng 16 và 17, vì chóp răng sát sàn xoang hàm. Thử tủy, chụp phim quanh chóp hoặc CBCT để tìm viêm xoang do răng.

@@ -1,0 +1,70 @@
+> Răng 6 dưới là răng vĩnh viễn mọc sớm nhất và cũng hay mất sớm nhất. Răng 8 dưới là răng hay phải mổ nhất. Bài này giúp bạn nhận ra từng răng và biết điều cần dè chừng ở mỗi răng.
+# Đặc điểm cung
+- **Hai chân**: chân gần và chân xa, dẹt theo chiều gần – xa.
+- Thân rộng theo chiều **gần – xa**.
+- Hai **múi trong gần bằng nhau**.
+- Thân răng **nghiêng vào trong** so với chân.
+|Kích thước (mm)|36, 46|37, 47|38, 48|
+|Cao thân răng|7,5|7,0|7,0|
+|Dài chân răng|14,0|13,0|11,0|
+|Gần – xa thân răng|**11,0**|10,5|10,0|
+|Ngoài – trong thân răng|10,5|10,0|9,5|
+|Tuổi mọc|6|11–13|17–21|
+# Răng cối lớn 1 dưới (36, 46)
+!fig v:nhai36 | Mặt nhai răng 36: năm múi, rãnh hình chữ Y. | 135
+## Mặt nhai
+- Hình **ngũ giác**, hẹp dần về phía xa.
+- **Năm múi**: ba múi ngoài (gần ngoài, xa ngoài, **xa**) và hai múi trong (gần trong, xa trong).
+- Bên ngoài có **hai rãnh**: gần ngoài và xa ngoài. Bên trong có **một rãnh** trong.
+- Rãnh tạo mẫu **Y5**: năm múi, rãnh hình chữ Y.
+Múi xa **nhỏ nhất**. Múi gần ngoài thường rộng nhất.
+!tip Đếm rãnh ở mặt ngoài: **hai rãnh** là răng 6 dưới, **một rãnh** là răng 7 dưới.
+## Các mặt khác
+!fig v:np6-20 | Răng cối lớn 1 dưới phải (46) nhìn từ năm phía. | 148
+|Nhìn từ|Điểm cần nhớ|
+|**Ngoài**|Ba múi, hai rãnh. Rãnh gần ngoài tận hết ở **hố ngoài**. Hai chân tách rõ|
+|**Trong**|Hai múi nhọn, **cao hơn** múi ngoài|
+|**Gần**|Gờ cổ ngoài lồi rõ. Chân gần rộng, có rãnh dọc sâu|
+!warn **Hố ngoài** của răng 36, 46 dễ sâu và dễ bị quên. Khám trẻ em phải thổi khô và nhìn cả mặt ngoài.
+## Hốc tủy
+|Chân|Số ống tủy|
+|**Gần**|**2**: gần ngoài, gần trong|
+|**Xa**|1 ống rộng. Khoảng 1/3 trường hợp có 2 ống|
+Ở **người châu Á**, khoảng 20–30% răng 6 dưới có thêm **chân thứ ba ở phía xa trong** (radix entomolaris). Chân này nhỏ và cong ra phía ngoài.
+!fig g:3-169#0,0,.72,1 | Hốc tủy răng cối lớn 1 dưới: a. cắt gần xa; b. cắt ngoài trong; c. cắt ngang cổ răng. | 95
+!vd Ca ngắn: Nhổ răng 46, thân và hai chân đã ra nhưng nhìn kỹ thấy huyệt ổ còn một mảnh cứng nhỏ phía xa trong. // Đó có thể là **chân xa trong** bị gãy, không phải mảnh xương. // Chụp phim lệch góc trước khi nhổ hoặc chữa tủy giúp thấy chân này.
+!nn Ngũ giác, năm múi, hai rãnh ngoài, mẫu Y5. // Ba ống tủy: hai gần, một xa. // Người châu Á: tìm chân xa trong.
+# Răng cối lớn 2 dưới (37, 47)
+!fig v:np6-21b | Răng cối lớn 2 dưới phải (47) nhìn từ năm phía. Rãnh mặt nhai hình dấu cộng. | 148
+|Tiêu chí|**Răng 46**|**Răng 47**|
+|Số múi|**5**|**4**|
+|Mặt nhai|Ngũ giác|**Chữ nhật**|
+|Rãnh|Chữ Y (Y5)|**Dấu cộng** (+4)|
+|Rãnh ngoài|**Hai**|**Một**|
+|Hai chân|Dang rộng|Gần nhau, nghiêng xa|
+**Ống tủy hình chữ C**: hai chân dính ở phía ngoài, ống tủy nối thành dải hình chữ C. Hay gặp ở người châu Á, chủ yếu ở răng 7 dưới.
+!fig g:3-170 | Hốc tủy răng cối lớn 2 dưới. | 95
+!vd Ca ngắn: Mở tủy răng 37 thấy một rãnh cong liền nhau trên sàn tủy, không phải ba lỗ riêng. // Đây là ống tủy **hình chữ C**. // Trâm không chạm được vào dải nối, phải bơm rửa nhiều, kích hoạt dung dịch và trám bằng kỹ thuật dòng chảy nhiệt.
+# Răng cối lớn 3 dưới (38, 48)
+!fig v:np6-23 | Răng cối lớn 3 dưới phải (48) nhìn từ năm phía. | 142
+!fig g:3-184 | Biến thể số chân răng ở răng cối lớn 3 dưới. | 95
+- Số múi thay đổi, mặt nhai nhiều rãnh phụ.
+- Chân ngắn, hay **dính**, cong về phía xa.
+- Hay **mọc lệch, mọc ngầm** vì thiếu chỗ. Kiểu lệch **gần** gặp nhiều nhất.
+!warn Hai cấu trúc phải xem trên phim trước khi nhổ răng 38, 48: **ống răng dưới** (tê môi dưới nếu tổn thương) và **bản xương trong** rất mỏng (chân răng có thể trượt xuống sàn miệng, và thần kinh lưỡi đi sát đó).
+!vd Ca ngắn: Sinh viên thấy trên phim toàn cảnh chân răng 48 tối đi ở chỗ bắt chéo ống răng dưới, đường viền trắng của ống bị mất đoạn. // Đây là dấu hiệu chân răng **sát hoặc lõm vào ống**. // Cần CBCT, giải thích nguy cơ tê môi, và nên chuyển người có kinh nghiệm.
+# Biến thể nên biết
+|Biến thể|Ở đâu|
+|**Múi thứ sáu** (C6)|Giữa múi xa và múi xa trong|
+|**Múi thứ bảy** (C7)|Giữa hai múi trong|
+|**Protostylid**|Mặt ngoài múi gần ngoài|
+|**Răng 6 dưới bốn múi**|Mất múi xa|
+!fig2 g:3-174 | Múi thứ sáu (mũi tên). | 78 || g:3-175 | Múi thứ bảy (mũi tên). | 78
+!truyen Đếm rãnh mặt ngoài là cách nhanh để phân biệt răng 6 và răng 7 dưới. Răng 6 có hai rãnh ngoài, răng 7 chỉ có một.
+!nn Răng 7: bốn múi, dấu cộng, coi chừng ống chữ C. // Răng 8: xem ống răng dưới và bản xương trong. // Mất răng 6 lâu ngày: răng 7 nghiêng gần, răng đối diện trồi.
+?? Người bệnh 40 tuổi mất răng 46 từ nhỏ. Răng cối lớn đầu tiên phía sau có bốn múi và một rãnh ngoài. Đây là răng nào, dù nó đang nằm ở vị trí răng 6?
+=> Răng 47. Khi mất răng 46 sớm, răng 47 trôi ra trước chiếm chỗ. Định danh phải dựa vào hình thể, không chỉ dựa vào vị trí.
+?? Vì sao áp xe răng cối lớn 2, 3 dưới dễ lan xuống dưới hàm hơn áp xe răng cối nhỏ?
+=> Chóp răng cối lớn 2, 3 dưới nằm sát bản xương trong và thấp hơn chỗ bám của cơ hàm móng. Mủ phá bản trong sẽ vào khoang dưới hàm. Chóp răng cối nhỏ nằm trên chỗ bám cơ này nên mủ thường vào khoang dưới lưỡi hoặc ra tiền đình.
+?? Trám răng 46 ở trẻ em nên chú ý vị trí nào ngoài mặt nhai?
+=> Hố ngoài, nơi rãnh gần ngoài tận hết. Hố này sâu, men mỏng, dễ sâu răng độc lập với mặt nhai. Nên trám bít sớm sau khi răng mọc.

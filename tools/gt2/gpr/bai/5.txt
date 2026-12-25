@@ -1,0 +1,63 @@
+> Mặt nhai không phải là hình trang trí. Mỗi sườn múi có một việc: nghiền, chịu lực hoặc dẫn đường. Hiểu bài này bạn sẽ biết nên đắp múi cao bao nhiêu và mài điểm cộm ở sườn nào.
+# Răng trước cắt, răng sau nghiền
+|Nhóm|Hình thể|Việc chính|
+|**Răng trước**|Rìa cắn sắc, mặt trong lõm|Cắt, xé; **dẫn đường** cho hàm dưới khi ra trước và sang bên|
+|**Răng sau**|Mặt nhai rộng, có múi và rãnh|Nghiền; **chịu lực** dọc trục|
+Mặt nhai mới mọc toàn những mặt **cong**. Vì vậy răng trên và răng dưới chỉ chạm nhau ở **điểm** hoặc **đường**, không chạm cả mảng. Lực tập trung nên cắt thức ăn tốt, và thức ăn có đường thoát.
+!warn Tiếp xúc **cả mảng với mảng** là dấu hiệu răng bị mòn bất thường, thường do nghiến răng, hoặc do miếng trám làm phẳng.
+# Một múi có mấy sườn?
+Đỉnh múi và gờ múi chia mỗi múi thành hai phần:
+|Phần|Hướng về|
+|**Nội phần**|**Giữa** mặt nhai|
+|**Ngoại phần**|Phía ngoài (múi ngoài) hoặc phía trong (múi trong)|
+Mỗi phần chia đôi thành gần và xa. Vậy mỗi múi có **bốn sườn nghiêng**.
+!fig2 g:2-23 | Nội phần, ngoại phần và bản nhai. | 78 || g:2-24 | Bốn sườn của một múi: 1–2. ngoại phần gần, xa; 3–4. nội phần gần, xa. | 78
+**Bản nhai** gồm các nội phần của múi ngoài và múi trong. Bản nhai chỉ chiếm khoảng **50–60%** chiều ngoài – trong của thân răng và nằm ngay trên chân răng.
+!fig g:2-25#0,.25,1,1 | Bản nhai chiếm khoảng 60% kích thước ngoài trong của răng cối nhỏ. | 95
+**Vì sao bản nhai hẹp lại tốt?** Lực rơi vào giữa thì đi thẳng xuống chân răng. Bản nhai rộng thì lực rơi ra mép và làm răng **xoay nghiêng**, dây chằng nha chu dễ bị quá tải.
+!vd Ứng dụng: Mão trên implant thường được làm bản nhai **hẹp hơn** răng thật. // Implant không có dây chằng nha chu để đệm lực. // Bản nhai hẹp giúp lực nằm trong trục implant và giảm lực ngang.
+!nn Nội phần hướng vào giữa, ngoại phần hướng ra. // Bản nhai chiếm 50–60%, nằm trên chân răng. // Tiếp xúc tốt là điểm, không phải mảng.
+# Múi chịu và múi hướng dẫn
+!fig2 g:2-27#0,0,1,.55 | Múi chịu và múi hướng dẫn ở tư thế lồng múi. | 78 || v:nhai36 | Răng 36: ba múi ngoài là múi chịu, hai múi trong là múi hướng dẫn. | 78
+|Tiêu chí|**Múi chịu**|**Múi hướng dẫn**|
+|Gồm|Múi **ngoài** răng **dưới**, múi **trong** răng **trên**|Múi **ngoài** răng **trên**, múi **trong** răng **dưới**|
+|Việc|Cắm vào trũng hoặc gờ bên răng đối diện, giữ **kích thước dọc**|Dẫn đường khi hàm trượt, giữ má và lưỡi|
+|Hình dạng|Tù, rộng, gần trục răng|Nhọn, xa trục răng hơn|
+|Ngoại phần|Có tiếp xúc khi cắn khít|Không tiếp xúc|
+**Kích thước dọc** là chiều cao tầng dưới mặt khi hai hàm cắn khít.
+!tip Nhớ một câu: "**dưới ngoài, trên trong**" là múi chịu. Hai múi còn lại là múi hướng dẫn.
+!vd Ca ngắn: Răng 36 gãy múi gần ngoài. Răng 26 gãy múi gần ngoài. Ca nào ảnh hưởng tới độ cao khớp cắn hơn? // Múi ngoài răng 36 là **múi chịu**. Mất múi này thì răng đối diện mất chỗ tựa và có thể trồi. // Múi ngoài răng 26 là múi hướng dẫn. Ảnh hưởng chính là thẩm mỹ và dễ cắn phải má.
+!truyen Múi chịu giữ chiều cao cho hai hàm, múi hướng dẫn mở đường khi hàm trượt. Phục hồi thiếu loại nào cũng gây rắc rối.
+!nn Múi chịu: ngoài dưới, trong trên. // Múi chịu giữ kích thước dọc. // Múi hướng dẫn nhọn hơn, giữ má và lưỡi.
+# Tư thế lồng múi tối đa
+**Lồng múi tối đa** là tư thế hai hàm khít với nhiều điểm chạm nhất.
+## Ba đường mốc
+|Đường|Nối|Khớp với|
+|**Đường múi ngoài dưới**|Đỉnh múi ngoài răng sau dưới|**Đường trũng giữa trên**|
+|**Đường múi trong trên**|Đỉnh múi trong răng sau trên|**Đường trũng giữa dưới**|
+!fig2 g:2-30#0,.07,1,1 | Đường trũng giữa và đường múi khớp với nhau. | 78 || g:2-32#0,.62,1,1 | Vùng gờ bên (ô đậm), nơi múi chịu đối diện đặt vào. | 78
+## Tương quan theo ba chiều
+|Chiều|Bình thường|
+|**Ngoài – trong**|Răng trên phủ ngoài răng dưới|
+|**Gần – xa**|Mỗi răng chạm **hai răng** đối diện, trừ răng cửa giữa dưới và răng cối lớn 3 trên|
+|**Đứng**|Múi chịu nằm trong trũng giữa hoặc trên hai gờ bên|
+Hai mốc cần thuộc:
+- **Múi gần ngoài răng cối lớn 1 trên** nằm ngay **rãnh gần ngoài răng cối lớn 1 dưới**. Đây là **hạng I** theo Angle.
+- **Đỉnh răng nanh trên** nằm ở kẽ giữa răng nanh dưới và răng cối nhỏ 1 dưới.
+!fig2 c:f070 | Mỗi răng tiếp xúc với hai răng đối diện. | 78 || c:f071 | Các điểm tiếp xúc của múi chịu. | 78
+## Múi nào cắm vào đâu?
+|Múi|Cắm vào|
+|Múi **gần trong** răng cối lớn trên|**Trũng giữa** răng cối lớn dưới cùng tên|
+|Múi **xa ngoài** răng cối lớn 1 dưới|**Trũng giữa** răng cối lớn 1 trên|
+|Múi trong răng cối nhỏ trên|Gờ bên hoặc hố của răng cối nhỏ dưới|
+|Các múi chịu còn lại|Vùng **gờ bên** giữa hai răng|
+## Răng trước
+**Độ cắn chìa** và **độ cắn phủ** đều khoảng **2–3 mm**. Răng trước chỉ chạm nhẹ khi cắn khít. Khi hàm trượt, răng trước dẫn đường và làm răng sau rời nhau.
+!vd Ứng dụng: Lấy dấu làm cầu răng 14–16, hai mẫu hàm lắp vào nhau thấy "hơi lệch". // Kiểm hai mốc: đỉnh răng nanh trên có ở kẽ 43–44 không, múi gần ngoài răng 26 có ngay rãnh răng 36 không. // Có mốc rõ thì không phải đoán.
+!nn Đường múi ngoài dưới khớp đường trũng giữa trên. // Múi gần ngoài 6 trên ở rãnh gần ngoài 6 dưới: hạng I. // Răng nanh trên ở kẽ giữa nanh và cối nhỏ 1 dưới.
+?? Trám răng 46, múi xa ngoài bị làm thấp hơn trước 1 mm. Hậu quả lâu dài có thể là gì?
+=> Múi xa ngoài răng 46 là múi chịu, vốn cắm vào trũng giữa răng 16. Thấp đi thì mất tiếp xúc, răng 16 có thể trồi xuống dần và tạo cản trở mới.
+?? Vì sao múi hướng dẫn nhọn hơn múi chịu ở răng còn trẻ?
+=> Múi hướng dẫn không chịu lực dọc trục khi cắn khít nên ít mòn. Múi chịu tiếp xúc thường xuyên, hình dạng tròn và rộng để phân tán lực.
+?? Người bệnh có múi gần ngoài răng 16 nằm trước rãnh gần ngoài răng 46 khoảng nửa múi. Răng dưới đang ở vị trí nào so với bình thường?
+=> Răng dưới lùi về phía xa so với răng trên. Đây là tương quan hạng II theo Angle, mức nửa múi.

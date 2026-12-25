@@ -1,0 +1,54 @@
+> Một chiếc răng rời có thể cho biết chủ nhân của nó thuộc quần thể nào, khoảng bao nhiêu tuổi. Bài này giới thiệu các đặc điểm răng có tính di truyền, trong đó có những đặc điểm rất hay gặp ở người Việt.
+# Vì sao dùng răng để nghiên cứu con người?
+1) **Bền**, còn lại hàng triệu năm.
+2) Hình dạng thân răng **hoàn tất trước khi mọc**, nên phản ánh chủ yếu yếu tố **di truyền**.
+3) **Dễ quan sát**: xem được trên người sống, mẫu hàm và hóa thạch.
+**Nhân học răng** nghiên cứu các đặc điểm này. **Cổ nha học** nghiên cứu răng người cổ.
+# Răng chìa khóa
+Trong mỗi nhóm, răng **đứng đầu** ổn định nhất. Răng càng xa răng này càng dễ thay đổi. Đây là **thuyết trường** (Dahlberg).
+|Nhóm|Răng ổn định|Răng hay thay đổi|
+|Răng cửa **trên**|Răng cửa giữa|**Răng cửa bên**|
+|Răng cửa **dưới**|Răng cửa bên|Răng cửa giữa|
+|Răng cối nhỏ|Cối nhỏ 1|**Cối nhỏ 2**|
+|Răng cối lớn|Cối lớn 1|**Cối lớn 3**|
+!vd Ứng dụng: Bé 11 tuổi chưa mọc răng 12, 22, 35. Có cần lo nhiều bệnh hiếm không? // Răng cửa bên trên và răng cối nhỏ 2 dưới là hai răng hay **thiếu mầm** nhất, không kể răng khôn. // Chụp phim toàn cảnh để đếm mầm. Thiếu từ sáu răng trở lên thì mới nghĩ nhiều tới hội chứng.
+!nn Răng đầu nhóm ổn định, răng cuối nhóm dễ thay đổi. // Hay thiếu: răng 8, răng 5 dưới, răng 2 trên.
+# Răng cửa hình xẻng
+**Răng cửa hình xẻng** có hai gờ bên mặt trong nổi cao, hõm lưỡi sâu.
+!fig2 g:3-9 | Răng cửa giữa trên nhìn từ phía cắn: gờ bên và hõm lưỡi. | 78 || g:3-21 | Biến thể ở cingulum răng cửa giữa trên. | 78
+|Quần thể|Tần suất|
+|Đông Á, người Việt, thổ dân châu Mỹ|**Rất cao**|
+|Châu Phi|Thấp|
+|Châu Âu|Rất thấp|
+Mức độ được chia từ không có, có vết, vừa, tới rất rõ. Có người có gờ ở **cả hai mặt** răng.
+!warn Hõm lưỡi sâu dễ đọng mảng bám và sâu răng kín. Khám răng cửa trên của người Việt nên nhìn mặt trong bằng gương.
+# Núm Carabelli
+**Núm Carabelli** ở mặt trong múi gần trong răng cối lớn 1 trên và răng cối sữa 2 trên. Có thể chỉ là một rãnh, một hố, hoặc cả một múi.
+!fig g:3-136 | Núm Carabelli từ mờ đến rõ. | 100
+Núm rõ hay gặp ở người gốc **châu Âu**, ít hơn ở người Đông Á.
+# So sánh các quần thể
+|Đặc điểm|Đông Á|Châu Phi|Châu Âu|
+|**Răng cửa hình xẻng**|**Cao**|Thấp|Rất thấp|
+|**Núm Carabelli rõ**|Thấp|Trung bình đến thấp|**Cao**|
+|**Núm phụ mặt nhai răng cối nhỏ**|**Cao**|Ít|Hiếm|
+|**Thiếu răng khôn**|**Cao**|Thấp|Trung bình|
+|**Chân thứ ba ở răng 6 dưới**|**Cao**|Thấp|Thấp|
+|**Ống tủy chữ C ở răng 7 dưới**|**Cao**|Thấp|Thấp|
+!warn Đây là **tần suất trong quần thể**. Không dùng một chiếc răng để khẳng định nguồn gốc của một người. Sách cũ dùng từ "đại chủng" (Mongoloid, Negroid, Europoid). Ngày nay người ta ưu tiên gọi theo vùng địa lý.
+## Hai đặc điểm người Việt cần chú ý khi điều trị
+|Đặc điểm|Vì sao quan trọng|
+|**Núm phụ mặt nhai răng cối nhỏ** (dens evaginatus)|Có thể chứa sừng tủy. Núm gãy hoặc mòn thì **tủy hoại tử** dù răng không sâu|
+|**Chân xa trong răng 6 dưới**|Dễ bỏ sót ống tủy, dễ gãy khi nhổ|
+!vd Ca ngắn: Bé gái 12 tuổi sưng nướu vùng răng 45. Răng không sâu, không chấn thương. Giữa mặt nhai có một chấm tròn mòn phẳng. // Đó là vết của **núm phụ** đã gãy, làm lộ sừng tủy. // Kiểm tra răng 35, 34, 44: núm phụ hay có ở nhiều răng. Răng còn núm nguyên nên được bảo vệ sớm bằng composite quanh núm.
+!truyen Răng không sâu vẫn có thể chết tủy nếu có núm phụ mặt nhai bị gãy. Đặc điểm này hay gặp ở người Đông Á.
+!nn Người Việt: hình xẻng, núm phụ răng cối nhỏ, chân thứ ba răng 6 dưới, ống chữ C răng 7 dưới. // Núm Carabelli rõ: châu Âu. // Chỉ nói về tần suất, không kết luận một cá nhân.
+# Răng trong pháp nha
+- **Nhận dạng** người bằng hồ sơ răng, phim, phục hồi cũ.
+- **Ước tính tuổi**: ở trẻ dựa vào giai đoạn hình thành răng; ở người lớn dựa vào mòn, độ hẹp tủy.
+Hồ sơ nha khoa ghi đủ và đúng ký hiệu răng có giá trị rất lớn trong thảm họa.
+?? Vì sao nói hình thái thân răng phản ánh di truyền tốt hơn chiều cao cơ thể?
+=> Thân răng hoàn tất trước khi mọc và men không đổi hình dạng, chỉ mòn đi. Chiều cao chịu ảnh hưởng của dinh dưỡng và bệnh tật suốt nhiều năm.
+?? Sinh viên đọc sách nước ngoài thấy ghi răng 6 dưới có ba ống tủy. Khi điều trị cho người Việt cần nhớ thêm điều gì?
+=> Khoảng 20–30% người Đông Á có chân xa trong ở răng 6 dưới, tức có ống tủy thứ tư ở phía xa trong. Phải chụp phim lệch góc và mở tủy đủ rộng để tìm.
+?? Răng 12 hình chêm ở người mẹ, con gái thiếu mầm răng 12. Hai hiện tượng này có liên quan không?
+=> Có thể. Răng hình chêm và thiếu răng cửa bên trên thường được xem là hai mức độ của cùng một xu hướng di truyền. Nên khám và chụp phim sớm cho con.

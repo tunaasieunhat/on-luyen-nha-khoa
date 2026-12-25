@@ -1,0 +1,62 @@
+> Gọt thạch cao là bớt đi. Đắp sáp là thêm vào. Ở labo, mặt nhai của mão răng được đắp từng múi, từng gờ, và thử khớp sau mỗi bước. Bài này giúp bạn hiểu mặt nhai từ bên trong.
+# Đắp sáp khác gọt thạch cao ở đâu?
+|Tiêu chí|**Gọt thạch cao**|**Đắp sáp**|
+|Cách làm|Bớt dần|**Thêm dần**|
+|Làm ở đâu|Khối rời|Trên **mẫu hàm đã lên giá khớp**|
+|Kiểm tra|Kích thước, hình dạng|Thêm **ăn khớp** và **trượt**|
+|Ứng dụng|Học hình thể|Làm mão, inlay, onlay, cầu răng|
+Vì kiểm tra khớp cắn liên tục nên còn gọi là **điêu khắc chức năng**.
+!fig g:6-34 | Bộ dụng cụ PKT của Thomas. | 90
+|Cây PKT|Dùng để|
+|**Số 1, số 2**|Nhỏ sáp: chóp múi, gờ, sườn (số 2 lấy nhiều sáp hơn)|
+|**Số 3**|Bồi thêm và làm nhẵn|
+|**Số 4**|Tạo hình sườn, trũng|
+|**Số 5**|Khắc rãnh, gọt sửa|
+# Tập làm quen
+1) Cầm cây như cầm bút, có điểm tựa.
+2) Hơ nóng phần **trên đầu** cây một chút, lấy sáp, chạm nhẹ rồi nhấc lên.
+3) Tập làm **chóp sáp** hình nón cao khoảng 3 mm, đáy khoảng 2 mm.
+4) Tập kéo một gờ cong từ chóp sáp.
+!fig g:6-35 | Tập cầm dụng cụ và nhỏ sáp. | 95
+!tip Hơ ở **phía trên** đầu dụng cụ, không hơ ngay đầu nhọn. Sáp sẽ chảy về phía nóng. Hơ sai chỗ thì sáp chạy ngược lên cán.
+# Trình tự đắp một răng cối lớn
+Mỗi màu sáp là một thành phần:
+|Bước|Thành phần|Màu sáp|
+|1|**Chóp múi**: múi chịu trước, múi hướng dẫn sau|**Vàng**|
+|2|**Gờ múi, gờ bên**|**Xanh dương**|
+|3|**Gờ ngoài, gờ trong, gờ tam giác**|**Đỏ**|
+|4|**Sườn múi**, lấp các khoảng trống|**Xanh lá**|
+|5|Tạo **trũng, rãnh**, làm nhẵn|–|
+!fig2 g:6-36 | Bước 1: đặt các chóp múi. | 78 || g:6-40#0,0,1,.36 | Tạo sườn ngoài và sườn trong. | 78
+!fig2 g:6-40#0,.5,1,1 | Lấp đầy các khoảng trống trên mặt nhai. | 78 || g:6-42#0,.55,1,1 | Tạo trũng, rãnh và làm nhẵn. | 78
+**Vì sao đặt chóp múi trước tiên?** Vị trí và chiều cao của múi quyết định khớp cắn. Đặt đúng chóp múi, thử khép và trượt trên giá khớp thấy ổn rồi mới đắp tiếp. Sai ở bước này thì phải bỏ cả răng.
+!vd Ví dụ: Đắp xong chóp múi ngoài răng 46, cho giá khớp trượt sang trái thì chóp múi chạm múi trong răng 16. // Đây là cản trở bên không làm việc. // Hạ hoặc dời chóp ngay lúc này chỉ mất một phút. Phát hiện sau khi đúc sứ thì phải mài hỏng mặt nhai.
+!nn Vàng: chóp. Xanh dương: gờ múi, gờ bên. Đỏ: gờ tam giác. Xanh lá: sườn. // Chóp múi trước, thử khớp, rồi mới đắp tiếp.
+# Hai trường phái
+!fig2 g:6-43 | Trình tự đắp sáp theo Everitt Payne. | 78 || g:6-44 | Trình tự đắp sáp theo Peter K. Thomas. | 78
+|Tiêu chí|**Payne**|**Thomas**|
+|Múi chịu đặt vào|**Gờ bên** (và trũng)|**Trũng**|
+|Một răng tiếp xúc với|Hai răng đối diện|Một răng đối diện|
+|Tiếp xúc|Giống răng tự nhiên|**Ba điểm** quanh mỗi múi|
+|Dùng khi|Phục hồi **từng răng**|Phục hồi **toàn bộ** mặt nhai|
+|Ưu điểm|Dễ làm, hợp với khớp cắn sẵn có|Lực dọc trục, ít dắt thức ăn|
+|Nhược điểm|Có thể dắt thức ăn ở gờ bên|Khó, tốn thời gian|
+**Tiếp xúc ba điểm** nghĩa là múi không chạm đáy trũng mà tựa vào ba sườn xung quanh.
+!warn Đa số ca lâm sàng là làm một hoặc hai mão trong khớp cắn sẵn có. Khi đó phải theo tương quan **múi – gờ bên** hoặc **múi – trũng** của chính người bệnh. Không ép kiểu Thomas vào một răng đơn lẻ.
+# Lỗi thường gặp
+|Lỗi|Hậu quả|
+|Chóp múi quá **cao**|Cản trở khi trượt|
+|Gờ tam giác **phẳng**|Tiếp xúc mảng, khó nghiền|
+|Hai gờ bên **lệch** bậc|Dắt thức ăn|
+|Thiếu **rãnh thoát**|Múi đối diện bị vướng khi trượt|
+|Mặt nhai quá **rộng**|Lực ngoài trục chân răng|
+|Tiếp điểm hở hoặc quá rộng|Dắt thức ăn hoặc ép nhú nướu|
+!vd Kiểm tra mẫu sáp: Rắc bột kẽm stearat lên mặt nhai, khép giá khớp. Điểm chạm hiện thành chấm bóng. // Đếm: mỗi múi chịu có điểm chạm, đậm nhạt đều nhau. // Sau đó trượt sang hai bên và ra trước. Vệt dài trên sườn múi là chỗ cần chỉnh.
+!truyen Đắp sáp đi từng bước: đặt chóp múi, thử khớp, rồi mới đắp tiếp. Bỏ qua bước thử thì sai sót dồn hết về cuối.
+!nn Payne: múi – gờ bên, từng răng. Thomas: múi – trũng, ba điểm. // Gờ tam giác phải lồi. // Thử khớp và trượt sau mỗi bước.
+?? Vì sao gờ tam giác phải lồi, không được phẳng?
+=> Gờ lồi chỉ chạm răng đối diện ở điểm nên lực tập trung, nghiền tốt và thức ăn thoát ra hai bên. Gờ phẳng tạo tiếp xúc mảng, tăng lực cần dùng và dễ gây cản trở.
+?? Người bệnh cần một mão răng 26. Răng đối diện có múi chịu đang tựa vào gờ bên giữa răng 25 và 26. Nên đắp mặt nhai theo kiểu nào?
+=> Theo kiểu múi – gờ bên có sẵn, tức tinh thần của Payne. Gờ bên gần của mão phải ngang gờ bên xa của răng 25 và có tiếp điểm chặt để không dắt thức ăn.
+?? Có phần mềm thiết kế mão tự động rồi, học đắp sáp còn ích gì?
+=> Phần mềm đề xuất hình thể theo thư viện, người thiết kế vẫn phải quyết định vị trí múi, độ sâu rãnh, độ cao gờ bên và loại bỏ cản trở. Ai hiểu thứ tự xây dựng mặt nhai thì mới sửa đúng trên màn hình.

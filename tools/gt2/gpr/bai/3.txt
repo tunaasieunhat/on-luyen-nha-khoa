@@ -1,0 +1,75 @@
+> Có người cầm một chiếc răng rời, nhìn vài giây là nói được đó là răng 14 hay răng 24. Họ không có trí nhớ siêu phàm. Họ dùng vài quy luật chung của bộ răng. Bài này dạy bạn các quy luật đó.
+# Năm quy luật về thân răng
+|Quy luật|Nhìn từ|Nội dung|Để làm gì|
+|**1**|Phía ngoài hoặc phía trong|Thân răng **rộng ở phía nhai, hẹp ở cổ**|Chừa khoảng kẽ hình tam giác cho nhú nướu|
+|**2**|Phía gần hoặc phía xa|Thân răng **rộng ở cổ, hẹp ở phía nhai**|Mặt nhai nhỏ thì lực lên chân răng giảm|
+|**3**|Phía nhai|**Mặt ngoài rộng hơn mặt trong**|Giúp răng xếp theo cung tròn|
+|**4**|So mặt gần với mặt xa|**Mặt xa nhỏ hơn** và cong hơn mặt gần|Biết răng bên phải hay bên trái|
+|**5**|Phía bên, từ răng trước ra răng sau|**Múi ngoài thấp dần, múi trong cao dần**|Khớp với đường cong Wilson|
+!fig2 g:2-1 | Quy luật 1: nhìn phía ngoài, thân răng rộng ở phía nhai. | 78 || g:2-2 | Quy luật 2: nhìn phía bên, thân răng rộng ở phía cổ. | 78
+!fig2 g:2-3 | Quy luật 3: nhìn phía nhai, mặt ngoài rộng hơn mặt trong. | 78 || g:2-4 | Quy luật 4: mặt xa thấp hơn mặt gần. | 78
+!fig g:2-6 | Quy luật 5: từ răng cối nhỏ ra răng cối lớn, múi ngoài thấp dần và múi trong cao dần. | 115
+Hai **ngoại lệ** hay được hỏi:
+- Quy luật 3: **răng cối lớn 1 trên** (mặt trong thường rộng bằng hoặc hơn mặt ngoài) và **răng cối nhỏ 2 dưới dạng ba múi**.
+- Quy luật 4: **răng cối nhỏ 1 dưới** (mặt gần hẹp hơn mặt xa).
+!vd Vì sao quy luật 1 quan trọng khi làm mão: Labo làm mão răng 36 có hai mặt bên thẳng đứng, cổ to bằng mặt nhai. // Khoảng kẽ biến mất, nhú nướu bị ép. // Vài tháng sau nướu quanh mão sưng và chảy máu dù người bệnh chải răng kỹ. Cần chỉnh lại hình thể mặt bên.
+!nn Nhìn ngoài: rộng ở nhai. Nhìn bên: rộng ở cổ. // Nhìn nhai: ngoài rộng hơn trong. // Mặt gần lớn hơn mặt xa. // Ngoại lệ: 6 trên, 5 dưới ba múi, 4 dưới.
+# Cổ răng
+**Đường cổ răng** uốn lượn quanh răng, không phải đường thẳng.
+|Mặt|Đường cổ răng cong lồi về phía|
+|**Ngoài**, **trong**|**Chóp**|
+|**Gần**, **xa**|**Nhai** (cắn)|
+- Mặt **gần** cong nhiều hơn mặt **xa**, hơn khoảng 1 mm.
+- Răng **trước** cong nhiều hơn răng **sau**. Mặt gần răng cửa giữa trên cong nhất, khoảng 3,5 mm. Răng cối lớn chỉ khoảng 1 mm hoặc gần thẳng.
+!fig2 g:2-38 | Độ cong (mm) của đường cổ răng ở mặt gần và mặt xa từ răng trước ra răng sau. | 78 || g:2-8 | Thân chung chân răng và vùng cổ răng. | 78
+!vd Ứng dụng: Khi sửa soạn đường hoàn tất cho mão răng 11, đường mài phải **uốn theo** nướu và đường cổ răng ở mặt bên. // Nếu mài ngang bằng một mức, đường hoàn tất ở mặt gần sẽ cắm sâu vào nhú nướu và xâm phạm chỗ bám của mô.
+# Chân răng
+- **Dài hơn thân răng.**
+- Thường hơi **nghiêng xa**, phần ba chóp hay cong về phía **xa**.
+- Có thể có rãnh dọc, dẹt, xoắn.
+|Răng|Số chân thường gặp|
+|Răng cửa, răng nanh|1|
+|Răng cối nhỏ|1; riêng **răng cối nhỏ 1 trên thường có 2** (ngoài, trong)|
+|Răng cối lớn **trên**|**3**: gần ngoài, xa ngoài, trong|
+|Răng cối lớn **dưới**|**2**: gần, xa|
+|Răng cối sữa|Giống răng cối lớn vĩnh viễn cùng hàm, nhưng mảnh và **dang rộng**|
+!nn Đường cổ răng: mặt ngoài và trong cong về chóp, mặt bên cong về phía nhai. // Mặt gần cong hơn mặt xa. // Chân răng nghiêng xa. Trên 3 chân, dưới 2 chân.
+# Hốc tủy
+**Hốc tủy** là khoang trong ngà, có hình dạng gần giống hình ngoài của răng.
+|Phần|Ở đâu|Chi tiết|
+|**Buồng tủy**|Thân răng|Trần có **sừng tủy** nhô lên theo múi. Răng nhiều chân có **sàn** với các lỗ ống tủy|
+|**Ống tủy**|Chân răng|Có thể chia nhánh, có ống phụ. Tận hết ở lỗ chóp|
+!fig g:3-169#0,0,.72,1 | Hốc tủy răng cối lớn 1 dưới: a. cắt theo chiều gần xa; b. cắt theo chiều ngoài trong; c. cắt ngang cổ răng. | 100
+**Hốc tủy hẹp dần theo tuổi** vì ngà được bồi thêm từ bên trong. Người trẻ có sừng tủy cao, mài sâu dễ lộ tủy. Người lớn tuổi có ống tủy hẹp, khó tìm miệng ống.
+!vd Ca ngắn: Cùng một xoang sâu ở răng 46, bệnh nhân 12 tuổi lộ tủy, còn bệnh nhân 55 tuổi thì không. // Ở tuổi 12, sừng tủy cao, đặc biệt là sừng gần ngoài. // Trước khi khoan sâu ở trẻ, luôn đo khoảng cách tới sừng tủy trên phim.
+# Điểm lồi, tiếp điểm và đường vòng lớn nhất
+|Thuật ngữ|Nghĩa|Dùng trong|
+|**Điểm lồi tối đa**|Điểm xa trục răng nhất khi nhìn từ một phía|Làm mão, trám|
+|**Tiếp điểm**|Chỗ hai răng kề chạm nhau. Mòn dần thành **diện tiếp xúc**|Trám xoang loại II|
+|**Đường vòng lớn nhất**|Đường nối các điểm lồi tối đa quanh thân răng|Hàm khung: tay móc giữ nằm **dưới** đường này|
+!fig g:2-10 | Đường vòng lớn nhất ở mặt ngoài và mặt gần của các răng. | 110
+Vị trí điểm lồi tối đa:
+|Mặt|Răng trước|Răng sau|
+|**Ngoài**|Phần ba cổ|Phần ba cổ|
+|**Trong**|Phần ba cổ (cingulum)|Phần ba **giữa**|
+**Tiếp điểm** ở mặt gần nằm **cao hơn** (gần phía nhai hơn) so với mặt xa.
+!nn Mặt ngoài mọi răng lồi nhất ở phần ba cổ. Mặt trong răng sau lồi nhất ở phần ba giữa. // Hốc tủy hẹp dần theo tuổi. // Tiếp điểm mặt xa gần cổ răng hơn tiếp điểm mặt gần.
+# Ba bước nhận ra một chiếc răng rời
+1) **Nhóm nào?** Có rìa cắn: răng cửa. Một múi nhọn: răng nanh. Hai múi: răng cối nhỏ. Từ ba múi trở lên và thân lớn: răng cối lớn.
+2) **Hàm trên hay hàm dưới?** Dùng đặc điểm cung: số chân, hướng nghiêng, độ rõ của mặt trong.
+3) **Răng thứ mấy, bên nào?** Tìm **mặt gần** bằng quy luật 4, sau đó đặt răng vào miệng tưởng tượng.
+|Dấu hiệu tìm mặt gần|
+|Mặt gần **lớn và phẳng** hơn|
+|Đường cổ răng ở mặt gần **cong nhiều** hơn|
+|Góc gần của rìa cắn **vuông** hơn góc xa|
+|Chân răng **nghiêng xa**, chóp cong về phía xa|
+!vd Thử một răng: Răng có rìa cắn, thân to, mặt trong lõm rõ, chân tròn: **răng cửa trên**. // Thân rộng 8,5 mm: **răng cửa giữa**. // Cầm răng với mặt ngoài hướng về mình, rìa cắn xuống dưới. Góc gần vuông nằm bên **phải** của mình. Vậy phía gần ở bên phải: đây là răng **11**.
+Kiểm tra lại cách nghĩ ở bước cuối. Răng 11 nằm bên phải người bệnh, tức bên trái của bạn khi ngồi đối diện. Đường giữa ở về phía bên phải của răng này theo góc nhìn của bạn. Vì vậy mặt gần nằm bên phải.
+!truyen Nhận răng theo thứ tự: nhóm, cung, rồi mới tới tên và bên. Bỏ bước thì dễ đoán sai.
+!nn Ba bước: nhóm, cung, răng. // Mặt gần: lớn, phẳng, đường cổ răng cong nhiều, góc vuông. // Một dấu hiệu có thể sai, nên dùng ít nhất ba.
+?? Một răng nhìn từ phía nhai có mặt trong rộng hơn mặt ngoài. Nghĩ tới những răng nào?
+=> Răng cối lớn 1 trên hoặc răng cối nhỏ 2 dưới dạng ba múi. Đếm múi và xem chân: ba chân, bốn múi lớn là răng cối lớn 1 trên; một chân, ba múi là răng cối nhỏ 2 dưới.
+?? Vì sao thân răng phải hẹp dần về phía cổ khi nhìn từ phía ngoài?
+=> Để có khoảng kẽ dưới tiếp điểm cho nhú nướu. Nếu hai thân răng chạm nhau suốt tới cổ, nhú nướu không có chỗ và dễ viêm.
+?? Răng cửa có hai góc của rìa cắn đều vuông và bằng nhau. Không dùng góc cắn được thì xác định bên bằng dấu hiệu nào?
+=> Đây là răng cửa giữa dưới. Dùng độ cong đường cổ răng (mặt gần cong hơn), hướng nghiêng của chân răng (về phía xa) và rãnh dọc chân răng, thường sâu hơn ở mặt xa.

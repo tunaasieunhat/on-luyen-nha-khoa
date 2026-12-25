@@ -1,0 +1,81 @@
+> Mọi việc bạn làm trên răng, từ trám, chữa tủy tới làm mão, đều bắt đầu từ hình dạng răng. Bài này cho bạn cách gọi tên từng răng và các phần của răng, để đọc được hồ sơ và trao đổi không nhầm.
+# Giải phẫu răng là gì?
+**Giải phẫu răng** là môn học mô tả hình thái, cấu trúc, kích thước của từng răng và của cả bộ răng, cùng mối liên quan giữa **hình thái và chức năng**.
+Học hình thái mà không hỏi "để làm gì" thì rất dễ quên. Ví dụ: răng nanh có chân dài nhất vì nó chịu lực ngang khi hàm đưa sang bên.
+|Công việc|Cần biết gì về hình thể răng|
+|**Chữa răng, nội nha**|Múi, rãnh, tiếp điểm; buồng tủy, số ống tủy|
+|**Phục hình**|Hình dáng thân răng, độ lồi, mặt nhai|
+|**Nha chu**|Đường cổ răng, vùng chẽ, khoang kẽ răng|
+|**Chỉnh hình răng mặt**|Trục răng, cung răng, tương quan hai hàm|
+|**Nhổ răng**|Số chân, hình dạng và độ cong của chân răng|
+|**Pháp nha**|Nhận dạng, ước tính tuổi qua răng|
+# Hai bộ răng của người
+|Bộ răng|Số răng|Thời gian|
+|**Răng sữa**|**20**|Mọc từ khoảng 6 tháng, đủ lúc 24–36 tháng|
+|**Răng hỗn hợp**|Có cả hai loại|Khoảng 6 đến 12 tuổi|
+|**Răng vĩnh viễn**|**32** (nếu đủ răng khôn)|Bắt đầu lúc 6 tuổi, kết thúc ở 18–25 tuổi|
+!fig2 g:1-2 | Bộ răng sữa: I răng cửa, C răng nanh, M răng cối sữa. | 78 || g:1-3 | Bộ răng vĩnh viễn: I răng cửa, C răng nanh, P răng cối nhỏ, M răng cối lớn. | 78
+**Răng vĩnh viễn đầu tiên** mọc là **răng cối lớn thứ nhất**, còn gọi là "răng 6 tuổi". Nó mọc **phía sau** răng cối sữa II và **không thay** răng sữa nào.
+!warn Vì mọc âm thầm phía sau, phụ huynh hay tưởng răng 6 tuổi là răng sữa nên để sâu. Khi khám trẻ 6–7 tuổi, luôn chỉ cho phụ huynh thấy răng này.
+## Công thức răng
+**Công thức răng** ghi số răng mỗi nhóm ở **một bên**, hàm trên đặt trên, hàm dưới đặt dưới.
+|Bộ răng|Cửa|Nanh|Cối nhỏ|Cối lớn (hoặc cối sữa)|Một bên|Cả miệng|
+|Sữa|2/2|1/1|**Không có**|2/2|10|20|
+|Vĩnh viễn|2/2|1/1|2/2|3/3|16|32|
+Răng cửa và răng nanh gọi chung là **răng trước**. Các răng còn lại là **răng sau**.
+!nn 20 răng sữa, 32 răng vĩnh viễn. // Bộ răng sữa không có răng cối nhỏ. Răng cối nhỏ mọc thay răng cối sữa. // Răng 6 tuổi mọc phía sau, không thay răng nào.
+# Tên và ký hiệu răng
+Đếm từ đường giữa ra hai phía:
+|Số|Răng vĩnh viễn|Chữ|Răng sữa|
+|1|Răng cửa giữa|A|Răng cửa giữa sữa|
+|2|Răng cửa bên|B|Răng cửa bên sữa|
+|3|Răng nanh|C|Răng nanh sữa|
+|4|Răng cối nhỏ thứ nhất|D|Răng cối sữa thứ nhất|
+|5|Răng cối nhỏ thứ hai|E|Răng cối sữa thứ hai|
+|6|Răng cối lớn thứ nhất|||
+|7|Răng cối lớn thứ hai|||
+|8|Răng cối lớn thứ ba (răng khôn)|||
+## Hệ thống hai chữ số (FDI)
+Đây là hệ thống dùng trong hồ sơ. Số **đầu** chỉ **phần tư hàm**, số **sau** chỉ **răng**.
+!fig v:fdi | Ký hiệu răng hai chữ số của FDI (ISO 3950). | 158
+!tip Đọc từng chữ số. Răng 16 đọc là "một sáu", không đọc "mười sáu". Răng 85 đọc là "tám năm".
+Vị trí phải và trái tính theo **người bệnh**. Khi bạn ngồi đối diện, răng bên phải của họ nằm ở phía bên trái của bạn.
+!vd Lỗi hay gặp: Phiếu ghi "nhổ răng 46". Sinh viên ngồi đối diện, nhìn thấy răng sâu bên tay phải mình và định nhổ răng đó. // Bên tay phải của bác sĩ là bên **trái** người bệnh, tức răng 36. // Trước khi gây tê, đọc lại số răng, chỉ vào răng, đối chiếu phim và hỏi người bệnh.
+## Hai hệ thống khác
+|Hệ thống|Cách ghi|Ghi chú|
+|**Palmer**|Số hoặc chữ đặt trong góc vuông chỉ phần tư|Ví dụ 6┘ là răng 16|
+|**Universal** (Hoa Kỳ)|Đánh số 1–32 từ răng 18 vòng tới răng 48|Răng 16 là số 3|
+!truyen Răng cần nhổ phải được xác nhận bằng ký hiệu, bằng mắt và bằng phim. Phải và trái luôn tính theo người bệnh.
+!nn FDI: số đầu là phần tư (1–4 vĩnh viễn, 5–8 sữa), số sau là răng. // Đọc từng chữ số. // Phải, trái theo người bệnh.
+# Cấu trúc một chiếc răng
+Răng gồm **thân răng** và **chân răng**. Ranh giới là **đường cổ răng**, chính là **đường nối men – xê măng**.
+!fig2 g:1-4 | Cơ quan răng: răng và mô nha chu. | 78 || g:1-5 | Cổ răng giải phẫu và cổ răng sinh lý trên bệnh nhân. | 78
+|Thuật ngữ|Nghĩa|Có thay đổi không|
+|**Cổ răng giải phẫu**|Đường nối men – xê măng|Không|
+|**Cổ răng sinh lý**|Bờ nướu viền quanh răng|Có, theo tuổi và bệnh|
+|**Thân răng lâm sàng**|Phần răng nhìn thấy trong miệng|Có. Tụt nướu thì dài ra, nướu sưng thì ngắn lại|
+## Mô răng
+|Mô|Đặc điểm|Ý nghĩa|
+|**Men**|Cứng nhất cơ thể, khoảng 96% khoáng. Nguồn gốc **ngoại bì**|Mất rồi **không tự tạo lại**|
+|**Ngà**|Khoảng 70% khoáng, có nhiều **ống ngà**. Nguồn gốc ngoại trung mô|Lộ ngà thì ê buốt. Dày thêm về phía tủy suốt đời|
+|**Tủy**|Mô liên kết mềm, có mạch máu và thần kinh|Nuôi răng, tạo ngà, cảm giác đau|
+**Ngoại trung mô** là trung mô có nguồn gốc từ mào thần kinh. Sách cũ ghi chung là trung bì.
+## Mô nha chu
+|Thành phần|Vai trò|
+|**Nướu**|Che phủ xương ổ và cổ răng|
+|**Dây chằng nha chu**|Dày khoảng 0,25 mm, treo răng vào xương, cảm nhận lực|
+|**Xê măng**|Phủ chân răng, cho dây chằng bám vào, bồi đắp thêm ở chóp suốt đời|
+|**Xương ổ răng**|Giữ chân răng, tiêu đi khi mất răng|
+!vd Ca ngắn: Người bệnh 60 tuổi nói "răng tôi dài ra". // Răng không dài ra. Nướu tụt làm lộ chân răng nên **thân răng lâm sàng** dài hơn. // Phần chân lộ ra không có men, chỉ có xê măng mỏng rồi tới ngà, nên dễ ê buốt và dễ sâu.
+!nn Cổ răng giải phẫu cố định, cổ răng sinh lý thay đổi. // Men: ngoại bì, không tự tạo lại. // Ngà và tủy là một khối chức năng, ngà dày dần theo tuổi.
+# Học môn này thế nào cho nhớ?
+- Nhìn **răng thật**, mẫu hàm, răng khô. Không chỉ nhìn hình trong sách.
+- Luôn hỏi "chi tiết này để làm gì".
+- **So sánh từng cặp**: trên với dưới, răng 1 với răng 2 cùng nhóm.
+- **Vẽ và điêu khắc.** Tay làm được thì mắt mới nhận ra được.
+?? Trong miệng một bé có 24 răng: 12 răng sữa và 12 răng vĩnh viễn. Bé khoảng mấy tuổi và 12 răng vĩnh viễn đó là răng nào?
+=> Khoảng 8–9 tuổi. Mười hai răng vĩnh viễn thường là 4 răng cối lớn thứ nhất và 8 răng cửa. Mười hai răng sữa còn lại là 4 răng nanh sữa và 8 răng cối sữa.
+?? Vì sao răng số 5 vĩnh viễn (cối nhỏ thứ hai) thay cho răng cối sữa chứ không phải thay cho răng cối nhỏ sữa?
+=> Vì bộ răng sữa không có răng cối nhỏ. Phía dưới chân răng cối sữa là mầm răng cối nhỏ, nên răng cối nhỏ mọc lên thay đúng vị trí đó.
+?? Người bệnh có răng 11 trông ngắn hơn răng 21. Hai răng có chiều cao thân giải phẫu bằng nhau. Nguyên nhân có thể ở đâu?
+=> Ở đường nướu. Nướu răng 11 sưng hoặc phủ xuống thấp hơn nên thân răng lâm sàng ngắn lại. Cần khám nướu trước khi nghĩ tới sửa răng.

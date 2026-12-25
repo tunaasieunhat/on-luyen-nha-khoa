@@ -1,0 +1,78 @@
+> Răng cối nhỏ là nhóm hay nhầm nhất khi thi nhận răng rời. Lý do là bốn răng đều có hai múi và kích thước gần bằng nhau. Bài này cho bạn những dấu hiệu chắc chắn để phân biệt.
+# Đặc điểm chung
+Có **8 răng cối nhỏ**, mọc thay răng cối sữa.
+- Một múi **ngoài**, một hoặc hai múi **trong**.
+- Mặt nhai có hai gờ bên, hai trũng tam giác và rãnh giữa.
+- Thường có **một chân**. Riêng **răng cối nhỏ 1 trên thường có hai chân**.
+- Nhiệm vụ: vừa xé như răng nanh, vừa nghiền như răng cối lớn.
+!fig v:nhaicn | Mặt nhai bốn răng cối nhỏ. G: gần, X: xa, N: ngoài. | 150
+# Trên hay dưới?
+|Tiêu chí|Cối nhỏ **trên**|Cối nhỏ **dưới**|
+|Hình mặt nhai|**Bầu dục**, dài theo chiều ngoài – trong|Gần **tròn** hoặc vuông|
+|Hai múi|Kích thước **gần bằng nhau**|Múi ngoài **lớn hơn hẳn**|
+|Nhìn từ phía bên|Hai múi cân đối trên chân|Thân **nghiêng vào trong**, đỉnh múi ngoài gần trục|
+!nn Trên: bầu dục, hai múi cân nhau. // Dưới: tròn, múi ngoài lớn, thân nghiêng lưỡi.
+# Răng cối nhỏ 1 trên (14, 24)
+|Kích thước (mm)|14, 24|15, 25|
+|Cao thân răng|8,5|8,5|
+|Dài chân răng|14,0|14,0|
+|Gần – xa thân răng|7,0|7,0|
+|Ngoài – trong thân răng|**9,0**|9,0|
+|Tuổi mọc|10–11|10–12|
+**Năm dấu hiệu nhận ra răng 14:**
+1) **Gờ múi gần dài hơn gờ múi xa** ở múi ngoài. Đỉnh múi vì vậy lệch về phía **xa**, ngược với răng nanh và răng 15.
+2) **Lõm gần** ở mặt gần, từ thân chạy xuống chân răng.
+3) **Rãnh gờ bên gần** cắt qua gờ bên gần.
+4) Múi ngoài **cao hơn** múi trong khoảng 1 mm.
+5) Thường có **hai chân**: ngoài và trong.
+!fig2 g:3-74 | Răng 24, phía xa: 76. chân ngoài; 77. chân trong; 83. thân chung chân răng. | 78 || g:3-76 | Răng 24, phía nhai: 17. múi ngoài; 18. múi trong; 39. rãnh giữa; 35. rãnh gờ bên gần. | 78
+**Hốc tủy**: thường **hai ống tủy**, kể cả khi răng chỉ có một chân.
+!fig g:3-78 | Hốc tủy răng cối nhỏ 1 trên: a. cắt ngoài trong, thấy hai ống tủy; b. cắt gần xa; c. cắt ngang cổ răng. | 95
+!warn **Lõm gần** của răng 14, 24 gây rắc rối ở nhiều việc: khuôn trám không ép khít nên dư hoặc hở, cạo vôi khó sạch, đặt chốt lệch về phía gần dễ **thủng chân**.
+!vd Ca ngắn: Trám mặt gần răng 14 bằng khuôn phẳng và chêm gỗ. Phim thấy vật liệu dư ở cổ. // Mặt gần răng 14 lõm nên khuôn thẳng không áp sát. // Chọn khuôn có độ cong, chêm phù hợp với chỗ lõm, thám trâm kiểm cổ trước khi chiếu đèn.
+# Răng cối nhỏ 2 trên (15, 25)
+!fig2 g:3-77#0,.26,1,1 | Răng 25, phía nhai. | 78 || g:3-79 | Hốc tủy răng cối nhỏ 2 trên. | 78
+|Tiêu chí|**Răng 14**|**Răng 15**|
+|Hình dạng|Góc cạnh|**Tròn**|
+|Gờ múi ngoài|Gần **dài** hơn xa|Gần **ngắn** hơn xa|
+|Chiều cao hai múi|Múi ngoài cao hơn|**Gần bằng nhau**|
+|Mặt gần|Lõm|Không lõm rõ|
+|Rãnh giữa|**Dài**, ít rãnh phụ|**Ngắn**, nhiều rãnh phụ|
+|Chân|Thường **2**|Thường **1**|
+!nn Răng 14: gờ múi gần dài, lõm gần, rãnh gờ bên gần, hai chân, hai ống tủy. // Răng 15: tròn, hai múi bằng nhau, rãnh giữa ngắn, một chân.
+# Răng cối nhỏ 1 dưới (34, 44)
+!fig v:np6-18 | Răng cối nhỏ 1 dưới phải (44) nhìn từ năm phía. | 142
+|Kích thước (mm)|34, 44|35, 45|
+|Cao thân răng|8,5|8,0|
+|Dài chân răng|14,0|14,5|
+|Gần – xa thân răng|7,0|7,0|
+|Ngoài – trong thân răng|7,5|8,0|
+|Tuổi mọc|10–12|11–12|
+Răng 34 giống **răng nanh** hơn giống răng cối:
+- Múi ngoài lớn, nhọn. Múi trong **rất nhỏ**, không ăn khớp.
+- **Gờ ngang** nối hai múi, chia mặt nhai thành hố gần và hố xa.
+- Có **rãnh gần trong**.
+- **Mặt gần nhỏ hơn mặt xa**. Đây là ngoại lệ của quy luật 4.
+!warn Thân răng 34, 44 nghiêng nhiều vào trong. Tạo xoang mặt nhai phải nghiêng mũi khoan theo thân răng. Khoan vuông góc với mặt phẳng nhai chung dễ **chạm sừng tủy ngoài** hoặc phá múi trong.
+# Răng cối nhỏ 2 dưới (35, 45)
+!fig v:np6-19 | Răng cối nhỏ 2 dưới phải (45) nhìn từ năm phía. | 142
+|Dạng|Rãnh|Ghi chú|
+|**Ba múi** (một ngoài, hai trong)|Chữ **Y**, có hố giữa|Hay gặp hơn. Mặt trong có thể rộng hơn mặt ngoài|
+|**Hai múi**|Chữ **H** hoặc **U**|Không có hố giữa|
+Ở dạng ba múi, múi **gần trong** lớn hơn múi **xa trong**.
+!fig2 g:3-111#0,.25,1,1 | Răng cối nhỏ 2 dưới: a. rãnh chữ Y; b. rãnh chữ H. | 78 || g:3-107 | Biến thể số múi trong và hình dạng chân răng ở răng cối nhỏ dưới. | 78
+!vd Ca ngắn: Chuẩn bị đặt implant vùng răng 35. Lưỡi khoan đi gần tới chóp răng 35 cũ. // **Lỗ cằm** thường nằm gần chóp răng cối nhỏ 2 dưới, hoặc giữa hai răng cối nhỏ. // Phải đo trên CBCT, chừa khoảng an toàn với thần kinh cằm, vì tổn thương gây tê môi dưới.
+!truyen Răng 14 và răng 15 giống nhau khi nhìn thoáng qua. Gờ múi gần dài hơn, lõm gần và rãnh giữa dài là ba dấu hiệu của răng 14.
+!nn Răng 34: giống răng nanh, múi trong rất nhỏ, gờ ngang, mặt gần nhỏ hơn mặt xa. // Răng 35: thường ba múi, rãnh chữ Y. // Lỗ cằm nằm gần chóp răng 35.
+# Bảng nhận răng nhanh
+|Dấu hiệu|Răng|
+|Bầu dục, rãnh giữa dài, lõm gần, hai chân|**Cối nhỏ 1 trên**|
+|Bầu dục tròn, rãnh giữa ngắn, hai múi bằng nhau|**Cối nhỏ 2 trên**|
+|Tròn, múi trong bé xíu, có gờ ngang|**Cối nhỏ 1 dưới**|
+|Vuông tròn, ba múi, rãnh Y|**Cối nhỏ 2 dưới**|
+?? Một răng cối nhỏ có hai múi cân nhau, đỉnh múi ngoài lệch về phía có mặt bên lõm sâu hay lệch về phía đối diện? Đây là răng 14.
+=> Lệch về phía đối diện. Lõm sâu là mặt gần, còn đỉnh múi ngoài của răng 14 lệch về phía xa vì gờ múi gần dài hơn.
+?? Người bệnh cần nhổ bốn răng cối nhỏ để chỉnh nha. Răng nào dễ gãy chân nhất và vì sao?
+=> Răng cối nhỏ 1 trên. Răng này thường có hai chân mảnh, chẽ ở phần ba giữa hoặc phần ba chóp. Cần lung lay nhẹ theo chiều ngoài trong và hạn chế xoay.
+?? Răng 45 được làm mão với một múi trong duy nhất, dù răng 35 có ba múi. Chức năng nhai có bị ảnh hưởng không?
+=> Thường không đáng kể vì múi trong răng dưới là múi hướng dẫn. Múi ngoài là múi chịu mới giữ độ cao. Tuy vậy, nên làm theo răng cùng tên bên kia để giữ rãnh thoát và cân xứng.

@@ -1,0 +1,62 @@
+> Răng không đứng một mình. Chúng xếp thành cung, nghiêng theo hướng lực, và được môi, má, lưỡi giữ ở hai phía. Hiểu điều này, bạn sẽ biết vì sao răng xô lệch và vì sao hàm giả bị bật.
+# Bộ răng vĩnh viễn hình thành
+|Tuổi|Răng mọc|
+|**6–7**|Răng cối lớn 1, răng cửa giữa dưới|
+|**7–9**|Răng cửa giữa trên, các răng cửa bên|
+|**9–12**|Răng nanh, răng cối nhỏ|
+|**12–13**|Răng cối lớn 2|
+|**17–25**|Răng cối lớn 3, hoặc không mọc|
+**Trình tự thường gặp:**
+- Hàm **trên**: 6 – 1 – 2 – 4 – 5 – **3** – 7.
+- Hàm **dưới**: 6 – 1 – 2 – **3** – 4 – 5 – 7.
+**Khoảng leeway** là phần dư ra khi răng nanh sữa và hai răng cối sữa được thay bằng răng nanh và hai răng cối nhỏ nhỏ hơn. Mỗi bên dư khoảng 0,9 mm ở hàm trên và 1,8 mm ở hàm dưới (con số thay đổi theo tài liệu). Khoảng này cho răng cối lớn 1 dịch ra trước một chút.
+!vd Ca ngắn: Bé 7 tuổi mất sớm răng 85 do sâu. // Răng 46 vừa mọc sẽ trượt ra trước, chiếm chỗ của răng 45. // Vì vậy giữ răng cối sữa tới tuổi thay, hoặc cân nhắc khí cụ giữ khoảng.
+# Hình dạng cung răng
+!fig g:2-11 | Ba dạng cung răng thường gặp. | 90
+|Dạng|Đặc điểm|
+|**Ellipse**|Rộng dần rồi khép lại ở phía sau|
+|**Parabol**|Trước tròn, hai bên tỏa rộng ra sau|
+|**Chữ U** (vuông)|Trước rộng và thẳng, hai bên gần song song|
+**Cung răng trên lớn hơn** và trùm ra ngoài cung răng dưới.
+# Các đường cong cắn khớp
+Mặt nhai các răng không nằm trên một mặt phẳng.
+!fig2 c:f083 | Đường cong Spee, nhìn từ phía bên. | 78 || c:f084 | Đường cong Wilson, nhìn từ phía trước. | 78
+|Đường cong|Nhìn từ|Nối|Ý nghĩa|
+|**Spee**|**Bên**|Đỉnh răng nanh dưới với đỉnh các múi ngoài răng sau dưới|Răng sau rời nhau khi hàm ra trước|
+|**Wilson**|**Trước**|Đỉnh múi ngoài và múi trong hai bên|Múi chịu nhận lực dọc theo trục|
+|**Mặt cầu Monson**|Ba chiều|Gộp Spee và Wilson, bán kính khoảng 10 cm|Mô hình lý thuyết|
+**Vì sao có đường cong Wilson?** Răng sau dưới nghiêng vào trong, răng sau trên nghiêng ra ngoài. Nối đỉnh múi hai bên lại thì thành đường cong lõm lên trên.
+**Mặt phẳng nhai** là mặt phẳng tưởng tượng đại diện cho các đường cong này. Người ta dùng nó làm chuẩn khi lên răng giả.
+!fig g:2-14 | Mặt phẳng nhai là sự tổng hợp các đường cong cắn khớp. | 90
+!nn Spee nhìn từ bên, Wilson nhìn từ trước. // Hàm trên: răng nanh mọc sau răng cối nhỏ. Hàm dưới: răng nanh mọc trước. // Cung trên trùm ngoài cung dưới.
+# Trục răng
+Răng không cắm thẳng đứng. Độ nghiêng của răng theo hướng lực nhai.
+!fig2 g:2-16 | Trục các răng trên, nhìn từ phía trước và phía bên. | 78 || g:2-17 | Trục các răng dưới, nhìn từ phía trước và phía bên. | 78
+|Răng|Hướng nghiêng|
+|**Răng cửa trên**|Nghiêng ra môi nhiều nhất, khoảng 28° so với đường thẳng đứng|
+|**Răng cối nhỏ trên**|Gần vuông góc với mặt phẳng nhai|
+|**Răng cối lớn trên**|Thân hơi nghiêng ra **ngoài**|
+|**Răng sau dưới**|Thân nghiêng vào **trong** và về phía **gần**, tăng dần ra sau|
+!warn Khi mở tủy hoặc đặt chốt ở **răng cối lớn dưới**, mũi khoan phải theo trục răng, tức nghiêng về phía lưỡi. Khoan thẳng đứng theo phương trọng lực dễ **thủng mặt trong** thân răng.
+!vd Ca ngắn: Sinh viên mở tủy răng 47 nghiêng gần sau khi mất răng 46. Khoan mãi không thấy buồng tủy, chảy máu ở mặt gần. // Mũi khoan đi thẳng trong khi răng đã nghiêng, nên thủng thành gần. // Trước khi khoan, xem trục răng trên phim và so với mặt ngoài của răng.
+# Môi, má, lưỡi giữ cung răng
+Phía ngoài có **môi và má** ép vào. Phía trong có **lưỡi** đẩy ra. Răng nằm ở nơi hai lực cân bằng, gọi là **khoảng trung hòa**.
+!fig2 g:2-18 | Môi, má, lưỡi và khoảng trung hòa: a. vùng răng trước; b. vùng răng sau. | 78 || g:2-19 | Cung răng trên trùm ngoài giúp giữ má và lưỡi khỏi mặt nhai. | 78
+|Mất cân bằng|Răng bị sao|
+|Mút tay, đẩy lưỡi|Răng cửa trên chìa, cắn hở|
+|Thở miệng|Lưỡi hạ thấp, má ép vào: cung răng trên hẹp|
+|Sẹo co môi|Răng cửa nghiêng vào trong|
+|Lưỡi to|Răng thưa, tỏa ra|
+!vd Ứng dụng: Hàm giả toàn bộ dưới bật lên mỗi khi người bệnh nói. // Răng giả lên quá về phía lưỡi nên lưỡi đẩy hàm. // Cần lên răng trong khoảng trung hòa, nơi lực môi má và lực lưỡi cân bằng.
+## Cung răng bảo vệ lại má và lưỡi
+- **Múi ngoài răng trên** đẩy má ra xa mặt nhai.
+- **Múi trong răng dưới** đẩy lưỡi vào trong.
+Khi răng sau bị **cắn chéo**, trật tự này đảo ngược và người bệnh hay cắn phải má.
+!truyen Răng đứng yên được là nhờ môi má ở ngoài và lưỡi ở trong cân lực với nhau. Mất cân bằng lâu ngày thì răng dịch chuyển.
+!nn Khoảng trung hòa: môi má cân bằng với lưỡi. // Múi ngoài trên giữ má, múi trong dưới giữ lưỡi. // Răng sau dưới nghiêng trong và nghiêng gần: khoan theo trục răng.
+?? Người bệnh chỉnh nha xong bỏ hàm duy trì, vẫn còn tật đẩy lưỡi. Điều gì có thể xảy ra?
+=> Lưỡi tiếp tục đẩy răng cửa ra trước và làm hở. Răng sẽ về vị trí cân bằng mới theo lực lưỡi. Cần tập bỏ tật đẩy lưỡi song song với mang hàm duy trì.
+?? Vì sao đường cong Wilson hợp lý với quy luật 5 ở Bài 3?
+=> Quy luật 5 nói ra sau thì múi ngoài thấp dần, múi trong cao dần. Ở răng trên, múi trong dài hơn nên khi răng nghiêng ra ngoài, đỉnh múi ngoài và trong tạo đường cong ngang rõ dần về phía sau.
+?? Người bệnh hay cắn phải má bên trái sau khi làm cầu răng trên trái. Nên kiểm tra gì?
+=> Kiểm tra độ phủ ngoài của múi ngoài răng trên so với răng dưới. Nếu múi ngoài cầu răng không trùm ra ngoài đủ, má không được đẩy ra và bị kẹp khi nhai.

@@ -1,0 +1,38 @@
+> Răng người rất giống răng vượn, nhưng khác ở vài điểm quyết định: răng nanh nhỏ, cung răng loe, răng khôn yếu dần. Hiểu các điểm này sẽ giúp bạn hiểu vì sao người hay thiếu chỗ cho răng khôn.
+# Bộ Linh trưởng
+**Linh trưởng** gồm vượn cáo, khỉ, vượn và người. Đặc điểm chung: ngón cái đối diện, hai mắt nhìn ra trước, não lớn, **ăn tạp**. Răng hàm có múi thấp và tròn.
+|Nhóm|Đại diện|Răng tiền hàm mỗi phần tư|Tổng số răng|
+|**Nguyên hầu**|Vượn cáo, cu li|3|36|
+|**Khỉ châu Mỹ**|Khỉ đuôi sóc|3|36 (vài loài 32)|
+|**Khỉ châu Phi, châu Á**|Khỉ đuôi dài, voọc|**2**|32|
+|**Vượn và người**|Vượn, đười ươi, gorilla, tinh tinh, người|**2**|32|
+!nn Khỉ châu Mỹ có 3 răng tiền hàm, nhóm có người chỉ có 2. // Răng hàm linh trưởng: múi thấp, tròn, ăn tạp.
+# Nguyên hầu và khỉ
+!fig2 g:5-50 | Vượn cáo: răng cửa và răng nanh dưới chìa ra trước như chiếc lược. | 78 || g:5-56b | Sọ khỉ đầu chó: răng nanh rất lớn. | 78
+- **Vượn cáo** có **lược răng**: sáu răng trước dưới mảnh, chìa ra trước, dùng để chải lông.
+- **Khỉ châu Phi, châu Á** có răng hàm **hai gờ ngang**: bốn múi nối thành hai cặp.
+- Răng nanh trên lớn, được **mài** bởi răng tiền hàm dưới thứ nhất. Có **khe thưa** để chứa răng nanh.
+**Khe thưa** (diastema) là khoảng trống giữa hai răng, nơi răng nanh đối diện nằm vào khi ngậm miệng.
+!vd Liên hệ lâm sàng: Trẻ em có **khe linh trưởng** ở bộ răng sữa, gần răng nanh trên và xa răng nanh dưới. // Vị trí này giống khe thưa ở khỉ, nên có tên đó. // Ở trẻ, khe này là bình thường và có lợi khi thay răng.
+# Vượn nhân hình và người
+!fig2 g:5-57 | Cung răng người và các linh trưởng khác. | 78 || g:5-58 | So sánh bộ răng Ramapithecus, tinh tinh và người. | 78
+|Đặc điểm|Vượn nhân hình|**Người**|
+|**Cung răng**|Hình **chữ U**, hai bên song song|Hình **parabol**, loe ra sau|
+|**Răng cửa**|To, nghiêng ra trước|Nhỏ hơn, đứng hơn, răng trên phủ ngoài răng dưới|
+|**Răng nanh**|To, nhô cao; con đực to hơn hẳn|Nhỏ, gần ngang mặt phẳng cắn; ít khác nhau theo giới|
+|**Khe thưa**|Có|Không (trừ khe linh trưởng ở răng sữa)|
+|**Răng tiền hàm trên**|Ba chân|Một hoặc hai chân|
+|**Răng hàm lớn nhất**|Răng thứ **hai**|Răng thứ **nhất**|
+|**Răng hàm dưới**|Đều năm múi|Răng 6 năm múi, răng 7 thường bốn múi|
+## Mẫu Y5 cổ xưa
+Răng hàm dưới của vượn có **năm múi** và rãnh hình **chữ Y**. Mẫu này có ở hóa thạch vượn cổ *Dryopithecus*, nên gọi là mẫu Dryopithecus. Ở người, mẫu Y5 còn giữ ở **răng cối lớn 1 dưới**.
+!fig v:nhai36 | Răng 36 người vẫn giữ mẫu Y5 của vượn cổ. | 115
+Răng cối lớn 2 dưới của người mất múi xa, rãnh thành dấu cộng (+4).
+!truyen Cung răng người ngắn lại và loe ra sau, răng nanh nhỏ đi. Vì hàm ngắn nhanh hơn răng nhỏ đi nên răng khôn hay thiếu chỗ.
+!nn Vượn: cung chữ U, nanh lớn, có khe thưa, răng hàm 2 lớn nhất. // Người: cung parabol, nanh nhỏ, răng 6 lớn nhất. // Mẫu Y5 còn ở răng 6 dưới.
+?? Tìm được một hàm dưới hóa thạch: cung răng hình parabol, răng nanh nhỏ không nhô, không có khe thưa. Gần với người hay vượn?
+=> Gần với người. Cung parabol, răng nanh nhỏ và không có khe thưa là ba dấu hiệu của nhánh người. Cần xem thêm răng cối nhỏ dưới thứ nhất có mặt mài răng nanh không.
+?? Vì sao răng nanh nhỏ lại giúp người nhai đa hướng hơn?
+=> Răng nanh lớn khóa hai hàm lại, khiến hàm khó đưa sang bên. Răng nanh nhỏ cho hàm trượt ngang nhẹ nhàng, phù hợp với nghiền thức ăn đa dạng.
+?? Người bệnh hỏi vì sao răng khôn "vô dụng" mà vẫn mọc. Giải thích ngắn gọn thế nào?
+=> Tổ tiên có hàm dài và ăn thức ăn thô nên cần đủ ba răng cối lớn. Hàm người ngày nay ngắn lại, nhưng gen tạo răng khôn vẫn còn ở phần lớn người. Vì vậy răng vẫn hình thành trong khi chỗ mọc không đủ.

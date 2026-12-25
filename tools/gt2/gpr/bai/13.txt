@@ -1,0 +1,72 @@
+> Khám miệng trẻ 7 tuổi, bạn sẽ gặp răng sữa và răng vĩnh viễn đứng cạnh nhau. Nhầm răng 75 với răng 36 là lỗi có thật. Bài này giúp bạn nhận ra từng răng sữa.
+# Răng cửa sữa
+|Răng (mm)|Cao thân|Gần – xa|Dài chân|
+|Cửa giữa trên|6,0|**6,5**|10,0|
+|Cửa bên trên|5,6|5,1|11,4|
+|Cửa giữa dưới|5,0|4,2|9,0|
+|Cửa bên dưới|5,2|4,1|10,0|
+!fig v:np6-24 | Răng cửa giữa sữa trên phải (51) nhìn từ năm phía. | 142
+**Răng cửa giữa sữa trên** (51, 61) là răng cửa duy nhất có thân **rộng hơn cao**. Mặt ngoài nhẵn, **không có nụ, không có rãnh**. Cổ thắt rõ, cingulum lớn.
+**Răng cửa bên sữa trên** (52, 62) nhỏ hơn, thân **cao hơn rộng**, góc xa tròn.
+!fig v:np6-29 | Răng cửa giữa sữa dưới phải (81) nhìn từ năm phía. | 142
+**Răng cửa sữa dưới** nhỏ. Răng giữa đối xứng, răng bên có góc xa tròn hơn.
+!tip Răng cửa vừa mọc có **ba nụ** ở rìa cắn thì đó là răng **vĩnh viễn**. Răng cửa sữa không bao giờ có nụ.
+# Răng nanh sữa
+!fig v:np6-26 | Răng nanh sữa trên phải (53) nhìn từ năm phía. | 142
+|Tiêu chí|**Nanh sữa trên**|**Nanh sữa dưới**|
+|Thân|Hình **thoi**, rộng gần bằng cao|Hẹp, cao hơn rộng|
+|Gờ múi|Gờ **gần dài hơn** gờ xa|Gờ xa dài hơn gờ gần|
+|Cingulum|Lớn|Mờ|
+|Tuổi mọc|Khoảng 18 tháng|Khoảng 17–18 tháng|
+**Nanh sữa trên** là ngoại lệ: mọi răng nanh khác đều có gờ múi gần **ngắn** hơn.
+!nn Cửa giữa sữa trên: rộng hơn cao, không nụ. // Nanh sữa trên: hình thoi, gờ múi gần dài hơn.
+# Răng cối sữa
+|Răng (mm)|Cao thân|Gần – xa|Ngoài – trong|
+|Cối sữa 1 trên|5,1|7,3|8,5|
+|Cối sữa 2 trên|5,7|8,2|10,0|
+|Cối sữa 1 dưới|6,0|7,7|7,0|
+|Cối sữa 2 dưới|5,5|**9,9**|8,7|
+Có một quy tắc rất tiện:
+- **Cối sữa 2** giống **răng cối lớn 1 vĩnh viễn cùng hàm**, thu nhỏ lại.
+- **Cối sữa 1** có hình dạng riêng, với **gờ cổ nổi rõ ở góc gần ngoài**.
+## Cối sữa 1 trên (54, 64)
+!fig v:np6-27 | Răng cối sữa 1 trên phải (54) nhìn từ năm phía. | 142
+Hình dạng ở giữa răng cối nhỏ và răng cối lớn. Hai múi lớn, thêm một hoặc hai múi nhỏ. Ba chân mảnh, dang rộng.
+## Cối sữa 2 trên (55, 65)
+!fig v:np6-28 | Răng cối sữa 2 trên phải (55) nhìn từ năm phía. | 142
+Giống **răng 16** thu nhỏ: bốn múi, có gờ chéo, có thể có **núm Carabelli**.
+## Cối sữa 1 dưới (74, 84)
+!fig v:np6-32 | Răng cối sữa 1 dưới phải (84) nhìn từ năm phía. | 142
+**Không giống răng nào khác.** Bốn múi, múi gần ngoài lớn nhất. **Gờ ngang** chia mặt nhai thành trũng gần nhỏ và trũng xa lớn. Gờ cổ góc gần ngoài rất nổi.
+!vd Ứng dụng: Đặt mão thép răng 84, mão cứ kênh ở góc gần ngoài. // Gờ cổ ở đó lồi mạnh, mão phải bật qua chỗ lồi mới xuống. // Chọn mão vừa kích thước gần xa, uốn bờ cổ cho ôm phía dưới gờ này. Đây cũng là chỗ giúp mão bám chắc.
+## Cối sữa 2 dưới (75, 85)
+!fig v:np6-33 | Răng cối sữa 2 dưới phải (85) nhìn từ năm phía. | 142
+Giống **răng 46** thu nhỏ: năm múi, rãnh chữ Y. Khác ở chỗ **ba múi ngoài gần bằng nhau**.
+Chiều gần xa 9,9 mm, trong khi răng cối nhỏ 2 thay nó chỉ khoảng 7 mm. Phần dư này là nguồn chính của **khoảng leeway** hàm dưới.
+!nn Cối sữa 2 giống răng 6 cùng hàm. // Cối sữa 1 có gờ cổ gần ngoài nổi. // Cối sữa 1 dưới không giống răng nào. // Răng 75, 85: ba múi ngoài bằng nhau.
+# Răng 75 hay răng 36?
+!fig2 g:4-12 | Răng cối sữa 2 dưới trái (75). | 78 || g:3-153 | Răng cối lớn 1 dưới trái (36): 19. múi gần ngoài; 21. múi xa ngoài; 23. múi xa. | 78
+|Tiêu chí|**Răng 75**|**Răng 36**|
+|Vị trí từ đường giữa|Thứ **5**|Thứ **6**|
+|Màu|Trắng đục|Vàng hơn, trong hơn|
+|Cổ răng|Thắt rõ|Thắt ít|
+|Ba múi ngoài|Gần bằng nhau|Múi xa nhỏ hẳn|
+|Mặt nhai ở trẻ 7 tuổi|Đã **mòn**|Còn sắc, rãnh sâu|
+|Trên phim|Chân dang, có mầm răng 35 ở giữa|Không có mầm phía dưới|
+!vd Ca ngắn: Bé 7 tuổi, phiếu ghi "nhổ răng 75". Học viên nhìn vào miệng, thấy răng to nhất phía trong cùng có lỗ sâu và chuẩn bị nhổ. // Răng trong cùng ở tuổi này là **răng 36**, răng vĩnh viễn. // Đếm từ đường giữa: 71, 72, 73, 74, 75 rồi mới tới 36. Đối chiếu phim trước khi gây tê.
+!truyen Nhìn răng của trẻ phải đếm từ đường giữa, xem màu và xem phim. Răng 6 vĩnh viễn đứng ngay sau răng cối sữa 2 và rất giống nó.
+# Bảng nhớ nhanh
+|Răng sữa|Dấu hiệu chính|
+|Cửa giữa trên|Rộng hơn cao, không nụ|
+|Nanh trên|Hình thoi, gờ múi gần dài|
+|Cối 1 trên|Giữa cối nhỏ và cối lớn, gờ cổ gần ngoài|
+|Cối 2 trên|Răng 16 thu nhỏ|
+|Cối 1 dưới|Không giống răng nào, gờ ngang|
+|Cối 2 dưới|Răng 46 thu nhỏ, ba múi ngoài bằng nhau|
+!nn Đếm từ đường giữa, không đoán theo kích thước. // Răng 6 mọc phía sau răng cối sữa 2. // Trẻ 6–12 tuổi luôn đối chiếu tuổi, màu, phim.
+?? Bé 6 tuổi có một răng cửa trên mới mọc, rìa cắn có ba nụ, to hơn hẳn răng bên cạnh. Mẹ lo răng này "to quá". Giải thích?
+=> Đây là răng cửa vĩnh viễn. Răng vĩnh viễn có kích thước như người lớn ngay khi mọc, trong khi mặt bé còn nhỏ. Khi mặt lớn lên, tỷ lệ sẽ cân đối hơn. Ba nụ sẽ mòn dần.
+?? Trên phim cánh cắn của trẻ, vì sao nhìn thấy bóng một răng nhỏ nằm giữa hai chân của răng cối sữa?
+=> Đó là mầm răng cối nhỏ đang phát triển, nằm được giữa các chân nhờ chân răng cối sữa dang rộng. Đây là hình ảnh bình thường và là lý do không nạo sâu khi nhổ răng cối sữa.
+?? Răng 55 có một núm nhỏ ở mặt trong. Đó là gì và cần chú ý gì?
+=> Núm Carabelli, thường gặp ở răng cối sữa 2 trên và răng cối lớn 1 trên. Rãnh quanh núm dễ đọng mảng bám nên cần chải kỹ và trám bít nếu rãnh sâu.

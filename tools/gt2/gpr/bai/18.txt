@@ -1,0 +1,45 @@
+> Răng là phần cứng nhất cơ thể nên còn lại lâu nhất dưới đất. Phần lớn điều chúng ta biết về tổ tiên loài người là nhờ răng và xương hàm. Bài này kể câu chuyện đó và rút ra lý do người hiện đại hay chen chúc răng.
+# Dòng thời gian
+Các mốc thời gian dưới đây là gần đúng và có thể thay đổi khi có hóa thạch mới.
+|Hóa thạch|Thời gian (trước đây)|Răng và hàm|
+|**Vượn cổ** (Proconsul, Dryopithecus)|20–10 triệu năm|Mẫu **Y5**, răng nanh lớn|
+|**Ardipithecus**|Khoảng 4,4 triệu năm|Răng nanh đã nhỏ, men mỏng|
+|**Australopithecus**|4–2 triệu năm|Đi thẳng, não nhỏ. Răng sau **lớn**, men dày|
+|**Paranthropus**|2,5–1,2 triệu năm|Răng sau **khổng lồ**, răng cửa nhỏ, cơ nhai rất khỏe|
+|**Homo habilis**|2,4–1,5 triệu năm|Làm công cụ đá. Răng sau nhỏ lại|
+|**Homo erectus**|1,9 triệu – 100 nghìn năm|Không có cằm. Răng cửa **hình xẻng**|
+|**Neanderthal**|400–40 nghìn năm|Não lớn, không có cằm. Răng cối có **buồng tủy lớn**|
+|**Homo sapiens**|Từ 300 nghìn năm|Răng nhỏ, **có cằm**, răng khôn hay thiếu|
+!fig2 g:5-82 | Sọ nhìn nghiêng: A. tinh tinh; B. Homo erectus; C. người hiện đại. | 78 || g:5-79 | Australopithecus africanus (trái) và Paranthropus robustus (phải). | 78
+!tip Một câu để nhớ: đi thẳng có **trước**, não lớn có **sau**. Răng nanh nhỏ lại từ rất sớm, răng sau nhỏ lại muộn hơn.
+!nn Răng nanh nhỏ sớm, răng sau nhỏ muộn. // Paranthropus: răng sau khổng lồ. // Chỉ người hiện đại có cằm rõ.
+# Taurodontism
+Răng cối của người Neanderthal hay có **thân chung rất dài** và **buồng tủy lớn** kéo xuống phía chóp. Hiện tượng này gọi là **taurodontism**. Ngày nay vẫn gặp ở một số người, đôi khi đi kèm hội chứng di truyền.
+!fig g:5-90 | Răng có buồng tủy lớn (taurodontism). | 75
+!vd Ca ngắn: Mở tủy răng 47, khoan qua trần tủy rồi mà mãi không thấy sàn tủy. // Phim cho thấy buồng tủy kéo dài, chẽ nằm ở 1/3 chóp: **taurodontism**. // Lỗ ống tủy nằm rất sâu, cần đèn, kính phóng đại, và đừng nhầm sàn tủy với chỗ thủng chẽ.
+# Răng thay đổi theo quy luật nào?
+- **Răng nhỏ dần**, hình dạng thay đổi ít.
+- Trong nhóm răng cối lớn, răng **3 và 2 giảm nhiều hơn răng 1**.
+- Số múi giảm ở răng 7 và răng 8. Chân răng từ dang rộng thành **chụm**.
+- **Xương hàm giảm nhanh hơn răng.** Đây là điểm quan trọng nhất với bác sĩ.
+|Người cổ|Người hiện đại|
+|Thức ăn thô, lẫn sạn|Thức ăn mềm, chín|
+|Răng mòn nhiều cả mặt nhai lẫn **mặt bên**|Răng ít mòn|
+|Cung răng ngắn lại dần, đủ chỗ cho răng khôn|Cung răng giữ nguyên, **thiếu chỗ**|
+|Hàm chịu lực nhiều, phát triển tốt|Hàm nhỏ hơn|
+!vd Áp dụng khi tư vấn: Người bệnh hỏi "Hồi xưa ông bà đâu có nhổ răng khôn?" // Người xưa ăn thô, răng mòn cả mặt bên nên cung răng ngắn lại, chừa chỗ cho răng khôn. // Ngày nay ăn mềm, răng ít mòn, hàm nhỏ hơn nên răng khôn hay kẹt.
+# Mặt và sọ
+- Não lớn lên, sọ não phình ra phía trên và phía trước.
+- **Khối mặt lùi** ra sau và xuống dưới sọ não.
+- **Cằm** xuất hiện, thay cho gờ xương mặt trong ở vượn.
+- Thanh quản hạ thấp, tạo điều kiện cho tiếng nói.
+- **Thơ ấu kéo dài**: răng cối lớn mọc rải ra ở 6, 12, 18 tuổi, chờ hàm lớn lên.
+!fig g:5-89#0,.63,1,.985 | Sọ người hiện đại (trái) và Neanderthal (phải): trán, gờ trên ổ mắt và khối mặt khác nhau rõ. | 100
+!truyen Xương hàm nhỏ lại nhanh hơn răng, thức ăn mềm làm răng ít mòn. Hai điều này khiến người hiện đại hay chen chúc và kẹt răng khôn.
+!nn Hàm giảm nhanh hơn răng: chen chúc, răng khôn kẹt. // Răng 8 và 7 giảm nhiều hơn răng 6. // Mặt lùi xuống dưới sọ não, có cằm.
+?? Vì sao nhà khảo cổ xem mức mòn răng cối lớn để đoán tuổi khi chết?
+=> Ba răng cối lớn mọc cách nhau khoảng sáu năm. Khi mọc hết, răng 6 đã dùng nhiều hơn răng 7 sáu năm, răng 7 nhiều hơn răng 8 sáu năm. So mức mòn giữa ba răng biết được tốc độ mòn của quần thể rồi suy ra tuổi.
+?? Tỷ lệ thiếu răng khôn bẩm sinh tăng dần theo thời gian phù hợp với quy luật nào?
+=> Quy luật giảm kích thước và số lượng ở răng cuối mỗi nhóm. Răng 8 là răng cuối của nhóm răng cối lớn nên biến đổi và mất đi nhiều nhất.
+?? Nếu trẻ em ngày nay ăn thức ăn dai hơn thì có chắc chắn tránh được chen chúc không?
+=> Không chắc chắn. Lực nhai có ảnh hưởng đến phát triển xương hàm, nhưng chen chúc còn do di truyền kích thước răng và hàm, thở miệng, mất răng sữa sớm. Ăn dai hợp lý có lợi nhưng không thay được theo dõi nha khoa.

@@ -1,0 +1,65 @@
+> Chỉ cần nhìn bộ răng, nhà động vật học đoán được con vật ăn gì. Bài này không bắt bạn nhớ hết các loài. Hãy nhớ một nguyên tắc: thức ăn nào, răng và khớp ấy.
+# Thức ăn quyết định bộ răng
+|Cách ăn|Răng và hàm|Ví dụ|
+|**Bắt và nuốt**|Răng nón nhọn, giống nhau, không nhai|Cá, rắn, cá sấu, cá heo|
+|**Ăn côn trùng**|Nhiều múi nhọn sắc|Chuột chù, dơi|
+|**Ăn thịt**|Răng nanh lớn, răng cắt như lưỡi kéo, hàm đóng mở như bản lề|Chó, mèo, sư tử|
+|**Gặm nhấm**|Răng cửa mọc suốt đời, tự mài sắc|Chuột, sóc|
+|**Ăn cỏ**|Răng sau rộng, thân cao, hàm đưa ngang|Bò, ngựa|
+|**Ăn tạp**|Múi **thấp và tròn**, răng nanh vừa|Lợn, gấu, **người**|
+!nn Người thuộc nhóm ăn tạp: múi thấp, tròn, khớp vừa xoay vừa trượt.
+# Ba cách gắn răng vào hàm
+|Kiểu|Răng gắn thế nào|Gặp ở|
+|**Acrodont**|Hàn trên **đỉnh** xương hàm|Nhiều loài cá, một số thằn lằn|
+|**Pleurodont**|Dính vào **mặt trong** bờ xương|Ếch, kỳ đà|
+|**Thecodont**|Chân nằm trong **ổ xương**|Cá sấu, thú, **người**|
+!fig2 g:5-6 | Hàm dưới thằn lằn: răng dính liền vào xương. | 78 || g:5-4b#0,0,.85,.69 | Hàm cá mập: nhiều hàng răng xếp sẵn để thay. | 78
+!vd Liên hệ lâm sàng: Răng được cắm lại sau khi rơi ra ngoài quá lâu, dây chằng nha chu chết. // Răng hàn thẳng vào xương, gọi là **dính khớp**. // Về hình thức, răng này giống kiểu gắn acrodont: cứng ngắc, gõ kêu thanh, không di chuyển được bằng chỉnh nha.
+# Cá, lưỡng cư, bò sát
+- **Cá mập**: răng là vảy da biến đổi, xếp nhiều hàng. Răng rụng thì hàng sau tiến lên thay.
+- **Rắn**: răng cong về phía sau để giữ mồi. Rắn độc có răng dẫn nọc.
+- **Cá sấu**: răng nón nằm trong ổ xương như thú. Răng thay thế nằm ngay bên dưới.
+# Gặm nhấm
+!fig2 g:5-22 | Hàm dưới chuột: răng cửa dài chạy dưới các răng sau. | 78 || g:5-23 | Răng cửa chuột cắt ngang: men chỉ phủ mặt ngoài. | 78
+- **Răng cửa mọc suốt đời**, chân không bao giờ đóng chóp.
+- **Men chỉ có ở mặt ngoài.** Ngà phía sau mềm hơn nên mòn trước. Bờ cắn vì vậy luôn sắc như lưỡi đục.
+- Không có răng nanh, có khoảng trống dài sau răng cửa.
+Vì vậy chuột là động vật thí nghiệm phổ biến trong nghiên cứu men và ngà.
+# Ăn thịt
+!fig2 g:5-25 | Sọ báo nhìn nghiêng: răng nanh lớn, răng cắt. | 78 || g:5-27 | Hàm dưới chó nhìn từ phía nhai. | 78
+- **Răng nanh rất lớn** để giữ mồi.
+- **Răng cắt** (carnassial): răng tiền hàm 4 trên trượt ngoài răng hàm 1 dưới như hai lưỡi kéo.
+- Lồi cầu hình trụ nằm ngang trong hõm sâu. Hàm chỉ **đóng mở**, gần như không đưa ngang.
+|Loài|Công thức|Tổng|
+|Chó|3/3 – 1/1 – 4/4 – 2/3|42|
+|Mèo, sư tử|3/3 – 1/1 – 3/2 – 1/1|30|
+# Ăn cỏ
+!fig2 g:5-39b | Răng hàm trên của ngựa: mặt nhai rộng, nhiều nếp men. | 78 || g:5-44 | Răng hàm voi: nhiều phiến men xếp ngang. | 78
+Cỏ chứa **silic** nên làm răng mòn rất nhanh. Răng thích nghi theo hai cách:
+- **Thân răng rất cao** (hypsodont), mòn tới đâu trồi tới đó.
+- Mặt nhai có **men, ngà, xê măng xen kẽ**. Ngà mòn nhanh hơn nên men nhô lên thành gờ như cái giũa.
+|Loài|Điều thú vị|
+|**Bò, cừu**|Hàm trên không có răng cửa, thay bằng đệm sừng|
+|**Ngựa**|Răng cửa có hố trung tâm mòn dần, dùng để đoán tuổi|
+|**Voi**|Ngà là **răng cửa** trên. Răng hàm thay theo chiều **ngang**: răng sau đẩy răng trước ra|
+
+|Thuật ngữ|Thân răng|Ví dụ|
+|**Brachyodont**|Thấp, chân dài|**Người**, lợn|
+|**Hypsodont**|Rất cao, chậm có chân|Ngựa, bò|
+!vd Liên hệ lâm sàng: Răng người thuộc loại thân thấp, men không mọc thêm. // Người ăn đồ thô suốt đời hoặc nghiến răng nặng sẽ mòn hết men mà không có gì bù. // Vì vậy phải bảo vệ men sớm bằng máng nhai, thay đổi thói quen, không chờ mòn tới ngà.
+!truyen Răng chuột mòn thì mọc bù, răng cá mập rụng thì có hàng sau thay. Răng vĩnh viễn của người chỉ có một bộ nên phải giữ.
+!nn Gặm nhấm: men một mặt, mọc suốt đời. // Ăn thịt: răng cắt, khớp bản lề. // Ăn cỏ: thân cao, men – ngà – xê măng xen kẽ. // Người: thecodont, brachyodont.
+# Khớp thái dương hàm đi theo thức ăn
+|Nhóm|Lồi cầu và hõm khớp|Vận động chính|
+|**Ăn thịt**|Hình trụ ngang, hõm sâu|Đóng mở|
+|**Ăn cỏ**|Phẳng, rộng|Đưa ngang|
+|**Gặm nhấm**|Rãnh dọc trước sau|Ra trước, ra sau|
+|**Người**|Bầu dục, có đĩa khớp|Xoay và trượt, **đủ mọi hướng**|
+Khớp của người linh hoạt nên cũng dễ gặp rối loạn hơn khớp chỉ biết đóng mở.
+!nn Răng nào khớp nấy. // Khớp người đa hướng, hợp với ăn tạp.
+?? Bạn nhặt được một xương hàm có răng nanh to, răng sau dẹt sắc, lồi cầu nằm ngang như trục cửa. Con vật ăn gì và nhai thế nào?
+=> Ăn thịt. Răng nanh để giữ mồi, răng sau cắt như kéo. Lồi cầu nằm ngang chỉ cho hàm đóng mở, không nghiền ngang.
+?? Vì sao bờ cắn răng cửa chuột luôn sắc dù gặm đồ cứng liên tục?
+=> Men cứng chỉ phủ mặt ngoài, ngà phía sau mềm hơn và mòn nhanh hơn. Sự mòn không đều tạo bờ vát sắc. Răng mọc suốt đời nên chiều dài được bù lại.
+?? Người ăn chay toàn rau có cần răng khác người ăn thịt không?
+=> Không. Bộ răng người là bộ răng ăn tạp, múi thấp và tròn, khớp nhiều hướng nên nghiền được cả rau và thịt đã chế biến. Thức ăn nấu chín đã làm giảm nhiều nhu cầu chuyên biệt của răng.

@@ -1,0 +1,42 @@
+> Khi mang niềng, bạn di chuyển được răng vì có dây chằng nha chu. Răng cá thì không, vì nó hàn thẳng vào xương. Bài này giải thích hệ thống bám dính của người quý giá ở chỗ nào.
+# Răng bám vào cơ thể bằng ba đường
+|Đường bám|Vai trò|
+|**Biểu mô bám dính** (nướu với men)|Hàng rào chặn vi khuẩn|
+|**Tủy răng** qua lỗ chóp|Nuôi dưỡng, cảm giác|
+|**Xương ổ răng** qua dây chằng|Giữ răng về mặt **cơ học**|
+Chỉ đường thứ ba giữ răng đứng vững. Hai đường còn lại rất quan trọng về sinh học.
+# Từ răng hàn cứng đến răng có dây chằng
+!fig2 g:5-63 | Cá mập: răng bám vào sụn hàm bằng sợi. | 78 || g:5-66 | Cá meluc: răng bản lề có sợi đàn hồi. | 78
+|Nhóm|Cách bám|Hệ quả|
+|**Cá mập**|Sợi, vào sụn hàm|Răng dễ rụng, có hàng khác thay|
+|**Cá xương, ếch, thằn lằn**|Hàn cứng vào xương qua "xương bám"|Chắc nhưng không điều chỉnh được|
+|**Cá sấu**|Ổ xương và dây chằng|Gần giống thú|
+|**Thú, người**|**Xê măng – dây chằng nha chu – xương ổ răng**|Răng xê dịch nhẹ, giảm chấn, di chuyển được|
+**Kiểu bám có dây chằng lợi gì?**
+- **Giảm chấn** khi nhai vật cứng.
+- **Cảm nhận** lực để ngừng cắn đúng lúc.
+- Răng **mọc lên và di gần** để bù phần đã mòn.
+- **Chỉnh nha được**, vì xương tiêu và bồi theo lực qua dây chằng.
+!vd Ca ngắn: Bé 9 tuổi, răng 11 rơi ra ngoài 90 phút, để khô, được cắm lại. Hai năm sau răng 11 thấp hơn răng 21, gõ nghe tiếng thanh như gõ kim loại. // Dây chằng chết, xê măng hàn vào xương: **dính khớp**. // Răng bên cạnh vẫn tiếp tục mọc theo tăng trưởng nên răng 11 trông như thụt xuống. Không kéo được bằng chỉnh nha.
+!nn Người: xê măng – dây chằng – xương ổ. // Dây chằng giúp giảm chấn, cảm nhận, di chuyển răng. // Mất dây chằng: dính khớp.
+# Thay răng
+Răng thay thế phát triển từ **lá răng còn lại** ở phía lưỡi của mầm răng trước.
+!fig2 g:5-68 | Cá sấu: răng thay thế nằm trong hốc, dưới răng đang dùng. | 78 || g:5-70 | Cá: nhiều hàng răng thay thế. | 78
+|Kiểu thay|Diễn ra thế nào|Gặp ở|
+|**Luân phiên theo đợt**|Răng chẵn và răng lẻ thay xen kẽ|Cá, bò sát|
+|**Chiều đứng**|Răng mới ở dưới, làm tiêu chân răng cũ|Cá sấu, thú, **người**|
+|**Chiều ngang**|Răng sau đẩy răng trước ra|Voi|
+Thay luân phiên có lợi: lúc nào hàm cũng còn đủ răng để bắt mồi.
+## Ở người
+- **20 răng sữa** được thay bằng 20 răng vĩnh viễn.
+- **12 răng cối lớn** là răng kế tiếp, không thay răng nào.
+- Hết hai loạt là hết. Lá răng thoái triển.
+!vd Liên hệ lâm sàng: Phần lá răng còn sót lại có thể tạo **răng dư**, hoặc tạo nang và u có nguồn gốc răng. // Người bệnh hội chứng loạn sản xương đòn – sọ có rất nhiều răng dư ngầm. // Khi thấy nhiều răng dư, hãy nghĩ tới bệnh toàn thân và khám thêm.
+!truyen Răng người không hàn vào xương mà treo bằng dây chằng nha chu. Nhờ vậy răng chịu được lực và di chuyển được khi chỉnh nha.
+!nn Người thay răng theo chiều đứng. // 20 răng thay thế, 12 răng kế tiếp. // Lá răng còn sót: răng dư, nang, u.
+?? Vì sao implant không di chuyển được khi chỉnh nha, và đôi khi điều đó lại có lợi?
+=> Implant gắn trực tiếp với xương, không có dây chằng nha chu nên không có cơ chế tiêu và bồi xương theo lực nhẹ. Nhờ đứng yên, implant và vít chỉnh nha được dùng làm neo chặn để kéo răng khác.
+?? Vì sao không nên đặt implant cho trẻ đang lớn?
+=> Răng thật tiếp tục mọc và xương ổ tăng chiều cao theo tăng trưởng, còn implant đứng yên như răng dính khớp. Sau vài năm implant sẽ thấp hơn các răng bên cạnh.
+?? Răng sữa bị dính khớp có thể gây hậu quả gì cho răng cối nhỏ bên dưới?
+=> Răng sữa không tiêu chân bình thường và nằm thấp dần so với răng kế bên. Răng cối nhỏ có thể mọc chậm hoặc lệch, răng hai bên nghiêng vào khoảng trống. Cần theo dõi bằng phim và can thiệp đúng lúc.

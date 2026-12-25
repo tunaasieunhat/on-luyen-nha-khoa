@@ -1,0 +1,58 @@
+> Răng nanh có chân dài nhất bộ răng và thường là chiếc răng cuối cùng còn lại trong miệng. Nó đứng ở góc cung răng, giữ dáng khóe miệng và dẫn đường cho hàm khi nhai sang bên.
+# Đặc điểm chung
+Có **4 răng nanh**, mỗi phần tư hàm một răng.
+- Rìa cắn là **một múi** với gờ múi gần và gờ múi xa.
+- Một chân răng, **dài nhất** bộ răng.
+- Mặt trong có cingulum và **gờ lưỡi** chia mặt trong thành hai hõm.
+- Thân răng có **bốn thùy**: ba thùy ngoài và một thùy trong. Thùy giữa phát triển mạnh tạo thành múi.
+!fig g:3-50 | Hình ảnh đặc trưng của răng nanh: 10. đỉnh múi; 67. gờ múi gần; 68. gờ múi xa; 1, 2. góc cắn gần và xa. | 60
+**Vì sao răng nanh dẫn đường tốt?**
+- Chân dài và cắm trong xương dày.
+- Xa khớp và cơ nhai nên lực tác động nhỏ hơn.
+- Nhiều thụ thể cảm giác ở dây chằng, giúp cơ nâng hàm giảm co khi răng nanh chạm nhau.
+!vd Ứng dụng: Người bệnh mất răng 13 và muốn làm cầu 12–14 thay thế. // Răng 12 và 14 chân ngắn, nhỏ hơn nhiều so với răng 13. Khi hàm sang phải, lực dẫn đường sẽ dồn vào hai răng này. // Cần thiết kế cho nhóm răng cùng dẫn, không để riêng nhịp cầu răng 13 chịu lực.
+!nn Bốn thùy, một múi, chân dài nhất. // Dẫn đường khi hàm sang bên. // Mất răng nanh thì khóe miệng xẹp.
+# Răng nanh trên (13, 23)
+!fig v:np6-10 | Răng nanh trên phải (13) nhìn từ năm phía. | 148
+|Kích thước (mm)|13, 23|33, 43|
+|Cao thân răng|10,0|**11,0**|
+|Dài chân răng|**17,0**|16,0|
+|Gần – xa thân răng|7,5|7,0|
+|Ngoài – trong thân răng|8,0|7,5|
+|Tuổi mọc|11–12|9–10|
+
+|Nhìn từ|Điểm cần nhớ|
+|**Ngoài**|Hình **ngũ giác**. Gờ múi **gần ngắn hơn** gờ múi xa. Gờ ngoài chạy dọc giữa mặt ngoài|
+|**Trong**|Cingulum to, **gờ lưỡi rõ**, hai hõm lưỡi|
+|**Gần**|Hình nêm, dày hơn răng cửa. Đỉnh múi ở **trên hoặc ngoài** trục|
+|**Cắn**|Chiều ngoài – trong lớn hơn gần – xa. Nửa xa mỏng và kéo dài|
+**Hốc tủy**: một ống tủy dài nhất bộ răng, rộng theo chiều ngoài – trong. Đo chiều dài làm việc nên chuẩn bị sẵn trâm dài.
+!warn **Răng nanh trên hay mọc ngầm**, đứng thứ hai sau răng khôn, thường lệch về phía khẩu cái. Trẻ khoảng 10 tuổi nên được sờ vùng nướu ngoài phía trên răng nanh sữa. Không sờ thấy độ phồng ở một bên thì cần chụp phim.
+!vd Ca ngắn: Bé 13 tuổi, răng 13 đã mọc, bên trái vẫn còn răng nanh sữa 63, không lung lay. // Hai bên lệch nhau là dấu hiệu nghi răng 23 ngầm. // Chụp phim xác định vị trí, chuyển chỉnh hình răng mặt sớm để tránh tiêu chân răng 22.
+!nn Nanh trên: ngũ giác, gờ múi gần ngắn hơn, gờ lưỡi rõ. // Chân 17 mm, trâm phải đủ dài. // Hay ngầm phía khẩu cái: sờ nướu lúc 10 tuổi.
+# Răng nanh dưới (33, 43)
+!fig2 g:3-58 | Răng nanh dưới trái (33), phía ngoài: 67. gờ múi gần; 68. gờ múi xa; 48. đường cổ răng. | 78 || g:3-60 | Răng 33, phía gần: 10. đỉnh múi nằm phía trong trục; 14. lõm mặt bên chân răng. | 78
+|Nhìn từ|Điểm cần nhớ|
+|**Ngoài**|Thân **dài và hẹp**. Đường viền gần gần **thẳng**, nối liền với chân răng|
+|**Trong**|**Phẳng**, cingulum và gờ lưỡi mờ|
+|**Gần**|Đỉnh múi ở **phía trong** trục|
+|**Chân**|Dẹt gần – xa, có rãnh. Đôi khi **chẻ đôi** ở phần ba chóp|
+**Hình ảnh dễ nhớ**: gờ múi gần rất ngắn và gần nằm ngang, gờ múi xa dài và dốc. Nhìn từ phía ngoài, răng nanh dưới như bị **lệch vai**.
+!fig2 g:3-67 | Biến thể chân răng nanh dưới: a. hai chân; b, c. rãnh sâu. | 78 || g:3-63 | Hốc tủy răng nanh dưới. | 78
+!vd Ca ngắn: Nhổ răng 43, chân gãy ở 1/3 chóp dù lực không mạnh. // Răng nanh dưới có thể có hai chân nhỏ ở phần chóp, chụp phim thẳng dễ chồng lên nhau. // Nhìn phim: nếu bóng ống tủy đang rõ bỗng mờ đi ở giữa chân, hãy nghĩ tới chia đôi ống hoặc chân.
+# So sánh nhanh
+|Tiêu chí|**Nanh trên**|**Nanh dưới**|
+|Thân nhìn ngoài|Rộng, ngũ giác|Dài, hẹp|
+|Đường viền gần|Cong lồi, có góc|Thẳng, liền với chân|
+|Mặt trong|Gờ lưỡi, cingulum rõ|Phẳng|
+|Đỉnh múi nhìn bên|Trên hoặc ngoài trục|Trong trục|
+|Chân răng|Dài nhất|Ngắn hơn một chút, có thể chẻ đôi|
+|Mọc|Sau răng cối nhỏ 1|**Trước** răng cối nhỏ|
+!truyen Răng nanh dẫn đường khi hàm trượt sang bên. Nhờ vậy răng sau rời nhau và không phải chịu lực ngang.
+!nn Nanh dưới: lệch vai, đường viền gần thẳng, mặt trong phẳng. // Có thể có hai chân hoặc hai ống tủy. // Cả hai răng nanh: gờ múi gần ngắn hơn gờ múi xa.
+?? Bạn có hai răng nanh rời cùng bên. Một răng có gờ lưỡi nổi rõ, răng kia mặt trong phẳng và đường viền gần thẳng. Răng nào là răng trên?
+=> Răng có gờ lưỡi rõ là răng nanh trên. Răng có mặt trong phẳng, đường viền gần thẳng liền với chân là răng nanh dưới.
+?? Răng nanh trên của một người 50 tuổi mòn hết đỉnh múi, răng cối nhỏ và cối lớn cùng bên bắt đầu mòn mặt ngoài. Giải thích?
+=> Khi răng nanh mòn, nó không còn dẫn đường được. Hàm sang bên thì răng sau phải chịu lực, chuyển sang chức năng nhóm và mòn theo. Cần tìm nguyên nhân mòn trước khi đắp lại răng nanh.
+?? Vì sao răng nanh trên dễ thiếu chỗ và mọc lệch hơn răng nanh dưới?
+=> Vì răng nanh trên mọc muộn, sau răng cửa và răng cối nhỏ, lại có đường mọc dài. Khi hai bên đã có răng, chỗ thiếu bao nhiêu thì răng nanh chịu bấy nhiêu.

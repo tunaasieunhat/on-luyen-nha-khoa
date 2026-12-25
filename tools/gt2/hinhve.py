@@ -83,6 +83,87 @@ def thangdt():
         x = 20 + i * 243; y = 246 - i * 56; s += R(x, y, 236, 386 - y, 10, f, c, 2.4) + C(x + 30, y + 32, 18, c, c, 0) + T(n, x + 30, y + 39, 20, '#fff', 700)
         tt = {0: 'Giải thích,|tự chăm sóc', 1: 'Thuốc đợt ngắn,|vật lý trị liệu', 2: 'Máng nhai|ổn định', 3: 'Chuyên khoa'}[i]; s += T(tt, x + 58, y + 30 if '|' in tt else y + 40, 18, c, 700, 'start') + T(d, x + 118, y + 84, 15.2, M, 500)
     return s + mt(40, 222, 560, 84, '#8895A2', 5, 13) + T('Tăng dần mức can thiệp khi bậc trước không đủ', 30, 40, 20, '#4A5764', 700, 'start') + T('Bậc 1–3 hoàn nguyên được. Phần lớn người bệnh dừng ở đây.', 500, 424, 18, LU, 700)
+# ---------- Giải phẫu răng ----------
+from shapely.geometry import Polygon, LineString, Point
+from shapely.ops import polygonize, unary_union
+def muot(p, kin=True, n=14):   # đường cong trơn qua các điểm (Catmull–Rom)
+    q = []; m = len(p)
+    for i in range(m if kin else m - 1):
+        a, b, c, d = (p[(i + k) % m] if kin else p[min(max(i + k, 0), m - 1)] for k in (-1, 0, 1, 2))
+        for t in (j / n for j in range(n)): q.append(tuple(.5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t ** 3) for k in (0, 1)))
+    return q if kin else q + [p[-1]]
+def dd(p, kin=False): return 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in p) + (' Z' if kin else '')
+CHIU, HUONG, VIENR = '#F9DDA4', '#CFE3F3', '#6B4A2B'
+def matnhai(vien, mui, ranh, phu=(), ho=(), go=(), kho=1.0, tren=()):
+    """vien: điểm đường viền; mui: {tên: (x, y, màu)}; ranh: rãnh chính (chạy tới viền thì chia vùng); phu: rãnh phụ; ho: hố; go: gờ tam giác (từ, tới, bề rộng)"""
+    V = Polygon(muot(vien)); L = [LineString(muot(r, False)) for r in ranh]; vung = list(polygonize(unary_union([V.exterior] + [l.intersection(V.buffer(2)) for l in L]))); s = P(dd(V.exterior.coords), '#FFF8E8', VIENR, 0)
+    for v in vung:
+        m = min(mui.values(), key=lambda q: (not v.buffer(1).contains(Point(q[0], q[1])), v.distance(Point(q[0], q[1])))); s += P(dd(v.exterior.coords, True), m[2], m[2], .5)
+    trong = V.buffer(-26 * kho); s += P(dd(trong.exterior.coords, True), '#FFFFFF', '#FFFFFF', 0, 'opacity=".34"')
+    def nem(a, b, w):
+        q = math.atan2(b[1] - a[1], b[0] - a[0]); n = (-math.sin(q) * w, math.cos(q) * w); c = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        return P(f'M{a[0]},{a[1]} Q{c[0]+n[0]:.0f},{c[1]+n[1]:.0f} {b[0]},{b[1]} Q{c[0]-n[0]:.0f},{c[1]-n[1]:.0f} {a[0]},{a[1]} Z', '#FFFFFF', '#C9B48C', 1.4, 'opacity=".8"')
+    for g in go: s += nem(*g)
+    for r in phu: s += P(dd(muot(r, False)), 'none', '#B08B5E', 2)
+    for l in L:
+        g = l.intersection(V.buffer(-3)); s += ''.join(P(dd(h.coords), 'none', '#7A4B25', 4.4) for h in getattr(g, 'geoms', [g]) if len(h.coords) > 1)
+    for g in tren: s += nem(*g)
+    s += P(dd(V.exterior.coords, True), 'none', VIENR, 4)
+    for x, y in ho: s += C(x, y, 6.5, '#4A2A12', '#4A2A12', 0)
+    for x, y, _ in mui.values(): s += C(x, y, 7, '#fff', DO, 3)
+    return s
+def chugx(x, y, w, h, phai='Gần', trai='Xa'): return T('NGOÀI', x, y - h - 14, 17, '#7B8794', 700) + T('TRONG', x, y + h + 28, 17, '#7B8794', 700) + T(phai.upper(), x + w + 14, y + 6, 17, '#7B8794', 700, 'start') + T(trai.upper(), x - w - 14, y + 6, 17, '#7B8794', 700, 'end')
+def chugiai(x, y): return R(x, y, 26, 18, 4, CHIU, VIENR, 1.6) + T('múi chịu', x + 34, y + 15, 20, M, 600, 'start') + R(x + 148, y, 26, 18, 4, HUONG, VIENR, 1.6) + T('múi hướng dẫn', x + 184, y + 15, 20, M, 600, 'start')
+def nd(t, x, y, x2, y2, a='start'): return dan(t, x, y, x2, y2, 22, a)
+def r16():
+    return matnhai([(345, 118), (430, 104), (482, 116), (560, 100), (640, 128), (640, 230), (612, 330), (596, 440), (530, 482), (440, 486), (396, 474), (318, 476), (262, 420), (270, 330), (296, 220), (306, 146)],
+        {'gn': (566, 186, HUONG), 'xn': (388, 190, HUONG), 'gt': (500, 392, CHIU), 'xt': (326, 408, CHIU)},
+        [[(486, 90), (484, 170), (486, 262)], [(486, 262), (550, 272), (608, 266), (660, 262)], [(486, 262), (430, 284), (372, 292), (318, 284), (270, 276)], [(320, 285), (352, 326), (392, 380), (408, 440), (404, 500)]],
+        [[(608, 266), (622, 232)], [(608, 266), (616, 304)], [(318, 284), (306, 250)], [(318, 284), (298, 316)], [(520, 215), (548, 238)], [(440, 215), (420, 240)], [(548, 330), (528, 300)]],
+        [(486, 262), (608, 266), (320, 285)], [((566, 186), (506, 246), 13), ((326, 408), (334, 330), 8)], tren=[((500, 392), (388, 190), 17)]) + P('M540,478 C560,462 590,452 600,430', 'none', VIENR, 3) 
+@hv(1000, 610)
+def nhai16():
+    s = G('translate(40,36)', r16() + chugx(452, 292, 192, 196)); a = 40; b = 36
+    for q in (('múi gần ngoài', 770, 90, 566, 186), ('hố gần', 770, 200, 608, 266), ('gờ bên gần', 770, 250, 622, 244), ('hố giữa', 770, 385, 486, 262), ('múi gần trong', 770, 440, 500, 392), ('núm Carabelli', 770, 495, 572, 468)): s += nd(q[0], q[1], q[2], q[3] + a, q[4] + b)
+    for q in (('múi xa ngoài', 236, 90, 388, 190), ('rãnh ngoài', 236, 150, 484, 158), ('gờ bên xa', 236, 235, 300, 252), ('hố xa', 236, 360, 320, 285), ('gờ chéo', 236, 415, 440, 292), ('múi xa trong', 236, 470, 326, 408), ('rãnh xa trong', 236, 525, 402, 430)): s += nd(q[0], q[1], q[2], q[3] + a, q[4] + b, 'end')
+    return s + chugiai(330, 578)
+def r36():
+    return matnhai([(300, 172), (360, 118), (430, 102), (500, 106), (580, 112), (642, 158), (650, 260), (634, 370), (596, 444), (520, 466), (454, 456), (380, 464), (312, 432), (272, 340), (266, 246)],
+        {'gn': (570, 186, CHIU), 'xn': (424, 178, CHIU), 'x': (316, 244, CHIU), 'gt': (552, 392, HUONG), 'xt': (374, 392, HUONG)},
+        [[(664, 280), (612, 288), (540, 280), (462, 292), (384, 296), (322, 312), (254, 318)], [(498, 90), (500, 170), (506, 282)], [(346, 118), (362, 200), (378, 296)], [(462, 292), (460, 370), (456, 474)]],
+        [[(612, 288), (628, 250)], [(612, 288), (622, 330)], [(322, 312), (300, 340)], [(540, 215), (560, 240)], [(520, 340), (540, 350)], [(406, 340), (390, 350)]],
+        [(462, 292), (612, 288), (322, 312)], [((570, 186), (540, 268), 14), ((424, 178), (446, 276), 15), ((316, 244), (350, 296), 8), ((552, 392), (520, 298), 14), ((374, 392), (408, 306), 13)])
+@hv(1000, 610)
+def nhai36():
+    s = G('translate(40,36)', r36() + chugx(458, 284, 204, 186)); a = 40; b = 36
+    for q in (('múi gần ngoài', 780, 90, 570, 186), ('rãnh gần ngoài', 780, 145, 500, 150), ('hố gần', 780, 245, 612, 288), ('rãnh giữa', 780, 385, 556, 281), ('múi gần trong', 780, 440, 552, 392), ('rãnh trong', 780, 500, 458, 430)): s += nd(q[0], q[1], q[2], q[3] + a, q[4] + b)
+    for q in (('múi xa ngoài', 236, 90, 424, 178), ('rãnh xa ngoài', 236, 145, 356, 165), ('múi xa', 236, 215, 316, 244), ('hố xa', 236, 385, 322, 312), ('múi xa trong', 236, 440, 374, 392), ('hố giữa', 236, 500, 462, 292)): s += nd(q[0], q[1], q[2], q[3] + a, q[4] + b, 'end')
+    return s + chugiai(330, 578)
+def cnho(ten):
+    if ten == '14': return matnhai([(-66, -112), (0, -128), (66, -110), (92, -50), (78, 30), (56, 96), (4, 118), (-46, 98), (-74, 30), (-88, -48)], {'n': (-6, -78, HUONG), 't': (8, 70, CHIU)}, [[(-104, 0), (-52, 2), (0, 6), (54, 0), (104, -4)]], [[(54, 0), (70, -34)], [(54, 0), (62, 26)], [(-52, 2), (-68, -30)], [(-52, 2), (-58, 28)]], [(-52, 2), (54, 0)], [((-6, -78), (0, 0), 14), ((8, 70), (4, 10), 12)], .7)
+    if ten == '15': return matnhai([(-58, -106), (0, -118), (58, -106), (82, -46), (80, 28), (58, 94), (0, 112), (-56, 94), (-80, 28), (-82, -46)], {'n': (4, -70, HUONG), 't': (6, 68, CHIU)}, [[(-96, 4), (-28, 2), (28, 2), (96, 4)]], [[(28, 2), (52, -34)], [(28, 2), (54, 32)], [(-28, 2), (-54, -32)], [(-28, 2), (-52, 34)], [(28, 2), (60, 2)], [(-14, -30), (-34, -46)], [(20, 34), (36, 54)]], [(-28, 2), (28, 2)], [((4, -70), (2, -4), 13), ((6, 68), (2, 8), 12)], .7)
+    if ten == '34': return matnhai([(-62, -84), (0, -108), (62, -86), (86, -24), (64, 46), (34, 88), (0, 96), (-40, 84), (-74, 40), (-88, -26)], {'n': (4, -44, CHIU), 't': (4, 66, HUONG)}, [[(-104, 34), (-46, 22), (0, 34), (44, 26), (104, 30)]], [[(44, 26), (56, -10)], [(-46, 22), (-62, -14)], [(44, 26), (48, 74)]], [(-46, 22), (44, 26)], [], .7, tren=[((4, -44), (4, 66), 15)])
+    return matnhai([(-66, -92), (0, -106), (66, -92), (90, -26), (84, 44), (60, 92), (6, 102), (-56, 92), (-84, 42), (-90, -26)], {'n': (4, -56, CHIU), 'gt': (42, 58, HUONG), 'xt': (-46, 62, HUONG)}, [[(-106, 6), (-56, 6), (-6, 18), (56, 2), (106, 0)], [(-6, 18), (-8, 60), (-8, 116)]], [[(56, 2), (70, -28)], [(-56, 6), (-72, -26)], [(56, 2), (70, 28)]], [(-56, 6), (56, 2), (-6, 18)], [((4, -56), (-2, 6), 15), ((42, 58), (12, 18), 9), ((-46, 62), (-24, 20), 9)], .7)
+@hv(1000, 660)
+def nhaicn():
+    s = ''
+    for i, (r, t, g) in enumerate((('14', 'Cối nhỏ 1 trên (14)', 'Rãnh giữa dài. Có rãnh gờ bên gần.|Thân góc cạnh.'), ('15', 'Cối nhỏ 2 trên (15)', 'Rãnh giữa ngắn, nhiều rãnh phụ.|Thân tròn, hai múi gần bằng nhau.'), ('34', 'Cối nhỏ 1 dưới (34)', 'Múi trong rất nhỏ.|Gờ ngang nối hai múi.'), ('35', 'Cối nhỏ 2 dưới (35)', 'Dạng ba múi:|rãnh hình chữ Y,|có hố giữa.'))):
+        x, y = 146 + (i % 2) * 500, 160 + (i // 2) * 306; s += G(f'translate({x},{y})', cnho(r) + T('N', 0, -132 if i < 2 else -114, 16, '#7B8794', 700) + T('G', 112, 6, 16, '#7B8794', 700) + T('X', -112, 6, 16, '#7B8794', 700)) + T(t, x + 128, y - 66, 21, M, 700, 'start')
+        s += ''.join(T(l, x + 128, y - 30 + j * 25, 18, M, 500, 'start') for j, l in enumerate(sum([_xd(k) for k in g.split('|')], [])))
+    return s + chugiai(330, 632)
+def _xd(t, n=23):
+    r = ['']
+    for w in t.split(): r[-1:] = [r[-1] + ' ' + w if len(r[-1]) + len(w) < n and r[-1] else w] if not r[-1] or len(r[-1]) + len(w) < n else [r[-1], w]
+    return r
+@hv(1000, 456)
+def fdi():
+    s = ''; o = [('1', '5', 'Phải', '#FBF0D9', CAM), ('2', '6', 'Trái', '#E2EDF7', XA), ('4', '8', 'Phải', '#F9E1DC', DO), ('3', '7', 'Trái', '#DDEFE3', LU)]
+    for i, (q, sua, b, f, c) in enumerate(o):
+        x, y = 20 + (i % 2) * 486, 46 + (i // 2) * 186; tr = i % 2 == 0; s += R(x, y, 474, 172, 12, f, c, 2)
+        for k in range(1, 9): xx = x + (474 - 34 - (k - 1) * 58 if tr else 34 + (k - 1) * 58); yy = y + (118 if i < 2 else 56); s += R(xx - 25, yy - 30, 50, 44, 8, '#fff', c, 2) + T(q + str(k), xx, yy, 22, M, 700)
+        for k in range(1, 6): xx = x + (474 - 34 - (k - 1) * 58 if tr else 34 + (k - 1) * 58); yy = y + (52 if i < 2 else 122); s += R(xx - 21, yy - 25, 42, 36, 18, '#fff', c, 1.6) + T(sua + str(k), xx, yy, 18, c, 700)
+        s += T('Răng sữa', x + (14 if tr else 460), y + (50 if i < 2 else 120), 15.5, c, 600, 'start' if tr else 'end')
+    return s + T('BÊN PHẢI NGƯỜI BỆNH', 257, 30, 17, '#5B6875', 700) + T('BÊN TRÁI NGƯỜI BỆNH', 743, 30, 17, '#5B6875', 700) + T('Ô vuông: răng vĩnh viễn. Ô tròn: răng sữa. Nhìn vào mặt người bệnh, đếm phần tư theo chiều kim đồng hồ.', 500, 442, 16, '#5B6875', 600)
 if __name__ == '__main__':
     for n in sys.argv[1:] or HV:
         w, h, f = HV[n]; open('/tmp/hv.html', 'w').write(f'<meta charset=utf-8><style>{F}body{{margin:0;background:#fff}}svg{{display:block;font-family:BV}}</style><svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">{f()}</svg>')

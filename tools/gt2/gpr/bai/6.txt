@@ -1,0 +1,59 @@
+> Răng có thể dùng hơn nửa thế kỷ mà nướu bên dưới vẫn lành. Một phần nhờ bạn chải răng, phần khác nhờ chính hình dạng của răng. Khi bạn trám hay làm mão sai hình thể, bạn gỡ mất lớp bảo vệ đó.
+# Các răng thay đổi hình thể từ từ
+Đi từ răng cửa ra răng cối lớn, hình thể đổi **dần dần**. Răng nanh là răng chuyển tiếp: có bờ cắn như răng cửa, có múi như răng sau.
+!fig2 g:2-34 | Tính liên tục về hình thể của cung răng trên. | 78 || g:2-36 | Bản nhai và đường trũng giữa nối liên tục ở cung răng dưới. | 78
+|Cung|Chiều gần – xa của thân răng|
+|**Trên**|Lớn ở răng cửa giữa, nhỏ ở răng cửa bên, lớn nhất ở **răng cối lớn 1**, rồi giảm dần|
+|**Dưới**|Nhỏ nhất ở **răng cửa giữa**, tăng dần tới **răng cối lớn 1**, rồi giảm|
+Răng cối lớn 1 dưới có chiều gần xa **lớn nhất** bộ răng. Răng cửa giữa dưới **nhỏ nhất**.
+# Các khoang giữa hai răng
+|Khoang|Ở đâu|Việc|
+|**Khoang mặt nhai**|Hình chữ V **phía trên** tiếp điểm|Cho thức ăn thoát ra|
+|**Khoang mặt bên** (khoang kẽ)|Hình tam giác **phía dưới** tiếp điểm|Chứa **nhú nướu**|
+!fig2 g:2-39 | Vùng kẽ răng bình thường giữa răng cối nhỏ 2 và răng cối lớn 1. | 78 || g:2-37 | Trục răng nghiêng làm đường nối men – xê măng của hai răng kề ngang nhau. | 78
+!nn Khoang trên tiếp điểm cho thức ăn thoát. Khoang dưới chứa nhú nướu. // Răng cối lớn 1 dưới rộng nhất, răng cửa giữa dưới nhỏ nhất.
+# Độ lồi mặt ngoài và mặt trong bảo vệ nướu viền
+Ở phần ba cổ, thân răng **lồi ra khoảng 0,5 mm**. Riêng mặt trong răng sau dưới lồi khoảng 1 mm. Khi nhai, thức ăn trượt qua chỗ lồi rồi rơi xuống nướu dính, không đập thẳng vào khe nướu.
+!fig2 g:2-40 | Hình dáng thân răng và nướu: a. bình thường; b. thiếu lồi; c. lồi quá mức. | 78 || g:2-41 | Độ lồi thân răng và độ dày nướu. | 78
+|Độ lồi|Điều xảy ra|
+|**Vừa đủ**|Thức ăn trượt qua, nướu viền được che|
+|**Quá lồi**|Mảng bám nằm lại dưới chỗ lồi: **viêm nướu**|
+|**Quá phẳng**|Thức ăn đập vào khe nướu: sang chấn, có thể tụt nướu|
+!warn Trên lâm sàng, **quá lồi hại hơn quá phẳng**, vì mảng bám là nguyên nhân chính của viêm nướu. Mão làm dày ở cổ là lỗi thường gặp.
+!vd Ca ngắn: Mão răng 25 gắn được sáu tháng, nướu mặt ngoài đỏ và sưng. Các răng khác bình thường. // Đo thấy mão phồng ở phần ba cổ, bàn chải không chạm tới nướu. // Nguyên nhân thường do mài cùi chưa đủ, labo phải đắp dày. Cần mài lại và làm mão đúng độ lồi.
+# Tiếp điểm bảo vệ nhú nướu
+Tiếp điểm chặt và đúng chỗ có ba việc:
+1) **Chặn** thức ăn không lọt xuống kẽ.
+2) **Giữ** răng ổn định trên cung.
+3) **Chia** lực nhai cho các răng kế bên.
+|Răng|Tiếp điểm theo chiều đứng|Theo chiều ngoài – trong|
+|**Răng trước**|Phần ba cắn|Giữa|
+|**Răng sau**|Chỗ nối phần ba nhai và phần ba giữa|Lệch về phía **ngoài**|
+Vì tiếp điểm răng sau lệch ngoài nên khoang phía trong rộng hơn. Bàn chải kẽ thường dễ đi vào từ phía lưỡi.
+!vd Ca ngắn: Sau khi trám mặt xa răng 35, người bệnh bị dắt thịt mỗi bữa ăn. // Khuôn trám phẳng làm mặt trám thẳng đuột, tiếp điểm nằm quá cao và lỏng. // Trám lại với khuôn có độ cong, chêm gỗ và vòng tách kẽ.
+!nn Lồi 0,5 mm là vừa. Quá lồi: ứ mảng bám. // Tiếp điểm chặn thức ăn, giữ răng, chia lực. // Tiếp điểm răng sau lệch ngoài.
+# Cách xếp răng bảo vệ nha chu
+|Yếu tố|Bảo vệ bằng cách nào|
+|**Bản nhai hẹp**, nằm trên chân răng|Lực đi dọc trục|
+|**Hai gờ bên kề nhau cao bằng nhau**|Múi đối diện không chêm vào kẽ|
+|**Răng trước dẫn đường**|Răng sau rời nhau, không chịu lực ngang|
+|**Răng nanh** chân dài, nhiều thụ thể|Nhận lực khi hàm sang bên|
+!fig g:2-44 | Lực dọc trục được dây chằng nha chu phân tán tốt (b). Lực ngang tập trung ở cổ và chóp chân răng (c). | 105
+**Vì sao lực dọc trục dễ chịu hơn lực ngang?** Dây chằng nha chu bám **chéo**. Lực dọc trục kéo căng gần như toàn bộ sợi. Lực ngang chỉ dồn vào vài vùng, nơi xương bị ép mạnh.
+!truyen Gờ bên của hai răng kề phải ngang nhau. Lệch bậc thì múi răng đối diện chêm vào kẽ và thức ăn bị nhồi xuống.
+# Hình thể bất lợi cho nha chu
+|Hình thể|Ở đâu|Hậu quả|
+|**Rãnh khẩu cái – nướu**|Mặt trong **răng cửa bên trên**, chạy xuống chân|Đường dẫn vi khuẩn, túi sâu khu trú|
+|**Lõm gần**|Thân và chân **răng cối nhỏ 1 trên**|Khó làm sạch, khó tạo khít sát|
+|**Thân chung ngắn**|Răng cối lớn|Chẽ dễ lộ|
+|**Nhô men** (men lan vào vùng chẽ)|Răng cối lớn dưới|Dây chằng không bám được vào men|
+|**Gờ vùng chẽ**|Sàn chẽ răng cối lớn dưới|Cản dụng cụ cạo|
+!fig g:2-46 | Nhô men và gờ ở vùng chẽ răng cối lớn dưới. | 80
+!vd Ca ngắn: Nam 28 tuổi, nướu toàn miệng tốt nhưng răng 12 có một túi sâu 9 mm ở giữa mặt trong. // Túi hẹp, đơn độc, sâu: nghĩ tới **rãnh khẩu cái – nướu**. // Cạo sạch mảng bám chung không đủ, phải xử trí chính rãnh đó.
+!nn Lực dọc trục tốt hơn lực ngang. // Gờ bên hai răng kề phải ngang nhau. // Túi sâu đơn độc ở răng cửa bên trên: tìm rãnh khẩu cái – nướu.
+?? Vì sao trám làm gờ bên răng 16 thấp hơn gờ bên răng 17 lại gây dắt thức ăn, dù tiếp điểm vẫn chặt?
+=> Hai gờ bên lệch bậc tạo mặt nghiêng. Múi răng đối diện đè thức ăn trượt theo mặt nghiêng xuống tiếp điểm. Lực chêm lặp lại làm tiếp điểm hở ra từng chút.
+?? Người bệnh yêu cầu làm sáu răng sứ "dày một chút cho đầy đặn". Bác sĩ nên cân nhắc điều gì?
+=> Độ lồi ở phần ba cổ. Sứ dày ở cổ làm nướu khó sạch và viêm. Có thể làm đầy ở phần ba giữa theo thẩm mỹ, nhưng vùng cổ phải giữ đúng độ lồi tự nhiên.
+?? Răng 46 có vùng chẽ lộ sớm dù tiêu xương ít. Hai yếu tố hình thể nào nên tìm?
+=> Thân chung chân răng ngắn và nhô men vào vùng chẽ. Cả hai làm túi nha chu tới chẽ sớm hơn.

@@ -1,0 +1,84 @@
+> Răng cửa là răng người khác nhìn thấy đầu tiên khi bạn cười. Lệch một chút ở góc cắn là mất tự nhiên. Bài này chỉ cho bạn từng chi tiết để vẽ, đắp và nhận ra bốn loại răng cửa.
+# Đặc điểm chung
+Nhóm răng cửa có **8 răng**. Việc chính là **cắt** thức ăn. Răng cửa còn giúp phát âm, nâng môi và tạo thẩm mỹ.
+- Có **rìa cắn** mỏng theo chiều ngoài – trong.
+- Mới mọc có **ba nụ** ở rìa cắn.
+- Mặt trong có **cingulum**, hai **gờ bên** và **hõm lưỡi**.
+- Nhìn từ phía bên, thân răng hình **nêm**: dày ở cổ, mỏng ở rìa cắn.
+- Một chân răng.
+# Trên hay dưới?
+|Tiêu chí|Răng cửa **trên**|Răng cửa **dưới**|
+|Kích thước|Lớn|Nhỏ|
+|Chiều rộng nhất của thân|**Gần – xa**|**Ngoài – trong**|
+|Mặt trong|Cingulum, gờ bên, hõm lưỡi **rõ**|Gần **phẳng**|
+|Chân răng cắt ngang|Tròn hoặc tam giác|**Dẹt** theo chiều gần – xa, có rãnh|
+|Rìa cắn nhìn từ bên|Trên hoặc hơi **ngoài** trục|Hơi **trong** trục|
+|Răng lớn hơn trong cặp|Răng cửa **giữa**|Răng cửa **bên**|
+**Vì sao chân răng cửa dưới dẹt?** Xương ổ vùng này hẹp theo chiều gần – xa. Chân dẹt vẫn có diện tích bám đủ rộng nhờ kéo dài theo chiều ngoài – trong.
+!nn Trên: rộng gần – xa, mặt trong rõ, chân tròn. // Dưới: hẹp gần – xa, mặt trong phẳng, chân dẹt có rãnh. // Trên: răng giữa to hơn. Dưới: răng bên to hơn.
+# Răng cửa giữa trên (11, 21)
+!fig v:np6-8 | Răng cửa giữa trên phải (11) nhìn từ năm phía. | 148
+|Kích thước (mm)|11, 21|12, 22|
+|Cao thân răng|**10,5**|9,0|
+|Dài chân răng|13,0|13,0|
+|Gần – xa thân răng|**8,5**|6,5|
+|Ngoài – trong thân răng|7,0|6,0|
+|Tuổi mọc|7–8|8–9|
+
+|Nhìn từ|Điểm cần nhớ|
+|**Ngoài**|Hình thang, đáy lớn ở phía cắn. **Góc gần gần vuông, góc xa tròn hơn.** Hai rãnh nông chia ba thùy|
+|**Trong**|Cingulum lồi, hơi lệch xa. Hai gờ bên rõ, hõm lưỡi ở giữa|
+|**Gần**|Hình nêm. Đường cổ răng cong khoảng **3,5 mm**, nhiều nhất bộ răng|
+|**Xa**|Giống mặt gần nhưng đường cổ răng ít cong hơn khoảng 1 mm|
+|**Cắn**|Hình tam giác, đáy là mặt ngoài|
+**Tiếp điểm** mặt gần ở phần ba cắn. Tiếp điểm mặt xa thấp hơn, ở chỗ nối phần ba cắn và phần ba giữa.
+**Hốc tủy**: một ống tủy rộng và thẳng. Buồng tủy rộng theo chiều gần – xa. Người trẻ có ba sừng tủy ứng với ba thùy.
+!fig2 g:3-1 | Răng 21, phía ngoài: 1. góc cắn gần; 2. góc cắn xa; 16. vùng tiếp xúc; 48. đường cổ răng; 54–56. ba nụ. | 78 || g:3-11 | Hốc tủy răng 21: a. cắt ngoài trong; b. cắt gần xa; c. cắt ngang cổ răng. | 78
+!vd Ứng dụng: Đắp composite răng 11 gãy góc xa. Sinh viên làm góc xa vuông vức giống góc gần. // Nhìn răng 11 bỗng giống răng 21 đặt nhầm chỗ. // Soi răng 21 bên cạnh: góc **xa phải tròn hơn**, tiếp điểm xa nằm gần cổ răng hơn.
+!nn Thân rộng nhất trong nhóm răng trước. // Góc gần vuông, góc xa tròn. // Đường cổ răng mặt gần cong 3,5 mm.
+# Răng cửa bên trên (12, 22)
+Giống răng cửa giữa nhưng **nhỏ hơn và tròn hơn**.
+!fig v:np6-9 | Răng cửa bên trên phải (12) nhìn từ năm phía. | 148
+- Góc gần tròn vừa, **góc xa rất tròn**.
+- **Hõm lưỡi sâu**, hay có **hố lưỡi**.
+- Phần ba chóp chân răng thường **cong về phía xa**.
+!warn Hai điều cần tìm ở răng 12, 22: **hố lưỡi** (sâu răng kín đáo, nên trám bít) và **rãnh khẩu cái – nướu** (túi nha chu sâu, hẹp).
+!vd Ca ngắn: Chữa tủy răng 22, dụng cụ bị khựng ở 1/3 chóp. // Chóp chân răng 22 thường cong về phía xa và phía khẩu cái, phim không thấy phần cong về khẩu cái. // Dùng trâm nhỏ, uốn sẵn đầu trâm, không ép.
+## Răng nhiều biến thể
+Trong các răng trước, đây là răng thay đổi nhiều nhất:
+|Biến thể|Trông thế nào|
+|**Răng hình chêm**|Thân nhỏ, hình nón|
+|**Thiếu răng bẩm sinh**|Không có mầm răng|
+|**Răng trong răng**|Men cuộn vào trong thân răng, dễ viêm tủy sớm|
+|**Củ mặt trong lớn**|Cộm khi cắn, có thể chứa sừng tủy|
+!fig2 g:3-24#0,0,.7,1 | Răng cửa bên trên: biến thể thùy xa và củ mặt trong. | 78 || g:3-27 | Chóp chân răng cửa bên trên cong về phía xa. | 78
+## Răng cửa hình xẻng
+Hai gờ bên mặt trong nổi cao, hõm lưỡi sâu như lòng xẻng. Đặc điểm này rất hay gặp ở **người châu Á**, trong đó có người Việt, và ít gặp ở người châu Âu.
+!truyen Răng 11 và răng 12 khác nhau ở góc cắn và kích thước. Đắp răng phải nhìn răng cùng tên bên kia, không đắp theo thói quen.
+!nn Răng 12: nhỏ, tròn, hõm lưỡi sâu, chóp cong xa. // Tìm hố lưỡi và rãnh khẩu cái – nướu. // Hình xẻng hay gặp ở người châu Á.
+# Răng cửa dưới
+!fig v:np6-15 | Răng cửa giữa dưới phải (41) nhìn từ năm phía. | 142
+!fig v:np6-16 | Răng cửa bên dưới phải (42) nhìn từ năm phía. | 142
+|Kích thước (mm)|31, 41|32, 42|
+|Cao thân răng|9,0|9,5|
+|Dài chân răng|12,5|14,0|
+|Gần – xa thân răng|**5,0**|5,5|
+|Ngoài – trong thân răng|6,0|6,5|
+|Tuổi mọc|6–7|7–8|
+
+|Tiêu chí|**Răng cửa giữa dưới**|**Răng cửa bên dưới**|
+|Đối xứng|**Đối xứng**, hai góc cắn đều vuông|Góc xa tròn hơn|
+|Tiếp điểm gần và xa|Cùng mức|Mặt xa thấp hơn|
+|Nhìn từ phía cắn|Rìa cắn thẳng, vuông góc với trục ngoài – trong|Rìa cắn **xoắn**, đầu xa quay vào trong|
+Răng cửa giữa dưới là răng **nhỏ nhất** và là răng **đối xứng nhất** của bộ răng.
+!tip Rìa cắn răng 32, 42 xoắn vào trong ở phía xa vì răng này nằm ngay chỗ cung răng bắt đầu uốn.
+!warn Răng cửa dưới có thể có **hai ống tủy** (ngoài và trong), tới khoảng 40% trong một số nghiên cứu. Ống trong hay bị bỏ sót vì lỗ mở tủy nằm lệch về phía ngoài.
+!fig2 g:3-38 | Hốc tủy răng cửa giữa dưới: dẹt theo chiều gần xa. | 78 || g:3-40 | Răng cửa giữa dưới: mặt ngoài nghiêng nhiều mức khác nhau. | 78
+!vd Ca ngắn: Răng 41 đã chữa tủy, một năm sau đau lại, phim thấy tổn thương ở chóp. Ống trám nằm lệch về phía ngoài của chân răng. // Trám lệch một bên gợi ý còn **ống thứ hai** ở phía trong. // Mở rộng lỗ mở tủy về phía cingulum để tìm.
+!nn Răng 41: nhỏ nhất, đối xứng. // Răng 42: to hơn 41, rìa cắn xoắn. // Nghĩ tới hai ống tủy ở răng cửa dưới.
+?? Bạn có một răng cửa rời, thân răng hẹp, mặt trong phẳng, chân dẹt có rãnh, rìa cắn xoắn nhẹ. Đây là răng nào và làm sao biết bên?
+=> Răng cửa bên dưới. Đầu xa của rìa cắn quay vào trong, góc xa tròn hơn góc gần. Tìm được phía xa thì xác định được bên phải hay trái.
+?? Vì sao khi mở tủy răng cửa giữa trên ở người trẻ, lỗ mở có hình tam giác?
+=> Vì buồng tủy có ba sừng tủy ứng với ba thùy, rộng ở phía cắn. Lỗ hình tam giác với đáy ở phía cắn lấy hết sừng gần và sừng xa. Bỏ sót mô tủy trong sừng làm răng đổi màu.
+?? Chụp hai răng 11 và 21 của một người trẻ thấy hõm lưỡi rất sâu, hai gờ bên dày. Có cần điều trị không?
+=> Đây là răng cửa hình xẻng, một biến thể bình thường hay gặp ở người châu Á. Không cần điều trị. Nếu hố lưỡi sâu thì có thể trám bít để phòng sâu răng.
