@@ -1,0 +1,55 @@
+^ Xác định đúng chỉ định và chống chỉ định của mài điều chỉnh khớp cắn; mài theo trình tự, giữ được điểm chịu; nhận ra sai sót và biến chứng.
+> Đề hỏi về mài điều chỉnh theo hai hướng: **có nên mài không** và **mài ở đâu**. Hướng thứ nhất quan trọng hơn, vì men đã mài thì không lấy lại được.
+@lay ckh 12 1-6
+!truyen Đang đau khớp thì điểm chạm trên răng chưa đáng tin. Ổn định khớp trước, sau đó mới xét tới mài.
+# Mài điều chỉnh ở các tình huống hay thi
+|Tình huống|Mài gì|Lưu ý|
+|**Trám, mão mới bị cao**|Mài **phần phục hồi**|Chỉ định rõ nhất. Làm sớm|
+|**Hỗ trợ RLTDH**|Rất **giới hạn**: cản trở rõ, phục hình cao, sau khi đã ổn định bằng máng|Không làm lúc đang đau|
+|**Cắn chéo chức năng ở trẻ**|Mài **răng nanh sữa** gây cản trở|Đánh giá độ rộng cung răng trên|
+|**Chấn thương khớp cắn ở răng nha chu yếu**|Giảm điểm quá mức|Kiểm soát viêm trước|
+|**Hàm giả tháo lắp**|Mài răng giả|Tốt nhất là lên lại giá khớp rồi mài|
+## Sai sót và biến chứng
+|Biến chứng|Do đâu|Tránh bằng cách|
+|**Ê buốt**|Mài qua men tới ngà|Dừng trong lớp men, bôi fluor. Cần mài sâu thì đổi phương án|
+|**Mất điểm chịu**, răng trồi|Hạ đỉnh múi chịu|Giữ dấu ở lồng múi, mài sườn|
+|**Mất kích thước dọc**|Mài cả hàm|Không mài đại trà|
+|**Người bệnh ám ảnh khớp cắn**|Mài nhiều lần khi không có chỉ định|Dừng mài. Tìm nguyên nhân khác, phối hợp tâm lý|
+!warn Người bệnh đòi mài mãi vì "vẫn thấy cấn" trong khi dấu cắn bình thường: **dừng lại**. Mài thêm làm tình trạng xấu hơn. Đây có thể là cảm giác khó chịu khớp cắn (occlusal dysesthesia).
+!nn Chỉ định rõ nhất: phục hồi mới bị cao. // Mài trong lớp men, bôi fluor sau mài. // Dấu cắn bình thường mà vẫn đòi mài: dừng, tìm nguyên nhân khác.
+?h Khi mài điều chỉnh cản trở bên làm việc theo quy tắc BULL, cần mài ở các múi nào?
+A. Múi ngoài răng trên và múi trong răng dưới
+B. Múi trong răng trên và múi ngoài răng dưới
+C. Múi ngoài của cả răng trên lẫn răng dưới hai bên
+D. Múi trong của cả răng trên và răng dưới
+=A BULL nghĩa là Buccal Upper – Lingual Lower: ngoài trên, trong dưới. Đó là hai múi hướng dẫn nên mài chúng không làm mất điểm chịu. Múi trong trên và múi ngoài dưới là múi chịu, giữ kích thước dọc và phải được bảo vệ.
+?h Vì sao phải mài sườn nghiêng của múi chịu mà không hạ đỉnh múi?
+A. Để giữ điểm chịu và kích thước dọc
+B. Để mặt nhai rộng ra, nhai được nhiều hơn
+C. Để răng đối diện trồi lên lấp khoảng hở
+D. Để răng nanh không còn hướng dẫn khi hàm sang bên
+=A Đỉnh múi chịu tựa vào trũng đối diện và giữ chiều cao khớp cắn. Mài mất đỉnh thì răng mất tiếp xúc, răng đối diện trồi lên, sinh ra cản trở mới. Trồi răng là biến chứng, không phải mục tiêu. Mặt nhai cần thu hẹp chứ không mở rộng.
+?h Trường hợp nào có chỉ định mài điều chỉnh rõ nhất?
+A. Miếng trám răng 36 mới làm bị cộm khi cắn khít
+B. Người khỏe mạnh có đoạn trượt trung tâm 1 mm ra trước
+C. Người nghiến răng khi ngủ, dấu giấy cắn đều hai bên
+D. Người đang đau khớp cấp, thấy răng bên kia chạm sớm
+=A Phần trám cao là cản trở mới, rõ nguyên nhân và chỉ cần mài vật liệu trám. Đoạn trượt ngắn ra trước là bình thường. Nghiến răng không do khớp cắn nên không mài để chữa. Khi đau khớp cấp, điểm chạm chỉ là tạm thời.
+?v Nữ 44 tuổi đau khớp phải ba tuần, há 36 mm. Cô chỉ răng 26 và nói "răng này tự nhiên cộm, bác sĩ mài giúp". Giấy cắn cho thấy răng 26 chạm trước. Xử trí nào phù hợp?
+A. Chưa mài; giảm đau, giảm tải, cân nhắc máng ổn định rồi đánh giá lại khớp cắn
+B. Mài răng 26 cho tới khi dấu đều hai bên, vì cản trở đã thấy rõ trên giấy cắn cả hai lần
+C. Mài răng 16 cho đối xứng để hai bên cùng mức
+D. Làm mão răng 26 thấp hơn để hết cộm lâu dài
+=A Viêm trong khớp phải làm lồi cầu đổi vị trí và hàm lệch sang trái, khiến răng 26 chạm trước. Cản trở này là hậu quả. Khi khớp hết viêm, điểm chạm sẽ thay đổi. Mài lúc này lấy mất mô răng ở sai chỗ. Mài răng bên kia hay làm mão càng không có cơ sở.
+?v Khám ở tiếp xúc lui sau, chỉ răng 14 và 44 chạm, sau đó hàm trượt thẳng ra trước tới lồng múi tối đa. Theo quy tắc MUDL, cần mài ở đâu?
+A. Sườn gần răng 14 và sườn xa răng 44
+B. Sườn xa răng 14 và sườn gần răng 44
+C. Đỉnh múi trong răng 14 và đỉnh múi ngoài răng 44
+D. Sườn ngoài răng 14 và sườn trong răng 44
+=A MUDL nghĩa là gần – trên, xa – dưới. Khi hàm trượt thẳng ra trước, sườn gần răng trên tiếp xúc với sườn xa răng dưới và dẫn hàm đi. Mài hai sườn này thì đường trượt ngắn lại. Hạ đỉnh múi chịu làm mất điểm chịu. Sườn ngoài trong liên quan tới trượt ngang.
+?c Nữ 52 tuổi đã được mài răng sáu lần ở ba phòng khám vì "cấn", mỗi lần chỉ dễ chịu vài ngày. Hiện nhiều răng sau ê buốt. Dấu giấy cắn đều hai bên, cơ và khớp bình thường. Cô khóc khi kể về khớp cắn và xin mài tiếp. Hướng xử trí nào phù hợp nhất?
+A. Ngưng mài, điều trị ê buốt, giải thích và phối hợp chuyên khoa tâm lý
+B. Mài thêm một lần cuối rất ít để người bệnh yên tâm
+C. Làm mão toàn bộ răng sau để tạo lại khớp cắn lý tưởng
+D. Chuyển phẫu thuật chỉnh hàm vì mài răng nhiều lần đã không còn hiệu quả
+=A Khớp cắn khách quan bình thường nhưng cảm giác khó chịu kéo dài, sau nhiều lần can thiệp thất bại. Mài thêm củng cố niềm tin sai và gây tổn hại thêm. Mão hàng loạt hoặc phẫu thuật còn xâm lấn hơn mà không nhắm vào nguyên nhân. Cần dừng can thiệp không hoàn lại, xử lý ê buốt và tiếp cận tâm lý.

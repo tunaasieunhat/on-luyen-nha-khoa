@@ -1,0 +1,113 @@
+^ Lập kế hoạch điều trị rối loạn thái dương hàm theo bậc thang từ bảo tồn; chọn thuốc và bài tập phù hợp; nắn được trật khớp thái dương hàm; biết khi nào chuyển chuyên khoa.
+> Hai nguyên tắc trả lời được phần lớn câu hỏi điều trị trong đề: **bảo tồn trước, xâm lấn sau** và **hoàn nguyên được trước, không hoàn nguyên được sau**. Đa số người bệnh giảm rõ ở những bậc đầu tiên.
+# Bậc thang điều trị
+!fig v:thangdt | Bậc thang điều trị rối loạn thái dương hàm. | 150
+|Bậc|Nội dung|Ghi nhớ|
+|**1**|**Giải thích, tự chăm sóc, đổi thói quen**|Làm cho **mọi** người bệnh|
+|**2**|**Vật lý trị liệu, bài tập hàm; thuốc đợt ngắn**|Phối hợp với bậc 1|
+|**3**|**Máng nhai ổn định; hỗ trợ tâm lý**|Hoàn nguyên được. Có thể dùng sớm khi nghiến răng, đau cơ buổi sáng|
+|**4**|**Chuyển chuyên khoa**: chọc rửa khớp, tiêm, phẫu thuật|Chỉ khi có chỉ định rõ|
+**Vì sao phải theo bậc?** Bệnh thường tự giảm theo thời gian. Nếu can thiệp mạnh ngay từ đầu, bạn không biết người bệnh khỏi do điều trị hay do bệnh tự giảm, mà tổn hại thì không lấy lại được.
+!warn Những điều **không** làm sớm: mài điều chỉnh cả bộ răng, làm mão hàng loạt để "nâng khớp", chỉnh nha chỉ để chữa đau khớp, phẫu thuật khớp khi chưa điều trị bảo tồn.
+## Điều trị theo thể bệnh
+|Thể bệnh|Hướng xử trí chính|
+|**Đau cơ**|Tự chăm sóc, chườm ấm, kéo giãn, bỏ siết răng, máng khi nghiến lúc ngủ|
+|**Đau khớp**|Giảm tải: ăn mềm, tránh há lớn. NSAID đợt ngắn|
+|**Dời đĩa có hồi phục, không đau**|**Giải thích và theo dõi**. Tiếng kêu đơn thuần không cần điều trị|
+|**Dời đĩa không hồi phục cấp**|Giảm đau, tập há có kiểm soát. Nơi có kinh nghiệm có thể thử nắn đĩa bằng tay. Theo dõi, chuyển nếu không cải thiện|
+|**Thoái hóa khớp**|Giảm tải, NSAID đợt ngắn, tập nhẹ. Tìm bệnh khớp toàn thân nếu nhiều khớp đau|
+|**Bán trật, trật khớp**|Nắn, hạn chế há lớn, tập cơ. Tái diễn nhiều thì chuyển|
+!nn Bậc 1 dành cho mọi người bệnh. // Tiếng cụp không đau: giải thích, theo dõi. // Không mài răng, không làm mão để chữa đau khớp ở giai đoạn đầu.
+# Vật lý trị liệu và bài tập hàm
+|Bài tập|Cách làm|Mục đích|
+|**Tư thế nghỉ của hàm**|Môi khép, **răng hở**, lưỡi đặt nhẹ sau răng cửa trên|Bỏ siết răng khi thức|
+|**Há thẳng trước gương**|Đầu lưỡi chạm vòm miệng, há chậm theo đường thẳng, 6–10 lần, vài đợt mỗi ngày|Phối hợp cơ, giảm lệch hàm|
+|**Kéo giãn**|Há tới mức căng nhẹ, dùng ngón tay đẩy thêm nhẹ, giữ vài giây|Tăng độ há khi hạn chế do cơ|
+|**Có cản**|Đẩy cằm nhẹ vào tay theo các hướng, hàm không di chuyển|Tăng sức cơ, giảm đau|
+**Chườm ấm** ẩm 15–20 phút cho đau cơ mạn. **Chườm lạnh** trong 1–2 ngày đầu sau chấn thương cấp.
+!tip Bài tập có thể gây **mỏi**, không được gây **đau tăng kéo dài**. Đau tăng quá vài giờ thì giảm số lần hoặc biên độ.
+!nn Môi khép, răng hở, lưỡi nghỉ. // Há thẳng trước gương, chậm, nhiều đợt ngắn. // Ấm cho đau cơ mạn, lạnh cho chấn thương mới.
+# Thuốc
+Thuốc hỗ trợ, không thay thế thay đổi thói quen. Liều dưới đây là liều **người lớn, tham khảo**. Luôn đối chiếu tờ hướng dẫn và tình trạng người bệnh.
+|Nhóm|Ví dụ|Khi dùng|Cần tránh hoặc thận trọng|
+|**NSAID**|Ibuprofen 400 mg mỗi 6–8 giờ; naproxen 250–500 mg mỗi 12 giờ|Đau khớp, viêm. **Đợt ngắn** 7–14 ngày, uống sau ăn|Loét dạ dày, suy thận, suy tim, đang dùng kháng đông, thai kỳ (nhất là 3 tháng cuối)|
+|**Giảm đau**|Paracetamol 500–1000 mg mỗi 6 giờ, tối đa 4 g/ngày, thấp hơn ở người nhẹ cân, nghiện rượu, bệnh gan|Đau nhẹ, người không dùng được NSAID|Bệnh gan, dùng trùng thuốc cảm có paracetamol|
+|**Giãn cơ**|Cyclobenzaprine liều thấp **buổi tối**|Đau cơ kèm khó ngủ, đợt ngắn|Buồn ngủ, lái xe; bệnh tim, loạn nhịp; người cao tuổi|
+|**Chống trầm cảm ba vòng**|Amitriptyline **liều thấp** 10–25 mg buổi tối|Đau **mạn tính**|Rối loạn nhịp tim, tăng nhãn áp góc đóng, bí tiểu, người cao tuổi|
+!warn **Không dùng opioid** cho đau RLTDH mạn tính. Không phối hợp hai NSAID. Không kê thuốc giãn cơ hoặc an thần kéo dài.
+!nn NSAID đợt ngắn, hỏi dạ dày, thận, kháng đông. // Giãn cơ và amitriptyline liều thấp dùng buổi tối. // Không opioid.
+# Bằng chứng nói gì?
+Hướng dẫn quốc tế đăng trên **BMJ năm 2023** cho đau RLTDH **mạn tính** (từ 3 tháng) khuyến cáo mạnh các biện pháp sau:
+- Liệu pháp nhận thức hành vi, có thể kèm phản hồi sinh học hoặc thư giãn.
+- Vận động khớp có người điều trị hỗ trợ, xoa điểm đau cơ.
+- Bài tập hàm và bài tập tư thế có hướng dẫn.
+- Chăm sóc thông thường: trấn an, giáo dục, bài tập tại nhà.
+Hướng dẫn này **khuyến cáo có điều kiện không dùng máng nhai** cho đau mạn, và khuyến cáo mạnh không dùng **máng không hoàn nguyên được**, cắt đĩa khớp, hoặc NSAID kèm opioid.
+!warn **Khi làm bài thi:** NQ 24 vẫn đặt **máng nhai ổn định** trong nhóm điều trị bảo tồn, dùng cùng tự chăm sóc và thuốc. Hai điều này không loại trừ nhau. Máng ổn định là phương tiện hoàn nguyên được, hữu ích để bảo vệ răng ở người nghiến. Máng không phải biện pháp duy nhất và không thay thế giáo dục, bài tập.
+!nn Đau mạn: bằng chứng tốt nhất thuộc về thay đổi hành vi, bài tập, trấn an. // Máng ổn định: hoàn nguyên được, hỗ trợ, không dùng đơn độc.
+# Trật khớp thái dương hàm
+**Trật khớp ra trước**: lồi cầu trượt ra trước lồi khớp và kẹt lại. Cơ nâng hàm co thắt giữ lồi cầu ở đó. Hay gặp sau ngáp, há lâu khi nhổ răng, nội soi.
+**Dấu hiệu:** miệng **há, không ngậm lại được**, chảy nước bọt, nói khó, hõm trước tai. Trật **một bên** thì cằm lệch về **bên lành**.
+!tip So sánh để không nhầm: **đĩa kẹt** thì há không ra, cằm lệch về **bên bệnh**. **Trật khớp** thì ngậm không lại, cằm lệch về **bên lành**.
+## Trước khi nắn
+- Có chấn thương: chụp phim **loại trừ gãy** trước. Gãy kèm trật là chống chỉ định nắn tại ghế.
+- Trật tự phát, đã từng bị nhiều lần: thường không cần phim.
+- Giải thích, trấn an. Người bệnh càng thả lỏng thì càng dễ nắn.
+## Cách nắn
+1) Người bệnh ngồi thẳng, **đầu tựa chắc**. Bác sĩ đứng trước, khuỷu tay ngang hoặc cao hơn hàm dưới.
+2) Quấn gạc ngón cái. Đặt ngón cái lên **gờ chéo ngoài**, phía ngoài vùng răng khôn, để tránh bị cắn. Các ngón khác ôm bờ dưới hàm.
+3) **Ấn xuống** ở phía sau, lực đều và liên tục, đồng thời nâng cằm lên.
+4) Khi lồi cầu xuống thấp hơn lồi khớp, **đẩy ra sau**. Hàm về vị trí, thường có tiếng "khục".
+5) Cho người bệnh cắn thử, kiểm khớp cắn.
+Câu thần chú: **xuống trước, ra sau sau**.
+## Sau nắn
+- Ăn mềm, miếng nhỏ. Tránh há lớn **4–6 tuần**.
+- Khi ngáp, đặt nắm tay dưới cằm để chặn.
+- Chườm ấm, NSAID ngắn nếu cần. Có thể băng cằm 2–3 ngày.
+- Đau kéo dài sau nắn: chụp phim tìm gãy xương.
+- Nắn không được, trật lâu ngày hoặc tái diễn nhiều lần: **chuyển** phẫu thuật hàm mặt.
+!truyen Nắn trật khớp thái dương hàm: ấn xuống trước cho lồi cầu qua khỏi lồi khớp, rồi mới đẩy ra sau.
+!nn Trật khớp: ngậm không lại, cằm lệch về bên lành. // Ấn xuống, rồi đẩy ra sau. Ngón cái ở phía ngoài răng. // Sau nắn tránh há lớn 4–6 tuần, ngáp thì đỡ cằm. // Có chấn thương: chụp phim trước.
+# Khi nào chuyển chuyên khoa?
+- Không cải thiện sau khoảng **6–8 tuần** điều trị bảo tồn đúng cách.
+- Kẹt hàm cấp không mở lại được, trật khớp tái diễn.
+- Nghi gãy xương, dính khớp, u, nhiễm trùng.
+- Đau lan rộng, trầm cảm nặng, lạm dụng thuốc.
+- Khớp cắn thay đổi tiến triển.
+!nn Bảo tồn 6–8 tuần không đỡ: chuyển. // Dấu hiệu nguy hiểm: chuyển ngay, không chờ đủ thời gian.
+?h Người bệnh có tiếng cụp khớp nhiều năm, không đau, há 48 mm. Xử trí phù hợp là gì?
+A. Giải thích và theo dõi, dặn tránh há quá lớn
+B. Máng nhai đưa hàm ra trước để bắt lại đĩa, mang suốt ngày đêm
+C. NSAID hai tuần để hết tiếng kêu
+D. Chọc rửa khớp để đưa đĩa về vị trí
+=A Tiếng khớp đơn thuần rất hay gặp và đa số không tiến triển. Điều trị nhắm vào đau và hạn chế chức năng, không nhắm vào tiếng kêu. Máng đưa hàm ra trước mang liên tục có thể làm khớp cắn thay đổi vĩnh viễn. NSAID không làm hết tiếng kêu. Chọc rửa khớp dành cho ca đau hoặc kẹt không đáp ứng bảo tồn.
+?h Khi nắn trật khớp thái dương hàm ra trước, thứ tự lực đúng là gì?
+A. Ấn phía sau hàm xuống dưới, sau đó đẩy hàm ra sau
+B. Kéo hàm ra trước, sau đó ấn xuống
+C. Đẩy mạnh cằm ra sau, sau đó nâng lên
+D. Nâng góc hàm lên trên, sau đó kéo hàm sang bên lành
+=A Lồi cầu kẹt phía trước lồi khớp. Phải hạ nó xuống qua khỏi đỉnh lồi khớp rồi mới đưa ra sau vào hõm khớp. Đẩy thẳng ra sau khi chưa hạ xuống thì lồi cầu tì vào lồi khớp, càng đẩy càng đau và cơ càng co.
+?h Người bệnh nào nên tránh ibuprofen để giảm đau khớp thái dương hàm?
+A. Bà 70 tuổi suy thận, từng xuất huyết dạ dày
+B. Nam 25 tuổi, khỏe mạnh, đau khớp sau khi nhổ răng khôn
+C. Nữ 30 tuổi, dị ứng phấn hoa, đau khớp khi nhai hai tuần nay
+D. Nam 40 tuổi, tăng cholesterol đang ăn kiêng
+=A NSAID làm giảm tưới máu thận và giảm chất nhầy bảo vệ dạ dày, nên nguy hiểm với người suy thận và có tiền sử xuất huyết tiêu hóa. Ba người còn lại không có chống chỉ định nêu trong đề, dùng đợt ngắn được. Người cao tuổi có nguy cơ thì chọn paracetamol và biện pháp không dùng thuốc.
+?v Nữ 26 tuổi đau hai bên hàm sáu tuần, tăng buổi chiều khi làm máy tính. Sờ cơ cắn đau quen thuộc, há 45 mm, khớp bình thường. Cô nhận ra mình hay siết răng khi tập trung. Kế hoạch ban đầu nào phù hợp nhất?
+A. Giải thích, tập nhận biết và bỏ siết răng, chườm ấm, bài tập hàm, hẹn lại 2–4 tuần
+B. Mài điều chỉnh khớp cắn để hai hàm chạm đều, nhờ đó giảm kích thích gây siết răng khi làm việc
+C. Amitriptyline liều thấp mỗi tối trong sáu tháng
+D. Chụp MRI hai khớp rồi mới bắt đầu điều trị
+=A Đau cơ do siết răng khi thức: yếu tố duy trì rõ và thay đổi được. Bậc 1 và 2 phù hợp nhất. Mài răng không hoàn lại và không chữa siết răng. Amitriptyline dành cho đau mạn không đáp ứng. MRI không giúp gì khi khớp bình thường.
+?v Nam 45 tuổi ngáp rồi không ngậm miệng lại được một giờ nay. Miệng há, cằm lệch sang trái. Không chấn thương. Chẩn đoán và xử trí nào đúng?
+A. Trật khớp phải ra trước; nắn tay, dặn tránh há lớn 4–6 tuần
+B. Trật khớp trái ra trước; nắn tay, dặn tránh há lớn 4–6 tuần
+C. Dời đĩa không hồi phục khớp trái; tập há và NSAID
+D. Dời đĩa không hồi phục khớp phải; làm máng nhai ổn định ban đêm
+=A Miệng há mà không ngậm lại là trật khớp. Khi trật một bên, hàm bị đẩy về bên lành, nên cằm lệch trái nghĩa là khớp phải trật. Dời đĩa không hồi phục thì ngược lại: há không ra và cằm lệch về bên bệnh. Không chấn thương nên có thể nắn ngay.
+?c Nữ 33 tuổi kẹt hàm trái năm ngày nay, há 28 mm, cằm lệch trái, trước đó có tiếng cụp nhiều năm. Đau vừa. Phim toàn cảnh bình thường. Người bệnh muốn "mổ cho xong". Trả lời nào đúng nhất?
+A. Bắt đầu bảo tồn: giải thích, giảm đau, tập há, theo dõi sát; chuyển nếu không cải thiện
+B. Phẫu thuật đặt lại đĩa sớm, vì đĩa để lâu sẽ dính và khớp sẽ hỏng
+C. Không có bệnh ở khớp vì phim toàn cảnh bình thường; cho về, khi nào đau nhiều thì tái khám
+D. Làm mão nâng các răng cối trái để kéo lồi cầu ra khỏi đĩa
+=A Đây là dời đĩa không hồi phục cấp. Phần lớn người bệnh giảm đau và há tốt dần với điều trị bảo tồn dù đĩa không về đúng chỗ. Phẫu thuật chỉ xét khi bảo tồn thất bại. Phim toàn cảnh không thấy đĩa nên không loại trừ được bệnh. Nâng răng bằng mão là can thiệp không hoàn lại và thiếu cơ sở.

@@ -1,0 +1,92 @@
+^ Phân biệt rối loạn thái dương hàm gây đau với đau răng, viêm tai, đau dây V và đau đầu; phân biệt các nguyên nhân gây khít hàm và nhận ra trường hợp phải chuyển ngay.
+> Đau vùng hàm mặt có rất nhiều nguồn. Sai ở bước này dẫn tới nhổ nhầm răng, hoặc bỏ sót nhiễm trùng và khối u. Bài này đi theo hai câu hỏi hay gặp nhất: "đau này từ đâu?" và "vì sao há không được?".
+# Đau từ đâu?
+|Nguồn|Kiểu đau|Dấu hiệu quyết định|
+|**Cơ nhai**|Âm ỉ, tức, mỏi; tăng khi nhai, siết|Sờ cơ gây **đau quen thuộc**|
+|**Khớp TDH**|Khu trú trước tai, nhói khi há, nhai|Sờ khớp đau, có thể có tiếng khớp|
+|**Tủy răng**|Từng cơn, ê buốt kéo dài khi nóng lạnh, đau đêm|Thử lạnh bất thường, tìm thấy răng nguyên nhân|
+|**Quanh chóp**|Liên tục, đau khi cắn đúng một răng|Gõ đau, tủy hoại tử, phim có thấu quang|
+|**Răng nứt**|Nhói khi **nhả cắn**|Cắn que gỗ từng múi, soi đèn|
+|**Đau dây V**|**Như điện giật**, vài giây, từng đợt|Có **vùng khởi phát**: chạm nhẹ, rửa mặt, nói. Giữa cơn hết đau|
+|**Viêm tai**|Đau sâu trong tai, giảm nghe, chảy dịch|Khám tai bất thường|
+|**Viêm xoang hàm**|Nặng mặt, nhiều răng trên cùng đau, tăng khi cúi|Nghẹt mũi, dịch mũi mủ|
+|**Đau nửa đầu**|Nhịp đập, một bên, 4–72 giờ|Buồn nôn, sợ ánh sáng|
+|**Đau đầu căng thẳng**|Như bị siết vòng, hai bên|Không thay đổi theo cử động hàm|
+|**Viêm động mạch thái dương**|Trên 50 tuổi, đau hàm khi nhai, đau da đầu|Triệu chứng mắt. **Cấp cứu**|
+!tip Ba câu hỏi nhanh: đau có đổi theo **cử động hàm** không, theo **nóng lạnh** không, có **điểm chạm khởi phát** không? Ba câu này tách được phần lớn RLTDH, đau tủy và đau dây V.
+!vd Cùng là "đau khi nhai": Người A đau âm ỉ cả hai má sau bữa ăn dài. Nguồn từ cơ. // Người B nhói đúng một răng lúc nhả cắn miếng bánh mì. Nghĩ tới răng nứt. // Người C đang nhai thì bị giật như điện ở mép, vài giây rồi hết, sợ không dám ăn. Nghĩ tới đau dây V.
+## Đau lan từ cơ
+|Cơ|Thường lan tới|
+|**Cơ thái dương**|Răng **trên**, vùng thái dương|
+|**Cơ cắn**|Răng cối **trên và dưới**, tai, vùng trên lông mày|
+|**Cơ chân bướm ngoài**|Vùng khớp, xương hàm trên|
+|**Cơ ức đòn chũm**|Trán, tai, quanh mắt|
+**Cách kiểm tra:** gây tê tại chỗ ở răng mà đau **không hết** thì nguồn đau nằm ở nơi khác.
+!warn Chưa tìm được bằng chứng bệnh ở răng thì **không** lấy tủy, không nhổ răng "thử xem có hết không".
+!truyen Răng bình thường mà vẫn đau thì tìm nguồn ở cơ. Ấn đúng cơ gây ra đúng cái đau là đã có câu trả lời.
+!nn Đau đổi theo cử động hàm: RLTDH. Theo nóng lạnh: tủy. Có điểm chạm khởi phát, như điện giật: dây V. // Gây tê răng mà không hết: nguồn ở nơi khác. // Trên 50 tuổi, đau đầu mới, mờ mắt: cấp cứu.
+# Khít hàm
+**Khít hàm** là tình trạng há miệng bị hạn chế, thường dưới 35–40 mm. Khít hàm là **triệu chứng**, không phải chẩn đoán.
+|Nhóm|Bệnh|Dấu hiệu gợi ý|
+|**Trong khớp**|Dời đĩa không hồi phục|Có tiền sử cụp, há 25–30 mm, lệch một bên, cứng|
+||**Dính khớp**|Tiến triển chậm, há rất ít, tiền sử chấn thương hoặc viêm lúc nhỏ, mất khe khớp trên phim|
+|**Cơ**|Co cứng cơ|Đau cơ, cảm giác mềm, thay đổi trong ngày|
+||**Sau gây tê, nhổ răng**|Xuất hiện sau thủ thuật vài giờ tới vài ngày, không sốt|
+|**Nhiễm trùng**|Viêm quanh thân răng khôn, áp xe khoang cơ cắn, chân bướm hàm|**Sốt, sưng**, đau tăng nhanh, nuốt đau|
+|**Chấn thương**|Gãy lồi cầu, gãy cung gò má|Va đập, khớp cắn đổi, bầm, lõm gò má|
+|**U**|Ung thư họng, amiđan, tuyến mang tai, khoang chân bướm|Tăng dần nhiều tuần, sụt cân, **tê**, hạch, khối|
+|**Xơ hóa**|Xơ hóa dưới niêm mạc, sau xạ trị|Nhai trầu, xạ trị; niêm mạc trắng nhợt, sờ có dải xơ|
+|**Toàn thân**|Uốn ván|Khít hàm cứng, co cứng toàn thân, có vết thương|
+## Thứ tự suy nghĩ
+1) **Có nguy hiểm không?** Tìm sốt, sưng, khó nuốt, khó thở, tê, sụt cân, co cứng toàn thân.
+2) **Có chấn thương hay thủ thuật gần đây không?**
+3) **Cứng hay mềm** khi đẩy thêm?
+4) **Lệch hay thẳng** khi há?
+5) Chọn hình ảnh theo câu hỏi: xương thì CBCT, đĩa và mô mềm thì MRI, nghi nhiễm trùng sâu hoặc u thì CT có cản quang.
+!warn Khít hàm kèm sốt, sưng sàn miệng hoặc góc hàm, **khó nuốt, khó thở** là nhiễm trùng khoang sâu. Phải chuyển bệnh viện ngay. Không cho máng, không tập há, không chờ kháng sinh uống.
+!vd Ca ngắn: Nam 23 tuổi, răng 48 mọc lệch đau một tuần. Hôm nay há 15 mm, sốt 38,8 °C, sưng góc hàm phải, nuốt đau. // Khít hàm ở đây do viêm lan tới cơ quanh ngành hàm. // Ưu tiên là nhiễm trùng: đánh giá đường thở, chuyển bệnh viện, dẫn lưu, kháng sinh tĩnh mạch. Giãn cơ không giải quyết nguyên nhân.
+!nn Khít hàm là triệu chứng. Tìm nguyên nhân. // Sốt, sưng, khó nuốt: nhiễm trùng, chuyển ngay. // Tăng dần, tê, sụt cân: nghĩ tới u. // Sau tê, nhổ răng, không sốt: thường do cơ.
+# Khít hàm sau gây tê hoặc nhổ răng
+**Cơ chế:** kim đi qua cơ chân bướm trong gây chảy máu hoặc viêm trong cơ. Cơ co lại để bảo vệ.
+**Xử trí khi không có dấu hiệu nhiễm trùng:**
+- Giải thích, chườm ấm ẩm 20 phút mỗi giờ khi thức.
+- NSAID đợt ngắn nếu không có chống chỉ định.
+- **Tập há từ từ** nhiều lần mỗi ngày, có thể nhai kẹo cao su không đường.
+- Hẹn khám lại sau 2–3 ngày. Nếu không giảm, há kém đi hoặc có sốt thì tìm nhiễm trùng, tụ máu.
+!nn Không nhiễm trùng: chườm ấm, tập há, NSAID ngắn. // Sau 2–3 ngày phải có cải thiện. Không thì khám lại tìm nhiễm trùng.
+?h Đặc điểm nào giúp phân biệt đau dây V với rối loạn thái dương hàm?
+A. Cơn đau như điện giật vài giây, khởi phát khi chạm nhẹ vào da mặt
+B. Đau âm ỉ nhiều giờ, tăng dần sau khi nhai thức ăn dai và giảm khi nghỉ
+C. Đau trước tai kèm tiếng cụp khi há
+D. Đau khi sờ ấn cơ cắn, giống cái đau hằng ngày
+=A Đau dây V có cơn rất ngắn, dữ dội, có vùng khởi phát và giữa các cơn thì hết đau. Đau âm ỉ tăng khi nhai, đau trước tai kèm tiếng khớp và đau quen thuộc khi sờ cơ là đặc điểm của RLTDH.
+?h Sau gây tê răng nghi ngờ, người bệnh vẫn đau y như trước. Kết quả này gợi ý điều gì?
+A. Nguồn đau nằm ngoài răng đó
+B. Răng đó bị viêm tủy không hồi phục
+C. Thuốc tê đã lan sang cơ cắn
+D. Răng đó bị nứt dọc nên tê không hiệu quả
+=A Nếu răng là nguồn đau, tê tốt sẽ làm đau giảm hẳn. Đau không đổi gợi ý đau lan từ cơ, khớp, răng khác hoặc nguyên nhân thần kinh. Trước khi kết luận cần chắc chắn rằng đã tê được, ví dụ kiểm bằng thử lạnh. Viêm tủy hay răng nứt đều phải giảm đau khi tê đạt.
+?h Khi khám người bệnh khít hàm, dấu hiệu nào cần chuyển bệnh viện ngay?
+A. Sốt, sưng dưới hàm và khó nuốt
+B. Há 35 mm, đau cơ cắn khi ấn, không sốt
+C. Tiếng cụp khớp khi há kéo dài nhiều năm nay
+D. Há 32 mm một ngày sau khi gây tê, không sưng
+=A Sốt, sưng và khó nuốt gợi ý nhiễm trùng khoang sâu, có thể chèn đường thở. Đau cơ và khít hàm nhẹ sau gây tê xử trí tại phòng khám và theo dõi được. Tiếng cụp lâu năm không đau chỉ cần giải thích.
+?v Nam 21 tuổi được gây tê vùng để nhổ răng 38. Hai ngày sau há 22 mm, đau trong góc hàm khi há, không sốt, không sưng, hốc nhổ răng lành tốt. Xử trí nào phù hợp?
+A. Chườm ấm, tập há từ từ, NSAID ngắn ngày, hẹn khám lại sau 2–3 ngày
+B. Kháng sinh tĩnh mạch và rạch dẫn lưu khoang chân bướm hàm trong ngày
+C. Nắn khớp ngay vì đĩa đã bị dời khi há miệng lâu
+D. Cho nghỉ há hoàn toàn hai tuần để cơ hồi phục
+=A Khít hàm xuất hiện sau gây tê, không sốt, không sưng nghĩ tới tổn thương cơ chân bướm trong do kim. Điều trị là giảm đau, chườm ấm và vận động sớm. Không có dấu hiệu nhiễm trùng để rạch dẫn lưu. Bất động lâu làm cơ xơ hóa và há kém thêm. Không có tiếng khớp hay lệch hàm để nghĩ tới đĩa.
+?v Nam 52 tuổi, hút thuốc 30 năm, há miệng khó dần ba tháng nay, hiện 20 mm. Đau tai phải, nuốt vướng, sụt 5 kg. Khớp không đau, không tiếng kêu, sờ có hạch góc hàm phải cứng. Bước nào đúng?
+A. Chuyển ngay khám Tai Mũi Họng và ung bướu, chụp CT có cản quang
+B. Máng nhai ổn định, bài tập há, hẹn khám lại sau sáu tuần để theo dõi độ há
+C. NSAID và bài tập há, vì khít hàm mạn tính thường do cơ
+D. Chụp MRI khớp thái dương hàm để tìm dời đĩa không hồi phục
+=A Khít hàm tăng dần kèm đau tai, nuốt vướng, sụt cân, hạch cứng ở người hút thuốc phải nghĩ tới ung thư vùng họng miệng xâm lấn cơ. Khớp bình thường nên không có lý do chụp MRI khớp trước. Máng và bài tập chỉ làm chậm chẩn đoán.
+?c Nữ 35 tuổi há hạn chế 30 mm từ ba tuần nay, sau một buổi nhổ răng khôn kéo dài. Không sốt. Há thẳng. Bác sĩ đẩy nhẹ thì mở thêm được 8 mm, đau ở má hai bên. Sang bên và ra trước bình thường. Cô được một nơi chẩn đoán "dời đĩa không hồi phục" và đề nghị phẫu thuật. Nhận xét nào đúng nhất?
+A. Dữ kiện phù hợp hạn chế do cơ hơn do đĩa; nên điều trị bảo tồn
+B. Chẩn đoán đúng, vì há dưới 40 mm sau thủ thuật dài là do đĩa
+C. Chẩn đoán đúng nhưng cần chụp phim toàn cảnh để thấy đĩa trước mổ
+D. Nghĩ tới dính khớp, cần CBCT rồi phẫu thuật giải phóng khớp
+=A Há thẳng, mở thêm 8 mm với cảm giác mềm, đau ở má và vận động sang bên bình thường là đặc điểm của cơ. Nếu đĩa kẹt thì cằm lệch về bên bệnh, đẩy thêm thấy cứng và khó sang bên đối diện. Mốc 40 mm chỉ là một phần của tiêu chuẩn. Phim toàn cảnh không cho thấy đĩa. Dính khớp không mở thêm được 8 mm. Kể cả khi đúng là dời đĩa thì phẫu thuật cũng không phải bước đầu.

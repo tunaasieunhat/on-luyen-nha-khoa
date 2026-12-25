@@ -1,0 +1,48 @@
+^ Khám tiếp xúc cắn khớp theo đúng trình tự; phân biệt dấu bình thường, tiếp xúc quá mức và cản trở; tìm được nguyên nhân gây cộm sau phục hồi.
+> Dấu giấy cắn chỉ là dữ kiện. Kết luận nằm ở cách bạn đọc: dấu ở vị trí nào, lúc hàm đang làm gì, và người bệnh có triệu chứng gì đi kèm.
+@lay ckh 11 1-5
+!truyen Tìm cản trở phải hỏi: cộm lúc nào? Cắn thẳng, sang bên hay ra trước. Mỗi câu trả lời dẫn tới một chỗ cần kiểm khác nhau.
+# Dấu hiệu chấn thương khớp cắn
+**Chấn thương khớp cắn** là tổn thương ở mô nha chu do lực cắn vượt sức chịu của mô.
+|Loại|Nha chu trước đó|Lực|
+|**Nguyên phát**|Khỏe|Quá mức, ví dụ mão cao|
+|**Thứ phát**|Đã mất bám dính, mất xương|Bình thường hoặc quá mức|
+**Dấu hiệu:** răng lung lay tăng dần, rung khi cắn (fremitus), diện mòn, nứt răng, đau khi cắn. Trên phim thấy **khoảng dây chằng nha chu rộng**.
+!warn Lực quá mức làm răng lung lay nhưng **không gây viêm nha chu** và không tự tạo túi. Nếu có túi sâu và chảy máu thì phải điều trị nha chu trước, chỉnh khớp cắn sau hoặc cùng lúc.
+!nn Nguyên phát: nha chu khỏe, lực lớn. Thứ phát: nha chu đã yếu. // Lung lay, rung răng, dây chằng rộng trên phim. // Lực không gây viêm nha chu.
+?h Trình tự khám tiếp xúc cắn khớp nào đúng?
+A. Lồng múi tối đa, tiếp xúc lui sau, sang bên, ra trước, diện mòn
+B. Diện mòn, ra trước, sang bên, tiếp xúc lui sau, lồng múi tối đa
+C. Tiếp xúc lui sau, ra trước, diện mòn, sang bên, lồng múi tối đa
+D. Sang bên, ra trước, lồng múi tối đa, tiếp xúc lui sau, diện mòn
+=A Lồng múi là vị trí người bệnh tự làm được và là mốc để so sánh, nên khám trước. Tiếp xúc lui sau cần thư giãn cơ và có hướng dẫn. Sau đó là các vận động trượt và cuối cùng là diện mòn. Làm theo thứ tự cố định giúp không sót.
+?h Dấu giấy cắn nào là bình thường ở lồng múi tối đa?
+A. Các điểm nhỏ, đậm nhạt đều, ở đỉnh múi chịu và trũng đối diện
+B. Một điểm đậm hình nhẫn ở một răng, các răng bên cạnh không có dấu
+C. Vệt dài trên sườn nghiêng múi ngoài răng trên
+D. Răng cửa in dấu đậm hơn các răng sau ở cả hai bên
+=A Tiếp xúc tốt có dạng điểm, đều nhau và dẫn lực theo trục răng. Điểm hình nhẫn đậm trong khi răng bên cạnh không có dấu là tiếp xúc quá mức. Vệt trên sườn nghiêng tạo lực ngang. Răng trước chỉ nên chạm nhẹ hơn răng sau.
+?h Vì sao cần cho người bệnh cắn tấm chặn trước (jig) 5–10 phút trước khi tìm tương quan trung tâm?
+A. Để cơ quên đường đóng hàm quen thuộc và thư giãn
+B. Để đẩy lồi cầu ra vị trí sau nhất trong hõm khớp
+C. Để răng cửa lún xuống, bộc lộ điểm chạm răng sau
+D. Để tăng kích thước dọc trước khi bắt đầu làm phục hình
+=A Khi răng sau không chạm nhau, cảm thụ quanh răng không còn điều khiển đường đóng hàm. Cơ thư giãn và lồi cầu về vị trí ổn định. Tương quan trung tâm là vị trí trên và trước, không phải ép ra sau. Vài phút không làm răng lún hay thay đổi kích thước dọc.
+?v Một tuần sau khi gắn mão răng 27, người bệnh thấy bình thường khi cắn thẳng nhưng cộm bên trái khi đưa hàm sang phải để nhai. Cần tìm dấu cản trở ở đâu trên mão 27?
+A. Sườn trong của múi trong
+B. Đỉnh múi ngoài, nơi răng cắn
+C. Mặt ngoài của múi ngoài
+D. Gờ bên gần
+=A Sang phải thì bên trái là bên không làm việc. Ở bên này, cản trở nằm giữa sườn trong của hai múi chịu: múi trong răng trên và múi ngoài răng dưới. Với răng trên, đó là sườn trong của múi trong. Đỉnh múi ngoài răng trên là múi hướng dẫn, chỉ liên quan khi răng 27 ở bên làm việc.
+?v Nam 40 tuổi, răng 25 lung lay độ 1, đau nhẹ khi nhai. Túi nha chu 2–3 mm, không chảy máu. Phim thấy khoảng dây chằng rộng đều, xương ổ bình thường. Răng 25 được trám lớn sáu tuần trước. Chẩn đoán và xử trí ban đầu nào phù hợp?
+A. Chấn thương khớp cắn nguyên phát; kiểm giấy cắn và chỉnh phần trám cao
+B. Chấn thương khớp cắn thứ phát; nẹp răng với hai răng bên cạnh
+C. Viêm nha chu khu trú; lấy cao răng dưới nướu, kiểm soát mảng bám rồi theo dõi
+D. Viêm quanh chóp mạn; điều trị tủy răng 25
+=A Nha chu khỏe, túi nông, xương bình thường và có miếng trám mới. Lực quá mức trên nha chu lành là chấn thương nguyên phát. Chỉnh phần cao thì răng thường chắc lại. Thứ phát đòi hỏi nha chu đã mất bám dính. Không có túi và chảy máu thì không phải viêm nha chu. Chưa có dấu hiệu tủy hoại tử hay thấu quang quanh chóp để lấy tủy.
+?c Bác sĩ chuẩn bị phục hình nhiều răng. Ở tiếp xúc lui sau, chỉ răng 17 và 47 chạm. Khi cắn khít, hàm trượt 1 mm ra trước và 1 mm sang trái. Người bệnh không đau, khớp tải lực tốt. Đánh giá nào đúng nhất?
+A. Có tiếp xúc sớm và đoạn trượt ngang đáng lo, cần xử lý trước khi phục hình
+B. Bình thường, vì tổng đoạn trượt chưa vượt quá 2 mm
+C. Bình thường, vì người bệnh không đau, khớp tải lực tốt và đa số người đều có trượt
+D. Cần nhổ răng 17 và 47 vì đây là nguyên nhân gây trượt
+=A Trượt ra trước 1 mm thì chấp nhận được, nhưng trượt ngang 1 mm vượt mức khoảng 0,5 mm. Chỉ một cặp răng chạm nghĩa là tiếp xúc sớm. Với người không làm gì thì có thể theo dõi, nhưng phục hình lớn sẽ xây trên chính cản trở này. Khớp tải lực tốt cho phép chỉnh lúc này. Nhổ răng là quá mức khi có thể mài chọn lọc hoặc làm trong mão mới.

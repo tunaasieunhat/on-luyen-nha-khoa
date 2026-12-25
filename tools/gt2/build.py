@@ -3,7 +3,7 @@
 # Cú pháp <sách>/bai/N.txt: ">" dẫn nhập; "^" chuẩn đầu ra; "#"/"##"/"###" mục (số tự đánh); "- " / "1) " danh sách; "|a|b|" bảng; "!vd Tiêu đề: a // b"; "!nn a // b"; "!tip"; "!warn";
 #   "!truyen lời"; "!fig khóa | chú thích | rộng mm"; "!fig2 k | ct || k | ct"; "?? hỏi" + "=> đáp" (suy luận); "?h|?v|?c thân câu" + A. B. C. D. + "=B giải thích";
 #   "@lay sách bài a-b [+]" lấy mục a–b của bài ở sách khác ("+" hạ một cấp mục; bỏ truyện, câu hỏi).
-import os, sys, re, json, html, subprocess, collections, importlib.util
+import random, os, sys, re, json, html, subprocess, collections, importlib.util
 D = os.path.dirname(os.path.abspath(__file__)); S = sys.argv[1]; CHI = [int(x) for x in sys.argv[2:]]
 from pypdf import PdfReader, PdfWriter
 from PIL import Image
@@ -53,6 +53,11 @@ def doc(sach, n):
     L = []
     for l in open(f'{D}/{sach}/bai/{n}.txt', encoding='utf8').read().split('\n'): L += lay(*l.split()[1:]) if l.startswith('@lay ') else [l]
     return L
+_R = random.Random(BOOK); _V = [c for _ in range(80) for c in _R.sample('ABCD', 4)]
+def xao(q, n, k):  # trong bai/N.txt đáp án đúng luôn viết ở A; khi dựng thì xếp lại vị trí, chia đều A–D
+    if q[3] != 'A': raise SystemExit(f'bài {n}: đáp án đúng phải viết ở A: {q[1][:50]}')
+    t = [x[3:] for x in q[2]]; p = 'ABCD'.index(_V[6 * n + k]); r = t[1:]; random.Random(f'{BOOK}{n}{k}').shuffle(r); r.insert(p, t[0])
+    q[2] = [f'{c}. {x}' for c, x in zip('ABCD', r)]; q[3] = 'ABCD'[p]
 MUC = {'h': 'Hiểu', 'v': 'Vận dụng', 'c': 'Vận dụng cao'}; TK = collections.Counter(); DAP = collections.Counter(); DAI = []
 def dich(n):
     L = doc(S, n); o = []; i = 0; sl = []; qs = []; h1 = h2 = 0; SO[:] = [n, 0]
@@ -69,6 +74,7 @@ def dich(n):
                 else: q[2].append(L[i])
                 i += 1
             if len(q[2]) != 4 or not q[4]: raise SystemExit(f'câu lỗi bài {n}: {q[1][:60]}')
+            if getattr(M, 'XAO', 0): xao(q, n, len(qs))
             qs.append(q); TK[q[0]] += 1; DAP[q[3]] += 1; dl = [len(x) for x in q[2]]; DAI.append(dl['ABCD'.index(q[3])] == max(dl)); continue
         if s.startswith('> '): o.append(f'<p class="lead">{il(s[2:])}</p>')
         elif s.startswith('^ '): o.append(f'<p class="cdr"><b>Chuẩn đầu ra cần đạt:</b> {il(s[2:])}</p>')

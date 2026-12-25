@@ -1,0 +1,81 @@
+^ Nhận định loại lệch lạc khớp cắn theo Angle và theo ba chiều không gian; phân biệt lệch lạc do răng, do xương và do chức năng; quyết định theo dõi, giữ khoảng hay chuyển chuyên khoa.
+> Phần này thường ra dưới dạng một em bé và một câu hỏi của phụ huynh. Bạn cần trả lời hai điều: đây là hiện tượng bình thường hay bất thường, và cần làm ngay hay chờ.
+@lay ckh 9 2-4
+!truyen Mất sớm răng cối sữa thứ hai thì răng cối lớn thứ nhất đi về phía gần rất nhanh. Giữ khoảng phải quyết định ngay lúc nhổ.
+# Phân loại lệch lạc khớp cắn
+## Theo Angle
+|Hạng|Múi gần ngoài răng cối lớn I trên so với rãnh ngoài răng cối lớn I dưới|Răng trước|
+|**I**|Trùng rãnh|Có thể chen chúc, thưa, hô hai hàm|
+|**II, tiểu loại 1**|Răng dưới lùi về phía xa|Răng cửa trên **nghiêng ra trước**, cắn chìa lớn|
+|**II, tiểu loại 2**|Răng dưới lùi về phía xa|Răng cửa giữa trên **ngả vào trong**, cắn sâu|
+|**III**|Răng dưới nhô về phía gần|Đối đầu hoặc cắn ngược|
+!fig2 n:wc2-cl1 | Hạng I kèm hai hàm nhô. Ảnh: Challiyan, Wikimedia Commons, CC BY-SA 4.0. | 70 || n:wc2-cl2d2 | Hạng II tiểu loại 2: răng cửa giữa ngả trong, cắn sâu. Ảnh: Challiyan, Wikimedia Commons, CC BY-SA 4.0. | 70
+!fig2 n:wc2-cl3 | Hạng III: răng cửa dưới ở phía trước răng cửa trên. Ảnh: Challiyan, Wikimedia Commons, CC BY-SA 4.0. | 70 || n:wc2-openbite | Cắn hở phía trước. Ảnh: Challiyan, Wikimedia Commons, CC BY-SA 4.0. | 70
+!warn Angle chỉ mô tả **răng** theo chiều **trước – sau**. Angle không cho biết xương hàm lệch hay không, cũng không nói gì về chiều đứng và chiều ngang. Muốn biết xương thì cần khám mặt nghiêng và phim sọ nghiêng.
+## Theo ba chiều
+|Chiều|Lệch lạc|Mô tả|
+|**Trước – sau**|Cắn chìa lớn; cắn chéo răng trước|Răng cửa trên quá xa phía trước; răng cửa trên nằm trong răng cửa dưới|
+|**Đứng**|Cắn sâu; cắn hở|Răng trên phủ quá nhiều; răng không chạm nhau khi cắn khít|
+|**Ngang**|Cắn chéo răng sau; cắn kéo|Múi ngoài răng trên nằm trong răng dưới; răng trên nằm hẳn ra ngoài răng dưới|
+## Do răng, do xương hay do chức năng?
+|Nguồn gốc|Dấu hiệu gợi ý|
+|**Do răng**|Mặt cân đối, một vài răng nghiêng sai|
+|**Do xương**|Mặt nghiêng lồi hoặc lõm rõ, đường giữa lệch ở **cả hai** vị trí hàm, có thể có tiền sử gia đình|
+|**Do chức năng**|Hàm phải **trượt** để cắn khít. Ở tương quan trung tâm thì cân đối, ở lồng múi tối đa thì lệch|
+!vd Cách phân biệt ở ghế khám: Bé 6 tuổi cắn chéo răng sau bên phải, cằm lệch phải khi cắn khít. // Hướng dẫn hàm về tương quan trung tâm: đường giữa trùng nhau, chỉ có răng 53 và 83 chạm trước. // Sau đó hàm trượt sang phải để cắn khít. Đây là lệch **do chức năng**. // Mài chọn lọc răng nanh sữa có thể giải tỏa cản trở. Vẫn cần đánh giá cung hàm trên có hẹp không.
+## Phân tích mẫu hàm
+- **Phân tích khoảng**: khoảng hiện có trừ khoảng cần có. Kết quả âm là thiếu chỗ, gây chen chúc.
+- **Chỉ số Bolton**: tổng chiều rộng răng dưới chia cho tổng chiều rộng răng trên. Tỉ lệ của 12 răng khoảng **91,3%**, của 6 răng trước khoảng **77,2%**. Lệch nhiều nghĩa là hai hàm có kích thước răng không tương xứng, ví dụ răng cửa bên trên quá nhỏ.
+!nn Tiểu loại 1: răng cửa nghiêng ra. Tiểu loại 2: răng cửa giữa ngả vào, cắn sâu. // Angle chỉ nói về răng, chiều trước – sau. // Lệch do chức năng: hàm phải trượt mới cắn khít.
+# Giữ khoảng và xử trí ban đầu
+**Khi nào cần giữ khoảng?** Khi răng sữa mất **sớm**, khoảng còn đủ, và răng thay thế còn lâu mới mọc.
+|Tình huống|Khí cụ thường chọn|
+|Mất **một răng cối sữa I**, một bên|Vòng – khâu (band-loop)|
+|Mất **răng cối sữa II**, răng cối lớn I **đã mọc**|Vòng – khâu tựa trên răng cối lớn I, hoặc cung lưỡi|
+|Mất nhiều răng cối sữa **hai bên hàm dưới**, răng cửa vĩnh viễn đã mọc|**Cung lưỡi**|
+|Mất nhiều răng cối sữa **hai bên hàm trên**|Cung khẩu cái, cung Nance|
+|Mất nhiều răng, cần ăn nhai|Hàm giữ khoảng tháo lắp|
+**Không cần giữ khoảng** khi răng thay thế sắp mọc, khi khoảng đã dư, hoặc khi kế hoạch chỉnh hình cần đóng khoảng. Phim cho biết chân răng thay thế đã hình thành tới đâu và xương phủ còn dày không.
+|Lệch lạc đơn giản|Xử trí ban đầu có thể cân nhắc|
+|Mút tay, đẩy lưỡi gây cắn hở|Bỏ thói quen, khí cụ chặn, tập cơ|
+|Thở miệng|Khám Tai Mũi Họng cùng lúc|
+|Cắn chéo một răng cửa, còn đủ chỗ|Mặt phẳng nghiêng, khí cụ tháo lắp có lò xo|
+|Cắn chéo do răng nanh sữa cản trở|Mài chọn lọc răng nanh sữa|
+|Lệch do **xương**, răng ngầm, thiếu nhiều răng|**Chuyển chuyên khoa** chỉnh hình răng mặt|
+!nn Giữ khoảng: mất sớm, còn khoảng, răng thay thế còn lâu mới mọc. // Hai bên hàm dưới, răng cửa đã mọc: cung lưỡi. // Lệch do xương: chuyển chuyên khoa.
+?h Trẻ 8 tuổi có khe hở 2 mm giữa hai răng cửa giữa trên, thân các răng cửa hơi xòe, răng nanh trên chưa mọc. Phim không có răng dư. Xử trí phù hợp là gì?
+A. Theo dõi đến khi răng nanh trên mọc
+B. Cắt thắng môi trên ngay để khe tự đóng
+C. Gắn khí cụ kéo hai răng cửa giữa lại gần nhau ngay trong tháng này
+D. Đắp composite đóng khe
+=A Đây là giai đoạn "vịt con xấu xí". Răng nanh trên đang ép vào chân răng cửa bên làm thân răng xòe. Khe thường tự đóng khi răng nanh mọc. Kéo răng lúc này có thể ép chân răng cửa bên vào răng nanh đang mọc. Cắt thắng môi nếu cần cũng xét sau khi răng nanh mọc. Đắp composite vào khe sắp tự đóng là thừa.
+?h Đặc điểm nào phân biệt hạng II tiểu loại 2 với tiểu loại 1?
+A. Răng cửa giữa trên ngả vào trong, cắn phủ sâu
+B. Răng cối lớn thứ nhất dưới nhô về phía gần
+C. Độ cắn chìa lớn, môi trên khó che hết răng cửa trên
+D. Răng cửa dưới nằm trước răng cửa trên
+=A Hai tiểu loại giống nhau ở răng cối lớn và khác ở răng cửa. Tiểu loại 1 răng cửa trên nghiêng ra trước, cắn chìa lớn. Tiểu loại 2 răng cửa giữa ngả vào trong nên che gần hết răng cửa dưới. Răng cối lớn dưới nhô về phía gần, hay răng cửa dưới nằm trước, là đặc điểm của hạng III.
+?h Khoảng leeway có được là nhờ đâu?
+A. Răng nanh và hai răng cối sữa rộng hơn ba răng thay thế
+B. Răng cửa sữa rộng hơn răng cửa vĩnh viễn
+C. Xương ổ răng cao thêm và rộng thêm khi các răng cối lớn mọc
+D. Khe hở linh trưởng rộng dần theo tuổi
+=A Tổng chiều gần – xa của răng nanh sữa và hai răng cối sữa lớn hơn tổng của răng nanh và hai răng cối nhỏ. Phần dư này là khoảng leeway. Răng cửa thì ngược lại: răng vĩnh viễn to hơn răng sữa. Khe linh trưởng là khe có sẵn ở bộ răng sữa, không rộng dần để tạo leeway.
+?v Bé gái 7 tuổi phải nhổ răng 75 vì nhiễm trùng. Răng 36 và các răng cửa dưới đã mọc. Phim cho thấy răng 35 mới hình thành thân, chưa có chân. Khoảng trống hiện còn đủ. Nên làm gì?
+A. Đặt khí cụ giữ khoảng sau khi nhổ
+B. Hẹn khám lại sau một năm rồi mới xét khoảng còn lại
+C. Nhổ luôn răng 85 cho cân đối hai bên
+D. Chờ răng 35 mọc vì khoảng vẫn còn đủ
+=A Răng 35 còn nhiều năm mới mọc, trong khi răng 36 sẽ di gần nhanh khi mất chỗ dựa ở răng 75. Vì vậy phải giữ khoảng sớm. Khoảng còn đủ lúc này là lý do để giữ, không phải lý do để chờ. Nhổ răng đối bên làm mất khoảng thêm một bên.
+?v Bé 6 tuổi cắn chéo răng sau bên trái, cằm lệch trái khi cắn khít. Khi hướng dẫn hàm về tương quan trung tâm thì đường giữa hai hàm trùng nhau và răng 63 chạm răng 73 đầu tiên. Nhận định và hướng xử trí ban đầu nào phù hợp?
+A. Lệch do chức năng; giải tỏa cản trở ở răng nanh sữa, đánh giá độ rộng hàm trên
+B. Lệch do xương hàm dưới; chờ hết tăng trưởng rồi phẫu thuật
+C. Lệch do răng đơn thuần; theo dõi, vì khớp cắn thường tự điều chỉnh khi thay răng nanh
+D. Lệch do rối loạn thái dương hàm; làm máng nhai ổn định ban đêm
+=A Đường giữa trùng nhau ở tương quan trung tâm và chỉ lệch khi cắn khít cho thấy hàm bị cản trở dẫn đi lệch. Nguyên nhân là răng nanh sữa chạm sớm. Nếu do xương thì đường giữa lệch ở cả hai vị trí. Chờ thay răng có thể khiến hàm lớn lên không cân xứng. Không có dấu hiệu đau hay loạn năng khớp để nghĩ tới RLTDH.
+?c Bé 9 tuổi có răng cửa dưới nằm trước răng cửa trên. Ở tương quan trung tâm, răng cửa hai hàm chạm đối đầu, sau đó hàm trượt ra trước để cắn khít. Răng cối lớn gần hạng I ở tương quan trung tâm. Mặt nghiêng thẳng. Bố mẹ khớp cắn bình thường. Nhận định nào phù hợp nhất?
+A. Cắn ngược do chức năng, nên can thiệp sớm để loại cản trở ở răng cửa
+B. Hạng III do xương, nên đợi hết tăng trưởng rồi điều trị
+C. Hạng II tiểu loại 2, vì răng cửa trên ngả vào trong
+D. Hiện tượng bình thường ở bộ răng hỗn hợp, sẽ tự điều chỉnh khi răng nanh mọc
+=A Bé đưa được răng cửa về đối đầu và hàm phải trượt ra trước mới cắn khít. Mặt nghiêng thẳng và gia đình không có ai như vậy. Đây là hạng III giả, do chức năng. Loại cản trở sớm giúp hàm trên phát triển thuận lợi. Hạng III do xương thường có mặt lõm và không đưa về đối đầu được. Cắn ngược không phải hiện tượng tự hết như "vịt con xấu xí".

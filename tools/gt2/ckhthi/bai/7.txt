@@ -1,0 +1,95 @@
+^ Giải thích cơ chế bệnh sinh nhiều yếu tố của rối loạn thái dương hàm; phân loại và chẩn đoán đúng thể bệnh thường gặp theo DC/TMD từ dữ kiện hỏi và khám.
+> **Rối loạn thái dương hàm** (RLTDH) là tên chung của nhiều bệnh ở cơ nhai, khớp thái dương hàm và cấu trúc liên quan. Nói "bị RLTDH" chưa phải chẩn đoán. Phải nói được bệnh ở **cơ** hay ở **khớp**, và là **thể nào**, vì mỗi thể có tiên lượng và cách trị khác nhau.
+# Vì sao bệnh xuất hiện?
+## Mô hình nhiều yếu tố
+Trước đây, khớp cắn sai được xem là nguyên nhân chính. Quan niệm hiện nay là mô hình **sinh học – tâm lý – xã hội**: không có một nguyên nhân duy nhất.
+|Nhóm yếu tố|Ví dụ|
+|**Sinh học**|Chấn thương, lỏng khớp, bệnh khớp toàn thân, di truyền, nhạy cảm đau|
+|**Hành vi**|Siết răng, nghiến răng, há miệng lâu, nhai một bên|
+|**Tâm lý**|Lo âu, trầm cảm, sợ vận động|
+|**Xã hội**|Áp lực công việc, học tập, thiếu hỗ trợ|
+|**Khớp cắn**|Vai trò **nhỏ**. Đáng chú ý khi thay đổi **đột ngột**, ví dụ mão cao|
+**Khả năng thích nghi** của mỗi người khác nhau. Cùng một lực, người này không sao còn người kia bị đau. Bệnh xuất hiện khi tổng tải vượt khả năng thích nghi.
+!fig c:f054 | Từ khỏe mạnh, thích nghi đến mất bù. | 85
+## Cơ chế ở cơ và ở khớp
+|Nơi|Cơ chế|
+|**Cơ**|Co kéo dài làm giảm tưới máu, tích chất gây đau. Đau lại làm cơ co bảo vệ, hạn chế vận động|
+|**Khớp**|Tải quá mức làm giảm bôi trơn, giãn dây chằng đĩa. Đĩa mất ổn định rồi **dời ra trước**|
+|**Thần kinh trung ương**|Đau kéo dài làm hệ thần kinh tăng nhạy. Đau lan rộng và không còn tương xứng với tổn thương|
+!nn RLTDH do nhiều yếu tố. Khớp cắn chỉ giữ vai trò nhỏ. // Bệnh xuất hiện khi tải vượt khả năng thích nghi. // Đau quá 3 tháng có thể kèm tăng nhạy trung ương.
+# Phân loại theo DC/TMD
+**DC/TMD** (Tiêu chuẩn chẩn đoán rối loạn thái dương hàm, 2014) có **hai trục**.
+- **Trục I**: chẩn đoán thực thể, ở cơ và khớp.
+- **Trục II**: tình trạng tâm lý – xã hội, mức độ đau và ảnh hưởng tới sinh hoạt. Công cụ gồm thang đau mạn tính, bản vẽ vị trí đau, thang hạn chế chức năng hàm, PHQ-4 (lo âu, trầm cảm) và bảng thói quen miệng.
+**Vì sao cần trục II?** Hai người cùng đau cơ nhai nhưng một người đang trầm cảm nặng sẽ đáp ứng điều trị rất khác. Trục II cho biết khi nào phải phối hợp với chuyên khoa tâm lý.
+## Nhóm đau
+|Thể bệnh|Bệnh sử|Khám|
+|**Đau cơ** (myalgia)|Đau ở hàm, thái dương, trong hoặc trước tai; **thay đổi theo cử động hàm**|**Đau quen thuộc** khi sờ cơ thái dương, cơ cắn hoặc khi há tối đa|
+|**Đau cân cơ có đau lan**|Như trên|Sờ cơ gây đau quen thuộc và đau **lan ra ngoài ranh giới cơ**, ví dụ lan tới răng|
+|**Đau khớp** (arthralgia)|Như trên|Đau quen thuộc khi **sờ khớp** hoặc khi vận động hàm|
+|**Đau đầu do RLTDH**|Đau đầu vùng thái dương, thay đổi theo cử động hàm|Đau đầu quen thuộc khi sờ cơ thái dương hoặc vận động hàm; đã có chẩn đoán RLTDH gây đau|
+## Nhóm rối loạn trong khớp
+|Thể bệnh|Bệnh sử|Khám|Hình ảnh xác nhận|
+|**Dời đĩa có hồi phục**|Tiếng khớp trong 30 ngày qua|**Cụp** khi há **và** khi ngậm; hoặc khi há hay ngậm kèm khi sang bên, ra trước|MRI|
+|**Dời đĩa có hồi phục, kẹt từng lúc**|Như trên, thỉnh thoảng kẹt rồi tự mở được|Như trên|MRI|
+|**Dời đĩa không hồi phục, há hạn chế**|Hàm từng **kẹt**, cản trở ăn uống|Há tối đa có trợ giúp **dưới 40 mm**, tính cả độ cắn phủ|MRI|
+|**Dời đĩa không hồi phục, há không hạn chế**|Đã từng kẹt trong quá khứ|Há tối đa có trợ giúp **từ 40 mm**|MRI|
+|**Thoái hóa khớp**|Tiếng khớp|**Lạo xạo**|CT, CBCT|
+|**Bán trật khớp**|Há lớn thì **kẹt ở tư thế há**, phải tự nắn mới ngậm được|Có khi thấy lúc khám|Không bắt buộc|
+!fig v:diakhop | Vị trí đĩa khớp khi ngậm và há: bình thường, dời có hồi phục, dời không hồi phục. | 150
+!tip Khám lâm sàng rất tốt cho nhóm **đau** và cho **dời đĩa không hồi phục có há hạn chế**. Với các rối loạn trong khớp khác, khám chỉ có giá trị gợi ý. Nếu cần chắc chắn thì phải có MRI hoặc CT.
+!vd Đọc một ca theo hai trục: Nữ 32 tuổi, đau má hai bên năm tháng, tăng khi nhai. Sờ cơ cắn đau đúng kiểu, đau lan lên răng 26. Há 43 mm, khớp không đau. PHQ-4 cao, cô mất ngủ. // Trục I: đau cân cơ có đau lan. Răng 26 đau do lan, không phải bệnh tủy. // Trục II: có dấu hiệu lo âu, trầm cảm. Cần đưa giấc ngủ và tâm lý vào kế hoạch, cân nhắc phối hợp chuyên khoa.
+!truyen Tiếng "cụp" mất đi mà há không ra là bệnh chuyển giai đoạn, không phải khỏi bệnh.
+!nn Trục I: thực thể. Trục II: tâm lý – xã hội. // Không hồi phục có hạn chế: từng kẹt hàm, há có trợ giúp dưới 40 mm. // Cụp: MRI. Lạo xạo: CBCT.
+# So sánh các thể dễ nhầm
+|Đặc điểm|Dời đĩa **có** hồi phục|Dời đĩa **không** hồi phục (cấp)|Co cứng cơ|
+|Tiếng khớp|Cụp|**Mất** tiếng cụp trước đó|Không|
+|Há|Bình thường|Khoảng **25–30 mm**|Hạn chế, thay đổi|
+|Đường há|Lệch rồi về|Lệch về **bên bệnh**, không về|Thẳng hoặc thay đổi|
+|Đẩy thêm|Mềm|**Cứng**|**Mềm**, đau ở cơ|
+|Sang bên đối diện|Bình thường|**Hạn chế**|Bình thường hoặc giảm nhẹ|
+!nn Kẹt đĩa: cảm giác cứng, sang bên đối diện bị hạn chế. // Co cơ: cảm giác mềm, đau ở cơ.
+# Tiên lượng
+|Yếu tố|Tốt|Dè dặt|
+|Thời gian|Mới, dưới 3 tháng|Trên 3–6 tháng|
+|Vị trí đau|Khu trú|Lan rộng, nhiều nơi trên cơ thể|
+|Tâm lý|Ổn định|Lo âu, trầm cảm, mất ngủ|
+|Yếu tố duy trì|Nhận ra và thay đổi được|Siết răng kéo dài, không hợp tác|
+Đa số người bệnh **giảm rõ với điều trị bảo tồn**. Người dời đĩa không hồi phục cũng thường há tốt dần theo thời gian, vì mô sau đĩa thích nghi. Đĩa không cần về đúng chỗ thì người bệnh vẫn có thể ăn nhai bình thường.
+!nn Tiên lượng chung tốt với điều trị bảo tồn. // Đau lan rộng, trầm cảm, mất ngủ: dè dặt. // Mục tiêu là hết đau và ăn nhai được, không phải đưa đĩa về chỗ cũ.
+?h Theo DC/TMD, trục II dùng để đánh giá điều gì?
+A. Tình trạng tâm lý, xã hội và mức ảnh hưởng của đau
+B. Vị trí đĩa khớp trên phim cộng hưởng từ ở tư thế ngậm và há
+C. Mức độ thoái hóa lồi cầu trên CBCT
+D. Số điểm cản trở cắn khớp ở lồng múi tối đa
+=A Trục I trả lời "bệnh gì ở cơ, khớp". Trục II trả lời "người bệnh đang bị ảnh hưởng thế nào": mức đau, hạn chế sinh hoạt, lo âu, trầm cảm, thói quen miệng. Vị trí đĩa và thoái hóa thuộc trục I. Cản trở cắn khớp không nằm trong tiêu chuẩn DC/TMD.
+?h Vai trò của khớp cắn trong rối loạn thái dương hàm được hiểu thế nào hiện nay?
+A. Là một yếu tố nhỏ trong nhiều yếu tố, đáng chú ý khi thay đổi đột ngột
+B. Là nguyên nhân chính, nên cần mài điều chỉnh sớm cho mọi ca trước khi dùng cách khác
+C. Không có vai trò gì, nên không cần khám khớp cắn
+D. Chỉ quan trọng ở người có tương quan răng cối lớn hạng III
+=A Mô hình hiện nay là sinh học – tâm lý – xã hội. Khớp cắn chỉ đóng góp một phần nhỏ, nhưng một mão cao mới gắn có thể gây triệu chứng. Vì vậy vẫn phải khám khớp cắn, và không mài sớm. Không có bằng chứng cho thấy riêng hạng III mới liên quan tới RLTDH.
+?h Tiếng "cụp" khi há ở người dời đĩa có hồi phục sinh ra lúc nào?
+A. Khi lồi cầu vượt qua dải sau để vào lại dưới đĩa
+B. Khi dây chằng thái dương hàm căng hết mức ở cuối thì há
+C. Khi hai mặt khớp thoái hóa cọ vào nhau
+D. Khi lồi cầu trượt ra trước lồi khớp
+=A Ở tư thế ngậm, đĩa nằm trước lồi cầu. Khi há, lồi cầu trượt qua dải sau dày của đĩa để vào vùng trung gian và phát ra tiếng. Hai mặt khớp thoái hóa cọ nhau cho tiếng lạo xạo. Lồi cầu ra trước lồi khớp là trật khớp.
+?v Nữ 32 tuổi có tiếng cụp khớp trái từ ba năm nay. Sáng nay cô thức dậy thì há được 27 mm, cằm lệch trái, đẩy thêm thấy cứng. Đưa hàm sang phải chỉ được 3 mm. Không còn tiếng cụp. Chẩn đoán nào phù hợp nhất?
+A. Dời đĩa không hồi phục, há hạn chế, khớp trái
+B. Dời đĩa có hồi phục, khớp trái
+C. Dời đĩa không hồi phục, há hạn chế, khớp phải
+D. Co cứng cơ nâng hàm bên trái
+=A Tiền sử cụp rồi đột ngột kẹt và mất tiếng cụp, há dưới 40 mm, cảm giác cứng, cằm lệch trái và khó sang phải đều chỉ khớp trái. Nếu còn hồi phục thì há được rộng và còn tiếng cụp. Bệnh khớp phải sẽ làm cằm lệch phải. Co cơ cho cảm giác mềm khi đẩy thêm và không giải thích được việc mất tiếng cụp.
+?v Nam 60 tuổi đau nhẹ khớp phải, lạo xạo khi há ngậm, há 41 mm. CBCT thấy gai xương và nang nhỏ dưới sụn ở lồi cầu phải. Anh lo bị "mòn khớp phải thay khớp". Tư vấn nào đúng?
+A. Đây là thoái hóa khớp, thường kiểm soát được bằng điều trị bảo tồn
+B. Đây là dính khớp, cần phẫu thuật sớm để tránh cứng hàm
+C. Đây là hình ảnh tái cấu trúc bình thường của khớp, không cần theo dõi thêm
+D. Đây là u lồi cầu, cần sinh thiết trước khi điều trị
+=A Lạo xạo cùng gai xương và nang dưới sụn là thoái hóa khớp. Phần lớn giảm triệu chứng nhờ ăn mềm, thuốc đợt ngắn, tập hàm và theo dõi. Dính khớp làm há rất hạn chế và mất khe khớp. Tái cấu trúc có bờ xương rõ, không có gai và nang. U thường là khối bất đối xứng, tiến triển.
+?c Nữ 28 tuổi đau răng 16 ba tuần, nhai thì tăng. Hai nơi khác nhau đã khám răng. Răng 16 có miếng trám nhỏ, thử lạnh bình thường, gõ không đau, túi nha chu 2 mm, phim quanh chóp bình thường. Khi ấn giữ cơ cắn phải 5 giây, cô nói "đúng cái đau răng này". Bước tiếp theo hợp lý nhất là gì?
+A. Chẩn đoán đau cân cơ có đau lan, điều trị cơ và chưa can thiệp vào răng 16
+B. Lấy tủy răng 16 để chẩn đoán, vì đau khi nhai đã kéo dài ba tuần mà chưa rõ nguyên nhân
+C. Mài hạ múi răng 16 cho hết đau khi nhai
+D. Gây tê vùng để giảm đau rồi hẹn làm mão răng 16 trong tuần
+=A Mọi thử nghiệm trên răng đều bình thường, còn ấn cơ tái hiện đúng cái đau. Đó là đau lan từ cơ cắn tới răng cối trên. Lấy tủy một răng lành là hậu quả hay gặp khi bỏ qua bước khám cơ. Mài múi hay làm mão cũng là can thiệp không hoàn lại trên răng không bệnh. Gây tê có thể giúp phân biệt, nhưng dùng nó để đi tới làm mão là sai hướng.

@@ -1,0 +1,48 @@
+^ Phân biệt tương quan trung tâm với lồng múi tối đa, chọn đúng vị trí làm mốc cho từng ca, và đọc được biên độ vận động bình thường của hàm dưới.
+> Hầu hết quyết định trong phục hình bắt đầu bằng một câu hỏi: lấy vị trí nào của hàm dưới làm mốc? Trả lời sai ở bước này thì các bước sau đẹp mấy cũng cộm.
+@lay ckh 5 1-4
+!truyen Mốc của răng mất theo răng. Mốc của khớp thì còn. Chọn mốc phải nhìn xem răng còn đáng tin không.
+# Chọn mốc nào trong từng ca?
+|Tình huống|Mốc|Lý do|
+|Một mão hoặc cầu ngắn, răng còn nhiều và ăn khớp vững|**Lồng múi tối đa**|Người bệnh đã thích nghi, mốc rõ|
+|Mất răng toàn bộ|**Tương quan trung tâm**|Không còn răng làm mốc|
+|Phục hồi nhiều răng, thay đổi kích thước dọc|**Tương quan trung tâm**|Lồng múi cũ sẽ bị xóa|
+|Lồng múi không ổn định, trượt lệch|**Tương quan trung tâm**|Lồng múi không đáng tin|
+|Máng nhai ổn định|**Tương quan trung tâm** (vị trí khớp ổn định)|Cho cơ và khớp nghỉ|
+!nn Ít răng, lồng múi vững: giữ lồng múi tối đa. // Mất răng, phục hồi lớn, đổi kích thước dọc: tương quan trung tâm. // Há bình thường từ 40 mm, sang bên từ khoảng 7–8 mm.
+?h Câu nào mô tả đúng tương quan trung tâm?
+A. Quan hệ giữa hàm dưới và sọ, do khớp quyết định, không cần răng chạm nhau
+B. Quan hệ giữa hai cung răng khi có nhiều điểm chạm nhất
+C. Vị trí hàm khi nghỉ, môi khép và răng không chạm nhau
+D. Vị trí lồi cầu ở phía sau nhất trong hõm khớp, có được khi bác sĩ ép mạnh hàm ra sau
+=A Tương quan trung tâm là vị trí của lồi cầu trong hõm khớp, độc lập với răng, nên người mất hết răng vẫn có. Nhiều điểm chạm nhất là lồng múi tối đa. Răng không chạm và cơ thả lỏng là tư thế nghỉ. Quan niệm hiện nay là lồi cầu ở phía trên và phía trước, tựa vào sườn sau lồi khớp, không phải bị ép ra sau.
+?h Đa số người khỏe mạnh có một đoạn trượt ngắn từ tiếp xúc lui sau tới lồng múi tối đa. Nhận định nào đúng?
+A. Đoạn trượt ngắn và đi thẳng thường được chấp nhận
+B. Mọi đoạn trượt đều cần mài để hai vị trí trùng nhau
+C. Đoạn trượt chỉ có ở người rối loạn thái dương hàm
+D. Đoạn trượt càng lệch ngang thì khớp càng dễ thích nghi
+=A Khoảng 90% người có đoạn trượt này, trung bình khoảng 1 mm. Đi thẳng và ngắn thì khớp thích nghi tốt. Mài thường quy cho người khỏe là không có chỉ định. Trượt lệch ngang mới là kiểu đáng lo vì kéo căng dây chằng một bên.
+?h Khi hàm dưới đưa sang phải, vận động nào xảy ra ở lồi cầu trái?
+A. Trượt xuống dưới, ra trước và vào trong
+B. Xoay tại chỗ và dịch nhẹ ra ngoài
+C. Lui ra sau và lên trên
+D. Đứng yên hoàn toàn trong hõm khớp
+=A Sang phải thì bên trái là bên không làm việc. Lồi cầu bên này trượt xuống, ra trước và vào trong. Lồi cầu bên làm việc mới xoay tại chỗ và dịch nhẹ ra ngoài, gọi là vận động Bennett.
+?v Nam 58 tuổi, mất toàn bộ răng sau hai hàm, còn các răng trước mòn nhiều. Bác sĩ dự định nâng kích thước dọc 3 mm và làm phục hình cho cả hai hàm. Nên ghi tương quan hai hàm ở vị trí nào?
+A. Tương quan trung tâm, với kích thước dọc dự kiến
+B. Lồng múi tối đa của các răng trước còn lại, vì có sẵn
+C. Tư thế nghỉ sinh lý, vì cơ thả lỏng
+D. Vị trí đưa hàm ra trước đối đầu
+=A Lồng múi cũ sẽ mất khi nâng kích thước dọc, và các răng trước mòn không còn là mốc đáng tin. Tương quan trung tâm lặp lại được nên dùng làm điểm bắt đầu. Tư thế nghỉ dùng để ước lượng khoảng tự do, không dùng để ghép hai hàm. Đối đầu răng trước chỉ là một vị trí thoáng qua.
+?v Nữ 30 tuổi cần một mão sứ răng 26. Các răng khác đủ, không triệu chứng, dấu giấy cắn đều hai bên. Khi hướng dẫn về tương quan trung tâm, bác sĩ thấy có đoạn trượt thẳng ra trước 1 mm. Nên làm mão theo vị trí nào?
+A. Lồng múi tối đa hiện tại
+B. Tương quan trung tâm, vì chính xác hơn
+C. Vị trí giữa hai vị trí trên
+D. Mài hết đoạn trượt rồi mới làm mão
+=A Một mão đơn trong bộ răng ổn định phải hòa vào khớp cắn đang có. Làm theo tương quan trung tâm sẽ khiến mão bị cộm ở lồng múi. Đoạn trượt thẳng 1 mm là bình thường. Mài cả bộ răng để phục vụ một mão là xâm lấn không cần thiết.
+?c Bác sĩ hướng dẫn hàm về tương quan trung tâm cho người bệnh đang đau cơ cắn. Ba lần ghi cho ba vị trí khác nhau. Bước hợp lý tiếp theo là gì?
+A. Hoãn ghi dấu, giảm đau và cho mang máng hoặc tấm chặn trước tới khi cơ thư giãn
+B. Lấy trung bình của ba lần ghi để làm phục hình
+C. Đẩy hàm ra sau mạnh hơn để có vị trí lặp lại
+D. Chuyển sang ghi ở lồng múi tối đa, vì vị trí này luôn lặp lại được ở mọi người bệnh
+=A Tương quan trung tâm phải lặp lại được. Ba kết quả khác nhau nghĩa là cơ còn co thắt nên hàm chưa về đúng chỗ. Cần cho cơ thư giãn trước rồi ghi lại. Trung bình của ba số sai vẫn là số sai. Đẩy mạnh ra sau ép lên mô sau đĩa. Lồng múi tối đa chỉ dùng khi nó ổn định, không phải là lối thoát chung.

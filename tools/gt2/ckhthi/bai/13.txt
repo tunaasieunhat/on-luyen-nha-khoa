@@ -1,0 +1,55 @@
+^ Chọn loại giá khớp phù hợp với phạm vi phục hồi; giải thích vai trò của cung mặt; lên mẫu hàm trên và hàm dưới đúng vị trí; chuẩn hóa và kiểm tra giá khớp.
+> Mục tiêu đầu tiên của VĐTY về cắn khớp là **dùng giá khớp phù hợp cho từng trường hợp**. Câu hỏi luôn xoay quanh hai lựa chọn: **loại giá khớp nào** và **lên mẫu ở vị trí nào**.
+@lay ckh 13 1-5
+!truyen Giá khớp chỉ đáng tin bằng dữ liệu ghi được. Khóa cắn sai thì giá khớp đắt tiền vẫn cho phục hình sai.
+# Chuẩn hóa và chọn giá khớp
+**Chuẩn hóa** (calibration) là chỉnh để các giá khớp cùng loại có vị trí giống nhau. Nhờ vậy mẫu có thể chuyển giữa phòng khám và labo mà quan hệ hai hàm không đổi.
+- Kiểm tra định kỳ bằng khối chuẩn của nhà sản xuất.
+- Trước khi lên mẫu: **khóa lồi cầu ở vị trí trung tâm**, đưa góc H và góc L về giá trị khởi đầu, cây răng cửa về **0**, kiểm các ốc.
+- Đĩa gắn mẫu phải sạch thạch cao, vặn sát.
+## Bảng chọn nhanh
+|Ca lâm sàng|Giá khớp|Vị trí hàm dưới|
+|Một mão, lồng múi rất vững|Bản lề hoặc góc định trước|Lồng múi tối đa|
+|Cầu 3–4 đơn vị, vài mão|Bán điều chỉnh|Lồng múi tối đa nếu ổn định|
+|Cầu dài, nhiều mão, thay hướng dẫn trước|Bán điều chỉnh có cung mặt|Tương quan trung tâm|
+|Hàm giả toàn bộ|Bán điều chỉnh hoặc góc định trước|Tương quan trung tâm|
+|Máng nhai, phân tích khớp cắn|Bán điều chỉnh có cung mặt|Tương quan trung tâm|
+|Phục hồi toàn miệng phức tạp|Bán điều chỉnh hoặc điều chỉnh hoàn toàn|Tương quan trung tâm|
+**Giá khớp ảo** trong phần mềm CAD/CAM theo cùng nguyên tắc: vẫn cần biết vị trí hàm trên so với khớp và vị trí hàm dưới đúng. Quét trong miệng chỉ ghi được **lồng múi tối đa** nếu người bệnh cắn khít lúc quét.
+!nn Phạm vi phục hồi càng lớn thì giá khớp phải càng mô phỏng được vận động. // Trước khi lên mẫu: khóa lồi cầu, cây răng cửa về 0. // Giá khớp ảo vẫn cần dữ liệu đúng.
+?h Cung mặt dùng để làm gì?
+A. Chuyển vị trí hàm trên so với trục bản lề sang giá khớp
+B. Ghi vị trí của hàm dưới so với hàm trên ở lồng múi tối đa
+C. Đo kích thước dọc cắn khớp trên người bệnh
+D. Cài góc Bennett ở bên không làm việc
+=A Cung mặt ghi quan hệ của hàm trên với hai khớp, nhờ vậy khi giá khớp khép, răng đi theo cung gần giống người thật. Vị trí hàm dưới so với hàm trên được ghi bằng khóa cắn. Kích thước dọc đo bằng thước. Góc Bennett cài theo giá trị trung bình hoặc dấu cắn sang bên.
+?h Nhược điểm chính của giá khớp bản lề là gì?
+A. Chỉ mở khép và có cung đóng khác người bệnh
+B. Không gắn được mẫu hàm dưới
+C. Chỉ dùng được khi có cung mặt động đi kèm theo
+D. Luôn làm mất kích thước dọc khi lên mẫu
+=A Giá khớp bản lề không mô phỏng được vận động trượt và trục quay nằm gần răng nên cung đóng nhỏ hơn thật. Vì vậy chỉ tin được ở đúng vị trí đã ghi. Nó vẫn gắn được cả hai mẫu, không dùng với cung mặt, và không tự làm mất kích thước dọc.
+?h Trên giá khớp, góc H (độ nghiêng lồi cầu) được cài theo vận động nào?
+A. Đưa hàm ra trước
+B. Đưa hàm sang bên, ở bên làm việc
+C. Há miệng tối đa
+D. Đóng hàm từ tư thế nghỉ
+=A Góc H là độ dốc của đường đi lồi cầu so với mặt phẳng ngang khi hàm ra trước. Vận động sang bên dùng để cài góc L ở bên không làm việc. Há tối đa và đóng hàm từ tư thế nghỉ không dùng để cài hai góc này.
+?v Bác sĩ cần làm cầu răng sứ từ 14 tới 17, người bệnh có hướng dẫn răng nanh bình thường, lồng múi ổn định. Lựa chọn nào phù hợp nhất?
+A. Giá khớp bán điều chỉnh với cung mặt, lên mẫu ở lồng múi tối đa
+B. Giá khớp bản lề, lên mẫu ở tương quan trung tâm bằng sáp dày
+C. Cầm hai mẫu trên tay, chỉnh toàn bộ khi gắn vào miệng
+D. Giá khớp bản lề, lên mẫu ở tư thế nghỉ sinh lý
+=A Cầu nhiều đơn vị ở răng sau cần kiểm được vận động trượt, nên chọn giá khớp bán điều chỉnh. Lồng múi còn ổn định thì giữ làm mốc. Sáp dày ở tương quan trung tâm trên giá khớp bản lề cho sai số lớn khi khép lại. Chỉnh hết trong miệng tốn thời gian và dễ hỏng sứ. Tư thế nghỉ không phải vị trí để ghép hai hàm.
+?v Labo báo: khi cài góc H cao hơn trung bình thì múi mão đắp cao vẫn trượt êm trên giá khớp. Gắn vào miệng, mão răng 46 chạm khi hàm ra trước. Giải thích nào đúng?
+A. Góc H trên giá khớp lớn hơn thật nên răng sau tách nhiều hơn trong miệng
+B. Góc H trên giá khớp nhỏ hơn thật nên răng sau tách ít hơn trong miệng
+C. Góc L cài quá nhỏ làm hàm không ra trước được
+D. Cung mặt làm mẫu hàm trên nằm quá gần trục bản lề nên múi răng bị cao lên
+=A Góc H lớn làm răng sau tách nhau nhiều khi ra trước, nên múi cao vẫn không va trên giá khớp. Trong miệng lồi cầu đi thoải hơn, răng tách ít hơn và múi bị chạm. Vì vậy khi không ghi được góc thật, nên chọn góc hơi thấp. Góc L liên quan vận động sang bên.
+?c Lên mẫu ở tương quan trung tâm cho ca phục hồi mười mão. Khi gỡ khóa cắn, trên giá khớp chỉ răng 17 và 47 chạm, răng trước hở 2 mm. Kỹ thuật viên cho là khóa cắn sai và đề nghị ép hai mẫu khít lại. Nhận xét nào đúng nhất?
+A. Đối chiếu với trong miệng; nếu trùng thì đây là tiếp xúc lui sau thật, không ép mẫu
+B. Kỹ thuật viên đúng; hai mẫu phải luôn khít ở mọi răng mới dùng được
+C. Mài răng 17 và 47 trên mẫu cho tới khi khít rồi làm mão ngay
+D. Bỏ tương quan trung tâm, vì răng trước hở 2 mm chứng tỏ phương pháp ghi không chính xác
+=A Ở tương quan trung tâm, răng thường chỉ chạm ở một vài chỗ, rồi mới trượt về lồng múi. Mẫu cho thấy đúng điều đó. Cần kiểm lại trong miệng để biết dấu ghi có đúng không. Ép mẫu khít là đưa về lồng múi cũ và xóa thông tin cần dùng. Mài thử trên mẫu là bước lập kế hoạch, không thay cho việc đối chiếu. Hở răng trước không phải bằng chứng ghi sai.

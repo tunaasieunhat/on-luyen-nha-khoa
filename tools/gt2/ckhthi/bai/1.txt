@@ -1,0 +1,50 @@
+^ Giải thích triệu chứng của người bệnh dựa vào cấu trúc khớp thái dương hàm, đĩa khớp, dây chằng và hướng kéo của từng cơ hàm.
+> Bài này là chìa khóa của Bài 5, 7 và 8. Khi biết cơ nào kéo hướng nào và đĩa khớp nằm ở đâu, bạn đọc được hướng lệch của cằm mà không cần học thuộc bảng.
+@lay ckh 4 2-4
+@lay ckh 4 6-6
+@lay ckh 3 2-4
+!truyen Cằm lệch về phía khớp bị kẹt. Bên lành vẫn trượt ra trước còn bên bệnh đứng yên, nên hàm quay về phía bệnh.
+# Từ giải phẫu tới dấu hiệu
+|Dấu hiệu|Giải thích|
+|Há ra, cằm lệch về một bên và **ở lại** bên đó|Lồi cầu bên đó **không trượt** được|
+|Cằm lệch rồi **về lại** giữa|Đĩa vướng rồi lồi cầu vượt qua được|
+|Đưa hàm sang **trái** bị hạn chế|Lồi cầu **phải** không trượt ra trước|
+|Đau khi ấn trước nắp tai|Viêm mặt ngoài khớp|
+|Đau trong tai mà tai bình thường|Khớp và ống tai gần nhau, cùng dây tai – thái dương|
+!nn Lệch về phía bệnh khi há. // Đưa hàm sang bên lành bị hạn chế. // Đau khớp dễ bị nhầm là đau tai.
+?h Khi há miệng tối đa ở người bình thường, lồi cầu và đĩa khớp di chuyển như thế nào?
+A. Lồi cầu xoay ở phần khớp dưới, cùng đĩa trượt ra trước ở phần khớp trên
+B. Lồi cầu xoay ở phần khớp trên, còn đĩa đứng yên trong hõm khớp suốt lúc há
+C. Lồi cầu chỉ trượt ra trước, không xoay, đĩa bị đẩy ra sau
+D. Đĩa trượt ra trước một mình, lồi cầu xoay tại chỗ trong hõm khớp
+=A Khớp thái dương hàm có hai khoang. Khoang dưới, giữa lồi cầu và đĩa, cho phép xoay. Khoang trên, giữa đĩa và xương thái dương, cho phép trượt. Há nhỏ chủ yếu là xoay, há lớn thì cả lồi cầu và đĩa cùng trượt ra trước. Các mô tả đảo hai khoang, hoặc tách rời đĩa khỏi lồi cầu, đều không đúng với khớp lành.
+?h Vùng trung gian của đĩa khớp không có mạch máu và thần kinh. Đặc điểm này phù hợp với điều gì?
+A. Đây là vùng chịu lực giữa lồi cầu và lồi khớp
+B. Đây là vùng nối đĩa với cơ chân bướm ngoài
+C. Đây là vùng dày nhất, giữ đĩa khỏi trượt ra trước
+D. Đây là vùng tiết dịch khớp để nuôi sụn
+=A Vùng trung gian mỏng nhất và nằm giữa hai mặt xương chịu lực. Nếu có mạch máu và thần kinh thì khi nhai sẽ đau và tổn thương. Cơ chân bướm ngoài bám ở phía trước đĩa. Dải sau mới là vùng dày nhất. Dịch khớp do màng hoạt dịch tiết.
+?h Người bệnh đau tăng khi ngậm khít hai hàm nhưng giảm khi cắn một que gỗ ở vùng răng cửa. Cấu trúc nào có khả năng đang bị đè khi ngậm khít?
+A. Mô sau đĩa, vì đĩa đã lệch ra trước
+B. Vùng trung gian của đĩa khớp
+C. Dây chằng trâm hàm
+D. Gân cơ thái dương, vì mỏm vẹt bị kéo xuống
+=A Mô sau đĩa giàu mạch máu và thần kinh. Khi đĩa lệch ra trước, lồi cầu đè lên mô này lúc hàm khép khít. Kê que gỗ ở răng cửa làm hàm hé ra, lồi cầu bớt đè. Vùng trung gian không có thần kinh. Dây chằng trâm hàm chỉ căng khi đưa hàm ra trước nhiều.
+?v Nam 34 tuổi bị đánh vào má trái ba tuần trước. Hiện há 32 mm, cằm lệch sang trái và không về lại giữa. Đưa hàm sang phải chỉ được 3 mm, sang trái được 9 mm. Khớp cắn không thay đổi. Vị trí nào đang bị hạn chế vận động?
+A. Khớp thái dương hàm trái, phần trượt ra trước
+B. Khớp thái dương hàm phải, phần trượt ra trước
+C. Khớp thái dương hàm trái, phần xoay bản lề
+D. Cơ chân bướm ngoài phải bị liệt
+=A Cằm lệch về phía lồi cầu không trượt được, ở đây là bên trái. Muốn đưa hàm sang phải thì lồi cầu trái phải trượt ra trước, nên động tác này cũng bị hạn chế. Nếu bệnh ở khớp phải thì cằm lệch sang phải và khó đưa sang trái. Há được 32 mm nghĩa là phần xoay vẫn còn. Cần loại trừ gãy lồi cầu trái bằng phim vì có chấn thương.
+?v Nữ 26 tuổi đau âm ỉ hai bên thái dương mỗi sáng. Khám sờ thấy đau ở bó trước cơ thái dương và cơ cắn hai bên, khớp không đau, há 46 mm. Răng nanh mòn phẳng. Giải thích nào phù hợp nhất?
+A. Cơ nâng hàm làm việc quá mức khi ngủ, nghĩ tới nghiến răng
+B. Viêm khớp thái dương hàm hai bên gây đau lan lên thái dương
+C. Dời đĩa không hồi phục hai bên, vì đau vùng thái dương
+D. Đau do cơ hạ hàm co thắt, thường gặp khi há lớn
+=A Đau buổi sáng, cơ nâng hàm đau khi sờ và răng nanh mòn cùng gợi ý nghiến răng khi ngủ. Khớp không đau nên không ủng hộ viêm khớp. Há 46 mm loại trừ dời đĩa không hồi phục có hạn chế há. Cơ thái dương và cơ cắn là cơ nâng hàm, không phải cơ hạ hàm.
+?c Nữ 45 tuổi nghe tiếng "cụp" khớp phải nhiều năm. Hai tháng nay tiếng kêu mất hẳn. Cô thấy há khó hơn lúc đầu rồi dần dễ hơn, hiện há 38 mm, cằm lệch nhẹ sang phải. Cách hiểu nào đúng nhất về việc mất tiếng kêu?
+A. Đĩa không còn trượt về đúng chỗ khi há, nên không còn tiếng kêu
+B. Đĩa đã tự về vị trí bình thường nên khớp hết kêu
+C. Dây chằng thái dương hàm đã tự co ngắn lại và giữ đĩa ổn định hơn trước
+D. Lồi cầu đã trượt khỏi hõm khớp và nằm trước lồi khớp
+=A Tiếng "cụp" sinh ra khi lồi cầu vượt qua dải sau để vào lại dưới đĩa. Khi đĩa kẹt hẳn phía trước, động tác này không còn nên hết kêu, đổi lại há bị hạn chế và cằm lệch về bên bệnh. Nếu đĩa về đúng chỗ thì há phải thẳng và đủ rộng. Dây chằng không tự co ngắn. Lồi cầu nằm trước lồi khớp là trật khớp, khi đó người bệnh không ngậm lại được.

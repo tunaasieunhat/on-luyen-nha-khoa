@@ -1,0 +1,98 @@
+^ Hỏi và khám có hệ thống một người bệnh nghi rối loạn thái dương hàm; đo đúng biên độ vận động; chọn hình ảnh theo câu hỏi cần trả lời.
+> Phần lớn chẩn đoán rối loạn thái dương hàm có được từ **hỏi và khám**. Hình ảnh chỉ trả lời câu hỏi mà khám lâm sàng để lại. Người chụp phim trước khi khám thường lạc hướng.
+# Hỏi bệnh
+## Hỏi về đau
+|Câu hỏi|Câu trả lời gợi ý RLTDH|
+|Đau ở đâu?|Trước tai, góc hàm, thái dương|
+|Đau khi nào?|**Tăng khi nhai, há, ngáp**, siết răng|
+|Kéo dài bao lâu, mức nào (0–10)?|Âm ỉ hoặc tức, từng đợt. Quá **3 tháng** là mạn tính|
+|Đã từng kẹt hàm chưa?|Há không ra, hoặc há ra rồi không ngậm lại được|
+|Có tiếng khớp không?|"Cụp" hoặc lạo xạo|
+Điểm cốt lõi của RLTDH là **đau thay đổi theo vận động hoặc chức năng của hàm**. Đau không liên quan tới cử động hàm thì phải tìm nguyên nhân khác.
+## Hỏi về ba nhóm yếu tố
+|Nhóm|Nghĩa|Ví dụ|
+|**Nguy cơ** (dễ mắc)|Có sẵn, làm người bệnh dễ mắc|Nữ, lỏng khớp toàn thân, trầm cảm, ngủ kém|
+|**Khởi phát**|Làm bệnh bắt đầu|Chấn thương, há miệng lâu khi nhổ răng khôn, stress cấp|
+|**Duy trì**|Làm bệnh không hết|Siết răng, stress kéo dài, ngủ kém, lo sợ bệnh|
+!vd Một ca, ba nhóm yếu tố: Nữ 24 tuổi vốn dẻo khớp. Cô đau hàm sau buổi nhổ răng khôn kéo dài hai giờ. Bốn tháng sau vẫn đau vì hay siết răng khi học thi. // Nguy cơ: khớp lỏng. Khởi phát: há miệng lâu. Duy trì: siết răng và stress. // Lúc này yếu tố khởi phát đã qua. Điều trị phải nhắm vào **yếu tố duy trì**.
+## Cờ đỏ
+!warn Gặp một trong các dấu hiệu sau thì **chưa được** gọi là RLTDH: sốt, sưng nóng; sụt cân; **tê hoặc liệt mặt**; khít hàm tăng dần không giải thích được; khớp cắn thay đổi đột ngột; có tiền sử ung thư vùng đầu cổ; **người trên 50 tuổi** mới đau đầu, đau hàm khi nhai kèm mờ mắt (nghĩ tới viêm động mạch thái dương, cần chuyển gấp).
+!nn Đau thay đổi theo cử động hàm là dấu hiệu cốt lõi. // Ba nhóm yếu tố: nguy cơ, khởi phát, duy trì. // Cờ đỏ: sốt, sụt cân, tê, khít hàm tăng dần, khớp cắn đổi đột ngột.
+# Khám hệ thống nhai
+Khám theo thứ tự: nhìn, đo vận động, nghe và sờ khớp, sờ cơ, khám răng và khớp cắn, khám thần kinh cổ mặt.
+## Đo vận động
+|Vận động|Cách đo|Bình thường|
+|**Há tối đa**|Khoảng cách giữa bờ cắn răng cửa trên và dưới, **cộng độ cắn phủ**|Từ **40 mm**|
+|**Sang bên**|Khoảng dời của đường giữa răng cửa dưới|Khoảng 7–8 mm trở lên|
+|**Ra trước**|Khoảng dời ra trước, cộng độ cắn chìa|Khoảng 7 mm trở lên|
+Đo há theo ba mức: há **không đau**, há **tối đa tự làm**, há **tối đa có trợ giúp**. Trợ giúp nghĩa là bác sĩ dùng ngón cái và ngón giữa đẩy nhẹ thêm.
+|Cảm giác khi đẩy thêm|Gợi ý|
+|**Mềm**, mở thêm được vài mm nhưng đau|Hạn chế do **cơ**|
+|**Cứng**, không mở thêm|Hạn chế do **khớp** (đĩa kẹt, dính khớp)|
+## Đường há
+|Đường há|Tên|Gợi ý|
+|Thẳng|–|Bình thường|
+|Lệch rồi **về lại** giữa|Lệch hồi|Dời đĩa **có hồi phục**|
+|Lệch và **không về**|Lệch một phía|Dời đĩa **không hồi phục** hoặc dính khớp ở bên cằm lệch tới|
+## Nghe và sờ khớp
+- Đặt đầu ngón tay trước nắp tai, cho người bệnh há ngậm ba lần, rồi sang bên và ra trước.
+- **Tiếng cụp** gọn, ngắn: gợi ý dời đĩa có hồi phục.
+- **Lạo xạo** như giẫm lên cát: gợi ý thoái hóa khớp.
+- Sờ ép cực ngoài lồi cầu với lực khoảng **0,5 kg** khi hàm thả lỏng.
+## Sờ cơ
+Sờ **cơ thái dương** (trước, giữa, sau) và **cơ cắn** (nguyên ủy, thân, bám tận) hai bên, lực khoảng **1 kg**, giữ khoảng 2 giây. Muốn tìm đau lan thì giữ khoảng 5 giây.
+Mỗi điểm hỏi hai câu: "Có đau không?" và "Có phải **đúng cái đau** anh chị hay bị không?". Câu trả lời "đúng" gọi là **đau quen thuộc** (familiar pain). Chỉ đau quen thuộc mới có giá trị chẩn đoán, vì ấn mạnh thì người khỏe cũng thấy đau.
+!fig n:wc-tmj | Sờ trong miệng ở ngách hành lang sau răng cối lớn trên. Ảnh: Jose Larena, Wikimedia Commons, CC BY-SA 4.0. | 75
+!tip Vùng cơ chân bướm ngoài khó sờ chính xác và hay đau ở cả người khỏe. Muốn thử cơ này, cho người bệnh **đưa hàm ra trước có cản tay**. Đau tăng gợi ý cơ này bị ảnh hưởng.
+!nn Há tối đa tính cả độ cắn phủ, từ 40 mm. // Đẩy thêm mà mềm: cơ. Cứng: khớp. // Cụp: đĩa. Lạo xạo: thoái hóa. // Chỉ đau quen thuộc mới có giá trị.
+# Khi nào cần hình ảnh?
+Trả lời câu hỏi: **kết quả phim có làm thay đổi xử trí không?** Nếu không thì chưa cần chụp.
+|Phương tiện|Thấy gì|Dùng khi|
+|**Phim toàn cảnh**|Răng, xương hàm, hình dạng chung của lồi cầu|**Bước đầu**: loại trừ bệnh răng, u, gãy, bất cân xứng rõ|
+|**CBCT**|**Xương** của khớp: dẹt, gai xương, xói mòn, nang dưới sụn, gãy, dính khớp|Nghi thoái hóa khớp, chấn thương, dính khớp|
+|**MRI**|**Đĩa khớp**, dịch khớp, mô mềm|Nghi dời đĩa mà kết quả làm thay đổi điều trị; khít hàm không rõ nguyên nhân; nghi u mô mềm|
+|**Siêu âm**|Dịch khớp, một phần đĩa|Hỗ trợ khi khó chụp MRI|
+!warn Phim toàn cảnh **không thấy đĩa khớp**. Phim bình thường không loại trừ dời đĩa. Ngược lại, nhiều người khỏe có đĩa dời trên MRI mà không cần điều trị. Điều trị **người bệnh**, không điều trị **tấm phim**.
+|Dấu hiệu trên phim|Nghĩa|
+|Lồi cầu dẹt nhẹ, bờ xương rõ|Có thể chỉ là **tái cấu trúc**, thích nghi|
+|Gai xương, xói mòn, nang dưới sụn|**Thoái hóa khớp**|
+|Mất khe khớp, khối xương nối|**Dính khớp**|
+|Lồi cầu to một bên, cằm lệch|Quá phát lồi cầu|
+!truyen Phim toàn cảnh không cho thấy đĩa khớp. Khám trước, đặt câu hỏi rõ, rồi mới chọn loại phim.
+!nn Toàn cảnh: tổng quát, loại trừ. CBCT: xương. MRI: đĩa và mô mềm. // Phim toàn cảnh bình thường không loại trừ dời đĩa. // Phim chỉ cần khi kết quả làm thay đổi xử trí.
+?h Khi khám, bác sĩ ấn cơ cắn phải và người bệnh kêu đau. Câu hỏi nào cần hỏi tiếp để dấu hiệu này có giá trị chẩn đoán?
+A. "Đây có đúng là cái đau anh chị vẫn hay bị không?"
+B. "Anh chị đau ở mức mấy trên thang điểm mười khi tôi ấn mạnh thêm?"
+C. "Bên kia ấn có đau như vậy không?"
+D. "Trước đây anh chị đã chụp phim khớp này chưa?"
+=A Tiêu chuẩn DC/TMD yêu cầu đau khi sờ phải là đau quen thuộc, tức giống cái đau khiến người bệnh đi khám. Ấn đủ mạnh thì người khỏe cũng đau. Mức đau và so sánh hai bên có ích để theo dõi nhưng không thay thế được tiêu chí này. Phim khớp không liên quan tới ý nghĩa của dấu hiệu sờ cơ.
+?h Tiếng lạo xạo ở khớp thái dương hàm khi há ngậm gợi ý nhiều nhất tới bệnh nào, và nên xác nhận bằng gì?
+A. Thoái hóa khớp; CBCT
+B. Dời đĩa có hồi phục; phim toàn cảnh
+C. Dời đĩa không hồi phục; phim sọ nghiêng
+D. Đau cơ nhai; siêu âm khớp
+=A Lạo xạo phát ra khi hai mặt khớp gồ ghề cọ nhau, gợi ý thoái hóa khớp. Thay đổi xương được xác nhận tốt nhất bằng CT hoặc CBCT. Dời đĩa có hồi phục cho tiếng cụp gọn. Đĩa khớp chỉ thấy trên MRI, không thấy trên phim toàn cảnh hay sọ nghiêng. Đau cơ đơn thuần không tạo tiếng khớp.
+?h Bác sĩ đẩy nhẹ để há thêm và hàm mở được thêm 6 mm, cảm giác mềm, người bệnh đau ở má. Dấu hiệu này gợi ý hạn chế há do đâu?
+A. Do cơ nâng hàm
+B. Do dính khớp thái dương hàm
+C. Do đĩa khớp kẹt phía trước lồi cầu
+D. Do gãy cổ lồi cầu
+=A Cơ co cứng vẫn giãn thêm được khi kéo từ từ, nên cảm giác cuối mềm và mở thêm vài milimet. Đĩa kẹt hoặc dính khớp cho cảm giác cứng, đẩy thêm không được. Gãy cổ lồi cầu có chấn thương, đau trước tai và khớp cắn thay đổi.
+?v Nữ 38 tuổi có tiếng cụp khớp phải hai năm nay. Không đau, há 47 mm, đường há lệch nhẹ rồi về giữa. Phim toàn cảnh bình thường. Người bệnh xin chụp MRI "cho chắc". Tư vấn nào phù hợp?
+A. Chưa cần MRI, vì kết quả hiện không làm thay đổi xử trí
+B. Chụp MRI ngay, vì phải xác nhận mọi trường hợp có tiếng khớp
+C. Không cần làm gì thêm, vì phim toàn cảnh bình thường đã loại trừ dời đĩa
+D. Chụp CBCT để nhìn rõ vị trí đĩa khớp
+=A Khám gợi ý dời đĩa có hồi phục, không đau, vận động tốt. Xử trí là giải thích và theo dõi, dù MRI có xác nhận hay không. Phim toàn cảnh không thấy đĩa nên không loại trừ được dời đĩa. CBCT cho thấy xương, không cho thấy đĩa.
+?v Nam 29 tuổi té xe đập cằm hôm qua. Đau trước hai tai, há 25 mm, răng cửa không chạm nhau khi cắn, răng sau chạm sớm hai bên. Bước nào ưu tiên?
+A. Chụp phim đánh giá hai lồi cầu, chuyển phẫu thuật hàm mặt
+B. Làm máng nhai để trả lại tiếp xúc răng cửa
+C. Mài các răng sau đang chạm sớm để hai hàm khép lại như trước
+D. Cho giãn cơ và hẹn khám lại sau hai tuần
+=A Va đập ở cằm, đau trước tai hai bên và cắn hở phía trước mới xuất hiện gợi ý gãy hai lồi cầu. Ngành hàm ngắn lại nên răng sau chạm trước. Cần chụp phim ngay. Máng, mài răng hay thuốc đều chữa vào hậu quả và làm chậm chẩn đoán gãy xương.
+?c Bà 68 tuổi đau hàm hai bên khi nhai khoảng một tháng, nghỉ nhai thì đỡ. Gần đây bà đau đầu vùng thái dương, da đầu đau khi chải tóc và có lúc mờ mắt phải. Há 44 mm, khớp không đau, không tiếng kêu. Bước tiếp theo nào đúng nhất?
+A. Nghĩ tới viêm động mạch thái dương, chuyển cấp cứu nội khoa ngay trong ngày
+B. Chẩn đoán đau cơ nhai, làm máng nhai ổn định, dặn ăn mềm và hẹn khám lại sau một tháng
+C. Chụp CBCT khớp hai bên rồi hẹn đọc kết quả tuần sau
+D. Cho NSAID hai tuần và hướng dẫn ăn mềm, chườm ấm
+=A Người trên 50 tuổi có đau hàm khi nhai, đau đầu mới, đau da đầu và triệu chứng mắt phải nghĩ tới viêm động mạch tế bào khổng lồ. Bệnh có thể gây mù không hồi phục nên phải chuyển ngay. Các lựa chọn còn lại coi đây là RLTDH và làm mất thời gian. Khớp không đau, há bình thường cũng không ủng hộ bệnh ở khớp.

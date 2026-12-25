@@ -1,0 +1,42 @@
+^ Phân biệt khớp cắn lý tưởng, sinh lý và không sinh lý; nhận ra khi nào cần can thiệp và khi nào chỉ cần theo dõi.
+> Đề hay cho một khớp cắn "xấu" ở người hoàn toàn khỏe rồi hỏi hướng xử trí. Đáp án đúng thường là theo dõi. Bài này cho bạn cơ sở để chọn đáp án đó.
+@lay ckh 8 1-6
+@lay ckh 8 8-8
+!truyen Khớp cắn không đẹp chưa chắc là bệnh. Có dấu hiệu loạn năng mới cần điều trị.
+!nn Không triệu chứng, không dấu hiệu tổn thương: theo dõi. // Cân bằng hai bên: chỉ cho hàm giả toàn bộ. // Múi chịu: dưới ngoài, trên trong.
+?h Tiêu chí quan trọng nhất để gọi một khớp cắn là sinh lý là gì?
+A. Hệ thống nhai hoạt động tốt, không có dấu hiệu tổn thương
+B. Tương quan răng cối lớn thứ nhất hai bên đều là hạng I theo Angle
+C. Lồng múi tối đa trùng với tương quan trung tâm
+D. Có hướng dẫn răng nanh ở cả hai bên
+=A Khớp cắn sinh lý được xác định bằng chức năng và sự ổn định, không phải bằng hình dạng. Hạng I, hai vị trí trùng nhau hay hướng dẫn răng nanh là đặc điểm của khớp cắn lý tưởng. Nhiều người không có đủ các đặc điểm này vẫn khỏe mạnh.
+?h Trong khớp cắn bảo vệ lẫn nhau, răng trước bảo vệ răng sau vào lúc nào?
+A. Khi hàm dưới trượt ra trước hoặc sang bên
+B. Khi hai hàm cắn khít ở lồng múi tối đa
+C. Khi hàm ở tư thế nghỉ
+D. Khi nuốt nước bọt
+=A Lúc hàm trượt, răng trước dẫn đường và làm răng sau rời nhau, nhờ vậy răng sau tránh được lực ngang. Khi cắn khít thì ngược lại: răng sau chịu lực chính và bảo vệ răng trước. Tư thế nghỉ không có răng nào chạm.
+?h Vì sao hàm giả toàn bộ cần khớp cắn thăng bằng hai bên khi hàm trượt?
+A. Để hàm giả không bị bật khỏi niêm mạc ở một bên
+B. Để răng giả mòn đều như răng thật
+C. Để răng nanh giả hướng dẫn được vận động sang bên như răng thật
+D. Để tăng kích thước dọc khi nhai
+=A Hàm giả tựa trên niêm mạc, không có chân răng giữ. Nếu chỉ chạm một bên, hàm bị bẩy và bật ở bên kia. Chạm cả hai bên giúp hàm nằm yên. Hướng dẫn răng nanh dùng cho răng thật, áp dụng cho hàm giả toàn bộ dễ làm hàm mất vững. Kích thước dọc không thay đổi theo kiểu trượt.
+?v Nam 47 tuổi khám định kỳ. Răng nanh hai bên mòn nhẹ, khi sang bên có bốn răng sau cùng chạm ở bên làm việc, bên kia rời nhau. Không đau, không lung lay, không tiếng khớp. Xử trí phù hợp nhất là gì?
+A. Giải thích đây là chức năng nhóm và theo dõi mức mòn
+B. Đắp composite hai răng nanh trên để trả lại hướng dẫn răng nanh
+C. Mài các răng sau để chỉ còn răng nanh chạm
+D. Làm máng nhai và mang suốt ngày đêm
+=A Nhiều răng cùng dẫn ở bên làm việc là chức năng nhóm, một kiểu bình thường, hay gặp khi răng nanh mòn theo tuổi. Người bệnh không có dấu hiệu tổn thương nên chưa cần can thiệp. Đắp hay mài đều không có chỉ định. Máng nhai cũng không cần khi không có triệu chứng hay mòn tiến triển.
+?c Người bệnh mang hàm giả toàn bộ mới được 5 ngày, than mỏi hàm, nói nghe tiếng răng va lách cách và mép khó khép. Đo từ mũi tới cằm: lúc nghỉ 72 mm, lúc cắn khít 72 mm. Nguyên nhân phù hợp nhất là gì?
+A. Kích thước dọc cắn khớp quá lớn, mất khoảng tự do
+B. Kích thước dọc cắn khớp quá nhỏ
+C. Hàm giả chưa có khớp cắn thăng bằng hai bên khi trượt
+D. Người bệnh chưa quen, chờ thêm sẽ hết
+=A Lúc nghỉ, hai hàm phải cách nhau khoảng 2–4 mm. Ở đây hai số bằng nhau nên khoảng tự do bằng không. Răng chạm liên tục khiến cơ mỏi và phát ra tiếng va khi nói. Kích thước dọc nhỏ thì mặt ngắn, mép xệ, không có tiếng va răng. Thiếu thăng bằng làm hàm lung lay khi nhai nhưng không làm mất khoảng tự do. Chờ thêm không sửa được lỗi này.
+?c Nữ 29 tuổi vừa hoàn tất phục hình toàn hàm trên và dưới bằng mão sứ. Người bệnh có răng chen chúc hạng II từ trước, được chỉnh lại thành khớp cắn lý tưởng. Sau hai tuần cô đau cơ cắn, dù dấu giấy cắn đều và đẹp. Yếu tố nào nên nghĩ tới trước tiên?
+A. Khớp cắn thay đổi đột ngột vượt khả năng thích nghi, hoặc kích thước dọc đã bị thay đổi
+B. Sứ cứng hơn men nên luôn gây đau cơ
+C. Khớp cắn chưa phải hạng I hoàn toàn
+D. Nguyên nhân nằm ngoài phục hình, vì dấu giấy cắn đều chứng tỏ khớp cắn mới đã đạt yêu cầu
+=A Hệ thống nhai thích nghi tốt với thay đổi từ từ và kém thích nghi với thay đổi đột ngột trên nhiều răng. Cần đo lại kích thước dọc, kiểm vị trí khớp và cho giai đoạn phục hình tạm đủ dài. Độ cứng của sứ không giải thích đau cơ sớm. Hạng Angle không quyết định đau. Dấu cắn đều chỉ nói về một vị trí, không loại trừ sai kích thước dọc hay sai vị trí hàm.

@@ -1,0 +1,98 @@
+^ Trình bày cơ chế, chỉ định và tiêu chuẩn của máng nhai ổn định; lắp, điều chỉnh và theo dõi được máng; tránh các lỗi làm thay đổi khớp cắn.
+> **Máng nhai** (occlusal splint) là khí cụ tháo lắp bằng nhựa, phủ lên mặt nhai một hàm. Trong các loại máng, đề yêu cầu bạn nắm chắc **máng ổn định** (stabilization splint), vì nó hoàn nguyên được và an toàn nhất khi làm đúng.
+# Phân loại máng
+|Loại|Đặc điểm|Dùng khi|Nguy cơ|
+|**Máng ổn định**|Nhựa cứng, **phủ hết răng**, mặt phẳng, chạm đều|Đau cơ, nghiến răng, đau khớp|Thấp|
+|**Máng đưa hàm ra trước**|Có rãnh giữ hàm ở phía trước|Dời đĩa có hồi phục **đau nhiều**, một số ca, thời gian ngắn, có theo dõi chuyên khoa|**Hở khớp cắn phía sau** không hồi phục|
+|**Máng chặn trước** (jig, máng nhỏ ở răng cửa)|Chỉ răng trước chạm|Thư giãn cơ, dùng rất ngắn|**Răng sau trồi**, răng trước lún, cắn hở|
+|**Máng mềm**|Nhựa mềm|Bảo vệ khi chơi thể thao, giải pháp tạm|Khó chỉnh, một số người siết nhiều hơn|
+!warn Máng **không phủ hết răng** mà mang lâu là nguy hiểm nhất. Răng không được phủ sẽ trồi. Người bệnh hết đau nhưng lại bị cắn hở.
+!nn Máng ổn định: cứng, phủ hết răng, phẳng, chạm đều. // Máng phủ một phần mang lâu: răng trồi, cắn hở.
+# Máng ổn định hoạt động thế nào?
+|Cơ chế|Giải thích|
+|**Phân bố lực**|Mọi răng cùng chạm nên không răng nào quá tải|
+|**Bảo vệ răng**|Nhựa mòn thay cho men|
+|**Cho khớp vị trí vững**|Bỏ hướng dẫn của múi răng cũ, lồi cầu về được vị trí ổn định|
+|**Giảm hoạt động cơ**|Răng sau rời nhau khi trượt, cơ nâng hàm bớt co. Hiệu quả khác nhau ở từng người|
+|**Nhắc nhở**|Có vật lạ trong miệng nên người bệnh dễ nhận ra mình đang siết|
+Máng **không** đưa đĩa khớp về chỗ cũ và **không** chữa khỏi nghiến răng.
+**Chỉ định:** đau cơ nhai, nghiến răng khi ngủ, bảo vệ răng và phục hình, giúp tìm vị trí hàm ổn định trước phục hình lớn hoặc trước khi mài điều chỉnh.
+**Thận trọng:** nghi ngưng thở khi ngủ, bộ răng đang thay, vệ sinh kém hoặc sâu răng nhiều chưa điều trị, người bệnh không tái khám được.
+!nn Máng phân bố lực, bảo vệ răng, cho khớp vị trí vững. // Máng không đưa đĩa về chỗ, không chữa khỏi nghiến.
+# Tiêu chuẩn của máng ổn định
+!fig v:mangnhai | Máng ổn định khi cắn khít và khi trượt hàm. | 150
+|Tiêu chuẩn|Yêu cầu|Lý do|
+|**Phủ**|Toàn bộ mặt nhai và bờ cắn của một hàm, thường là **hàm trên**|Không răng nào trồi|
+|**Độ dày**|Khoảng **1,5–2 mm** ở răng sau|Đủ cứng để không vỡ, vẫn trong khoảng tự do|
+|**Khít**|Đeo vào khít, không bập bênh, không ép đau răng|Lực truyền đều|
+|**Mặt nhai**|**Phẳng**, nhẵn, không có dấu múi|Hàm trượt tự do|
+|**Khi cắn khít**|Mọi múi chịu răng dưới chạm **đều, cùng lúc**. Răng trước chạm **nhẹ hơn**|Khớp và răng vững|
+|**Khi trượt**|**Răng nanh** hướng dẫn, răng sau **rời nhau**|Không có lực ngang ở răng sau|
+|**Vị trí hàm**|**Tương quan trung tâm** hoặc vị trí khớp ổn định|Vị trí nghỉ tốt nhất cho khớp|
+**Làm máng cho hàm trên hay hàm dưới?** Hàm trên phủ rộng, giữ chắc và dễ tạo tiếp xúc cho mọi răng dưới. Hàm dưới kín đáo hơn, dễ nói hơn. Chọn hàm nào thì máng cũng phải đạt đủ tiêu chuẩn trên.
+!nn Phủ hết răng, dày 1,5–2 mm, phẳng, cứng. // Cắn khít: răng sau chạm đều, răng trước nhẹ. Trượt: răng nanh dẫn, răng sau rời. // Làm ở tương quan trung tâm.
+# Các bước làm và lắp máng
+1) **Lấy dấu** hai hàm, đổ mẫu.
+2) **Cung mặt**, ghi dấu tương quan trung tâm với tấm chặn trước. Lên giá khớp bán điều chỉnh.
+3) Nâng cây răng cửa để có khoảng 1,5–2 mm ở răng sau.
+4) **Tạo mẫu sáp**: phủ hết răng, mặt nhai phẳng, dốc hướng dẫn nhẹ ở vùng răng nanh và răng cửa.
+5) Ép nhựa cứng, làm nguội, đánh bóng. Có thể thiết kế và phay bằng CAD/CAM.
+6) **Lắp trên miệng**: kiểm độ khít trước, tiếp xúc sau.
+## Trình tự điều chỉnh khi lắp
+|Bước|Kiểm gì|Chỉnh gì|
+|1|**Khít sát**: có đau, có bập bênh không|Mài mặt trong máng ở chỗ vướng|
+|2|**Cắn khít** ở tương quan trung tâm, giấy cắn màu 1|Mài tới khi mọi răng sau có dấu đều|
+|3|**Trượt** sang bên và ra trước, giấy cắn màu 2|Giữ dấu ở răng nanh, xóa dấu khi trượt ở răng sau|
+|4|Kiểm lại cắn khít|Dấu màu 1 vẫn còn đủ|
+|5|Đánh bóng, hướng dẫn|–|
+!tip Lắp máng bằng tư thế nằm rồi kiểm lại khi người bệnh **ngồi thẳng**. Hàm dưới đổi vị trí nhẹ theo tư thế đầu.
+!nn Khít sát trước, cắn khít sau, trượt sau cùng. // Hai màu giấy: giữ dấu cắn khít, xóa dấu trượt ở răng sau.
+# Theo dõi
+- **Mang ban đêm** là chủ yếu. Đau nhiều có thể mang thêm ban ngày trong thời gian ngắn theo chỉ định.
+- **Tái khám sau 1–2 tuần**, rồi thưa dần. Khi cơ giãn, hàm đổi vị trí nên tiếp xúc trên máng **thay đổi** và phải chỉnh lại.
+- **Mỗi lần khám** kiểm tra: triệu chứng, độ há, tiếp xúc trên máng, **khớp cắn khi không đeo máng**.
+- Sau vài tuần không cải thiện: xem lại **chẩn đoán**, không chỉ thay máng khác.
+- Khi hết triệu chứng: giảm dần thời gian mang. Người nghiến răng có thể mang lâu dài để bảo vệ răng.
+|Vấn đề|Nguyên nhân hay gặp|Xử trí|
+|Đau răng khi đeo|Máng ép quá chặt|Mài mặt trong ở răng đó|
+|Đau cơ tăng|Tiếp xúc không đều, quá dày|Kiểm và chỉnh lại tiếp xúc|
+|Sáng tháo máng thấy cắn khác, vài phút thì hết|Hàm về vị trí khớp ổn định trong đêm|Giải thích, theo dõi|
+|Cắn khác **kéo dài cả ngày**|Răng dịch chuyển hoặc vị trí hàm đổi|Ngưng máng, đánh giá lại ngay|
+!truyen Máng cũng cần tái khám. Cơ giãn ra thì hàm đổi vị trí, tiếp xúc trên máng đổi theo và phải chỉnh lại.
+!nn Mang đêm, tái khám 1–2 tuần đầu. // Mỗi lần kiểm cả tiếp xúc trên máng và khớp cắn khi tháo máng. // Cắn khác cả ngày: ngưng máng.
+?h Tiêu chuẩn tiếp xúc nào đúng cho máng ổn định?
+A. Răng sau chạm đều khi cắn khít; khi trượt thì răng nanh dẫn, răng sau rời nhau
+B. Chỉ răng cửa chạm khi cắn khít để cơ nâng hàm nghỉ
+C. Răng sau chạm đều cả khi cắn khít lẫn khi trượt sang hai bên, răng nanh không chạm
+D. Mặt nhai có dấu múi sâu để giữ hàm dưới cố định một chỗ
+=A Máng tạo ra các điều kiện của khớp cắn lý tưởng: vững khi cắn khít và không có lực ngang ở răng sau khi trượt. Chỉ răng cửa chạm là máng chặn trước, mang lâu gây trồi răng sau. Răng sau chạm khi trượt là cản trở. Dấu múi sâu khóa hàm, làm mất khả năng trượt tự do.
+?h Vì sao máng nhai phải phủ hết mặt nhai của hàm?
+A. Để răng không được phủ khỏi bị trồi lên
+B. Để người bệnh khó tháo máng khi ngủ
+C. Để tăng kích thước dọc vĩnh viễn
+D. Để đưa đĩa khớp về lại vị trí bình thường
+=A Răng không có điểm chạm sẽ trồi. Máng chỉ phủ một phần mà mang nhiều tháng có thể gây cắn hở. Máng ổn định không nhằm nâng kích thước dọc vĩnh viễn, và không đưa đĩa về chỗ.
+?h Nhận định nào đúng về tác dụng của máng ổn định ở người nghiến răng khi ngủ?
+A. Bảo vệ răng và có thể giảm triệu chứng, nhưng không chữa khỏi nghiến
+B. Chữa khỏi nghiến răng nếu mang đủ ba tháng liên tục
+C. Làm nghiến răng nặng thêm nên chống chỉ định
+D. Chỉ có tác dụng khi làm bằng nhựa mềm
+=A Nghiến răng do hệ thần kinh trung ương nên máng không loại bỏ nguyên nhân. Lợi ích chính là nhựa mòn thay cho men và lực được phân bố đều. Ngưng máng thì nghiến vẫn còn. Máng cứng dễ chỉnh tiếp xúc chính xác hơn máng mềm.
+?v Hai tuần sau khi lắp máng ổn định, người bệnh đỡ đau nhiều. Kiểm giấy cắn thấy trên máng chỉ còn dấu đậm ở vùng răng 17. Nên hiểu và xử trí thế nào?
+A. Cơ giãn làm hàm đổi vị trí; chỉnh máng cho dấu đều trở lại
+B. Máng đã hỏng; làm máng mới với độ dày gấp đôi
+C. Răng 17 đã trồi; mài răng 17 cho thấp xuống
+D. Đã đỡ đau nhiều nên không cần chỉnh, hẹn tái khám sau sáu tháng
+=A Khi cơ thư giãn, lồi cầu về vị trí ổn định hơn và quan hệ răng với máng thay đổi. Đây là dấu hiệu thường gặp. Phải chỉnh máng nhiều lần tới khi ổn định. Răng 17 được máng phủ và mới hai tuần nên không trồi. Bỏ qua thì răng 17 chịu quá tải và triệu chứng có thể quay lại.
+?v Nữ 27 tuổi tự mua máng nhỏ chỉ ôm bốn răng cửa trên, mang mỗi đêm mười tháng. Cô hết đau đầu nhưng nay cắn bánh mì không đứt, răng cửa không chạm nhau. Chuyện gì đã xảy ra?
+A. Răng sau trồi vì không được phủ, gây cắn hở phía trước
+B. Khớp thái dương hàm thoái hóa làm hàm dưới xoay
+C. Răng cửa trên bị mòn do cọ xát với máng
+D. Lưỡi đẩy răng cửa ra trước do thói quen mới
+=A Máng chỉ ôm răng cửa giữ răng sau hở nhiều giờ mỗi đêm. Răng sau trồi dần và răng cửa có thể lún, tạo cắn hở. Đây là lý do máng phải phủ hết răng và phải có tái khám. Các giải thích khác không phù hợp với thời gian mang máng và kiểu hở.
+?c Nam 36 tuổi có tiếng cụp khớp trái kèm đau, được làm máng đưa hàm ra trước và mang 24 giờ mỗi ngày suốt sáu tháng. Nay hết tiếng cụp nhưng khi tháo máng, răng sau hai bên không chạm nhau. Phân tích nào đúng nhất?
+A. Mang máng liên tục đã làm khớp cắn đổi; cần ngưng kiểu mang này và chuyển đánh giá chuyên khoa
+B. Đây là kết quả mong muốn vì đĩa đã về đúng chỗ; tiếp tục mang máng thêm sáu tháng cho khớp ổn định
+C. Do răng sau mòn vì nhai trên máng; nên bọc mão toàn bộ răng sau ngay
+D. Do máng quá mỏng; làm máng ổn định dày hơn và cũng mang cả ngày
+=A Máng đưa hàm ra trước giữ lồi cầu ở phía trước. Mang liên tục nhiều tháng làm cơ, khớp và răng thích nghi với vị trí mới, sinh ra hở khớp cắn phía sau. Hết tiếng cụp không phải mục tiêu bắt buộc. Tiếp tục mang sẽ làm thay đổi thêm. Bọc mão ngay là can thiệp lớn trên vị trí hàm chưa ổn định.

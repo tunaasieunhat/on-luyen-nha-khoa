@@ -1,0 +1,113 @@
+^ Ghép kiến thức của cả sách để giải quyết trọn một tình huống: nhận định, chọn bước tiếp theo, giải thích và theo dõi.
+> Bài này để đọc lại vào tuần cuối. Phần đầu là các bảng tra nhanh. Phần sau là mười câu hỏi ghép nhiều bài.
+# Dữ kiện trong đề và điều cần nghĩ tới
+|Đề cho|Nghĩ tới|Bài|
+|Có tiếng cụp nhiều năm, nay hết kêu mà há 28 mm|Dời đĩa **không hồi phục**|7|
+|Cằm lệch khi há, lệch rồi về giữa|Dời đĩa **có hồi phục**|7|
+|Lạo xạo, người lớn tuổi|Thoái hóa khớp, CBCT|5, 7|
+|Ngậm không lại sau khi ngáp|Trật khớp, nắn: xuống rồi ra sau|9|
+|Đau như điện giật, chạm nhẹ là đau|Đau dây V|8|
+|Khít hàm, sốt, khó nuốt|Nhiễm trùng khoang sâu, chuyển ngay|8|
+|Khít hàm tăng dần, sụt cân, tê|U|8|
+|Trên 50 tuổi, đau hàm khi nhai, mờ mắt|Viêm động mạch thái dương|5, 8|
+|Đau răng mà răng bình thường|Đau lan từ cơ|7, 8|
+|Lung lay một răng, nha chu khỏe, có mão mới|Chấn thương khớp cắn nguyên phát|6|
+|Cắn thẳng êm, sang bên thì vướng|Cản trở khi trượt|6, 14|
+|Mòn mặt trong răng cửa trên, ợ chua|Xói mòn do trào ngược|10|
+|Implant lỏng ốc nhiều lần|Quá tải khớp cắn|14|
+|Hàm trượt mới cắn khít ở trẻ|Lệch do chức năng|4|
+# Các con số cần nhớ
+|Con số|Ý nghĩa|
+|**40 mm**|Há tối đa bình thường từ mức này, tính cả độ cắn phủ|
+|**7–8 mm**|Sang bên bình thường|
+|**2–4 mm**|Khoảng tự do lúc nghỉ|
+|**2–3 mm**|Độ cắn chìa, độ cắn phủ|
+|Khoảng **1 mm**, thẳng ra trước|Đoạn trượt trung tâm thường gặp|
+|Trên **0,5 mm** theo chiều ngang|Đoạn trượt đáng lo|
+|**1,5–2 mm**|Độ dày máng ổn định ở răng sau|
+|**0,5 kg** và **1 kg**|Lực sờ khớp và lực sờ cơ|
+|**3 tháng**|Mốc gọi là đau mạn tính|
+|**4–6 tuần**|Tránh há lớn sau nắn trật khớp|
+|**91,3%** và **77,2%**|Chỉ số Bolton 12 răng và 6 răng trước|
+|**0,9 mm** và **1,8 mm**|Khoảng leeway mỗi bên, hàm trên và hàm dưới|
+# Cây quyết định khi người bệnh đau hoặc há hạn chế
+1) **Có cờ đỏ không?** Có: chuyển ngay.
+2) **Nguồn ở răng không?** Thử lạnh, gõ, thăm túi, phim quanh chóp. Có: điều trị răng.
+3) **Đau có đổi theo cử động hàm và là đau quen thuộc khi sờ không?** Không: tìm nguồn khác.
+4) **Cơ hay khớp?** Mềm, đau cơ: cơ. Cứng, lệch, tiếng khớp: khớp.
+5) **Có cần phim không?** Chỉ khi kết quả làm thay đổi xử trí.
+6) **Bậc 1 và 2** cho mọi người. Thêm máng nếu có chỉ định.
+7) **Hẹn lại 2–4 tuần.** Không đỡ sau 6–8 tuần: xem lại chẩn đoán, chuyển.
+# Những đáp án thường sai
+|Lựa chọn trong đề|Vì sao thường sai|
+|Mài răng ngay khi đang đau khớp|Điểm chạm tạm thời, mài không hoàn lại|
+|Mài răng hoặc làm mão để chữa nghiến|Nghiến do thần kinh trung ương|
+|Điều trị tiếng cụp không đau|Không có chỉ định|
+|Lấy tủy "thử xem có hết đau không"|Chưa có bằng chứng bệnh ở tủy|
+|Phẫu thuật khi chưa điều trị bảo tồn|Bỏ bậc thang|
+|MRI cho mọi ca có tiếng khớp|Không đổi xử trí|
+|Phim toàn cảnh bình thường nên loại trừ dời đĩa|Phim này không thấy đĩa|
+|Opioid cho đau RLTDH mạn|Hại nhiều hơn lợi|
+|Hướng dẫn răng nanh cho hàm giả toàn bộ|Cần thăng bằng hai bên|
+!truyen Đề hỏi bước tiếp theo thì chọn việc an toàn và cần làm trước, không chọn việc to nhất.
+!nn Tìm nguy hiểm trước. // Bảo tồn trước, hoàn nguyên được trước. // Điều trị người bệnh, không điều trị tấm phim hay dấu giấy cắn.
+?h Trong các biện pháp sau, biện pháp nào không hoàn nguyên được?
+A. Mài điều chỉnh khớp cắn
+B. Máng nhai ổn định mang ban đêm
+C. Bài tập há miệng trước gương
+D. Chườm ấm và ăn mềm hai tuần
+=A Men răng đã mài không mọc lại. Ba biện pháp còn lại có thể dừng bất cứ lúc nào mà không để lại thay đổi cố định khi làm đúng. Đây là lý do chúng luôn đứng trước trong bậc thang điều trị.
+?h Phương tiện nào phù hợp nhất để xác nhận vị trí đĩa khớp thái dương hàm?
+A. MRI
+B. CBCT
+C. Phim toàn cảnh
+D. Phim sọ nghiêng
+=A Đĩa khớp là mô mềm nên chỉ MRI thấy rõ. CBCT rất tốt cho xương. Phim toàn cảnh để sàng lọc ban đầu. Phim sọ nghiêng dùng cho phân tích xương hàm trong chỉnh hình răng mặt.
+?h Vị trí hàm nào dùng để lên mẫu làm máng nhai ổn định?
+A. Tương quan trung tâm
+B. Lồng múi tối đa
+C. Hàm ra trước đối đầu
+D. Tư thế há 20 mm
+=A Máng nhằm cho khớp ở vị trí vững nhất, độc lập với cách ăn khớp cũ của răng. Lồng múi tối đa giữ lại chính hướng dẫn múi răng mà ta muốn bỏ. Đưa hàm ra trước là loại máng khác, có nguy cơ thay đổi khớp cắn.
+?h Dấu hiệu nào ở người mới mang phục hình gợi ý chạm sớm khi cắn khít?
+A. Răng rung dưới ngón tay khi người bệnh cắn lại
+B. Thức ăn giắt giữa hai răng sau bữa ăn
+C. Nướu quanh bờ mão chảy máu mỗi khi chải răng
+D. Mão bị đổi màu ở vùng cổ răng
+=A Răng rung khi cắn (fremitus) cho biết răng chịu lực quá mức. Giắt thức ăn liên quan tiếp điểm và gờ bên. Nướu chảy máu liên quan bờ mão và mảng bám. Đổi màu là vấn đề vật liệu hoặc xi măng.
+?h Trong hướng dẫn tự chăm sóc cho người đau cơ nhai, lời khuyên nào không phù hợp?
+A. Nhai kẹo cao su nhiều lần mỗi ngày để cơ khỏe
+B. Giữ môi khép và răng hở khi nghỉ
+C. Cắt nhỏ thức ăn, tạm tránh đồ dai
+D. Đỡ cằm bằng tay khi ngáp
+=A Nhai kẹo cao su làm cơ đang quá tải phải làm việc thêm nhiều giờ. Ba lời khuyên còn lại đều giảm tải cho cơ và khớp. Lưu ý kẹo cao su không đường đôi khi dùng để tập há sau khít hàm do gây tê, là tình huống khác.
+?v Nữ 34 tuổi đau góc hàm phải khi nhai hai tháng, sáng dậy mỏi hàm. Sờ cơ cắn phải đau quen thuộc. Há 44 mm. Răng 46 có mão gắn ba tháng trước, giấy cắn cho dấu hình nhẫn đậm ở mão, răng bên cạnh không có dấu. Khớp không đau. Xử trí nào phù hợp nhất?
+A. Chỉnh mão 46, hướng dẫn tự chăm sóc, đánh giá nghiến răng và hẹn lại
+B. Chỉ hướng dẫn tự chăm sóc và hẹn lại, vì không được mài khi đang đau cơ
+C. Mài điều chỉnh cả hai hàm để dấu cắn đều hoàn toàn
+D. Tháo mão 46 và lấy tủy để hết đau khi nhai
+=A Phục hình cao là chỉ định rõ, mài trên mão không mất mô răng thật. Khớp không đau nên vị trí hàm đủ tin cậy cho điều chỉnh nhỏ này. Nguyên tắc hoãn mài áp dụng cho mài răng thật khi khớp, cơ mất ổn định. Mài cả hai hàm là thừa. Không có dấu hiệu bệnh tủy.
+?v Trẻ 5 tuổi, mẹ lo vì răng sữa thưa, nhất là phía gần răng nanh trên và phía xa răng nanh dưới. Mặt phẳng tận cùng bậc xuống gần nhẹ. Tư vấn nào đúng?
+A. Đây là khe hở bình thường và có lợi; vệ sinh tốt, theo dõi khi thay răng
+B. Cần khí cụ đóng khe để răng vĩnh viễn mọc thẳng hàng
+C. Trẻ sẽ có khớp cắn hạng II khi răng cối lớn mọc, nên chuyển chỉnh hình ngay
+D. Trẻ thiếu mầm răng vĩnh viễn, cần chụp CBCT xác nhận
+=A Đó là khe hở linh trưởng, dành chỗ cho răng vĩnh viễn to hơn. Bậc xuống gần nhẹ thường dẫn tới hạng I. Đóng khe làm mất chỗ. Răng sữa thưa không phải dấu hiệu thiếu mầm răng.
+?v Người bệnh mang hàm giả toàn bộ mới, khi ăn hàm trên bật xuống ở bên phải mỗi lần nhai bên trái. Giấy cắn khi trượt sang trái chỉ in dấu ở răng nanh trái. Cần chỉnh theo hướng nào?
+A. Tạo tiếp xúc thăng bằng ở cả hai bên khi trượt
+B. Tăng độ dốc hướng dẫn răng nanh hai bên
+C. Tăng kích thước dọc thêm 4 mm để hàm bám chắc hơn
+D. Chỉ dùng keo dán hàm, khớp cắn đã đạt
+=A Hàm giả chỉ chạm ở răng nanh trái nên bị bẩy, bật ở bên phải. Khớp cắn thăng bằng cho tiếp xúc ở cả bên làm việc và không làm việc. Tăng dốc răng nanh làm bẩy nhiều hơn. Tăng kích thước dọc xóa khoảng tự do, gây mỏi cơ. Keo dán không sửa được lỗi khớp cắn.
+?c Nữ 39 tuổi chuẩn bị phục hồi mười hai mão. Bác sĩ thấy hai cơ cắn đau khi sờ, tương quan trung tâm ghi ba lần cho kết quả khác nhau, có diện mòn nghiến. Cô muốn xong trước đám cưới em trai ba tuần nữa. Kế hoạch nào đúng nhất?
+A. Mang máng ổn định, chỉnh tới khi vị trí hàm lặp lại được, dùng phục hình tạm rồi mới làm sứ
+B. Làm mười hai mão ở lồng múi tối đa hiện tại cho kịp ngày cưới, chỉnh khớp cắn sau khi gắn xong
+C. Mài điều chỉnh các răng cho hết đau cơ, sau đó lấy dấu làm sứ trong tuần
+D. Ghi tương quan trung tâm lần thứ tư dưới gây tê vùng để cơ thả lỏng hoàn toàn
+=A Vị trí hàm chưa ổn định thì mười hai mão sẽ được xây trên mốc sai. Máng giúp cơ giãn, vị trí lặp lại được, và phục hình tạm kiểm tra khớp cắn mới. Lồng múi hiện tại có diện mòn và sẽ bị thay thế nên không dùng làm mốc. Mài khi cơ đang đau là sai thời điểm. Gây tê làm mất cảm giác nhưng không giải quyết co thắt kéo dài. Thẩm mỹ tạm thời có thể giải quyết bằng mão tạm.
+?c Nam 58 tuổi, hút thuốc, đến vì "khớp hàm kẹt" hai tháng. Há 24 mm, giảm dần. Bác sĩ trước đã làm máng nhưng không đỡ. Tê nhẹ môi dưới phải ba tuần nay. Khớp không tiếng kêu, không đau khi sờ. Phim toàn cảnh có vùng thấu quang bờ không rõ ở ngành hàm phải. Bước tiếp theo nào đúng nhất?
+A. Chuyển gấp chuyên khoa hàm mặt, ung bướu để chụp CT và sinh thiết
+B. Chỉnh lại máng, thêm bài tập kéo giãn và hẹn hai tuần
+C. Chụp MRI khớp để xác định dời đĩa không hồi phục
+D. Cho kháng sinh hai tuần rồi chụp lại phim toàn cảnh
+=A Khít hàm tăng dần, tê môi dưới và tổn thương thấu quang bờ không rõ là dấu hiệu nghi ác tính. Điều trị như RLTDH đã thất bại và khớp bình thường. Mọi lựa chọn khác đều làm chậm chẩn đoán. Tê môi là cờ đỏ không được bỏ qua, dù người bệnh chỉ than "kẹt hàm".

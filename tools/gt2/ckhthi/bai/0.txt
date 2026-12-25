@@ -1,0 +1,44 @@
+> Sách này giúp bạn ôn phần **cắn khớp và rối loạn thái dương hàm** cho kỳ kiểm tra đánh giá năng lực hành nghề bác sĩ Răng Hàm Mặt. Sách đi theo những gì đề yêu cầu bạn **làm được**, không theo thứ tự chương của giáo trình thông thường.
+# Kỳ thi hỏi như thế nào?
+Nghị quyết 24/NQ-HĐYKQG ngày 18/12/2026 của Hội đồng Y khoa Quốc gia quy định:
+- Đề gồm **150 câu hỏi**, làm trong **180 phút**, thi trong một buổi. Trung bình bạn có **72 giây** cho mỗi câu.
+- Các câu hỏi mẫu kèm theo là **tình huống lâm sàng** có 4 lựa chọn.
+- Phần lớn ở mức **áp dụng** và **phân tích**.
+Đề thường mô tả một người bệnh há 28 mm, hàm lệch sang phải, rồi hỏi **chẩn đoán**, **bước tiếp theo**, hoặc **lời giải thích đúng** cho người bệnh.
+!vd Đề chuyển lý thuyết thành tình huống thế nào: Lý thuyết: đĩa khớp lệch ra trước, không về lại được thì há bị hạn chế. // Tình huống: người bệnh từng có tiếng "cụp" nhiều năm, sáng nay hết kêu nhưng há không được. // Ai chỉ thuộc bài sẽ mừng vì "hết kêu". Ai hiểu cơ chế sẽ biết bệnh vừa chuyển sang giai đoạn khác.
+# Đề yêu cầu gì về cắn khớp?
+Sách **Vấn đề thiết yếu** nêu **năm mục tiêu cốt lõi**:
+|Mục tiêu cốt lõi|Học ở bài|
+|1. Dùng giá khớp phù hợp cho từng trường hợp|13, 14|
+|2. Khám, chẩn đoán, lập kế hoạch điều trị rối loạn thái dương hàm nhẹ và trung bình|1, 2, 3, 5, 6, 7, 8, 9|
+|3. Mài điều chỉnh khớp cắn|6, 12|
+|4. Làm máng nhai loại ổn định|11|
+|5. Hướng dẫn tự chăm sóc, thay đổi hành vi có hại|10|
+**Nghị quyết 24** nêu thêm các chuẩn đầu ra lâm sàng dùng kiến thức cắn khớp:
+|Chuẩn đầu ra|Học ở bài|
+|Chẩn đoán đau khớp thái dương hàm theo DC/TMD, phân biệt với đau răng, viêm tai, đau dây V, đau đầu|7, 8|
+|Phân biệt khít hàm do đĩa không hồi phục, co thắt cơ, dính khớp với nhiễm trùng, chấn thương, u|8|
+|Chọn hình ảnh: toàn cảnh, CBCT, MRI|5|
+|Điều trị bậc thang: giáo dục, vật lý trị liệu, máng, thuốc; tiêu chí chuyển chuyên khoa|9, 10, 11|
+|Nắn trật khớp thái dương hàm|9|
+|Nhận định lệch lạc khớp cắn: Angle I, II, III, cắn sâu, hở, chéo; giữ khoảng|4|
+|Chỉ định và giới hạn của mài điều chỉnh|12|
+|Chọn giá khớp theo phạm vi phục hồi; khớp cắn cân bằng cho hàm toàn bộ|13, 14|
+|Kiểm tra khớp cắn sau trám, mão, cầu, hàm giả, implant|6, 14|
+# Từ ngữ trong đề
+|Từ trong đề|Từ dùng trong sách này|
+|Tương quan tâm|Tương quan trung tâm|
+|Di lệch đĩa, dời đĩa|Dời đĩa khớp|
+|Giá khớp bán thích ứng, thích ứng hoàn toàn|Giá khớp bán điều chỉnh, điều chỉnh hoàn toàn|
+|Chụp răng|Mão răng|
+|Hàn răng; lợi|Trám răng; nướu|
+|Răng hàm lớn, răng hàm nhỏ|Răng cối lớn, răng cối nhỏ|
+|Sang chấn khớp cắn|Chấn thương khớp cắn|
+# Cách dùng sách
+1) Đọc lý thuyết. Mỗi mục đi từ **cơ chế** tới **ứng dụng**.
+2) Học thuộc ô **Nhớ nhanh**.
+3) Đọc truyện vui. Mỗi truyện giữ một ý hay sai.
+4) Làm câu hỏi trước khi xem đáp án. Lời giải nói rõ vì sao đúng và vì sao các lựa chọn khác sai.
+5) Trước ngày thi, đọc lại **Bài 15**.
+Mỗi câu hỏi có ghi mức: **Hiểu**, **Vận dụng**, **Vận dụng cao**.
+!warn Có những điểm y văn còn bàn luận, ví dụ hiệu quả của máng nhai với đau mạn tính. Sách ghi rõ chỗ đó. Khi làm bài, chọn theo nguyên tắc chung: **bảo tồn trước, hoàn nguyên được trước, xâm lấn sau**.

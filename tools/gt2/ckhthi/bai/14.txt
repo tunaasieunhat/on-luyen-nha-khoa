@@ -1,0 +1,100 @@
+^ Tạo và kiểm tra khớp cắn đúng cho miếng trám, mão, cầu, hàm giả tháo lắp, hàm giả toàn bộ và phục hình trên implant; xử trí khi phục hồi bị cộm.
+> Đây là nơi kiến thức cắn khớp được dùng mỗi ngày. Mọi phục hồi đều phải trả lời ba câu: hai hàm khít ở **vị trí nào**, điểm chạm đặt **ở đâu**, và khi trượt thì răng nào **dẫn**.
+# Hai chiến lược phục hồi
+|Chiến lược|Nghĩa|Dùng khi|
+|**Theo khớp cắn đang có** (conformative)|Phục hồi hòa vào lồng múi tối đa hiện tại|Khớp cắn sinh lý, ít răng cần làm|
+|**Tổ chức lại** (reorganised)|Tạo khớp cắn mới ở tương quan trung tâm|Phục hồi nhiều răng, đổi kích thước dọc, khớp cắn không sinh lý|
+!tip Phần lớn ca hằng ngày thuộc chiến lược thứ nhất. Nguyên tắc của nó rất đơn giản: **khớp cắn sau khi làm phải giống trước khi làm**. Muốn vậy, hãy **ghi dấu giấy cắn trước khi mài răng**.
+!nn Ít răng, khớp cắn khỏe: làm theo khớp cắn đang có. // Nhiều răng, đổi kích thước dọc: tổ chức lại ở tương quan trung tâm. // Ghi dấu cắn trước khi bắt đầu.
+# Miếng trám và mão răng
+## Trước khi làm
+- Ghi dấu cắn khít và khi trượt. Ghi nhớ răng nào đang chạm.
+- Nhìn răng đối diện: múi chui, răng trồi thì chỉnh trước.
+- **Tránh để bờ miếng trám nằm đúng điểm chạm** của múi đối diện, vì chỗ này dễ vỡ.
+## Khi thử và gắn mão
+1) **Tiếp điểm bên** trước. Tiếp điểm quá chặt làm mão không xuống hết và cộm giả.
+2) **Bờ mão** khít sát.
+3) **Cắn khít**: mão chạm cùng lúc và đậm nhạt như răng bên cạnh. Răng kế bên vẫn giữ được lá kim loại mỏng (shimstock).
+4) **Trượt** sang bên và ra trước: xóa cản trở trên mão.
+5) **Đánh bóng** chỗ đã mài. Sứ nhám làm mòn răng đối diện.
+6) **Kiểm lại sau khi gắn**, vì lớp xi măng có thể làm mão cao lên.
+|Lời kể của người bệnh|Nghĩ tới|Kiểm ở đâu|
+|"Cắn xuống là đụng răng mới trước"|Chạm sớm ở cắn khít|Giấy cắn ở lồng múi|
+|"Cắn thì êm, nhai qua lại mới vướng"|Cản trở khi sang bên|Giấy cắn khi trượt hai bên|
+|"Nhai một lúc thì đau, nhức khi cắn"|Quá tải dây chằng, phục hồi cao|Cắn khít, rung răng, gõ|
+|"Đồ ăn giắt hoài"|Tiếp điểm hở, gờ bên lệch, múi chui|Chỉ nha khoa, gờ bên|
+!warn Người bệnh **đang tê** thì cắn không chuẩn. Dặn trước: hết tê mà thấy cộm thì quay lại sớm. Phục hồi cao để lâu có thể gây đau khi cắn, lung lay và đau cơ.
+!vd Vì sao mão "cao" dù đã thử trên mẫu: Mão răng 36 về từ labo, trên mẫu rất đẹp, vào miệng thì hở bờ và cộm. // Bác sĩ định mài mặt nhai. Nhưng chỉ nha khoa không qua được giữa 36 và 37. // Mài tiếp điểm xa, mão xuống hết, bờ khít và hết cộm. Nếu mài mặt nhai trước thì mão sẽ bị thấp.
+!nn Thử mão: tiếp điểm, bờ, cắn khít, trượt, đánh bóng. // Cộm khi thử: kiểm tiếp điểm trước khi mài mặt nhai. // Kiểm lại sau khi gắn.
+# Cầu răng và hàm giả tháo lắp từng phần
+- **Nhịp cầu**: thu hẹp mặt nhai theo chiều ngoài – trong, giảm lực lên răng trụ. Điểm chạm đặt giữa nhịp.
+- **Răng trụ là răng nanh**: cân nhắc chia hướng dẫn sang bên cho nhiều răng, vì mất răng nanh làm cầu chịu lực xoắn lớn.
+- **Nhịp với** (cantilever): chạm nhẹ hoặc không chạm khi trượt.
+- **Hàm khung mất răng cuối cung**: răng giả tựa lên niêm mạc nên lún nhiều hơn răng thật. Cần nền hàm rộng, tựa tốt, chạm đều ở cắn khít, không để răng giả dẫn khi trượt nếu còn răng thật dẫn được.
+!nn Nhịp cầu: mặt nhai hẹp, điểm chạm giữa nhịp. // Hàm mất răng cuối: nền rộng, chạm đều, để răng thật dẫn khi trượt.
+# Hàm giả toàn bộ
+|Yêu cầu|Lý do|
+|Ghi tương quan ở **tương quan trung tâm**|Không còn răng làm mốc|
+|Kích thước dọc = nghỉ trừ **2–4 mm**|Giữ khoảng tự do|
+|**Khớp cắn thăng bằng hai bên** khi trượt|Hàm không bật|
+|Răng cối đặt trên **đỉnh sống hàm**, trong vùng trung hòa giữa má và lưỡi|Lực đi thẳng, hàm vững|
+|Răng trước **không chạm** hoặc chạm rất nhẹ khi cắn khít|Tránh bẩy hàm, tránh tiêu xương vùng trước|
+**Lỗi khớp cắn sau khi ép nhựa** rất hay gặp vì nhựa co. Cách sửa tốt nhất là **ghi lại tương quan, lên lại giá khớp rồi mài**. Mài trực tiếp trong miệng khó chính xác vì hàm dịch chuyển trên niêm mạc.
+!vd Ca ngắn: Người bệnh đau dưới hàm giả dưới bên trái. Bác sĩ mài nền hàm hai lần vẫn đau lại. // Giấy cắn cho thấy bên trái chạm trước, đẩy hàm trượt và ép lên niêm mạc. // Nguyên nhân là **khớp cắn**. Chỉnh khớp cắn thì hết đau, không cần mài nền thêm.
+!nn Hàm toàn bộ: tương quan trung tâm, thăng bằng hai bên, khoảng tự do 2–4 mm. // Đau niêm mạc tái đi tái lại: kiểm khớp cắn. // Sửa lỗi: lên lại giá khớp rồi mài.
+# Phục hình trên implant
+**Khác biệt cốt lõi:** implant **không có dây chằng nha chu**.
+|Đặc điểm|Răng thật|Implant|
+|Lún khi chịu lực|Khoảng 25–100 µm|Khoảng 3–5 µm|
+|Cảm nhận lực|Nhạy nhờ dây chằng nha chu|Kém hơn nhiều|
+|Khi quá tải|Lung lay, đau, dây chằng rộng|**Lỏng ốc, vỡ sứ, tiêu xương**, thường không đau|
+**Hệ quả trên lâm sàng:**
+- Cắn **nhẹ**: mão implant **chưa chạm** hoặc chạm rất nhẹ. Cắn **mạnh**: chạm cùng mức với răng thật. Lý do: răng thật lún rồi mới tới implant chịu lực.
+- Điểm chạm đặt **ở giữa**, gần trục implant. Mặt nhai **hẹp**, múi **thấp**.
+- Khi trượt, để răng thật dẫn nếu còn được. Tránh nhịp với dài.
+- Người **nghiến răng**: máng nhai ban đêm, tái khám đều, kiểm ốc.
+- Răng thật dịch chuyển theo thời gian còn implant thì không, nên phải **kiểm lại khớp cắn định kỳ**.
+!nn Implant không lún: cắn nhẹ thì hở nhẹ, cắn mạnh mới chạm đều. // Điểm chạm giữa trục, mặt nhai hẹp, múi thấp. // Lỏng ốc nhiều lần: xem lại khớp cắn.
+!truyen Mão bị cộm thì tìm nguyên nhân theo thứ tự: tiếp điểm bên, bờ mão, rồi mới tới mặt nhai.
+# Tạo lại hướng dẫn trước
+Răng cửa và răng nanh mòn thì mất **hướng dẫn trước**, răng sau dễ bị chạm khi trượt.
+- Đắp thử **composite** hoặc mão tạm trước. Theo dõi vài tuần: người bệnh ăn, nói thoải mái, không vỡ, không lung lay.
+- Khi ổn định, **sao chép** hình dạng mặt trong sang phục hình cuối, ví dụ bằng mâm răng cửa cá nhân.
+- Hướng dẫn quá dốc làm vỡ sứ và lung lay răng. Quá thoải thì răng sau không rời.
+!nn Thử hướng dẫn mới bằng phục hình tạm trước. // Ổn định rồi mới sao chép sang phục hình cuối.
+?h Vì sao mão trên implant nên chạm rất nhẹ khi cắn nhẹ?
+A. Vì răng thật lún nhiều hơn implant khi chịu lực mạnh
+B. Vì implant sẽ trồi lên theo thời gian như răng thật
+C. Vì mão implant làm bằng vật liệu mềm hơn men
+D. Vì implant cần thời gian để dây chằng nha chu tái tạo
+=A Dây chằng nha chu cho phép răng thật lún vài chục micromet, còn implant gần như đứng yên. Nếu cắn nhẹ mà chạm bằng nhau thì khi cắn mạnh, implant gánh hầu hết lực. Implant không trồi, không có dây chằng nha chu, và vật liệu mão không phải lý do.
+?h Trước khi mài răng để làm một mão đơn trên khớp cắn khỏe, vì sao nên ghi dấu giấy cắn?
+A. Để biết điểm chạm ban đầu và làm mão theo khớp cắn đang có
+B. Để tìm mọi dấu cắn trên cung răng rồi mài hết trước khi lấy dấu
+C. Để xác định trục bản lề của người bệnh
+D. Để chọn màu sứ hài hòa với răng bên cạnh
+=A Với khớp cắn sinh lý, mục tiêu là khớp cắn sau khi làm giống trước khi làm. Dấu ban đầu là chuẩn so sánh. Mài hết các dấu bình thường là sai. Trục bản lề xác định bằng cung mặt.
+?h Khi thử mão thấy cộm và hở bờ, bước đầu tiên nên kiểm là gì?
+A. Tiếp điểm bên với răng kế cận
+B. Mặt nhai của răng đối diện
+C. Góc H trên giá khớp của labo
+D. Độ dày lớp xi măng gắn
+=A Tiếp điểm quá chặt giữ mão không xuống hết, gây cùng lúc hở bờ và cộm. Nếu mài mặt nhai trước, mão sẽ thấp khi đã xuống đúng chỗ. Lúc thử chưa có xi măng. Góc H không gây hở bờ.
+?h Khi người mang hàm giả toàn bộ đau niêm mạc lặp lại ở một chỗ dù đã mài nền hàm, cần nghĩ tới điều gì?
+A. Khớp cắn chạm không đều làm hàm bị đẩy và ép vào chỗ đó
+B. Niêm mạc dị ứng với nhựa làm hàm giả
+C. Người bệnh chưa quen hàm mới, cần chờ thêm vài tháng cho niêm mạc dày
+D. Răng giả có hướng dẫn thăng bằng hai bên
+=A Chỗ đau là nơi chịu lực, còn nguyên nhân có thể là điểm chạm sớm ở bên đó hoặc bên kia. Dị ứng gây viêm lan khắp vùng tiếp xúc, không khu trú một điểm. Chờ thêm không giải quyết được. Thăng bằng hai bên là mong muốn, không phải lỗi.
+?v Nam 55 tuổi, implant răng 46 bị lỏng ốc lần thứ ba trong một năm. Xương quanh implant bình thường. Anh có diện mòn rõ và ngủ nghiến răng. Khi cắn nhẹ, mão implant chạm đậm hơn răng 45, 47. Hướng xử trí nào phù hợp nhất?
+A. Chỉnh khớp cắn trên mão, thu hẹp mặt nhai nếu cần, siết ốc đúng lực, làm máng nhai
+B. Siết ốc mạnh hơn lần trước để không lỏng nữa
+C. Tháo implant và cắm lại cái có đường kính lớn hơn
+D. Mài răng 16 cho tới khi không còn chạm với mão implant ở cả cắn nhẹ và cắn mạnh, rồi theo dõi
+=A Implant chạm trước nên quá tải, thêm nghiến răng ban đêm. Phải sửa cả hai nguyên nhân. Siết quá lực làm ốc dễ gãy. Implant vẫn tích hợp tốt nên không có lý do tháo. Mài răng đối diện đang khỏe là sai chỗ, vì có thể chỉnh trên mão.
+?c Nam 48 tuổi mòn nặng răng trước do nghiến và trào ngược, muốn làm mão sứ sáu răng trên ngay. Răng sau còn đủ, mòn ít. Khi trượt, răng sau chạm ở cả hai bên. Trình tự nào hợp lý nhất?
+A. Kiểm soát trào ngược và nghiến, thử hướng dẫn mới bằng composite, theo dõi, rồi mới làm sứ
+B. Làm mão sứ sáu răng ngay, vì sứ cứng sẽ ngăn được mòn tiếp
+C. Mài các răng sau thấp xuống cho ngang mức răng trước rồi làm sứ
+D. Nhổ các răng trước mòn nặng, đặt implant tức thì rồi làm máng bảo vệ sau khi gắn phục hình sứ
+=A Nguyên nhân gây mòn vẫn còn thì sứ sẽ vỡ hoặc làm mòn răng đối diện. Hướng dẫn trước mới cần được thử bằng vật liệu dễ sửa. Mài răng sau cho thấp làm mất kích thước dọc và mô răng khỏe. Nhổ răng còn phục hồi được là quá mức. Sau khi xong vẫn cần máng bảo vệ.
