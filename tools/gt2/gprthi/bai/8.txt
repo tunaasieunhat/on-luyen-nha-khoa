@@ -1,0 +1,49 @@
+^ Định danh răng cối lớn trên; mô tả đúng mặt nhai răng 16; tìm được ống tủy MB2; lường trước nguy cơ xoang hàm và lồi củ khi nhổ răng.
+> Răng 16 xuất hiện ở mọi phần của đề: mặt nhai để điêu khắc, bốn ống tủy trong nội nha, ba chân sát xoang hàm khi nhổ răng. Học kỹ răng này thì các răng còn lại chỉ cần so sánh.
+@lay gpr 10 1-5
+!truyen Chân gần ngoài răng cối lớn trên thường có hai ống tủy. Tìm chưa thấy thì chưa được kết luận là không có.
+# Răng cối lớn trên trong thủ thuật
+|Việc|Hình thể liên quan|Cách làm|
+|Tạo xoang mặt nhai|**Gờ chéo** nối múi gần trong với múi xa ngoài|Giữ gờ chéo nếu còn khỏe, tạo hai xoang riêng|
+|Mở tủy răng 16|Buồng tủy lệch **gần**, trước gờ chéo|Lỗ mở tam giác, không phá gờ chéo; tìm **MB2**|
+|Điều trị vùng chẽ|Chẽ gần nằm lệch về phía trong|Thăm chẽ **gần** từ phía **khẩu cái**|
+|Nhổ răng 16|Ba chân dang, chân trong to|Lung lay ngoài – trong chậm. Chân quá dang thì **chia chân**|
+|Chân gãy gần chóp|**Xoang hàm** ở ngay trên|Không đẩy nạy theo hướng chóp|
+|Nhổ răng 18|Lồi củ xương hàm trên|Đỡ xương bằng ngón tay, tránh lực mạnh ra xa|
+!nn Giữ gờ chéo khi tạo xoang và mở tủy. // MB2 nằm giữa ống gần ngoài và ống trong, lệch gần. // Chân dang và sát xoang: chia chân, không đẩy lên.
+?h Gờ chéo ở răng cối lớn trên nối hai múi nào?
+A. Múi gần trong và múi xa ngoài
+B. Múi gần ngoài và múi xa trong
+C. Múi gần ngoài và múi xa ngoài
+D. Múi gần trong và múi xa trong
+=A Gờ chéo chỉ có ở răng cối lớn trên, nối múi lớn nhất là gần trong với múi xa ngoài. Nó chia mặt nhai thành trũng giữa và trũng xa. Các cặp múi còn lại được ngăn bởi rãnh ngoài hoặc rãnh xa trong.
+?h Khi so sánh răng 16 với răng 17, đặc điểm nào thuộc về răng 17?
+A. Múi xa trong nhỏ hoặc mất, các chân chụm hơn
+B. Có năm múi ngoài và trong, chân gần và chân xa dang rộng
+C. Núm Carabelli thường gặp và phát triển hơn
+D. Mặt nhai hình thoi rõ và lớn hơn theo mọi chiều
+=A Từ răng 6 tới răng 8, múi xa trong nhỏ dần và chân chụm dần. Núm Carabelli và hình thoi rõ là của răng 16. Hai chân gần và xa là đặc điểm của răng cối lớn dưới.
+?h Trong nội nha răng 26, ống tủy nào hay bị bỏ sót nhất?
+A. Ống thứ hai ở chân gần ngoài
+B. Ống ở chân xa ngoài
+C. Ống ở chân trong
+D. Ống phụ nằm ở sàn tủy vùng chẽ
+=A Chân gần ngoài dẹt và rộng theo chiều ngoài – trong nên thường có hai ống. Ống MB2 nhỏ, bị ngà che, nằm lệch gần nên dễ sót. Ống xa ngoài và ống trong thường dễ tìm. Ống phụ ở sàn tủy không phải ống chính.
+?v Bé 9 tuổi có hai lỗ sâu nhỏ ở mặt nhai răng 26: một ở trũng giữa, một ở trũng xa. Gờ chéo còn nguyên và cứng chắc. Cách tạo xoang nào phù hợp?
+A. Tạo hai xoang riêng và giữ nguyên gờ chéo
+B. Nối thành một xoang qua gờ chéo để dễ trám
+C. Hạ gờ chéo cho bằng đáy trũng rồi trám phẳng cả mặt nhai
+D. Chỉ trám trũng giữa vì trũng xa không tham gia ăn nhai
+=A Gờ chéo là phần men ngà dày, giúp răng chịu lực. Khi gờ còn khỏe thì giữ lại. Nối xoang làm mất mô răng không cần thiết và yếu múi. Trám phẳng làm mất rãnh thoát và tạo tiếp xúc mảng. Trũng xa có sâu thì phải điều trị.
+?v Nhổ răng 26, chân gần ngoài gãy ở phần ba chóp. Phim trước nhổ cho thấy chóp nằm sát sàn xoang hàm. Cách lấy chân răng nào an toàn nhất?
+A. Tạo đường vào từ phía ngoài hoặc vách giữa, đưa chân ra theo hướng xuống
+B. Đặt nạy vào giữa huyệt và ấn theo hướng chóp cho chân bong ra
+C. Dùng mũi khoan tròn khoan sâu vào lòng chân rồi đẩy lên cho vỡ
+D. Nong rộng huyệt bằng kìm, lắc mạnh ra phía khẩu cái nhiều lần tới khi chân rời ra
+=A Mọi lực hướng lên đều có thể đưa chân vào xoang hàm. Cần nhìn rõ, giải phóng chân và đưa xuống dưới. Mảnh chóp nhỏ, không nhiễm trùng, sát xoang có khi được để lại có theo dõi và giải thích. Lắc mạnh ra trong dễ vỡ xương ổ và không tác động vào mảnh gãy.
+?c Nam 38 tuổi, răng 16 đã nội nha ba ống, đau âm ỉ khi nhai mười tháng nay. Phim quanh chóp thấy ống trám đủ dài, có tổn thương ở chóp chân gần ngoài, hai chân kia bình thường. Răng còn mô tốt, nha chu 2–3 mm. Phương án nào hợp lý nhất?
+A. Nội nha lại, dùng kính phóng đại và CBCT giới hạn để tìm ống MB2
+B. Cắt chóp cả ba chân ngay, vì ống trám trên phim đã đủ dài
+C. Nhổ răng 16 và đặt implant, vì răng đã nội nha mà còn đau thì không giữ được
+D. Theo dõi thêm một năm, vì tổn thương quanh chóp cần thời gian để lành
+=A Tổn thương khu trú ở chân gần ngoài trong khi các ống khác tốt gợi ý sót ống MB2. Điều trị lại nhắm đúng nguyên nhân và bảo tồn răng. Cắt chóp mà để lại ống nhiễm khuẩn thì dễ tái phát, và hai chân kia không bệnh. Răng còn mô tốt, nha chu tốt nên chưa có lý do nhổ. Mười tháng còn đau thì không nên chỉ theo dõi.

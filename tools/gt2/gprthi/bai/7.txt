@@ -1,0 +1,50 @@
+^ Phân biệt bốn răng cối nhỏ bằng dấu hiệu chắc chắn; ứng dụng lõm gần, độ nghiêng thân răng và vị trí lỗ cằm trong trám răng, nội nha, nhổ răng và phẫu thuật.
+> Bốn răng cối nhỏ là nhóm bị nhầm nhiều nhất. Mỗi răng có một dấu hiệu riêng. Nắm bốn dấu hiệu đó trước, rồi mới học chi tiết.
+@lay gpr 9 1-7
+!truyen Răng 14 và 24 có lõm ở mặt gần. Khuôn phẳng không ôm được chỗ lõm nên trám dễ dư và hở.
+# Răng cối nhỏ trong thủ thuật
+|Việc|Hình thể liên quan|Cách làm|
+|Trám mặt gần răng 14, 24|Lõm gần|Khuôn cong, chêm hợp chỗ lõm, kiểm bằng thám trâm|
+|Đặt chốt răng 14|Chân mảnh, lõm ở mặt chẽ|Chốt nhỏ, đặt ở chân **trong**, tránh sửa soạn rộng|
+|Nội nha răng 14|Thường **hai ống**|Mở bầu dục theo chiều ngoài – trong|
+|Nội nha răng 34, 44|Thân nghiêng trong; có khoảng 1/4 răng có hai ống|Nghiêng mũi khoan theo trục thân; ống đang rõ bỗng mờ thì nghĩ chia đôi|
+|Nhổ răng 14, 24|Hai chân mảnh, dễ gãy|Lung lay ngoài – trong nhẹ, **không xoay**|
+|Nhổ răng 34, 35|Một chân gần tròn|Có thể **xoay** nhẹ sau khi lung lay|
+|Gây tê, phẫu thuật vùng 34–35|Lỗ cằm gần chóp răng 35|Đo trên phim, tránh rạch và khoan vào vùng này|
+!nn Răng 14: hai ống, không xoay khi nhổ, chốt đặt ở chân trong. // Răng 34: khoan theo trục thân răng. // Lỗ cằm gần chóp răng 35.
+?h Dấu hiệu nào giúp nhận ra răng cối nhỏ 1 trên chắc chắn nhất?
+A. Mặt gần lõm từ thân xuống chân và có rãnh cắt qua gờ bên gần
+B. Múi trong rất nhỏ, có gờ ngang chia mặt nhai thành hai hố
+C. Ba múi, rãnh hình chữ Y có hố ở giữa
+D. Rãnh giữa ngắn có nhiều rãnh phụ, hai múi cao bằng nhau và một chân
+=A Lõm gần và rãnh gờ bên gần là hai dấu hiệu riêng của răng 14, 24. Múi trong rất nhỏ kèm gờ ngang là răng 34, 44. Ba múi với rãnh chữ Y là răng 35, 45. Rãnh giữa ngắn, hai múi bằng nhau là răng 15, 25.
+?h Răng nào là ngoại lệ của quy luật "mặt gần lớn hơn mặt xa"?
+A. Răng cối nhỏ 1 dưới
+B. Răng cối nhỏ 2 trên
+C. Răng cửa giữa trên
+D. Răng cối lớn 2 dưới
+=A Mặt gần răng 34, 44 hẹp hơn mặt xa vì răng này là răng chuyển tiếp từ răng nanh. Các răng còn lại theo đúng quy luật. Vì vậy khi định bên cho răng 34, nên dựa thêm vào rãnh gần trong.
+?h Vì sao không nên xoay mạnh khi nhổ răng 24?
+A. Răng thường có hai chân mảnh nên dễ gãy
+B. Răng có một chân tròn nên sẽ trượt khỏi kìm
+C. Răng nằm sát ống răng dưới nên dễ gây tê môi
+D. Răng có thân nghiêng trong nên kìm không bám được
+=A Răng cối nhỏ 1 trên thường có hai chân ngoài và trong, mảnh ở phần chóp. Lực xoay làm gãy chân. Chân tròn mới phù hợp với động tác xoay. Ống răng dưới không liên quan tới hàm trên. Thân nghiêng trong là đặc điểm của răng cối nhỏ dưới.
+?v Sinh viên trám xoang II mặt gần răng 24 với khuôn phẳng và một chêm gỗ. Phim sau trám thấy dư vật liệu ở phần ba cổ, chỉ ở mặt gần. Nguyên nhân chính là gì?
+A. Mặt gần lõm nên khuôn phẳng không áp sát được cổ xoang
+B. Mặt gần lồi nhiều nên khuôn bị đẩy ra xa và rách
+C. Tiếp điểm răng 23–24 quá chặt nên không đặt được chêm gỗ
+D. Vật liệu trám co lại nhiều hơn ở phía gần của răng
+=A Lõm gần của răng 24 tạo khe giữa khuôn thẳng và mặt răng, vật liệu tràn ra. Cần khuôn cong, chêm có hình phù hợp hoặc vòng tách kẽ. Mặt gần răng này không lồi. Khuôn và chêm đã đặt được nên tiếp điểm không phải trở ngại. Co vật liệu tạo khe hở, không tạo phần dư.
+?v Khi tạo xoang nhỏ ở mặt nhai răng 44, bác sĩ khoan vuông góc với mặt phẳng nhai chung và thấy lộ tủy ở phía ngoài. Sai ở đâu?
+A. Không nghiêng mũi khoan theo thân răng vốn nghiêng vào trong
+B. Tạo xoang quá rộng về phía xa vì hố xa lớn hơn hố gần
+C. Khoan vào gờ ngang làm yếu múi trong của răng
+D. Chọn mũi khoan quá nhỏ nên đi sâu vào ngà mà không cảm nhận được
+=A Mặt nhai răng 44 dốc vào trong. Khoan thẳng đứng theo mặt phẳng nhai chung sẽ hướng về sừng tủy ngoài, vốn cao dưới múi ngoài lớn. Mở về phía xa hay cắt gờ ngang không giải thích được lộ tủy phía ngoài. Cỡ mũi khoan không phải nguyên nhân chính.
+?c Nữ 46 tuổi, răng 14 đã nội nha và đặt chốt kim loại ở chân ngoài sáu tháng. Nay đau khi nhai, có túi hẹp sâu 9 mm đúng ở mặt gần, lỗ dò gần giữa chân. Phim thấy chốt lệch gần, thấu quang dọc mặt gần chân răng. Điều nào giải thích tốt nhất?
+A. Thủng hoặc nứt chân ở chỗ lõm gần do chốt lớn hoặc đặt lệch
+B. Bỏ sót ống tủy trong nên tổn thương ở chóp lan dần lên cổ răng
+C. Viêm nha chu mạn tính do lõm gần giữ mảng bám ở mặt gần
+D. Chấn thương khớp cắn do múi ngoài cao hơn múi trong 1 mm
+=A Răng 14 lõm ở mặt gần nên thành chân ở đây mỏng. Chốt lớn hoặc lệch dễ làm thủng hoặc nứt dọc. Túi hẹp, sâu, đơn độc và lỗ dò giữa chân rất phù hợp. Sót ống tủy cho tổn thương quanh chóp trước. Viêm nha chu cho túi rộng và nhiều vị trí. Múi ngoài cao hơn là hình thể bình thường của răng 14.

@@ -1,0 +1,54 @@
+^ Định danh răng cối lớn dưới; nhận ra chân xa trong, ống tủy chữ C; đánh giá liên quan với ống răng dưới và thần kinh lưỡi trước khi nhổ răng khôn.
+> Răng 36, 46 mọc sớm nhất và sâu nhiều nhất. Răng 38, 48 gây biến chứng thần kinh nhiều nhất. Đề thường ghép hình thể răng với một quyết định an toàn.
+@lay gpr 11 1-5
+!truyen Khám răng 36 phải nhìn cả hố ngoài. Thổi khô và nhìn mặt ngoài mới thấy sâu ở đây.
+# Răng cối lớn dưới trong thủ thuật
+|Việc|Hình thể liên quan|Cách làm|
+|Mở tủy răng 46|Buồng tủy lệch **gần**; hai ống gần, một hoặc hai ống xa|Lỗ mở hình thang, tìm **ống xa thứ hai**|
+|Nội nha răng 47|Ống chữ C|Bơm rửa nhiều, trám bằng kỹ thuật dòng chảy|
+|Nhổ răng 46|Hai chân dẹt, dang|Lung lay ngoài – trong; có thể **chia chân** theo chiều ngoài – trong|
+|Tìm chân xa trong|Hay gặp ở người châu Á|Chụp phim **lệch góc** trước khi làm|
+|Nhổ răng 48|Ống răng dưới, thần kinh lưỡi|Đọc dấu hiệu trên phim, CBCT khi nghi sát ống|
+## Dấu hiệu chân răng khôn sát ống răng dưới trên phim toàn cảnh
+- Chân răng **tối đi** ở chỗ bắt chéo ống.
+- Đường viền trắng của ống bị **mất đoạn**.
+- Ống **đổi hướng** hoặc hẹp lại.
+- Chân răng cong, hẹp hoặc chẻ đôi ở chỗ ống đi qua.
+!warn Có một trong các dấu hiệu trên thì nên có **CBCT**, giải thích nguy cơ tê môi và cân nhắc chuyển người có kinh nghiệm. Một phương án là **cắt thân răng**, để lại chân có kiểm soát.
+!nn Răng 46: năm múi, ba ống, tìm ống xa thứ hai và chân xa trong. // Răng 47: bốn múi, coi chừng ống chữ C. // Chân tối, viền ống mất đoạn: CBCT.
+?h Đếm rãnh ở mặt ngoài, răng cối lớn dưới có hai rãnh là răng nào?
+A. Răng cối lớn 1 dưới
+B. Răng cối lớn 2 dưới
+C. Răng cối lớn 3 dưới
+D. Cả răng cối lớn 1 và răng cối lớn 2 dưới
+=A Răng 36, 46 có ba múi ngoài nên có hai rãnh ngoài. Răng 37, 47 có hai múi ngoài và một rãnh. Răng khôn thay đổi nhiều nên không dùng rãnh ngoài làm dấu hiệu chắc chắn.
+?h Răng 46 thường có mấy ống tủy và phân bố thế nào?
+A. Ba ống: hai ở chân gần, một ở chân xa
+B. Ba ống: một ở chân gần, hai ở chân xa
+C. Hai ống: một ở chân gần, một ở chân xa
+D. Bốn ống: hai ở chân gần, hai ở chân trong
+=A Chân gần dẹt nên hầu như luôn có hai ống gần ngoài và gần trong. Chân xa thường có một ống rộng, khoảng một phần ba trường hợp có hai ống. Răng cối lớn dưới không có chân trong như răng cối lớn trên, trừ chân xa trong ở một số người.
+?h Ống tủy hình chữ C gặp nhiều nhất ở răng nào, và gây khó khăn gì?
+A. Răng cối lớn 2 dưới; trâm không làm sạch hết các dải nối
+B. Răng cối lớn 1 trên; khó tìm được lỗ ống ở chân gần ngoài
+C. Răng cối nhỏ 1 dưới; ống chia đôi ở phần ba chóp nên khó trám
+D. Răng cối lớn 1 dưới; có thêm một chân nhỏ cong ra phía ngoài
+=A Hai chân răng 37, 47 dính nhau ở phía ngoài tạo ống hình dải cong, hay gặp ở người châu Á. Trâm chỉ chạm được một phần thành ống nên phải dựa nhiều vào bơm rửa. Các mô tả còn lại là những khó khăn của răng khác: MB2, ống chia đôi, chân xa trong.
+?v Khi mở tủy răng 36, bác sĩ thấy ba lỗ ống. Lỗ ống xa nằm lệch hẳn về phía ngoài so với đường giữa. Trên phim chụp lệch góc có thêm một đường viền chân răng mảnh ở phía xa. Nên nghĩ tới điều gì?
+A. Còn một ống ở chân xa trong chưa tìm thấy
+B. Răng bị thủng sàn tủy ở phía xa
+C. Răng có ống tủy hình chữ C hoàn toàn
+D. Lỗ ống xa lệch là vị trí bình thường ở mọi người
+=A Lỗ ống xa duy nhất thường nằm giữa. Nằm lệch ngoài gợi ý còn ống thứ hai phía trong. Đường viền chân mảnh trên phim lệch góc ủng hộ chân xa trong, gặp ở khoảng 20–30% người châu Á. Thủng sàn gây chảy máu. Ống chữ C cho dải liền, không phải các lỗ riêng.
+?v Nam 26 tuổi cần nhổ răng 48 lệch gần. Phim toàn cảnh thấy chân răng tối đi ở chỗ bắt chéo ống răng dưới và viền trắng của ống mất đoạn. Bước nào phù hợp nhất trước khi nhổ?
+A. Chụp CBCT và giải thích nguy cơ tê môi dưới
+B. Nhổ ngay với nạy, vì răng lệch gần là dạng dễ nhất
+C. Gây tê thêm ở phía lưỡi để bảo vệ thần kinh lưỡi
+D. Mài thấp răng 47 để răng 48 có chỗ mọc thẳng
+=A Hai dấu hiệu này gợi ý chân răng tiếp xúc hoặc lõm vào ống. CBCT cho thấy quan hệ ba chiều để chọn cách làm, kể cả cắt thân răng. Người bệnh phải được biết nguy cơ tê môi, cằm. Gây tê không bảo vệ được thần kinh. Mài răng 47 là hại răng lành mà không giải quyết được gì.
+?c Nhổ răng 48 cho nữ 30 tuổi, chân răng bỗng biến mất khỏi huyệt khi bác sĩ ấn nạy xuống dưới và vào trong. Sờ thấy một khối cứng nhỏ dưới niêm mạc sàn miệng phía trong răng 47. Giải thích và xử trí nào đúng nhất?
+A. Chân răng xuyên bản xương trong mỏng; ngưng tìm mù, định vị bằng phim và chuyển phẫu thuật hàm mặt
+B. Chân răng rơi vào ống răng dưới; nạo sâu huyệt răng ngay trong buổi để lấy ra và tránh tê môi vĩnh viễn
+C. Chân răng đã bị hút vào ống hút; khâu huyệt lại và không cần báo cho người bệnh
+D. Khối cứng là lồi xương bình thường; tiếp tục nong huyệt rộng hơn để tìm chân
+=A Bản xương trong vùng răng 48 rất mỏng, chân răng có thể trượt xuống khoang dưới hàm hoặc sàn miệng. Thần kinh lưỡi chạy sát đó, nên tìm mù rất nguy hiểm. Có thể dùng ngón tay chặn phía trong để chân không trôi xa hơn. Nạo sâu dễ tổn thương thần kinh. Che giấu sự cố là sai về nghề nghiệp.

@@ -1,0 +1,94 @@
+^ Dự đoán số chân, số ống tủy, hình lỗ mở tủy của từng răng; dùng hình thể chân răng để tiên lượng độ khó và chọn động tác nhổ răng.
+> Trước khi mở tủy hoặc nhổ răng, bạn cần hình dung được phần **không nhìn thấy**. Bài này gom số liệu của Bài 5–9 vào một chỗ để tra nhanh, rồi chỉ cách dùng.
+# Hình dung chiếc răng trong xương
+|Răng|Dài trung bình (mm)|Số chân thường gặp|Số ống tủy thường gặp|Cần tìm thêm|
+|**11**|23,5|1|1|–|
+|**12**|22|1|1|Chóp cong xa, cong khẩu cái|
+|**13**|27|1|1|Trâm dài|
+|**14**|22,5|2|**2**|Ống thứ ba, hiếm|
+|**15**|22,5|1|1 hoặc 2|Ống thứ hai|
+|**16**|20–21|3|3 hoặc **4**|**MB2**|
+|**17**|19–20|3, có thể dính|3 hoặc 4|MB2|
+|**41, 42**|21,5–23,5|1|1 hoặc **2**|Ống **trong**|
+|**43**|27|1|1|Ống, chân thứ hai|
+|**44**|22,5|1|1, có khi **2**|Chia đôi giữa chân|
+|**45**|22,5|1|1|–|
+|**46**|21,5|2|3 hoặc **4**|Ống xa thứ hai, **chân xa trong**|
+|**47**|20|2, có thể dính|3|**Ống chữ C**|
+!fig2 m:6-5 | Hốc tủy các răng vĩnh viễn hàm trên. | 78 || m:6-6 | Hốc tủy các răng vĩnh viễn hàm dưới. | 78
+!warn Số đo trung bình chỉ để **chuẩn bị**. Chiều dài làm việc thật phải đo bằng **máy định vị chóp** và **phim**.
+!nn Răng 13: 27 mm. Răng cối lớn: 20–21 mm. // Hai ống: 14, một phần 41 và 44. Bốn ống: tìm ở 16 và 46.
+# Lỗ mở tủy
+!fig v:motuy | Hình lỗ mở tủy và vị trí lỗ ống tủy thường gặp. | 158
+Lỗ mở tủy tốt cho trâm đi **thẳng** vào ống và lấy được **toàn bộ** buồng tủy mà không mất mô thừa.
+## Bốn quy luật tìm lỗ ống tủy
+|Quy luật (Krasner và Rankow)|Dùng thế nào|
+|Ở mức **đường cổ răng**, buồng tủy nằm **giữa** thân răng|Nhìn viền cổ răng, không nhìn theo mão hay mặt nhai|
+|Sàn tủy **sẫm màu** hơn thành|Chỗ đổi màu là ranh giới sàn và thành|
+|Lỗ ống nằm **ở góc**, chỗ sàn gặp thành|Đi theo đường rãnh sẫm trên sàn|
+|Các lỗ ống **đối xứng** qua đường gần – xa giữa sàn, **trừ răng cối lớn trên**|Lỗ lệch một bên: tìm lỗ đối diện|
+!vd Dùng quy luật đối xứng: Mở tủy răng 41 thấy một lỗ lệch về phía ngoài. // Theo quy luật, còn một lỗ ở phía trong, cách đường giữa một khoảng tương tự. // Mở rộng về phía cingulum và thăm lại.
+!nn Mốc đáng tin nhất là đường cổ răng. // Lỗ ống ở góc, chỗ sàn sẫm gặp thành sáng. // Lỗ nằm lệch thì tìm lỗ đối xứng.
+!truyen Lỗ ống tủy nằm lệch một bên là lời nhắc còn một lỗ nữa ở phía đối diện.
+# Chân răng quyết định cách nhổ
+|Hình chân răng|Răng|Động tác chính|
+|**Tròn, thuôn, một chân**|11, 21; 34, 35|Lung lay rồi **xoay**|
+|**Dẹt gần – xa**|31, 32, 41, 42; 15|Lung lay **ngoài – trong**, ít xoay|
+|**Dài, cắm sâu**|13, 33|Lung lay ngoài – trong lâu hơn, xoay nhẹ; giữ bản ngoài|
+|**Hai chân mảnh**|14|Ngoài – trong nhẹ, **không xoay**, kéo ra ngoài và xuống|
+|**Ba chân dang**|16, 26|Ngoài – trong chậm; **chia chân** khi quá dang|
+|**Hai chân gần, xa**|36, 46|Ngoài – trong; có thể chia chân|
+**Vì sao phải lung lay chậm?** Lực chậm làm xương ổ giãn dần. Lực nhanh, mạnh làm gãy chân ở chỗ mảnh hoặc cong.
+## Dấu hiệu dự báo khó trên phim
+- Chân **cong gập**, cong ngược chiều nhau, hoặc quá dang.
+- Chóp **phình to** do quá sản xê măng.
+- **Không thấy khoảng dây chằng**: nghi dính khớp.
+- Thân sâu vỡ lớn, đã nội nha (răng giòn, dễ vỡ).
+- Sát **xoang hàm**, **ống răng dưới**, **lỗ cằm**.
+|Mức|Ví dụ|Nên làm|
+|Dễ|Một chân thẳng, còn thân răng|Nhổ thường|
+|Trung bình|Hai chân dang, thân vỡ|Chuẩn bị sẵn dụng cụ chia chân, tạo vạt|
+|Khó|Dính khớp, sát thần kinh, chân gập|CBCT, chuyển người có kinh nghiệm|
+!nn Tròn thì xoay, dẹt thì lắc, nhiều chân thì chia. // Phim: cong, dang, phình chóp, mất khoảng dây chằng. // Khó và sát cấu trúc quan trọng: chuyển.
+# Chân răng trong điều trị nha chu
+- **Thân chung ngắn**: chẽ lộ sớm. Nhưng khi đã lộ thì dễ làm sạch hơn thân chung dài.
+- **Chẽ gần** răng cối lớn trên thăm từ phía **khẩu cái**. Chẽ **xa** nằm giữa, thăm được từ hai phía.
+- **Chẽ răng cối lớn dưới** thăm từ giữa mặt **ngoài** và mặt **trong**.
+- Rãnh dọc trên chân răng 14, chân gần răng 46 giữ mảng bám, cần dụng cụ đầu nhỏ.
+!nn Chẽ gần răng cối lớn trên: thăm từ khẩu cái. // Thân chung ngắn: chẽ dễ lộ.
+?h Răng nào thường có hai ống tủy kể cả khi chỉ có một chân?
+A. Răng cối nhỏ 1 trên
+B. Răng cửa giữa trên
+C. Răng nanh trên
+D. Răng cối nhỏ 2 dưới
+=A Răng 14, 24 thường có hai ống ngoài và trong dù chân tách hay nhập. Răng cửa giữa trên và răng nanh trên thường một ống. Răng cối nhỏ 2 dưới phần lớn một ống.
+?h Khi tìm lỗ ống tủy, mốc giải phẫu nào đáng tin nhất để biết vị trí buồng tủy?
+A. Đường cổ răng ở quanh thân răng
+B. Hình dạng mặt nhai của mão cũ đang mang
+C. Đỉnh múi cao nhất của răng
+D. Vị trí lỗ sâu ban đầu trên mặt nhai
+=A Ở mức đường cổ răng, buồng tủy luôn nằm giữa thân răng, không phụ thuộc mão hay mức độ mòn. Mão có thể đặt lệch trục răng. Múi có thể mòn hoặc đã được phục hồi. Lỗ sâu nằm ở đâu không cho biết vị trí buồng tủy.
+?h Động tác nào phù hợp nhất khi nhổ răng 41 còn chắc?
+A. Lung lay ngoài – trong, hạn chế xoay
+B. Xoay mạnh quanh trục từ đầu
+C. Chia hai chân gần và xa trước khi nhổ
+D. Đẩy răng về phía xa để tách khỏi xương
+=A Chân răng cửa dưới dẹt theo chiều gần – xa, xoay dễ làm gãy chân và gãy vách xương. Xoay chỉ phù hợp với chân tròn. Răng cửa dưới có một chân nên không có hai chân gần và xa để chia. Đẩy về phía xa ép vào răng 42.
+?v Mở tủy răng 46, bác sĩ thấy hai lỗ ống gần và một lỗ ống xa nằm lệch về phía trong. Theo quy luật đối xứng, nên tìm thêm lỗ ống ở đâu?
+A. Phía xa ngoài, đối xứng qua đường gần – xa giữa sàn tủy
+B. Phía gần, nằm giữa hai lỗ ống gần đã tìm thấy
+C. Ngay chính giữa sàn tủy, tại chỗ chẽ hai chân
+D. Phía xa, sâu hơn trong cùng lỗ ống xa trong đã tìm thấy
+=A Lỗ ống xa duy nhất phải nằm giữa. Nằm lệch trong nghĩa là còn một lỗ ở phía ngoài, cách đường giữa tương đương. Ống giữa hai ống gần có thể có nhưng hiếm. Khoan vào giữa sàn dễ làm thủng chẽ.
+?v Phim trước nhổ răng 26 cho thấy ba chân dang rộng, chân trong cong, sàn xoang nằm giữa các chân răng. Thân răng vỡ lớn. Kế hoạch nào phù hợp nhất?
+A. Chia ba chân và lấy từng chân, tránh lực hướng lên
+B. Dùng kìm kẹp chặt thân răng và xoay liên tục
+C. Nạy từ mặt gần, đẩy cả khối răng ra phía xa
+D. Nhổ phần thân răng rồi để cả ba chân lại vì sát xoang
+=A Chân dang quanh một xoang hàm thấp, thân lại yếu, nên nhổ nguyên khối dễ gãy chân, vỡ xương ổ hoặc thông xoang. Chia chân giúp mỗi phần đi ra theo đường riêng. Xoay không phù hợp với răng ba chân. Đẩy ra xa dễ vỡ lồi củ. Để lại chân nhiễm trùng là sai, chỉ có thể cân nhắc với mảnh chóp nhỏ không nhiễm trùng.
+?c Răng 37 của nam 27 tuổi đã nội nha ba tháng trước ở nơi khác. Nay còn đau, có tổn thương vùng chẽ và quanh chóp. Phim thấy hai chân dính thành một khối, hai ống trám ở gần và xa, giữa hai ống có vùng mờ dọc chân răng. Giải thích và hướng xử trí nào hợp lý nhất?
+A. Ống tủy chữ C còn phần nối chưa sạch; nội nha lại với phóng đại, bơm rửa kích hoạt và trám dòng chảy
+B. Nứt dọc chân răng chắc chắn; nhổ răng 37 rồi đặt implant sớm để giữ xương
+C. Răng có buồng tủy lớn bẩm sinh; không cần điều trị thêm vì đã trám đủ hai ống
+D. Sót ống MB2; mở rộng lỗ mở về phía gần ngoài, dùng siêu âm tìm lỗ ống trên đường nối với ống trong
+=A Hai chân dính ở răng 7 dưới người châu Á và vùng mờ giữa hai ống gợi ý ống chữ C với dải nối chưa được làm sạch. Nên điều trị lại nếu răng còn phục hồi được, CBCT giúp thấy hình ống. Nứt dọc phải nghĩ tới, nhưng cần túi hẹp sâu hoặc thấy đường nứt mới khẳng định. Trám đủ hai ống chưa đủ khi còn dải nối. MB2 là ống của răng cối lớn trên.

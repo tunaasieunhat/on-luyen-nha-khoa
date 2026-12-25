@@ -1,0 +1,49 @@
+^ Dùng quy luật hình thể để định danh một chiếc răng rời theo ba bước; giải thích được vì sao mỗi dấu hiệu có giá trị.
+> Kỹ năng thứ hai trong VĐTY là **nhận diện răng vĩnh viễn thật đã nhổ**. Người làm được không nhớ từng hình. Họ hỏi ba câu theo thứ tự và loại trừ dần.
+@lay gpr 3 1-6
+!truyen Nhận răng phải đi đủ ba bước. Chỉ dựa vào một dấu hiệu thì dễ sai, vì răng nào cũng có ngoại lệ.
+# Những dấu hiệu hay làm người thi nhầm
+|Tình huống|Vì sao dễ nhầm|Dựa vào đâu|
+|Răng mòn nhiều|Mất đỉnh múi, mất góc cắn|Chân răng, đường cổ răng, chỗ lõm|
+|Chóp cong về phía gần|Một số răng có chóp cong ngược quy luật|Cộng thêm hai dấu hiệu khác|
+|Răng 34 có mặt gần nhỏ hơn|Ngoại lệ của quy luật mặt gần lớn hơn|Rãnh gần trong, gờ ngang|
+|Răng 8|Hình dạng thay đổi nhiều|Chân ngắn, dính; mặt nhai nhiều rãnh phụ|
+|Răng cửa dưới 31 và 41|Quá đối xứng|Rất khó phân biệt bên. Đường cổ mặt gần cong hơn|
+!tip Khi thi nhận răng rời, nói ra **ba dấu hiệu** ủng hộ kết luận. Nói được lý do thì dù có sai bên, bạn vẫn có điểm phần phân tích.
+!nn Ít nhất ba dấu hiệu cho một kết luận. // Răng mòn: nhìn chân và đường cổ răng. // Chóp cong xa là quy luật, không phải luôn luôn.
+?h Khi nhìn từ phía ngoài, thân răng rộng ở phía nhai và hẹp ở cổ. Hình thể này có tác dụng gì?
+A. Tạo khoảng cho nhú nướu ở dưới tiếp điểm
+B. Giúp lực nhai đi ra khỏi trục chân răng
+C. Làm mặt nhai hẹp lại để giảm tải cho chân răng
+D. Giúp múi chịu cắm sâu hơn vào răng đối diện
+=A Hai răng kề chạm nhau ở phía nhai và tách dần về phía cổ, để lại khoảng tam giác chứa nhú nướu. Đưa lực ra ngoài trục là điều bất lợi. Làm hẹp mặt nhai là kết quả của quy luật nhìn từ phía bên. Vị trí cắm múi không phụ thuộc quy luật này.
+?h Dấu hiệu nào giúp nhận ra mặt gần của phần lớn răng?
+A. Phẳng, rộng hơn và đường cổ răng cong nhiều hơn
+B. Cong, hẹp hơn và đường cổ răng gần như thẳng
+C. Có cingulum lệch về phía đó và có hố lưỡi
+D. Có tiếp điểm nằm gần cổ răng hơn so với mặt còn lại
+=A Mặt gần thường lớn, phẳng và có đường cổ răng cong hơn mặt xa khoảng 1 mm. Mặt xa cong và nhỏ hơn. Cingulum nằm ở mặt trong. Tiếp điểm gần nằm về phía nhai hơn, còn tiếp điểm xa mới gần cổ răng hơn.
+?h Vì sao người trẻ dễ bị lộ tủy khi mài răng hơn người lớn tuổi?
+A. Buồng tủy rộng và sừng tủy cao, ngà chưa bồi thêm nhiều
+B. Men răng người trẻ mỏng hơn nên mũi khoan đi nhanh hơn
+C. Ống tủy người trẻ có nhiều nhánh phụ hơn ở vùng phần ba chóp
+D. Ngà người trẻ chưa khoáng hóa nên dễ vỡ khi mài
+=A Ngà thứ phát được bồi suốt đời từ phía tủy, làm hốc tủy hẹp dần. Người trẻ chưa bồi nhiều nên sừng tủy còn cao. Bề dày men không khác đáng kể theo tuổi, trừ khi mòn. Nhánh phụ ở chóp không liên quan tới lộ tủy khi mài thân răng. Ngà người trẻ vẫn khoáng hóa.
+?v Một răng rời có thân hai múi. Mặt nhai bầu dục theo chiều ngoài – trong, hai múi cao gần bằng nhau, rãnh giữa ngắn có nhiều rãnh phụ, một chân, mặt gần không lõm. Mặt nào lớn và phẳng hơn nằm bên phải khi nhìn từ phía ngoài, mặt nhai hướng xuống. Đây là răng nào?
+A. Răng 15
+B. Răng 25
+C. Răng 14
+D. Răng 45
+=A Bầu dục và hai múi cân nhau: răng cối nhỏ trên. Rãnh giữa ngắn, một chân, không lõm gần: răng 5. Khi nhìn từ phía ngoài với mặt nhai hướng xuống, mặt gần nằm bên phải người nhìn nghĩa là răng ở bên phải người bệnh: 15. Răng 25 thì mặt gần nằm bên trái. Răng 14 có lõm gần và thường hai chân. Răng 45 gần tròn, múi ngoài lớn hơn hẳn.
+?v Labo gửi về mão răng 46 có hai mặt bên thẳng đứng, cổ rộng bằng mặt nhai. Nếu gắn mão này, hậu quả nào dễ xảy ra nhất?
+A. Nhú nướu bị ép, viêm và chảy máu quanh mão
+B. Múi chịu bị mất tiếp xúc nên răng đối diện trồi
+C. Mão bị xoay vì không có điểm chạm ở mặt nhai
+D. Chân răng bị tiêu do lực nhai đi đúng dọc trục
+=A Thân răng tự nhiên thắt ở cổ để chừa khoảng kẽ. Mão thẳng đứng xóa khoảng này, ép nhú nướu và làm khó vệ sinh. Tiếp xúc mặt nhai không phụ thuộc vào mặt bên. Lực dọc trục là điều mong muốn và không gây tiêu chân răng.
+?c Trong hộp răng rời có một răng một múi, mòn gần hết rìa cắn. Thân dày theo chiều ngoài – trong, chân dài 16 mm, dẹt gần – xa, có rãnh dọc hai bên. Đường viền gần của thân gần như thẳng hàng với chân. Mặt trong phẳng. Kết luận nào hợp lý nhất?
+A. Răng nanh dưới; đường viền gần thẳng, mặt trong phẳng và chân dẹt có rãnh ủng hộ
+B. Răng nanh trên; chân dài và thân dày ngoài – trong là đủ để kết luận
+C. Răng cửa giữa dưới; chân dẹt có rãnh hai bên và mặt trong phẳng là đặc điểm của răng này
+D. Không thể định danh, vì rìa cắn đã mòn nên mất hết dấu hiệu nhận biết
+=A Khi rìa cắn mòn thì dựa vào chân và đường viền thân. Chân dài, thân dày theo chiều ngoài – trong loại răng cửa dưới, vốn nhỏ và chân ngắn hơn. Răng nanh trên có gờ lưỡi và cingulum rõ, đường viền gần cong lồi. Ở đây mặt trong phẳng và đường viền gần thẳng liền với chân là dấu hiệu của răng nanh dưới.

@@ -1,0 +1,110 @@
+^ Ghép hình thể răng với tình huống lâm sàng để định danh, chẩn đoán và chọn bước tiếp theo.
+> Đọc lại bài này vào tuần cuối. Phần đầu là các bảng tra nhanh. Phần sau là mười câu ghép nhiều bài.
+# Bảng định danh nhanh
+|Răng|Ba dấu hiệu chắc nhất|
+|**11**|Thân to rộng; góc gần vuông, góc xa tròn; chân tròn|
+|**12**|Nhỏ, tròn; hõm lưỡi sâu; chóp cong xa|
+|**13**|Ngũ giác; gờ lưỡi và cingulum rõ; chân dài nhất|
+|**14**|Lõm gần; đỉnh múi ngoài lệch xa; hai chân|
+|**15**|Hai múi bằng nhau; rãnh giữa ngắn; một chân|
+|**16**|Hình thoi; gờ chéo; ba chân dang|
+|**17**|Múi xa trong nhỏ hoặc mất; ba chân chụm|
+|**41**|Nhỏ nhất; đối xứng; chân dẹt|
+|**42**|Rìa cắn xoắn; góc xa tròn; to hơn 41|
+|**43**|Đường viền gần thẳng; mặt trong phẳng; gờ múi gần ngắn|
+|**44**|Múi trong rất nhỏ; gờ ngang; rãnh gần trong|
+|**45**|Ba múi; rãnh chữ Y; mặt nhai vuông tròn|
+|**46**|Năm múi; hai rãnh ngoài; hai chân dang|
+|**47**|Bốn múi; rãnh dấu cộng; một rãnh ngoài|
+|**55, 65**|Răng 16 thu nhỏ|
+|**75, 85**|Răng 46 thu nhỏ, ba múi ngoài gần bằng nhau|
+# Dữ kiện trong đề và điều cần nghĩ tới
+|Đề cho|Nghĩ tới|Bài|
+|Trám mặt gần răng 14, 24 bị dư ở cổ|Lõm gần|7|
+|Túi sâu hẹp mặt trong răng 12, 22|Rãnh khẩu cái – nướu|4, 5|
+|Đau sau nội nha răng 16, tổn thương chân gần ngoài|Sót MB2|8, 12|
+|Ống trám răng 41 lệch ngoài|Sót ống trong|5, 12|
+|Răng 37, hai chân dính, rãnh cong ở sàn tủy|Ống chữ C|9, 12|
+|Lỗ ống xa răng 46 lệch một bên|Ống xa thứ hai, chân xa trong|9, 12|
+|Răng cối nhỏ không sâu mà tủy chết|Núm phụ mặt nhai gãy|11|
+|Răng cửa bên trên có khối cản quang trong buồng tủy|Răng trong răng|5, 11|
+|Răng 21 mọc trễ hơn răng 11 một năm|Răng dư, chân gập|11|
+|Một răng cối nhỏ men lõm, có tiền sử áp xe răng sữa|Răng Turner|11|
+|Trẻ 6 tuổi, "răng sữa trong cùng bị sâu"|Răng 6 vĩnh viễn|10|
+|Phim răng khôn dưới: chân tối, viền ống mất đoạn|Sát ống răng dưới, CBCT|9|
+|Sờ không thấy răng nanh lúc 10 tuổi|Răng 13, 23 ngầm|6|
+|Nướu viêm quanh mão dù vệ sinh tốt|Mão quá lồi, bờ dư, lấp khoang kẽ|4, 14|
+# Các con số cần nhớ
+|Con số|Ý nghĩa|
+|**20** và **32**|Số răng sữa và răng vĩnh viễn|
+|**6 – 12 – 18** tuổi|Mọc răng 6, răng 7, răng 8|
+|**2–3 năm**|Từ lúc răng vĩnh viễn mọc tới khi đóng chóp|
+|**27 mm**|Chiều dài trung bình răng nanh|
+|**3,5 mm**|Độ cong đường cổ răng mặt gần răng cửa giữa trên|
+|**0,5 mm**|Độ lồi bình thường ở phần ba cổ|
+|**50–60%**|Bề rộng bản nhai so với chiều ngoài – trong|
+|**75–80%**|Tỉ lệ rộng trên cao răng cửa giữa|
+|**5 mm**|Từ tiếp điểm tới mào xương để nhú nướu lấp đầy|
+|**20–30%**|Răng 6 dưới có chân xa trong ở người châu Á|
+!truyen Khi đề cho nhiều dữ kiện, tìm dấu hiệu hình thể trước. Dấu hiệu đó thường dẫn thẳng tới đáp án.
+!nn Định danh trước, chẩn đoán sau, can thiệp cuối. // Ca nội nha thất bại: nghĩ tới ống bị sót. // Trẻ em: luôn hỏi mầm răng vĩnh viễn ở đâu.
+?h Răng nào sau đây có gờ chéo ở mặt nhai?
+A. Răng 26 và răng 65
+B. Răng 36 và răng 75
+C. Răng 24 và răng 34
+D. Răng 47 và răng 74
+=A Gờ chéo là đặc điểm của răng cối lớn trên và răng cối sữa 2 trên, vốn là bản thu nhỏ của răng 6 cùng hàm. Răng 34 và răng 74 có gờ ngang, khác với gờ chéo. Răng cối lớn dưới không có gờ chéo.
+?h Răng nào trong bộ răng vĩnh viễn thường mọc đầu tiên?
+A. Răng cối lớn 1 dưới
+B. Răng cửa bên trên
+C. Răng nanh dưới
+D. Răng cối nhỏ 1 trên
+=A Răng 36, 46 và răng cửa giữa dưới mọc khoảng 6 tuổi. Răng cửa bên trên mọc 8–9 tuổi, răng nanh dưới 9–10 tuổi, răng cối nhỏ 1 trên 10–11 tuổi. Mọc sớm nhất nên răng 6 cũng sâu sớm nhất.
+?h Dấu hiệu nào phân biệt răng 85 với răng 46?
+A. Ba múi ngoài gần bằng nhau, cổ răng thắt
+B. Mặt nhai có năm múi và rãnh hình chữ Y
+C. Hai chân gần và xa dẹt theo chiều gần – xa
+D. Mặt ngoài có hai rãnh ngoài
+=A Răng 85 trông như răng 46 thu nhỏ nên cũng có năm múi, rãnh chữ Y, hai chân và hai rãnh ngoài. Khác biệt là ba múi ngoài của răng 85 gần bằng nhau, còn răng 46 có múi xa nhỏ hẳn. Cổ thắt và màu trắng đục cũng ủng hộ răng sữa.
+?h Điều nào đúng về tiếp điểm ở mặt xa so với mặt gần của cùng một răng?
+A. Nằm gần cổ răng hơn
+B. Nằm gần rìa cắn hơn
+C. Luôn ngang mức với mặt gần
+D. Chỉ có ở răng trước
+=A Đi từ mặt gần sang mặt xa, tiếp điểm dời dần về phía cổ răng. Ngoại lệ là răng cửa giữa dưới, hai tiếp điểm gần như ngang nhau. Mọi răng đứng cạnh răng khác đều có tiếp điểm.
+?h Núm Carabelli nằm ở đâu?
+A. Mặt trong múi gần trong răng cối lớn 1 trên
+B. Mặt ngoài múi gần ngoài răng cối lớn 1 dưới
+C. Mặt xa múi xa răng cối lớn 1 dưới
+D. Mặt trong răng cửa bên trên
+=A Núm Carabelli là chi tiết của răng 16, 26 và có thể có ở răng 55, 65. Rãnh quanh núm dễ sâu. Chi tiết ở mặt ngoài múi gần ngoài răng cối lớn dưới là protostylid. Mặt trong răng cửa bên trên có thể có củ mặt trong.
+?v Nữ 33 tuổi đau răng 24 đã nội nha sáu tháng. Phim cho thấy chỉ một ống trám, nằm lệch về phía ngoài khi chụp lệch góc. Mặt nhai có lỗ mở nhỏ hình tròn ở giữa. Bước tiếp theo hợp lý nhất?
+A. Mở rộng lỗ theo chiều ngoài – trong để tìm ống trong
+B. Mở rộng lỗ theo chiều gần – xa để tìm ống xa ngoài
+C. Cắt chóp chân ngoài vì ống đã được trám đủ dài
+D. Nhổ răng 24 vì răng cối nhỏ trên không nội nha lại được
+=A Răng 24 thường có hai ống ngoài và trong. Lỗ mở tròn nhỏ không bộc lộ được ống trong. Mở theo chiều gần – xa làm yếu răng và tiến gần chỗ lõm gần, dễ thủng. Cắt chóp không xử lý ống còn sót. Răng còn điều trị lại được thì chưa nhổ.
+?v Bé gái 9 tuổi có hai răng cửa giữa trên hở 4 mm, thắng môi bình thường. Phim thấy một răng nhỏ hình nón nằm giữa chân hai răng này, thân hướng xuống. Hướng xử trí nào phù hợp?
+A. Chuyển đánh giá nhổ răng dư, sau đó theo dõi khoảng và chỉnh hình
+B. Chờ răng nanh mọc, vì đây là giai đoạn "vịt con xấu xí"
+C. Cắt thắng môi rồi đắp composite đóng khe trong cùng buổi
+D. Kéo hai răng cửa lại gần nhau bằng thun, răng dư ở giữa sẽ tự tiêu dần
+=A Răng dư kẽ giữa cản hai răng cửa khép lại. Phải loại nguyên nhân trước. Giai đoạn "vịt con xấu xí" thường hở nhẹ và không có răng dư. Cắt thắng và đắp không giải quyết nguyên nhân. Kéo răng ép vào răng dư gây tiêu chân, và thun tuột lên cổ răng có thể phá hủy nha chu.
+?v Mão răng 26 mới gắn, người bệnh than "cứ cắn vào má". Các múi ngoài của mão thẳng hàng với múi ngoài răng 36, không phủ ra ngoài. Lỗi nằm ở đâu?
+A. Thiếu độ phủ ngoài nên múi ngoài không giữ được má
+B. Múi trong quá cao nên lưỡi bị đẩy ra phía má
+C. Tiếp điểm quá chặt nên răng 26 bị xoay dần ra ngoài
+D. Khoang kẽ quá rộng nên má lọt vào giữa hai răng
+=A Bình thường múi ngoài răng trên phủ ra ngoài răng dưới và giữ má tránh khỏi vùng cắn. Khi hai múi ngoài đứng ngang nhau, má dễ bị kẹp vào. Các lựa chọn khác không giải thích được cắn má lặp lại ở vùng mão mới.
+?c Trẻ 12 tuổi, răng 35 đau, sưng nướu. Răng không sâu, chưa trám. Giữa mặt nhai có một chấm nâu nhỏ. Răng 45 có một núm nhọn giữa mặt nhai đang chạm răng đối diện. Phim răng 35 chóp mở, thấu quang quanh chóp. Kế hoạch nào đúng nhất?
+A. Điều trị tủy răng 35 theo hướng chóp chưa đóng; gia cố và chỉnh dần núm răng 45
+B. Nhổ răng 35 và 45 để chỉnh hình kéo răng 36, 46 ra trước thay thế
+C. Trám chấm nâu răng 35 rồi theo dõi; mài phẳng hẳn núm răng 45 trong một buổi
+D. Cho kháng sinh và chờ răng 35 đóng chóp; răng 45 không có triệu chứng nên để yên
+=A Núm phụ răng 35 đã gãy làm tủy hoại tử. Chóp mở cần kỹ thuật tạo chóp hoặc tái sinh tủy. Núm răng 45 còn nguyên và đang chịu lực nên phải phòng gãy bằng composite quanh núm, mài ít một. Mài phẳng ngay có thể lộ tủy. Trám bề mặt hay kháng sinh không xử lý được tủy hoại tử. Răng bảo tồn được thì không nhổ sớm.
+?c Nam 45 tuổi được chuyển tới với yêu cầu "nhổ răng 46 vì tổn thương chẽ". Bên phải dưới còn các răng: 45, một răng cối lớn nghiêng gần, và 48. Răng cối lớn này có bốn múi, rãnh dấu cộng, túi 7 mm ở vùng chẽ, lung lay nhẹ. Tủy còn sống. Phim: hai chân gần nhau, mất xương vùng chẽ một phần. Bước hợp lý nhất?
+A. Xác định đây là răng 47; liên hệ nơi chuyển, đánh giá nha chu và tiên lượng trước khi quyết định nhổ
+B. Nhổ theo phiếu vì răng đứng ở vị trí thứ sáu là răng 46, và tổn thương vùng chẽ thì không điều trị được
+C. Nhổ răng 48 vì răng 46 không còn, và phiếu có lẽ đã ghi nhầm số răng khôn
+D. Nội nha răng này trước, vì mọi tổn thương vùng chẽ đều bắt nguồn từ tủy hoại tử
+=A Bốn múi và rãnh dấu cộng cho biết đây là răng 47 đã nghiêng vào chỗ răng 46. Phải làm rõ với nơi chuyển trước khi làm thủ thuật không hoàn lại. Mất xương chẽ một phần và lung lay nhẹ vẫn có thể điều trị nha chu. Tủy còn sống nên tổn thương chẽ nhiều khả năng do nha chu. Tự đổi sang nhổ răng 48 là quyết định không có căn cứ.

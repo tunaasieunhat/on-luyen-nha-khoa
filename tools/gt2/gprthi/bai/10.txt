@@ -1,0 +1,58 @@
+^ Phân biệt răng sữa với răng vĩnh viễn; đọc đúng tuổi mọc và thay răng; xử trí răng sữa lưu giữ, mất sớm; nhổ và điều trị răng sữa mà không hại mầm răng vĩnh viễn.
+> Trẻ 6–12 tuổi có hai bộ răng cùng lúc trong miệng. Hầu hết câu hỏi về trẻ em trong đề đều cần bạn biết: răng này là sữa hay vĩnh viễn, và răng thay nó đang ở đâu.
+@lay gpr 12 1-5
+@lay gpr 13 3-5
+!truyen Răng 6 vĩnh viễn mọc phía sau răng cối sữa thứ hai mà không thay răng nào. Phụ huynh hay tưởng là răng sữa nên để sâu.
+# Đoán tuổi bằng răng
+|Tuổi|Dấu hiệu trong miệng|
+|**6**|Răng 6 bắt đầu mọc, răng cửa giữa dưới thay|
+|**8**|Đủ tám răng cửa vĩnh viễn, hoặc sắp đủ|
+|**10**|Răng nanh dưới, răng cối nhỏ 1 đang mọc|
+|**12**|Răng 7 mọc, hết răng sữa hoặc còn rất ít|
+**Dễ nhớ:** răng 6 mọc lúc 6 tuổi, răng 7 lúc 12 tuổi, răng 8 khoảng 18 tuổi. Chân răng đóng chóp **2–3 năm sau khi mọc**.
+# Răng sữa mất sớm hoặc rụng trễ
+|Tình huống|Việc cần làm|
+|Răng cửa sữa mất sớm|Thường **không mất khoảng**. Lo thẩm mỹ, phát âm|
+|**Răng cối sữa 2** mất sớm|Răng 6 di gần rất nhanh. **Giữ khoảng**|
+|Răng cối sữa 1 mất sớm|Đánh giá giữ khoảng, nhất là khi răng 6 đang mọc|
+|Răng thay thế đã có trên 2/3 chân, sắp xuyên nướu|Thường không cần giữ khoảng|
+|Răng vĩnh viễn mọc phía trong răng cửa sữa dưới|Hay gặp. Răng sữa lung lay thì theo dõi hoặc nhổ, lưỡi sẽ đẩy răng ra|
+|Răng sữa quá hạn, không lung lay|**Chụp phim** tìm mầm răng thay thế|
+|Răng sữa **lún thấp** dần so với răng bên|Nghi **dính khớp**, theo dõi hoặc chuyển|
+!nn 6 tuổi: răng 6. 12 tuổi: răng 7. // Mất sớm răng cối sữa 2: giữ khoảng. // Răng sữa quá hạn: chụp phim trước khi nhổ.
+?h Vì sao sâu răng ở răng cối sữa mau tới tủy hơn răng vĩnh viễn?
+A. Men và ngà mỏng hơn, sừng tủy cao hơn
+B. Răng sữa có nhiều ống tủy hơn răng vĩnh viễn
+C. Răng sữa không có ngà thứ phát và xê măng
+D. Tủy răng sữa nằm sát mặt nhai vì chân răng ngắn
+=A Lớp men khoảng 1 mm, ngà mỏng, sừng tủy cao, nhất là sừng gần ngoài. Số ống tủy không ảnh hưởng tới tốc độ sâu vào tủy. Răng sữa vẫn có xê măng. Chiều dài chân răng không quyết định khoảng cách từ mặt nhai tới tủy.
+?h Trên phim, nhiễm trùng từ tủy răng cối sữa thường thấy ở đâu trước?
+A. Vùng chẽ giữa các chân răng
+B. Chóp chân răng gần
+C. Mào xương giữa hai răng
+D. Phía dưới mầm răng vĩnh viễn
+=A Sàn tủy răng cối sữa mỏng và nhiều ống phụ, nên nhiễm trùng ra vùng chẽ trước. Đọc phim mà chỉ nhìn chóp sẽ bỏ sót. Mào xương giữa hai răng liên quan bệnh nha chu. Tổn thương lan xuống quanh mầm răng là giai đoạn muộn.
+?h Răng nào sau đây mọc mà không thay răng sữa nào?
+A. Răng 36
+B. Răng 35
+C. Răng 33
+D. Răng 41
+=A Các răng cối lớn vĩnh viễn mọc phía sau răng cối sữa. Răng 35 thay răng 75, răng 33 thay răng 73, răng 41 thay răng 81. Vì không có răng rụng trước nên phụ huynh hay tưởng răng 36 là răng sữa.
+?v Mẹ đưa bé 6 tuổi rưỡi tới, nói "răng sữa trong cùng bị sâu, bác sĩ nhổ giùm". Răng nằm sau răng 85, năm múi, múi xa nhỏ, mặt nhai còn sắc, có lỗ sâu ở rãnh, tủy sống. Xử trí nào đúng?
+A. Giải thích đây là răng 46 vĩnh viễn; trám bảo tồn và phòng ngừa
+B. Nhổ theo yêu cầu, vì răng mới mọc sẽ có răng khác thay
+C. Theo dõi, vì sâu ở răng mới mọc thường tự ngưng khi răng cứng hơn
+D. Đặt mão thép không gỉ như với răng cối sữa sâu lớn
+=A Vị trí sau răng 85, múi xa nhỏ và mặt nhai chưa mòn cho biết đây là răng 46. Răng này không có răng thay. Tủy còn sống nên trám bảo tồn, chú ý răng chưa đóng chóp. Răng mới mọc khoáng hóa bề mặt chưa hoàn chỉnh nên sâu tiến triển nhanh. Mão thép có thể dùng khi răng vỡ lớn, không phù hợp với lỗ sâu rãnh.
+?v Nữ 22 tuổi còn răng 75, không lung lay, thấp hơn mặt nhai hai răng bên khoảng 1 mm, không đau. Phim không có mầm răng 35, chân răng 75 còn gần đủ, không tiêu viêm. Hướng xử trí nào phù hợp nhất?
+A. Giữ răng 75, theo dõi, có thể phục hồi mặt nhai và bàn kế hoạch lâu dài
+B. Nhổ ngay răng 75 vì răng sữa không nên còn lại trong miệng ở tuổi trưởng thành
+C. Nhổ răng 75 và chờ vài tháng xem răng 35 có mọc lên hay không
+D. Nội nha răng 75 để phòng tiêu chân rồi bọc mão sứ
+=A Không có răng 35 thì răng 75 còn chân tốt có thể dùng thêm nhiều năm và giữ xương ổ. Nhổ sớm làm tiêu xương và phải thay thế ngay. Chờ răng 35 là vô ích vì không có mầm. Nội nha răng tủy sống khỏe là không có chỉ định.
+?c Bé 5 tuổi, răng 84 sâu vỡ lớn, sưng nướu, phim thấu quang vùng chẽ lan gần mầm răng 44, chân răng tiêu một nửa. Bác sĩ quyết định nhổ. Răng 46 chưa mọc. Điều nào cần làm đúng khi nhổ và sau nhổ?
+A. Không nạo sâu vào vùng chẽ; sau nhổ đánh giá giữ khoảng vì răng 44 còn nhiều năm mới mọc
+B. Nạo sạch huyệt răng tới khi hết mô hạt ở vùng chẽ; không cần giữ khoảng ở răng cối sữa 1
+C. Đẩy nạy vào giữa hai chân để lấy răng nguyên khối; giữ khoảng khi trẻ được 10 tuổi
+D. Nhổ thêm răng 74 cho cân đối; hẹn lại khi răng 46 mọc xong để tính tiếp
+=A Mầm răng 44 nằm giữa các chân răng 84. Nạo sâu hoặc thọc nạy vào vùng chẽ có thể làm hỏng mầm. Răng 44 mọc khoảng 10–12 tuổi, và khi răng 46 mọc sẽ đẩy răng 85 ra trước, nên cần tính giữ khoảng ngay. Nhổ răng đối bên lành là không có chỉ định.

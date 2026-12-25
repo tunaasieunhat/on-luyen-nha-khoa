@@ -27,13 +27,17 @@ def than(ten, sw, mau, kw):
         return P('M-112,34 C-122,-30 -66,-60 0,-60 C66,-60 122,-30 112,34 C104,52 76,50 70,30 C64,2 36,-10 0,-10 C-36,-10 -64,2 -70,30 C-76,50 -104,52 -112,34 Z', mau or '#BFE3EE', INK, sw) + P('M-92,-8 C-78,-34 -44,-46 -14,-48', K0, '#F2FBFE', 8), -32, .44, (-116, -62, 116, 46), 100, 0
     if ten == 'gcan':   # tờ giấy cắn
         return P('M-70,-40 C-40,-52 40,-30 70,-42 L70,40 C40,52 -40,30 -70,42 Z', mau or '#D9675A', INK, sw) + P('M-56,-26 C-30,-34 0,-26 24,-24', K0, '#F2A69E', 7), 0, .6, (-72, -50, 72, 50), 64, 8
+    if ten == 'cuato':   # răng cửa đắp quá to, vuông
+        return P('M-66,-78 C-40,-88 40,-88 66,-78 C74,-40 72,4 56,26 C46,60 24,104 8,108 C0,110 -6,110 -12,106 C-28,96 -48,58 -56,26 C-72,4 -74,-40 -66,-78 Z', mau or '#FFFDF4', INK, sw) + P('M-52,-62 q8,-8 26,-10', K0, '#DDE9F5', 8), -28, .66, (-70, -86, 70, 110), 66, -10
+    if ten == 'khuon':   # khuôn trám phẳng
+        return P('M-84,-44 H84 V44 H-84 Z', mau or '#C9D3DC', INK, sw) + P('M-70,-30 L-30,-30 M-70,-18 L-50,-18', K0, '#fff', 6), 2, .6, (-86, -46, 86, 48), 76, 8
     if ten == 'gkh':    # giá khớp
         m = mau or '#B9C6D3'; return P('M-78,-62 H70 Q84,-62 84,-48 V52', K0, INK, 26) + P('M-78,-62 H70 Q84,-62 84,-48 V52', K0, m, 16) + P('M-78,62 H84', K0, INK, 26) + P('M-78,62 H84', K0, m, 16) + P('M-70,-60 V60', K0, INK, 17) + P('M-70,-60 V60', K0, '#E9EEF3', 8) + C(84, -44, 15, '#F0C75E', INK, sw) + R(-48, -44, 104, 86, 16, '#FFF4DE', INK, sw), 0, .6, (-92, -76, 98, 76), 86, 14
     if ten == 'mui':    # một múi răng
         return P('M-66,52 C-66,2 -26,-62 0,-66 C26,-62 66,2 66,52 C40,66 -40,66 -66,52 Z', mau or '#FFFDF4', INK, sw) + P('M-40,14 q8,-28 24,-44', K0, '#DDE9F5', 7), 14, .58, (-66, -66, 66, 60), 54, 24
     if ten == 'ongtuyr':   # ống tủy
         return P('M-34,-66 C-14,-76 14,-76 34,-66 C40,-20 26,40 8,92 Q0,104 -8,92 C-26,40 -40,-20 -34,-66 Z', mau or '#EE8E8E', INK, sw) + P('M-20,-54 q-2,24 4,44', K0, '#FBC9C9', 6), -28, .44, (-38, -74, 38, 98), 30, -18
-MOI = ('lcau', 'dia', 'co', 'nanh', 'cnho', 'haichan', 'mang', 'gcan', 'gkh', 'mui', 'ongtuyr')
+MOI = ('lcau', 'dia', 'co', 'nanh', 'cnho', 'haichan', 'mang', 'gcan', 'gkh', 'mui', 'ongtuyr', 'cuato', 'khuon')
 def li(ten, x, y, s=1.0, mat='thuong', mieng='cuoi', tay=None, lat=False, ngh=0, mau=None, chan=False, them=(), nhan=None, may=None, **kw):
     if ten not in MOI: return _li(ten, x, y, s, mat, mieng, tay, lat, ngh, mau, chan, them, nhan, may, **kw)
     ve2.DEM[0] += 1; net.dat(ve2.DEM[0] * .37); ngh = ngh or round(4 * math.sin(ve2.DEM[0] * 1.9), 1); sw = 5.0 / max(s, .5)

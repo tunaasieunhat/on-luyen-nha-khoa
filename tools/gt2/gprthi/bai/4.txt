@@ -1,0 +1,47 @@
+^ Giải thích vai trò của độ lồi, tiếp điểm, khoang kẽ và gờ bên trong bảo vệ nha chu; nhận ra lỗi hình thể của phục hồi gây viêm nướu hoặc nhồi nhét thức ăn.
+> NQ 24 yêu cầu tái tạo **tiếp xúc, độ lồi, đường viền nướu** để tránh nhồi nhét thức ăn. Muốn sửa được, bạn phải biết hình thể nào bảo vệ nướu và hình thể nào gây hại.
+@lay gpr 6 2-6
+!truyen Dắt thức ăn sau khi trám phải tìm đúng lỗi: tiếp điểm hở, gờ bên lệch hay múi đối diện chêm vào. Mỗi lỗi có cách sửa riêng.
+# Tìm nguyên nhân nhồi nhét thức ăn
+|Dấu hiệu|Nguyên nhân|Cách sửa|
+|Chỉ nha khoa đi qua quá dễ|**Tiếp điểm hở**|Trám hoặc làm lại mão có tiếp điểm đúng|
+|Chỉ chặt nhưng thức ăn vẫn giắt|**Hai gờ bên lệch bậc**|Chỉnh cho hai gờ ngang nhau|
+|Răng đối diện có múi nhọn chỉ vào kẽ|**Múi chui**|Làm tù múi đối diện|
+|Kẽ rộng ở phía lưỡi, nướu tụt|**Mất nhú nướu**|Bàn chải kẽ, điều trị nha chu; không cố đóng kín kẽ|
+!nn Dắt thức ăn: kiểm tiếp điểm, gờ bên, múi đối diện. // Tiếp điểm hở: phải làm lại. Gờ lệch: chỉnh gờ. // Kẽ rộng do tụt nướu: vệ sinh bằng bàn chải kẽ.
+?h Độ lồi ở phần ba cổ mặt ngoài răng có vai trò gì?
+A. Hướng thức ăn trượt qua khe nướu xuống nướu dính
+B. Giúp mảng bám nằm yên một chỗ để nước bọt dễ rửa trôi
+C. Tăng diện tích men để giảm ê buốt cổ răng
+D. Tạo chỗ tựa cho môi và má khi nói
+=A Độ lồi vừa phải, khoảng 0,5 mm, che khe nướu khỏi va đập của thức ăn. Quá lồi thì mảng bám đọng lại bên dưới và gây viêm. Đó là tác hại, không phải vai trò. Hai mô tả còn lại không phải chức năng của độ lồi.
+?h Nhìn từ phía nhai, tiếp điểm của các răng sau lệch về phía nào, và điều này giúp gì?
+A. Lệch ngoài; khoang phía trong rộng nên bàn chải kẽ dễ vào từ phía lưỡi
+B. Lệch trong; khoang phía ngoài rộng nên nhìn thấy nhú nướu rõ hơn
+C. Đúng giữa; hai khoang ngoài và trong rộng bằng nhau ở mọi răng của cung hàm
+D. Lệch ngoài; khoang phía ngoài rộng nên thức ăn thoát ra phía má
+=A Tiếp điểm răng sau nằm ở nửa ngoài nên khoang phía trong mở rộng hơn. Lệch ngoài mà khoang phía ngoài rộng là mâu thuẫn. Tiếp điểm nằm giữa theo chiều ngoài – trong là đặc điểm của răng trước.
+?h Vì sao lực dọc trục được nha chu chịu tốt hơn lực ngang?
+A. Lực dọc trục kéo căng gần như toàn bộ các sợi dây chằng nha chu
+B. Lực dọc trục ép xương ổ ở vùng mào xương nhiều hơn hẳn ở vùng chóp răng
+C. Lực ngang chia đều cho mọi sợi nên làm sợi giãn cùng lúc
+D. Lực ngang không tới được dây chằng vì men răng hấp thụ hết
+=A Các sợi bám chéo nên khi răng bị ấn theo trục, hầu hết sợi cùng căng và chia lực. Lực ngang chỉ tập trung ở vài vùng, nơi xương bị ép. Vì vậy phục hồi cần bản nhai hẹp và điểm chạm ở giữa.
+?v Sau khi trám xoang II mặt xa răng 45, người bệnh bị giắt thức ăn. Chỉ nha khoa qua kẽ 45–46 có tiếng "tách" chắc. Gờ bên xa răng 45 thấp hơn gờ bên gần răng 46 khoảng 1 mm. Xử trí nào phù hợp?
+A. Chỉnh lại để hai gờ bên ngang nhau
+B. Trám lại vì tiếp điểm đang bị hở
+C. Cắt nướu ở kẽ để thức ăn thoát ra dễ hơn
+D. Mài mặt nhai răng 46 cho tới khi hết tiếp xúc
+=A Tiếp điểm chắc nên không phải do hở. Hai gờ lệch bậc tạo bậc thềm, múi đối diện đẩy thức ăn xuống kẽ. Đắp thêm gờ răng 45 hoặc chỉnh hai gờ cho ngang nhau. Cắt nướu làm kẽ rộng thêm. Mài mất tiếp xúc răng 46 khiến răng đối diện trồi.
+?v Nam 24 tuổi, nướu khỏe toàn hàm nhưng răng 22 có túi sâu 8 mm hẹp ở mặt trong, thăm dò thấy một rãnh chạy từ hõm lưỡi xuống chân răng. Tủy còn sống. Yếu tố nào gây ra tổn thương này?
+A. Rãnh khẩu cái – nướu, là đường dẫn vi khuẩn xuống chân răng
+B. Nhô men ở vùng chẽ, làm dây chằng không bám được
+C. Lõm gần của thân và chân răng, là hình thể thường gặp ở răng này
+D. Mất hướng dẫn răng cửa gây lực quá mức ở mặt trong
+=A Rãnh khẩu cái – nướu hay gặp ở răng cửa bên trên, cho túi hẹp, sâu, đơn độc. Nhô men ở vùng chẽ là vấn đề của răng cối lớn dưới. Lõm gần là đặc điểm răng cối nhỏ 1 trên. Lực quá mức làm răng lung lay chứ không tạo túi hẹp đơn độc theo một rãnh.
+?c Nữ 42 tuổi có mão răng 16 làm ba tháng trước. Nướu mặt ngoài đỏ, chảy máu, nhú 15–16 sưng. Chỉ nha khoa rất khó qua và bị tưa. Mặt ngoài mão phồng ở phần ba cổ. Phim thấy bờ mão mặt gần dư ra ngoài. Người bệnh chải răng tốt. Hướng xử trí nào đúng nhất?
+A. Tháo mão, sửa cùi và làm lại với bờ khít, độ lồi và khoang kẽ đúng
+B. Cạo vôi, hướng dẫn chải răng kỹ hơn và hẹn khám lại sau sáu tháng
+C. Cắt nướu tạo hình quanh mão để nướu không còn chạm vào phần phồng
+D. Cho kháng sinh toàn thân một tuần, vì nướu sưng và chảy máu là nhiễm trùng
+=A Có đủ ba lỗi: bờ dư, cổ quá lồi, khoang kẽ bị lấp. Mảng bám đọng lại dù người bệnh vệ sinh tốt. Phải loại nguyên nhân tại chỗ. Cạo vôi và chải kỹ không làm sạch được dưới bờ dư. Cắt nướu để lộ một mão sai hình không giải quyết gì. Kháng sinh không có chỉ định cho viêm nướu tại chỗ do phục hình.

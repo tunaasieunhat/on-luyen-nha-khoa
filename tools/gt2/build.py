@@ -46,7 +46,7 @@ def lay(sach, n, r, con=''):
     for l in doc(sach, n):
         if l[:1] == '?' or l.startswith('=> '): break
         if l.startswith('# '): k += 1
-        if int(a) <= k <= int(b) and not l.startswith(('!truyen', '^ ', '> ')): o.append(re.sub(r'\bBài (\d+)', lambda m: f'Bài {doi[int(m.group(1))]}' if int(m.group(1)) in doi else m.group(0), l))
+        if int(a) <= k <= int(b) and not l.startswith(('!truyen', '^ ', '> ')): o.append(re.sub(r'\bBài (\d+)(–\d+)?', lambda m: f'Bài {doi[int(m[1])]}' + (f'–{doi.get(int(m[2][1:]), m[2][1:])}' if m[2] else '') if int(m[1]) in doi else m[0], l))
     if not o: raise SystemExit(f'@lay rỗng: {sach} {n} {r}')
     return [re.sub(r'^(#+) ', r'#\1 ', l) for l in o] if con else o
 def doc(sach, n):

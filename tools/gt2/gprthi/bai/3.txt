@@ -1,0 +1,49 @@
+^ Giải thích sự ổn định của răng trên cung bằng môi – má – lưỡi, trục răng, đường cong Spee và Wilson; xác định múi chịu, múi hướng dẫn và vị trí ăn khớp khi phục hồi.
+> Răng không đứng một mình. Răng kề, răng đối diện, má và lưỡi cùng giữ nó. Phục hồi sai vị trí hoặc sai hình thì cả hệ thống này bị ảnh hưởng.
+@lay gpr 4 3-5
+@lay gpr 5 2-4
+!truyen Múi chịu giữ chiều cao khớp cắn. Gãy múi chịu thì cần phục hồi sớm, vì răng đối diện mất chỗ tựa.
+# Khi thế cân bằng bị phá vỡ
+|Thay đổi|Điều xảy ra|Xử trí nên nghĩ tới|
+|Mất răng 46|Răng 47 nghiêng gần, răng 16 trồi, tiếp điểm hở|Phục hồi sớm hoặc giữ khoảng|
+|Mất răng đối diện|Răng còn lại trồi|Đánh giá mặt phẳng nhai trước khi làm phục hình|
+|Đẩy lưỡi|Răng cửa thưa, nhô ra trước, cắn hở|Tập chức năng lưỡi trước hoặc cùng lúc với đóng khe|
+|Răng giả đặt quá ra phía lưỡi|Lưỡi thiếu chỗ, hàm giả bật|Đặt răng trong vùng trung hòa|
+**Vùng trung hòa** là khoảng mà lực của môi, má và lực của lưỡi cân bằng nhau. Răng giả hàm toàn bộ đặt trong vùng này thì vững.
+!nn Mất răng: răng kề nghiêng, răng đối diện trồi. // Răng giả đặt trong vùng trung hòa. // Đóng khe mà không sửa thói quen lưỡi thì khe hở lại.
+?h Múi nào là múi chịu ở răng 26 và răng 36?
+A. Múi trong răng 26 và múi ngoài răng 36
+B. Múi ngoài răng 26 và múi trong răng 36
+C. Múi ngoài của cả răng 26 và răng 36
+D. Múi trong của cả răng 26 và răng 36
+=A Răng trên phủ ngoài răng dưới, nên múi trong răng trên và múi ngoài răng dưới là các múi cắm vào trũng hoặc gờ bên của răng đối diện. Chúng giữ kích thước dọc. Hai múi còn lại là múi hướng dẫn, có vai trò dẫn đường và giữ má, lưỡi.
+?h Ở khớp cắn hạng I, đỉnh răng nanh trên nằm ở đâu?
+A. Kẽ giữa răng nanh dưới và răng cối nhỏ 1 dưới
+B. Kẽ giữa răng cửa bên dưới và răng nanh dưới
+C. Ngay đỉnh múi răng nanh dưới
+D. Kẽ giữa hai răng cối nhỏ dưới
+=A Mỗi răng trên lệch về phía xa nửa răng so với răng dưới cùng tên. Răng nanh trên vì vậy nằm giữa răng nanh và răng cối nhỏ 1 dưới. Nằm giữa răng cửa bên và răng nanh dưới gợi ý hạng II. Nằm giữa hai răng cối nhỏ dưới gợi ý hạng III.
+?h Đường cong Wilson được nhìn theo hướng nào?
+A. Từ phía trước, đi qua các đỉnh múi răng sau hai bên
+B. Từ phía bên, đi qua các đỉnh múi ngoài của răng dưới
+C. Từ phía nhai, đi qua rãnh giữa các răng sau
+D. Từ phía trên, theo rìa cắn các răng trước
+=A Wilson nằm theo chiều ngang, thấy khi nhìn từ trước, do răng cối dưới nghiêng trong và răng cối trên nghiêng ngoài. Đường cong nhìn từ bên là đường cong Spee. Hai mô tả còn lại là các đường trên mặt nhai và cung răng.
+?v Răng 36 gãy múi xa ngoài đã bốn tháng, chưa đau. Khám thấy răng 26 trồi xuống thấp hơn hai răng bên cạnh. Nhận định nào đúng?
+A. Múi gãy là múi chịu; mất chỗ tựa nên răng 26 trồi, cần tính khoảng khi phục hồi
+B. Múi gãy là múi hướng dẫn; răng 26 trồi do nguyên nhân khác
+C. Răng 26 trồi nhẹ là bình thường ở người lớn; chỉ cần đắp lại múi răng 36 đúng như hình cũ
+D. Răng 26 cần nhổ vì đã chạm vào vùng gãy của răng 36
+=A Múi xa ngoài răng 36 cắm vào trũng giữa răng 26 và là múi chịu. Khi mất múi này, răng 26 không còn chỗ tựa nên trồi dần. Đắp lại như cũ mà không tính tới phần trồi thì sẽ cộm. Cần đánh giá chỉnh nhẹ răng 26 hoặc thiết kế lại mặt nhai. Không có lý do nhổ răng 26.
+?v Người bệnh mang hàm giả toàn bộ dưới bị bật mỗi khi nói. Bác sĩ thấy các răng cối giả đặt lệch vào phía lưỡi, lưỡi bị chèn. Hướng sửa nào phù hợp nhất?
+A. Đặt lại răng cối vào vùng trung hòa, phía trên đỉnh sống hàm
+B. Dùng thêm keo dán hàm và dặn người bệnh hạn chế cử động lưỡi khi nói
+C. Mài ngắn nền hàm phía má để giảm lực đẩy
+D. Tăng chiều cao múi răng giả để giữ hàm khi nói
+=A Lưỡi là khối cơ khỏe. Răng giả lấn vào chỗ của lưỡi sẽ bị đẩy mỗi khi lưỡi cử động. Đặt răng ở nơi lực lưỡi và má cân bằng giúp hàm vững. Keo dán không sửa được nguyên nhân. Mài ngắn nền hàm phía má làm giảm diện tích bám. Múi cao tăng lực ngang làm hàm bật thêm.
+?c Nữ 25 tuổi đắp composite đóng khe hở 11–21 hai lần trong một năm, cả hai lần khe đều hở lại và miếng đắp bong. Khám: nướu khỏe, khi nuốt lưỡi đẩy mạnh vào răng cửa, hai răng cửa hơi chìa. Kế hoạch nào hợp lý nhất?
+A. Xử lý thói quen đẩy lưỡi và đánh giá chỉnh hình trước, sau đó mới đóng khe
+B. Đổi sang mão sứ hai răng cửa vì composite không đủ cứng để giữ khe
+C. Đắp lại dày hơn ở mặt trong để cản lưỡi đẩy răng ra trước
+D. Cắt thắng môi trên trước, vì thắng môi là nguyên nhân thường gặp nhất của khe hở giữa
+=A Khe hở lại nhiều lần vì lực đẩy của lưỡi vẫn còn. Răng nằm giữa lực của môi và lưỡi, nên phải lập lại cân bằng trước. Mão sứ mất nhiều mô răng mà lực vẫn như cũ. Đắp dày mặt trong gây cộm và lưỡi vẫn đẩy. Cắt thắng môi chỉ xét khi thắng bám thấp thật sự và kéo vào nhú nướu, điều đề không mô tả.

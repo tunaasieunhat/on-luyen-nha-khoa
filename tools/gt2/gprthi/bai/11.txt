@@ -1,0 +1,92 @@
+^ Liên hệ bất thường răng với giai đoạn mầm răng bị ảnh hưởng; nhận diện răng dư, thiếu răng, dính răng, răng trong răng, núm phụ và buồng tủy lớn; nêu hậu quả và hướng xử trí.
+> Bất thường răng trông rất nhiều, nhưng có một cách xếp gọn: hỏi **mầm răng bị ảnh hưởng ở giai đoạn nào**. Biết giai đoạn là biết sai về **số lượng**, **hình dạng** hay **cấu trúc**.
+# Răng hình thành qua những giai đoạn nào?
+!fig m:3-1 | Các giai đoạn hình thành của một chiếc răng. | 120
+|Giai đoạn|Điều xảy ra|Rối loạn thì gây|
+|**Lá răng, nụ** (từ tuần 6–8 thai kỳ)|Biểu mô miệng dày lên, tạo mầm|**Số lượng**: thiếu răng, răng dư|
+|**Chỏm**|Mầm lớn lên, lõm vào ôm nhú răng|**Kích thước, hình dạng**: dính răng, sinh đôi, răng trong răng|
+|**Chuông**|Tế bào biệt hóa thành nguyên bào men và nguyên bào ngà, định hình múi|**Hình dạng** múi; bệnh men, ngà **di truyền**|
+|**Tạo men, ngà**|Chế tiết rồi khoáng hóa|**Cấu trúc**: thiểu sản men, nhiễm fluor, nhiễm tetracycline|
+|**Tạo chân răng**|Bao biểu mô Hertwig dẫn đường|Chân gập, buồng tủy lớn, chân dư|
+|**Mọc răng**|Răng di chuyển tới vị trí|Răng ngầm, mọc lạc chỗ, dính khớp|
+**Nguyên bào men** là tế bào tạo men. Tế bào này mất đi khi răng mọc, nên **men hỏng thì cơ thể không tạo lại được**.
+## Khi nào thân răng vĩnh viễn hình thành?
+|Răng|Bắt đầu khoáng hóa|Xong thân răng|
+|**Răng 6**|Khoảng lúc sinh|2,5–3 tuổi|
+|**Răng cửa, răng nanh**|3–12 tháng|4–7 tuổi|
+|**Răng cối nhỏ**|1,5–2,5 tuổi|5–7 tuổi|
+|**Răng 7**|2,5–3 tuổi|7–8 tuổi|
+|**Răng 8**|7–10 tuổi|12–16 tuổi|
+!vd Đọc bảng để tìm nguyên nhân: Trẻ 9 tuổi có vạch thiểu sản men ở răng 6 và răng cửa, răng cối nhỏ bình thường. // Các răng bị ảnh hưởng đang khoáng hóa từ lúc sinh tới khoảng 3 tuổi. // Hỏi bệnh sử trong thời gian đó: sốt cao kéo dài, dinh dưỡng kém, bệnh nặng. Bệnh sau 6 tuổi không gây ra hình ảnh này.
+!nn Nụ: số lượng. Chỏm, chuông: hình dạng. Tạo men ngà: cấu trúc. // Răng 6 khoáng hóa từ lúc sinh. // Men hỏng không tự tạo lại.
+# Bất thường về số lượng
+|Bất thường|Hay gặp ở|Hậu quả|Xử trí|
+|**Thiếu răng bẩm sinh**|Răng khôn, sau đó là **răng cối nhỏ 2 dưới** và **răng cửa bên trên**|Khe hở, răng sữa còn lại|Phim, kế hoạch đóng khoảng hoặc giữ khoảng, phục hình sau|
+|**Răng dư kẽ giữa**|Giữa hai răng cửa giữa trên, thường hình nón|Khe hở giữa, răng cửa mọc trễ hoặc lệch|Phim xác định vị trí. Nhổ khi gây cản trở, chọn lúc ít hại chân răng cửa|
+|**Răng dư khác**|Sau răng cối lớn, vùng cối nhỏ|Chen chúc, nang|Theo dõi hoặc nhổ|
+!fig m:11-2 | Răng dư ở cung răng hàm trên. | 75
+!warn Thiếu **nhiều răng** cùng lúc, kèm da khô, tóc thưa, ít mồ hôi: nghĩ tới **loạn sản ngoại bì** và chuyển khám di truyền. Trẻ không tiết được mồ hôi dễ sốt cao khi trời nóng.
+!nn Thiếu răng: hay gặp cối nhỏ 2 dưới, cửa bên trên. // Khe hở giữa mà răng 21 mọc trễ: chụp phim tìm răng dư.
+# Bất thường về hình dạng
+!fig v:batthuong | Các bất thường hình dạng răng thường gặp. | 158
+|Bất thường|Cách nhận ra|Lưu ý lâm sàng|
+|**Sinh đôi**|Răng to, thân chẻ; **đếm đủ số răng** khi tính răng to là một|Rãnh dễ sâu, thẩm mỹ|
+|**Dính răng**|Răng to; **đếm thiếu một răng**. Có thể có hai ống tủy|Ở răng sữa: kiểm răng thay thế có thiếu không|
+|**Dính xê măng**|Hai răng rời, dính ở chân. Hay ở răng 17, 18|Nhổ răng 18 có thể **kéo theo răng 17**|
+|**Răng trong răng**|Hõm lưỡi sâu, phim có viền men trong buồng tủy|Trám bít sớm; viêm tủy dù không thấy sâu|
+|**Núm mặt trong**|Múi thừa ở mặt trong răng cửa trên|Cộm khi cắn. Mài dần, bôi fluor, vì có thể có sừng tủy|
+|**Núm phụ mặt nhai**|Núm nhỏ giữa mặt nhai **răng cối nhỏ**, hay ở người châu Á|**Gãy núm làm tủy chết** ở răng không sâu|
+|**Răng hình chêm**|Răng cửa bên trên nhỏ, nhọn|Đắp composite, mão|
+|**Buồng tủy lớn**|Phim: buồng tủy dài, chẽ thấp|Khó tìm miệng ống tủy|
+|**Chân răng gập**|Phim: chân đổi hướng đột ngột|Tiền sử chấn thương răng sữa; khó nhổ, khó nội nha|
+!tip Phân biệt **sinh đôi** và **dính răng**: đếm răng trên cung và coi răng to là **một**. Đủ số thì là sinh đôi. Thiếu một thì là dính răng. Ngoại lệ: răng dính với răng dư thì vẫn đếm đủ, lúc đó phải dựa vào phim.
+!vd Ca ngắn: Bé gái 11 tuổi, răng 45 sưng đau. Răng không sâu, không trám, không chấn thương. // Nhìn kỹ có vết tròn nhỏ giữa mặt nhai, là chỗ **núm phụ đã gãy**. Bên răng 35 còn núm nguyên. // Răng 45 cần điều trị tủy, chú ý chóp chưa đóng. Răng 35 cần gia cố quanh núm bằng composite lỏng, mài chỉnh dần để phòng gãy.
+!nn Sinh đôi: đủ răng. Dính răng: thiếu một. // Răng cối nhỏ không sâu mà tủy chết: tìm núm phụ gãy. // Răng trong răng: trám bít hõm lưỡi sớm.
+!truyen Răng cối nhỏ lành lặn mà sưng đau thì hãy tìm vết núm phụ bị gãy ở giữa mặt nhai.
+# Bất thường về cấu trúc
+|Bất thường|Nguyên nhân|Dấu hiệu|
+|**Thiểu sản men** do bệnh toàn thân|Sốt cao, suy dinh dưỡng lúc tạo men|Rãnh, hố **đối xứng**, cùng mức trên nhiều răng|
+|**Răng Turner**|Nhiễm trùng hoặc chấn thương răng sữa phía trên|**Một răng**, thường răng cối nhỏ hoặc răng cửa trên|
+|**Kém khoáng hóa răng cối lớn 1 và răng cửa** (MIH)|Nhiều yếu tố quanh sinh tới 3 tuổi|Mảng đục trắng vàng ranh giới rõ, răng 6 ê buốt, vỡ sớm|
+|**Nhiễm fluor**|Quá nhiều fluor khi tạo men|Vân trắng, nâu, đối xứng, ranh giới **không rõ**|
+|**Nhiễm tetracycline**|Thuốc dùng lúc tạo răng|Dải xám, vàng nâu theo đường khoáng hóa|
+|**Sinh men bất toàn**|Di truyền|Men mỏng hoặc mềm ở **mọi răng**, cả hai bộ răng|
+|**Sinh ngà bất toàn**|Di truyền|Răng màu hổ phách, thân củ hành, buồng tủy bị lấp|
+!warn Tránh **tetracycline** cho phụ nữ mang thai và trẻ **dưới 8 tuổi** khi có thuốc khác thay thế.
+!nn Một răng: tại chỗ (Turner). Nhiều răng đối xứng: toàn thân. Mọi răng, hai bộ răng: di truyền. // MIH: răng 6 và răng cửa, mảng đục ranh giới rõ. // Fluor: vân đối xứng, ranh giới mờ.
+?h Rối loạn xảy ra ở giai đoạn lá răng và nụ răng thường gây bất thường gì?
+A. Bất thường số lượng răng
+B. Thiểu sản men có hố và rãnh
+C. Chân răng gập góc
+D. Men răng nhiễm màu theo dải
+=A Giai đoạn này quyết định có hay không có mầm răng, nên rối loạn gây thiếu răng hoặc răng dư. Thiểu sản men và nhiễm màu xảy ra khi tạo và khoáng hóa men, ngà. Chân gập do tác động lúc tạo chân răng.
+?h Răng to ở vị trí răng 72, thân có rãnh dọc. Đếm trên cung thì thiếu một răng. Đây là bất thường nào?
+A. Dính răng
+B. Sinh đôi
+C. Răng dư kẽ giữa
+D. Buồng tủy lớn
+=A Hai mầm răng kề dính nhau nên số răng trên cung giảm một. Sinh đôi là một mầm chẻ hai nên vẫn đếm đủ. Răng dư làm số răng tăng. Buồng tủy lớn là hình ảnh trên phim, không làm thân răng to có rãnh.
+?h Vì sao răng có núm phụ mặt nhai cần được phát hiện sớm?
+A. Núm dễ gãy, để lộ tủy ở răng chưa sâu và chưa đóng chóp
+B. Núm làm răng mọc nhanh và mất tiếp xúc với răng đối diện
+C. Núm là dấu hiệu sớm của sinh men bất toàn ở cả hai bộ răng
+D. Núm làm chân răng ngắn nên răng lung lay sớm
+=A Trong núm thường có ngà mỏng và sừng tủy. Khi ăn khớp, núm mòn hoặc gãy và vi khuẩn vào tủy. Răng cối nhỏ mới mọc chưa đóng chóp nên điều trị khó hơn. Gia cố sớm quanh núm giúp phòng biến chứng này. Các mô tả còn lại không đúng với núm phụ.
+?v Trẻ 10 tuổi, chỉ răng 45 có mảng men nâu và lõm ở mặt ngoài, các răng khác bình thường. Lúc 5 tuổi, răng 85 từng áp xe và phải nhổ. Nguyên nhân phù hợp nhất là gì?
+A. Nhiễm trùng răng sữa phía trên ảnh hưởng mầm răng (răng Turner)
+B. Nhiễm fluor do dùng nước giếng có hàm lượng cao từ lúc mới sinh
+C. Sinh men bất toàn di truyền từ bố hoặc mẹ
+D. Nhiễm tetracycline do dùng kháng sinh lúc nhỏ
+=A Tổn thương chỉ ở một răng, ngay dưới răng sữa từng nhiễm trùng. Nhiễm fluor và tetracycline ảnh hưởng nhiều răng đối xứng. Sinh men bất toàn thấy ở mọi răng và cả hai bộ răng. Đây là lý do phải điều trị nhiễm trùng răng sữa sớm.
+?v Bé 8 tuổi, răng 11 đã mọc một năm, răng 21 chưa mọc, răng 61 còn chắc. Bước nào phù hợp nhất?
+A. Chụp phim tìm răng dư, răng gập chân hoặc răng ngầm
+B. Chờ thêm hai năm vì răng cửa có thể mọc rất chênh lệch
+C. Nhổ răng 61 và rạch nướu để răng 21 mọc ra
+D. Gắn khí cụ giữ khoảng rồi theo dõi định kỳ sáu tháng
+=A Răng đối xứng thường mọc cách nhau không quá khoảng 6 tháng. Lệch một năm là bất thường, hay do răng dư kẽ giữa hoặc di chứng chấn thương. Nhổ hoặc rạch khi chưa biết vị trí là thiếu cơ sở. Chờ thêm hoặc chỉ giữ khoảng làm chậm chẩn đoán.
+?c Nam 34 tuổi cần nhổ răng 18. Răng 17 khỏe, không lung lay. Khi bác sĩ lung lay răng 18, răng 17 cũng chuyển động theo cùng nhịp. Phim quanh chóp trước đó cho thấy hai chân răng chồng lên nhau, không thấy khoảng dây chằng ở giữa. Xử trí nào đúng nhất?
+A. Ngưng, nghi dính xê măng; chụp CBCT, giải thích và cắt tách trước khi nhổ tiếp
+B. Tiếp tục nhổ nhanh, vì răng 17 chuyển động theo chỉ là do dây chằng giãn sau khi gây tê
+C. Nhổ cả hai răng cùng lúc, vì răng 17 chắc chắn không giữ được nữa
+D. Dùng nạy đặt giữa răng 17 và 18 để tách chúng bằng lực xoay mạnh
+=A Hai răng chuyển động cùng nhau và phim không có khoảng dây chằng ở giữa gợi ý dính xê măng. Tiếp tục có thể kéo răng 17 ra hoặc vỡ lồi củ. Cần dừng, đánh giá ba chiều và xin đồng ý lại. Cắt tách giữ được răng 17 trong một số ca. Nạy mạnh dễ gãy xương và làm hỏng răng lành.

@@ -1,0 +1,50 @@
+^ Định danh từng răng cửa; phục hồi đúng góc cắn, tiếp điểm và mặt trong; dự đoán đúng số ống tủy và hướng cong của chân răng.
+> Răng cửa gặp nhiều trong ba tình huống: gãy do chấn thương, trám thẩm mỹ và nội nha. Cả ba đều cần nhớ đúng một điều: hai góc cắn của răng cửa trên không giống nhau.
+@lay gpr 7 1-5
+!truyen Góc xa răng cửa trên tròn hơn góc gần. Soi răng đối bên trước khi đắp.
+# Ứng dụng hình thể răng cửa trong lâm sàng
+|Việc|Chi tiết hình thể cần nhớ|
+|**Đắp góc gãy răng 11, 21**|Góc gần gần vuông, góc xa tròn. Đắp thùy dọc ở mặt ngoài để bắt sáng tự nhiên|
+|**Mở tủy răng 11**|Lỗ mở tam giác ở mặt trong, trên cingulum. Lấy hết sừng tủy hai bên để tránh đổi màu|
+|**Mở tủy răng 12, 22**|Chóp cong xa, cong khẩu cái. Uốn trâm trước|
+|**Mở tủy răng 41, 42**|Mở dài theo chiều ngoài – trong, tìm ống trong|
+|**Nhổ răng 11**|Chân gần tròn: **xoay** được sau khi lung lay|
+|**Nhổ răng cửa dưới**|Chân **dẹt**: lung lay ngoài – trong, hạn chế xoay|
+!warn Răng cửa giữa trên bị đổi màu sau nội nha thường do **còn mô tủy ở hai sừng tủy gần và xa**. Lỗ mở quá nhỏ thì không lấy hết được.
+!nn Mở tủy răng 11: tam giác, lấy hết sừng tủy. // Chân tròn thì xoay được, chân dẹt thì không. // Răng cửa dưới: tìm ống trong.
+?h Đặc điểm nào phân biệt răng cửa giữa dưới với răng cửa bên dưới?
+A. Hai góc cắn đều vuông, thân răng đối xứng
+B. Rìa cắn xoắn, đầu xa quay vào trong
+C. Thân răng rộng hơn theo chiều gần – xa
+D. Tiếp điểm mặt xa nằm gần cổ răng hơn mặt gần
+=A Răng cửa giữa dưới là răng đối xứng nhất bộ răng. Rìa cắn xoắn, thân rộng hơn một chút và tiếp điểm xa thấp hơn đều là của răng cửa bên dưới, vì răng này nằm ở chỗ cung răng bắt đầu uốn.
+?h Răng nào trong nhóm răng trước hay có hố lưỡi sâu và nhiều biến thể hình dạng nhất?
+A. Răng cửa bên trên
+B. Răng cửa giữa trên
+C. Răng cửa bên dưới
+D. Răng nanh trên
+=A Răng 12, 22 có thể hình chêm, thiếu bẩm sinh, răng trong răng, có rãnh khẩu cái – nướu. Hõm lưỡi sâu nên cần trám bít sớm. Các răng còn lại ổn định hơn về hình dạng.
+?h Vì sao khi mở tủy răng 11 cần mở lỗ hình tam giác, đáy về phía rìa cắn?
+A. Để lấy hết mô ở hai sừng tủy gần và xa
+B. Để tìm ống tủy thứ hai ở phía trong
+C. Để tránh rãnh khẩu cái – nướu ở mặt trong
+D. Để giảm chiều dài làm việc của trâm
+=A Buồng tủy răng cửa giữa trên rộng theo chiều gần – xa ở phía cắn, có sừng tủy hai bên. Bỏ sót mô ở đây gây đổi màu và nhiễm trùng. Răng 11 thường chỉ có một ống. Rãnh khẩu cái – nướu hay gặp ở răng 12. Hình lỗ mở không làm đổi chiều dài răng.
+?v Răng 41 đã nội nha một năm, đau lại, có tổn thương ở chóp. Trên phim chụp lệch góc, vật liệu trám nằm lệch hẳn về phía ngoài của chân răng. Nguyên nhân nào phù hợp nhất?
+A. Còn ống tủy phía trong chưa được điều trị
+B. Chân răng bị nứt dọc ở phần ba cổ
+C. Vật liệu trám đã bị tiêu ở phía trong
+D. Răng 41 có ba chân, chân xa trong bị bỏ sót
+=A Khoảng một phần tư tới 40% răng cửa dưới có hai ống tủy ngoài và trong. Vật liệu nằm lệch một bên cho thấy ống trám không phải ống duy nhất. Nứt dọc thường cho túi hẹp sâu một điểm. Vật liệu trám không tiêu lệch như vậy. Răng cửa dưới không có ba chân.
+?v Nam 19 tuổi gãy góc xa răng 21, mất men và ngà, chưa lộ tủy. Để miếng đắp trông tự nhiên, góc xa nên được tạo hình thế nào?
+A. Tròn hơn góc gần, tiếp điểm nằm gần cổ răng hơn
+B. Vuông bằng góc gần để hai góc cắn đối xứng nhau
+C. Nhọn và kéo dài xuống dưới rìa cắn 1 mm
+D. Tròn, nhưng tiếp điểm ngang mức với mặt gần
+=A Răng cửa giữa trên có góc xa tròn và tiếp điểm xa ở chỗ nối phần ba cắn với phần ba giữa. Đắp vuông làm răng 21 trông như răng 11 đặt nhầm bên. Kéo dài rìa cắn tạo chạm sớm khi đưa hàm ra trước. Tiếp điểm ngang mức làm khe giữa hai răng quá nhỏ.
+?c Bé 9 tuổi, răng 12 có lỗ nhỏ ở hõm lưỡi, đau tự nhiên và sưng nướu. Răng không sâu ở mặt nào khác, không chấn thương. Phim quanh chóp thấy một khối cản quang hình giọt nước, viền sáng, nằm trong lòng buồng tủy; chóp chưa đóng, có thấu quang quanh chóp. Chẩn đoán hình thái nào phù hợp nhất?
+A. Răng trong răng, vi khuẩn đi qua hõm lưỡi vào tủy; bảo tồn răng và lưu ý chóp chưa đóng
+B. Răng có rãnh khẩu cái – nướu; chỉ cần nạo túi và làm nhẵn chân răng
+C. Sỏi tủy lớn do sâu răng lâu ngày không được phát hiện; lấy sỏi rồi trám kín hõm lưỡi là đủ
+D. Răng dính với một răng dư; cần nhổ cả hai răng trước khi răng 13 mọc
+=A Men cuộn vào trong thân tạo khối cản quang trong buồng tủy, là hình ảnh của răng trong răng. Lỗ ở hõm lưỡi là lối vào cho vi khuẩn dù không thấy sâu răng. Rãnh khẩu cái – nướu cho túi nha chu, không cho hình này. Bé 9 tuổi hiếm có sỏi tủy lớn. Dính răng làm thân răng rộng bất thường. Chóp mở đòi hỏi kỹ thuật tạo chóp hoặc tái sinh tủy.

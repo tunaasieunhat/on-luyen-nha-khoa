@@ -1,0 +1,52 @@
+^ Vẽ nét và gọt được răng 11, 14, 46; đắp được mặt nhai răng 45, 36, 16; nêu được trình tự, chi tiết bắt buộc và lỗi thường gặp ở từng răng.
+> VĐTY ghi rõ các răng phải làm được: **gọt** khối chữ nhật và răng **11, 14, 46**; **đắp** mặt nhai răng **45, 36, 16**; **vẽ nét** các răng vĩnh viễn bên phải trừ răng khôn. Bài này sắp theo đúng danh sách đó.
+@lay gpr 20 2-4
+@lay gpr 21 1-5
+!fig v:nhaicn | Mặt nhai bốn răng cối nhỏ, dùng khi đắp răng 45. | 150
+!truyen Gọt và đắp phải theo trình tự: khối, đường viền, điểm lồi, rồi mới tới chi tiết. Làm chi tiết trước thì hình khối sẽ sai.
+# Bảng tự chấm trước khi nộp bài
+|Hạng mục|Câu tự hỏi|
+|**Kích thước**|Cao thân, gần – xa, ngoài – trong có đúng bảng không?|
+|**Hình khối**|Nhìn năm phía có ra đúng răng không? Mặt gần và mặt xa khác nhau chưa?|
+|**Điểm lồi, tiếp điểm**|Mặt ngoài lồi ở phần ba cổ? Tiếp điểm xa gần cổ hơn?|
+|**Đường cổ răng**|Mặt ngoài, trong cong về chóp; mặt gần, xa cong về phía nhai?|
+|**Mặt nhai**|Đủ múi, đúng vị trí, gờ tam giác lồi, có rãnh thoát, hai gờ bên ngang nhau?|
+|**Chân răng**|Nghiêng xa? Đủ số chân, có rãnh dọc?|
+|**Bề mặt**|Nhẵn, không vết dao, không vụn sáp?|
+!nn Kiểm theo thứ tự: kích thước, khối, điểm lồi, đường cổ, mặt nhai, chân, bề mặt.
+?h Khi gọt răng 11 từ khối thạch cao, bước nào làm trước?
+A. Vẽ đường viền mặt ngoài và đánh dấu hai điểm lồi tối đa
+B. Khắc hõm lưỡi và hai gờ bên ở mặt trong
+C. Làm tròn góc xa của rìa cắn trước cho giống với răng thật
+D. Tạo đường cổ răng cong 3,5 mm ở mặt gần
+=A Phải có đường viền và giữ được điểm lồi tối đa thì khối răng mới đúng kích thước. Hõm lưỡi, góc cắn và đường cổ răng là các bước sau, khi khối răng vuông đã xong. Làm chi tiết sớm thì phải làm lại khi chỉnh khối.
+?h Trong kỹ thuật đắp sáp mặt nhai, vì sao đặt chóp múi trước?
+A. Vị trí và chiều cao múi quyết định khớp cắn, sửa lúc này dễ nhất
+B. Chóp múi cần nhiều sáp nhất nên phải đắp xong khi sáp còn đang nóng
+C. Chóp múi che đường hoàn tất nên giúp mẫu sáp khít hơn
+D. Sáp vàng khó chảy nên phải dùng trước sáp xanh và sáp đỏ
+=A Đặt xong chóp múi là thử khép và trượt trên giá khớp. Nếu sai thì chỉ cần dời hoặc hạ chóp sáp. Đắp xong cả răng mới phát hiện thì phải làm lại. Lượng sáp, đường hoàn tất hay màu sáp không phải lý do.
+?h Mặt nhai răng 45 dạng thường gặp có đặc điểm nào?
+A. Một múi ngoài, hai múi trong, rãnh hình chữ Y
+B. Hai múi ngoài, hai múi trong, rãnh dấu cộng
+C. Một múi ngoài lớn, một múi trong rất nhỏ, có gờ ngang
+D. Một múi ngoài, một múi trong bằng nhau, rãnh giữa dài
+=A Răng cối nhỏ 2 dưới hay gặp dạng ba múi, múi gần trong lớn hơn múi xa trong, có hố giữa. Rãnh dấu cộng với bốn múi là răng 47. Múi trong rất nhỏ kèm gờ ngang là răng 44. Hai múi cân nhau với rãnh giữa dài là răng 14.
+?v Bài gọt răng 14 của sinh viên có hai múi bằng nhau, mặt gần phẳng, một chân, gờ múi gần và gờ múi xa của múi ngoài dài bằng nhau. Cần sửa những gì để đúng răng 14?
+A. Đỉnh múi ngoài lệch xa, tạo lõm gần, múi ngoài cao hơn, tách hai chân
+B. Đỉnh múi ngoài lệch gần, tạo lõm xa, múi trong cao hơn, tách hai chân
+C. Giữ hai múi bằng nhau, thêm nhiều rãnh phụ, thu ngắn rãnh giữa
+D. Thêm một múi trong, đổi rãnh giữa thành chữ Y, giữ một chân
+=A Bài hiện tại giống răng 15. Răng 14 có gờ múi gần dài hơn nên đỉnh múi ngoài lệch xa, mặt gần lõm và có rãnh gờ bên gần, múi ngoài cao hơn khoảng 1 mm, thường hai chân. Thêm rãnh phụ và rút ngắn rãnh giữa càng giống răng 15. Ba múi với rãnh chữ Y là răng 45.
+?v Đắp sáp mặt nhai răng 16 xong, khi trượt hàm giả lập sang trái thì bột kẽm mất thành vệt dài ở sườn trong múi gần trong. Hiểu và sửa thế nào?
+A. Cản trở bên không làm việc; giảm sườn đó, giữ điểm chạm ở đỉnh múi
+B. Tiếp xúc tốt; giữ nguyên vì múi gần trong là múi chịu lớn nhất của răng 16
+C. Cản trở bên làm việc; hạ hẳn đỉnh múi gần trong cho hết chạm
+D. Thiếu hướng dẫn; đắp cao thêm múi gần ngoài để che vệt trượt
+=A Sang trái thì răng 16 ở bên không làm việc. Vệt trượt ở sườn trong múi trong là cản trở. Chỉ sửa sườn, giữ đỉnh vì đây là múi chịu lớn nhất. Múi chịu tốt có điểm chạm nhỏ khi cắn khít, không có vệt khi trượt. Hạ đỉnh làm mất chỗ tựa. Đắp cao múi ngoài tạo thêm cản trở ở bên làm việc.
+?c Hai sinh viên cùng gọt răng 46. Bài một: kích thước đúng, năm múi, nhưng thân đứng thẳng, hai chân thẳng đứng, ba múi ngoài bằng nhau. Bài hai: năm múi, múi xa nhỏ, thân nghiêng trong, chân nghiêng xa, nhưng gần – xa ngắn hơn chuẩn 1 mm. Nhận xét nào chính xác nhất?
+A. Bài một đúng số đo nhưng hình thể giống răng 85; bài hai đúng hình thể, chỉ cần chỉnh kích thước
+B. Bài một tốt hơn, vì đúng kích thước là tiêu chí quan trọng nhất và các chi tiết khác có thể bỏ qua
+C. Cả hai đều sai hoàn toàn, vì răng 46 chỉ có bốn múi với rãnh hình dấu cộng và hai chân chụm lại
+D. Bài hai sai nặng hơn, vì thân răng cối lớn dưới phải đứng thẳng để lực nhai đi dọc trục chân răng
+=A Răng 46 có múi xa nhỏ nhất, thân nghiêng trong và chân nghiêng xa. Ba múi ngoài bằng nhau là đặc điểm của răng cối sữa 2 dưới. Số đo quan trọng, nhưng hình thể sai thì không nhận ra được răng. Bốn múi và rãnh dấu cộng là răng 47. Thân răng cối dưới bình thường nghiêng vào trong theo đường cong Wilson.

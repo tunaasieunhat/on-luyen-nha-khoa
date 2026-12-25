@@ -1,0 +1,48 @@
+^ Gọi đúng tên và số răng theo FDI ở cả răng sữa và răng vĩnh viễn; dùng đúng thuật ngữ về mặt răng, múi, gờ, rãnh và chân răng khi ghi bệnh án.
+> Ghi sai số răng dẫn tới nhổ nhầm răng. Đây là sự cố y khoa có thể phòng được, và đề thi rất hay chọn. Bài này cho bạn ngôn ngữ chung để không nhầm.
+@lay gpr 1 2-4
+@lay gpr 2 1-5
+!truyen Bên phải, bên trái luôn tính theo người bệnh. Trước khi nhổ phải đối chiếu số răng, miệng và phim.
+# Xác nhận răng trước thủ thuật
+1) **Đọc số răng** trong phiếu và nói lại bằng tên đầy đủ: "răng cối lớn thứ nhất dưới bên phải".
+2) **Đếm từ đường giữa** trong miệng, chú ý răng đã mất, răng dư, răng sữa còn sót.
+3) **Đối chiếu phim**: xem dấu hiệu trên phim có khớp với răng đang nhìn không.
+4) **Hỏi người bệnh** chỉ răng đau, sau đó mới gây tê.
+!warn Khi răng 6 đã mất và răng 7, 8 nghiêng ra trước lấp khoảng, người khám dễ đếm nhầm răng 7 thành răng 6. Phải dựa vào **hình thể**, không chỉ dựa vào thứ tự đứng.
+!nn Đọc số, đếm từ đường giữa, đối chiếu phim, hỏi người bệnh. // Có răng mất thì định danh bằng hình thể.
+?h Ký hiệu răng 65 theo FDI chỉ răng nào?
+A. Răng cối sữa thứ hai trên bên trái
+B. Răng cối nhỏ thứ hai trên bên trái
+C. Răng cối sữa thứ hai trên bên phải
+D. Răng cối lớn thứ nhất trên bên trái ở trẻ em
+=A Chữ số đầu 5, 6, 7, 8 dành cho răng sữa, lần lượt là trên phải, trên trái, dưới trái, dưới phải. Chữ số 5 phía sau là răng thứ năm tính từ đường giữa, tức răng cối sữa thứ hai. Răng cối nhỏ thứ hai trên trái là 25. Răng cối sữa thứ hai trên phải là 55. Răng cối lớn thứ nhất trên trái là 26.
+?h Cingulum là chi tiết nằm ở đâu?
+A. Phần lồi ở một phần ba cổ mặt trong răng trước
+B. Phần lõm giữa hai gờ bên ở mặt trong răng trước
+C. Gờ chạy từ đỉnh múi xuống giữa mặt nhai răng sau
+D. Đường nối men và xê măng ở cổ răng
+=A Cingulum là chỗ lồi sát cổ răng ở mặt trong răng cửa và răng nanh. Chỗ lõm giữa hai gờ bên là hõm lưỡi. Gờ chạy từ đỉnh múi vào giữa mặt nhai là gờ tam giác. Đường nối men – xê măng là đường cổ răng.
+?h Thân chung chân răng (root trunk) là phần nào?
+A. Từ đường cổ răng tới chỗ chẽ các chân
+B. Từ chỗ chẽ các chân tới chóp chân răng
+C. Phần chân răng nằm trong nướu phía trên xương ổ
+D. Phần ngà nằm giữa sàn tủy và chỗ chẽ chân răng
+=A Thân chung là đoạn chưa chia nhánh của răng nhiều chân. Thân chung càng ngắn thì vùng chẽ càng dễ lộ khi mất bám dính. Đoạn từ chẽ tới chóp là các chân riêng rẽ. Hai mô tả còn lại không phải định nghĩa của thân chung.
+?v Phiếu chuyển ghi "nhổ răng 47 vì gãy dọc". Người bệnh đã mất một răng cối lớn dưới bên phải từ lâu. Trong miệng, sau răng 45 là hai răng cối lớn. Răng ngay sau 45 nghiêng gần, bốn múi, rãnh hình dấu cộng, có đường nứt. Đây là răng nào và cần làm gì?
+A. Răng 47 đã nghiêng vào chỗ răng 46; đối chiếu phim rồi nhổ đúng răng này
+B. Răng 46 vì đứng ngay sau răng 45; phải nhổ răng nằm phía sau nó mới đúng phiếu
+C. Răng 48 đã di chuyển ra trước; trả phiếu lại vì ghi sai số răng
+D. Không xác định được; cho nhổ cả hai răng để chắc chắn hết đau
+=A Bốn múi với rãnh dấu cộng là đặc điểm của răng 7 dưới, còn răng 6 dưới có năm múi. Răng 46 đã mất nên răng 47 nghiêng ra trước. Chỉ đếm theo vị trí sẽ gọi nhầm nó là 46 và nhổ nhầm răng 48. Đường nứt khớp với lý do trong phiếu. Vẫn cần đối chiếu phim trước khi gây tê.
+?v Trong bệnh án ghi "sâu mặt xa răng 14". Khi chuẩn bị trám, bác sĩ cần đặt khuôn giữa hai răng nào?
+A. Răng 14 và răng 15
+B. Răng 14 và răng 13
+C. Răng 14 và răng 24
+D. Răng 14 và răng 16
+=A Mặt xa là mặt xa đường giữa, nên kề với răng đứng phía sau là 15. Mặt gần của răng 14 mới kề răng 13. Răng 24 ở bên đối diện. Răng 16 không kề răng 14 khi răng 15 còn.
+?c Bé 8 tuổi đau răng. Phiếu ghi "sâu răng 36, lộ tủy, điều trị". Trong miệng, đếm từ đường giữa phía dưới trái có: hai răng cửa vĩnh viễn, răng nanh sữa, một răng cối sữa, rồi một răng lớn năm múi, vùng rìa có lỗ sâu lớn, ba múi ngoài to gần bằng nhau, thân thắt ở cổ. Phía sau nó còn một răng lớn nữa, mặt nhai sắc, chưa sâu. Nhận định nào đúng nhất?
+A. Răng sâu là 75, không phải 36; cần sửa phiếu và lập lại kế hoạch điều trị
+B. Răng sâu là 36 vì có năm múi; điều trị tủy theo phiếu ngay trong buổi
+C. Răng sâu là 37 mọc sớm hơn bình thường, vì phía sau răng này không còn răng sữa nào nữa
+D. Răng sâu là 74 vì đứng ngay sau răng nanh sữa và có thân thắt ở cổ
+=A Từ đường giữa: 31, 32, 73, 74, rồi tới răng thứ năm là 75. Ba múi ngoài gần bằng nhau và cổ thắt là đặc điểm răng 75. Răng phía sau, mặt nhai còn sắc, chính là 36. Năm múi không đủ để kết luận vì răng 75 cũng năm múi. Kế hoạch cho răng sữa khác răng vĩnh viễn nên phải sửa trước khi làm.
